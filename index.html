@@ -8,6 +8,9 @@
 <title>하루픽 | 셀렉트샵·비교 노트</title>
 <meta name="description" content="하루픽 셀렉트샵 | 원룸·자취 가성비 가전과 생활용품, 식품까지 가격·리뷰·단위가격·단점 기준으로 비교한 쇼핑 노트. 사기 전에 단점과 패스 조건까지 따져 고르는 13개 카테고리 검증 상품 34종과 제휴 링크 없는 절약·경제 정보 글 4편을 모았어요.">
 <link rel="canonical" href="https://harupick.github.io/">
+<link rel="alternate" hreflang="ko" href="https://harupick.github.io/">
+<link rel="alternate" hreflang="en" href="https://harupick.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://harupick.github.io/">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="img/logo.png">
 <meta property="og:site_name" content="하루픽">
@@ -726,6 +729,13 @@
   .head-actions { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
   .head-link { font-size: 12px; font-weight: 600; color: var(--sub); text-decoration: none; padding: 8px 5px; white-space: nowrap; border-radius: 8px; }
   .head-link:hover { color: var(--ink); }
+  .lang-switch {
+    display: inline-flex; align-items: center; height: 30px; padding: 0 10px; border-radius: 999px;
+    border: 1px solid var(--line-strong); background: #fff; color: var(--ink-2);
+    font-size: 11.5px; font-weight: 800; letter-spacing: .05em; line-height: 1;
+  }
+  .lang-switch:hover { border-color: var(--ink); color: var(--ink); }
+  @media (max-width: 520px) { .lang-switch { height: 28px; padding: 0 9px; } }
   .saved-pill {
     display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 13px;
     border-radius: 999px; border: 1px solid var(--line-strong); background: #fff;
@@ -1366,6 +1376,7 @@
         </span>
       </a>
       <div class="head-actions">
+        <a class="head-link lang-switch" href="/en/" hreflang="en" lang="en" aria-label="English edition (Global)">EN</a>
         <a class="head-link" href="#disclosure">제휴 고지 ↓</a>
         <button class="saved-pill" id="savedNavBtn" type="button">♡ 찜 <b id="savedCnt">0</b></button>
       </div>
