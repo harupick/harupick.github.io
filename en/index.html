@@ -989,13 +989,24 @@
   a.ab-item { text-decoration: none; }
   .p-con { font-size: 12px; }
   @media (max-width: 560px) {
-    .brand-name { font-size: 15.5px; }
-    .brand-en { font-size: 8px; letter-spacing: .09em; }
-    .head-actions { gap: 4px; }
+    .head-row { flex-wrap: nowrap; gap: 6px; }
+    .brand { flex: 1 1 auto; gap: 6px; min-width: 0; overflow: hidden; }
+    .logo { width: 32px; height: 32px; border-radius: 9px; }
+    .brand-text { flex: 1 1 auto; min-width: 0; overflow: hidden; }
+    .brand-name { display: block; font-size: 16px; overflow: hidden; text-overflow: ellipsis; }
+    .brand-en { display: none; }
+    .head-actions { gap: 4px; flex: 0 0 auto; }
     .head-link.hide-sm { display: none; }
-    .saved-pill { height: 32px; padding: 0 10px; font-size: 11.5px; }
+    .lang-switch { height: 30px; padding: 0 8px; font-size: 11px; gap: 4px; flex-shrink: 0; white-space: nowrap; }
+    .lang-sep { display: none; }
+    .saved-pill { height: 30px; padding: 0 9px; font-size: 11px; gap: 4px; flex-shrink: 0; white-space: nowrap; }
+    .saved-label { display: none; }
   }
-  @media (max-width: 380px) { .brand-name { font-size: 14.5px; } }
+  @media (max-width: 380px) {
+    .brand-name { font-size: 15px; }
+    .lang-switch { padding: 0 7px; }
+    .saved-pill { padding: 0 8px; }
+  }
 
 </style>
 </head>
@@ -1016,12 +1027,12 @@
         <span class="lang-sep" aria-hidden="true">·</span>
         <a class="head-link lang-switch" href="/zh/" hreflang="zh-Hans" lang="zh-Hans" aria-label="简体中文版">中文</a>
         <a class="head-link hide-sm" href="#disclosure">Ad disclosure ↓</a>
-        <button class="saved-pill" id="savedNavBtn" type="button">♡ Saved <b id="savedCnt">0</b></button>
+        <button class="saved-pill" id="savedNavBtn" type="button">♡ <span class="saved-label">Saved</span> <b id="savedCnt">0</b></button>
       </div>
     </div>
     <div class="search-row">
       <div class="search-field">
-        <input id="q" class="search-input" type="search" placeholder="Search picks (e.g. vacuum, heater, rice)" aria-label="Search picks">
+        <input id="q" class="search-input" type="search" placeholder="Search picks" aria-label="Search picks">
       </div>
       <select id="sortSel" class="sort-sel" aria-label="Sort">
         <option value="recommended">Recommended</option>
@@ -1049,9 +1060,9 @@
   <!-- Global edition notice -->
   <section class="global-notice" id="globalNotice" aria-label="Global edition notice">
     <span class="gn-badge">GLOBAL EDITION · EN</span>
-    <p><strong>Global AliExpress &amp; Amazon direct links coming soon — curated honest specs first.</strong>
-    Until then every price is a verified Korea reference price (KRW) with an indicative USD conversion at ₩1,340 ≈ $1.
-    The <a href="/" hreflang="ko" lang="ko">Korean edition (KR)</a> holds live Coupang listings and 34 picks.</p>
+    <p><strong>Korea Reference Prices · Domestic Shipping Only — global affiliate links coming soon</strong>
+    Every price is a verified Korea reference price (KRW) with an indicative USD conversion at ₩1,340 ≈ $1; shipping is limited to Korea.
+    The <a href="/" hreflang="ko" lang="ko">Korean edition (KR)</a> holds live Coupang listings and 55 picks.</p>
   </section>
 
   <!-- Intro strip -->
@@ -1589,9 +1600,9 @@
 
   <section class="channels">
     <h3>More from Harupick</h3>
-    <p>The full Korea edition has 34 verified picks with live Coupang listings. Korean-language reviews and shorts live on the channels below.</p>
+    <p>The full Korea edition has 55 verified picks with live Coupang listings. Korean-language reviews and shorts live on the channels below.</p>
     <div class="btn-row">
-      <a class="btn primary" href="/" hreflang="ko" lang="ko">Harupick Korea (KR) · 34 picks</a>
+      <a class="btn primary" href="/" hreflang="ko" lang="ko">Harupick Korea (KR) · 55 picks</a>
       <a class="btn" href="https://www.youtube.com/@harupick_note" target="_blank" rel="noopener">YouTube @harupick_note</a>
       <a class="btn" href="https://jjs0114-pick.blogspot.com/" target="_blank" rel="noopener">Google Blogger</a>
       <a class="btn" href="https://jjs0114-pick.tistory.com/" target="_blank" rel="noopener">Tistory</a>
