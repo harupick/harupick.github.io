@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rjsdn0529-alt.github.io/harupick-shop/sitemap.xml
+Sitemap: https://harupick.github.io/sitemap.xml
