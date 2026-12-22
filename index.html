@@ -2,8 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="light">
-<meta name="supported-color-schemes" content="light">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>하루픽 | 셀렉트샵·비교 노트</title>
 <meta name="description" content="하루픽 셀렉트샵 | 원룸·자취 가성비 가전과 생활용품, 식품까지 가격·리뷰·단위가격·단점 기준으로 비교한 쇼핑 노트. 사기 전에 단점과 패스 조건까지 따져 고르는 13개 카테고리 검증 상품 43종과 제휴 링크 없는 절약·경제 정보 글 4편을 모았어요.">
@@ -822,7 +822,7 @@
 </script>
 <style>
   :root {
-  color-scheme: light;
+  color-scheme: light only;
     --canvas: #F7F8FA;
     --surface: #FFFFFF;
     --surface-soft: #F1F5F9;
@@ -3433,8 +3433,15 @@
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
   function setChip(key){
-    bestMode = false; activeGroup = null;
+    bestMode = false;
+    // Smart UX: if tapping a chip yields 0 results inside the current tab/group (e.g., 'saved' with 0 items or 'food' + 'high'), auto-expand to 'all' so the user never sees a blank screen!
+    const prevTab = activeTab, prevGroup = activeGroup;
     activeChip = key;
+    let matchesHere = 0;
+    if(key !== "all"){
+      matchesHere = cards.filter(c => cardMatches(c)).length;
+      if(matchesHere === 0){ activeTab = "all"; activeGroup = null; }
+    }
     setChipUI();
     setNav();
     applyFilter();
