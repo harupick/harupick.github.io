@@ -1818,10 +1818,13 @@
   function buildCatGrid(){
     const g = $("#catGrid");
     if(!g) return;
-    g.innerHTML = CATS.map(cat => '<button class="cat-tile" type="button" data-goto-cat="' + cat.key + '">'
-      + '<img src="' + cat.img + '" alt="">'
-      + '<span class="ct-name">' + esc(cat.name) + '</span><span class="ct-count">' + countByCat(cat.key) + ' picks</span>'
-      + '<span class="ct-arrow">→</span></button>').join("");
+    g.innerHTML = CATS.map(cat => {
+      const n = countByCat(cat.key);
+      return '<button class="cat-tile" type="button" data-goto-cat="' + cat.key + '">'
+        + '<img src="' + cat.img + '" alt="">'
+        + '<span class="ct-name">' + esc(cat.name) + '</span><span class="ct-count">' + n + (n === 1 ? ' pick' : ' picks') + '</span>'
+        + '<span class="ct-arrow">→</span></button>';
+    }).join("");
   }
 
   /* ---------- Saved & compare bar ---------- */
