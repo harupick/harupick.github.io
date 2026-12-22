@@ -772,7 +772,7 @@
   .cb-thumbs img:first-child { margin-left: 0; }
   .cb-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
   .cb-text strong { font-size: 13px; font-weight: 800; white-space: nowrap; }
-  .cb-text span { font-size: 11px; color: #94A3B8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cb-text .cb-hint { font-size: 11px; color: #94A3B8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .cb-actions { margin-left: auto; display: flex; gap: 6px; flex: 0 0 auto; }
   .cb-clear { height: 38px; padding: 0 10px; border-radius: 10px; border: 0; background: transparent; color: #CBD5E1; font-size: 12px; font-weight: 700; }
   .cb-clear:hover { color: #fff; }
@@ -781,7 +781,7 @@
   .cb-go:disabled { background: #334155; color: #94A3B8; cursor: not-allowed; }
   @media (max-width: 520px) {
     .compare-bar { gap: 8px; padding: 8px 10px; }
-    .cb-text span { display: none; }
+    .cb-text .cb-hint { display: none; }
     .cb-thumbs img, .cb-more { width: 28px; height: 28px; }
   }
 
@@ -1615,7 +1615,7 @@
   <div class="cb-thumbs" id="cbThumbs"></div>
   <div class="cb-text">
     <strong>찜한 상품 <span id="cbCount">0</span>개</strong>
-    <span id="cbHint">1개 더 고르면 나란히 비교할 수 있어요</span>
+    <span class="cb-hint" id="cbHint">1개 더 고르면 나란히 비교할 수 있어요</span>
   </div>
   <div class="cb-actions">
     <button class="cb-clear" id="cbClear" type="button">비우기</button>
