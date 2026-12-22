@@ -1243,6 +1243,114 @@
   .cmp-con { font-size: 12.5px; line-height: 1.55; color: #92400E; font-weight: 600; min-width: 150px; overflow-wrap: anywhere; }
   .cmp-table th.cmp-rowhead.cmp-conhead { white-space: normal; line-height: 1.3; }
   @media (max-width: 520px) { .cmp-con { font-size: 11.5px; min-width: 122px; } }
+
+  /* ============ v7: finder (3-sec match + electricity calculator) ============ */
+  .home-view > .finder { margin-top: -18px; }
+  .home-view > .recent-strip { margin-top: -20px; }
+  .finder { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow-sm); overflow: hidden; }
+  .finder-tabs { display: flex; gap: 2px; padding: 6px 8px 0; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%); overflow-x: auto; scrollbar-width: none; }
+  .finder-tabs::-webkit-scrollbar { display: none; }
+  .finder-tab { flex: 0 0 auto; position: relative; display: inline-flex; align-items: center; gap: 6px; padding: 10px 13px 11px; border: 0; background: none; color: var(--sub); font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; transition: color .15s; }
+  .finder-tab:hover { color: var(--ink); }
+  .finder-tab.active { color: var(--ink); }
+  .finder-tab.active::after { content: ""; position: absolute; left: 9px; right: 9px; bottom: -1px; height: 2.5px; border-radius: 2px; background: var(--accent); }
+  .sig-badge { display: inline-flex; align-items: center; height: 18px; padding: 0 6px; border-radius: 6px; background: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%); color: #FFFFFF; font-size: 9.5px; font-weight: 800; letter-spacing: .02em; }
+  .finder-pane { padding: 13px 16px 15px; display: flex; flex-direction: column; gap: 9px; }
+  .f-row { display: flex; align-items: flex-start; gap: 10px; }
+  .f-q { flex: 0 0 auto; width: 68px; padding-top: 7px; font-size: 12px; font-weight: 800; color: var(--sub); letter-spacing: -0.01em; }
+  .f-opts { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; }
+  .f-opt { display: inline-flex; align-items: center; height: 32px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--line-strong); background: #FFFFFF; color: var(--ink-2); font-size: 12.5px; font-weight: 700; white-space: nowrap; transition: border-color .15s, background .15s, color .15s; }
+  .f-opt:hover { border-color: var(--ink); color: var(--ink); }
+  .f-opt.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+  .finder-result { margin-top: 3px; padding-top: 11px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 9px; }
+  .fr-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .fr-count { font-size: 12px; font-weight: 800; color: var(--accent-ink); }
+  .fr-reset { height: 28px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: #FFFFFF; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  .fr-reset:hover { border-color: var(--ink); color: var(--ink); }
+  .fr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .fr-card { min-width: 0; text-align: left; display: flex; flex-direction: column; gap: 5px; padding: 9px; border-radius: 13px; border: 1px solid var(--line); background: var(--canvas); transition: border-color .15s, transform .15s, background .15s; }
+  .fr-card:hover { border-color: var(--accent); background: #FFFFFF; transform: translateY(-1px); }
+  .fr-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .fr-top img { width: 42px; height: 42px; border-radius: 10px; object-fit: cover; flex: 0 0 auto; background: #EDF1F6; }
+  .fr-tt { display: flex; flex-direction: column; min-width: 0; gap: 1px; }
+  .fr-title { font-size: 12px; font-weight: 800; color: var(--ink); line-height: 1.3; letter-spacing: -0.02em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .fr-price { font-size: 12.5px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .fr-fit { font-size: 11px; line-height: 1.45; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .fr-con { font-size: 10.5px; line-height: 1.4; color: #92400E; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .fr-empty { grid-column: 1 / -1; margin: 2px 0; font-size: 12.5px; color: var(--sub); }
+  .fr-note { margin: 0; font-size: 10.5px; line-height: 1.5; color: var(--muted); }
+  @media (max-width: 900px) { .fr-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .fr-grid { grid-template-columns: 1fr; } .f-row { flex-direction: column; gap: 5px; } .f-q { width: auto; padding-top: 0; } }
+
+  /* v7: electricity calculator (하루픽 시그니처) */
+  .calc-out { display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 3px; padding: 12px 14px; border-radius: 14px; background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 100%); border: 1px solid #DBE8FF; }
+  .calc-main { display: flex; flex-direction: column; line-height: 1.2; }
+  .calc-k { font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--accent-ink); }
+  .calc-main strong { font-size: 24px; font-weight: 800; letter-spacing: -0.035em; color: var(--ink); }
+  .calc-side { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; color: var(--ink-2); font-weight: 600; min-width: 0; }
+  .calc-side b { color: var(--ink); font-weight: 800; }
+  .calc-go { margin-left: auto; height: 36px; padding: 0 13px; border-radius: 10px; border: 0; background: var(--accent); color: #FFFFFF; font-size: 12px; font-weight: 800; white-space: nowrap; }
+  .calc-go:hover { background: var(--accent-ink); }
+  .calc-note { margin: 0; font-size: 10.5px; line-height: 1.5; color: var(--muted); }
+  @media (max-width: 520px) { .calc-main strong { font-size: 21px; } .calc-go { margin-left: 0; } }
+
+  /* ============ v7: recent viewed strip ============ */
+  .recent-strip { display: flex; flex-direction: column; gap: 7px; padding: 11px 14px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-sm); }
+  .rs-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .rs-title { font-size: 12.5px; font-weight: 800; color: var(--ink); letter-spacing: -0.01em; }
+  .rs-clear { height: 27px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: #FFFFFF; font-size: 11.5px; font-weight: 700; color: var(--sub); }
+  .rs-clear:hover { border-color: var(--ink); color: var(--ink); }
+  .rs-track { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .rs-track::-webkit-scrollbar { display: none; }
+  .rs-chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; max-width: 210px; height: 44px; padding: 0 12px 0 5px; border-radius: 999px; border: 1px solid var(--line); background: var(--canvas); color: var(--ink-2); font-size: 11.5px; font-weight: 700; letter-spacing: -0.01em; }
+  .rs-chip:hover { border-color: var(--accent); color: var(--ink); background: #FFFFFF; }
+  .rs-chip img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; background: #EDF1F6; }
+  .rs-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  /* ============ v7: category buying guide ============ */
+  .shelf-guide { margin: -6px 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow-sm); overflow: hidden; }
+  .shelf-guide summary { list-style: none; display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 9px 13px; font-size: 12.5px; font-weight: 800; color: var(--ink-2); letter-spacing: -0.01em; }
+  .shelf-guide summary::-webkit-details-marker { display: none; }
+  .shelf-guide summary:hover { color: var(--ink); }
+  .shelf-guide summary::after { content: "+"; margin-left: auto; font-size: 16px; font-weight: 700; line-height: 1; color: var(--sub); }
+  .shelf-guide[open] summary::after { content: "−"; }
+  .sg-k { font-size: 9.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
+  .shelf-guide ol { margin: 0; padding: 9px 16px 12px 32px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 4px; }
+  .shelf-guide li { font-size: 12.5px; line-height: 1.55; color: var(--ink-2); }
+  .shelf-guide li::marker { color: var(--accent); font-weight: 800; font-size: 11.5px; }
+
+  /* ============ v7: detail share + toast ============ */
+  .dm-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .dm-share { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #DBE8FF; background: var(--accent-soft); color: var(--accent-ink); font-size: 13px; font-weight: 800; transition: border-color .15s, background .15s; }
+  .dm-share:hover { border-color: var(--accent); background: #E3EEFF; }
+  .toast { position: fixed; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom)); transform: translate(-50%, 12px); z-index: 130; max-width: calc(100% - 32px); padding: 10px 16px; border-radius: 999px; background: rgba(15,23,42,.94); color: #FFFFFF; font-size: 12.5px; font-weight: 700; box-shadow: 0 12px 30px rgba(15,23,42,.30); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .2s, visibility .2s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .toast.show { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  .search-field.flash .search-input { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(37,99,235,.18); }
+
+  /* ============ v7: mobile bottom app bar ============ */
+  .appbar { display: none; }
+  @media (max-width: 768px) {
+    :root { --appbar-h: 58px; --appbar-total: calc(var(--appbar-h) + env(safe-area-inset-bottom)); }
+    .appbar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+      display: grid; grid-template-columns: repeat(5, 1fr); align-items: stretch;
+      height: var(--appbar-total); padding-bottom: env(safe-area-inset-bottom);
+      background: rgba(255,255,255,.95); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+      border-top: 1px solid var(--line); box-shadow: 0 -8px 24px rgba(15,23,42,.08);
+    }
+    .ab-item { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: none; border: 0; padding: 3px 0 2px; color: var(--sub); font-size: 10.5px; font-weight: 700; letter-spacing: -0.01em; }
+    .ab-svg { width: 22px; height: 22px; display: block; }
+    .ab-item.active { color: var(--accent); }
+    .ab-item:active { opacity: .7; }
+    .ab-center .ab-svg { width: 19px; height: 19px; padding: 9px; box-sizing: content-box; border-radius: 50%; background: var(--accent); color: #FFFFFF; box-shadow: 0 6px 14px rgba(37,99,235,.34); margin-top: -20px; border: 3px solid #FFFFFF; stroke-width: 2.3; }
+    .ab-center { color: var(--ink); font-weight: 800; }
+    .ab-badge { position: absolute; top: 4px; left: calc(50% + 7px); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: var(--rose); color: #FFFFFF; font-size: 9.5px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
+    .wrap { padding-bottom: calc(150px + env(safe-area-inset-bottom)); }
+    .compare-bar { bottom: calc(var(--appbar-total) + 10px); }
+    .to-top { bottom: calc(var(--appbar-total) + 12px); right: 14px; }
+    body.has-compare .to-top { bottom: calc(var(--appbar-total) + 84px); }
+    .toast { bottom: calc(var(--appbar-total) + 14px); }
+  }
 </style>
 </head>
 <body>
@@ -1369,6 +1477,79 @@
       </div>
     </section>
 
+    <!-- v7: 내 상황 3초 맞춤 추천 + 전기세 계산기 (하루픽 시그니처) -->
+    <section class="finder" id="finder" aria-label="내 상황 3초 맞춤 추천과 전기세 계산기">
+      <div class="finder-tabs" role="tablist" aria-label="하루픽 도구">
+        <button class="finder-tab active" id="finderTabMatch" type="button" role="tab" aria-selected="true" aria-controls="finderMatch" data-finder-tab="match">🎯 내 상황 3초 추천</button>
+        <button class="finder-tab" id="finderTabCalc" type="button" role="tab" aria-selected="false" aria-controls="finderCalc" data-finder-tab="calc">⚡ 전기세 계산기 <span class="sig-badge">하루픽 시그니처</span></button>
+      </div>
+      <div class="finder-pane" id="finderMatch" role="tabpanel" aria-labelledby="finderTabMatch">
+        <div class="f-row">
+          <span class="f-q">누가 쓰나요?</span>
+          <div class="f-opts" role="group" aria-label="누가 쓰나요">
+            <button class="f-opt active" type="button" data-who="all" aria-pressed="true">전체</button>
+            <button class="f-opt" type="button" data-who="solo" aria-pressed="false">1인 자취</button>
+            <button class="f-opt" type="button" data-who="parents" aria-pressed="false">부모님·효도</button>
+            <button class="f-opt" type="button" data-who="desk" aria-pressed="false">데스크·공부</button>
+            <button class="f-opt" type="button" data-who="food" aria-pressed="false">식비·생필품</button>
+          </div>
+        </div>
+        <div class="f-row">
+          <span class="f-q">예산은?</span>
+          <div class="f-opts" role="group" aria-label="예산">
+            <button class="f-opt active" type="button" data-budget="all" aria-pressed="true">전체</button>
+            <button class="f-opt" type="button" data-budget="low" aria-pressed="false">2만 이하</button>
+            <button class="f-opt" type="button" data-budget="mid" aria-pressed="false">2~5만</button>
+            <button class="f-opt" type="button" data-budget="high" aria-pressed="false">5만+</button>
+          </div>
+        </div>
+        <div class="finder-result">
+          <div class="fr-head">
+            <span class="fr-count" id="finderCount" aria-live="polite">조건에 맞는 상품</span>
+            <button class="fr-reset" id="finderReset" type="button">↺ 초기화</button>
+          </div>
+          <div class="fr-grid" id="finderGrid"></div>
+          <p class="fr-note">카드에 적힌 실제 카테고리·가격·단점만으로 골랐어요. 점수나 후기는 지어내지 않습니다.</p>
+        </div>
+      </div>
+      <div class="finder-pane hidden" id="finderCalc" role="tabpanel" aria-labelledby="finderTabCalc">
+        <div class="f-row">
+          <span class="f-q">제품</span>
+          <div class="f-opts" id="calcProds" role="group" aria-label="소비전력이 표기된 상품"></div>
+        </div>
+        <div class="f-row">
+          <span class="f-q">하루 사용</span>
+          <div class="f-opts" id="calcDurs" role="group" aria-label="하루 사용 시간">
+            <button class="f-opt active" type="button" data-min="10" aria-pressed="true">10분</button>
+            <button class="f-opt" type="button" data-min="30" aria-pressed="false">30분</button>
+            <button class="f-opt" type="button" data-min="60" aria-pressed="false">1시간</button>
+            <button class="f-opt" type="button" data-min="180" aria-pressed="false">3시간</button>
+          </div>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <div class="calc-main">
+            <span class="calc-k">월 예상 전기세</span>
+            <strong id="calcMonth">약 600원</strong>
+          </div>
+          <div class="calc-side">
+            <span>연 예상 <b id="calcYear">약 7,200원</b></span>
+            <span id="calcDetail">600W × 하루 10분 × 30일 = 월 3kWh</span>
+          </div>
+          <button class="calc-go" id="calcOpen" type="button">이 상품 보기 →</button>
+        </div>
+        <p class="calc-note">계산 기준: 1kWh당 약 200원 가정 · 누진 구간·실제 사용 환경에 따라 달라질 수 있음. 카드에 소비전력(W)이 표기된 상품만 계산합니다.</p>
+      </div>
+    </section>
+
+    <!-- v7: 최근 본 상품 -->
+    <section class="recent-strip" id="recentStrip" aria-label="최근 본 상품" hidden>
+      <div class="rs-head">
+        <span class="rs-title">최근 본 상품</span>
+        <button class="rs-clear" id="recentClear" type="button">기록 지우기</button>
+      </div>
+      <div class="rs-track" id="recentTrack"></div>
+    </section>
+
     <!-- Best 6 by real review count -->
     <section class="home-sec" aria-labelledby="homeBestTitle">
       <div class="sec-head">
@@ -1439,6 +1620,15 @@
         </div>
         <button class="more-btn" type="button" data-more="cleaning">전체 5 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>먼저 흡입력(Pa)과 무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.</li>
+          <li>쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.</li>
+          <li>관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시" data-unit="월 전기세 약 600원 (하루 10분·30일·600W 기준)" data-id="mc607b" data-cat="cleaning" data-kind="ad" data-price="21990" data-reviews="22005" data-band="mid" data-search="홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세">
         <div class="p-thumb">
@@ -1554,6 +1744,15 @@
         </div>
         <button class="more-btn" type="button" data-more="winter">전체 6 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>소비전력(W)과 덥히는 범위 — 800W 석영관 히터는 보조 난방, 150W 전기요·48W 전기방석은 국소 난방.</li>
+          <li>놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.</li>
+          <li>안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시" data-id="heater-seh" data-cat="winter" data-kind="ad" data-price="19900" data-reviews="10517" data-band="low" data-search="신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸">
         <div class="p-thumb">
@@ -1685,6 +1884,15 @@
         </div>
         <button class="more-btn" type="button" data-more="kitchen">전체 3 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>1인 용량부터 — 1인용 전기보온밥솥 CR-0155MG, 5.0L 에어프라이어 등 크기가 주방 공간에 맞는지.</li>
+          <li>기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.</li>
+          <li>세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시" data-id="airfryer-oyeah" data-cat="kitchen" data-kind="ad" data-price="" data-reviews="" data-band="" data-search="OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방">
         <div class="p-thumb">
@@ -1756,6 +1964,15 @@
         </div>
         <button class="more-btn" type="button" data-more="digital">전체 2 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>연결 방식 — 유선 풀배열(108키) 기계식 키보드와 무선·텐키리스 선호를 구분.</li>
+          <li>책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.</li>
+          <li>거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 유선·풀배열(108키)로 책상 폭 차지 · 패스: 무선·텐키리스 선호 시" data-id="keyboard-aula" data-cat="digital" data-kind="ad" data-price="54870" data-reviews="4708" data-band="" data-search="AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송">
         <div class="p-thumb">
@@ -1807,6 +2024,15 @@
         </div>
         <button class="more-btn" type="button" data-more="desk">전체 1 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>모니터 눈높이 — 받침대 높이 단계(3단)와 무단계·모니터암 선호 여부.</li>
+          <li>책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.</li>
+          <li>같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 3단 높이만 조절(무단계 아님) · 패스: 무단계·모니터암 선호 시" data-id="monitorstand-hp" data-cat="desk" data-kind="ad" data-price="12010" data-reviews="2423" data-band="low" data-search="홈플래닛 3단 높이조절 모니터 받침대 책상 정리">
         <div class="p-thumb">
@@ -1839,6 +2065,15 @@
         </div>
         <button class="more-btn" type="button" data-more="living">전체 2 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>수압·필터 — 파워수압 필터 샤워기는 필터 소모품 교체가 필요해요.</li>
+          <li>설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.</li>
+          <li>리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 리뷰 100개·필터 소모품 교체 필요 · 패스: 필터 없는 샤워기 선호 시" data-id="shower-kometh" data-cat="living" data-kind="ad" data-price="6290" data-reviews="100" data-band="low" data-search="코멧 홈 파워수압 필터 샤워기 본품 필터 2개입 욕실 샤워기헤드 로켓배송">
         <div class="p-thumb">
@@ -1890,6 +2125,15 @@
         </div>
         <button class="more-btn" type="button" data-more="interior">전체 3 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>조명 기능 — 캔들워머는 On/Off만·할로겐 전구 35W 발열, 무드등은 충전식·리모컨.</li>
+          <li>전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.</li>
+          <li>계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: On/Off만·할로겐 전구 발열 · 패스: 밝기 조절·타이머 원할 시" data-id="candle-comet" data-cat="interior" data-kind="ad" data-price="20990" data-reviews="3132" data-band="mid" data-search="코멧 캔들워머 캔들 할로겐전구 2P 블랙체리 화이트 무드등 향기">
         <div class="p-thumb">
@@ -1962,6 +2206,15 @@
         </div>
         <button class="more-btn" type="button" data-more="outdoor">전체 2 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>전원 방식 — 캠핑 랜턴은 충전식, 차량 충전기는 시거잭 전용(차량에서만 사용).</li>
+          <li>용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.</li>
+          <li>출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 충전식 소형(감성 조명 용도) · 패스: 대형·장시간 주광 필요 시" data-id="lantern-kometh" data-cat="outdoor" data-kind="ad" data-price="7990" data-reviews="2663" data-band="low" data-search="코멧 충전식 LED 감성 캠핑 랜턴 카키">
         <div class="p-thumb">
@@ -2013,6 +2266,15 @@
         </div>
         <button class="more-btn" type="button" data-more="fashion">전체 2 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>두께·용도 — 두꺼운 파일 양말은 구두·실내화에 부피가 커요.</li>
+          <li>방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.</li>
+          <li>켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 두꺼운 파일(구두·실내화엔 부피) · 패스: 얇은 정장용 양말 선호 시" data-id="socks-duballo" data-cat="fashion" data-kind="ad" data-price="12900" data-reviews="17977" data-band="low" data-unit="1켤레당 약 1,290원" data-search="두발로 남성용 2중 파일 등산 양말 10켤레 겨울 양말">
         <div class="p-thumb">
@@ -2066,6 +2328,15 @@
         </div>
         <button class="more-btn" type="button" data-more="daily">전체 3 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>단위가격 우선 — 물티슈 1매 약 25원, 세제 1L당 약 1,786원, 화장지 1롤당 약 466원.</li>
+          <li>보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.</li>
+          <li>소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시" data-unit="1매당 약 25원" data-id="wipes-magicbright" data-cat="daily" data-kind="ad" data-price="19900" data-reviews="7621" data-band="low" data-search="매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송">
         <div class="p-thumb">
@@ -2139,6 +2410,15 @@
         </div>
         <button class="more-btn" type="button" data-more="food">전체 3 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>단위가격으로 비교 — 생수 100ml당 약 28원, 즉석밥 1개당 약 1,156원, 견과 1봉당 약 529원.</li>
+          <li>무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.</li>
+          <li>소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시" data-id="water-suksu" data-cat="food" data-kind="ad" data-price="13520" data-reviews="89354" data-band="low" data-unit="100ml당 약 28원" data-search="석수 무라벨 생수 2L 24개 생수 대용량">
         <div class="p-thumb">
@@ -2212,6 +2492,15 @@
         </div>
         <button class="more-btn" type="button" data-more="health">전체 2 →</button>
       </div>
+      <details class="shelf-guide">
+        <summary><span class="sg-k">HOW WE PICK</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>
+        <ol>
+          <li>부위·용도 — 제스파 마사지기는 목·어깨·허리 부분용, 전신 안마의자와 구분.</li>
+          <li>옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.</li>
+          <li>유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요.</li>
+        </ol>
+      </details>
+
       <div class="p-grid shop">
 <article class="p-card" data-con="단점: 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시" data-id="massager-zepa" data-cat="health" data-kind="ad" data-price="35820" data-reviews="18473" data-band="mid" data-search="제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물">
         <div class="p-thumb">
@@ -2415,7 +2704,10 @@
       <p class="dm-con" id="dmCon" hidden></p>
       <div class="dm-rel" id="dmRel" hidden></div>
       <div class="dm-links" id="dmLinks"></div>
-      <button class="dm-save" id="dmSave" type="button" aria-pressed="false">♡ 찜해서 비교하기</button>
+      <div class="dm-actions">
+        <button class="dm-save" id="dmSave" type="button" aria-pressed="false">♡ 찜해서 비교하기</button>
+        <button class="dm-share" id="dmShare" type="button" aria-label="이 상품 링크 복사">🔗 링크 복사</button>
+      </div>
       <p class="dm-note">가격·재고·배송 조건은 변동될 수 있어요. ‘쿠팡에서 구매하기’에서 최신 가격을 확인하세요. 이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </div>
   </div>
@@ -2438,6 +2730,33 @@
     <p class="cmp-note">최대 4개까지 나란히 비교할 수 있어요. <span id="cmpMore" hidden></span> 가격·리뷰 수는 각 카드에 표기된 확인일 기준이며 변동될 수 있어요.</p>
   </div>
 </div>
+
+<!-- v7: mobile bottom app bar (<=768px) -->
+<nav class="appbar" id="appBar" aria-label="모바일 빠른 메뉴">
+  <button class="ab-item active" type="button" data-ab="home" aria-label="홈">
+    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg>
+    <span>홈</span>
+  </button>
+  <button class="ab-item" type="button" data-ab="menu" aria-label="전체 메뉴">
+    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <span>메뉴</span>
+  </button>
+  <button class="ab-item ab-center" type="button" data-ab="search" aria-label="상품 찾기">
+    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>찾기</span>
+  </button>
+  <button class="ab-item" type="button" data-ab="saved" aria-label="찜한 상품">
+    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1c0 5.4-7.5 10-7.5 10z"/></svg>
+    <span class="ab-badge" id="abSaved" hidden>0</span>
+    <span>찜</span>
+  </button>
+  <button class="ab-item" type="button" data-ab="info" aria-label="정보 글">
+    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg>
+    <span>정보</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
@@ -2542,6 +2861,7 @@
     const src = cardById.get(id);
     if(!src) return null;
     const c = src.cloneNode(true);
+    c.removeAttribute("id");
     c.classList.remove("hidden");
     c.setAttribute("data-clone", "1");
     opts = opts || {};
@@ -2635,6 +2955,7 @@
     }
     if(currentDetailId) syncDetailSave();
     if(compareOpen) renderCompare();
+    updateAppBar();
   }
   function toggleSave(id){
     if(!id) return;
@@ -2725,6 +3046,7 @@
       else if(b.dataset.tab) on = !bestMode && !activeGroup && activeTab === b.dataset.tab;
       b.classList.toggle("active", on);
     });
+    updateAppBar();
   }
   function setChipUI(){ chips.forEach(ch => ch.classList.toggle("active", ch.dataset.chip === activeChip)); }
   function scrollToResults(){
@@ -2827,7 +3149,7 @@
     m.classList.remove("open");
     m.setAttribute("aria-hidden", "true");
     if(m === compareModal) compareOpen = false;
-    if(m === detailModal) currentDetailId = null;
+    if(m === detailModal){ const wasId = currentDetailId; currentDetailId = null; clearProductHash(wasId); }
     if(!document.querySelector(".modal.open")) document.body.classList.remove("modal-open");
     if(lastFocus && lastFocus.focus){ try { lastFocus.focus(); } catch(e){} }
   }
@@ -2898,6 +3220,8 @@
       dmLinks.appendChild(na);
     });
     syncDetailSave();
+    recordRecent(id);
+    setProductHash(id);
     openModal(detailModal);
   }
 
@@ -3063,6 +3387,14 @@
     if(heart){ e.preventDefault(); e.stopPropagation(); toggleSave(heart.dataset.save); return; }
     const opener = e.target.closest("[data-open]");
     if(opener){ e.preventDefault(); e.stopPropagation(); openDetail(opener.dataset.open); return; }
+    const buy = e.target.closest("a[href*='link.coupang.com']");
+    if(buy){
+      const inDetail = buy.closest("#detailModal");
+      const pc = buy.closest(".p-card");
+      const rid = inDetail ? currentDetailId : (pc ? pc.dataset.id : null);
+      if(rid) recordRecent(rid);
+      return;
+    }
     if(e.target.closest("a")) return;
     const card = e.target.closest(".p-card");
     if(card && card.dataset.id) openDetail(card.dataset.id);
@@ -3073,6 +3405,271 @@
       if(open.length) closeModal(open[open.length - 1]);
     }
   });
+
+  /* ============ v7: deep link / share / recent / finder / calculator / app bar ============ */
+  const SITE_BASE = (location.protocol === "file:") ? "https://harupick.github.io/" : (location.origin + location.pathname);
+  const RECENT_KEY = "recent:v1";
+  let toastTimer = null;
+
+  function slugify(s){
+    return String(s || "").toLowerCase().replace(/[^a-z0-9가-힣]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 32);
+  }
+  cards.forEach(c => {
+    if(!c.dataset.id){
+      const tt = c.querySelector(".p-title");
+      c.dataset.id = slugify(tt ? tt.textContent : "") || ("item-" + Math.random().toString(36).slice(2, 8));
+    }
+    if(!c.id) c.id = "p-" + c.dataset.id;
+  });
+
+  function showToast(msg){
+    const t = $("#toast"); if(!t) return;
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("show"), 2300);
+  }
+  function productIdFromHash(){
+    let h = (location.hash || "").slice(1);
+    try { h = decodeURIComponent(h); } catch(e){}
+    if(!h) return null;
+    if(cardById.has(h)) return h;
+    if(h.indexOf("p-") === 0 && cardById.has(h.slice(2))) return h.slice(2);
+    return null;
+  }
+  function setProductHash(id){
+    const target = "#" + encodeURIComponent(id);
+    if(location.hash === target) return;
+    try { history.replaceState(null, "", location.pathname + location.search + target); }
+    catch(e){ try { location.hash = id; } catch(e2){} }
+  }
+  function clearProductHash(id){
+    if(!location.hash) return;
+    if(productIdFromHash() || (id && location.hash === "#" + encodeURIComponent(id))){
+      try { history.replaceState(null, "", location.pathname + location.search); } catch(e){}
+    }
+  }
+  function onHashChange(){
+    const id = productIdFromHash();
+    if(id){ if(currentDetailId !== id) openDetail(id); }
+    else if(currentDetailId && detailModal.classList.contains("open")) closeModal(detailModal);
+  }
+  function openFromHash(){
+    const id = productIdFromHash();
+    if(id){ openDetail(id); return true; }
+    return false;
+  }
+  function copyProductLink(id){
+    const url = SITE_BASE + "#" + encodeURIComponent(id);
+    const done = ok => showToast(ok ? "링크 복사됐어요! " + url : url);
+    if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(() => done(true), () => done(fallbackCopy(url)));
+      return;
+    }
+    done(fallbackCopy(url));
+  }
+  function fallbackCopy(text){
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", "");
+    ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch(e){}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function getRecent(){
+    try {
+      const arr = JSON.parse(store.get(RECENT_KEY) || "[]");
+      return Array.isArray(arr) ? arr.filter(x => cardById.has(x)) : [];
+    } catch(e){ return []; }
+  }
+  function recordRecent(id){
+    if(!id || !cardById.has(id)) return;
+    const list = getRecent().filter(x => x !== id);
+    list.unshift(id);
+    store.set(RECENT_KEY, JSON.stringify(list.slice(0, 6)));
+    renderRecent();
+  }
+  function renderRecent(){
+    const strip = $("#recentStrip"), track = $("#recentTrack");
+    if(!strip || !track) return;
+    const list = getRecent();
+    strip.hidden = list.length === 0;
+    if(!list.length){ track.innerHTML = ""; return; }
+    track.innerHTML = list.map(id => {
+      const c = cardById.get(id);
+      const img = c.querySelector(".p-thumb img");
+      const title = c.querySelector(".p-title").textContent;
+      return '<button class="rs-chip" type="button" data-open="' + esc(id) + '" title="' + esc(title) + '">'
+        + '<img src="' + esc(img.getAttribute("src")) + '" alt="" loading="lazy"><span>' + esc(title) + '</span></button>';
+    }).join("");
+  }
+
+  /* ---------- 3-sec finder (real data-cat / data-price / data-con only) ---------- */
+  const WHO_SETS = {
+    all: null,
+    solo: ["cleaning", "kitchen", "living", "interior", "daily", "food", "outdoor", "fashion"],
+    parents: ["health", "winter", "interior", "food"],
+    desk: ["desk", "digital", "interior", "winter"],
+    food: ["food", "daily", "kitchen"]
+  };
+  const BUDGET_FILTER = {
+    all: () => true,
+    low: p => p !== null && p <= 20000,
+    mid: p => p !== null && p > 20000 && p <= 50000,
+    high: p => p !== null && p > 50000
+  };
+  const WHO_LABEL = { all: "전체", solo: "1인 자취", parents: "부모님·효도", desk: "데스크·공부", food: "식비·생필품" };
+  const BUDGET_LABEL = { all: "예산 전체", low: "2만 이하", mid: "2~5만", high: "5만+" };
+  const adCards = cards.filter(c => c.dataset.kind !== "info");
+  let finderWho = "all", finderBudget = "all";
+
+  function finderMatches(){
+    const set = WHO_SETS[finderWho] || null;
+    const bf = BUDGET_FILTER[finderBudget] || BUDGET_FILTER.all;
+    return adCards.filter(c => {
+      if(set && set.indexOf(c.dataset.cat) === -1) return false;
+      return bf(numAttr(c.dataset.price));
+    }).sort((a, b) => (numAttr(b.dataset.reviews) || 0) - (numAttr(a.dataset.reviews) || 0));
+  }
+  function syncFinderUI(){
+    $$("#finderMatch [data-who]").forEach(b => { const on = b.dataset.who === finderWho; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("#finderMatch [data-budget]").forEach(b => { const on = b.dataset.budget === finderBudget; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+  }
+  function renderFinder(){
+    const grid = $("#finderGrid"), cnt = $("#finderCount");
+    if(!grid || !cnt) return;
+    const list = finderMatches();
+    const top = list.slice(0, 4);
+    cnt.textContent = WHO_LABEL[finderWho] + " · " + BUDGET_LABEL[finderBudget] + " — 조건에 맞는 상품 " + list.length + "개" + (list.length > 4 ? " (리뷰 많은 순 4개)" : "");
+    if(!top.length){
+      grid.innerHTML = '<p class="fr-empty">조건에 맞는 상품이 없어요. 예산이나 대상을 한 단계 넓혀 보세요.</p>';
+      return;
+    }
+    grid.innerHTML = top.map(c => {
+      const img = c.querySelector(".p-thumb img");
+      const titleEl = c.querySelector(".p-title");
+      const priceEl = c.querySelector(".p-price");
+      const fitEl = c.querySelector(".p-fit");
+      const fitTxt = fitEl ? fitEl.textContent : "";
+      const con = (c.dataset.con || "").split(" · 패스")[0];
+      return '<button class="fr-card" type="button" data-open="' + esc(c.dataset.id) + '">'
+        + '<span class="fr-top"><img src="' + esc(img.getAttribute("src")) + '" alt="" loading="lazy">'
+        + '<span class="fr-tt"><strong class="fr-title">' + esc(titleEl ? titleEl.textContent : "") + '</strong><span class="fr-price">' + esc(priceEl ? priceEl.textContent : "") + '</span></span></span>'
+        + (fitTxt ? '<span class="fr-fit">' + esc(fitTxt) + '</span>' : "")
+        + (con ? '<span class="fr-con">' + esc(con) + '</span>' : "")
+        + '</button>';
+    }).join("");
+  }
+  function initFinder(){
+    const box = $("#finderMatch");
+    if(!box) return;
+    box.addEventListener("click", e => {
+      const wb = e.target.closest("[data-who]");
+      if(wb){ finderWho = wb.dataset.who; syncFinderUI(); renderFinder(); return; }
+      const bb = e.target.closest("[data-budget]");
+      if(bb){ finderBudget = bb.dataset.budget; syncFinderUI(); renderFinder(); return; }
+      if(e.target.closest("#finderReset")){ finderWho = "all"; finderBudget = "all"; syncFinderUI(); renderFinder(); }
+    });
+    $$("[data-finder-tab]").forEach(b => b.addEventListener("click", () => {
+      const which = b.dataset.finderTab;
+      $$("[data-finder-tab]").forEach(x => { const on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-selected", on ? "true" : "false"); });
+      const mp = $("#finderMatch"), cp = $("#finderCalc");
+      if(mp) mp.classList.toggle("hidden", which !== "match");
+      if(cp) cp.classList.toggle("hidden", which !== "calc");
+    }));
+    syncFinderUI();
+    renderFinder();
+  }
+
+  /* ---------- electricity mini calculator: ONLY cards that state W on the card ---------- */
+  const POWER_ITEMS = [
+    { id: "mc607b", w: 600, label: "유선 청소기 600W", note: "600W" },
+    { id: "wl05", w: 5, label: "무선 핸디 5W 충전", note: "충전 5W" },
+    { id: "heater-seh", w: 800, label: "석영관 히터 800W", note: "800W" },
+    { id: "mat-hanil", w: 150, label: "전기요 150W", note: "150W" },
+    { id: "mat-hanil101", w: 48, label: "전기방석 48W", note: "48W" },
+    { id: "heater-ab992ph", w: 165, label: "파티션 히터 165W", note: "165W" },
+    { id: "candle-comet", w: 35, label: "캔들워머 35W", note: "할로겐 전구 35W 1개" }
+  ];
+  const KWH_WON = 200, CALC_DAYS = 30;
+  let calcId = "mc607b", calcMin = 10;
+
+  function renderCalcProds(){
+    const box = $("#calcProds"); if(!box) return;
+    box.innerHTML = POWER_ITEMS.map(p => '<button class="f-opt" type="button" data-calc-id="' + esc(p.id) + '" aria-pressed="false">' + esc(p.label) + '</button>').join("");
+  }
+  function updateCalc(){
+    const p = POWER_ITEMS.find(x => x.id === calcId) || POWER_ITEMS[0];
+    const kwh = (p.w / 1000) * (calcMin / 60) * CALC_DAYS;
+    const month = kwh * KWH_WON;
+    const year = month * 12;
+    const won = n => "약 " + Math.round(n).toLocaleString("ko-KR") + "원";
+    const kwhTxt = String(Math.round(kwh * 100) / 100);
+    const durTxt = calcMin < 60 ? (calcMin + "분") : ((calcMin / 60) + "시간");
+    const mEl = $("#calcMonth"), yEl = $("#calcYear"), dEl = $("#calcDetail");
+    if(mEl) mEl.textContent = won(month);
+    if(yEl) yEl.textContent = won(year);
+    if(dEl) dEl.textContent = p.note + " × 하루 " + durTxt + " × 30일 = 월 " + kwhTxt + "kWh";
+    $$("#calcProds [data-calc-id]").forEach(b => { const on = b.dataset.calcId === p.id; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("#calcDurs [data-min]").forEach(b => { const on = Number(b.dataset.min) === calcMin; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+  }
+  function initCalc(){
+    const pane = $("#finderCalc");
+    if(!pane) return;
+    renderCalcProds();
+    pane.addEventListener("click", e => {
+      const pb = e.target.closest("[data-calc-id]");
+      if(pb){ calcId = pb.dataset.calcId; updateCalc(); return; }
+      const db = e.target.closest("[data-min]");
+      if(db){ calcMin = Number(db.dataset.min) || 10; updateCalc(); return; }
+      if(e.target.closest("#calcOpen")){ openDetail(calcId); }
+    });
+    updateCalc();
+  }
+
+  /* ---------- mobile bottom app bar ---------- */
+  function updateAppBar(){
+    const bar = $("#appBar");
+    if(!bar) return;
+    $$(".ab-item", bar).forEach(b => {
+      const k = b.dataset.ab;
+      let on = false;
+      if(k === "home") on = activeTab === "home" && !activeGroup && !bestMode;
+      else if(k === "saved") on = activeTab === "saved";
+      else if(k === "info") on = activeTab === "info";
+      b.classList.toggle("active", on);
+    });
+    const n = cards.filter(c => isSaved(c.dataset.id)).length;
+    const badge = $("#abSaved");
+    if(badge){ badge.hidden = n === 0; badge.textContent = n > 9 ? "9+" : String(n); }
+  }
+  function initAppBar(){
+    const bar = $("#appBar");
+    if(!bar) return;
+    bar.addEventListener("click", e => {
+      const b = e.target.closest("[data-ab]"); if(!b) return;
+      const act = b.dataset.ab;
+      if(act === "home"){ setTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }
+      else if(act === "menu"){ openMenu(); }
+      else if(act === "search"){
+        try { q.focus({ preventScroll: true }); } catch(err){ q.focus(); }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        const fld = q.closest(".search-field");
+        if(fld){ fld.classList.add("flash"); setTimeout(() => fld.classList.remove("flash"), 900); }
+      }
+      else if(act === "saved"){ setTab("saved"); }
+      else if(act === "info"){ setTab("info"); }
+    });
+    const rc = $("#recentClear");
+    if(rc) rc.addEventListener("click", () => { store.del(RECENT_KEY); renderRecent(); showToast("최근 본 상품 기록을 지웠어요"); });
+    const sh = $("#dmShare");
+    if(sh) sh.addEventListener("click", () => { if(currentDetailId) copyProductLink(currentDetailId); });
+    updateAppBar();
+  }
 
   function updateChipCounts(){
     chips.forEach(ch => {
@@ -3092,6 +3689,14 @@
   updateSavedUI();
   applySort();
   applyFilter();
+
+  /* ---------- v7 init ---------- */
+  initFinder();
+  initCalc();
+  initAppBar();
+  renderRecent();
+  openFromHash();
+  window.addEventListener("hashchange", onHashChange);
 })();
 </script>
 </body>
