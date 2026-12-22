@@ -1428,6 +1428,14 @@
   .disclosure strong { color: var(--ink); }
   .disclosure p { margin: 0; }
   .foot-bottom { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .support { background: var(--accent-soft); border: 1px solid #D6E4FF; border-radius: 16px; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; }
+  .support-txt { flex: 1 1 240px; min-width: 0; }
+  .support-title { margin: 0 0 4px; font-size: 14px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+  .support-desc { margin: 0; font-size: 12.5px; color: var(--sub); line-height: 1.65; }
+  .support-privacy { color: var(--green); font-weight: 700; white-space: nowrap; }
+  .support-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto; height: 40px; padding: 0 18px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 800; text-decoration: none; white-space: nowrap; transition: background .15s; }
+  .support-btn:hover { background: #3B82F6; color: #fff; }
+  @media (max-width: 520px) { .support-btn { width: 100%; } }
 
   /* ============ Compare bar ============ */
   .compare-bar {
@@ -3473,6 +3481,13 @@
 
   <footer class="site-foot">
     <p class="foot-about">하루픽은 원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·전기세 기준으로 정리하는 셀렉트샵입니다. ‘순수 정보’ 글에는 제휴 링크를 넣지 않아요.</p>
+    <section class="support" id="support" aria-labelledby="supportTitle">
+      <div class="support-txt">
+        <h3 class="support-title" id="supportTitle">고객센터 · 피드백 · 협업 문의</h3>
+        <p class="support-desc">가격·링크 오류 제보, 상품 추천, 제휴·협업 문의는 전용 문의 폼으로 남겨 주세요. <span class="support-privacy">(이메일 비공개 · 익명 가능)</span></p>
+      </div>
+      <a class="support-btn" href="https://forms.gle/VxDvQ4DoahFLjwPcA" target="_blank" rel="noopener noreferrer">문의·협업 폼 열기 →</a>
+    </section>
     <div id="disclosure" class="disclosure">
       <span class="disclosure-title">광고·제휴 안내</span>
       <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>

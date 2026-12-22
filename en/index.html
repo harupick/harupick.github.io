@@ -619,6 +619,14 @@
   .disclosure strong { color: var(--ink); }
   .disclosure p { margin: 0; }
   .foot-bottom { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .support { background: var(--accent-soft); border: 1px solid #D6E4FF; border-radius: 16px; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; }
+  .support-txt { flex: 1 1 240px; min-width: 0; }
+  .support-title { margin: 0 0 4px; font-size: 14px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+  .support-desc { margin: 0; font-size: 12.5px; color: var(--sub); line-height: 1.65; }
+  .support-privacy { color: var(--green); font-weight: 700; white-space: nowrap; }
+  .support-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto; height: 40px; padding: 0 18px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 800; text-decoration: none; white-space: nowrap; transition: background .15s; }
+  .support-btn:hover { background: #3B82F6; color: #fff; }
+  @media (max-width: 520px) { .support-btn { width: 100%; } }
 
   /* ============ Compare bar ============ */
   .compare-bar {
@@ -1611,6 +1619,13 @@
 
   <footer class="site-foot">
     <p class="foot-about">Harupick Select Shop is a Korea-based value comparison shop. We summarize verified specs, real review counts, pros, cons and skip-if rules for small-space living and daily essentials — and say when a pick is not for you.</p>
+    <section class="support" id="support" aria-labelledby="supportTitle">
+      <div class="support-txt">
+        <h3 class="support-title" id="supportTitle">Customer Support · Feedback · Partnerships</h3>
+        <p class="support-desc">Report a price or link error, suggest a product, or reach out about partnerships through our dedicated inquiry form. <span class="support-privacy">(Email stays private · anonymous welcome)</span></p>
+      </div>
+      <a class="support-btn" href="https://forms.gle/VxDvQ4DoahFLjwPcA" target="_blank" rel="noopener noreferrer">Open Inquiry Form →</a>
+    </section>
     <div id="disclosure" class="disclosure">
       <span class="disclosure-title">AD &amp; AFFILIATE DISCLOSURE</span>
       <p>Harupick participates in <strong>Coupang Partners</strong>, an affiliate program. Links on the Korean edition (KR) and the “Coupang Korea listing” link in each detail view are affiliate links — we may earn a commission at no extra cost to you. This English edition currently shows curated specs and Korea reference prices first; <strong>no Amazon or AliExpress links are used until our global affiliate accounts are live.</strong> USD figures are indicative conversions at ₩1,340 ≈ $1 (Dec 22, 2026), not checkout prices. Prices, stock and shipping change — check the listing. (Updated 2026-12-22 · anonymous operator)</p>
