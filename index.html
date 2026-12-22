@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>하루픽 | 셀렉트샵·비교 노트</title>
+<meta name="description" content="하루픽 셀렉트샵 | 원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·전기세 기준으로 비교한 쇼핑 노트. 청소·생활가전, 난방·겨울템, 주방·자취, 디지털·IT, 욕실·정리까지 검증 상품만 모았어요.">
+<meta property="og:title" content="하루픽 셀렉트샵 | 가성비 검증 상품 비교 노트">
+<meta property="og:description" content="원룸·자취 가성비 가전과 생활용품을 리뷰·스펙·전기세 기준으로 비교한 쇼핑 셀렉트샵. 청소·난방·주방·디지털·욕실 카테고리별 검증 상품 19종.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rjsdn0529-alt.github.io/harupick-shop/">
+<meta property="og:image" content="https://rjsdn0529-alt.github.io/harupick-shop/img/vacuum.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --line: #e2e8f0;
+    --text: #111827;
+    --text-sub: #475569;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-soft: #eff6ff;
+    --green: #059669;
+    --green-soft: #ecfdf5;
+    --red: #e11d48;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.45;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+  .hidden { display: none !important; }
+
+  /* Sticky Bright Header */
+  .site-head {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .head-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 16px 0;
+  }
+  .head-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--text);
+    min-width: 0;
+  }
+  .logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    object-fit: cover;
+    flex: 0 0 auto;
+  }
+  .brand-name { font-size: 17px; font-weight: 800; letter-spacing: -0.03em; color: #0f172a; white-space: nowrap; }
+  .brand-tag { font-size: 11px; color: var(--muted); white-space: nowrap; }
+  .head-actions { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+  .icon-btn {
+    height: 34px;
+    padding: 0 11px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+  }
+  .icon-btn.has-saved { border-color: #fda4af; background: #fff1f2; color: var(--red); }
+
+  .search-bar {
+    width: 100%;
+    height: 42px;
+    background: var(--surface-2);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 0 14px;
+    font-size: 14px;
+    color: var(--text);
+    outline: none;
+    margin-bottom: 8px;
+  }
+  .search-bar:focus { background: #fff; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); }
+  .search-bar::placeholder { color: #94a3b8; }
+  .search-row { display: flex; gap: 6px; align-items: stretch; margin-bottom: 8px; }
+  .search-row .search-bar { flex: 1 1 auto; min-width: 0; margin-bottom: 0; }
+  .sort-sel {
+    flex: 0 0 auto;
+    height: 42px;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: #334155;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .sort-sel:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); }
+
+  .cat-nav {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    min-width: 0;
+    scrollbar-width: none;
+  }
+  .cat-nav::-webkit-scrollbar { display: none; }
+  .nav-tab {
+    flex: 0 0 auto;
+    background: none;
+    border: none;
+    border-bottom: 2.5px solid transparent;
+    padding: 8px 2px 10px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .nav-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  .wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 16px calc(68px + env(safe-area-inset-bottom));
+  }
+
+  /* Bright Crisp Hero Banner */
+  .hero {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-bottom: 26px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+  }
+  @media (min-width: 760px) {
+    .hero { grid-template-columns: 1.15fr 1fr; }
+  }
+  .hero-img {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #e2e8f0;
+  }
+  @media (min-width: 760px) {
+    .hero-img { aspect-ratio: auto; min-height: 270px; }
+  }
+  .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-badge {
+    position: absolute; top: 12px; left: 12px;
+    background: var(--accent); color: #fff;
+    font-size: 11.5px; font-weight: 800; padding: 5px 10px; border-radius: 7px;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.35);
+  }
+  .ad-badge {
+    position: absolute; top: 12px; right: 12px;
+    background: rgba(255, 255, 255, 0.92); color: #475569;
+    font-size: 10.5px; font-weight: 700; padding: 4px 8px; border-radius: 6px;
+    border: 1px solid #cbd5e1;
+  }
+  .hero-body {
+    padding: 20px;
+    display: flex; flex-direction: column; justify-content: center; gap: 10px;
+  }
+  .hero-kicker { font-size: 12px; font-weight: 800; color: var(--accent); }
+  .hero-body h1 { margin: 0; font-size: 22px; line-height: 1.3; letter-spacing: -0.025em; color: #0f172a; }
+  .hero-price { font-size: 22px; font-weight: 800; color: #0f172a; }
+  .hero-price-sub { font-size: 13px; color: var(--muted); font-weight: 600; }
+  .hero-desc { margin: 0; font-size: 14px; color: var(--text-sub); }
+
+  .btn-row { display: flex; gap: 7px; flex-wrap: wrap; margin-top: auto; padding-top: 6px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 42px; padding: 0 12px;
+    border-radius: 10px; font-size: 13px; font-weight: 700;
+    text-decoration: none; border: 1px solid var(--line);
+    color: #1e293b; background: #f8fafc;
+    flex: 1 1 auto; text-align: center; cursor: pointer;
+  }
+  .btn:hover { background: #f1f5f9; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-hover); }
+  .btn:active { opacity: 0.88; }
+
+  /* Shelves */
+  .shelf { margin-bottom: 30px; }
+  .shelf-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    gap: 8px; margin-bottom: 12px; padding: 0 2px;
+  }
+  .shelf-head h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.025em; color: #0f172a; }
+  .shelf-sub { font-size: 13px; color: var(--muted); margin: 2px 0 0; }
+  .more-btn {
+    background: none; border: none; color: var(--accent);
+    font-size: 13px; font-weight: 700; cursor: pointer; padding: 6px 0; white-space: nowrap;
+  }
+
+  /* Product Grid */
+  .p-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 620px) {
+    .p-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 920px) {
+    .p-grid.shop { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .p-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .p-card:hover { box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08); }
+  .p-thumb {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    background: #f1f5f9;
+    overflow: hidden;
+  }
+  .p-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .p-pill {
+    position: absolute; top: 10px; left: 10px;
+    font-size: 10.5px; font-weight: 700; padding: 4px 8px; border-radius: 6px;
+    background: rgba(255, 255, 255, 0.94); color: #334155;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  }
+  .p-pill.info { background: var(--green); color: #fff; }
+  .p-pill.hot { background: var(--accent); color: #fff; }
+  .heart {
+    position: absolute; top: 8px; right: 8px;
+    width: 36px; height: 36px; border-radius: 999px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: rgba(255, 255, 255, 0.94);
+    color: #475569; font-size: 16px; cursor: pointer;
+    display: grid; place-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  }
+  .heart.saved { background: var(--red); border-color: var(--red); color: #fff; }
+  .p-info {
+    padding: 14px;
+    display: flex; flex-direction: column; gap: 6px; flex: 1;
+  }
+  .p-cat { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+  .p-title { margin: 0; font-size: 15.5px; font-weight: 800; line-height: 1.35; color: #0f172a; }
+  .p-price { font-size: 18px; font-weight: 800; color: #0f172a; letter-spacing: -0.02em; }
+  .p-price.info-txt { font-size: 13px; font-weight: 700; color: var(--green); }
+  .p-meta { font-size: 12px; color: var(--muted); font-weight: 500; }
+  .p-fit {
+    font-size: 12.5px; color: #334155;
+    background: #f8fafc; border: 1px solid #eef2f6; border-radius: 9px; padding: 8px 10px;
+  }
+  .p-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 6px;
+    background: #f1f5f9; color: #475569;
+  }
+  .tag.blue { background: var(--accent-soft); color: var(--accent); }
+  .tag.green { background: var(--green-soft); color: var(--green); }
+
+  /* Channels & Clean Footer Disclosure */
+  .channels {
+    margin-top: 8px; background: #fff;
+    border: 1px solid var(--line); border-radius: 16px; padding: 18px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  }
+  .channels h3 { margin: 0 0 4px; font-size: 16px; color: #0f172a; }
+  .channels p { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+  .disclosure {
+    margin-top: 14px; background: #eef2f6;
+    border: 1px solid #dde3ec; border-radius: 12px;
+    padding: 13px 15px; font-size: 12px; color: #475569; line-height: 1.6;
+  }
+  .disclosure strong { color: #1e293b; }
+  .empty {
+    background: #fff; border: 1px dashed #cbd5e1;
+    border-radius: 14px; padding: 36px 16px; text-align: center;
+    color: var(--muted); margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-inner">
+    <div class="head-row">
+      <a class="brand" href="#top" id="brandHome">
+        <img class="logo" src="img/logo.png" alt="하루픽">
+        <div>
+          <div class="brand-name">하루픽 셀렉트샵</div>
+          <div class="brand-tag">스펙·전기세 비교 노트</div>
+        </div>
+      </a>
+      <div class="head-actions">
+        <button class="icon-btn" id="savedNavBtn">♡ 찜 <span id="savedCnt">0</span></button>
+        <a class="icon-btn" href="#disclosure">고지 ↓</a>
+      </div>
+    </div>
+    <div class="search-row">
+      <input id="q" class="search-bar" type="search" placeholder="찾는 가전·정보 검색 (예: 청소기, 히터, 밥솥, 로봇청소기, 연말정산)">
+      <select id="sortSel" class="sort-sel" aria-label="정렬">
+        <option value="recommended">추천순</option>
+        <option value="price-asc">낮은가격순</option>
+        <option value="price-desc">높은가격순</option>
+        <option value="reviews">리뷰많은순</option>
+      </select>
+    </div>
+    <nav class="cat-nav" aria-label="카테고리">
+      <button class="nav-tab active" data-tab="home">홈</button>
+      <button class="nav-tab" data-tab="cleaning">청소·생활가전</button>
+      <button class="nav-tab" data-tab="winter">난방·겨울템</button>
+      <button class="nav-tab" data-tab="kitchen">주방·자취</button>
+      <button class="nav-tab" data-tab="digital">디지털·IT</button>
+      <button class="nav-tab" data-tab="living">욕실·정리</button>
+      <button class="nav-tab" data-tab="info">절약·경제 정보</button>
+      <button class="nav-tab" data-tab="saved">찜한 상품</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <!-- Hero Banner -->
+  <section class="hero" id="heroSection">
+    <div class="hero-img">
+      <img src="img/vacuum.jpg" alt="원룸 청소기 유선 vs 무선">
+      <span class="hero-badge">오늘의 픽 TOP 1</span>
+      <span class="ad-badge">광고 포함</span>
+    </div>
+    <div class="hero-body">
+      <span class="hero-kicker">청소·생활가전 · 2026-12-22 비교</span>
+      <h1>원룸 청소기,<br>유선 MC607B vs 무선 WL05</h1>
+      <div>
+        <span class="hero-price">21,990원 ∼ 27,990원</span>
+        <span class="hero-price-sub"> · 월 전기세 600원 vs 40원</span>
+      </div>
+      <p class="hero-desc">메인 바닥 청소면 <strong>유선(13,000Pa)</strong>, 소파·책상 부스러기 보조면 <strong>무선(0.65kg)</strong>. 스펙·단가까지 계산해 비교했어요.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="https://link.coupang.com/a/jGlZI1kTQG" target="_blank" rel="sponsored noopener noreferrer">유선 가격 확인</a>
+        <a class="btn primary" href="https://link.coupang.com/a/jGl2m8wvT2" target="_blank" rel="sponsored noopener noreferrer">무선 가격 확인</a>
+        <a class="btn" href="https://jjs0114-pick.tistory.com/14">비교표</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="emptyBox" class="empty hidden">조건에 맞는 상품·글이 없어요.</div>
+
+  <!-- Shelf 1: Cleaning -->
+  <section class="shelf" data-shelf="cleaning">
+    <div class="shelf-head">
+      <div><h2>청소·생활가전</h2><p class="shelf-sub">청소기·스팀다리미·제습기 실속 비교</p></div>
+      <button class="more-btn" data-more="cleaning">전체 4 →</button>
+    </div>
+    <div class="p-grid shop">
+      <article class="p-card" data-id="mc607b" data-cat="cleaning" data-price="21990" data-reviews="22005" data-search="홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세">
+        <div class="p-thumb">
+          <img src="img/vacuum.jpg" alt="홈플래닛 MC607B">
+          <span class="p-pill hot">베스트 비교 · 광고</span>
+          <button class="heart" data-save="mc607b" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">청소·생활가전</span>
+          <h3 class="p-title">홈플래닛 2IN1 유선 청소기 MC607B</h3>
+          <div class="p-price">21,990원</div>
+          <div class="p-meta">리뷰 22,005개 · 13,000Pa · 2kg · 코드 4m</div>
+          <div class="p-tags"><span class="tag blue">로켓배송</span><span class="tag">월 전기세 약 600원</span></div>
+          <div class="p-fit">원룸 메인 바닥 청소용으로 배터리 걱정 없이 쓰기 좋아요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGlZI1kTQG" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://jjs0114-pick.tistory.com/14">비교표</a>
+            <a class="btn" href="https://youtube.com/shorts/jLljLUpCaLQ">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="wl05" data-cat="cleaning" data-price="27990" data-reviews="7735" data-search="홈플래닛 무선 핸디 청소기 WL05 6000Pa 초경량 로켓배송 부스러기">
+        <div class="p-thumb">
+          <img src="img/vacuum.jpg" alt="홈플래닛 WL05">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="wl05" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">청소·생활가전</span>
+          <h3 class="p-title">홈플래닛 무선 핸디 청소기 WL05</h3>
+          <div class="p-price">27,990원</div>
+          <div class="p-meta">리뷰 7,735개 · 6,000Pa · 0.65kg · 최대 20분</div>
+          <div class="p-tags"><span class="tag blue">로켓배송</span><span class="tag">월 전기세 약 40원</span></div>
+          <div class="p-fit">책상·소파 부스러기·차량 틈새용 초경량 보조 청소기.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGl2m8wvT2" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://jjs0114-pick.tistory.com/14">비교표</a>
+            <a class="btn" href="https://youtube.com/shorts/jLljLUpCaLQ">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="steam-mw801" data-cat="cleaning" data-price="26990" data-reviews="53810" data-search="홈플래닛 핸디형 스탠드 스팀다리미 MW-801 셔츠 의류 스팀 관리 로켓배송">
+        <div class="p-thumb">
+          <img src="img/steam.jpg" alt="홈플래닛 핸디형 스탠드 스팀다리미 MW-801">
+          <span class="p-pill hot">리뷰 5만+ · 광고</span>
+          <button class="heart" data-save="steam-mw801" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">청소·생활가전</span>
+          <h3 class="p-title">홈플래닛 핸디형 스탠드 스팀다리미 MW-801</h3>
+          <div class="p-price">26,990원</div>
+          <div class="p-meta">리뷰 53,810개 · 로켓배송 · 가격·쿠폰 변동 가능</div>
+          <div class="p-tags"><span class="tag blue">로켓배송</span><span class="tag">핸디+스탠드</span><span class="tag">리뷰 5만+</span></div>
+          <div class="p-fit">셔츠·자켓을 세탁소 없이 집에서 스팀 관리하고 싶을 때 좋아요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtnYTEtwa" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="dehumidifier-duplex" data-cat="cleaning" data-price="118000" data-reviews="2204" data-search="듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송">
+        <div class="p-thumb">
+          <img src="img/dehumidifier.jpg" alt="듀플렉스 제습기 11L D11">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="dehumidifier-duplex" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">청소·생활가전</span>
+          <h3 class="p-title">듀플렉스 제습기 11L, D11</h3>
+          <div class="p-price">118,000원</div>
+          <div class="p-meta">리뷰 2,204개 · 11L 대용량 · 로켓배송 · 17% 할인 기준</div>
+          <div class="p-tags"><span class="tag blue">로켓배송</span><span class="tag">11L 대용량</span><span class="tag">빨래건조</span></div>
+          <div class="p-fit">장마철·실내 빨래 건조가 고민인 원룸의 메인 제습기로 무난해요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtx3fSdJQ" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Shelf 2: Winter -->
+  <section class="shelf" data-shelf="winter">
+    <div class="shelf-head">
+      <div><h2>난방·겨울 필수템</h2><p class="shelf-sub">보일러 부담 덜어 주는 보조템</p></div>
+      <button class="more-btn" data-more="winter">전체 5 →</button>
+    </div>
+    <div class="p-grid shop">
+      <article class="p-card" data-id="heater-seh" data-cat="winter" data-price="19900" data-reviews="10517" data-search="신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸">
+        <div class="p-thumb">
+          <img src="img/heater.jpg" alt="신일 석영관 히터">
+          <span class="p-pill hot">인기 · 광고</span>
+          <button class="heart" data-save="heater-seh" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">난방·겨울템</span>
+          <h3 class="p-title">신일 전기 석영관 히터 SEH-W800S 화이트</h3>
+          <div class="p-price">19,900원</div>
+          <div class="p-meta">리뷰 10,517개 · 가격·쿠폰 변동 가능</div>
+          <div class="p-tags"><span class="tag blue">원룸 보조난방</span><span class="tag">컴팩트</span></div>
+          <div class="p-fit">방 전체 말고 책상 밑·발밑만 빠르게 데울 때 딱이에요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jCGfIYb5mC" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://jjs0114-pick.tistory.com/4">상세 글</a>
+            <a class="btn" href="https://youtube.com/shorts/nseb39-xfw8">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="mat-hanil" data-cat="winter" data-price="" data-reviews="" data-search="한일의료기 탄소열선 전기요 HL-D205 겨울 침구 난방비">
+        <div class="p-thumb">
+          <img src="img/mat.jpg" alt="한일의료기 전기요">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="mat-hanil" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">난방·겨울템</span>
+          <h3 class="p-title">한일의료기 탄소열선 고급 전기요 HL-D205(25)</h3>
+          <div class="p-price">가격 변동 · 링크 확인</div>
+          <div class="p-meta">탄소열선 · 겨울 침구 보조난방</div>
+          <div class="p-tags"><span class="tag blue">난방비 절약</span><span class="tag">침대용</span></div>
+          <div class="p-fit">보일러 온도 1∼2도 낮추고 이불 속만 따뜻하게 유지하기 좋아요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jBC0DIlj4K" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://youtube.com/shorts/W13q0Ei_7LM">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="humidifier-rd210" data-cat="winter" data-price="" data-reviews="" data-search="홈플래닛 초음파 가습기 4L RD210 건조 원룸 침실">
+        <div class="p-thumb">
+          <img src="img/humidifier.jpg" alt="홈플래닛 가습기">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="humidifier-rd210" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">난방·겨울템</span>
+          <h3 class="p-title">홈플래닛 초음파 가습기 4L RD210</h3>
+          <div class="p-price">가격 변동 · 링크 확인</div>
+          <div class="p-meta">4L 대용량 · 원룸 침실용</div>
+          <div class="p-tags"><span class="tag blue">건조함 해결</span><span class="tag">대용량</span></div>
+          <div class="p-fit">물 자주 안 갈아도 되는 겨울 밤 원룸용 대용량 가습기.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jBCZPsyiKP" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://youtube.com/shorts/aYMKLatBipU">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="mat-hanil101" data-cat="winter" data-price="14850" data-reviews="8022" data-search="한일의료기 탄소열선 전기방석 HL-101 45x45 사무실 의자 좌식 겨울 48W">
+        <div class="p-thumb">
+          <img src="img/seatcushion.jpg" alt="한일의료기 탄소열선 전기방석">
+          <span class="p-pill hot">인기 · 광고</span>
+          <button class="heart" data-save="mat-hanil101" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">난방·겨울템</span>
+          <h3 class="p-title">한일의료기 탄소열선 전기방석 HL-101(20) 45×45</h3>
+          <div class="p-price">14,850원</div>
+          <div class="p-meta">리뷰 8,022개 · 48W · 의자·좌식용 · 와우 쿠폰 시 9,900원</div>
+          <div class="p-tags"><span class="tag blue">48W 저전력</span><span class="tag">KC 인증</span><span class="tag">1인용</span></div>
+          <div class="p-fit">사무실 의자·책상 앞 앉는 자리가 시릴 때 큰 전기장판 대신 딱이에요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jCQUKYKgXk" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="heater-ab992ph" data-cat="winter" data-price="37490" data-reviews="2296" data-search="에어보나 판넬식 접이식 파티션 히터 AB-992PH 책상 밑 발난로 165W">
+        <div class="p-thumb">
+          <img src="img/partition.jpg" alt="에어보나 판넬식 접이식 파티션 히터">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="heater-ab992ph" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">난방·겨울템</span>
+          <h3 class="p-title">에어보나 판넬식 접이식 파티션 히터 AB-992PH</h3>
+          <div class="p-price">37,490원</div>
+          <div class="p-meta">리뷰 2,296개 · 165W · 3단계 온도 · 3시간 자동 차단</div>
+          <div class="p-tags"><span class="tag blue">저소음·무풍</span><span class="tag">책상 밑 발난로</span><span class="tag">KC 인증</span></div>
+          <div class="p-fit">바람 소리 없이 책상 밑 찬공기만 막고 싶은 사무실·재택용.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jCQWrYUpa0" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Shelf 3: Kitchen & Living -->
+  <section class="shelf" data-shelf="kitchen">
+    <div class="shelf-head">
+      <div><h2>자취·주방 셀렉트</h2><p class="shelf-sub">작은 방에서 빛나는 아이템</p></div>
+      <button class="more-btn" data-more="kitchen">전체 4 →</button>
+    </div>
+    <div class="p-grid shop">
+      <article class="p-card" data-id="candle-comet" data-cat="kitchen" data-price="20990" data-reviews="3132" data-search="코멧 캔들워머 캔들 할로겐전구 2P 블랙체리 화이트 무드등 향기">
+        <div class="p-thumb">
+          <img src="img/candle.jpg" alt="코멧 캔들워머 세트">
+          <span class="p-pill hot">인기 · 광고</span>
+          <button class="heart" data-save="candle-comet" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">주방·자취</span>
+          <h3 class="p-title">코멧 캔들워머 + 캔들 + 할로겐전구 2P 세트</h3>
+          <div class="p-price">20,990원</div>
+          <div class="p-meta">리뷰 3,132개 · 한 달 400명+ 구매</div>
+          <div class="p-tags"><span class="tag blue">33% 기준</span><span class="tag">자취 무드템</span></div>
+          <div class="p-fit">불·그을음 없이 향기와 은은한 조명까지 챙기는 올인원 구성.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jDmYuLVxhA" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://jjs0114-pick.tistory.com/7">상세 글</a>
+            <a class="btn" href="https://youtube.com/shorts/DURj0EB88w8">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="airfryer-oyeah" data-cat="kitchen" data-price="" data-reviews="" data-search="OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방">
+        <div class="p-thumb">
+          <img src="img/airfryer.jpg" alt="OYEAH 에어프라이어">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="airfryer-oyeah" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">주방·자취</span>
+          <h3 class="p-title">OYEAH 저소음 에어프라이어 5.0L 시각화 대용량</h3>
+          <div class="p-price">가격 변동 · 링크 확인</div>
+          <div class="p-meta">5.0L · 블랙 · 시각화 도어</div>
+          <div class="p-tags"><span class="tag blue">1∼2인 가구</span><span class="tag">대용량</span></div>
+          <div class="p-fit">안 열고 조리 상태를 바로 보는 5L 시각화 에어프라이어.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jBC1s9XNT2" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+            <a class="btn" href="https://youtube.com/shorts/dWD4fM3ZIZ4">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="ricecooker-cuckoo" data-cat="kitchen" data-price="35510" data-reviews="1500" data-search="쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린 자취 미니 밥솥 로켓배송">
+        <div class="p-thumb">
+          <img src="img/ricecooker.jpg" alt="쿠쿠 전기보온 소담밥솥 1인용">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="ricecooker-cuckoo" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">주방·자취</span>
+          <h3 class="p-title">쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린</h3>
+          <div class="p-price">35,510원</div>
+          <div class="p-meta">리뷰 1,500개 · 1인용 · 로켓배송 · 최근 3주 평균보다 7% 낮음</div>
+          <div class="p-tags"><span class="tag blue">1인 가구</span><span class="tag">보온 기능</span><span class="tag">로켓배송</span></div>
+          <div class="p-fit">즉석밥 대신 1인분만 갓 지어 먹고 싶은 자취생한테 잘 맞아요.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtrEx8x6i" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="kettle-kaep1516" data-cat="kitchen" data-price="8900" data-reviews="3167" data-search="키친아트 허브 무선 전기포트 1.5L KAEP-1516NK 자취 주전자 로켓배송">
+        <div class="p-thumb">
+          <img src="img/kettle.jpg" alt="키친아트 허브 무선 전기포트 1.5L">
+          <span class="p-pill hot">가성비 · 광고</span>
+          <button class="heart" data-save="kettle-kaep1516" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">주방·자취</span>
+          <h3 class="p-title">키친아트 허브 무선 전기포트 1.5L KAEP-1516NK</h3>
+          <div class="p-price">8,900원</div>
+          <div class="p-meta">리뷰 3,167개 · 1.5L · 로켓배송 · 가격 변동 가능</div>
+          <div class="p-tags"><span class="tag blue">8천원대</span><span class="tag">무선 분리</span><span class="tag">로켓배송</span></div>
+          <div class="p-fit">컵라면·커피·차까지 한 통으로 해결하는 1인 가구 기본템.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtssudh5U" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Shelf 4: Digital & IT -->
+  <section class="shelf" data-shelf="digital">
+    <div class="shelf-head">
+      <div><h2>디지털·IT 고단가</h2><p class="shelf-sub">로봇청소기·공기청정기·키보드 검증 비교</p></div>
+      <button class="more-btn" data-more="digital">전체 3 →</button>
+    </div>
+    <div class="p-grid shop">
+      <article class="p-card" data-id="robot-teendow" data-cat="digital" data-price="124060" data-reviews="3808" data-search="틴도우 스마트 물걸레 로봇청소기 BR151 자동충전 1년보증 원룸 로켓배송">
+        <div class="p-thumb">
+          <img src="img/robotvac.jpg" alt="틴도우 스마트 물걸레 로봇청소기 BR151">
+          <span class="p-pill hot">고단가 · 광고</span>
+          <button class="heart" data-save="robot-teendow" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">디지털·IT</span>
+          <h3 class="p-title">틴도우 스마트 물걸레 로봇청소기 BR151</h3>
+          <div class="p-price">124,060원</div>
+          <div class="p-meta">리뷰 3,808개 · 자동충전 · 1년보증 · 로켓배송</div>
+          <div class="p-tags"><span class="tag blue">물걸레+진공</span><span class="tag">자동충전</span><span class="tag">입문용</span></div>
+          <div class="p-fit">매일 바닥만이라도 자동으로 돌리고 싶은 원룸·1인 가구 입문기.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGttfekGuy" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="airpurifier-samsung" data-cat="digital" data-price="199000" data-reviews="1894" data-search="삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RVD 로켓배송">
+        <div class="p-thumb">
+          <img src="img/airpurifier.jpg" alt="삼성전자 블루스카이 3100 공기청정기">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="airpurifier-samsung" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">디지털·IT</span>
+          <h3 class="p-title">삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RVD</h3>
+          <div class="p-price">199,000원</div>
+          <div class="p-meta">리뷰 1,894개 · 33.1㎡ · 로켓배송 · 6% 할인 기준</div>
+          <div class="p-tags"><span class="tag blue">15만원대 고단가</span><span class="tag">33.1㎡</span><span class="tag">로켓배송</span></div>
+          <div class="p-fit">원룸·거실 겸용으로 브랜드 공기청정기를 20만원 안팎에 들일 때.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGttS5TRwy" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="keyboard-aula" data-cat="digital" data-price="54870" data-reviews="4708" data-search="AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송">
+        <div class="p-thumb">
+          <img src="img/keyboard.jpg" alt="AULA 독거미 한글 유선 기계식 키보드">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="keyboard-aula" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">디지털·IT</span>
+          <h3 class="p-title">AULA 독거미 한글 유선 기계식 키보드 F108 세이야축</h3>
+          <div class="p-price">54,870원</div>
+          <div class="p-meta">리뷰 4,708개 · 풀배열 108키 · 로켓배송 · 역대 최저가 수준</div>
+          <div class="p-tags"><span class="tag blue">한글 자판</span><span class="tag">풀배열</span><span class="tag">가성비 입문</span></div>
+          <div class="p-fit">첫 기계식 키보드를 5만원대로 한글 각인 그대로 쓰고 싶을 때.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtuv3op9E" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Shelf 5: Living & Bath -->
+  <section class="shelf" data-shelf="living">
+    <div class="shelf-head">
+      <div><h2>욕실·정리·생필품</h2><p class="shelf-sub">리뷰 많은 대용량·수납 검증템</p></div>
+      <button class="more-btn" data-more="living">전체 3 →</button>
+    </div>
+    <div class="p-grid shop">
+      <article class="p-card" data-id="wipes-magicbright" data-cat="living" data-price="19900" data-reviews="7621" data-search="매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송">
+        <div class="p-thumb">
+          <img src="img/wipes.jpg" alt="매직브라이트 도톰한 엠보싱 빅사이즈 물티슈">
+          <span class="p-pill hot">리뷰 7천+ · 광고</span>
+          <button class="heart" data-save="wipes-magicbright" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">욕실·정리</span>
+          <h3 class="p-title">매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 80매 × 10개</h3>
+          <div class="p-price">19,900원</div>
+          <div class="p-meta">리뷰 7,621개 · 60g · 1매당 약 25원 · 로켓배송</div>
+          <div class="p-tags"><span class="tag blue">대용량 10팩</span><span class="tag">도톰 엠보싱</span><span class="tag">로켓배송</span></div>
+          <div class="p-fit">자취방 물티슈를 한 번에 떼어 쓰기 좋은 대용량 10팩 구성.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtv8LApuS" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="shower-kometh" data-cat="living" data-price="6290" data-reviews="100" data-search="코멧 홈 파워수압 필터 샤워기 본품 필터 2개입 욕실 샤워기헤드 로켓배송">
+        <div class="p-thumb">
+          <img src="img/shower.jpg" alt="코멧 홈 파워수압 필터 샤워기">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="shower-kometh" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">욕실·정리</span>
+          <h3 class="p-title">코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입</h3>
+          <div class="p-price">6,290원</div>
+          <div class="p-meta">리뷰 100개 · 평점 4.5 · 로켓배송</div>
+          <div class="p-tags"><span class="tag blue">6천원대</span><span class="tag">수압 상승</span><span class="tag">필터 2개 포함</span></div>
+          <div class="p-fit">수압이 약한 원룸 샤워기 교체를 부담 없이 해보고 싶을 때.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtwKs67Ea" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="shelf-janbio" data-cat="living" data-price="10990" data-reviews="1582" data-search="잔비오 이동식 슬림 틈새 선반 화이트 주방 세탁실 수납장 로켓배송">
+        <div class="p-thumb">
+          <img src="img/shelf.jpg" alt="잔비오 이동식 슬림 틈새 선반">
+          <span class="p-pill">광고</span>
+          <button class="heart" data-save="shelf-janbio" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">욕실·정리</span>
+          <h3 class="p-title">잔비오 이동식 슬림 틈새 선반, 화이트</h3>
+          <div class="p-price">10,990원</div>
+          <div class="p-meta">리뷰 1,582개 · 슬림 틈새형 · 로켓배송 · 가격 변동 가능</div>
+          <div class="p-tags"><span class="tag blue">틈새 수납</span><span class="tag">이동식</span><span class="tag">화이트</span></div>
+          <div class="p-fit">세탁기·냉장고 옆 좁은 틈새를 수납 공간으로 바꾸고 싶을 때.</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://link.coupang.com/a/jGtxsUzdym" target="_blank" rel="sponsored noopener noreferrer">쿠팡 가격 확인</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Shelf 4: Info Magazine -->
+  <section class="shelf" data-shelf="info">
+    <div class="shelf-head">
+      <div><h2>돈 아끼는 정보 매거진</h2><p class="shelf-sub">제휴 링크 0개 · 순수 정보 글</p></div>
+      <button class="more-btn" data-more="info">전체 4 →</button>
+    </div>
+    <div class="p-grid">
+      <article class="p-card" data-id="info-heating" data-cat="info" data-price="" data-reviews="" data-search="겨울 난방비 보일러 설정법 실내 20도 가스비 절약">
+        <div class="p-thumb">
+          <img src="img/heating.jpg" alt="겨울 난방비 보일러 설정법">
+          <span class="p-pill info">순수 정보</span>
+          <button class="heart" data-save="info-heating" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">절약·경제 정보</span>
+          <h3 class="p-title">겨울 난방비 줄이는 보일러 설정법 | 실내 20도 기준</h3>
+          <div class="p-price info-txt">제휴 링크 0개 · 무료 가이드</div>
+          <div class="p-meta">표 1개 · FAQ 3문항 · 2,100자+</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://jjs0114-pick.blogspot.com/2026/12/blog-post.html">구글 블로거</a>
+            <a class="btn" href="https://jjs0114-pick.tistory.com/12">티스토리</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="info-standby" data-cat="info" data-price="" data-reviews="" data-search="전기세 대기전력 차단 가전 사용 습관 멀티탭 요금">
+        <div class="p-thumb">
+          <img src="img/standby.jpg" alt="전기세 대기전력 차단">
+          <span class="p-pill info">순수 정보</span>
+          <button class="heart" data-save="info-standby" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">절약·경제 정보</span>
+          <h3 class="p-title">전기세 아끼는 대기전력 차단과 가전 사용 습관</h3>
+          <div class="p-price info-txt">제휴 링크 0개 · 무료 가이드</div>
+          <div class="p-meta">표 1개 · FAQ 3문항 · 1,900자+</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://jjs0114-pick.blogspot.com/2026/12/blog-post_22.html">구글 블로거</a>
+            <a class="btn" href="https://jjs0114-pick.tistory.com/13">티스토리</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="info-export" data-cat="info" data-price="" data-reviews="" data-search="12월 수출 789억 달러 반도체 소매판매 내수 경제">
+        <div class="p-thumb">
+          <img src="img/export.jpg" alt="12월 수출 789억 달러">
+          <span class="p-pill info">경제 이슈</span>
+          <button class="heart" data-save="info-export" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">절약·경제 정보</span>
+          <h3 class="p-title">12월 1∼20일 수출 789억 달러 역대 최대 vs 소매판매 -2.7%</h3>
+          <div class="p-price info-txt">제휴 링크 0개 · 경제 브리프</div>
+          <div class="p-meta">관세청·KOSIS 발표 기준</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://jjs0114-pick.blogspot.com/2026/12/12-120-789-498-4.html">심층 글</a>
+            <a class="btn" href="https://youtube.com/shorts/N2DM0w67GPE">쇼츠</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="p-card" data-id="info-tax" data-cat="info" data-price="" data-reviews="" data-search="연말정산 13월의 월급 연금저축 IRP 월세 혼인세액공제 환급">
+        <div class="p-thumb">
+          <img src="img/tax.jpg" alt="연말정산 13월의 월급">
+          <span class="p-pill info">절약·세금</span>
+          <button class="heart" data-save="info-tax" aria-label="찜하기">♡</button>
+        </div>
+        <div class="p-info">
+          <span class="p-cat">절약·경제 정보</span>
+          <h3 class="p-title">연말정산 13월의 월급 — 12월 31일 전 필수 체크</h3>
+          <div class="p-price info-txt">제휴 링크 0개 · 연말 체크</div>
+          <div class="p-meta">연금저축·IRP · 월세 · 혼인세액공제</div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://jjs0114-pick.blogspot.com/2026/12/13-12-31-2026.html">글 보기</a>
+            <a class="btn" href="https://youtube.com/shorts/yp3J7_jPAe0">쇼츠</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="channels">
+    <h3>하루픽 다른 채널 보기</h3>
+    <p>새 비교 쇼츠와 심층 분석 글은 아래에서 바로 볼 수 있어요.</p>
+    <div class="btn-row">
+      <a class="btn primary" href="https://www.youtube.com/@harupick_note">유튜브 @harupick_note</a>
+      <a class="btn" href="https://jjs0114-pick.blogspot.com/">구글 블로거</a>
+      <a class="btn" href="https://jjs0114-pick.tistory.com/">티스토리</a>
+      <a class="btn" href="https://litt.ly/harupick_note">리틀리</a>
+    </div>
+  </section>
+
+  <footer id="disclosure" class="disclosure">
+    <strong>광고·제휴 안내</strong><br>
+    이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
+    ‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. (최근 업데이트: 2026-12-22 · 익명 운영)
+  </footer>
+</main>
+
+<script>
+const hero = document.getElementById("heroSection");
+const emptyBox = document.getElementById("emptyBox");
+const q = document.getElementById("q");
+const savedCnt = document.getElementById("savedCnt");
+const savedNavBtn = document.getElementById("savedNavBtn");
+const sortSel = document.getElementById("sortSel");
+const cards = Array.from(document.querySelectorAll(".p-card"));
+const shelves = Array.from(document.querySelectorAll("[data-shelf]"));
+const origOrder = new Map(cards.map((c, i) => [c, i]));
+let activeTab = "home";
+
+function isSaved(id) { return localStorage.getItem("save:" + id) === "1"; }
+function updateSavedUI() {
+  let n = 0;
+  cards.forEach(c => {
+    const id = c.dataset.id;
+    const saved = isSaved(id);
+    if (saved) n++;
+    const btn = c.querySelector("[data-save]");
+    if (btn) {
+      btn.classList.toggle("saved", saved);
+      btn.textContent = saved ? "♥" : "♡";
+    }
+  });
+  savedCnt.textContent = n;
+  savedNavBtn.classList.toggle("has-saved", n > 0);
+}
+function applyFilter() {
+  const kw = q.value.trim().toLowerCase();
+  hero.classList.toggle("hidden", activeTab !== "home" || Boolean(kw));
+  let totalVisible = 0;
+  shelves.forEach(sh => {
+    const shKey = sh.dataset.shelf;
+    let shVisible = 0;
+    sh.querySelectorAll(".p-card").forEach(c => {
+      const okTab = activeTab === "home"
+        ? true
+        : activeTab === "saved"
+          ? isSaved(c.dataset.id)
+          : c.dataset.cat === activeTab;
+      const okKw = !kw || (c.dataset.search + " " + c.textContent).toLowerCase().includes(kw);
+      const show = okTab && okKw;
+      c.classList.toggle("hidden", !show);
+      if (show) { shVisible++; totalVisible++; }
+    });
+    sh.classList.toggle("hidden", shVisible === 0 || (activeTab !== "home" && activeTab !== "saved" && shKey !== activeTab));
+  });
+  emptyBox.classList.toggle("hidden", totalVisible > 0);
+}
+function setTab(tab) {
+  activeTab = tab;
+  document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  applyFilter();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function numAttr(v) { const n = parseFloat(v); return Number.isFinite(n) ? n : null; }
+function applySort() {
+  const mode = sortSel ? sortSel.value : "recommended";
+  shelves.forEach(sh => {
+    const grid = sh.querySelector(".p-grid");
+    if (!grid) return;
+    const list = Array.from(grid.children).filter(el => el.classList.contains("p-card"));
+    list.sort((a, b) => {
+      const oa = origOrder.get(a) ?? 0, ob = origOrder.get(b) ?? 0;
+      if (mode === "recommended") return oa - ob;
+      if (mode === "reviews") {
+        const ra = numAttr(a.dataset.reviews), rb = numAttr(b.dataset.reviews);
+        if (ra === null && rb === null) return oa - ob;
+        if (ra === null) return 1;
+        if (rb === null) return -1;
+        return (rb - ra) || (oa - ob);
+      }
+      const pa = numAttr(a.dataset.price), pb = numAttr(b.dataset.price);
+      if (pa === null && pb === null) return oa - ob;
+      if (pa === null) return 1;
+      if (pb === null) return -1;
+      return (mode === "price-desc" ? pb - pa : pa - pb) || (oa - ob);
+    });
+    list.forEach(el => grid.appendChild(el));
+  });
+}
+sortSel && sortSel.addEventListener("change", () => { applySort(); applyFilter(); });
+
+document.querySelectorAll(".nav-tab").forEach(btn => btn.addEventListener("click", () => setTab(btn.dataset.tab)));
+document.querySelectorAll("[data-more]").forEach(btn => btn.addEventListener("click", () => setTab(btn.dataset.more)));
+document.querySelectorAll("[data-save]").forEach(btn => {
+  btn.addEventListener("click", e => {
+    e.preventDefault();
+    e.stopPropagation();
+    const id = btn.dataset.save;
+    if (isSaved(id)) localStorage.removeItem("save:" + id);
+    else localStorage.setItem("save:" + id, "1");
+    updateSavedUI();
+    applyFilter();
+  });
+});
+savedNavBtn.addEventListener("click", () => setTab("saved"));
+document.getElementById("brandHome").addEventListener("click", e => { e.preventDefault(); q.value = ""; setTab("home"); });
+q.addEventListener("input", applyFilter);
+
+updateSavedUI();
+applySort();
+applyFilter();
+</script>
+</body>
+</html>
