@@ -10,6 +10,7 @@
 <link rel="canonical" href="https://harupick.github.io/en/">
 <link rel="alternate" hreflang="ko" href="https://harupick.github.io/">
 <link rel="alternate" hreflang="en" href="https://harupick.github.io/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://harupick.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://harupick.github.io/">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="/img/logo.png">
@@ -323,6 +324,7 @@
     font-size: 11.5px; font-weight: 800; letter-spacing: .05em; line-height: 1;
   }
   .lang-switch:hover { border-color: var(--ink); color: var(--ink); }
+  .lang-sep { display: inline-flex; align-items: center; color: var(--muted); font-size: 11px; font-weight: 800; line-height: 1; padding: 0 1px; }
   @media (max-width: 520px) { .lang-switch { height: 28px; padding: 0 9px; } }
   .saved-pill {
     display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 13px;
@@ -1011,6 +1013,8 @@
       </a>
       <div class="head-actions">
         <a class="head-link lang-switch" href="/" hreflang="ko" lang="ko" aria-label="한국어판으로 전환">KR</a>
+        <span class="lang-sep" aria-hidden="true">·</span>
+        <a class="head-link lang-switch" href="/zh/" hreflang="zh-Hans" lang="zh-Hans" aria-label="简体中文版">中文</a>
         <a class="head-link hide-sm" href="#disclosure">Ad disclosure ↓</a>
         <button class="saved-pill" id="savedNavBtn" type="button">♡ Saved <b id="savedCnt">0</b></button>
       </div>
