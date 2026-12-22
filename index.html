@@ -823,9 +823,9 @@
   /* Detail sheet */
   .detail-sheet { max-width: 940px; display: grid; grid-template-columns: 1fr; }
   @media (min-width: 760px) { .detail-sheet { grid-template-columns: 1.02fr 1fr; } }
-  .dm-media { position: relative; background: #EDF1F6; aspect-ratio: 16 / 10; }
-  @media (min-width: 760px) { .dm-media { aspect-ratio: auto; min-height: 100%; } }
+  .dm-media { position: relative; background: linear-gradient(160deg, #F1F5F9 0%, #E8EEF5 100%); aspect-ratio: 16 / 10; }
   .dm-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  @media (min-width: 760px) { .dm-media { aspect-ratio: auto; min-height: 360px; } .dm-media img { object-fit: contain; padding: 14px; } }
   .dm-badges { position: absolute; top: 14px; left: 14px; display: flex; gap: 6px; flex-wrap: wrap; }
   .dm-body { padding: 22px 20px 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
   @media (min-width: 760px) { .dm-body { padding: 34px 32px 30px; } }
@@ -858,7 +858,7 @@
   .cmp-kicker { font-size: 11px; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
   .cmp-head h2 { margin: 2px 0 0; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; }
   .cmp-scroll { overflow: auto; padding: 0 12px; border-top: 1px solid var(--line); }
-  .cmp-table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 520px; }
+  .cmp-table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 520px; table-layout: fixed; }
   .cmp-table th, .cmp-table td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); font-weight: 400; }
   .cmp-table th.cmp-rowhead {
     position: sticky; left: 0; background: var(--surface); z-index: 2; width: 86px; min-width: 86px;
