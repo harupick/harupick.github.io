@@ -268,6 +268,21 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11.5px;font-weight:600;color:var(--sub)}
 .foot-links a{text-decoration:none}
 .foot-links a:hover{color:var(--ink);text-decoration:underline}
+
+/* Alternatives — 같은 카테고리 대안 상품 */
+.alt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+@media (max-width:640px){.alt-grid{grid-template-columns:1fr}}
+.alt-card{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff;text-decoration:none;color:inherit;min-width:0;transition:border-color .15s}
+.alt-card:hover{border-color:var(--ink)}
+.alt-thumb{flex:0 0 88px;width:88px;aspect-ratio:1/1;border-radius:4px;overflow:hidden;background:var(--surface-soft);border:1px solid var(--line)}
+.alt-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.alt-body{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.alt-cat{font-size:10px;font-weight:600;color:var(--muted)}
+.alt-title{font-size:12.5px;font-weight:600;line-height:1.45;letter-spacing:-.02em;color:var(--ink);overflow-wrap:anywhere}
+.alt-price{font-size:13.5px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.alt-price small{font-size:10.5px;font-weight:500;color:var(--sub);margin-left:5px}
+.alt-diff{margin-top:5px;padding:6px 8px;background:var(--accent-soft);border-radius:4px;font-size:10.5px;line-height:1.5;color:var(--accent-ink)}
+.alt-more{margin-top:auto;padding-top:7px;font-size:10.5px;font-weight:700;color:var(--accent-ink)}
 </style>
 </head>
 <body>
@@ -392,9 +407,34 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
   </span>
 </a></div>
       <div class="back-row">
-        <a class="btn sec" href="/p/">전체 상품 페이지 20종 보기</a>
+        <a class="btn sec" href="/p/">전체 상품 페이지 40종 보기</a>
         <a class="btn sec" href="/p/#winter">난방·계절가전 모아 보기</a>
       </div>
+    </section>
+
+    <section class="sec" id="alternatives" aria-labelledby="altTitle">
+      <p class="sec-kicker">ALTERNATIVES</p>
+      <h2 id="altTitle">같은 카테고리 대안 상품</h2>
+      <p>이 상품이 맞지 않으면 같은 카테고리에서 가격·용도가 다른 두 가지를 나란히 비교해 보세요.</p>
+      <div class="alt-grid"><a class="alt-card" href="/p/airpurifier-samsung.html">
+  <span class="alt-thumb"><img src="../img/airpurifier.jpg" alt="삼성전자 블루스카이 3100 공기청정기" loading="lazy"></span>
+  <span class="alt-body">
+    <span class="alt-cat">난방·계절가전</span>
+    <span class="alt-title">삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)</span>
+    <span class="alt-price">190,000원<small>리뷰 1,897개</small></span>
+    <span class="alt-diff">+166,310원 · 33.1㎡ 공기청정기 — 가습 대신 공기 정화용</span>
+    <span class="alt-more">대안 상세 보기 →</span>
+  </span>
+</a><a class="alt-card" href="/#hygrometer-bruma-bt11">
+  <span class="alt-thumb"><img src="../img/hygrometer-bruma-bt11.jpg" alt="브루마 온습도계 BT11" loading="lazy"></span>
+  <span class="alt-body">
+    <span class="alt-cat">난방·계절가전</span>
+    <span class="alt-title">브루마 온습도계 BT11 + 건전지</span>
+    <span class="alt-price">7,110원<small>리뷰 2,428개</small></span>
+    <span class="alt-diff">−16,580원 · 온습도계 BT11 — 가습기 사기 전에 방 습도부터 숫자로 확인</span>
+    <span class="alt-more">홈 카드에서 보기 →</span>
+  </span>
+</a></div>
     </section>
 
     <div class="sec" id="guides">
@@ -423,15 +463,15 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
 </section>
   <footer class="site-foot">
   <p class="foot-about">하루픽은 원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·전기세 기준으로 정리하는 셀렉트샵입니다. ‘순수 정보’ 글에는 제휴 링크를 넣지 않아요.</p>
-  <div class="foot-links"><a href="/">하루픽 홈</a><a href="/p/">전체 상품 페이지 20종</a><a href="/guide/">비교 가이드</a><a href="#topDisclosure">제휴 고지 ↑</a></div>
+  <div class="foot-links"><a href="/">하루픽 홈</a><a href="/p/">전체 상품 페이지 40종</a><a href="/guide/">비교 가이드</a><a href="#topDisclosure">제휴 고지 ↑</a></div>
   <div id="disclosure" class="disclosure">
     <span class="disclosure-title">광고·제휴 안내</span>
     <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
-    가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2026-12-23 · 익명 운영)</p>
+    가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2026-12-24 · 익명 운영)</p>
   </div>
   <div class="foot-bottom">
     <span>© 2026 하루픽 · 익명 운영</span>
-    <span>상품 페이지 20종 · 최근 업데이트 2026-12-23</span>
+    <span>상품 페이지 40종 · 최근 업데이트 2026-12-24</span>
   </div>
 </footer>
 
