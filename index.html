@@ -3819,6 +3819,12 @@
   .support-privacy { color: var(--green); font-weight: 600; }
   .support-btn { height: 42px; border-radius: 4px; background: var(--ink); font-size: 12px; font-weight: 600; }
   .support-btn:hover { background: #2A2A2A; }
+  .tg-card { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; }
+  .tg-txt { flex: 1 1 240px; min-width: 0; }
+  .tg-title { margin: 0 0 4px; font-size: 13.5px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+  .tg-desc { margin: 0; font-size: 12px; color: var(--sub); line-height: 1.65; }
+  .tg-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto; height: 42px; padding: 0 18px; border-radius: 4px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background .15s; }
+  .tg-btn:hover { background: #2A2A2A; color: #fff; }
   .disclosure { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 15px 16px; font-size: 11.5px; color: var(--sub); line-height: 1.7; }
   .disclosure-title { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--sub); }
   .foot-bottom { font-size: 11px; color: var(--muted); }
@@ -3940,6 +3946,7 @@
     .dock-btn { min-height: 60px; }
     .see-all { height: 44px; }
     .support-btn { height: 44px; }
+    .tg-btn { width: 100%; height: 44px; }
     .modal-close { width: 40px; height: 40px; }
     .heart { width: 38px; height: 38px; top: 8px; right: 8px; }
     .home-view .p-card[data-clone="1"] .heart { width: 36px; height: 36px; }
@@ -6712,6 +6719,13 @@
 
   <footer class="site-foot">
     <p class="foot-about">하루픽은 원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·전기세 기준으로 정리하는 셀렉트샵입니다. ‘순수 정보’ 글에는 제휴 링크를 넣지 않아요.</p>
+    <section class="tg-card" id="telegram" aria-labelledby="telegramTitle">
+      <div class="tg-txt">
+        <h3 class="tg-title" id="telegramTitle">텔레그램 가격 하락 알림</h3>
+        <p class="tg-desc">광고 도배 없이 가격 하락·비교 가이드 소식만 조용히 보내드려요.</p>
+      </div>
+      <a class="tg-btn" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">가격 하락 알림 받기</a>
+    </section>
     <section class="support" id="support" aria-labelledby="supportTitle">
       <div class="support-txt">
         <h3 class="support-title" id="supportTitle">고객센터 · 피드백 · 협업 문의</h3>
