@@ -1,0 +1,616 @@
+#!/usr/bin/env python3
+"""하루픽 정적 사이트 검증기 (Python 3 표준 라이브러리만 사용).
+
+실행: python3 scripts/validate.py   (repo 루트 기준)
+
+검사 항목
+  1. data/products.json 스키마 · 중복 ID · 필수 필드 · 유효 카테고리 · counts 일치
+  2. 쿠팡 링크 형식(https://link.coupang.com/a/...)과 중복 URL
+  3. 선택 필드 toss({url, price, checkedDate, shippingFee?, delivery?}) 형식 검증
+  4. index.html · p/*.html · guide/*.html 금지어/개인정보 노출 검사
+     - 하드 금지어: 최저가 · 역대 최저 · 땡처리 · 가격 오류 · 수수료 1%
+     - '수수료' 는 법정 고지 문구("일정액의 수수료를 제공받습니다") 안에서만 허용
+     - 개인정보: rjsdn0529 · 김범준 · 010-
+  5. img/ 로컬 참조 이미지 누락 여부
+  6. 보호 파일/요소 존재 (#topDisclosure, #support, color-scheme, 인증 파일 2개 등)
+  7. p/*.html 고아 페이지 검사 (index.html 또는 guide/ 에서 내부 링크 ≥ 1)
+  8. JSON-LD · 카운트 · 멀티스토어 버튼 · 가격 변동 시그널 · 제휴 고지 일관성
+  9. sitemap.xml 유효성 · 실제 파일 매핑
+ 10. build.py --check (data/products.json → 생성 파일 동기화 여부)
+"""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from datetime import date
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlparse
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+ROOT = SCRIPTS_DIR.parent
+sys.path.insert(0, str(SCRIPTS_DIR))
+import build as builder  # noqa: E402
+
+SITE = "https://harupick.github.io"
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+COUPANG_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+
+HARD_FORBIDDEN = ["최저가", "역대 최저", "땡처리", "가격 오류", "수수료 1%"]
+FEE_PHRASE_RE = re.compile(r"일정액의 수수료를 제공받습니다")
+PERSONAL = ["rjsdn0529", "김범준", "010-"]
+TOSS_HOSTS = ("toss.im", "toss.shopping", "tossplace.com")
+TOSS_URL_BAD = ["example.", "placeholder", "your-", "todo", "tbd"]
+
+PROTECTED_FILES = [
+    "google1e5d11ba7a3a1269.html",
+    "naver154840d21e8ed106ba0238bd2286e79d.html",
+    "robots.txt",
+    ".nojekyll",
+    "img/og-cover.png",
+    "en/index.html",
+    "zh/index.html",
+    "data/products.json",
+    "data/price-history.json",
+    "sitemap.xml",
+]
+
+SHARED_FIELDS = ["id", "cat", "catLabel", "kind", "name", "link", "img", "imgUrl", "search",
+                 "priceText", "meta", "badges", "buttons", "imgAlt", "detailPage"]
+AD_FIELDS = SHARED_FIELDS + ["brand", "price", "unitPrice", "reviews", "fit", "con", "updatedAt",
+                             "tags", "tagStyles", "band", "priceClass"]
+INFO_FIELDS = SHARED_FIELDS + ["brand", "price", "unitPrice", "reviews", "fit", "con", "updatedAt",
+                               "tags", "tagStyles", "band", "priceClass", "links", "relatedCats"]
+
+
+class Report:
+    def __init__(self):
+        self.errors: list[str] = []
+        self.checks: list[str] = []
+
+    def err(self, msg: str):
+        self.errors.append(msg)
+
+    def ok(self, msg: str):
+        self.checks.append(msg)
+
+
+def valid_date(s) -> bool:
+    if not isinstance(s, str) or not DATE_RE.match(s):
+        return False
+    try:
+        date.fromisoformat(s)
+        return True
+    except ValueError:
+        return False
+
+
+def is_int(v) -> bool:
+    return isinstance(v, int) and not isinstance(v, bool)
+
+
+def check_toss(rep: Report, p: dict):
+    t = p.get("toss")
+    if t is None:
+        return
+    pid = p["id"]
+    if not isinstance(t, dict):
+        rep.err(f"toss must be object or null: {pid}")
+        return
+    url = t.get("url")
+    if not isinstance(url, str) or not url.startswith("https://"):
+        rep.err(f"toss.url must be https URL: {pid} ({url!r})")
+    else:
+        host = (urlparse(url).hostname or "").lower()
+        low = url.lower()
+        if not any(host == h or host.endswith("." + h) for h in TOSS_HOSTS):
+            rep.err(f"toss.url must be an official Toss domain ({'/'.join(TOSS_HOSTS)}): {pid} ({host})")
+        if any(b in low for b in TOSS_URL_BAD) or any(ch.isspace() for ch in url):
+            rep.err(f"toss.url looks like a placeholder/contains whitespace: {pid}")
+    if not is_int(t.get("price")) or t["price"] <= 0:
+        rep.err(f"toss.price must be a positive integer: {pid} ({t.get('price')!r})")
+    if not valid_date(t.get("checkedDate")):
+        rep.err(f"toss.checkedDate must be YYYY-MM-DD: {pid} ({t.get('checkedDate')!r})")
+    if "shippingFee" in t and t["shippingFee"] is not None:
+        if not is_int(t["shippingFee"]) or t["shippingFee"] < 0:
+            rep.err(f"toss.shippingFee must be a non-negative integer: {pid} ({t['shippingFee']!r})")
+    if "delivery" in t and t["delivery"] is not None:
+        if not isinstance(t["delivery"], str) or len(t["delivery"]) > 30:
+            rep.err(f"toss.delivery must be a short string (<=30): {pid} ({t['delivery']!r})")
+    if p.get("kind") != "ad":
+        rep.err(f"toss is only allowed on kind=ad products: {pid}")
+
+
+def check_products(rep: Report, data: dict):
+    products, info, categories = data.get("products"), data.get("info"), data.get("categories")
+    if data.get("schema") != "harupick.products":
+        rep.err("products.json schema != harupick.products")
+    if not isinstance(products, list) or not isinstance(info, list) or not isinstance(categories, list):
+        rep.err("products.json must have products[], info[], categories[] lists")
+        return
+
+    cat_ids = []
+    for c in categories:
+        for k in ("id", "label", "count"):
+            if k not in c:
+                rep.err(f"category missing field {k}: {c.get('id')}")
+        if c.get("id") in cat_ids:
+            rep.err(f"duplicate category id: {c.get('id')}")
+        cat_ids.append(c.get("id"))
+        if not c.get("label"):
+            rep.err(f"category missing label: {c.get('id')}")
+    cat_label = {c["id"]: c.get("label") for c in categories}
+
+    computed = builder.compute_counts(data)
+    if data.get("counts") != computed:
+        rep.err(f"counts mismatch: file={data.get('counts')} computed={computed}")
+    cc = builder.category_counts(data)
+    for c in categories:
+        if c.get("count") != cc.get(c.get("id")):
+            rep.err(f"category count mismatch: {c.get('id')} file={c.get('count')} computed={cc.get(c.get('id'))}")
+
+    seen_ids = set()
+    seen_links = {}
+    for group_name, items, fields in (("product", products, AD_FIELDS), ("info", info, INFO_FIELDS)):
+        for it in items:
+            pid = it.get("id", "?")
+            if not isinstance(pid, str) or not ID_RE.match(pid):
+                rep.err(f"invalid id format: {group_name} {pid!r}")
+            if pid in seen_ids:
+                rep.err(f"duplicate id: {pid}")
+            seen_ids.add(pid)
+            for f in fields:
+                if f not in it:
+                    rep.err(f"missing required field '{f}': {pid}")
+            if group_name == "product" and it.get("kind") != "ad":
+                rep.err(f"products[] item kind must be 'ad': {pid}")
+            if group_name == "info" and it.get("kind") != "info":
+                rep.err(f"info[] item kind must be 'info': {pid}")
+            if it.get("cat") not in cat_ids:
+                rep.err(f"unknown category: {pid} -> {it.get('cat')}")
+            elif it.get("catLabel") != cat_label.get(it.get("cat")):
+                rep.err(f"catLabel mismatch: {pid} ({it.get('catLabel')!r} != {cat_label.get(it.get('cat'))!r})")
+            if group_name == "info" and it.get("cat") != "info":
+                rep.err(f"info[] item must use cat='info': {pid}")
+
+            # link format / duplicates
+            link = it.get("link")
+            if group_name == "product":
+                if not isinstance(link, str) or not COUPANG_RE.match(link):
+                    rep.err(f"coupang link format invalid: {pid} ({link!r})")
+                else:
+                    if link in seen_links:
+                        rep.err(f"duplicate coupang link: {pid} == {seen_links[link]}")
+                    seen_links[link] = pid
+            else:
+                if not isinstance(link, str) or not link.startswith("https://"):
+                    rep.err(f"info link must be https: {pid} ({link!r})")
+                if isinstance(link, str) and "link.coupang.com" in link:
+                    rep.err(f"info item must not carry a coupang affiliate link: {pid}")
+
+            # images
+            img = it.get("img")
+            if not isinstance(img, str) or not img.startswith("img/"):
+                rep.err(f"img must be a local img/ path: {pid} ({img!r})")
+            elif not (ROOT / img).is_file():
+                rep.err(f"img file missing: {pid} -> {img}")
+            if it.get("imgUrl") != f"{SITE}/{img}":
+                rep.err(f"imgUrl mismatch: {pid} ({it.get('imgUrl')!r})")
+
+            # buttons
+            buttons = it.get("buttons")
+            if not isinstance(buttons, list) or not buttons:
+                rep.err(f"buttons must be a non-empty list: {pid}")
+            else:
+                if buttons[0].get("url") != link:
+                    rep.err(f"first button url must equal link: {pid}")
+                for b in buttons:
+                    if not isinstance(b.get("url"), str) or not b["url"].startswith("https://"):
+                        rep.err(f"button url must be https: {pid} ({b.get('url')!r})")
+                if group_name == "product":
+                    if "sponsored" not in (buttons[0].get("rel") or ""):
+                        rep.err(f"product primary button must be rel=sponsored: {pid}")
+                    for b in buttons[1:]:
+                        if "sponsored" in (b.get("rel") or ""):
+                            rep.err(f"non-primary button must not be sponsored: {pid} ({b.get('text')})")
+                else:
+                    for b in buttons:
+                        if "sponsored" in (b.get("rel") or ""):
+                            rep.err(f"info button must not be sponsored: {pid}")
+
+            check_toss(rep, it)
+
+            if group_name == "product":
+                if not is_int(it.get("price")) or it["price"] <= 0:
+                    rep.err(f"price must be positive int: {pid} ({it.get('price')!r})")
+                if not it.get("brand") or not isinstance(it.get("brand"), str):
+                    rep.err(f"brand required: {pid}")
+                if not it.get("fit") or not it.get("con"):
+                    rep.err(f"fit/con required: {pid}")
+                if not valid_date(it.get("updatedAt")):
+                    rep.err(f"updatedAt must be YYYY-MM-DD: {pid} ({it.get('updatedAt')!r})")
+                rev = it.get("reviews")
+                if rev is not None and (not is_int(rev) or rev < 0):
+                    rep.err(f"reviews must be int>=0 or null: {pid} ({rev!r})")
+                if it.get("band") not in ("", "low", "mid", "high", None):
+                    rep.err(f"band invalid: {pid} ({it.get('band')!r})")
+                tags, styles = it.get("tags"), it.get("tagStyles")
+                if not isinstance(tags, list) or not isinstance(styles, list) or len(tags) != len(styles):
+                    rep.err(f"tags/tagStyles must be aligned lists: {pid}")
+                if it.get("priceClass") not in ("", "var", "info-txt"):
+                    rep.err(f"priceClass invalid: {pid} ({it.get('priceClass')!r})")
+                if not it.get("search"):
+                    rep.err(f"search required: {pid}")
+                if not it.get("meta"):
+                    rep.err(f"meta required: {pid}")
+            else:
+                for k in ("price", "brand", "reviews", "fit", "con", "updatedAt"):
+                    if it.get(k) is not None:
+                        rep.err(f"info field should be null: {pid}.{k}")
+                for rc in it.get("relatedCats") or []:
+                    if rc not in cat_ids or rc == "info":
+                        rep.err(f"relatedCats invalid: {pid} -> {rc}")
+                links = it.get("links")
+                if not isinstance(links, list) or [b.get("url") for b in it.get("buttons") or []] != [x.get("url") for x in links]:
+                    rep.err(f"info links must mirror buttons urls: {pid}")
+
+            # optional top-level shippingFee / delivery (coupang side)
+            if "shippingFee" in it and it["shippingFee"] is not None:
+                if not is_int(it["shippingFee"]) or it["shippingFee"] < 0:
+                    rep.err(f"shippingFee must be int>=0: {pid}")
+            if "delivery" in it and it["delivery"] is not None:
+                if not isinstance(it["delivery"], str) or len(it["delivery"]) > 30:
+                    rep.err(f"delivery must be short string: {pid}")
+
+    # detailPage <-> p/*.html mapping
+    p_files = {f.stem for f in (ROOT / "p").glob("*.html") if f.name != "index.html"}
+    detail_ids = {p["id"] for p in products if p.get("detailPage")}
+    for pid in sorted(detail_ids - p_files):
+        rep.err(f"detailPage=true but p/{pid}.html is missing")
+    for pid in sorted(p_files - detail_ids):
+        rep.err(f"p/{pid}.html exists but product detailPage is not true")
+    rep.ok(f"products={len(products)} info={len(info)} categories={len(categories)} "
+           f"coupang_links={len(seen_links)} detail_pages={len(p_files)}")
+
+
+class Scan(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.ids: list[str] = []
+        self.local_imgs: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if a.get("id"):
+            self.ids.append(a["id"])
+        for key in ("src", "href"):
+            v = a.get(key) or ""
+            if v.startswith(("img/", "../img/", "/img/")):
+                self.local_imgs.append(v)
+
+
+def scan_html(path: Path, rep: Report, check_ids: bool = False):
+    text = path.read_text(encoding="utf-8")
+    scan = Scan()
+    scan.feed(text)
+    scan.close()
+    for ref in scan.local_imgs:
+        rel = ref
+        if rel.startswith("/"):
+            rel = rel.lstrip("/")
+        elif rel.startswith("../"):
+            rel = rel[3:]
+        if not (ROOT / rel).is_file():
+            rep.err(f"local img missing: {path.relative_to(ROOT)} -> {ref}")
+    if check_ids:
+        dup = sorted({i for i in scan.ids if scan.ids.count(i) > 1})
+        if dup:
+            rep.err(f"duplicate id in {path.relative_to(ROOT)}: {dup[:10]}")
+    return text, scan
+
+
+def check_forbidden(rep: Report, path: Path, text: str):
+    rel = path.relative_to(ROOT)
+    for w in HARD_FORBIDDEN:
+        if w in text:
+            rep.err(f"forbidden word '{w}' in {rel} ({text.count(w)}x)")
+    masked = FEE_PHRASE_RE.sub("", text)
+    if "수수료" in masked:
+        rep.err(f"'수수료' outside allowed disclosure phrase in {rel} ({masked.count('수수료')}x)")
+    for w in PERSONAL:
+        if w in text:
+            rep.err(f"personal info '{w}' in {rel}")
+
+
+def check_site(rep: Report, data: dict):
+    index_path = ROOT / "index.html"
+    index_text, _ = scan_html(index_path, rep, check_ids=True)
+    check_forbidden(rep, index_path, index_text)
+
+    p_texts = {}
+    for f in sorted((ROOT / "p").glob("*.html")):
+        t, _ = scan_html(f, rep)
+        check_forbidden(rep, f, t)
+        p_texts[f.stem] = t
+    guide_texts = {}
+    for f in sorted((ROOT / "guide").glob("*.html")):
+        t, _ = scan_html(f, rep)
+        check_forbidden(rep, f, t)
+        guide_texts[f.name] = t
+    # data files too (no personal info / hard forbidden words)
+    for f in [ROOT / "data" / "products.json", ROOT / "data" / "price-history.json"]:
+        if f.exists():
+            t = f.read_text(encoding="utf-8")
+            for w in HARD_FORBIDDEN + PERSONAL:
+                if w in t:
+                    rep.err(f"forbidden/personal token '{w}' in {f.relative_to(ROOT)}")
+
+    # protected files
+    for rel in PROTECTED_FILES:
+        if not (ROOT / rel).is_file():
+            rep.err(f"protected file missing: {rel}")
+    robots = (ROOT / "robots.txt").read_text(encoding="utf-8") if (ROOT / "robots.txt").exists() else ""
+    if "Sitemap: https://harupick.github.io/sitemap.xml" not in robots:
+        rep.err("robots.txt missing Sitemap line")
+    for rel in ("google1e5d11ba7a3a1269.html", "naver154840d21e8ed106ba0238bd2286e79d.html"):
+        if (ROOT / rel).is_file() and not (ROOT / rel).read_text(encoding="utf-8").strip():
+            rep.err(f"verification file empty: {rel}")
+
+    # protected index.html features
+    required_snippets = [
+        'id="topDisclosure"', 'id="support"', "https://forms.gle/VxDvQ4DoahFLjwPcA",
+        "color-scheme: light only", "og-cover.png?v=4", 'id="qClear"', "tabular-nums",
+        'id="toTop"', "고르는 기준", "쿠팡에서 구매하기",
+    ]
+    for s in required_snippets:
+        if s not in index_text:
+            rep.err(f"protected element missing in index.html: {s}")
+    if "#2563EB" in index_text.upper():
+        rep.err("index.html still contains Tailwind #2563EB (v9 palette violation)")
+    emoji = re.findall("[\U0001F000-\U0001FAFF\u2600-\u27BF]", index_text)
+    if emoji:
+        rep.err(f"index.html contains emoji characters: {sorted(set(emoji))[:8]}")
+
+    # toss disclosure consistency + rendered store buttons
+    toss_list = builder.toss_products(data)
+    top_m = re.search(r'<p class="top-disclosure"[^>]*>(.*?)</p>', index_text, re.S)
+    if not top_m:
+        rep.err("topDisclosure paragraph not found")
+    else:
+        top_txt = top_m.group(1)
+        if toss_list and "토스쇼핑" not in top_txt:
+            rep.err("toss links exist but #topDisclosure does not mention 토스쇼핑 쉐어링크")
+        if not toss_list and "토스" in top_txt:
+            rep.err("#topDisclosure mentions 토스 although no toss links exist")
+        if "쿠팡 파트너스" not in top_txt:
+            rep.err("#topDisclosure missing 쿠팡 파트너스 disclosure")
+
+    articles = re.findall(r'<article class="p-card".*?</article>', index_text, re.S)
+    cards_by_id = {}
+    for art in articles:
+        m = re.search(r'data-id="([^"]+)"', art)
+        if m:
+            cards_by_id[m.group(1)] = art
+    if len(cards_by_id) != len(data["products"]) + len(data["info"]):
+        rep.err(f"card count mismatch in index.html: {len(cards_by_id)} vs {len(data['products']) + len(data['info'])}")
+
+    # store buttons & cheaper badge
+    toss_markup_expected = 0
+    for p in data["products"]:
+        art = cards_by_id.get(p["id"], "")
+        t = builder.toss_active(p)
+        if t:
+            toss_markup_expected += 1
+            if f'data-store="toss"' not in art:
+                rep.err(f"toss.url present but toss store button missing: {p['id']}")
+                continue
+            if t["url"] not in art:
+                rep.err(f"toss store button href mismatch: {p['id']}")
+            if f'href="{p["link"]}"' not in art:
+                rep.err(f"coupang link missing in card: {p['id']}")
+            c_total = int(p["price"]) + int(p.get("shippingFee") or 0)
+            t_total = int(t["price"]) + int(t.get("shippingFee") or 0)
+            c_btn = re.search(r'<a class="store-btn coupang[^"]*".*?</a>', art, re.S)
+            t_btn = re.search(r'<a class="store-btn toss[^"]*".*?</a>', art, re.S)
+            if not c_btn or not t_btn:
+                rep.err(f"store buttons malformed: {p['id']}")
+                continue
+            if (c_total < t_total) != ("is-cheaper" in c_btn.group(0)):
+                rep.err(f"coupang cheaper badge wrong: {p['id']} ({c_total} vs {t_total})")
+            if (t_total < c_total) != ("is-cheaper" in t_btn.group(0)):
+                rep.err(f"toss cheaper badge wrong: {p['id']} ({c_total} vs {t_total})")
+            badge_n = art.count(">더 저렴<")
+            exp_badge = (1 if c_total < t_total else 0) + (1 if t_total < c_total else 0)
+            if badge_n != exp_badge:
+                rep.err(f"'더 저렴' badge count mismatch: {p['id']} ({badge_n} != {exp_badge})")
+            if builder.delivery_label(t) and builder.delivery_label(t) not in art:
+                rep.err(f"toss delivery label missing: {p['id']} ({builder.delivery_label(t)})")
+        else:
+            if 'data-store="toss"' in art:
+                rep.err(f"toss store button rendered without toss data: {p['id']}")
+            if f'href="{p["link"]}"' not in art:
+                rep.err(f"coupang link missing in card: {p['id']}")
+    if index_text.count('data-store="toss"') != toss_markup_expected:
+        rep.err("toss store button count in index.html != toss data count")
+    if not toss_list and '<div class="store-row"' in index_text:
+        rep.err("store-row rendered although no toss links exist")
+
+    # detail link per card + orphan check for p pages
+    for p in data["products"]:
+        art = cards_by_id.get(p["id"], "")
+        if p.get("detailPage") and (ROOT / "p" / f"{p['id']}.html").is_file():
+            if f'href="/p/{p["id"]}.html"' not in art:
+                rep.err(f"detail page link missing on home card: {p['id']}")
+    link_sources: dict[str, int] = {}
+    for t in [index_text] + list(guide_texts.values()):
+        for m in re.finditer(r'href="(?:https://harupick\.github\.io)?/?(p/[a-z0-9-]+\.html)"', t):
+            link_sources[m.group(1)] = link_sources.get(m.group(1), 0) + 1
+    orphans = []
+    for pid in p_texts:
+        if pid == "index":
+            continue
+        if link_sources.get(f"p/{pid}.html", 0) < 1:
+            orphans.append(pid)
+    if orphans:
+        rep.err(f"orphan p/ pages (no internal link from index or guide): {orphans}")
+    rep.ok(f"p_links_home={index_text.count('href=\"/p/')} orphan_p_pages={len(orphans)} "
+           f"guide_detail_links={sum(t.count('build-detail') for t in guide_texts.values())} "
+           f"toss_links={len(toss_list)}")
+
+    # counts tokens rendered values
+    counts = builder.compute_counts(data)
+    for m in re.finditer(r"<!--BUILD:(COUNT|CAT):([a-z0-9_-]+)-->(\d+)<!--/BUILD:\1:\2-->", index_text):
+        kind, key, val = m.group(1), m.group(2), int(m.group(3))
+        exp = counts.get(key) if kind == "COUNT" else builder.category_counts(data).get(key)
+        if exp != val:
+            rep.err(f"count token mismatch: {kind}:{key} rendered={val} expected={exp}")
+    if re.search(r"<!--BUILD:(?:COUNT|CAT)[^>]*-->\s*<!--", index_text):
+        rep.err("unrendered BUILD count tokens remain in index.html")
+
+    # JSON-LD
+    ld_m = re.search(r'<script type="application/ld\+json">\n(.*?)\n</script>', index_text, re.S)
+    if not ld_m:
+        rep.err("JSON-LD script not found")
+    else:
+        try:
+            ld = json.loads(ld_m.group(1))
+            graph = ld.get("@graph") or []
+            prod_list = next((g for g in graph if g.get("@id") == f"{SITE}/#products"), None)
+            art_list = next((g for g in graph if g.get("@id") == f"{SITE}/#articles"), None)
+            if not prod_list or not art_list:
+                rep.err("JSON-LD #products or #articles missing")
+            else:
+                els = prod_list.get("itemListElement") or []
+                if prod_list.get("numberOfItems") != len(data["products"]) or len(els) != len(data["products"]):
+                    rep.err(f"JSON-LD #products count mismatch: {len(els)} vs {len(data['products'])}")
+                for i, (el, p) in enumerate(zip(els, data["products"]), 1):
+                    it = el.get("item") or {}
+                    if el.get("position") != i:
+                        rep.err(f"JSON-LD position mismatch at {i}: {el.get('position')}")
+                        break
+                    if it.get("url") != p["link"]:
+                        rep.err(f"JSON-LD product order/url mismatch at {i}: {p['id']}")
+                        break
+                    if it.get("name") != p["name"]:
+                        rep.err(f"JSON-LD product name mismatch: {p['id']}")
+                        break
+                    if (it.get("brand") or {}).get("name") != p.get("brand"):
+                        rep.err(f"JSON-LD brand missing/mismatch: {p['id']}")
+                        break
+                    if it.get("description") != builder.product_description(p):
+                        rep.err(f"JSON-LD description mismatch: {p['id']}")
+                        break
+                    if it.get("image") != p["imgUrl"] or it.get("category") != p["catLabel"]:
+                        rep.err(f"JSON-LD image/category mismatch: {p['id']}")
+                        break
+                    offers = it.get("offers") or {}
+                    if offers.get("price") != str(p["price"]) or offers.get("priceCurrency") != "KRW" \
+                            or offers.get("availability") != "https://schema.org/InStock" or offers.get("url") != p["link"]:
+                        rep.err(f"JSON-LD offers mismatch: {p['id']}")
+                        break
+                    if "aggregateRating" in it or "review" in it:
+                        rep.err(f"JSON-LD must not invent ratings/reviews: {p['id']}")
+                        break
+                aels = art_list.get("itemListElement") or []
+                if art_list.get("numberOfItems") != len(data["info"]) or len(aels) != len(data["info"]):
+                    rep.err("JSON-LD #articles count mismatch")
+                for i, (el, p) in enumerate(zip(aels, data["info"]), 1):
+                    it = el.get("item") or {}
+                    if it.get("url") != p["link"] or it.get("name") != p["name"] or it.get("image") != p["imgUrl"]:
+                        rep.err(f"JSON-LD article mismatch: {p['id']}")
+                        break
+                if "aggregateRating" in json.dumps(ld):
+                    rep.err("JSON-LD contains aggregateRating (must not invent)")
+        except json.JSONDecodeError as e:
+            rep.err(f"JSON-LD parse error: {e}")
+
+    # price-history / trend signal consistency
+    hist = builder.load_price_history(ROOT)
+    trends = builder.price_trends(hist)
+    dates = sorted(hist.get("dates") or [])
+    rendered_trends = re.findall(r'<div class="p-trend (down|up)">(이전 대비 [▼▲][\d,]+원)</div>', index_text)
+    if len(dates) < 2 and rendered_trends:
+        rep.err(f"price trend rendered with fewer than 2 history dates: {rendered_trends[:3]}")
+    if len(trends) != len(rendered_trends):
+        rep.err(f"price trend count mismatch: expected={len(trends)} rendered={len(rendered_trends)}")
+    for pid, delta in trends.items():
+        art = cards_by_id.get(pid, "")
+        exp = f"이전 대비 ▼{abs(int(delta)):,}원" if delta < 0 else f"이전 대비 ▲{int(delta):,}원"
+        if exp not in art:
+            rep.err(f"price trend missing in card: {pid} ({exp})")
+
+    # sitemap.xml
+    sm_path = ROOT / "sitemap.xml"
+    try:
+        tree = ET.parse(sm_path)
+        ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        locs = [u.find("sm:loc", ns).text for u in tree.getroot().findall("sm:url", ns)]
+    except Exception as e:
+        rep.err(f"sitemap.xml parse error: {e}")
+        locs = []
+    if locs:
+        seen = set()
+        for loc in locs:
+            if loc in seen:
+                rep.err(f"sitemap duplicate url: {loc}")
+            seen.add(loc)
+            if not loc.startswith(SITE + "/"):
+                rep.err(f"sitemap url not on site: {loc}")
+                continue
+            path = loc[len(SITE) + 1:]
+            if path == "":
+                f = ROOT / "index.html"
+            elif path.endswith("/"):
+                f = ROOT / path / "index.html"
+            else:
+                f = ROOT / path
+            if not f.is_file():
+                rep.err(f"sitemap url has no file: {loc} -> {f.relative_to(ROOT)}")
+        expected = {f"{SITE}/", f"{SITE}/en/", f"{SITE}/zh/", f"{SITE}/guide/", f"{SITE}/p/"}
+        expected |= {f"{SITE}/guide/{f.name}" for f in (ROOT / "guide").glob("*.html") if f.name != "index.html"}
+        expected |= {f"{SITE}/p/{f.name}" for f in (ROOT / "p").glob("*.html") if f.name != "index.html"}
+        missing = sorted(expected - seen)
+        extra = sorted(seen - expected)
+        if missing:
+            rep.err(f"sitemap missing public pages: {missing[:5]}")
+        if extra:
+            rep.err(f"sitemap has unexpected urls: {extra[:5]}")
+        rep.ok(f"sitemap_urls={len(locs)}")
+
+    # build sync check
+    proc = subprocess.run([sys.executable, str(SCRIPTS_DIR / "build.py"), "--check"],
+                          cwd=str(ROOT), capture_output=True, text=True)
+    if proc.returncode != 0:
+        rep.err("build out of sync: " + (proc.stdout.strip().replace("\n", " | ") or proc.stderr.strip()))
+    else:
+        rep.ok("build --check: " + proc.stdout.strip())
+
+
+def main() -> int:
+    rep = Report()
+    try:
+        data = builder.load_data(ROOT)
+    except Exception as e:
+        print(f"FAIL: cannot load data/products.json: {e}")
+        return 1
+    check_products(rep, data)
+    check_site(rep, data)
+
+    if rep.errors:
+        print(f"FAIL: {len(rep.errors)} error(s)")
+        for e in rep.errors:
+            print("  - " + e)
+        print("passed checks: " + " | ".join(rep.checks))
+        return 1
+    print("PASS: all checks passed")
+    for c in rep.checks:
+        print("  - " + c)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

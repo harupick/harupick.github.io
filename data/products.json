@@ -1,80 +1,191 @@
 {
   "schema": "harupick.products",
-  "version": 1,
+  "version": 2,
   "language": "ko",
   "site": "https://harupick.github.io",
-  "source": "index.html",
-  "generatedAt": "2026-12-23T19:05:00+09:00",
+  "source": "data/products.json",
+  "generatedAt": "2026-12-24T03:30:00+09:00",
+  "updatedAt": "2026-12-24",
   "counts": {
     "products": 100,
     "info": 4,
     "total": 104,
     "categories": 13
   },
+  "copy": {
+    "metaDescription": "하루픽 셀렉트샵 | 원룸·자취 가성비 가전과 생활용품, 식품까지 가격·리뷰·단위가격·단점 기준으로 비교한 쇼핑 노트. 사기 전에 단점과 패스 조건까지 따져 고르는 {categories}개 카테고리 검증 상품 {products}종과 제휴 링크 없는 절약·경제 정보 글 {info}편을 모았어요.",
+    "ogDescription": "원룸·자취 가성비 가전·생활용품·식품을 리뷰·단위가격·단점 기준으로 비교한 쇼핑 셀렉트샵. {categories}개 카테고리 메뉴판, 인기 베스트 6종, 에디터 추천 4종, 무링크 생활 정보 {info}편."
+  },
   "categories": [
     {
       "id": "cleaning",
       "label": "청소·세탁",
+      "num": "01",
+      "sub": "청소기·스팀다리미·제습기·로봇청소기·무선청소기 실속 비교",
+      "rel": {
+        "target": "info-standby",
+        "label": "전기세 아끼는 대기전력 차단과 가전 습관 →"
+      },
+      "guide": [
+        "먼저 흡입력(Pa)과 무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
+        "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
+        "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인."
+      ],
       "count": 7
     },
     {
       "id": "winter",
       "label": "난방·계절가전",
+      "num": "02",
+      "sub": "보일러 부담 덜어 주는 난방·가습·공기청정 보조템",
+      "rel": {
+        "target": "info-heating",
+        "label": "겨울 난방비 줄이는 보일러 설정법 →"
+      },
+      "guide": [
+        "소비전력(W)과 덥히는 범위 — 800W 석영관 히터는 보조 난방, 150W 전기요·20W 전기방석은 국소 난방.",
+        "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
+        "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요."
+      ],
       "count": 9
     },
     {
       "id": "kitchen",
       "label": "주방·식기",
+      "num": "03",
+      "sub": "작은 주방에서 빛나는 아이템",
+      "rel": null,
+      "guide": [
+        "1인 용량부터 — 1인용 전기보온밥솥 CR-0155MG, 5.0L 에어프라이어 등 크기가 주방 공간에 맞는지.",
+        "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
+        "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
+      ],
       "count": 14
     },
     {
       "id": "digital",
       "label": "디지털·PC·주변기기",
+      "num": "04",
+      "sub": "키보드·거치대·클립 이어폰·충전기·보조배터리 비교",
+      "rel": null,
+      "guide": [
+        "연결 방식 — 유선 풀배열(108키) 기계식 키보드와 무선·텐키리스 선호를 구분.",
+        "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
+        "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
+      ],
       "count": 12
     },
     {
       "id": "desk",
       "label": "사무·공부·책상템",
+      "num": "05",
+      "sub": "모니터 받침대·조명·장패드·태블릿까지 책상 위 아이템",
+      "rel": null,
+      "guide": [
+        "모니터 눈높이 — 받침대 높이 단계(3단)와 무단계·모니터암 선호 여부.",
+        "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.",
+        "같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려."
+      ],
       "count": 12
     },
     {
       "id": "living",
       "label": "욕실·수납·정리",
+      "num": "06",
+      "sub": "욕실 매트·샤워기·수납 검증템",
+      "rel": null,
+      "guide": [
+        "수압·필터 — 파워수압 필터 샤워기는 필터 소모품 교체가 필요해요.",
+        "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
+        "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
+      ],
       "count": 7
     },
     {
       "id": "interior",
       "label": "침구·인테리어·조명",
+      "num": "07",
+      "sub": "무드등·이불·커튼·센서등·캔들워머까지 방 분위기",
+      "rel": null,
+      "guide": [
+        "조명 기능 — 캔들워머는 On/Off만·할로겐 전구 35W 발열, 무드등은 충전식·리모컨.",
+        "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
+        "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
+      ],
       "count": 8
     },
     {
       "id": "outdoor",
       "label": "차량·캠핑·아웃도어",
+      "num": "08",
+      "sub": "캠핑 랜턴·의자·차량 에어건·무선충전 거치대",
+      "rel": null,
+      "guide": [
+        "전원 방식 — 캠핑 랜턴은 충전식, 차량 충전기는 시거잭 전용(차량에서만 사용).",
+        "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
+        "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
+      ],
       "count": 8
     },
     {
       "id": "fashion",
       "label": "방한·패션잡화",
+      "num": "09",
+      "sub": "겨울 양말·장갑·발열내의·머플러·패딩조끼 가성비",
+      "rel": null,
+      "guide": [
+        "두께·용도 — 두꺼운 파일 양말은 구두·실내화에 부피가 커요.",
+        "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
+        "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
+      ],
       "count": 6
     },
     {
       "id": "daily",
       "label": "생필품·세제·화장지",
+      "num": "10",
+      "sub": "대용량 세제·주방세제·화장지·물티슈 재구매템",
+      "rel": null,
+      "guide": [
+        "단위가격 우선 — 물티슈 1매 약 25원, 세제 1L당 약 1,786원, 화장지 1롤당 약 466원.",
+        "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
+        "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
+      ],
       "count": 5
     },
     {
       "id": "food",
       "label": "식품·생수·간편식",
+      "num": "11",
+      "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
+      "rel": null,
+      "guide": [
+        "단위가격으로 비교 — 생수 100ml당 약 28원, 즉석밥 1개당 약 1,115원, 견과 1봉당 약 529원.",
+        "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
+        "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
+      ],
       "count": 5
     },
     {
       "id": "health",
       "label": "건강·영양제·마사지",
+      "num": "12",
+      "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
+      "rel": null,
+      "guide": [
+        "부위·용도 — 제스파 마사지기는 목·어깨·허리 부분용, 전신 안마의자와 구분.",
+        "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
+        "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
+      ],
       "count": 7
     },
     {
       "id": "info",
       "label": "절약·경제 정보",
+      "num": "13",
+      "sub": "제휴 링크 0개 · 순수 정보 글",
+      "rel": null,
+      "guide": [],
       "count": 4
     }
   ],
@@ -101,7 +212,44 @@
       ],
       "band": "mid",
       "search": "홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세",
-      "meta": "리뷰 22,005개 · 13,000Pa · 2kg · 코드 4m · 12/22 기준"
+      "meta": "리뷰 22,005개 · 13,000Pa · 2kg · 코드 4m · 12/22 기준",
+      "imgAlt": "홈플래닛 MC607B",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "베스트 비교"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGlZI1kTQG",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "비교표",
+          "url": "https://jjs0114-pick.tistory.com/14",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/jLljLUpCaLQ",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "wl05",
@@ -125,7 +273,40 @@
       ],
       "band": "mid",
       "search": "홈플래닛 무선 핸디 청소기 WL05 6000Pa 초경량 로켓배송 부스러기",
-      "meta": "리뷰 7,735개 · 6,000Pa · 0.65kg · 최대 20분 · 12/22 기준"
+      "meta": "리뷰 7,735개 · 6,000Pa · 0.65kg · 최대 20분 · 12/22 기준",
+      "imgAlt": "홈플래닛 WL05",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGl2m8wvT2",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "비교표",
+          "url": "https://jjs0114-pick.tistory.com/14",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/jLljLUpCaLQ",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "steam-mw801",
@@ -151,7 +332,34 @@
       ],
       "band": "mid",
       "search": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801 셔츠 의류 스팀 관리 로켓배송",
-      "meta": "리뷰 53,810개 · 로켓배송 · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 53,810개 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtnYTEtwa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "dehumidifier-duplex",
@@ -177,7 +385,30 @@
       ],
       "band": "high",
       "search": "듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송",
-      "meta": "리뷰 2,204개 · 11L 대용량 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 2,204개 · 11L 대용량 · 로켓배송 · 12/22 기준",
+      "imgAlt": "듀플렉스 제습기 11L D11",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtx3fSdJQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "robot-teendow",
@@ -203,7 +434,34 @@
       ],
       "band": "high",
       "search": "틴도우 스마트 물걸레 로봇청소기 BR151 자동충전 1년보증 원룸 로켓배송",
-      "meta": "리뷰 3,808개 · 자동충전 · 1년보증 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 3,808개 · 자동충전 · 1년보증 · 로켓배송 · 12/22 기준",
+      "imgAlt": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "고단가"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGttfekGuy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "vacuum-mihol-m22",
@@ -230,7 +488,31 @@
       ],
       "band": "high",
       "search": "미홀 M22 무선청소기 화이트에디션 1.5kg BLDC 22000Pa 원룸 로켓배송",
-      "meta": "리뷰 180개 · 22,000Pa · 1.5kg · 최대 50분 · 12/22 기준"
+      "meta": "리뷰 180개 · 22,000Pa · 1.5kg · 최대 50분 · 12/22 기준",
+      "imgAlt": "미홀 M22 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFJF9yADI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "dryrack-comet",
@@ -257,7 +539,35 @@
       ],
       "band": "low",
       "search": "코멧 홈 접이식 대형 빨래건조대 그레이 실내 건조 이불 건조대",
-      "meta": "리뷰 23,881개 · 대형 · 접이식 2단 · 12/22 기준"
+      "meta": "리뷰 23,881개 · 대형 · 접이식 2단 · 12/22 기준",
+      "imgAlt": "코멧 홈 접이식 대형 빨래건조대",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2.3만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIDAA7miy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "heater-seh",
@@ -282,7 +592,45 @@
       ],
       "band": "low",
       "search": "신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸",
-      "meta": "리뷰 10,517개 · 800W · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 10,517개 · 800W · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "신일 석영관 히터",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "인기"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCGfIYb5mC",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "상세 글",
+          "url": "https://jjs0114-pick.tistory.com/4",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/nseb39-xfw8",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "mat-hanil",
@@ -307,7 +655,35 @@
       ],
       "band": "mid",
       "search": "한일의료기 탄소열선 전기요 HL-D205 겨울 침구 난방비",
-      "meta": "리뷰 81,551개 · 탄소열선 · 150W · 1인용(M) · 12/22 기준"
+      "meta": "리뷰 81,551개 · 탄소열선 · 150W · 1인용(M) · 12/22 기준",
+      "imgAlt": "한일의료기 전기요",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBC0DIlj4K",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/W13q0Ei_7LM",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "humidifier-rd210",
@@ -332,7 +708,35 @@
       ],
       "band": "mid",
       "search": "홈플래닛 초음파 가습기 4L RD210 건조 원룸 침실",
-      "meta": "리뷰 52,301개 · 4L 대용량 · 최대 16시간 · 12/22 기준"
+      "meta": "리뷰 52,301개 · 4L 대용량 · 최대 16시간 · 12/22 기준",
+      "imgAlt": "홈플래닛 가습기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBCZPsyiKP",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/aYMKLatBipU",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "mat-hanil101",
@@ -358,7 +762,34 @@
       ],
       "band": "low",
       "search": "한일의료기 탄소열선 전기방석 HL-100(20) 황토 45x45 사무실 의자 좌식 겨울 20W",
-      "meta": "리뷰 8,033개 · 20W · 황토 · 의자·좌식용 · 12/23 기준"
+      "meta": "리뷰 8,033개 · 20W · 황토 · 의자·좌식용 · 12/23 기준",
+      "imgAlt": "한일의료기 탄소열선 전기방석",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "인기"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCQUKYKgXk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "heater-ab992ph",
@@ -384,7 +815,30 @@
       ],
       "band": "mid",
       "search": "에어보나 판넬식 접이식 파티션 히터 AB-992PH 책상 밑 발난로 165W",
-      "meta": "리뷰 2,296개 · 165W · 3단계 온도 · 3시간 자동 차단 · 12/23 기준"
+      "meta": "리뷰 2,296개 · 165W · 3단계 온도 · 3시간 자동 차단 · 12/23 기준",
+      "imgAlt": "에어보나 판넬식 접이식 파티션 히터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCQWrYUpa0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "airpurifier-samsung",
@@ -410,7 +864,30 @@
       ],
       "band": "high",
       "search": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD 그레이지 어스브라운 로켓배송",
-      "meta": "리뷰 1,897개 · 33.1㎡ · 그레이지+어스브라운 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 1,897개 · 33.1㎡ · 그레이지+어스브라운 · 로켓배송 · 12/23 기준",
+      "imgAlt": "삼성전자 블루스카이 3100 공기청정기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGttS5TRwy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "heater-nico-nkh1001s",
@@ -437,7 +914,31 @@
       ],
       "band": "low",
       "search": "니코 컨벡션 히터 NKH-1001S 2000W 무풍 침실 보조 난방 전기세",
-      "meta": "리뷰 192개 · 2,000W · 3단 온도조절 · 12/22 기준"
+      "meta": "리뷰 192개 · 2,000W · 3단 온도조절 · 12/22 기준",
+      "imgAlt": "니코 컨벡션 히터 NKH-1001S",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFKnP41Nk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "heater-hanil-hef1000ue",
@@ -464,7 +965,31 @@
       ],
       "band": "mid",
       "search": "한일 PTC 미니 온풍기 HEF-1000UE 1000W 책상 침대 옆 개인 난방 로켓배송",
-      "meta": "리뷰 479개 · 1,000W · PTC · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 479개 · 1,000W · PTC · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "한일 PTC 미니 온풍기 HEF-1000UE",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFK1v5uYS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "var",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "hygrometer-bruma-bt11",
@@ -490,7 +1015,30 @@
       ],
       "band": "low",
       "search": "브루마 온습도계 BT11 건전지 디지털 실내 습도계 온도계 원룸 건조함",
-      "meta": "리뷰 2,428개 · 디지털 · 건전지 포함 · 12/22 기준"
+      "meta": "리뷰 2,428개 · 디지털 · 건전지 포함 · 12/22 기준",
+      "imgAlt": "브루마 온습도계 BT11",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGICUJOkk8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "airfryer-oyeah",
@@ -515,7 +1063,35 @@
       ],
       "band": "mid",
       "search": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방",
-      "meta": "리뷰 4,401개 · 5.0L · 블랙 · 시각화 도어 · 12/22 기준"
+      "meta": "리뷰 4,401개 · 5.0L · 블랙 · 시각화 도어 · 12/22 기준",
+      "imgAlt": "OYEAH 에어프라이어",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBC1s9XNT2",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/dWD4fM3ZIZ4",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "ricecooker-cuckoo",
@@ -541,7 +1117,30 @@
       ],
       "band": "mid",
       "search": "쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린 자취 미니 밥솥 로켓배송",
-      "meta": "리뷰 1,500개 · 1인용 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 1,500개 · 1인용 · 로켓배송 · 12/23 기준",
+      "imgAlt": "쿠쿠 전기보온 소담밥솥 1인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtrEx8x6i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "kettle-kaep1516",
@@ -567,7 +1166,34 @@
       ],
       "band": "low",
       "search": "키친아트 허브 무선 전기포트 1.5L KAEP-1516NK 자취 주전자 로켓배송",
-      "meta": "리뷰 3,167개 · 1.5L · 로켓배송 · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 3,167개 · 1.5L · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "키친아트 허브 무선 전기포트 1.5L",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "가성비"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtssudh5U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "microwave-cuckoo",
@@ -593,7 +1219,30 @@
       ],
       "band": null,
       "search": "쿠쿠 전자레인지 다이얼식 20L CMW-A201DW 자취 1인 데우기 로켓배송",
-      "meta": "리뷰 52,155개 · 20L · 최대 700W · 9.8kg · 12/22 기준"
+      "meta": "리뷰 52,155개 · 20L · 최대 700W · 9.8kg · 12/22 기준",
+      "imgAlt": "쿠쿠 전자레인지 다이얼식 20L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFGod0CYK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "chopper-ninja",
@@ -620,7 +1269,31 @@
       ],
       "band": "mid",
       "search": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR 마늘 양파 다지기 500ml 로켓배송",
-      "meta": "리뷰 14,087개 · 500ml · 200W · 4.8점 · 12/22 기준"
+      "meta": "리뷰 14,087개 · 500ml · 200W · 4.8점 · 12/22 기준",
+      "imgAlt": "닌자 프로페셔널 초퍼 핸드블렌더",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFHkvsgN2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "toaster-philips",
@@ -647,7 +1320,31 @@
       ],
       "band": "mid",
       "search": "필립스 토스터기 데일리 컬렉션 HD2582 2구 8단계 해동 토스트 아침 로켓배송",
-      "meta": "리뷰 26,407개 · 2구 · 8단계 · 해동 기능 · 12/22 기준"
+      "meta": "리뷰 26,407개 · 2구 · 8단계 · 해동 기능 · 12/22 기준",
+      "imgAlt": "필립스 데일리 컬렉션 토스터기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFH0mfo5I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "coffee-dolce-genio-s",
@@ -673,7 +1370,30 @@
       ],
       "band": "high",
       "search": "돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트 소형 가성비 커피",
-      "meta": "리뷰 7,516개 · 캡슐 전용 · 그라파이트 · 12/23 기준"
+      "meta": "리뷰 7,516개 · 캡슐 전용 · 그라파이트 · 12/23 기준",
+      "imgAlt": "돌체구스토 지니오S 베이직 캡슐 커피머신",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIEj86FDU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "scale-homeplanet-1kg",
@@ -700,7 +1420,35 @@
       ],
       "band": "low",
       "search": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg 베이킹 다이어트 계량",
-      "meta": "리뷰 44,864개 · 최대 1kg · 스테인레스 · 12/22 기준"
+      "meta": "리뷰 44,864개 · 최대 1kg · 스테인레스 · 12/22 기준",
+      "imgAlt": "홈플래닛 스테인레스 디지털 주방저울 1kg",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 4.4만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIEYuHwYu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "vacuumsealer-oku",
@@ -727,7 +1475,31 @@
       ],
       "band": "mid",
       "search": "오쿠 무선 진공포장기 OCS-VP3000 비닐팩 50장 멀티커터기 가정용 진공 밀봉",
-      "meta": "리뷰 313개 · 무선 · 비닐팩 50장 포함 · 12/22 기준"
+      "meta": "리뷰 313개 · 무선 · 비닐팩 50장 포함 · 12/22 기준",
+      "imgAlt": "오쿠 무선 진공포장기 OCS-VP3000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIFSQs25k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "lunchbox-glasslock-1300",
@@ -754,7 +1526,31 @@
       ],
       "band": "mid",
       "search": "글라스락 플레인 보온도시락 세트 1300mL 베이지 가방 수저 포함 직장인",
-      "meta": "리뷰 361개 · 1300mL · 가방·수저 포함 · 12/22 기준"
+      "meta": "리뷰 361개 · 1300mL · 가방·수저 포함 · 12/22 기준",
+      "imgAlt": "글라스락 플레인 보온도시락 세트 1300mL",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIJkCdqJE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "waterfilter-brita-marella-xl",
@@ -779,7 +1575,29 @@
       ],
       "band": "mid",
       "search": "브리타 마렐라 XL 정수기",
-      "meta": "리뷰 9,999개 · 12/23 기준"
+      "meta": "리뷰 9,999개 · 12/23 기준",
+      "imgAlt": "브리타 마렐라 XL 정수기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9XVDBLFs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "pan-tefal-28cm",
@@ -804,7 +1622,29 @@
       ],
       "band": "mid",
       "search": "테팔 인덕션 프라이팬 28cm",
-      "meta": "리뷰 374개 · 12/23 기준"
+      "meta": "리뷰 374개 · 12/23 기준",
+      "imgAlt": "테팔 인덕션 프라이팬 28cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH91WnB5EG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "container-locknlock-bisfree",
@@ -829,7 +1669,29 @@
       ],
       "band": "mid",
       "search": "락앤락 비스프리 밀폐용기",
-      "meta": "리뷰 178개 · 12/23 기준"
+      "meta": "리뷰 178개 · 12/23 기준",
+      "imgAlt": "락앤락 비스프리 밀폐용기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH94fi9tUy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "tumbler-stanley-quencher-887",
@@ -854,7 +1716,29 @@
       ],
       "band": "mid",
       "search": "스탠리 퀜처 텀블러 887ml",
-      "meta": "리뷰 51,582개 · 12/23 기준"
+      "meta": "리뷰 51,582개 · 12/23 기준",
+      "imgAlt": "스탠리 퀜처 텀블러 887ml",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb9hpf3sG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "keyboard-aula",
@@ -880,7 +1764,30 @@
       ],
       "band": null,
       "search": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송",
-      "meta": "리뷰 4,708개 · 풀배열 108키 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 4,708개 · 풀배열 108키 · 로켓배송 · 12/22 기준",
+      "imgAlt": "AULA 독거미 한글 유선 기계식 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtuv3op9E",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "laptopstand-jabatap",
@@ -906,7 +1813,30 @@
       ],
       "band": "low",
       "search": "자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대",
-      "meta": "리뷰 733개 · 360도 회전 · 메탈 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 733개 · 360도 회전 · 메탈 · 로켓배송 · 12/22 기준",
+      "imgAlt": "자바탭 360도 회전 노트북 메탈 거치대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw8hebODc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "smartplug-tapo-p110m",
@@ -933,7 +1863,31 @@
       ],
       "band": "low",
       "search": "타포 Tapo P110M 스마트 플러그 전력 측정 16A 3680W 에너지 모니터링 와이파이",
-      "meta": "리뷰 5,095개 · 16A·3,680W · 전력량 모니터링 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 5,095개 · 16A·3,680W · 전력량 모니터링 · 로켓배송 · 12/22 기준",
+      "imgAlt": "타포 Tapo P110M 스마트 플러그",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIBYyR8sm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "earphone-xiaomi-clip",
@@ -960,7 +1914,35 @@
       ],
       "band": "high",
       "search": "샤오미 클립 이어폰 M2529E1 오픈형 블루투스 클립형 5.5g 로켓배송",
-      "meta": "신규 등록(리뷰 0개) · 블랙 · M2529E1 · IP57 · 최대 9시간 · 12/23 기준"
+      "meta": "신규 등록(리뷰 0개) · 블랙 · M2529E1 · IP57 · 최대 9시간 · 12/23 기준",
+      "imgAlt": "샤오미 클립 이어폰",
+      "badges": [
+        {
+          "class": "p-pill newhot",
+          "text": "신규 등록 · 리뷰 0"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFLWfyF2G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "charger-gan65-goodvalue",
@@ -986,7 +1968,30 @@
       ],
       "band": "low",
       "search": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기 화이트 USB-C PD PPS 접지 노트북 충전기",
-      "meta": "리뷰 1,155개 · GaN 65W · 3포트 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 1,155개 · GaN 65W · 3포트 · 로켓배송 · 12/23 기준",
+      "imgAlt": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1DAsQOLA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "powerbank-spidy-10000",
@@ -1012,7 +2017,34 @@
       ],
       "band": "low",
       "search": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh C타입 케이블 SPE-B2PA10DPQ 블랙",
-      "meta": "리뷰 5,768개 · 10,000mAh · PD 20W · C타입 케이블 포함 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 5,768개 · 10,000mAh · PD 20W · C타입 케이블 포함 · 로켓배송 · 12/23 기준",
+      "imgAlt": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1N1CRodg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "microsd-sandisk-256",
@@ -1037,7 +2069,29 @@
       ],
       "band": "mid",
       "search": "샌디스크 microSD 256GB",
-      "meta": "리뷰 3,907개 · 12/23 기준"
+      "meta": "리뷰 3,907개 · 12/23 기준",
+      "imgAlt": "샌디스크 microSD 256GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9F5hl4KW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "usbhub-ugreen-cm478",
@@ -1062,7 +2116,29 @@
       ],
       "band": "mid",
       "search": "유그린 USB 허브 CM478",
-      "meta": "12/23 기준"
+      "meta": "12/23 기준",
+      "imgAlt": "유그린 USB 허브 CM478",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9I7TwpuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "charger-anker-nano3-30w",
@@ -1087,7 +2163,29 @@
       ],
       "band": "low",
       "search": "앤커 나노3 충전기 30W",
-      "meta": "리뷰 413개 · 12/23 기준"
+      "meta": "리뷰 413개 · 12/23 기준",
+      "imgAlt": "앤커 나노3 충전기 30W",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb3a9hrl6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "cable-belkin-usbc-2m",
@@ -1112,7 +2210,29 @@
       ],
       "band": "low",
       "search": "벨킨 USB-C 케이블 2m 2개",
-      "meta": "리뷰 1,432개 · 12/23 기준"
+      "meta": "리뷰 1,432개 · 12/23 기준",
+      "imgAlt": "벨킨 USB-C 케이블 2m 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb4op6uSP",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "powerbank-xiaomi-20000",
@@ -1137,7 +2257,29 @@
       ],
       "band": "mid",
       "search": "샤오미 보조배터리 20000mAh",
-      "meta": "12/23 기준"
+      "meta": "12/23 기준",
+      "imgAlt": "샤오미 보조배터리 20000mAh",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIca3zGR4u",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "usb-samsung-fitplus-128",
@@ -1162,7 +2304,29 @@
       ],
       "band": "mid",
       "search": "삼성전자 USB FIT Plus 128GB",
-      "meta": "리뷰 7,541개 · 12/23 기준"
+      "meta": "리뷰 7,541개 · 12/23 기준",
+      "imgAlt": "삼성전자 USB FIT Plus 128GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIccHUdUiW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "monitorstand-hp",
@@ -1188,7 +2352,30 @@
       ],
       "band": "low",
       "search": "홈플래닛 3단 높이조절 모니터 받침대 책상 정리",
-      "meta": "리뷰 2,423개 · 3단 높이조절 · 로켓배송 · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 2,423개 · 3단 높이조절 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "홈플래닛 3단 높이조절 모니터 받침대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw7BgIcjA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "ipad-a16",
@@ -1214,7 +2401,30 @@
       ],
       "band": "high",
       "search": "Apple 애플 아이패드 A16 128GB Wi-Fi 실버 11세대 태블릿 공부 강의 로켓배송",
-      "meta": "리뷰 9,690개 · 128GB · Wi-Fi · 실버 · 12/22 기준"
+      "meta": "리뷰 9,690개 · 128GB · Wi-Fi · 실버 · 12/22 기준",
+      "imgAlt": "애플 아이패드 A16 128GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFMBWdpjo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "mouse-logitech-m331",
@@ -1241,7 +2451,35 @@
       ],
       "band": "mid",
       "search": "로지텍 무소음 무선 마우스 M331 블랙 저소음 1000dpi 재택 사무용",
-      "meta": "리뷰 27,472개 · 무소음 · 1,000dpi · 12/22 기준"
+      "meta": "리뷰 27,472개 · 무소음 · 1,000dpi · 12/22 기준",
+      "imgAlt": "로지텍 무소음 무선 마우스 M331",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2.7만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIGx09HPw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "monitorarm-nb-f80",
@@ -1268,7 +2506,31 @@
       ],
       "band": "mid",
       "search": "노스바유 싱글 모니터암 NB F80 화이트 가스스프링 베사 책상 정리",
-      "meta": "리뷰 8,315개 · 최대 9kg·32인치 · 가스스프링 · 12/22 기준"
+      "meta": "리뷰 8,315개 · 최대 9kg·32인치 · 가스스프링 · 12/22 기준",
+      "imgAlt": "노스바유 싱글 모니터암 NB F80",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIHcG4lxc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "monitorlight-homeplanet",
@@ -1294,7 +2556,30 @@
       ],
       "band": "low",
       "search": "홈플래닛 LED 모니터 조명 터치식 스크린바 블랙 모니터 라이트바 데스크 조명",
-      "meta": "리뷰 832개 · 터치식 · 모니터 거치형 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 832개 · 터치식 · 모니터 거치형 · 로켓배송 · 12/23 기준",
+      "imgAlt": "홈플래닛 LED 모니터 조명 터치식 스크린바",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1JBHFgPc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "deskmat-leto",
@@ -1320,7 +2605,34 @@
       ],
       "band": "low",
       "search": "레토 짱구는 못말려 대형 마우스 장패드 파자마 2개 장패드 책상 매트",
-      "meta": "리뷰 5,221개 · 780×300mm · 2개 세트 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 5,221개 · 780×300mm · 2개 세트 · 로켓배송 · 12/23 기준",
+      "imgAlt": "레토 짱구는 못말려 대형 마우스 장패드",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1LPc2KAu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "keyboard-logitech-k380s",
@@ -1345,7 +2657,29 @@
       ],
       "band": "mid",
       "search": "로지텍 K380S 키보드",
-      "meta": "리뷰 8,068개 · 12/23 기준"
+      "meta": "리뷰 8,068개 · 12/23 기준",
+      "imgAlt": "로지텍 K380S 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9uoPnodM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "webcam-logitech-c920",
@@ -1370,7 +2704,29 @@
       ],
       "band": "high",
       "search": "로지텍 C920 웹캠",
-      "meta": "리뷰 712개 · 12/23 기준"
+      "meta": "리뷰 712개 · 12/23 기준",
+      "imgAlt": "로지텍 C920 웹캠",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9wvII80i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "footrest-fellowes",
@@ -1395,7 +2751,29 @@
       ],
       "band": "low",
       "search": "펠로우즈 발 받침대",
-      "meta": "리뷰 37개 · 12/23 기준"
+      "meta": "리뷰 37개 · 12/23 기준",
+      "imgAlt": "펠로우즈 발 받침대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9yWvyW6M",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "headset-logitech-h390",
@@ -1420,7 +2798,29 @@
       ],
       "band": "mid",
       "search": "로지텍 H390 헤드셋",
-      "meta": "리뷰 195개 · 12/23 기준"
+      "meta": "리뷰 195개 · 12/23 기준",
+      "imgAlt": "로지텍 H390 헤드셋",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb6dAeL24",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "labelprinter-brother-ptp300bt",
@@ -1445,7 +2845,29 @@
       ],
       "band": "mid",
       "search": "브라더 PT-P300BT 라벨프린터",
-      "meta": "리뷰 854개 · 12/23 기준"
+      "meta": "리뷰 854개 · 12/23 기준",
+      "imgAlt": "브라더 PT-P300BT 라벨프린터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb7J5WV7k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "printer-canon-ts3490",
@@ -1470,7 +2892,29 @@
       ],
       "band": "mid",
       "search": "캐논 PIXMA TS3490 복합기",
-      "meta": "리뷰 2,344개 · 12/23 기준"
+      "meta": "리뷰 2,344개 · 12/23 기준",
+      "imgAlt": "캐논 PIXMA TS3490 복합기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcfwZWYiy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "shower-kometh",
@@ -1496,7 +2940,30 @@
       ],
       "band": "low",
       "search": "코멧 홈 파워수압 필터 샤워기 본품 필터 2개입 욕실 샤워기헤드 로켓배송",
-      "meta": "리뷰 100개 · 평점 4.5 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 100개 · 평점 4.5 · 로켓배송 · 12/22 기준",
+      "imgAlt": "코멧 홈 파워수압 필터 샤워기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtwKs67Ea",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "shelf-janbio",
@@ -1522,7 +2989,30 @@
       ],
       "band": "low",
       "search": "잔비오 이동식 슬림 틈새 선반 화이트 주방 세탁실 수납장 로켓배송",
-      "meta": "리뷰 1,582개 · 슬림 틈새형 · 로켓배송 · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 1,582개 · 슬림 틈새형 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "잔비오 이동식 슬림 틈새 선반",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtxsUzdym",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "bathmat-natureliving",
@@ -1549,7 +3039,31 @@
       ],
       "band": "low",
       "search": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P 2장 미끄럼방지 로켓배송",
-      "meta": "리뷰 1,988개 · 60×40cm 2장 · 미끄럼방지 · 12/23 기준"
+      "meta": "리뷰 1,988개 · 60×40cm 2장 · 미끄럼방지 · 12/23 기준",
+      "imgAlt": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFIDC4JmS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "multitap-sseazio",
@@ -1576,7 +3090,35 @@
       ],
       "band": "low",
       "search": "써지오 개별 멀티탭 3구 DH-2039-RT 스위치 콘센트 안전커버 원룸 대기전력",
-      "meta": "리뷰 94,817개 · 3구 개별스위치 · 3m · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 94,817개 · 3구 개별스위치 · 3m · 로켓배송 · 12/22 기준",
+      "imgAlt": "써지오 개별 멀티탭 3구",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 9만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIrBwfopo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "toothbrush-utorex-utc83uv",
@@ -1603,7 +3145,31 @@
       ],
       "band": "mid",
       "search": "유토렉스 칫솔살균기 UTC-83UV 벽걸이 스탠드 UV LED 세라믹 히팅 건조",
-      "meta": "리뷰 761개 · 스탠드·벽걸이 · UV LED·히팅 건조 · 가격 변동 가능 · 12/23 기준"
+      "meta": "리뷰 761개 · 스탠드·벽걸이 · UV LED·히팅 건조 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "유토렉스 UTC-83UV 칫솔 살균기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIHYoVVS0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "dryer-panasonic-ehna0j",
@@ -1628,7 +3194,29 @@
       ],
       "band": "high",
       "search": "파나소닉 헤어드라이어 EH-NA0J",
-      "meta": "리뷰 95개 · 12/23 기준"
+      "meta": "리뷰 95개 · 12/23 기준",
+      "imgAlt": "파나소닉 헤어드라이어 EH-NA0J",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIk59KsPTM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "steamiron-tefal-dt2026",
@@ -1653,7 +3241,29 @@
       ],
       "band": "mid",
       "search": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
-      "meta": "리뷰 899개 · 12/23 기준"
+      "meta": "리뷰 899개 · 12/23 기준",
+      "imgAlt": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcstOFA5J",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "candle-comet",
@@ -1678,7 +3288,45 @@
       ],
       "band": "mid",
       "search": "코멧 캔들워머 캔들 할로겐전구 2P 블랙체리 화이트 무드등 향기",
-      "meta": "리뷰 3,132개 · 워머+향초+전구 2P 구성 · 12/22 기준"
+      "meta": "리뷰 3,132개 · 워머+향초+전구 2P 구성 · 12/22 기준",
+      "imgAlt": "코멧 캔들워머 세트",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "인기"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jDmYuLVxhA",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "상세 글",
+          "url": "https://jjs0114-pick.tistory.com/7",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/DURj0EB88w8",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "moodlight-hp",
@@ -1704,7 +3352,30 @@
       ],
       "band": "low",
       "search": "홈플래닛 충전식 LED 스탠드 무드등 리모컨 세트 수면등",
-      "meta": "리뷰 3,500개 · 충전식 · 리모컨 포함 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 3,500개 · 충전식 · 리모컨 포함 · 로켓배송 · 12/22 기준",
+      "imgAlt": "홈플래닛 충전식 LED 스탠드 무드등",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw4ZYDJkW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "blanket-kurua",
@@ -1730,7 +3401,30 @@
       ],
       "band": "mid",
       "search": "KURUA 두툼포근 극세사 겨울 이불 양털이불",
-      "meta": "리뷰 1,529개 · 극세사 양면 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 1,529개 · 극세사 양면 · 로켓배송 · 12/22 기준",
+      "imgAlt": "KURUA 두툼포근 극세사 겨울 이불",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw5CdBjlB",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "lamp-homeplanet",
@@ -1756,7 +3450,34 @@
       ],
       "band": "mid",
       "search": "홈플래닛 LED 안티 블루라이트 학습용 스탠드 책상 공부 조명 독서등",
-      "meta": "리뷰 20,500개 · LED 학습용 스탠드 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 20,500개 · LED 학습용 스탠드 · 로켓배송 · 12/22 기준",
+      "imgAlt": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKLGLl2K5",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "blanket-geumkkaebi",
@@ -1782,7 +3503,30 @@
       ],
       "band": "low",
       "search": "금깨비 극세사 와플 무릎담요 사무실 차량 겨울 담요",
-      "meta": "리뷰 1,589개 · 70×100cm · 극세사 와플 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 1,589개 · 70×100cm · 극세사 와플 · 로켓배송 · 12/23 기준",
+      "imgAlt": "금깨비 극세사 와플 무릎담요",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1KXeT5CC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "sensorlight-hizn",
@@ -1808,7 +3552,34 @@
       ],
       "band": "low",
       "search": "히즈엔 무선 충전식 동작 감지 센서등 자동인식 LED 붙이는 조명 웜옐로우",
-      "meta": "리뷰 8,189개 · USB 충전식 · 동작 감지 · 웜옐로우 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 8,189개 · USB 충전식 · 동작 감지 · 웜옐로우 · 로켓배송 · 12/23 기준",
+      "imgAlt": "히즈엔 무선 충전식 동작 감지 센서등",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 8천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1PmR9Gkm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "blackoutcurtain-onthefloor",
@@ -1834,7 +3605,30 @@
       ],
       "band": "mid",
       "search": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P 아일렛 방한 커튼",
-      "meta": "리뷰 698개 · 2P · 암막 표기 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 698개 · 2P · 암막 표기 · 로켓배송 · 12/23 기준",
+      "imgAlt": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1RfHvHwG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "bulb-philips-hue-white",
@@ -1859,7 +3653,29 @@
       ],
       "band": "mid",
       "search": "필립스 휴 화이트 전구 9W",
-      "meta": "리뷰 103개 · 12/23 기준"
+      "meta": "리뷰 103개 · 12/23 기준",
+      "imgAlt": "필립스 휴 화이트 전구 9W",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9NpcGr2O",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "lantern-kometh",
@@ -1885,7 +3701,30 @@
       ],
       "band": "low",
       "search": "코멧 충전식 LED 감성 캠핑 랜턴 카키",
-      "meta": "리뷰 2,663개 · 충전식 · 카키 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 2,663개 · 충전식 · 카키 · 로켓배송 · 12/22 기준",
+      "imgAlt": "코멧 충전식 LED 감성 캠핑 랜턴",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw6hnGI1Y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "charger-sinjimoru",
@@ -1911,7 +3750,30 @@
       ],
       "band": "low",
       "search": "신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기",
-      "meta": "리뷰 1,391개 · 51W 듀얼포트 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 1,391개 · 51W 듀얼포트 · 로켓배송 · 12/22 기준",
+      "imgAlt": "신지모루 51W 차량용 시거잭 초고속 충전기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw6U25cgS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "airgun-freelabel",
@@ -1937,7 +3799,34 @@
       ],
       "band": "mid",
       "search": "프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 차량 청소기 캠핑 눈 낙엽 송풍기",
-      "meta": "리뷰 9,483개 · 흡입·송풍 2in1 · 블랙 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 9,483개 · 흡입·송풍 2in1 · 블랙 · 로켓배송 · 12/22 기준",
+      "imgAlt": "프리라벨 무선 차량용 진공 청소기 에어건",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 9천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKHrHuuHI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "campchair-comet",
@@ -1963,7 +3852,34 @@
       ],
       "band": "mid",
       "search": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 수납가방 세트 캠핑의자 차박 피크닉",
-      "meta": "리뷰 13,591개 · 의자 2개+수납가방 2개 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 13,591개 · 의자 2개+수납가방 2개 · 로켓배송 · 12/22 기준",
+      "imgAlt": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 세트",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.3만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKIBSh4km",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "carmount-sinjimoru",
@@ -1989,7 +3905,30 @@
       ],
       "band": "mid",
       "search": "신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대 25W Qi2.2 펠티어 쿨링 에어쿨러",
-      "meta": "리뷰 2,485개 · 25W Qi2.2 · 펠티어 냉각 · 블랙 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 2,485개 · 25W Qi2.2 · 펠티어 냉각 · 블랙 · 로켓배송 · 12/23 기준",
+      "imgAlt": "신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKJqbx4Hk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "airpump-xiaomi-2",
@@ -2014,7 +3953,29 @@
       ],
       "band": "mid",
       "search": "샤오미 에어펌프 2",
-      "meta": "리뷰 55개 · 12/23 기준"
+      "meta": "리뷰 55개 · 12/23 기준",
+      "imgAlt": "샤오미 에어펌프 2",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9QSFKLPV",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "camptable-naturehike",
@@ -2039,7 +4000,29 @@
       ],
       "band": "mid",
       "search": "네이처하이크 접이식 테이블",
-      "meta": "12/23 기준"
+      "meta": "12/23 기준",
+      "imgAlt": "네이처하이크 접이식 테이블",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9T95Cf6q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "cooler-coleman-28l",
@@ -2064,7 +4047,29 @@
       ],
       "band": "mid",
       "search": "콜맨 하드쿨러 28L",
-      "meta": "리뷰 84개 · 12/23 기준"
+      "meta": "리뷰 84개 · 12/23 기준",
+      "imgAlt": "콜맨 하드쿨러 28L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9V4haxK8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "socks-duballo",
@@ -2090,7 +4095,34 @@
       ],
       "band": "low",
       "search": "두발로 남성용 2중 파일 등산 양말 10켤레 겨울 양말",
-      "meta": "리뷰 17,977개 · 10켤레 세트 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 17,977개 · 10켤레 세트 · 로켓배송 · 12/22 기준",
+      "imgAlt": "두발로 남성용 2중 파일 등산 양말 10켤레",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.8만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw81NxxJs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "gloves-naesongpum",
@@ -2116,7 +4148,30 @@
       ],
       "band": "low",
       "search": "내손품 naespor 스마트폰 터치 기모 방한장갑 2개",
-      "meta": "리뷰 204개 · 2개(1세트) · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 204개 · 2개(1세트) · 로켓배송 · 12/22 기준",
+      "imgAlt": "내손품 스마트폰 터치 기모 방한장갑 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw9F7wEzA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "balaclava-leolex",
@@ -2142,7 +4197,30 @@
       ],
       "band": "low",
       "search": "레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 넥워머 2개",
-      "meta": "리뷰 1,303개 · 2개(1+1) · 블랙 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 1,303개 · 2개(1+1) · 블랙 · 로켓배송 · 12/23 기준",
+      "imgAlt": "레오렉스 1+1 겨울 기모 바라클라바 넥워머",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKKbU6v0K",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "vest-topboy",
@@ -2168,7 +4246,34 @@
       ],
       "band": "mid",
       "search": "TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 TC010 겨울 이너 조끼 빅사이즈",
-      "meta": "리뷰 10,257개 · 남녀공용 S~4XL · 무료배송 · 12/22 기준"
+      "meta": "리뷰 10,257개 · 남녀공용 S~4XL · 무료배송 · 12/22 기준",
+      "imgAlt": "TOPBOY 남녀공용 초경량 U넥 패딩조끼",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKKRZaZVc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "inner-armodes-ar34",
@@ -2194,7 +4299,30 @@
       ],
       "band": "low",
       "search": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34 겨울 내복",
-      "meta": "리뷰 444개 · 3매 · 기모 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 444개 · 3매 · 기모 · 로켓배송 · 12/23 기준",
+      "imgAlt": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1R3rQ2TI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "muffler-withers",
@@ -2220,7 +4348,30 @@
       ],
       "band": "low",
       "search": "위더스 플레인 체크 머플러 2종 세트 겨울 목도리",
-      "meta": "리뷰 746개 · 2종 세트 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 746개 · 2종 세트 · 로켓배송 · 12/23 기준",
+      "imgAlt": "위더스 플레인 체크 머플러 2종 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1Z5OkC2S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "wipes-magicbright",
@@ -2246,7 +4397,34 @@
       ],
       "band": "low",
       "search": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송",
-      "meta": "리뷰 7,621개 · 60g · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 7,621개 · 60g · 로켓배송 · 12/22 기준",
+      "imgAlt": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 7천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtv8LApuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "detergent-touch",
@@ -2272,7 +4450,34 @@
       ],
       "band": "low",
       "search": "터치 라이트 고농축 실내건조 세탁세제 에이프릴 2.5L 4개 대용량 빨래세제",
-      "meta": "리뷰 2,306개 · 2.5L×4개(총 10L) · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 2,306개 · 2.5L×4개(총 10L) · 로켓배송 · 12/22 기준",
+      "imgAlt": "터치 라이트 고농축 실내건조 세탁세제",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "대용량"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw2t6Okwe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "tissue-jalpul",
@@ -2298,7 +4503,30 @@
       ],
       "band": "low",
       "search": "잘풀리는집 두툼이화장지 3겹 30m 30롤 휴지 대용량",
-      "meta": "리뷰 2,490개 · 30m×30롤 · 로켓배송 · 가격 변동 가능 · 12/23 기준"
+      "meta": "리뷰 2,490개 · 30m×30롤 · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "잘풀리는집 두툼이화장지 3겹 30m 30롤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw1CViesK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "dishsoap-pongpong",
@@ -2324,7 +4552,34 @@
       ],
       "band": "low",
       "search": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개 설거지 세제",
-      "meta": "리뷰 75,775개 · 1.2L×2개(총 2.4L) · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 75,775개 · 1.2L×2개(총 2.4L) · 로켓배송 · 12/22 기준",
+      "imgAlt": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 7.5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKMpS0wKW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "softener-downy",
@@ -2350,7 +4605,34 @@
       ],
       "band": "mid",
       "search": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필 4.1L 대용량",
-      "meta": "리뷰 60,835개 · 4.1L · 로켓배송 · 가격 변동 가능 · 12/23 기준"
+      "meta": "리뷰 60,835개 · 4.1L · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 6만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKNhWaOoC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "water-suksu",
@@ -2376,7 +4658,34 @@
       ],
       "band": "low",
       "search": "석수 무라벨 생수 2L 24개 생수 대용량",
-      "meta": "리뷰 89,354개 · 2L×24개 · 로켓배송 · 가격 변동 가능 · 12/22 기준"
+      "meta": "리뷰 89,354개 · 2L×24개 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "석수 무라벨 생수 2L 24개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 8.9만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGxatMb1lk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "rice-hetbahn",
@@ -2402,7 +4711,34 @@
       ],
       "band": "mid",
       "search": "햇반 현미 흑미 보리 잡곡밥 210g 24개 즉석밥",
-      "meta": "리뷰 104,459개 · 210g×24개 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 104,459개 · 210g×24개 · 로켓배송 · 12/22 기준",
+      "imgAlt": "햇반 현미 흑미 보리 잡곡밥 210g 24개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 10만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGxa6lSjQG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null
     },
     {
       "id": "nuts-ugorabbit",
@@ -2428,7 +4764,30 @@
       ],
       "band": null,
       "search": "우고래빗 밸런스 하루견과 20g 100개 견과류",
-      "meta": "리뷰 3,364개 · 20g×100봉 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 3,364개 · 20g×100봉 · 로켓배송 · 12/22 기준",
+      "imgAlt": "우고래빗 밸런스 하루견과 20g 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGxbIRvn2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "cupbap-ottogi",
@@ -2454,7 +4813,30 @@
       ],
       "band": "mid",
       "search": "오뚜기 컵밥 계란국 포함 인기 10종 세트 2.6kg 간편식 비상식량",
-      "meta": "리뷰 3,191개 · 10종 1세트 · 2.6kg · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 3,191개 · 10종 1세트 · 2.6kg · 로켓배송 · 12/22 기준",
+      "imgAlt": "오뚜기 컵밥 계란국 포함 인기 10종 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKNZ64ks8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "chicken-hatsal",
@@ -2480,7 +4862,34 @@
       ],
       "band": null,
       "search": "햇살닭 소스 통살 닭가슴살 맛보기 10종 50개 100g 단백질 간편식",
-      "meta": "리뷰 15,607개 · 100g×50개(10종) · 무료배송 · 12/22 기준"
+      "meta": "리뷰 15,607개 · 100g×50개(10종) · 무료배송 · 12/22 기준",
+      "imgAlt": "햇살닭 소스 통살 닭가슴살 맛보기 10종 50개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKOWk6MJE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "massager-zepa",
@@ -2506,7 +4915,34 @@
       ],
       "band": "mid",
       "search": "제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물",
-      "meta": "리뷰 18,473개 · 옵션 3종 · 로켓배송 · 가격 변동 가능 · 12/23 기준"
+      "meta": "리뷰 18,473개 · 옵션 3종 · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "제스파 플러스 목어깨 등 허리 마사지기",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.8만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw3ncP6Ye",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "lactofit-plus",
@@ -2532,7 +4968,30 @@
       ],
       "band": "mid",
       "search": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p 유산균",
-      "meta": "리뷰 9,449개 · 2g×200포 · 로켓배송 · 12/22 기준"
+      "meta": "리뷰 9,449개 · 2g×200포 · 로켓배송 · 12/22 기준",
+      "imgAlt": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw37AyhJQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "bpmonitor-rosemax-mj701f",
@@ -2559,7 +5018,31 @@
       ],
       "band": "mid",
       "search": "녹십자 로즈맥스 자동 전자 혈압계 MJ701f 가정용 팔뚝형 부모님 선물 혈압측정",
-      "meta": "팔뚝형 · 커프 24~36cm · 120회 저장 · 의료기기 · 가격 변동 가능 · 12/22 기준"
+      "meta": "팔뚝형 · 커프 24~36cm · 120회 저장 · 의료기기 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIJ1ivUUS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "heater-lzen-lzhb100",
@@ -2585,7 +5068,34 @@
       ],
       "band": "mid",
       "search": "르젠 충전식 온수 찜질기 LZHB-100 GRAY 온수팩 찜질기 어깨 허리 복부",
-      "meta": "리뷰 5,260개 · 450W 충전식 · 10분 충전·2시간 사용 · 로켓배송 · 12/23 기준"
+      "meta": "리뷰 5,260개 · 450W 충전식 · 10분 충전·2시간 사용 · 로켓배송 · 12/23 기준",
+      "imgAlt": "르젠 충전식 온수 찜질기 LZHB-100",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1Xlbqgmq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "toothbrush-philips-hx4031",
@@ -2610,7 +5120,29 @@
       ],
       "band": "mid",
       "search": "필립스 소닉케어 3100 HX4031/21",
-      "meta": "리뷰 9,999개 · 12/23 기준"
+      "meta": "리뷰 9,999개 · 12/23 기준",
+      "imgAlt": "필립스 소닉케어 3100 HX4031/21",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH85NpjYDQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "waterflosser-aquapick-aq207",
@@ -2635,7 +5167,29 @@
       ],
       "band": "mid",
       "search": "아쿠아픽 구강세정기 AQ-207",
-      "meta": "리뷰 578개 · 12/23 기준"
+      "meta": "리뷰 578개 · 12/23 기준",
+      "imgAlt": "아쿠아픽 구강세정기 AQ-207",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH87TKRp80",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     },
     {
       "id": "toothbrush-oralb-pro1000",
@@ -2660,7 +5214,29 @@
       ],
       "band": "mid",
       "search": "오랄비 전동칫솔 Pro 1000",
-      "meta": "리뷰 4,348개 · 12/23 기준"
+      "meta": "리뷰 4,348개 · 12/23 기준",
+      "imgAlt": "오랄비 전동칫솔 Pro 1000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcg5MSJau",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null
     }
   ],
   "info": [
@@ -2694,6 +5270,34 @@
           "label": "티스토리",
           "url": "https://jjs0114-pick.tistory.com/12"
         }
+      ],
+      "imgAlt": "겨울 난방비 보일러 설정법",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "순수 정보"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "구글 블로거",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/blog-post.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "티스토리",
+          "url": "https://jjs0114-pick.tistory.com/12",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "winter"
       ]
     },
     {
@@ -2726,6 +5330,35 @@
           "label": "티스토리",
           "url": "https://jjs0114-pick.tistory.com/13"
         }
+      ],
+      "imgAlt": "전기세 대기전력 차단",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "순수 정보"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "구글 블로거",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/blog-post_22.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "티스토리",
+          "url": "https://jjs0114-pick.tistory.com/13",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "cleaning",
+        "winter"
       ]
     },
     {
@@ -2758,6 +5391,34 @@
           "label": "쇼츠",
           "url": "https://youtube.com/shorts/N2DM0w67GPE"
         }
+      ],
+      "imgAlt": "12월 수출 789억 달러",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "경제 이슈"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "심층 글",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/12-120-789-498-4.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/N2DM0w67GPE",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "digital"
       ]
     },
     {
@@ -2790,6 +5451,34 @@
           "label": "쇼츠",
           "url": "https://youtube.com/shorts/yp3J7_jPAe0"
         }
+      ],
+      "imgAlt": "연말정산 13월의 월급",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "절약·세금"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "글 보기",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/13-12-31-2026.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/yp3J7_jPAe0",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "daily"
       ]
     }
   ]
