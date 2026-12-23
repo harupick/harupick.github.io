@@ -1268,7 +1268,7 @@
   <section class="hero-wrap" id="heroSection" aria-label="今日对决">
     <div class="hero" id="heroCard">
       <div class="hero-track" id="heroTrack" role="group" aria-label="今日对决 — 左右滑动查看" tabindex="0">
-        <article class="hero-slide is-today" data-hero-slide="2" data-hero-pair="mc607b,wl05" aria-roledescription="slide" aria-label="今日对决">
+        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="mc607b,wl05" aria-roledescription="slide" aria-label="今日对决">
           <div class="hero-copy">
             <span class="hero-kicker">TODAY'S VERSUS · 2026.12.23</span>
             <h1>小空间吸尘器：<br><span class="hl">有线 MC607B</span> vs <span class="hl">无线 WL05</span></h1>
@@ -1296,9 +1296,9 @@
       <button class="hero-arrow hero-arrow-next" id="heroNext" type="button" aria-label="下一组对决">›</button>
     </div>
     <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="对决幻灯片">
-      <button class="c-dot" type="button" role="tab" data-hero-go="0" aria-label="对决 1 / 6"></button>
+      <button class="c-dot active" type="button" role="tab" data-hero-go="0" aria-label="今日对决" aria-current="true"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="对决 2 / 6"></button>
-      <button class="c-dot active" type="button" role="tab" data-hero-go="2" aria-label="Today's Versus" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="2" aria-label="对决 3 / 6"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="对决 4 / 6"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="对决 5 / 6"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="对决 6 / 6"></button>
@@ -2865,18 +2865,23 @@
     heroIso = info.iso;
     const n = HERO_PAIRS.length;
     const todayIdx = ((info.dayNum % n) + n) % n;
-    heroTodayIdx = todayIdx;
+    /* 今日对决始终位于第 0 张（最前）— 今天 → 昨天 → 前天 → … */
+    const order = HERO_PAIRS.map((p, i) => HERO_PAIRS[(todayIdx - i + n) % n]);
+    heroTodayIdx = 0;
     const track = $("#heroTrack");
-    if(track) track.innerHTML = HERO_PAIRS.map((p, i) => heroSlideMarkup(p, i, todayIdx, info)).join("");
+    if(track){
+      track.innerHTML = order.map((p, i) => heroSlideMarkup(p, i, 0, info)).join("");
+      track.scrollLeft = 0;
+    }
     const dots = $("#heroDots");
     if(dots){
-      dots.innerHTML = HERO_PAIRS.map((p, i) => '<button class="c-dot' + (i === todayIdx ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === todayIdx ? '今日对决' : '对决 ' + (i + 1) + ' / ' + n) + '"' + (i === todayIdx ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
+      dots.innerHTML = order.map((p, i) => '<button class="c-dot' + (i === 0 ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '今日对决' : '对决 ' + (i + 1) + ' / ' + n) + '"' + (i === 0 ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
     }
     const pair = HERO_PAIRS[todayIdx];
     heroEl.setAttribute("data-hero-pair", heroCmpVal(pair));
     heroEl.setAttribute("data-hero-date", info.iso);
-    heroActiveIdx = todayIdx;
-    heroScrollTo(todayIdx, false);
+    heroActiveIdx = 0;
+    heroScrollTo(0, false);
     return pair;
   }
   function initHeroCarousel(){

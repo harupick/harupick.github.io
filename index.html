@@ -2315,7 +2315,7 @@
   <section class="hero-wrap" id="heroSection" aria-label="오늘의 맞대결">
     <div class="hero" id="heroCard">
       <div class="hero-track" id="heroTrack" role="group" aria-label="오늘의 맞대결 — 좌우로 넘겨 보세요" tabindex="0">
-        <article class="hero-slide is-today" data-hero-slide="6" data-hero-pair="humidifier-rd210,airpurifier-samsung" aria-roledescription="slide" aria-label="오늘의 맞대결">
+        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="humidifier-rd210,airpurifier-samsung" aria-roledescription="slide" aria-label="오늘의 맞대결">
           <div class="hero-copy">
             <span class="hero-kicker">TODAY'S VERSUS · 2026.12.23</span>
             <h1>겨울 실내,<br><span class="hl">가습기 4L</span> vs <span class="hl">공기청정기</span></h1>
@@ -2343,13 +2343,13 @@
       <button class="hero-arrow hero-arrow-next" id="heroNext" type="button" aria-label="다음 맞대결">›</button>
     </div>
     <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="맞대결 슬라이드 선택">
-      <button class="c-dot" type="button" role="tab" data-hero-go="0" aria-label="맞대결 1 / 7 보기"></button>
+      <button class="c-dot active" type="button" role="tab" data-hero-go="0" aria-label="오늘의 맞대결 보기" aria-current="true"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="맞대결 2 / 7 보기"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="2" aria-label="맞대결 3 / 7 보기"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="맞대결 4 / 7 보기"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="맞대결 5 / 7 보기"></button>
       <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="맞대결 6 / 7 보기"></button>
-      <button class="c-dot active" type="button" role="tab" data-hero-go="6" aria-label="오늘의 맞대결 보기" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="6" aria-label="맞대결 7 / 7 보기"></button>
     </div>
   </section>
 
@@ -4975,18 +4975,23 @@
     heroIso = info.iso;
     const n = HERO_PAIRS.length;
     const todayIdx = ((info.dayNum % n) + n) % n;
-    heroTodayIdx = todayIdx;
+    /* 오늘의 맞대결이 항상 슬라이드 0(맨앞) — 오늘 → 어제 → 그제 → … 순으로 회전 정렬 */
+    const order = HERO_PAIRS.map((p, i) => HERO_PAIRS[(todayIdx - i + n) % n]);
+    heroTodayIdx = 0;
     const track = $("#heroTrack");
-    if(track) track.innerHTML = HERO_PAIRS.map((p, i) => heroSlideMarkup(p, i, todayIdx, info)).join("");
+    if(track){
+      track.innerHTML = order.map((p, i) => heroSlideMarkup(p, i, 0, info)).join("");
+      track.scrollLeft = 0;
+    }
     const dots = $("#heroDots");
     if(dots){
-      dots.innerHTML = HERO_PAIRS.map((p, i) => '<button class="c-dot' + (i === todayIdx ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === todayIdx ? '오늘의 맞대결 보기' : '맞대결 ' + (i + 1) + ' / ' + n + ' 보기') + '"' + (i === todayIdx ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
+      dots.innerHTML = order.map((p, i) => '<button class="c-dot' + (i === 0 ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '맞대결 ' + (i + 1) + ' / ' + n + ' 보기') + '"' + (i === 0 ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
     }
     const pair = HERO_PAIRS[todayIdx];
     heroEl.setAttribute("data-hero-pair", heroCmpVal(pair));
     heroEl.setAttribute("data-hero-date", info.iso);
-    heroActiveIdx = todayIdx;
-    heroScrollTo(todayIdx, false);
+    heroActiveIdx = 0;
+    heroScrollTo(0, false);
     return pair;
   }
   (function initHeroCarousel(){
