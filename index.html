@@ -1508,7 +1508,7 @@
   }
   .sort-sel:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(37,99,235,.12); }
 
-  .cat-nav { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; }
+  .cat-nav { display: flex; justify-content: flex-start; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; padding-left: 0; scroll-padding-left: 12px; -webkit-overflow-scrolling: touch; }
   .cat-nav::-webkit-scrollbar { display: none; }
   .nav-tab {
     flex: 0 0 auto; position: relative; background: none; border: 0; padding: 10px 1px 12px;
@@ -1562,6 +1562,10 @@
   .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-badge { position: absolute; top: 14px; left: 14px; background: var(--ink); color: #fff; font-size: 11px; font-weight: 800; padding: 6px 11px; border-radius: 999px; box-shadow: 0 4px 14px rgba(15,23,42,.25); }
   .ad-badge { position: absolute; top: 14px; right: 14px; background: rgba(255,255,255,.9); color: var(--ink-2); font-size: 10px; font-weight: 700; padding: 4px 8px; border-radius: 7px; border: 1px solid rgba(15,23,42,.08); }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hero-pill { display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 800; line-height: 1.35; padding: 4px 9px; border-radius: 8px; letter-spacing: -0.01em; white-space: normal; }
+  .hero-pill.rec { background: var(--green-soft); color: #065F46; border: 1px solid #A7F3D0; }
+  .hero-pill.pass { background: #FFF7ED; color: #9A3412; border: 1px solid #FED7AA; }
 
   /* ============ Buttons ============ */
   .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -1737,6 +1741,10 @@
   .p-pill.info { background: var(--green); color: #fff; }
   .p-pill.pick { background: var(--accent); color: #fff; }
   .p-pill.newhot { background: #DC2626; color: #fff; }
+  .p-award-row { display: flex; flex-wrap: wrap; gap: 5px; }
+  .p-award { display: inline-flex; align-items: center; font-size: 11px; font-weight: 800; line-height: 1.3; padding: 3px 8px; border-radius: 7px; letter-spacing: -0.01em; white-space: nowrap; }
+  .p-award.rev { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .p-award.price { color: #065F46; background: var(--green-soft); border: 1px solid #A7F3D0; }
   .ad-tag {
     font-size: 10px; font-weight: 700; padding: 4px 7px; border-radius: 7px;
     background: rgba(15,23,42,.66); color: #fff; letter-spacing: .02em; white-space: nowrap;
@@ -1942,6 +1950,15 @@
   .cmp-note { padding: 12px 20px 0; margin: 0; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
   .cmp-preview { margin: 0 20px 10px; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); border: 1px solid #DBE8FF; font-size: 12px; line-height: 1.55; color: var(--accent-ink); font-weight: 700; }
   .cmp-preview[hidden] { display: none; }
+  .cmp-total { margin: 0 20px 10px; padding: 11px 14px; border-radius: 12px; background: var(--green-soft); border: 1px solid #A7F3D0; display: flex; flex-direction: column; gap: 3px; }
+  .cmp-total[hidden] { display: none; }
+  .cmp-total-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 7px; font-size: 13px; color: var(--ink-2); font-weight: 700; line-height: 1.45; }
+  .cmp-total-main b { font-size: 17px; font-weight: 800; color: var(--green); letter-spacing: -0.02em; }
+  .cmp-total-sub { font-size: 11px; color: var(--sub); font-weight: 600; line-height: 1.5; }
+  .cmp-tools { display: flex; padding: 12px 20px 0; }
+  .cmp-copy { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 42px; padding: 0 16px; border-radius: 12px; border: 1px solid #DBE8FF; background: var(--accent-soft); color: var(--accent-ink); font-size: 13px; font-weight: 800; white-space: nowrap; transition: background .15s, border-color .15s; }
+  .cmp-copy:hover { background: #E2EDFF; border-color: var(--accent); }
+  .cmp-badge.shared { background: var(--accent-soft); border-color: #DBE8FF; color: var(--accent-ink); }
   .cmp-badge.example { background: var(--accent); border-color: var(--accent); color: #fff; }
   .cmp-prev-actions { display: flex; flex-direction: column; gap: 6px; margin-top: 2px; }
   .cmp-add, .cmp-open { display: inline-flex; align-items: center; justify-content: center; height: 34px; padding: 0 10px; border-radius: 9px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
@@ -1968,7 +1985,11 @@
   .loc-chip b { font-weight: 800; margin-left: 2px; }
   .nav-tab.menu-tab { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; color: var(--ink); }
   .nav-tab.menu-tab .menu-ico { font-size: 13px; line-height: 1; }
-  @media (max-width: 520px) { .cat-nav { gap: 17px; } .nav-tab { font-size: 13.5px; } }
+  @media (max-width: 760px) {
+    .cat-nav { justify-content: flex-start; padding-left: 12px; padding-right: 12px; scroll-padding-left: 12px; margin-left: -12px; margin-right: -12px; gap: 17px; }
+    .nav-tab { scroll-snap-align: start; }
+  }
+  @media (max-width: 520px) { .cat-nav { gap: 15px; } .nav-tab { font-size: 13.5px; } }
   @media (min-width: 980px) { .cat-grid { grid-template-columns: repeat(4, 1fr); } }
   .cat-tile .ct-name { font-size: 13px; }
   /* Category menu board */
@@ -2041,6 +2062,12 @@
   }
   .dm-con::before { content: ""; position: absolute; left: 7px; top: 14px; bottom: 14px; width: 2.5px; border-radius: 2px; background: #F59E0B; opacity: .85; }
   .dm-con[hidden], .dm-rel[hidden] { display: none; }
+  .dm-pill { display: inline-flex; align-items: center; font-size: 11px; font-weight: 800; line-height: 1.3; padding: 2px 7px; border-radius: 6px; margin-right: 2px; white-space: nowrap; vertical-align: middle; }
+  .dm-pill.rec { color: #065F46; background: #D1FAE5; border: 1px solid #A7F3D0; }
+  .dm-pill.pass { color: #9A3412; background: #FFEDD5; border: 1px solid #FED7AA; }
+  .dm-pill.weak { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .dm-con-line + .dm-con-line { margin-top: 7px; padding-top: 7px; border-top: 1px dashed #FDE68A; }
+  .dm-con-weak .dm-pill-txt { color: #92400E; }
   .dm-rel { font-size: 12.5px; line-height: 1.7; color: var(--sub); font-weight: 600; }
   .dm-rel .rel-link { font-size: 12.5px; }
 
@@ -2236,23 +2263,24 @@
   <!-- Hero -->
   <section class="hero" id="heroSection">
     <div class="hero-copy">
-      <span class="hero-kicker">TODAY'S PICK · 2026.12.22</span>
-      <h1>원룸 청소기,<br><span class="hl">유선 MC607B</span> vs <span class="hl">무선 WL05</span></h1>
-      <p class="hero-lead">메인 바닥 청소면 <strong>유선(13,000Pa)</strong>, 소파·책상 부스러기 보조면 <strong>무선(0.65kg)</strong>. 스펙·전기세까지 계산해 비교했어요.</p>
-      <div class="hero-compare">
-        <div class="hc-item"><span class="hc-tag">유선</span><strong>21,990원</strong><small>월 전기세 약 600원<br>(하루 10분·30일 기준)</small></div>
+      <span class="hero-kicker" id="heroKicker">TODAY'S VERSUS · 2026.12.23</span>
+      <h1 id="heroTitle">겨울 실내,<br><span class="hl">가습기 4L</span> vs <span class="hl">공기청정기</span></h1>
+      <p class="hero-lead" id="heroLead">건조한 밤엔 <strong>4L 가습기(23,690원)</strong>, 미세먼지가 걱정이면 <strong>33.1㎡ 공기청정기(190,000원)</strong>. 예산 차이부터 비교했어요.</p>
+      <div class="hero-compare" id="heroCompare">
+        <div class="hc-item"><span class="hc-tag">A · 가습기</span><strong>23,690원</strong><small>4L 대용량 · 최대 16시간</small></div>
         <span class="hc-vs">VS</span>
-        <div class="hc-item"><span class="hc-tag">무선</span><strong>27,990원</strong><small>월 전기세 약 40원<br>(월 8회 충전·5W 기준)</small></div>
+        <div class="hc-item"><span class="hc-tag">B · 공기청정기</span><strong>190,000원</strong><small>33.1㎡ · 그레이지+어스브라운</small></div>
       </div>
-      <div class="btn-row">
-        <a class="btn primary" href="https://link.coupang.com/a/jGlZI1kTQG" target="_blank" rel="sponsored noopener noreferrer">유선 가격 확인</a>
-        <a class="btn primary" href="https://link.coupang.com/a/jGl2m8wvT2" target="_blank" rel="sponsored noopener noreferrer">무선 가격 확인</a>
-        <a class="btn" href="https://jjs0114-pick.tistory.com/14" target="_blank" rel="noopener">비교표</a>
+      <div class="hero-pills" id="heroPills"><span class="hero-pill rec">👍 이런 분께 추천 · 건조한 원룸 침실엔 가습기</span><span class="hero-pill pass">👎 이럴 땐 패스 · 가열식·통세척 선호면 다른 가습기</span></div>
+      <div class="btn-row" id="heroBtns">
+        <a class="btn primary" href="https://link.coupang.com/a/jBCZPsyiKP" target="_blank" rel="sponsored noopener noreferrer">A 가격 확인</a>
+        <a class="btn primary" href="https://link.coupang.com/a/jGttS5TRwy" target="_blank" rel="sponsored noopener noreferrer">B 가격 확인</a>
+        <a class="btn" href="?cmp=humidifier-rd210,airpurifier-samsung" data-hero-cmp="humidifier-rd210,airpurifier-samsung">비교표</a>
       </div>
     </div>
     <div class="hero-media">
-      <img src="img/vacuum.jpg" alt="원룸 청소기 유선 vs 무선">
-      <span class="hero-badge">오늘의 픽 TOP 1</span>
+      <img id="heroImg" src="img/humidifier.jpg" alt="겨울 실내 가습기 vs 공기청정기">
+      <span class="hero-badge" id="heroBadge">오늘의 맞대결</span>
       <span class="ad-badge">광고 포함</span>
     </div>
   </section>
@@ -2386,8 +2414,8 @@
     <section class="home-sec today-pick" id="todayPick" aria-labelledby="todayPickTitle">
       <div class="sec-head">
         <div>
-          <span class="sec-kicker">TODAY'S PICK · DAILY ROTATION</span>
-          <h2 id="todayPickTitle">✨ 오늘의 픽 · <span class="tp-date" id="todayPickDate">12월 23일 (수)</span></h2>
+          <span class="sec-kicker">DAILY PICKS · 4 CATEGORIES</span>
+          <h2 id="todayPickTitle">✨ 오늘의 추천 4선 · <span class="tp-date" id="todayPickDate">12월 23일 (수)</span></h2>
           <p class="sec-sub">매일 자정(KST) 날짜 기준으로 다른 카테고리에서 4종을 새로 뽑아요 · 매일 자정에 자동으로 바뀝니다</p>
         </div>
       </div>
@@ -2397,7 +2425,7 @@
         <article class="tp-card"><button class="tp-open" type="button" data-open="charger-sinjimoru" aria-label="신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기, CCR_1PD 자세히 보기"><span class="tp-thumb"><img src="img/charger-sinjimoru.jpg" alt="" loading="lazy"></span><span class="tp-body"><span class="tp-cat">차량·캠핑·아웃도어</span><span class="tp-title">신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기, CCR_1PD</span><span class="tp-price">9,900원</span><span class="tp-con">단점: 시거잭 전용(차량에서만 사용) · 패스: 집·사무실 멀티 충전기 필요 시</span><span class="tp-more">자세히 보기 →</span></span></button></article>
         <article class="tp-card"><button class="tp-open" type="button" data-open="hygrometer-bruma-bt11" aria-label="브루마 온습도계 BT11 + 건전지 자세히 보기"><span class="tp-thumb"><img src="img/hygrometer-bruma-bt11.jpg" alt="" loading="lazy"></span><span class="tp-body"><span class="tp-cat">난방·계절가전</span><span class="tp-title">브루마 온습도계 BT11 + 건전지</span><span class="tp-price">7,110</span><span class="tp-unit">개당 7,110원 · 건전지 포함</span><span class="tp-con">단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음</span><span class="tp-more">자세히 보기 →</span></span></button></article>
       </div>
-      <p class="tp-note">카드를 누르면 상세 설명과 구매 링크가 열려요. 오늘의 픽은 날짜(한국시간)로 정해지며, 같은 날에는 누가 봐도 같은 조합이에요.</p>
+      <p class="tp-note">카드를 누르면 상세 설명과 구매 링크가 열려요. 오늘의 추천 4선은 날짜(한국시간)로 정해지며, 같은 날에는 누가 봐도 같은 조합이에요.</p>
     </section>
 
     <!-- Best 6 by real review count -->
@@ -4403,8 +4431,12 @@
       <button class="modal-close" type="button" data-close aria-label="닫기" style="position:absolute;top:12px;right:12px">✕</button>
     </div>
     <p class="cmp-preview" id="cmpPreview" hidden></p>
+    <div class="cmp-total" id="cmpTotal" hidden></div>
     <div class="cmp-scroll">
       <table class="cmp-table" id="cmpTable"></table>
+    </div>
+    <div class="cmp-tools">
+      <button class="cmp-copy" id="cmpCopy" type="button">🔗 비교표 링크 복사</button>
     </div>
     <p class="cmp-note">최대 4개까지 나란히 비교할 수 있어요. <span id="cmpMore" hidden></span> 가격·리뷰 수는 각 카드에 표기된 확인일 기준이며 변동될 수 있어요.</p>
   </div>
@@ -4513,6 +4545,9 @@
   const compareTable = $("#cmpTable");
   const cmpMore = $("#cmpMore");
   const cmpPreview = $("#cmpPreview");
+  const cmpTotal = $("#cmpTotal");
+  const cmpCopy = $("#cmpCopy");
+  const cmpTitle = $("#cmpTitle");
   const toTop = $("#toTop");
 
   const TAB_LABEL = Object.assign({ home: "홈", all: "전체 상품", saved: "찜한 상품" }, CAT_NAME);
@@ -4525,11 +4560,13 @@
   let bestMode = false;
   let currentDetailId = null;
   let compareOpen = false;
+  let sharedCompareIds = null;
+  let currentCompareIds = [];
   let lastFocus = null;
 
   function esc(s){ return String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])); }
   function isSaved(id){ return store.get("save:" + id) === "1"; }
-  function numAttr(v){ const n = parseFloat(v); return Number.isFinite(n) ? n : null; }
+  function numAttr(v){ if(v === null || v === undefined) return null; const s = String(v).replace(/,/g, "").trim(); if(!s) return null; const n = parseFloat(s); return Number.isFinite(n) ? n : null; }
   function countByCat(key){ return cards.filter(c => c.dataset.cat === key).length; }
 
   /* ---------- Home curation: clone the canonical cards ---------- */
@@ -4658,8 +4695,97 @@
     grid.setAttribute("data-date", info.iso);
   }
   renderTodayPick();
-  setInterval(() => { if(kstToday().iso !== todayPickIso) renderTodayPick(); }, 60000);
+  setInterval(() => { if(kstToday().iso !== todayPickIso){ renderTodayPick(); renderHero(); } }, 60000);
   window.hpTodayPick = { picks: todayPickIds, render: renderTodayPick, kst: kstToday };
+
+  /* ---------- ✨ 메인 히어로: KST 날짜 시드 일일 A vs B 비교 ---------- */
+  const HERO_PAIRS = [
+    { a: "mc607b", b: "wl05", head: "원룸 청소기,", shortA: "유선 MC607B", shortB: "무선 WL05", tags: ["유선", "무선"],
+      lead: "메인 바닥 청소면 <strong>유선(13,000Pa)</strong>, 소파·책상 부스러기 보조면 <strong>무선(0.65kg)</strong>. 스펙·전기세까지 계산해 비교했어요.",
+      rec: "원룸 메인 바닥 청소엔 유선", pass: "넓은 집·간편 청소엔 무선" },
+    { a: "mat-hanil", b: "mat-hanil101", head: "겨울 난방,", shortA: "전기요 150W", shortB: "전기방석 20W", tags: ["전기요", "전기방석"],
+      lead: "침대 전체는 <strong>150W 전기요</strong>, 의자·책상 앞 한 자리는 <strong>20W 전기방석</strong>. 전기세 차이까지 함께 비교했어요.",
+      rec: "침대 전체 난방엔 전기요", pass: "한 자리만 20W로 아끼려면 전기방석" },
+    { a: "airfryer-oyeah", b: "microwave-cuckoo", head: "자취 주방,", shortA: "에어프라이어 5L", shortB: "전자레인지 20L", tags: ["에어프라이어", "전자레인지"],
+      lead: "튀김·구이가 많으면 <strong>5L 에어프라이어(49,800원)</strong>, 데우기 중심이면 <strong>20L 전자레인지(54,560원)</strong>.",
+      rec: "튀김·구이 자주 하면 에어프라이어", pass: "데우기 위주면 전자레인지" },
+    { a: "powerbank-spidy-10000", b: "charger-gan65-goodvalue", head: "외출·책상 충전,", shortA: "보조배터리 10,000mAh", shortB: "GaN 65W 충전기", tags: ["보조배터리", "충전기"],
+      lead: "밖에서 폰만 충전하면 <strong>10,000mAh 보조배터리(12,990원)</strong>, 노트북·태블릿까지 챙기면 <strong>65W GaN 충전기(16,900원)</strong>.",
+      rec: "가볍게 들고 다니면 보조배터리", pass: "노트북까지 충전하면 65W 충전기" },
+    { a: "water-suksu", b: "rice-hetbahn", head: "생필품 장보기,", shortA: "생수 2L×24", shortB: "햇반 210g×24", tags: ["생수", "햇반"],
+      lead: "생수는 2L 24병 <strong>13,520원(100ml당 약 28원)</strong>, 한 끼는 210g 24개 <strong>26,770원(1개당 약 1,115원)</strong>. 단위가격으로 비교했어요.",
+      rec: "물·한 끼 단가를 낮추려면", pass: "휴대용 소용량만 필요하면 소포장" },
+    { a: "mouse-logitech-m331", b: "monitorlight-homeplanet", head: "책상 장비,", shortA: "무소음 마우스", shortB: "모니터 조명", tags: ["마우스", "모니터 조명"],
+      lead: "밤 작업 소음을 줄이려면 <strong>무소음 무선 마우스(24,870원)</strong>, 눈 피로를 덜려면 <strong>모니터 조명(16,730원)</strong>.",
+      rec: "밤 작업 소음·눈 피로엔", pass: "게임용 고성능 마우스가 필요하면 패스" },
+    { a: "humidifier-rd210", b: "airpurifier-samsung", head: "겨울 실내,", shortA: "가습기 4L", shortB: "공기청정기", tags: ["가습기", "공기청정기"],
+      lead: "건조한 밤엔 <strong>4L 가습기(23,690원)</strong>, 미세먼지가 걱정이면 <strong>33.1㎡ 공기청정기(190,000원)</strong>. 예산 차이부터 비교했어요.",
+      rec: "건조한 원룸 침실엔 가습기", pass: "가열식·통세척 선호면 다른 가습기" }
+  ];
+  let heroIso = null;
+  function heroPriceText(c){
+    const el = c.querySelector(".p-price");
+    let t = el ? el.textContent.trim() : "";
+    if(/^\d[\d,]*$/.test(t)) t += "원";
+    return t;
+  }
+  function heroSpec(c){
+    const u = c.querySelector(".p-unit");
+    if(u && u.textContent.trim()) return u.textContent.trim();
+    const meta = c.querySelector(".p-meta");
+    if(!meta) return "";
+    const parts = meta.textContent.split("·").map(s => s.trim()).filter(Boolean)
+      .filter(s => !/^리뷰\s/.test(s) && !/^\d+\/\d+\s*기준$/.test(s) && s.indexOf("가격 변동") === -1 && s.indexOf("로켓배송") === -1);
+    return parts.slice(0, 3).join(" · ");
+  }
+  function heroSpecHtml(c){
+    const s = heroSpec(c);
+    const i = s.indexOf(" (");
+    if(i > 0) return esc(s.slice(0, i)) + "<br>" + esc(s.slice(i + 1));
+    return esc(s);
+  }
+  function renderHero(){
+    const heroEl = $("#heroSection");
+    if(!heroEl) return null;
+    const info = kstToday();
+    heroIso = info.iso;
+    const pair = HERO_PAIRS[info.dayNum % HERO_PAIRS.length];
+    const a = cardById.get(pair.a), b = cardById.get(pair.b);
+    if(!a || !b) return pair;
+    const kicker = $("#heroKicker");
+    if(kicker) kicker.textContent = "TODAY'S VERSUS · " + info.iso.replace(/-/g, ".");
+    const title = $("#heroTitle");
+    if(title) title.innerHTML = esc(pair.head) + "<br><span class=\"hl\">" + esc(pair.shortA) + "</span> vs <span class=\"hl\">" + esc(pair.shortB) + "</span>";
+    const lead = $("#heroLead");
+    if(lead) lead.innerHTML = pair.lead;
+    const cmp = $("#heroCompare");
+    if(cmp){
+      cmp.innerHTML = '<div class="hc-item"><span class="hc-tag">A · ' + esc(pair.tags[0]) + '</span><strong>' + esc(heroPriceText(a)) + '</strong><small>' + heroSpecHtml(a) + '</small></div>'
+        + '<span class="hc-vs">VS</span>'
+        + '<div class="hc-item"><span class="hc-tag">B · ' + esc(pair.tags[1]) + '</span><strong>' + esc(heroPriceText(b)) + '</strong><small>' + heroSpecHtml(b) + '</small></div>';
+    }
+    const pills = $("#heroPills");
+    if(pills) pills.innerHTML = '<span class="hero-pill rec">👍 이런 분께 추천 · ' + esc(pair.rec) + '</span><span class="hero-pill pass">👎 이럴 땐 패스 · ' + esc(pair.pass) + '</span>';
+    const la = cardLinks(a).filter(l => l.primary)[0] || cardLinks(a)[0];
+    const lb = cardLinks(b).filter(l => l.primary)[0] || cardLinks(b)[0];
+    const cmpVal = pair.a + "," + pair.b;
+    const btns = $("#heroBtns");
+    if(btns){
+      btns.innerHTML = '<a class="btn primary" href="' + esc(la ? la.href : "#") + '" target="_blank" rel="sponsored noopener noreferrer">A 가격 확인</a>'
+        + '<a class="btn primary" href="' + esc(lb ? lb.href : "#") + '" target="_blank" rel="sponsored noopener noreferrer">B 가격 확인</a>'
+        + '<a class="btn" href="?cmp=' + esc(cmpVal) + '" data-hero-cmp="' + esc(cmpVal) + '">비교표</a>';
+    }
+    const img = $("#heroImg");
+    if(img){
+      const ia = a.querySelector(".p-thumb img"), ib = b.querySelector(".p-thumb img");
+      img.src = ia ? ia.getAttribute("src") : "";
+      img.alt = (ia ? ia.alt : "") + " vs " + (ib ? ib.alt : "") + " 비교";
+    }
+    heroEl.setAttribute("data-hero-pair", cmpVal);
+    heroEl.setAttribute("data-hero-date", info.iso);
+    return pair;
+  }
+  window.hpHero = { pairs: HERO_PAIRS, render: renderHero, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length] };
 
   /* ---------- Category grid & menu board ---------- */
   function tileMarkup(cat, cls){
@@ -4696,6 +4822,43 @@
     b.innerHTML = html;
   }
 
+  /* ---------- Auto category awards: 리뷰 1위 · 가장 저렴 (static DOM 자동 계산) ---------- */
+  function applyCategoryAwards(){
+    const byCat = new Map();
+    cards.forEach(c => {
+      if(c.dataset.kind === "info" || c.dataset.cat === "info") return;
+      const k = c.dataset.cat;
+      if(!byCat.has(k)) byCat.set(k, []);
+      byCat.get(k).push(c);
+    });
+    byCat.forEach(group => {
+      if(group.length < 2) return;
+      let maxRev = null, minPrice = null;
+      group.forEach(c => {
+        const r = numAttr(c.dataset.reviews);
+        if(r !== null && r > 0 && (maxRev === null || r > maxRev)) maxRev = r;
+        const p = numAttr(c.dataset.price);
+        if(p !== null && (minPrice === null || p < minPrice)) minPrice = p;
+      });
+      const revSet = new Set(maxRev !== null ? group.filter(c => numAttr(c.dataset.reviews) === maxRev) : []);
+      // 같은 상품이 두 배지를 모두 받으면 리뷰 1위만 표시한다.
+      const priceWinners = minPrice !== null ? group.filter(c => numAttr(c.dataset.price) === minPrice && !revSet.has(c)) : [];
+      group.forEach(c => {
+        const pills = [];
+        if(revSet.has(c)) pills.push('<span class="p-award rev">리뷰 1위</span>');
+        else if(priceWinners.indexOf(c) !== -1) pills.push('<span class="p-award price">가장 저렴</span>');
+        if(!pills.length || c.querySelector(".p-award-row")) return;
+        const info = c.querySelector(".p-info");
+        const title = c.querySelector(".p-title");
+        if(!info || !title) return;
+        const row = document.createElement("div");
+        row.className = "p-award-row";
+        row.innerHTML = pills.join("");
+        title.insertAdjacentElement("afterend", row);
+      });
+    });
+  }
+
   /* ---------- Saved & compare bar ---------- */
   function updateSavedUI(){
     $$("[data-save]").forEach(btn => {
@@ -4721,7 +4884,10 @@
         return '<img src="' + esc(img.getAttribute("src")) + '" alt="">';
       }).join("") + (savedCards.length > 4 ? '<span class="cb-more">+' + (savedCards.length - 4) + "</span>" : "");
       cbCompare.disabled = savedCards.length < 2;
-      cbHint.textContent = savedCards.length < 2 ? "1개 더 고르면 나란히 비교할 수 있어요" : "눌러서 나란히 비교하기";
+      const savedTotal = computeTotal(savedCards);
+      cbHint.textContent = savedCards.length < 2
+        ? "1개 더 고르면 나란히 비교할 수 있어요"
+        : (savedTotal.priced ? "예상 총액 약 " + savedTotal.sum.toLocaleString("ko-KR") + "원 · 눌러서 나란히 비교하기" : "눌러서 나란히 비교하기");
     }
     if(currentDetailId) syncDetailSave();
     if(compareOpen) renderCompare();
@@ -4925,7 +5091,7 @@
     if(!m) return;
     m.classList.remove("open");
     m.setAttribute("aria-hidden", "true");
-    if(m === compareModal) compareOpen = false;
+    if(m === compareModal){ compareOpen = false; clearCmpParam(); }
     if(m === detailModal){ const wasId = currentDetailId; currentDetailId = null; clearProductHash(wasId); }
     if(!document.querySelector(".modal.open")) document.body.classList.remove("modal-open");
     if(lastFocus && lastFocus.focus){ try { lastFocus.focus(); } catch(e){} }
@@ -4934,7 +5100,15 @@
     if(!menuModal) return;
     openModal(menuModal);
   }
-  function openCompareModal(){
+  function openCompareModal(sharedIds){
+    sharedCompareIds = (Array.isArray(sharedIds) && sharedIds.length) ? sharedIds.slice(0, 4) : null;
+    if(sharedCompareIds){
+      try {
+        const u = new URL(location.href);
+        u.searchParams.set("cmp", sharedCompareIds.join(","));
+        history.replaceState(null, "", u.pathname + u.search.replace(/%2C/gi, ",") + u.hash);
+      } catch(e){}
+    }
     compareOpen = true;
     renderCompare();
     openModal(compareModal);
@@ -4976,7 +5150,8 @@
     dmImg.src = img.getAttribute("src");
     dmImg.alt = img.alt;
     const badges = card.querySelector(".p-badges");
-    $("#dmBadges").innerHTML = badges ? badges.innerHTML : "";
+    const awards = card.querySelector(".p-award-row");
+    $("#dmBadges").innerHTML = (badges ? badges.innerHTML : "") + (awards ? awards.innerHTML : "");
     $("#dmCat").textContent = card.querySelector(".p-cat").textContent;
     $("#dmTitle").textContent = card.querySelector(".p-title").textContent;
     const pEl = card.querySelector(".p-price");
@@ -4994,12 +5169,21 @@
     else { dmTags.innerHTML = ""; dmTags.className = "p-tags hidden"; }
     const fit = card.querySelector(".p-fit");
     const dmFit = $("#dmFit");
-    if(fit){ dmFit.textContent = fit.textContent; dmFit.hidden = false; }
+    if(fit){
+      dmFit.innerHTML = '<span class="dm-pill rec">👍 이런 분께 추천</span> <span class="dm-pill-txt">' + esc(fit.textContent) + '</span>';
+      dmFit.hidden = false;
+    }
     else { dmFit.hidden = true; }
     const dmCon = $("#dmCon");
     if(dmCon){
       const con = card.dataset.con || "";
-      dmCon.textContent = con;
+      const cm = con.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
+      if(cm){
+        dmCon.innerHTML = '<div class="dm-con-line"><span class="dm-pill pass">👎 이럴 땐 패스</span> <span class="dm-pill-txt">' + esc(cm[2]) + '</span></div>'
+          + '<div class="dm-con-line dm-con-weak"><span class="dm-pill weak">단점</span> <span class="dm-pill-txt">' + esc(cm[1]) + '</span></div>';
+      } else {
+        dmCon.textContent = con;
+      }
       dmCon.hidden = !con;
     }
     const dmRel = $("#dmRel");
@@ -5035,36 +5219,80 @@
       rel: a.getAttribute("rel") || ""
     }));
   }
+  function computeTotal(list){
+    let sum = 0, priced = 0, variable = 0, missing = 0;
+    list.forEach(c => {
+      const p = numAttr(c.dataset.price);
+      if(p === null){ missing++; return; }
+      sum += p; priced++;
+      const meta = c.querySelector(".p-meta"), priceEl = c.querySelector(".p-price");
+      const t = (meta ? meta.textContent : "") + " " + (priceEl ? priceEl.textContent : "");
+      if(t.indexOf("가격 변동") !== -1 || t.indexOf("~") !== -1) variable++;
+    });
+    return { sum: sum, priced: priced, variable: variable, missing: missing };
+  }
+  function totalMarkup(prefix, list){
+    const t = computeTotal(list);
+    if(!t.priced){
+      return '<div class="cmp-total-main"><span>' + esc(prefix) + ' ' + list.length + '개 · 가격 정보가 없어 총액을 계산할 수 없어요</span></div>';
+    }
+    const sub = [];
+    if(t.variable) sub.push("가격 변동 가능 표시 상품 " + t.variable + "개 포함 — 실제 결제 금액과 다를 수 있어요");
+    if(t.missing) sub.push("가격 정보 없는 정보 글 " + t.missing + "개 제외");
+    return '<div class="cmp-total-main"><span>' + esc(prefix) + ' ' + list.length + '개 예상 총액</span> <b>약 ' + t.sum.toLocaleString("ko-KR") + '원</b></div>'
+      + (sub.length ? '<div class="cmp-total-sub">' + sub.join(" · ") + '</div>' : "");
+  }
   function renderCompare(){
     const saved = cards.filter(c => isSaved(c.dataset.id));
-    const preview = saved.length < 2;
-    // Empty-state preview: show 2 helpful example products (labeled 예시 비교) instead of a blank table.
+    const sharedMode = !!(sharedCompareIds && sharedCompareIds.length);
+    let preview = false;
     let list;
-    if(preview){
-      const extra = COMPARE_EXAMPLE_IDS.map(id => cardById.get(id)).filter(c => c && saved.indexOf(c) === -1);
-      list = saved.concat(extra).slice(0, 2);
+    let exampleSet = new Set();
+    if(sharedMode){
+      // 공유받은 비교표: 사용자의 찜(localStorage)은 건드리지 않고 전달받은 상품만 나란히 표시
+      list = sharedCompareIds.map(id => cardById.get(id)).filter(Boolean).slice(0, 4);
     } else {
-      list = saved.slice(0, 4);
+      preview = saved.length < 2;
+      // Empty-state preview: show 2 helpful example products (labeled 예시 비교) instead of a blank table.
+      if(preview){
+        const extra = COMPARE_EXAMPLE_IDS.map(id => cardById.get(id)).filter(c => c && saved.indexOf(c) === -1);
+        list = saved.concat(extra).slice(0, 2);
+      } else {
+        list = saved.slice(0, 4);
+      }
+      exampleSet = new Set(preview ? list.filter(c => saved.indexOf(c) === -1).map(c => c.dataset.id) : []);
     }
     if(!list.length){ closeModal(compareModal); return; }
-    const exampleSet = new Set(preview ? list.filter(c => saved.indexOf(c) === -1).map(c => c.dataset.id) : []);
+    currentCompareIds = list.map(c => c.dataset.id);
     const prices = list.map(c => numAttr(c.dataset.price));
     const revs = list.map(c => numAttr(c.dataset.reviews));
     const nPrices = prices.filter(v => v !== null), nRevs = revs.filter(v => v !== null);
     const minPrice = nPrices.length > 1 ? Math.min.apply(null, nPrices) : null;
     const maxRev = nRevs.length > 1 ? Math.max.apply(null, nRevs) : null;
+    if(cmpTitle) cmpTitle.textContent = sharedMode ? "공유받은 비교표" : "찜한 상품 나란히 비교";
 
     let html = '<thead><tr><th class="cmp-rowhead">상품</th>';
     list.forEach(c => {
       const img = c.querySelector(".p-thumb img");
       const isInfo = c.dataset.kind === "info";
       const isExample = exampleSet.has(c.dataset.id);
+      const isSavedItem = isSaved(c.dataset.id);
+      const kindBadge = isInfo ? '<span class="cmp-badge">순수 정보</span>' : '<span class="cmp-badge ad">광고</span>';
+      const badge = sharedMode
+        ? '<span class="cmp-badge shared">공유받은 비교표</span>' + kindBadge
+        : (isExample ? '<span class="cmp-badge example">예시 비교</span>' : kindBadge);
+      let actions;
+      if(isSavedItem){
+        actions = '<button type="button" class="cmp-remove" data-unsave="' + esc(c.dataset.id) + '">♡ 빼기</button>';
+      } else {
+        actions = '<div class="cmp-prev-actions"><button type="button" class="cmp-add" data-save="' + esc(c.dataset.id) + '">♡ 찜해서 담기</button>'
+          + ((sharedMode || isExample) ? '<button type="button" class="cmp-open" data-cmp-open="' + esc(c.dataset.id) + '">상품 보기 →</button>' : '')
+          + '</div>';
+      }
       html += '<th><div class="cmp-prod"><img src="' + esc(img.getAttribute("src")) + '" alt="' + esc(img.alt) + '">'
-        + (isExample ? '<span class="cmp-badge example">예시 비교</span>' : (isInfo ? '<span class="cmp-badge">순수 정보</span>' : '<span class="cmp-badge ad">광고</span>'))
+        + badge
         + '<strong>' + esc(c.querySelector(".p-title").textContent) + '</strong>'
-        + (isExample
-            ? '<div class="cmp-prev-actions"><button type="button" class="cmp-add" data-save="' + esc(c.dataset.id) + '">♡ 찜해서 담기</button><button type="button" class="cmp-open" data-cmp-open="' + esc(c.dataset.id) + '">상품 보기 →</button></div>'
-            : '<button type="button" class="cmp-remove" data-unsave="' + esc(c.dataset.id) + '">♡ 빼기</button>')
+        + actions
         + '</div></th>';
     });
     html += '</tr></thead><tbody>';
@@ -5131,15 +5359,31 @@
     html += '</tbody>';
     compareTable.innerHTML = html;
     if(cmpPreview){
-      cmpPreview.hidden = !preview;
-      cmpPreview.textContent = preview
-        ? (saved.length === 0
-            ? "아직 찜한 상품이 없어요. 아래 예시 비교로 비교표를 미리 보여드려요 — ‘♡ 찜해서 담기’를 누르면 내 상품끼리 나란히 비교할 수 있어요."
-            : "찜한 상품 1개에 예시 1개를 더해 비교표를 보여드려요. 예시 상품을 찜하면 내 상품끼리 비교할 수 있어요.")
-        : "";
+      cmpPreview.hidden = !preview && !sharedMode;
+      cmpPreview.textContent = sharedMode
+        ? "공유받은 비교표예요. 내 찜 목록은 그대로 유지돼요 — ‘♡ 찜해서 담기’를 누르면 내 비교표에 추가할 수 있어요."
+        : (preview
+            ? (saved.length === 0
+                ? "아직 찜한 상품이 없어요. 아래 예시 비교로 비교표를 미리 보여드려요 — ‘♡ 찜해서 담기’를 누르면 내 상품끼리 나란히 비교할 수 있어요."
+                : "찜한 상품 1개에 예시 1개를 더해 비교표를 보여드려요. 예시 상품을 찜하면 내 상품끼리 비교할 수 있어요.")
+            : "");
     }
-    cmpMore.hidden = preview || saved.length <= 4;
-    cmpMore.textContent = (!preview && saved.length > 4) ? ("찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.") : "";
+    if(cmpTotal){
+      let totalHtml = "";
+      if(sharedMode){
+        totalHtml = totalMarkup("비교표", list);
+        if(saved.length){
+          const st = computeTotal(saved);
+          totalHtml += '<div class="cmp-total-sub">내 찜 목록 ' + saved.length + '개 예상 총액' + (st.priced ? " 약 " + st.sum.toLocaleString("ko-KR") + "원" : " — 가격 정보 없음") + '</div>';
+        }
+      } else if(saved.length){
+        totalHtml = totalMarkup("찜한", saved);
+      }
+      cmpTotal.innerHTML = totalHtml;
+      cmpTotal.hidden = !totalHtml;
+    }
+    cmpMore.hidden = sharedMode || preview || saved.length <= 4;
+    cmpMore.textContent = (!sharedMode && !preview && saved.length > 4) ? ("찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.") : "";
   }
 
   /* ---------- Wiring ---------- */
@@ -5179,8 +5423,9 @@
     const b = e.target.closest("[data-unsave]");
     if(b){ toggleSave(b.dataset.unsave); return; }
     const op = e.target.closest("[data-cmp-open]");
-    if(op){ const id = op.dataset.cmpOpen; closeModal(compareModal); openDetail(id); }
+    if(op){ const id = op.dataset.cmpOpen; closeModal(compareModal); openDetail(id); return; }
   });
+  if(cmpCopy) cmpCopy.addEventListener("click", copyCompareLink);
   toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   window.addEventListener("scroll", () => { toTop.classList.toggle("show", window.scrollY > 560); }, { passive: true });
 
@@ -5203,6 +5448,13 @@
     }
     const closer = e.target.closest("[data-close]");
     if(closer){ const m = closer.closest(".modal"); if(m) closeModal(m); return; }
+    const heroCmp = e.target.closest("[data-hero-cmp]");
+    if(heroCmp){
+      e.preventDefault();
+      const ids = heroCmp.dataset.heroCmp.split(",").map(s => s.trim()).filter(id => cardById.has(id)).slice(0, 4);
+      if(ids.length) openCompareModal(ids);
+      return;
+    }
     const gf = e.target.closest("[data-goto-finder]");
     if(gf){ e.preventDefault(); openFinder(gf.dataset.gotoFinder); return; }
     const cmpBtn = e.target.closest("[data-open-compare]");
@@ -5326,6 +5578,40 @@
     try { ok = document.execCommand("copy"); } catch(e){}
     document.body.removeChild(ta);
     return ok;
+  }
+  function copyCompareLink(){
+    const ids = currentCompareIds.slice(0, 4);
+    if(!ids.length) return;
+    const url = SITE_BASE + "?cmp=" + ids.map(encodeURIComponent).join(",");
+    const done = ok => showToast(ok ? "비교표 링크를 복사했어요!" : url);
+    if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(() => done(true), () => done(fallbackCopy(url)));
+      return;
+    }
+    done(fallbackCopy(url));
+  }
+  function readCmpParam(){
+    try {
+      const raw = new URLSearchParams(location.search).get("cmp");
+      if(!raw) return [];
+      const seen = {}, out = [];
+      raw.split(",").forEach(part => {
+        let id = part.trim();
+        try { id = decodeURIComponent(id); } catch(e){}
+        if(id && cardById.has(id) && !seen[id]){ seen[id] = true; out.push(id); }
+      });
+      return out.slice(0, 4);
+    } catch(e){ return []; }
+  }
+  function clearCmpParam(){
+    sharedCompareIds = null;
+    try {
+      const u = new URL(location.href);
+      if(u.searchParams.has("cmp")){
+        u.searchParams.delete("cmp");
+        history.replaceState(null, "", u.pathname + u.search + u.hash);
+      }
+    } catch(e){}
   }
 
   function getRecent(){
@@ -5533,19 +5819,25 @@
     });
   }
 
+  applyCategoryAwards();
   buildCatGrid();
   buildMenuBoard();
   updateChipCounts();
   updateSavedUI();
   applySort();
   applyFilter();
+  renderHero();
+  const catNavEl = $(".cat-nav");
+  if(catNavEl) catNavEl.scrollLeft = 0;
 
   /* ---------- v7 init ---------- */
   initFinder();
   initCalc();
   initAppBar();
   renderRecent();
-  openFromHash();
+  const cmpParamIds = readCmpParam();
+  if(cmpParamIds.length) openCompareModal(cmpParamIds);
+  else openFromHash();
   window.addEventListener("hashchange", onHashChange);
 })();
 </script>
