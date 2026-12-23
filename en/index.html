@@ -6,7 +6,7 @@
 <meta name="supported-color-schemes" content="light">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Harupick Select Shop — Honest value picks with pros, cons &amp; skip-if rules</title>
-<meta name="description" content="Harupick Select Shop (Global English edition): 12 curated value picks from Korea with verified specs, real review counts, pros, cons, skip-if rules, KRW reference prices with indicative USD conversion, a 3-Second Picker and an Electricity Cost Mini Calculator.">
+<meta name="description" content="Harupick Select Shop (Global English edition): 12 curated value picks from Korea with verified specs, real review counts, pros, cons, skip-if rules, KRW reference prices with indicative USD conversion, plus 8 Global Direct Picks with live AliExpress affiliate links (USD, worldwide shipping), a 3-Second Picker and an Electricity Cost Mini Calculator.">
 <link rel="canonical" href="https://harupick.github.io/en/">
 <link rel="alternate" hreflang="ko" href="https://harupick.github.io/">
 <link rel="alternate" hreflang="en" href="https://harupick.github.io/en/">
@@ -16,7 +16,7 @@
 <link rel="icon" type="image/png" href="/img/logo.png">
 <meta property="og:site_name" content="Harupick Select Shop">
 <meta property="og:title" content="Harupick Select Shop — Honest value picks (Global EN)">
-<meta property="og:description" content="Pros, cons &amp; skip-if rules for 12 curated Korea value picks. Approx. USD with KRW reference prices. Global AliExpress &amp; Amazon direct links coming soon.">
+<meta property="og:description" content="Pros, cons &amp; skip-if rules for 12 curated Korea value picks (USD with KRW reference prices) plus 8 Global Direct Picks shipped worldwide via AliExpress.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://harupick.github.io/en/">
 <meta property="og:image" content="https://harupick.github.io/img/og-cover.png?v=4">
@@ -1023,6 +1023,36 @@
     .saved-pill { padding: 0 8px; }
   }
 
+  /* ============ v8: Global Direct Picks (AliExpress affiliate) ============ */
+  .global-picks { margin: 0 0 16px; padding: 18px 18px 16px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 20px; box-shadow: var(--shadow-sm); }
+  .gp-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 14px; }
+  .gp-head-main { min-width: 0; flex: 1 1 320px; }
+  .gp-kicker { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: var(--accent); margin-bottom: 4px; }
+  .gp-head h2 { margin: 0 0 4px; font-size: clamp(19px, 2.4vw, 24px); font-weight: 800; letter-spacing: -0.035em; color: var(--ink); line-height: 1.3; }
+  .gp-sub { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-2); }
+  .gp-sub strong { color: var(--ink); font-weight: 800; }
+  .gp-live { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--green-soft); color: #047857; font-size: 11px; font-weight: 800; white-space: nowrap; flex: 0 0 auto; }
+  .gp-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  .gp-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 620px) { .gp-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 980px) { .gp-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
+  .gp-card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .gp-card:hover { border-color: #D7DFEA; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(15,23,42,.08); }
+  .gp-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .gp-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--accent-soft); border: 1px solid #DBE8FF; font-size: 19px; line-height: 1; flex: 0 0 auto; }
+  .gp-cat { font-size: 10.5px; font-weight: 800; letter-spacing: .04em; color: var(--accent-ink); text-transform: uppercase; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .gp-ad { margin-left: auto; flex: 0 0 auto; font-size: 9.5px; font-weight: 800; letter-spacing: .06em; color: var(--sub); background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: 6px; padding: 3px 6px; }
+  .gp-title { margin: 0; font-size: 12.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.005em; color: var(--ink); overflow-wrap: anywhere; }
+  .gp-meta { min-height: 17px; font-size: 11.5px; font-weight: 600; color: var(--sub); line-height: 1.45; }
+  .gp-meta b { color: var(--ink-2); font-weight: 800; }
+  .gp-price-row { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .gp-price { font-size: 20px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
+  .gp-note { font-size: 10.5px; font-weight: 600; color: var(--muted); }
+  .gp-cta { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 40px; padding: 8px 14px; border-radius: 11px; background: var(--accent); color: #FFFFFF; font-size: 12.5px; font-weight: 800; text-decoration: none; text-align: center; transition: background .15s; }
+  .gp-cta:hover { background: var(--accent-ink); color: #FFFFFF; }
+  .gp-foot { margin: 12px 0 0; font-size: 11px; line-height: 1.6; color: var(--muted); }
+  .gp-foot b { color: var(--sub); font-weight: 800; }
+
 </style>
 </head>
 <body>
@@ -1075,8 +1105,8 @@
   <!-- Global edition notice -->
   <section class="global-notice" id="globalNotice" aria-label="Global edition notice">
     <span class="gn-badge">GLOBAL EDITION · EN</span>
-    <p><strong>Korea Reference Prices · Domestic Shipping Only — global affiliate links coming soon</strong>
-    Every price is a verified Korea reference price (KRW) with an indicative USD conversion at ₩1,340 ≈ $1; shipping is limited to Korea.
+    <p><strong>Global AliExpress direct picks are live · Korea picks carry Korea reference prices</strong>
+    The 8 picks in the Global Direct Picks section ship worldwide via AliExpress in USD (as of Dec 23). The 12 Korea picks below use verified Korea reference prices (KRW) with an indicative USD conversion at ₩1,340 ≈ $1 and ship within Korea.
     The <a href="/" hreflang="ko" lang="ko">Korean edition (KR)</a> holds live Coupang listings and 65 picks.</p>
   </section>
 
@@ -1087,7 +1117,78 @@
     <p class="intro-notice">Specs, review counts and prices come from Korea listings checked on the date printed on each card. USD figures are rough references, not checkout prices.</p>
   </section>
 
-  <p class="top-disclosure" id="topDisclosure" role="note"><b>Ad</b> · Coupang Partners affiliate — we may earn a commission on the “Coupang Korea listing” links.</p>
+  <p class="top-disclosure" id="topDisclosure" role="note"><b>Ad</b> · AliExpress Affiliate &amp; Coupang Partners links — we may earn a commission, at no extra cost to you.</p>
+
+  <!-- ================= GLOBAL DIRECT PICKS (AliExpress affiliate) ================= -->
+  <section class="global-picks" id="globalPicks" aria-labelledby="globalPicksTitle">
+    <div class="gp-head">
+      <div class="gp-head-main">
+        <span class="gp-kicker">GLOBAL DIRECT · ALIEXPRESS</span>
+        <h2 id="globalPicksTitle">🌍 Global Direct Picks (AliExpress Worldwide Shipping)</h2>
+        <p class="gp-sub"><strong>8 verified worldwide picks</strong> · prices in <strong>USD</strong> as of 12/23 · AliExpress sellers ship worldwide · every button is an affiliate link</p>
+      </div>
+      <span class="gp-live">LIVE · Worldwide shipping</span>
+    </div>
+    <div class="gp-grid">
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔌</span><span class="gp-cat">USB-C Hub</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">Essager 5 in 1 USB C HUB HDMI-4K Docking Station Splitter For Macbook Adapter For Laptops USB 3.0 Type C</h3>
+        <div class="gp-meta">★ 4.7 · 20 sold</div>
+        <div class="gp-price-row"><span class="gp-price">$10.91</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c38qfsFY" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">⚡</span><span class="gp-cat">GaN Charger</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">Toocki 67W GaN USB Type C Charger Digital Display 65W 45W PPS PD QC4.0 Quick Charge For Macbook Laptop IPAD Tablet iPhone 15 14</h3>
+        <div class="gp-meta">★ 4.8 · 800+ sold</div>
+        <div class="gp-price-row"><span class="gp-price">$15.85</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3TLz2oE" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🌡️</span><span class="gp-cat">Indoor Hygrometer</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">Digital Hygrometer Thermometer Indoor Thermometer Temperature Gauge Mini LCD Weather Station Sensor For Home Room Humidity Meter</h3>
+        <div class="gp-meta">★ 4.6 · 700+ sold</div>
+        <div class="gp-price-row"><span class="gp-price">$1.19</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4m3dfBU" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🧹</span><span class="gp-cat">Mini Handheld Vacuum</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">Xiaomi Cordless Car Vacuum Cleaner, Portable Handheld Mini Vacuum with Strong Suction, Quiet &amp; Lightweight, Type-C Fast Charging</h3>
+        <div class="gp-meta">★ 4.9 · 900+ sold</div>
+        <div class="gp-price-row"><span class="gp-price">$82.21</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c31FqXSa" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">💡</span><span class="gp-cat">Monitor Light Bar</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">50cm Computer Monitor Light Bar Screen Hanging Lights Stepless Dimming USB Desk Lamp For Study Reading Light Table Monitor Lamp</h3>
+        <div class="gp-meta">★ 4.8 · 1000+ sold</div>
+        <div class="gp-price-row"><span class="gp-price">$16.99</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c32pbbjM" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔥</span><span class="gp-cat">Hand Warmer</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">Plush Hand Warmer, Mini Portable Winter Heater, Smart Temperature Control Rechargeable Pocket Hand Warmer for Outdoor Camping</h3>
+        <div class="gp-meta"></div>
+        <div class="gp-price-row"><span class="gp-price">$6.70</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3edHaEO" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🧵</span><span class="gp-cat">Cable Organizer</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">1/5M Cable Organizer Cable Management Wire Winder Tape Earphone Mouse Cord Management Ties Protector For iPhone Xiaomi Samsung</h3>
+        <div class="gp-meta">★ 4.8 · 50000+ sold</div>
+        <div class="gp-price-row"><span class="gp-price">$1.19</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4Mzclym" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">⌨️</span><span class="gp-cat">Mini Wireless Keyboard</span><span class="gp-ad">Ad</span></div>
+        <h3 class="gp-title">Mini Wireless Keyboard Bluetooth Keyboard For ipad Phone Tablet Portable Bluetooth Keyboard and Mouse For Samsung Xiaomi Android</h3>
+        <div class="gp-meta">★ 4.6 · 1000+ sold</div>
+        <div class="gp-price-row"><span class="gp-price">$7.89</span><span class="gp-note">USD · as of 12/23</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c2JbwsRs" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
+      </article>
+    </div>
+    <p class="gp-foot"><b>Ad disclosure</b> — These “View on AliExpress” links are AliExpress Affiliate links; we may earn a commission at no extra cost to you. Prices shown in USD as of Dec 23, 2026 and may change by country, stock and shipping — check the listing for the final price.</p>
+  </section>
 
   <!-- Hero -->
   <section class="hero" id="heroSection">
@@ -1637,11 +1738,11 @@
     </section>
     <div id="disclosure" class="disclosure">
       <span class="disclosure-title">AD &amp; AFFILIATE DISCLOSURE</span>
-      <p>Harupick participates in <strong>Coupang Partners</strong>, an affiliate program. Links on the Korean edition (KR) and the “Coupang Korea listing” link in each detail view are affiliate links — we may earn a commission at no extra cost to you. This English edition currently shows curated specs and Korea reference prices first; <strong>no Amazon or AliExpress links are used until our global affiliate accounts are live.</strong> USD figures are indicative conversions at ₩1,340 ≈ $1 (Dec 22, 2026), not checkout prices. Prices, stock and shipping change — check the listing. (Updated 2026-12-22 · anonymous operator)</p>
+      <p>Harupick participates in the <strong>AliExpress Affiliate</strong> program and <strong>Coupang Partners</strong>. “View on AliExpress” links in the Global Direct Picks section, links on the Korean edition (KR) and the “Coupang Korea listing” link in each detail view are affiliate links — we may earn a commission at no extra cost to you. AliExpress prices are USD as of Dec 23, 2026 and ship worldwide from AliExpress sellers; they are not checkout prices and change with country, stock and shipping. Korea-edition USD figures are indicative conversions at ₩1,340 ≈ $1 (Dec 22, 2026). Prices, stock and shipping change — check the listing. (Updated 2026-12-23 · anonymous operator)</p>
     </div>
     <div class="foot-bottom">
       <span>© 2026 Harupick · Global Edition (EN)</span>
-      <span>12 curated picks · KRW reference + USD ref. · updated 2026-12-22</span>
+      <span>12 Korea picks + 8 global direct picks · updated 2026-12-23</span>
     </div>
   </footer>
 </main>
@@ -1684,7 +1785,7 @@
       </div>
       <p class="dm-con" id="dmCon" hidden></p>
       <div class="dm-links" id="dmLinks"></div>
-      <p class="dm-soon">🌍 Global AliExpress &amp; Amazon direct links coming soon — curated honest specs first.</p>
+      <p class="dm-soon">🌍 Looking for worldwide shipping? See the 8 Global Direct Picks (AliExpress) at the top of this page.</p>
       <div class="dm-actions">
         <button class="dm-save" id="dmSave" type="button" aria-pressed="false">♡ Save to compare</button>
         <button class="dm-share" id="dmShare" type="button" aria-label="Copy link to this pick">🔗 Copy link</button>

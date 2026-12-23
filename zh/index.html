@@ -6,7 +6,7 @@
 <meta name="supported-color-schemes" content="light">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Harupick 精选馆 — 买之前先看缺点与劝退条件的高性价比对比笔记</title>
-<meta name="description" content="Harupick 精选馆（简体中文版）：来自韩国的 12 款高性价比选品。已核实参数、真实评价数、优点、缺点与劝退条件，价格按约 ¥1 ≈ ₩190 换算为人民币并附韩元参考价，内含 3 秒快速选品与电费迷你计算器。">
+<meta name="description" content="Harupick 精选馆（简体中文版）：来自韩国的 12 款高性价比选品。已核实参数、真实评价数、优点、缺点与劝退条件，价格按约 ¥1 ≈ ₩190 换算为人民币并附韩元参考价，另含 8 款 AliExpress 全球直邮精选（人民币参考价），内含 3 秒快速选品与电费迷你计算器。">
 <link rel="canonical" href="https://harupick.github.io/zh/">
 <link rel="alternate" hreflang="ko" href="https://harupick.github.io/">
 <link rel="alternate" hreflang="en" href="https://harupick.github.io/en/">
@@ -16,7 +16,7 @@
 <link rel="icon" type="image/png" href="/img/logo.png">
 <meta property="og:site_name" content="Harupick 精选馆">
 <meta property="og:title" content="Harupick 精选馆 — 买之前先看缺点与劝退条件（简体中文版）">
-<meta property="og:description" content="12 款韩国高性价比选品：优点、缺点与劝退条件。价格按约 ¥1 ≈ ₩190 换算为人民币，附韩元参考价。全球直购链接（速卖通 / 亚马逊等）即将上线。">
+<meta property="og:description" content="12 款韩国高性价比选品（优点、缺点与劝退条件，附韩元参考价与人民币换算）+ 8 款 AliExpress 全球直邮精选（人民币参考价）。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://harupick.github.io/zh/">
 <meta property="og:image" content="https://harupick.github.io/img/og-cover.png?v=4">
@@ -1026,6 +1026,36 @@
     .saved-pill { padding: 0 8px; }
   }
 
+  /* ============ v8: Global Direct Picks (AliExpress affiliate) ============ */
+  .global-picks { margin: 0 0 16px; padding: 18px 18px 16px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 20px; box-shadow: var(--shadow-sm); }
+  .gp-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 14px; }
+  .gp-head-main { min-width: 0; flex: 1 1 320px; }
+  .gp-kicker { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: var(--accent); margin-bottom: 4px; }
+  .gp-head h2 { margin: 0 0 4px; font-size: clamp(19px, 2.4vw, 24px); font-weight: 800; letter-spacing: -0.035em; color: var(--ink); line-height: 1.3; }
+  .gp-sub { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-2); }
+  .gp-sub strong { color: var(--ink); font-weight: 800; }
+  .gp-live { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--green-soft); color: #047857; font-size: 11px; font-weight: 800; white-space: nowrap; flex: 0 0 auto; }
+  .gp-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  .gp-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 620px) { .gp-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 980px) { .gp-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
+  .gp-card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .gp-card:hover { border-color: #D7DFEA; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(15,23,42,.08); }
+  .gp-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .gp-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--accent-soft); border: 1px solid #DBE8FF; font-size: 19px; line-height: 1; flex: 0 0 auto; }
+  .gp-cat { font-size: 10.5px; font-weight: 800; letter-spacing: .04em; color: var(--accent-ink); text-transform: uppercase; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .gp-ad { margin-left: auto; flex: 0 0 auto; font-size: 9.5px; font-weight: 800; letter-spacing: .06em; color: var(--sub); background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: 6px; padding: 3px 6px; }
+  .gp-title { margin: 0; font-size: 12.5px; font-weight: 700; line-height: 1.45; letter-spacing: -0.005em; color: var(--ink); overflow-wrap: anywhere; }
+  .gp-meta { min-height: 17px; font-size: 11.5px; font-weight: 600; color: var(--sub); line-height: 1.45; }
+  .gp-meta b { color: var(--ink-2); font-weight: 800; }
+  .gp-price-row { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .gp-price { font-size: 20px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
+  .gp-note { font-size: 10.5px; font-weight: 600; color: var(--muted); }
+  .gp-cta { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 40px; padding: 8px 14px; border-radius: 11px; background: var(--accent); color: #FFFFFF; font-size: 12.5px; font-weight: 800; text-decoration: none; text-align: center; transition: background .15s; }
+  .gp-cta:hover { background: var(--accent-ink); color: #FFFFFF; }
+  .gp-foot { margin: 12px 0 0; font-size: 11px; line-height: 1.6; color: var(--muted); }
+  .gp-foot b { color: var(--sub); font-weight: 800; }
+
 </style>
 </head>
 <body>
@@ -1078,8 +1108,8 @@
   <!-- Global edition notice -->
   <section class="global-notice" id="globalNotice" aria-label="全球版说明">
     <span class="gn-badge">简体中文版 · ZH</span>
-    <p><strong>韩国参考价格 · 目前仅限韩国境内配送 — 全球直邮链接即将上线</strong>
-    所有价格均为已核实的韩国参考价（韩元），并按约 ¥1 ≈ ₩190 换算为人民币；目前仅限韩国境内配送。
+    <p><strong>AliExpress 全球直邮精选已上线 · 韩国选品为韩国参考价</strong>
+    「全球直邮精选」中的 8 款选品由 AliExpress 全球直邮，价格以人民币约合显示（截至 12/23）。下方 12 款韩国选品为已核实的韩国参考价（韩元），并按约 ¥1 ≈ ₩190 换算为人民币，仅限韩国境内配送。
     <a href="/" hreflang="ko" lang="ko">韩语原版（KR）</a> 提供实时 Coupang 商品链接，共 65 款选品。</p>
   </section>
 
@@ -1090,7 +1120,78 @@
     <p class="intro-notice">参数、评价数与价格来自各卡片标注日期核实的韩国商品页。人民币金额为粗略换算参考，并非结算价。</p>
   </section>
 
-  <p class="top-disclosure" id="topDisclosure" role="note"><b>广告</b> · 本站为 Coupang Partners 联盟成员，通过「Coupang 韩国参考链接」购买时我们可能获得一定佣金。</p>
+  <p class="top-disclosure" id="topDisclosure" role="note"><b>广告</b> · 本站含 AliExpress 联盟及 Coupang Partners 推广链接，通过链接购买时我们可能获得一定佣金，不会增加你的花费。</p>
+
+  <!-- ================= GLOBAL DIRECT PICKS (AliExpress affiliate) ================= -->
+  <section class="global-picks" id="globalPicks" aria-labelledby="globalPicksTitle">
+    <div class="gp-head">
+      <div class="gp-head-main">
+        <span class="gp-kicker">全球直购 · ALIEXPRESS</span>
+        <h2 id="globalPicksTitle">🌍 全球直邮精选（AliExpress）</h2>
+        <p class="gp-sub"><strong>8 款已核实全球直邮选品</strong> · 价格为<strong>人民币约合参考</strong>（截至 12/23）· AliExpress 卖家全球直邮 · 每个按钮均为联盟推广链接</p>
+      </div>
+      <span class="gp-live">已上线 · 全球直邮</span>
+    </div>
+    <div class="gp-grid">
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔌</span><span class="gp-cat">USB-C 扩展坞</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Essager 5 in 1 USB C HUB HDMI-4K Docking Station Splitter For Macbook Adapter For Laptops USB 3.0 Type C</h3>
+        <div class="gp-meta">★ 4.7 · 已售 20</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥72.79</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3wLGZWi" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">⚡</span><span class="gp-cat">GaN 充电器</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Toocki 67W GaN USB Type C Charger Digital Display 65W 45W PPS PD QC4.0 Quick Charge For Macbook Laptop IPAD Tablet iPhone 15 14</h3>
+        <div class="gp-meta">★ 4.8 · 已售 800+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥105.86</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4m1yHE6" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🌡️</span><span class="gp-cat">室内温湿度计</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Digital Hygrometer Thermometer Indoor Thermometer Temperature Gauge Mini LCD Weather Station Sensor For Home Room Humidity Meter</h3>
+        <div class="gp-meta">★ 4.6 · 已售 700+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥7.91</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3AzMAKe" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🧹</span><span class="gp-cat">迷你手持吸尘器</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Xiaomi Cordless Car Vacuum Cleaner, Portable Handheld Mini Vacuum with Strong Suction, Quiet &amp; Lightweight, Type-C Fast Charging</h3>
+        <div class="gp-meta">★ 4.9 · 已售 900+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥548.83</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3oEu56K" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">💡</span><span class="gp-cat">显示器挂灯</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">50cm Computer Monitor Light Bar Screen Hanging Lights Stepless Dimming USB Desk Lamp For Study Reading Light Table Monitor Lamp</h3>
+        <div class="gp-meta">★ 4.8 · 已售 1000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥113.40</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3HXiqbY" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔥</span><span class="gp-cat">暖手宝</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Plush Hand Warmer, Mini Portable Winter Heater, Smart Temperature Control Rechargeable Pocket Hand Warmer for Outdoor Camping</h3>
+        <div class="gp-meta"></div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥44.73</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4B2p1Cm" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🧵</span><span class="gp-cat">理线器</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">1/5M Cable Organizer Cable Management Wire Winder Tape Earphone Mouse Cord Management Ties Protector For iPhone Xiaomi Samsung</h3>
+        <div class="gp-meta">★ 4.8 · 已售 50000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥7.96</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c2QOAoya" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">⌨️</span><span class="gp-cat">迷你无线键盘</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Mini Wireless Keyboard Bluetooth Keyboard For ipad Phone Tablet Portable Bluetooth Keyboard and Mouse For Samsung Xiaomi Android</h3>
+        <div class="gp-meta">★ 4.6 · 已售 1000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥52.65</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4TjsPsO" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+    </div>
+    <p class="gp-foot"><b>广告披露</b> — 本区「前往 AliExpress 查看」链接均为 AliExpress 联盟推广链接；你通过链接购买时我们可能获得佣金，不会增加你的花费。价格为 2026-12-23 的美元价并按当日汇率约合人民币，可能随国家、库存与运费变动 — 请以商品页最终价格为准。</p>
+  </section>
 
   <!-- Hero -->
   <section class="hero" id="heroSection">
@@ -1640,11 +1741,11 @@
     </section>
     <div id="disclosure" class="disclosure">
       <span class="disclosure-title">广告与联盟披露</span>
-      <p>Harupick 参与 <strong>Coupang Partners</strong> 联盟推广。韩语版（KR）上的链接以及每个详情页里的「Coupang 韩国参考链接」均为推广链接 — 你通过链接购买时我们可能获得佣金，不会增加你的花费。简体中文版目前先展示已核实的参数与韩国参考价，<strong>在全球联盟账号开通前不使用亚马逊或速卖通链接。</strong>人民币金额按约 ¥1 ≈ ₩190 换算（2026-12-22），并非结算价。价格、库存与运费会变动 — 请以商品页为准。（更新于 2026-12-22 · 匿名运营）</p>
+      <p>Harupick 参与 <strong>AliExpress 联盟</strong>推广及 <strong>Coupang Partners</strong> 联盟推广。「全球直邮精选」中的「前往 AliExpress 查看」链接、韩语版（KR）上的链接以及每个详情页里的「Coupang 韩国参考链接」均为推广链接 — 你通过链接购买时我们可能获得佣金，不会增加你的花费。AliExpress 价格为 2026-12-23 的美元价并按当日汇率约合人民币，由 AliExpress 卖家全球直邮，并非结算价，会随国家、库存与运费变动。韩国版人民币金额按约 ¥1 ≈ ₩190 换算（2026-12-22）。价格、库存与运费会变动 — 请以商品页为准。（更新于 2026-12-23 · 匿名运营）</p>
     </div>
     <div class="foot-bottom">
       <span>© 2026 Harupick · 简体中文版（ZH）</span>
-      <span>精选 12 款 · 韩元参考价 + 人民币换算 · 更新于 2026-12-22</span>
+      <span>精选 12 款韩国选品 + 8 款全球直邮 · 更新于 2026-12-23</span>
     </div>
   </footer>
 </main>
@@ -1687,7 +1788,7 @@
       </div>
       <p class="dm-con" id="dmCon" hidden></p>
       <div class="dm-links" id="dmLinks"></div>
-      <p class="dm-soon">🌍 全球直购链接（速卖通 / 亚马逊等）即将上线 — 先看诚实参数与优缺点对比。</p>
+      <p class="dm-soon">🌍 想找全球直邮？页面顶部「全球直邮精选」有 8 款 AliExpress 直邮选品。</p>
       <div class="dm-actions">
         <button class="dm-save" id="dmSave" type="button" aria-pressed="false">♡ 收藏并对比</button>
         <button class="dm-share" id="dmShare" type="button" aria-label="复制这款选品的链接">🔗 复制链接</button>
