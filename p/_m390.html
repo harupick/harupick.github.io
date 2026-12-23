@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>mobile 390 harness</title>
+<style>
+body{margin:0;background:#E9E9E6;font-family:-apple-system,"Malgun Gothic",sans-serif}
+.wrap390{width:390px;margin:0 auto;background:#fff;box-shadow:0 0 0 1px #cfcfca}
+iframe{display:block;width:390px;height:900px;border:0}
+#metrics{width:390px;margin:0 auto;padding:10px 12px;background:#fff;font-size:11px;line-height:1.5;white-space:pre-wrap;color:#141414;box-sizing:border-box}
+</style>
+</head>
+<body>
+<div class="wrap390"><iframe id="f" src="/p/mc607b.html" title="mobile preview"></iframe></div>
+<pre id="metrics">loading...</pre>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var u=q.get('u')||'/p/mc607b.html';
+  var f=document.getElementById('f');
+  f.src=u;
+  f.addEventListener('load',function(){
+    setTimeout(function(){
+      try{
+        var w=f.contentWindow,d=f.contentDocument,de=d.documentElement;
+        var cw=de.clientWidth;
+        var over=[];
+        var all=d.querySelectorAll('body *');
+        for(var i=0;i<all.length;i++){
+          var el=all[i],r=el.getBoundingClientRect(),cs=w.getComputedStyle(el);
+          if(r.width>0 && r.right>cw+1 && cs.position!=='fixed' && cs.position!=='absolute'){over.push(el.tagName.toLowerCase()+'.'+(el.className||'').toString().split(' ')[0]+' right='+Math.round(r.right));}
+          if(over.length>=6)break;
+        }
+        document.getElementById('metrics').textContent=JSON.stringify({url:u,innerWidth:w.innerWidth,clientWidth:cw,scrollWidth:de.scrollWidth,overflowX:de.scrollWidth-cw,scrollHeight:de.scrollHeight,h1:d.querySelectorAll('h1').length,over:over},null,1);
+      }catch(e){document.getElementById('metrics').textContent='ERR '+e;}
+    },1200);
+  });
+})();
+</script>
+</body>
+</html>
