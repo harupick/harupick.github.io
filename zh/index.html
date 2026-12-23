@@ -358,7 +358,7 @@
   }
   .sort-sel:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(37,99,235,.12); }
 
-  .cat-nav { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; }
+  .cat-nav { display: flex; justify-content: flex-start; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; padding-left: 0; scroll-padding-left: 12px; -webkit-overflow-scrolling: touch; }
   .cat-nav::-webkit-scrollbar { display: none; }
   .nav-tab {
     flex: 0 0 auto; position: relative; background: none; border: 0; padding: 10px 1px 12px;
@@ -383,15 +383,29 @@
   .ls-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(5,150,105,.16); }
   .ls-live { margin-left: auto; color: var(--accent); font-weight: 700; white-space: nowrap; }
 
-  /* ============ Hero ============ */
+  /* ============ Hero (Today's Versus · horizontal swipe carousel) ============ */
+  .hero-wrap { margin-bottom: 18px; }
   .hero {
-    position: relative; display: grid; grid-template-columns: 1fr; background: var(--surface);
+    position: relative; background: var(--surface);
     border: 1px solid var(--line); border-radius: 24px; overflow: hidden;
-    box-shadow: 0 10px 40px rgba(15,23,42,.06); margin-bottom: 18px;
+    box-shadow: 0 10px 40px rgba(15,23,42,.06);
   }
-  @media (min-width: 800px) { .hero { grid-template-columns: 1.08fr 1fr; } }
+  .hero-track {
+    display: flex; overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; overscroll-behavior-x: contain; scroll-behavior: auto;
+  }
+  .hero-track::-webkit-scrollbar { display: none; }
+  .hero-track:focus { outline: none; }
+  .hero-track:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .hero-slide {
+    flex: 0 0 100%; min-width: 0; scroll-snap-align: start;
+    display: grid; grid-template-columns: minmax(0, 1fr); background: var(--surface);
+  }
+  @media (min-width: 760px) { .hero-slide { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); } }
   .hero-copy { padding: 24px 20px 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; min-width: 0; }
-  @media (min-width: 800px) { .hero-copy { padding: 40px 44px; } }
+  @media (min-width: 760px) { .hero-copy { padding: 34px 44px 32px; } }
+  @media (min-width: 800px) { .hero-copy { padding: 40px 44px 40px 54px; } }
   .hero-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
   .hero-kicker::before { content: ""; width: 18px; height: 2px; background: var(--accent); border-radius: 2px; }
   .hero h1 { margin: 0; font-size: clamp(26px, 3.1vw, 38px); line-height: 1.24; letter-spacing: -0.045em; font-weight: 800; color: var(--ink); overflow-wrap: anywhere; }
@@ -404,12 +418,44 @@
   .hc-item strong { font-size: 16px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; white-space: nowrap; }
   .hc-item small { font-size: 11px; color: var(--sub); line-height: 1.4; white-space: normal; }
   .hc-vs { align-self: center; font-size: 10px; font-weight: 800; color: var(--muted); letter-spacing: .08em; }
-  .hero .btn-row { margin-top: 6px; width: 100%; max-width: 470px; }
+  .hero .btn-row { margin-top: 6px; width: 100%; max-width: 470px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .hero .btn-row .btn { width: 100%; min-width: 0; padding: 0 6px; white-space: nowrap; }
+  @media (max-width: 380px) { .hero .btn-row .btn { font-size: 12px; padding: 0 4px; } }
   .hero-media { position: relative; background: #EAF0F7; aspect-ratio: 16 / 9; order: -1; }
-  @media (min-width: 800px) { .hero-media { order: 0; aspect-ratio: auto; min-height: 100%; } }
+  @media (min-width: 760px) { .hero-media { order: 0; aspect-ratio: auto; min-height: 100%; } }
+  .hero-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+    display: none; align-items: center; justify-content: center;
+    width: 32px; height: 32px; padding: 0 0 3px; border-radius: 50%;
+    border: 1px solid var(--line); background: rgba(255,255,255,.92); color: var(--ink);
+    font-size: 21px; line-height: 1; font-weight: 700; cursor: pointer;
+    box-shadow: 0 4px 14px rgba(15,23,42,.16);
+    transition: background .15s, box-shadow .15s, transform .15s;
+  }
+  @media (min-width: 760px) { .hero-arrow { display: inline-flex; } }
+  .hero-arrow:hover { background: #fff; box-shadow: 0 6px 18px rgba(15,23,42,.22); }
+  .hero-arrow:active { transform: translateY(-50%) scale(.94); }
+  .hero-arrow-prev { left: 8px; }
+  .hero-arrow-next { right: 8px; }
+  /* Shared carousel dot indicators */
+  .c-dots { display: flex; align-items: center; justify-content: center; gap: 2px; }
+  .c-dot {
+    box-sizing: content-box; flex: 0 0 auto; width: 8px; height: 8px; padding: 6px; border: 0; border-radius: 999px;
+    background: #CBD5E1; background-clip: content-box; -webkit-background-clip: content-box;
+    cursor: pointer; transition: width .2s ease, background-color .2s ease;
+  }
+  .c-dot:hover { background-color: #94A3B8; }
+  .c-dot.active { width: 24px; background-color: var(--accent); }
+  .c-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .hero-dots { padding: 10px 0 2px; }
   .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-badge { position: absolute; top: 14px; left: 14px; background: var(--ink); color: #fff; font-size: 11px; font-weight: 800; padding: 6px 11px; border-radius: 999px; box-shadow: 0 4px 14px rgba(15,23,42,.25); }
   .ad-badge { position: absolute; top: 14px; right: 14px; background: rgba(255,255,255,.9); color: var(--ink-2); font-size: 10px; font-weight: 700; padding: 4px 8px; border-radius: 7px; border: 1px solid rgba(15,23,42,.08); }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hero-pill { display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 800; line-height: 1.35; padding: 4px 9px; border-radius: 8px; letter-spacing: -0.01em; white-space: normal; }
+  .hero-pill.rec { background: var(--green-soft); color: #065F46; border: 1px solid #A7F3D0; }
+  .hero-pill.pass { background: #FFF7ED; color: #9A3412; border: 1px solid #FED7AA; }
+
 
   /* ============ Buttons ============ */
   .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -770,7 +816,11 @@
   .loc-chip b { font-weight: 800; margin-left: 2px; }
   .nav-tab.menu-tab { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; color: var(--ink); }
   .nav-tab.menu-tab .menu-ico { font-size: 13px; line-height: 1; }
-  @media (max-width: 520px) { .cat-nav { gap: 17px; } .nav-tab { font-size: 13.5px; } }
+  @media (max-width: 760px) {
+    .cat-nav { justify-content: flex-start; padding-left: 12px; padding-right: 12px; scroll-padding-left: 12px; margin-left: -12px; margin-right: -12px; gap: 17px; }
+    .nav-tab { scroll-snap-align: start; }
+  }
+  @media (max-width: 520px) { .cat-nav { gap: 15px; } .nav-tab { font-size: 13.5px; } }
   @media (min-width: 980px) { .cat-grid { grid-template-columns: repeat(4, 1fr); } }
   .cat-tile .ct-name { font-size: 13px; }
   /* Category menu board */
@@ -1036,10 +1086,21 @@
   .gp-sub strong { color: var(--ink); font-weight: 800; }
   .gp-live { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--green-soft); color: #047857; font-size: 11px; font-weight: 800; white-space: nowrap; flex: 0 0 auto; }
   .gp-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
-  .gp-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-  @media (min-width: 620px) { .gp-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 980px) { .gp-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
-  .gp-card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .gp-grid {
+    display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    padding: 2px 2px 8px; margin: 0 -2px; scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .gp-grid::-webkit-scrollbar { display: none; }
+  .gp-grid:focus { outline: none; }
+  .gp-grid:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .gp-card { flex: 0 0 78%; scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .gp-dots { padding: 6px 0 0; }
+  @media (min-width: 760px) {
+    .gp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; overflow: visible; padding: 0; margin: 0; }
+    .gp-card { flex: none; scroll-snap-align: none; }
+    .gp-dots { display: none; }
+  }
   .gp-card:hover { border-color: #D7DFEA; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(15,23,42,.08); }
   .gp-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
   .gp-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--accent-soft); border: 1px solid #DBE8FF; font-size: 19px; line-height: 1; flex: 0 0 auto; }
@@ -1110,7 +1171,7 @@
     <span class="gn-badge">简体中文版 · ZH</span>
     <p><strong>AliExpress 全球直邮精选已上线 · 韩国选品为韩国参考价</strong>
     「全球直邮精选」中的 8 款选品由 AliExpress 全球直邮，价格以人民币约合显示（截至 12/23）。下方 12 款韩国选品为已核实的韩国参考价（韩元），并按约 ¥1 ≈ ₩190 换算为人民币，仅限韩国境内配送。
-    <a href="/" hreflang="ko" lang="ko">韩语原版（KR）</a> 提供实时 Coupang 商品链接，共 75 款选品。韩语首页还有每天午夜（KST）自动轮换的「✨ 今日精选」。</p>
+    <a href="/" hreflang="ko" lang="ko">韩语原版（KR）</a> 提供实时 Coupang 商品链接，共 75 款选品。韩语首页还有每天午夜（KST）自动轮换的「今日对决」与「每日精选4款」。</p>
   </section>
 
   <!-- Intro strip -->
@@ -1132,7 +1193,7 @@
       </div>
       <span class="gp-live">已上线 · 全球直邮</span>
     </div>
-    <div class="gp-grid">
+    <div class="gp-grid" id="gpGrid" role="group" aria-label="全球直邮精选 — 左右滑动查看" tabindex="0">
       <article class="gp-card">
         <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔌</span><span class="gp-cat">USB-C 扩展坞</span><span class="gp-ad">广告</span></div>
         <h3 class="gp-title">Essager 5 in 1 USB C HUB HDMI-4K Docking Station Splitter For Macbook Adapter For Laptops USB 3.0 Type C</h3>
@@ -1190,30 +1251,57 @@
         <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4TjsPsO" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
       </article>
     </div>
+    <div class="c-dots gp-dots" id="gpDots" role="tablist" aria-label="全球直邮精选幻灯片">
+      <button class="c-dot active" type="button" role="tab" data-gp-go="0" aria-label="第 1 / 8 张" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="1" aria-label="第 2 / 8 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="2" aria-label="第 3 / 8 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="3" aria-label="第 4 / 8 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="4" aria-label="第 5 / 8 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="5" aria-label="第 6 / 8 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="6" aria-label="第 7 / 8 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="7" aria-label="第 8 / 8 张"></button>
+    </div>
     <p class="gp-foot"><b>广告披露</b> — 本区「前往 AliExpress 查看」链接均为 AliExpress 联盟推广链接；你通过链接购买时我们可能获得佣金，不会增加你的花费。价格为 2026-12-23 的美元价并按当日汇率约合人民币，可能随国家、库存与运费变动 — 请以商品页最终价格为准。</p>
   </section>
 
-  <!-- Hero -->
-  <section class="hero" id="heroSection">
-    <div class="hero-copy">
-      <span class="hero-kicker">今日选品 · 2026-12-22</span>
-      <h1>小空间吸尘器：<br><span class="hl">有线 MC607B</span> vs <span class="hl">无线 WL05</span></h1>
-      <p class="hero-lead">扫整个地面？<strong>有线（13,000Pa）</strong>。沙发和桌缝碎屑？<strong>无线（0.65kg）</strong>。参数、缺点与电费一起比。</p>
-      <div class="hero-compare">
-        <div class="hc-item"><span class="hc-tag">有线</span><strong>约 ¥116</strong><small>₩21,990 韩元参考价<br>约 ¥1.80/月电费（每天10分钟）</small></div>
-        <span class="hc-vs">VS</span>
-        <div class="hc-item"><span class="hc-tag">无线</span><strong>约 ¥147</strong><small>₩27,990 韩元参考价<br>约 ¥0.12/月充电（5W · 每月8次）</small></div>
+  <!-- Hero · 今日对决 (按 KST 日期轮换的 6 组对决滑动轮播 · JS 渲染全部 · 下方为 2026-12-23 静态回退) -->
+  <section class="hero-wrap" id="heroSection" aria-label="今日对决">
+    <div class="hero" id="heroCard">
+      <div class="hero-track" id="heroTrack" role="group" aria-label="今日对决 — 左右滑动查看" tabindex="0">
+        <article class="hero-slide is-today" data-hero-slide="2" data-hero-pair="mc607b,wl05" aria-roledescription="slide" aria-label="今日对决">
+          <div class="hero-copy">
+            <span class="hero-kicker">TODAY'S VERSUS · 2026.12.23</span>
+            <h1>小空间吸尘器：<br><span class="hl">有线 MC607B</span> vs <span class="hl">无线 WL05</span></h1>
+            <p class="hero-lead">扫整个地面？<strong>有线（13,000Pa）</strong>。沙发和桌缝碎屑？<strong>无线（0.65kg）</strong>。参数、缺点与电费一起比。</p>
+            <div class="hero-compare">
+              <div class="hc-item"><span class="hc-tag">A · 有线</span><strong>约 ¥116</strong><small>13,000Pa · 2kg · 4m 电源线</small></div>
+              <span class="hc-vs">VS</span>
+              <div class="hc-item"><span class="hc-tag">B · 无线</span><strong>约 ¥147</strong><small>6,000Pa · 0.65kg · 最长 20 分钟</small></div>
+            </div>
+            <div class="hero-pills"><span class="hero-pill rec">👍 推荐给 · 单间主地面清洁选有线</span><span class="hero-pill pass">👎 不适合 · 只想随手吸碎屑选无线</span></div>
+            <div class="btn-row hero-btns">
+              <button class="btn primary" type="button" data-open="mc607b">A · 参数</button>
+              <button class="btn primary" type="button" data-open="wl05">B · 参数</button>
+              <a class="btn" href="/?cmp=mc607b,wl05" hreflang="ko" lang="ko">韩国对比 ↗</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="/img/vacuum.jpg" alt="Homeplanet MC607B 有线吸尘器 vs Homeplanet WL05 无线手持吸尘器">
+            <span class="hero-badge">今日对决</span>
+            <span class="ad-badge">韩国参考价</span>
+          </div>
+        </article>
       </div>
-      <div class="btn-row">
-        <button class="btn primary" type="button" data-open="mc607b">有线：完整参数</button>
-        <button class="btn primary" type="button" data-open="wl05">无线：完整参数</button>
-        <a class="btn" href="/#mc607b" hreflang="ko" lang="ko">韩国完整对比（KR）↗</a>
-      </div>
+      <button class="hero-arrow hero-arrow-prev" id="heroPrev" type="button" aria-label="上一组对决">‹</button>
+      <button class="hero-arrow hero-arrow-next" id="heroNext" type="button" aria-label="下一组对决">›</button>
     </div>
-    <div class="hero-media">
-      <img src="/img/vacuum.jpg" alt="小空间有线与无线吸尘器对比">
-      <span class="hero-badge">今日选品 #1</span>
-      <span class="ad-badge">韩国参考价</span>
+    <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="对决幻灯片">
+      <button class="c-dot" type="button" role="tab" data-hero-go="0" aria-label="对决 1 / 6"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="对决 2 / 6"></button>
+      <button class="c-dot active" type="button" role="tab" data-hero-go="2" aria-label="Today's Versus" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="对决 4 / 6"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="对决 5 / 6"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="对决 6 / 6"></button>
     </div>
   </section>
 
@@ -2654,6 +2742,236 @@
       n.textContent = count;
     });
   }
+
+  /* ---------- 今日对决 hero：按 KST 日期轮换的 6 组对决滑动轮播 ---------- */
+  const HERO_PAIRS = [
+    { a: "mat-hanil", b: "mat-hanil101", head: "冬季取暖，", shortA: "电热毯 150W", shortB: "电热坐垫 20W", tags: ["电热毯", "电热坐垫"],
+      lead: "整张床取暖用 <strong>150W 电热毯</strong>，只暖一个座位用 <strong>20W 电热坐垫</strong>。功率与用途一起比。",
+      rec: "整张床取暖选电热毯", pass: "只暖一个座位选 20W 电热坐垫" },
+    { a: "heater-seh", b: "heater-ab992ph", head: "冬季取暖，", shortA: "石英管电暖器 800W", shortB: "围挡取暖器 165W", tags: ["石英管电暖器", "围挡取暖器"],
+      lead: "桌下局部取暖用 <strong>800W 石英管电暖器（约 ¥105）</strong>，覆盖范围更广用 <strong>165W 折叠围挡取暖器（约 ¥197）</strong>。",
+      rec: "桌下快速取暖选石英管电暖器", pass: "想覆盖更宽的低功率区域选围挡取暖器" },
+    { a: "mc607b", b: "wl05", head: "小空间吸尘器：", shortA: "有线 MC607B", shortB: "无线 WL05", tags: ["有线", "无线"],
+      lead: "扫整个地面？<strong>有线（13,000Pa）</strong>。沙发和桌缝碎屑？<strong>无线（0.65kg）</strong>。参数、缺点与电费一起比。",
+      rec: "单间主地面清洁选有线", pass: "只想随手吸碎屑选无线" },
+    { a: "kettle-kaep1516", b: "rice-hetbahn", head: "厨房与主粮，", shortA: "电水壶 1.5L", shortB: "Hetbahn 杂粮饭 210g×24", tags: ["电水壶", "杂粮饭"],
+      lead: "每天烧水用 <strong>1.5L 无线底座电水壶（约 ¥47）</strong>，省事一餐用 <strong>杂粮饭 210g×24（约 ¥146）</strong>。按单价一起比。",
+      rec: "起步厨房选便宜电水壶", pass: "图省事分装一餐选杂粮饭" },
+    { a: "candle-comet", b: "laptopstand-jabatap", head: "桌面升级，", shortA: "香薰蜡烛暖灯", shortB: "笔记本支架 360°", tags: ["香薰暖灯", "笔记本支架"],
+      lead: "想要暖光氛围用 <strong>蜡烛暖灯套装（约 ¥110）</strong>，想抬高视线用 <strong>360° 金属支架（约 ¥73）</strong>。",
+      rec: "想要温暖桌面氛围选蜡烛暖灯", pass: "想改善坐姿和散热选笔记本支架" },
+    { a: "massager-zepa", b: "robot-teendow", head: "居家舒适，", shortA: "颈肩按摩器", shortB: "扫拖机器人", tags: ["按摩器", "扫拖机器人"],
+      lead: "肩颈酸痛用 <strong>Zepa Plus 按摩器（约 ¥189 起）</strong>，不想拖地用 <strong>Teendow BR151 扫拖机器人（约 ¥653）</strong>。预算差一起比。",
+      rec: "预算内的自我放松选按摩器", pass: "拖地是主要家务选扫拖机器人" }
+  ];
+  function kstToday(){
+    let iso;
+    try {
+      iso = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    } catch(e){
+      const t = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000);
+      iso = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0");
+    }
+    const p = iso.split("-").map(Number);
+    const utc = Date.UTC(p[0], p[1] - 1, p[2]);
+    return { iso: iso, dayNum: Math.floor(utc / 86400000) };
+  }
+  function heroPriceText(c){
+    const el = c.querySelector(".p-price");
+    return el ? el.textContent.trim() : "";
+  }
+  function heroSpec(c){
+    const meta = c.querySelector(".p-meta");
+    if(!meta) return "";
+    const parts = meta.textContent.split("·").map(s => s.trim()).filter(Boolean)
+      .filter(s => s.indexOf("条评价") === -1 && s.indexOf("核实于") === -1 && s.indexOf("价格可能有变动") === -1 && s.indexOf("Coupang 火箭配送") === -1);
+    return parts.slice(0, 3).join(" · ");
+  }
+  let heroIso = null, heroTodayIdx = 0, heroActiveIdx = 0;
+  function heroCmpVal(pair){ return pair.a + "," + pair.b; }
+  function heroSlideMarkup(pair, idx, todayIdx, info){
+    const a = cardById.get(pair.a), b = cardById.get(pair.b);
+    if(!a || !b) return "";
+    const n = HERO_PAIRS.length;
+    const isToday = idx === todayIdx;
+    const ia = a.querySelector(".p-thumb img"), ib = b.querySelector(".p-thumb img");
+    const alt = (ia ? ia.alt : "") + " vs " + (ib ? ib.alt : "") + " 对比";
+    const cmpVal = heroCmpVal(pair);
+    return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '今日对决' : '对决 ' + (idx + 1) + ' / ' + n) + '">'
+      + '<div class="hero-copy">'
+      + '<span class="hero-kicker">' + (isToday ? "TODAY'S VERSUS · " + esc(info.iso.replace(/-/g, ".")) : '对决 ' + (idx + 1) + ' / ' + n) + '</span>'
+      + '<h1>' + pair.head + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h1>'
+      + '<p class="hero-lead">' + pair.lead + '</p>'
+      + '<div class="hero-compare">'
+      + '<div class="hc-item"><span class="hc-tag">A · ' + esc(pair.tags[0]) + '</span><strong>' + esc(heroPriceText(a)) + '</strong><small>' + esc(heroSpec(a)) + '</small></div>'
+      + '<span class="hc-vs">VS</span>'
+      + '<div class="hc-item"><span class="hc-tag">B · ' + esc(pair.tags[1]) + '</span><strong>' + esc(heroPriceText(b)) + '</strong><small>' + esc(heroSpec(b)) + '</small></div>'
+      + '</div>'
+      + '<div class="hero-pills"><span class="hero-pill rec">👍 推荐给 · ' + esc(pair.rec) + '</span><span class="hero-pill pass">👎 不适合 · ' + esc(pair.pass) + '</span></div>'
+      + '<div class="btn-row hero-btns">'
+      + '<button class="btn primary" type="button" data-open="' + esc(pair.a) + '">A · 参数</button>'
+      + '<button class="btn primary" type="button" data-open="' + esc(pair.b) + '">B · 参数</button>'
+      + '<a class="btn" href="/?cmp=' + esc(cmpVal) + '" hreflang="ko" lang="ko">韩国对比 ↗</a>'
+      + '</div></div>'
+      + '<div class="hero-media">'
+      + '<img src="' + esc(ia ? ia.getAttribute("src") : "") + '" alt="' + esc(alt) + '"' + (isToday ? '' : ' loading="lazy"') + '>'
+      + '<span class="hero-badge">' + (isToday ? '今日对决' : '往期对决') + '</span>'
+      + '<span class="ad-badge">韩国参考价</span>'
+      + '</div></article>';
+  }
+  function setHeroActive(i){
+    const idx = Math.max(0, Math.min(HERO_PAIRS.length - 1, i));
+    heroActiveIdx = idx;
+    const dots = $("#heroDots");
+    if(dots){
+      for(let k = 0; k < dots.children.length; k++){
+        const d = dots.children[k];
+        const on = k === idx;
+        d.classList.toggle("active", on);
+        if(on){ d.setAttribute("aria-current", "true"); d.setAttribute("aria-selected", "true"); }
+        else { d.removeAttribute("aria-current"); d.removeAttribute("aria-selected"); }
+      }
+    }
+    const heroEl = $("#heroSection");
+    if(heroEl){
+      heroEl.setAttribute("data-hero-active", String(idx));
+      const track = $("#heroTrack");
+      const slide = track && track.children[idx];
+      if(slide && slide.dataset.heroPair) heroEl.setAttribute("data-hero-pair", slide.dataset.heroPair);
+    }
+  }
+  function heroScrollTo(i, smooth){
+    const track = $("#heroTrack");
+    if(!track) return;
+    const n = HERO_PAIRS.length;
+    if(!n) return;
+    const idx = ((i % n) + n) % n;
+    const slide = track.children[idx];
+    const left = slide ? track.scrollLeft + (slide.getBoundingClientRect().left - track.getBoundingClientRect().left) : idx * track.clientWidth;
+    if(smooth && track.scrollTo) track.scrollTo({ left: left, behavior: "smooth" });
+    else track.scrollLeft = left;
+    setHeroActive(idx);
+  }
+  function heroUpdateFromScroll(){
+    const track = $("#heroTrack");
+    if(!track || !track.clientWidth) return;
+    const idx = Math.max(0, Math.min(HERO_PAIRS.length - 1, Math.round(track.scrollLeft / track.clientWidth)));
+    if(idx !== heroActiveIdx) setHeroActive(idx);
+  }
+  function renderHero(){
+    const heroEl = $("#heroSection");
+    if(!heroEl) return null;
+    const info = kstToday();
+    heroIso = info.iso;
+    const n = HERO_PAIRS.length;
+    const todayIdx = ((info.dayNum % n) + n) % n;
+    heroTodayIdx = todayIdx;
+    const track = $("#heroTrack");
+    if(track) track.innerHTML = HERO_PAIRS.map((p, i) => heroSlideMarkup(p, i, todayIdx, info)).join("");
+    const dots = $("#heroDots");
+    if(dots){
+      dots.innerHTML = HERO_PAIRS.map((p, i) => '<button class="c-dot' + (i === todayIdx ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === todayIdx ? '今日对决' : '对决 ' + (i + 1) + ' / ' + n) + '"' + (i === todayIdx ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
+    }
+    const pair = HERO_PAIRS[todayIdx];
+    heroEl.setAttribute("data-hero-pair", heroCmpVal(pair));
+    heroEl.setAttribute("data-hero-date", info.iso);
+    heroActiveIdx = todayIdx;
+    heroScrollTo(todayIdx, false);
+    return pair;
+  }
+  function initHeroCarousel(){
+    const track = $("#heroTrack");
+    if(!track) return;
+    let raf = 0;
+    track.addEventListener("scroll", () => {
+      if(raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; heroUpdateFromScroll(); });
+    }, { passive: true });
+    const dots = $("#heroDots");
+    if(dots) dots.addEventListener("click", e => {
+      const b = e.target.closest("[data-hero-go]");
+      if(!b) return;
+      heroScrollTo(Number(b.dataset.heroGo), true);
+    });
+    const prev = $("#heroPrev"), next = $("#heroNext");
+    if(prev) prev.addEventListener("click", () => heroScrollTo(heroActiveIdx - 1, true));
+    if(next) next.addEventListener("click", () => heroScrollTo(heroActiveIdx + 1, true));
+    track.addEventListener("keydown", e => {
+      if(e.key === "ArrowRight"){ e.preventDefault(); heroScrollTo(heroActiveIdx + 1, true); }
+      else if(e.key === "ArrowLeft"){ e.preventDefault(); heroScrollTo(heroActiveIdx - 1, true); }
+    });
+    let lastW = track.clientWidth;
+    const realign = () => {
+      const w = track.clientWidth;
+      if(w && w !== lastW){
+        lastW = w;
+        heroScrollTo(heroActiveIdx, false);
+      }
+    };
+    window.addEventListener("resize", realign);
+    if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
+  }
+  function initGlobalPicksCarousel(){
+    const track = $("#gpGrid");
+    const dots = $("#gpDots");
+    if(!track || !dots) return;
+    const gpCards = $$(".gp-card", track);
+    if(!gpCards.length) return;
+    function gpStride(){
+      const a = gpCards[0], b = gpCards[1];
+      if(b) return b.getBoundingClientRect().left - a.getBoundingClientRect().left;
+      return a.getBoundingClientRect().width;
+    }
+    function gpSetActive(i){
+      for(let k = 0; k < dots.children.length; k++){
+        const on = k === i;
+        dots.children[k].classList.toggle("active", on);
+        if(on) dots.children[k].setAttribute("aria-current", "true");
+        else dots.children[k].removeAttribute("aria-current");
+      }
+    }
+    function gpActive(){
+      const stride = gpStride();
+      if(!stride) return 0;
+      return Math.max(0, Math.min(gpCards.length - 1, Math.round(track.scrollLeft / stride)));
+    }
+    function gpGoTo(i){
+      const idx = Math.max(0, Math.min(gpCards.length - 1, i));
+      const stride = gpStride();
+      if(track.scrollTo) track.scrollTo({ left: idx * stride, behavior: "smooth" });
+      else track.scrollLeft = idx * stride;
+      gpSetActive(idx);
+    }
+    let raf = 0;
+    track.addEventListener("scroll", () => {
+      if(raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; gpSetActive(gpActive()); });
+    }, { passive: true });
+    dots.addEventListener("click", e => {
+      const b = e.target.closest("[data-gp-go]");
+      if(!b) return;
+      gpGoTo(Number(b.dataset.gpGo));
+    });
+    let lastW = track.clientWidth;
+    const realign = () => {
+      const w = track.clientWidth;
+      if(w && w !== lastW){
+        lastW = w;
+        if(w >= 760) track.scrollLeft = 0;
+        gpSetActive(gpActive());
+      }
+    };
+    window.addEventListener("resize", realign);
+    if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
+    gpSetActive(0);
+  }
+  renderHero();
+  initHeroCarousel();
+  initGlobalPicksCarousel();
+  const catNavEl = $(".cat-nav");
+  if(catNavEl) catNavEl.scrollLeft = 0;
+  setInterval(() => { if(kstToday().iso !== heroIso){ renderHero(); } }, 60000);
+  window.hpHero = { pairs: HERO_PAIRS, render: renderHero, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
 
   buildCatGrid();
   updateChipCounts();

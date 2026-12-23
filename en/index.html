@@ -359,7 +359,7 @@
   }
   .sort-sel:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(37,99,235,.12); }
 
-  .cat-nav { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; }
+  .cat-nav { display: flex; justify-content: flex-start; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; padding-left: 0; scroll-padding-left: 12px; -webkit-overflow-scrolling: touch; }
   .cat-nav::-webkit-scrollbar { display: none; }
   .nav-tab {
     flex: 0 0 auto; position: relative; background: none; border: 0; padding: 10px 1px 12px;
@@ -384,15 +384,29 @@
   .ls-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(5,150,105,.16); }
   .ls-live { margin-left: auto; color: var(--accent); font-weight: 700; white-space: nowrap; }
 
-  /* ============ Hero ============ */
+  /* ============ Hero (Today's Versus · horizontal swipe carousel) ============ */
+  .hero-wrap { margin-bottom: 18px; }
   .hero {
-    position: relative; display: grid; grid-template-columns: 1fr; background: var(--surface);
+    position: relative; background: var(--surface);
     border: 1px solid var(--line); border-radius: 24px; overflow: hidden;
-    box-shadow: 0 10px 40px rgba(15,23,42,.06); margin-bottom: 18px;
+    box-shadow: 0 10px 40px rgba(15,23,42,.06);
   }
-  @media (min-width: 800px) { .hero { grid-template-columns: 1.08fr 1fr; } }
+  .hero-track {
+    display: flex; overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; overscroll-behavior-x: contain; scroll-behavior: auto;
+  }
+  .hero-track::-webkit-scrollbar { display: none; }
+  .hero-track:focus { outline: none; }
+  .hero-track:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .hero-slide {
+    flex: 0 0 100%; min-width: 0; scroll-snap-align: start;
+    display: grid; grid-template-columns: minmax(0, 1fr); background: var(--surface);
+  }
+  @media (min-width: 760px) { .hero-slide { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); } }
   .hero-copy { padding: 24px 20px 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; min-width: 0; }
-  @media (min-width: 800px) { .hero-copy { padding: 40px 44px; } }
+  @media (min-width: 760px) { .hero-copy { padding: 34px 44px 32px; } }
+  @media (min-width: 800px) { .hero-copy { padding: 40px 44px 40px 54px; } }
   .hero-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
   .hero-kicker::before { content: ""; width: 18px; height: 2px; background: var(--accent); border-radius: 2px; }
   .hero h1 { margin: 0; font-size: clamp(26px, 3.1vw, 38px); line-height: 1.24; letter-spacing: -0.045em; font-weight: 800; color: var(--ink); overflow-wrap: anywhere; }
@@ -405,12 +419,44 @@
   .hc-item strong { font-size: 16px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; white-space: nowrap; }
   .hc-item small { font-size: 11px; color: var(--sub); line-height: 1.4; white-space: normal; }
   .hc-vs { align-self: center; font-size: 10px; font-weight: 800; color: var(--muted); letter-spacing: .08em; }
-  .hero .btn-row { margin-top: 6px; width: 100%; max-width: 470px; }
+  .hero .btn-row { margin-top: 6px; width: 100%; max-width: 470px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .hero .btn-row .btn { width: 100%; min-width: 0; padding: 0 6px; white-space: nowrap; }
+  @media (max-width: 380px) { .hero .btn-row .btn { font-size: 12px; padding: 0 4px; } }
   .hero-media { position: relative; background: #EAF0F7; aspect-ratio: 16 / 9; order: -1; }
-  @media (min-width: 800px) { .hero-media { order: 0; aspect-ratio: auto; min-height: 100%; } }
+  @media (min-width: 760px) { .hero-media { order: 0; aspect-ratio: auto; min-height: 100%; } }
+  .hero-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+    display: none; align-items: center; justify-content: center;
+    width: 32px; height: 32px; padding: 0 0 3px; border-radius: 50%;
+    border: 1px solid var(--line); background: rgba(255,255,255,.92); color: var(--ink);
+    font-size: 21px; line-height: 1; font-weight: 700; cursor: pointer;
+    box-shadow: 0 4px 14px rgba(15,23,42,.16);
+    transition: background .15s, box-shadow .15s, transform .15s;
+  }
+  @media (min-width: 760px) { .hero-arrow { display: inline-flex; } }
+  .hero-arrow:hover { background: #fff; box-shadow: 0 6px 18px rgba(15,23,42,.22); }
+  .hero-arrow:active { transform: translateY(-50%) scale(.94); }
+  .hero-arrow-prev { left: 8px; }
+  .hero-arrow-next { right: 8px; }
+  /* Shared carousel dot indicators */
+  .c-dots { display: flex; align-items: center; justify-content: center; gap: 2px; }
+  .c-dot {
+    box-sizing: content-box; flex: 0 0 auto; width: 8px; height: 8px; padding: 6px; border: 0; border-radius: 999px;
+    background: #CBD5E1; background-clip: content-box; -webkit-background-clip: content-box;
+    cursor: pointer; transition: width .2s ease, background-color .2s ease;
+  }
+  .c-dot:hover { background-color: #94A3B8; }
+  .c-dot.active { width: 24px; background-color: var(--accent); }
+  .c-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .hero-dots { padding: 10px 0 2px; }
   .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-badge { position: absolute; top: 14px; left: 14px; background: var(--ink); color: #fff; font-size: 11px; font-weight: 800; padding: 6px 11px; border-radius: 999px; box-shadow: 0 4px 14px rgba(15,23,42,.25); }
   .ad-badge { position: absolute; top: 14px; right: 14px; background: rgba(255,255,255,.9); color: var(--ink-2); font-size: 10px; font-weight: 700; padding: 4px 8px; border-radius: 7px; border: 1px solid rgba(15,23,42,.08); }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hero-pill { display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 800; line-height: 1.35; padding: 4px 9px; border-radius: 8px; letter-spacing: -0.01em; white-space: normal; }
+  .hero-pill.rec { background: var(--green-soft); color: #065F46; border: 1px solid #A7F3D0; }
+  .hero-pill.pass { background: #FFF7ED; color: #9A3412; border: 1px solid #FED7AA; }
+
 
   /* ============ Buttons ============ */
   .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -771,7 +817,11 @@
   .loc-chip b { font-weight: 800; margin-left: 2px; }
   .nav-tab.menu-tab { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; color: var(--ink); }
   .nav-tab.menu-tab .menu-ico { font-size: 13px; line-height: 1; }
-  @media (max-width: 520px) { .cat-nav { gap: 17px; } .nav-tab { font-size: 13.5px; } }
+  @media (max-width: 760px) {
+    .cat-nav { justify-content: flex-start; padding-left: 12px; padding-right: 12px; scroll-padding-left: 12px; margin-left: -12px; margin-right: -12px; gap: 17px; }
+    .nav-tab { scroll-snap-align: start; }
+  }
+  @media (max-width: 520px) { .cat-nav { gap: 15px; } .nav-tab { font-size: 13.5px; } }
   @media (min-width: 980px) { .cat-grid { grid-template-columns: repeat(4, 1fr); } }
   .cat-tile .ct-name { font-size: 13px; }
   /* Category menu board */
@@ -1033,10 +1083,21 @@
   .gp-sub strong { color: var(--ink); font-weight: 800; }
   .gp-live { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--green-soft); color: #047857; font-size: 11px; font-weight: 800; white-space: nowrap; flex: 0 0 auto; }
   .gp-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
-  .gp-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-  @media (min-width: 620px) { .gp-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 980px) { .gp-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
-  .gp-card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .gp-grid {
+    display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    padding: 2px 2px 8px; margin: 0 -2px; scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .gp-grid::-webkit-scrollbar { display: none; }
+  .gp-grid:focus { outline: none; }
+  .gp-grid:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .gp-card { flex: 0 0 78%; scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .gp-dots { padding: 6px 0 0; }
+  @media (min-width: 760px) {
+    .gp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; overflow: visible; padding: 0; margin: 0; }
+    .gp-card { flex: none; scroll-snap-align: none; }
+    .gp-dots { display: none; }
+  }
   .gp-card:hover { border-color: #D7DFEA; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(15,23,42,.08); }
   .gp-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
   .gp-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--accent-soft); border: 1px solid #DBE8FF; font-size: 19px; line-height: 1; flex: 0 0 auto; }
@@ -1107,7 +1168,7 @@
     <span class="gn-badge">GLOBAL EDITION · EN</span>
     <p><strong>Global AliExpress direct picks are live · Korea picks carry Korea reference prices</strong>
     The 8 picks in the Global Direct Picks section ship worldwide via AliExpress in USD (as of Dec 23). The 12 Korea picks below use verified Korea reference prices (KRW) with an indicative USD conversion at ₩1,340 ≈ $1 and ship within Korea.
-    The <a href="/" hreflang="ko" lang="ko">Korean edition (KR)</a> holds live Coupang listings and 75 picks. Its home page also shows a ✨ Today's Pick that rotates daily at midnight KST.</p>
+    The <a href="/" hreflang="ko" lang="ko">Korean edition (KR)</a> holds live Coupang listings and 75 picks. Its home page also shows <strong>Today's Versus &amp; Daily 4 Picks</strong> that rotate daily at midnight KST.</p>
   </section>
 
   <!-- Intro strip -->
@@ -1129,7 +1190,7 @@
       </div>
       <span class="gp-live">LIVE · Worldwide shipping</span>
     </div>
-    <div class="gp-grid">
+    <div class="gp-grid" id="gpGrid" role="group" aria-label="Global Direct Picks — swipe left or right" tabindex="0">
       <article class="gp-card">
         <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔌</span><span class="gp-cat">USB-C Hub</span><span class="gp-ad">Ad</span></div>
         <h3 class="gp-title">Essager 5 in 1 USB C HUB HDMI-4K Docking Station Splitter For Macbook Adapter For Laptops USB 3.0 Type C</h3>
@@ -1187,30 +1248,57 @@
         <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c2JbwsRs" target="_blank" rel="sponsored noopener noreferrer">View on AliExpress ↗</a>
       </article>
     </div>
+    <div class="c-dots gp-dots" id="gpDots" role="tablist" aria-label="Global Direct Picks slides">
+      <button class="c-dot active" type="button" role="tab" data-gp-go="0" aria-label="Slide 1 / 8" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="1" aria-label="Slide 2 / 8"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="2" aria-label="Slide 3 / 8"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="3" aria-label="Slide 4 / 8"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="4" aria-label="Slide 5 / 8"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="5" aria-label="Slide 6 / 8"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="6" aria-label="Slide 7 / 8"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="7" aria-label="Slide 8 / 8"></button>
+    </div>
     <p class="gp-foot"><b>Ad disclosure</b> — These “View on AliExpress” links are AliExpress Affiliate links; we may earn a commission at no extra cost to you. Prices shown in USD as of Dec 23, 2026 and may change by country, stock and shipping — check the listing for the final price.</p>
   </section>
 
-  <!-- Hero -->
-  <section class="hero" id="heroSection">
-    <div class="hero-copy">
-      <span class="hero-kicker">TODAY'S PICK · DEC 22, 2026</span>
-      <h1>Small-space vacuum:<br><span class="hl">Corded MC607B</span> vs <span class="hl">Cordless WL05</span></h1>
-      <p class="hero-lead">Main floor? <strong>Corded (13,000Pa)</strong>. Sofa &amp; desk crumbs? <strong>Cordless (0.65kg)</strong>. Specs, cons and running cost compared.</p>
-      <div class="hero-compare">
-        <div class="hc-item"><span class="hc-tag">CORDED</span><strong>Approx. $16</strong><small>₩21,990 KRW ref.<br>≈ $0.45/mo electricity (10 min/day)</small></div>
-        <span class="hc-vs">VS</span>
-        <div class="hc-item"><span class="hc-tag">CORDLESS</span><strong>Approx. $21</strong><small>₩27,990 KRW ref.<br>≈ $0.03/mo charging (5W · 8 charges)</small></div>
+  <!-- Hero · Today's Versus (KST date-seeded 6-pair swipe carousel: JS renders all slides · below is the 2026-12-23 static fallback) -->
+  <section class="hero-wrap" id="heroSection" aria-label="Today's Versus">
+    <div class="hero" id="heroCard">
+      <div class="hero-track" id="heroTrack" role="group" aria-label="Today's Versus — swipe left or right" tabindex="0">
+        <article class="hero-slide is-today" data-hero-slide="2" data-hero-pair="mc607b,wl05" aria-roledescription="slide" aria-label="Today's Versus">
+          <div class="hero-copy">
+            <span class="hero-kicker">TODAY'S VERSUS · 2026.12.23</span>
+            <h1>Small-space vacuum,<br><span class="hl">Corded MC607B</span> vs <span class="hl">Cordless WL05</span></h1>
+            <p class="hero-lead">Main floor? <strong>Corded (13,000Pa)</strong>. Sofa &amp; desk crumbs? <strong>Cordless (0.65kg)</strong>. Specs, cons and running cost compared.</p>
+            <div class="hero-compare">
+              <div class="hc-item"><span class="hc-tag">A · Corded</span><strong>Approx. $16</strong><small>13,000Pa · 2kg · 4m cord</small></div>
+              <span class="hc-vs">VS</span>
+              <div class="hc-item"><span class="hc-tag">B · Cordless</span><strong>Approx. $21</strong><small>6,000Pa · 0.65kg · up to 20 min</small></div>
+            </div>
+            <div class="hero-pills"><span class="hero-pill rec">👍 Recommended for · Corded for a studio main floor</span><span class="hero-pill pass">👎 Skip if · Cordless for quick crumbs, not whole-floor cleaning</span></div>
+            <div class="btn-row hero-btns">
+              <button class="btn primary" type="button" data-open="mc607b">A · Details</button>
+              <button class="btn primary" type="button" data-open="wl05">B · Details</button>
+              <a class="btn" href="/?cmp=mc607b,wl05" hreflang="ko" lang="ko">KR compare ↗</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="/img/vacuum.jpg" alt="Homeplanet MC607B corded vacuum vs Homeplanet WL05 cordless handy vacuum">
+            <span class="hero-badge">Today's Versus</span>
+            <span class="ad-badge">KR price ref.</span>
+          </div>
+        </article>
       </div>
-      <div class="btn-row">
-        <button class="btn primary" type="button" data-open="mc607b">Corded: full spec</button>
-        <button class="btn primary" type="button" data-open="wl05">Cordless: full spec</button>
-        <a class="btn" href="/#mc607b" hreflang="ko" lang="ko">Korea comparison (KR) ↗</a>
-      </div>
+      <button class="hero-arrow hero-arrow-prev" id="heroPrev" type="button" aria-label="Previous versus">‹</button>
+      <button class="hero-arrow hero-arrow-next" id="heroNext" type="button" aria-label="Next versus">›</button>
     </div>
-    <div class="hero-media">
-      <img src="/img/vacuum.jpg" alt="Corded vs cordless vacuum for small spaces">
-      <span class="hero-badge">TODAY'S PICK #1</span>
-      <span class="ad-badge">KR price ref.</span>
+    <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="Versus slides">
+      <button class="c-dot" type="button" role="tab" data-hero-go="0" aria-label="Versus 1 / 6"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="Versus 2 / 6"></button>
+      <button class="c-dot active" type="button" role="tab" data-hero-go="2" aria-label="Today's Versus" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="Versus 4 / 6"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="Versus 5 / 6"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="Versus 6 / 6"></button>
     </div>
   </section>
 
@@ -2651,6 +2739,236 @@
       n.textContent = count;
     });
   }
+
+  /* ---------- Today's Versus hero: KST date-seeded 6-pair swipe carousel ---------- */
+  const HERO_PAIRS = [
+    { a: "mat-hanil", b: "mat-hanil101", head: "Winter heating,", shortA: "Electric blanket 150W", shortB: "Seat cushion 20W", tags: ["Electric blanket", "Seat cushion"],
+      lead: "Whole bed: <strong>150W electric blanket</strong>. One seat or desk spot: <strong>20W seat cushion</strong>. We compared power draw and use.",
+      rec: "Electric blanket for the whole bed", pass: "Seat cushion if you only need one spot at 20W" },
+    { a: "heater-seh", b: "heater-ab992ph", head: "Winter heating,", shortA: "Quartz heater 800W", shortB: "Panel heater 165W", tags: ["Quartz heater", "Panel heater"],
+      lead: "Spot warmth under a desk: <strong>800W quartz heater (≈$15)</strong>. A wider personal zone: <strong>165W foldable panel heater (≈$28)</strong>.",
+      rec: "Quartz heater for quick under-desk heat", pass: "Panel heater for a wider low-watt zone" },
+    { a: "mc607b", b: "wl05", head: "Small-space vacuum,", shortA: "Corded MC607B", shortB: "Cordless WL05", tags: ["Corded", "Cordless"],
+      lead: "Main floor? <strong>Corded (13,000Pa)</strong>. Sofa &amp; desk crumbs? <strong>Cordless (0.65kg)</strong>. Specs, cons and running cost compared.",
+      rec: "Corded for a studio main floor", pass: "Cordless for quick crumbs, not whole-floor cleaning" },
+    { a: "kettle-kaep1516", b: "rice-hetbahn", head: "Kitchen &amp; pantry,", shortA: "Kettle 1.5L", shortB: "Hetbahn 210g × 24", tags: ["Kettle", "Instant rice"],
+      lead: "Hot water daily: <strong>1.5L cordless kettle (≈$7)</strong>. A quick meal: <strong>mixed-grain rice 210g × 24 (≈$21)</strong>. Compared by unit price.",
+      rec: "Kettle for a cheap starter kitchen", pass: "Rice trays for easy portioned meals" },
+    { a: "candle-comet", b: "laptopstand-jabatap", head: "Desk setup,", shortA: "Candle warmer set", shortB: "Laptop stand 360°", tags: ["Candle warmer", "Laptop stand"],
+      lead: "Warm desk mood: <strong>candle warmer set (≈$16)</strong>. Better viewing angle: <strong>360° metal laptop stand (≈$10)</strong>.",
+      rec: "Candle warmer for a cozy desk corner", pass: "Laptop stand for an ergonomic desk setup" },
+    { a: "massager-zepa", b: "robot-teendow", head: "Home comfort,", shortA: "Neck massager", shortB: "Mopping robot", tags: ["Massager", "Robot vacuum"],
+      lead: "Sore shoulders: <strong>Zepa Plus massager (≈$27+)</strong>. Hands-off floors: <strong>Teendow BR151 mop robot (≈$93)</strong>. Budget gap compared.",
+      rec: "Massager for self-care on a budget", pass: "Robot vacuum if floors are your main chore" }
+  ];
+  function kstToday(){
+    let iso;
+    try {
+      iso = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    } catch(e){
+      const t = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000);
+      iso = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0");
+    }
+    const p = iso.split("-").map(Number);
+    const utc = Date.UTC(p[0], p[1] - 1, p[2]);
+    return { iso: iso, dayNum: Math.floor(utc / 86400000) };
+  }
+  function heroPriceText(c){
+    const el = c.querySelector(".p-price");
+    return el ? el.textContent.trim() : "";
+  }
+  function heroSpec(c){
+    const meta = c.querySelector(".p-meta");
+    if(!meta) return "";
+    const parts = meta.textContent.split("·").map(s => s.trim()).filter(Boolean)
+      .filter(s => !/reviews?$/i.test(s) && s.indexOf("checked") === -1 && s.indexOf("price may vary") === -1 && s.indexOf("Coupang Rocket") === -1);
+    return parts.slice(0, 3).join(" · ");
+  }
+  let heroIso = null, heroTodayIdx = 0, heroActiveIdx = 0;
+  function heroCmpVal(pair){ return pair.a + "," + pair.b; }
+  function heroSlideMarkup(pair, idx, todayIdx, info){
+    const a = cardById.get(pair.a), b = cardById.get(pair.b);
+    if(!a || !b) return "";
+    const n = HERO_PAIRS.length;
+    const isToday = idx === todayIdx;
+    const ia = a.querySelector(".p-thumb img"), ib = b.querySelector(".p-thumb img");
+    const alt = (ia ? ia.alt : "") + " vs " + (ib ? ib.alt : "");
+    const cmpVal = heroCmpVal(pair);
+    return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? "Today's Versus" : 'Versus ' + (idx + 1) + ' / ' + n) + '">'
+      + '<div class="hero-copy">'
+      + '<span class="hero-kicker">' + (isToday ? "TODAY'S VERSUS · " + esc(info.iso.replace(/-/g, ".")) : 'VERSUS ' + (idx + 1) + ' / ' + n) + '</span>'
+      + '<h1>' + pair.head + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h1>'
+      + '<p class="hero-lead">' + pair.lead + '</p>'
+      + '<div class="hero-compare">'
+      + '<div class="hc-item"><span class="hc-tag">A · ' + esc(pair.tags[0]) + '</span><strong>' + esc(heroPriceText(a)) + '</strong><small>' + esc(heroSpec(a)) + '</small></div>'
+      + '<span class="hc-vs">VS</span>'
+      + '<div class="hc-item"><span class="hc-tag">B · ' + esc(pair.tags[1]) + '</span><strong>' + esc(heroPriceText(b)) + '</strong><small>' + esc(heroSpec(b)) + '</small></div>'
+      + '</div>'
+      + '<div class="hero-pills"><span class="hero-pill rec">👍 Recommended for · ' + esc(pair.rec) + '</span><span class="hero-pill pass">👎 Skip if · ' + esc(pair.pass) + '</span></div>'
+      + '<div class="btn-row hero-btns">'
+      + '<button class="btn primary" type="button" data-open="' + esc(pair.a) + '">A · Details</button>'
+      + '<button class="btn primary" type="button" data-open="' + esc(pair.b) + '">B · Details</button>'
+      + '<a class="btn" href="/?cmp=' + esc(cmpVal) + '" hreflang="ko" lang="ko">KR compare ↗</a>'
+      + '</div></div>'
+      + '<div class="hero-media">'
+      + '<img src="' + esc(ia ? ia.getAttribute("src") : "") + '" alt="' + esc(alt) + '"' + (isToday ? '' : ' loading="lazy"') + '>'
+      + '<span class="hero-badge">' + (isToday ? "Today's Versus" : 'Past versus') + '</span>'
+      + '<span class="ad-badge">KR price ref.</span>'
+      + '</div></article>';
+  }
+  function setHeroActive(i){
+    const idx = Math.max(0, Math.min(HERO_PAIRS.length - 1, i));
+    heroActiveIdx = idx;
+    const dots = $("#heroDots");
+    if(dots){
+      for(let k = 0; k < dots.children.length; k++){
+        const d = dots.children[k];
+        const on = k === idx;
+        d.classList.toggle("active", on);
+        if(on){ d.setAttribute("aria-current", "true"); d.setAttribute("aria-selected", "true"); }
+        else { d.removeAttribute("aria-current"); d.removeAttribute("aria-selected"); }
+      }
+    }
+    const heroEl = $("#heroSection");
+    if(heroEl){
+      heroEl.setAttribute("data-hero-active", String(idx));
+      const track = $("#heroTrack");
+      const slide = track && track.children[idx];
+      if(slide && slide.dataset.heroPair) heroEl.setAttribute("data-hero-pair", slide.dataset.heroPair);
+    }
+  }
+  function heroScrollTo(i, smooth){
+    const track = $("#heroTrack");
+    if(!track) return;
+    const n = HERO_PAIRS.length;
+    if(!n) return;
+    const idx = ((i % n) + n) % n;
+    const slide = track.children[idx];
+    const left = slide ? track.scrollLeft + (slide.getBoundingClientRect().left - track.getBoundingClientRect().left) : idx * track.clientWidth;
+    if(smooth && track.scrollTo) track.scrollTo({ left: left, behavior: "smooth" });
+    else track.scrollLeft = left;
+    setHeroActive(idx);
+  }
+  function heroUpdateFromScroll(){
+    const track = $("#heroTrack");
+    if(!track || !track.clientWidth) return;
+    const idx = Math.max(0, Math.min(HERO_PAIRS.length - 1, Math.round(track.scrollLeft / track.clientWidth)));
+    if(idx !== heroActiveIdx) setHeroActive(idx);
+  }
+  function renderHero(){
+    const heroEl = $("#heroSection");
+    if(!heroEl) return null;
+    const info = kstToday();
+    heroIso = info.iso;
+    const n = HERO_PAIRS.length;
+    const todayIdx = ((info.dayNum % n) + n) % n;
+    heroTodayIdx = todayIdx;
+    const track = $("#heroTrack");
+    if(track) track.innerHTML = HERO_PAIRS.map((p, i) => heroSlideMarkup(p, i, todayIdx, info)).join("");
+    const dots = $("#heroDots");
+    if(dots){
+      dots.innerHTML = HERO_PAIRS.map((p, i) => '<button class="c-dot' + (i === todayIdx ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === todayIdx ? "Today's Versus" : 'Versus ' + (i + 1) + ' / ' + n) + '"' + (i === todayIdx ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
+    }
+    const pair = HERO_PAIRS[todayIdx];
+    heroEl.setAttribute("data-hero-pair", heroCmpVal(pair));
+    heroEl.setAttribute("data-hero-date", info.iso);
+    heroActiveIdx = todayIdx;
+    heroScrollTo(todayIdx, false);
+    return pair;
+  }
+  function initHeroCarousel(){
+    const track = $("#heroTrack");
+    if(!track) return;
+    let raf = 0;
+    track.addEventListener("scroll", () => {
+      if(raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; heroUpdateFromScroll(); });
+    }, { passive: true });
+    const dots = $("#heroDots");
+    if(dots) dots.addEventListener("click", e => {
+      const b = e.target.closest("[data-hero-go]");
+      if(!b) return;
+      heroScrollTo(Number(b.dataset.heroGo), true);
+    });
+    const prev = $("#heroPrev"), next = $("#heroNext");
+    if(prev) prev.addEventListener("click", () => heroScrollTo(heroActiveIdx - 1, true));
+    if(next) next.addEventListener("click", () => heroScrollTo(heroActiveIdx + 1, true));
+    track.addEventListener("keydown", e => {
+      if(e.key === "ArrowRight"){ e.preventDefault(); heroScrollTo(heroActiveIdx + 1, true); }
+      else if(e.key === "ArrowLeft"){ e.preventDefault(); heroScrollTo(heroActiveIdx - 1, true); }
+    });
+    let lastW = track.clientWidth;
+    const realign = () => {
+      const w = track.clientWidth;
+      if(w && w !== lastW){
+        lastW = w;
+        heroScrollTo(heroActiveIdx, false);
+      }
+    };
+    window.addEventListener("resize", realign);
+    if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
+  }
+  function initGlobalPicksCarousel(){
+    const track = $("#gpGrid");
+    const dots = $("#gpDots");
+    if(!track || !dots) return;
+    const gpCards = $$(".gp-card", track);
+    if(!gpCards.length) return;
+    function gpStride(){
+      const a = gpCards[0], b = gpCards[1];
+      if(b) return b.getBoundingClientRect().left - a.getBoundingClientRect().left;
+      return a.getBoundingClientRect().width;
+    }
+    function gpSetActive(i){
+      for(let k = 0; k < dots.children.length; k++){
+        const on = k === i;
+        dots.children[k].classList.toggle("active", on);
+        if(on) dots.children[k].setAttribute("aria-current", "true");
+        else dots.children[k].removeAttribute("aria-current");
+      }
+    }
+    function gpActive(){
+      const stride = gpStride();
+      if(!stride) return 0;
+      return Math.max(0, Math.min(gpCards.length - 1, Math.round(track.scrollLeft / stride)));
+    }
+    function gpGoTo(i){
+      const idx = Math.max(0, Math.min(gpCards.length - 1, i));
+      const stride = gpStride();
+      if(track.scrollTo) track.scrollTo({ left: idx * stride, behavior: "smooth" });
+      else track.scrollLeft = idx * stride;
+      gpSetActive(idx);
+    }
+    let raf = 0;
+    track.addEventListener("scroll", () => {
+      if(raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; gpSetActive(gpActive()); });
+    }, { passive: true });
+    dots.addEventListener("click", e => {
+      const b = e.target.closest("[data-gp-go]");
+      if(!b) return;
+      gpGoTo(Number(b.dataset.gpGo));
+    });
+    let lastW = track.clientWidth;
+    const realign = () => {
+      const w = track.clientWidth;
+      if(w && w !== lastW){
+        lastW = w;
+        if(w >= 760) track.scrollLeft = 0;
+        gpSetActive(gpActive());
+      }
+    };
+    window.addEventListener("resize", realign);
+    if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
+    gpSetActive(0);
+  }
+  renderHero();
+  initHeroCarousel();
+  initGlobalPicksCarousel();
+  const catNavEl = $(".cat-nav");
+  if(catNavEl) catNavEl.scrollLeft = 0;
+  setInterval(() => { if(kstToday().iso !== heroIso){ renderHero(); } }, 60000);
+  window.hpHero = { pairs: HERO_PAIRS, render: renderHero, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
 
   buildCatGrid();
   updateChipCounts();
