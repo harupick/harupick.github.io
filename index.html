@@ -1808,6 +1808,13 @@
   .intro-stats strong { color: var(--ink); font-weight: 800; }
   .intro-stats .ls-live { margin-left: 0; }
   .intro-notice { margin: 0; font-size: 11.5px; line-height: 1.55; color: var(--muted); }
+  .top-disclosure {
+    margin: -6px 0 14px; padding: 7px 12px; border-radius: 10px;
+    background: var(--canvas); border: 1px solid var(--line);
+    font-size: 11.5px; line-height: 1.5; font-weight: 600; color: var(--sub);
+    text-align: center; letter-spacing: -0.01em; overflow-wrap: anywhere;
+  }
+  .top-disclosure b { color: var(--ink-2); font-weight: 800; }
   .intro-cta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; width: 100%; margin: 3px 0 1px; }
   .intro-btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 3px;
@@ -2021,8 +2028,10 @@
       <button class="intro-btn" type="button" data-open-compare>♡ 찜 비교</button>
     </div>
     <p class="intro-stats"><strong>검증 상품 65종</strong> · 정보 4편 · 2026-12-22 업데이트 · 카테고리 13 · <span class="ls-live" id="resultCount" aria-live="polite">전체 69개</span></p>
-    <p class="intro-notice">일부 상품 링크는 제휴 수수료가 발생할 수 있으며, 가격·재고는 판매 페이지에서 달라질 수 있습니다.</p>
+    <p class="intro-notice">가격·재고·배송 조건은 판매 페이지에서 달라질 수 있습니다.</p>
   </section>
+
+  <p class="top-disclosure" id="topDisclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.</p>
 
   <!-- Hero -->
   <section class="hero" id="heroSection">
