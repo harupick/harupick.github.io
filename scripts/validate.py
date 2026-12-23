@@ -362,6 +362,81 @@ def check_forbidden(rep: Report, path: Path, text: str):
             rep.err(f"personal info '{w}' in {rel}")
 
 
+def check_detail_pages(rep: Report, data: dict, p_texts: dict[str, str]):
+    """p/{id}.html 상세 페이지: 텔레그램 1줄(40종 공통) · toss 매칭 페이지 2버튼·고지 병기."""
+    by_id = {p["id"]: p for p in data["products"]}
+    tg_pages = 0
+    toss_pages: list[str] = []
+    for pid, text in p_texts.items():
+        if pid == "index":
+            continue
+        p = by_id.get(pid)
+        if not p:
+            continue
+
+        # 1) 텔레그램 1줄 — 모든 /p/ 상세 페이지
+        n_tg = text.count('class="tg-line"')
+        m_tg = re.search(r'<p class="tg-line">.*?</p>', text, re.S)
+        if not m_tg or n_tg != 1:
+            rep.err(f"telegram line must appear exactly once on p/{pid}.html (found {n_tg})")
+        else:
+            block = m_tg.group(0)
+            if 'href="https://t.me/harupick_deals"' not in block:
+                rep.err(f"telegram link href wrong on p/{pid}.html")
+            if 'target="_blank"' not in block or 'rel="noopener noreferrer"' not in block:
+                rep.err(f"telegram link attributes wrong on p/{pid}.html")
+            if "텔레그램 가격 하락 알림 →" not in block:
+                rep.err(f"telegram link text wrong on p/{pid}.html")
+            tg_pages += 1
+
+        top_m = re.search(r'<p class="top-disclosure"[^>]*>(.*?)</p>', text, re.S)
+        top_txt = top_m.group(1) if top_m else ""
+        disc_m = re.search(r'<div id="disclosure" class="disclosure">(.*?)</div>', text, re.S)
+        disc_txt = disc_m.group(1) if disc_m else ""
+        toss = builder.toss_active(p)
+        if toss:
+            toss_pages.append(pid)
+            toss_btns = re.findall(r'<a class="store-btn toss"[^>]*>.*?</a>', text, re.S)
+            c_btns = re.findall(r'<a class="store-btn coupang"[^>]*>.*?</a>', text, re.S)
+            if len(toss_btns) != 2:
+                rep.err(f"toss store button count must be 2 (hero+buy) on p/{pid}.html (found {len(toss_btns)})")
+            if len(c_btns) != 2:
+                rep.err(f"coupang store button count must be 2 on p/{pid}.html (found {len(c_btns)})")
+            for btn in toss_btns:
+                for attr in ('target="_blank"', 'rel="sponsored noopener noreferrer"',
+                             f'href="{toss["url"]}"', 'data-store="toss"', 'data-price-state="app"',
+                             '가격 확인'):
+                    if attr not in btn:
+                        rep.err(f"toss button missing {attr} on p/{pid}.html")
+            for btn in c_btns:
+                for attr in ('target="_blank"', 'rel="sponsored noopener noreferrer"',
+                             f'href="{p["link"]}"', f'{p["price"]:,}원'):
+                    if attr not in btn:
+                        rep.err(f"coupang button missing {attr} on p/{pid}.html")
+            if "더 저렴" in text or "is-cheaper" in text:
+                rep.err(f"'더 저렴' must not appear on toss detail page p/{pid}.html")
+            if "토스쇼핑 쉐어링크" not in top_txt:
+                rep.err(f"topDisclosure missing 토스쇼핑 쉐어링크 on p/{pid}.html")
+            if "토스쇼핑 쉐어링크" not in disc_txt:
+                rep.err(f"#disclosure missing 토스쇼핑 쉐어링크 on p/{pid}.html")
+            label = (toss.get("label") or "").strip()
+            if label and f'<span class="store-label">{label}</span>' not in text:
+                rep.err(f"toss label missing on p/{pid}.html ({label})")
+            if not label and 'class="store-label"' in text:
+                rep.err(f"store-label rendered without toss.label on p/{pid}.html")
+            delivery = builder.delivery_label(toss)
+            if delivery and delivery not in text:
+                rep.err(f"toss delivery missing on p/{pid}.html ({delivery})")
+        else:
+            if 'data-store="toss"' in text:
+                rep.err(f"toss store button present without toss data on p/{pid}.html")
+            if "토스쇼핑" in text:
+                rep.err(f"토스쇼핑 text present without toss data on p/{pid}.html")
+            if "쿠팡 파트너스 활동" not in top_txt:
+                rep.err(f"topDisclosure missing 쿠팡 파트너스 on p/{pid}.html")
+    rep.ok(f"detail_tg_pages={tg_pages} toss_detail_pages={len(toss_pages)} ({','.join(sorted(toss_pages))})")
+
+
 def check_site(rep: Report, data: dict):
     index_path = ROOT / "index.html"
     index_text, _ = scan_html(index_path, rep, check_ids=True)
@@ -377,6 +452,7 @@ def check_site(rep: Report, data: dict):
         t, _ = scan_html(f, rep)
         check_forbidden(rep, f, t)
         guide_texts[f.name] = t
+    check_detail_pages(rep, data, p_texts)
     # data files too (no personal info / hard forbidden words)
     for f in [ROOT / "data" / "products.json", ROOT / "data" / "price-history.json"]:
         if f.exists():

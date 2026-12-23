@@ -690,6 +690,112 @@ def compute_guide_updates(data: dict, root: Path) -> dict[Path, str]:
 
 
 # ---------------------------------------------------------------------------
+# p/{id}.html detail page pass (idempotent)
+#   - 모든 /p/ 상세 페이지 하단: p/index.html 과 동일한 1줄 텔레그램 링크
+#   - toss 매칭 상세 페이지: 홈 카드와 동일한 v9 `쿠팡 | 토스 가격 확인` 2버튼(store-row)과
+#     `쿠팡 파트너스·토스쇼핑 쉐어링크` 고지 병기
+# ---------------------------------------------------------------------------
+DETAIL_TG_CSS = (
+    ".tg-line{margin:0;font-size:11.5px;font-weight:600;color:var(--sub)}\n"
+    ".tg-line a{color:var(--accent-ink);text-decoration:none}\n"
+    ".tg-line a:hover{text-decoration:underline}\n"
+)
+DETAIL_STORE_CSS = (
+    ".store-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%}\n"
+    ".cta-row .store-row{flex:1 1 100%}\n"
+    ".store-btn{position:relative;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:46px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);text-decoration:none;line-height:1.25}\n"
+    ".store-btn:hover{border-color:var(--ink);background:var(--canvas);color:var(--ink)}\n"
+    ".store-name{font-size:10.5px;font-weight:600;color:var(--sub);letter-spacing:.01em}\n"
+    ".store-price{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}\n"
+    ".store-delivery{font-size:10px;font-weight:500;color:var(--sub)}\n"
+    ".store-label{display:inline-block;font-size:9.5px;font-weight:600;line-height:1.2;padding:1px 4px;border:1px solid var(--line);border-radius:3px;background:var(--canvas);color:var(--sub);letter-spacing:.01em}\n"
+)
+DETAIL_TG_LINE = (
+    '  <p class="tg-line"><a href="https://t.me/harupick_deals" target="_blank" '
+    'rel="noopener noreferrer">텔레그램 가격 하락 알림 →</a></p>\n'
+)
+DETAIL_FOOT_HOVER = ".foot-links a:hover{color:var(--ink);text-decoration:underline}\n"
+DETAIL_CTA_PRIMARY_RE = re.compile(
+    r'[ \t]*<a class="btn primary" href="(?P<link>[^"]+)" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 구매하기.*?</a>\n'
+)
+
+
+def detail_store_content(p: dict, indent: str) -> str:
+    lines = [ln.strip() for ln in render_store_row(p).splitlines() if ln.strip()]
+    return "\n".join(indent + ln for ln in lines)
+
+
+def apply_detail_page(src: str, p: dict | None) -> str:
+    toss = toss_active(p) if p else None
+
+    # 1) 텔레그램 1줄 (모든 /p/ 상세 페이지)
+    if 'class="tg-line"' not in src:
+        if DETAIL_FOOT_HOVER in src and ".tg-line{" not in src:
+            src = src.replace(DETAIL_FOOT_HOVER, DETAIL_FOOT_HOVER + DETAIL_TG_CSS, 1)
+        src = re.sub(
+            r'(  <div class="foot-links">.*?</div>\n)',
+            lambda m: m.group(1) + DETAIL_TG_LINE,
+            src,
+            count=1,
+            flags=re.S,
+        )
+
+    if not toss:
+        return src
+
+    # 2) 토스 매칭 페이지: store-row CSS + 2버튼 + 고지 병기
+    if ".store-row{" not in src:
+        anchor = DETAIL_FOOT_HOVER + DETAIL_TG_CSS
+        if anchor in src:
+            src = src.replace(anchor, DETAIL_FOOT_HOVER + DETAIL_STORE_CSS + DETAIL_TG_CSS, 1)
+    need_hero = "<!-- BUILD:STORE_HERO_START -->" not in src
+    need_buy = "<!-- BUILD:STORE_BUY_START -->" not in src
+    if need_hero or need_buy:
+        matches = list(DETAIL_CTA_PRIMARY_RE.finditer(src))
+        if len(matches) >= 2 and matches[0].group("link") == p["link"] and matches[1].group("link") == p["link"]:
+            for name, m, indent in (("STORE_BUY", matches[1], "        "), ("STORE_HERO", matches[0], "          ")):
+                if not ((name == "STORE_HERO" and need_hero) or (name == "STORE_BUY" and need_buy)):
+                    continue
+                repl = f'{indent}<!-- BUILD:{name}_START -->\n{indent}<!-- BUILD:{name}_END -->\n'
+                src = src[: m.start()] + repl + src[m.end():]
+    src = src.replace(
+        "쿠팡 파트너스 활동으로 링크 구매 시",
+        "쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시",
+    )
+    src = src.replace(
+        "<strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong>",
+        "<strong>쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong>",
+    )
+    src = src.replace(
+        '<h2 id="buyTitle">쿠팡에서 최신 가격 확인하기</h2>',
+        '<h2 id="buyTitle">쿠팡·토스에서 최신 가격 확인하기</h2>',
+    )
+    src = src.replace(
+        "아래 링크는 쿠팡 파트너스 제휴 링크로, 구매 시 하루픽이 일정액의 수수료를 제공받습니다.",
+        "아래 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크 제휴 링크로, 구매 시 하루픽이 일정액의 수수료를 제공받습니다. 토스쇼핑 가격은 앱에서 확인할 수 있습니다.",
+    )
+
+    if "<!-- BUILD:STORE_HERO_START -->" in src:
+        src = replace_block(src, "STORE_HERO", detail_store_content(p, "          "))
+    if "<!-- BUILD:STORE_BUY_START -->" in src:
+        src = replace_block(src, "STORE_BUY", detail_store_content(p, "        "))
+    return src
+
+
+def compute_detail_updates(data: dict, root: Path) -> dict[Path, str]:
+    by_id = {p["id"]: p for p in data["products"]}
+    updates: dict[Path, str] = {}
+    for f in sorted((root / "p").glob("*.html")):
+        if f.name == "index.html":
+            continue
+        src = f.read_text(encoding="utf-8")
+        new = apply_detail_page(src, by_id.get(f.stem))
+        if new != src:
+            updates[f] = new
+    return updates
+
+
+# ---------------------------------------------------------------------------
 # main build / check
 # ---------------------------------------------------------------------------
 def count_guide_detail_links(texts) -> int:
@@ -712,6 +818,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     sitemap_after = render_sitemap(data, root)
 
     guide_updates = compute_guide_updates(data, root)
+    detail_updates = compute_detail_updates(data, root)
 
     changed: list[str] = []
     if raw_before != synced_text:
@@ -727,6 +834,10 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         if not check:
             sitemap_path.write_text(sitemap_after, encoding="utf-8")
     for f, new in guide_updates.items():
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
+    for f, new in detail_updates.items():
         changed.append(str(f.relative_to(root)))
         if not check:
             f.write_text(new, encoding="utf-8")
