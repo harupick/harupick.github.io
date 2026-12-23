@@ -6,7 +6,8 @@
 검사 항목
   1. data/products.json 스키마 · 중복 ID · 필수 필드 · 유효 카테고리 · counts 일치
   2. 쿠팡 링크 형식(https://link.coupang.com/a/...)과 중복 URL
-  3. 선택 필드 toss({url, price, checkedDate, shippingFee?, delivery?}) 형식 검증
+  3. 선택 필드 toss({url, price: 숫자|null, checkedDate, shippingFee?, delivery?, label?, name?}) 형식 검증
+     - price=null 은 토스 웹에 가격이 없는 경우(앱에서만 가격 표시)이며 정상 허용
   4. index.html · p/*.html · guide/*.html 금지어/개인정보 노출 검사
      - 하드 금지어: 최저가 · 역대 최저 · 땡처리 · 가격 오류 · 수수료 1%
      - '수수료' 는 법정 고지 문구("일정액의 수수료를 제공받습니다") 안에서만 허용
@@ -119,8 +120,8 @@ def check_toss(rep: Report, p: dict):
             rep.err(f"toss.url must be an official Toss domain ({'/'.join(TOSS_HOSTS)}): {pid} ({host})")
         if any(b in low for b in TOSS_URL_BAD) or any(ch.isspace() for ch in url):
             rep.err(f"toss.url looks like a placeholder/contains whitespace: {pid}")
-    if not is_int(t.get("price")) or t["price"] <= 0:
-        rep.err(f"toss.price must be a positive integer: {pid} ({t.get('price')!r})")
+    if t.get("price") is not None and (not is_int(t.get("price")) or t["price"] <= 0):
+        rep.err(f"toss.price must be a positive integer or null: {pid} ({t.get('price')!r})")
     if not valid_date(t.get("checkedDate")):
         rep.err(f"toss.checkedDate must be YYYY-MM-DD: {pid} ({t.get('checkedDate')!r})")
     if "shippingFee" in t and t["shippingFee"] is not None:
@@ -129,6 +130,14 @@ def check_toss(rep: Report, p: dict):
     if "delivery" in t and t["delivery"] is not None:
         if not isinstance(t["delivery"], str) or len(t["delivery"]) > 30:
             rep.err(f"toss.delivery must be a short string (<=30): {pid} ({t['delivery']!r})")
+        elif not t["delivery"].strip():
+            rep.err(f"toss.delivery is empty: {pid}")
+    if "label" in t and t["label"] is not None:
+        if not isinstance(t["label"], str) or not t["label"].strip() or len(t["label"]) > 20:
+            rep.err(f"toss.label must be a short string (<=20): {pid} ({t['label']!r})")
+    if "name" in t and t["name"] is not None:
+        if not isinstance(t["name"], str) or not t["name"].strip() or len(t["name"]) > 80:
+            rep.err(f"toss.name must be a short string (<=80): {pid} ({t['name']!r})")
     if p.get("kind") != "ad":
         rep.err(f"toss is only allowed on kind=ad products: {pid}")
 
@@ -441,13 +450,32 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"toss store button href mismatch: {p['id']}")
             if f'href="{p["link"]}"' not in art:
                 rep.err(f"coupang link missing in card: {p['id']}")
-            c_total = int(p["price"]) + int(p.get("shippingFee") or 0)
-            t_total = int(t["price"]) + int(t.get("shippingFee") or 0)
             c_btn = re.search(r'<a class="store-btn coupang[^"]*".*?</a>', art, re.S)
             t_btn = re.search(r'<a class="store-btn toss[^"]*".*?</a>', art, re.S)
             if not c_btn or not t_btn:
                 rep.err(f"store buttons malformed: {p['id']}")
                 continue
+            t_markup = t_btn.group(0)
+            for attr in ('target="_blank"', 'rel="sponsored noopener noreferrer"'):
+                if attr not in t_markup:
+                    rep.err(f"toss store button missing {attr}: {p['id']}")
+            if not builder.toss_price_known(t):
+                # 가격 미노출(null): 비교·`더 저렴` 배지 금지, `토스 가격 확인` + 배송·라벨만
+                if ">더 저렴<" in art:
+                    rep.err(f"'더 저렴' badge rendered for toss.price=null product: {p['id']}")
+                if "is-cheaper" in c_btn.group(0) or "is-cheaper" in t_markup:
+                    rep.err(f"is-cheaper rendered for toss.price=null product: {p['id']}")
+                if "가격 확인" not in t_markup:
+                    rep.err(f"toss price-unknown button missing '가격 확인': {p['id']}")
+                if t.get("label") and t["label"] not in t_markup:
+                    rep.err(f"toss label missing: {p['id']} ({t['label']})")
+                if not t.get("label") and 'class="store-label"' in t_markup:
+                    rep.err(f"toss label rendered without toss.label: {p['id']}")
+                if builder.delivery_label(t) and builder.delivery_label(t) not in t_markup:
+                    rep.err(f"toss delivery label missing: {p['id']} ({builder.delivery_label(t)})")
+                continue
+            c_total = int(p["price"]) + int(p.get("shippingFee") or 0)
+            t_total = int(t["price"]) + int(t.get("shippingFee") or 0)
             if (c_total < t_total) != ("is-cheaper" in c_btn.group(0)):
                 rep.err(f"coupang cheaper badge wrong: {p['id']} ({c_total} vs {t_total})")
             if (t_total < c_total) != ("is-cheaper" in t_btn.group(0)):

@@ -15,10 +15,14 @@
 
 멀티 스토어(쿠팡 vs 토스쇼핑 쉐어링크) 지원:
   상품 객체에 선택 필드
-    "toss": { "url": "https://toss.im/...", "price": 18900, "checkedDate": "2026-12-24",
-              "shippingFee": 0, "delivery": "무료배송" }
-  가 있으면 카드에 `쿠팡 {price}원 | 토스 {toss.price}원` 2-스토어 비교 버튼을 렌더링하고,
-  실결제 체감가(price + shippingFee)가 더 낮은 쪽에만 `더 저렴` 배지를 붙인다.
+    "toss": { "url": "https://toss.shopping/_m/...", "price": 18900 | null, "checkedDate": "2026-12-24",
+              "shippingFee": 0, "delivery": "내일도착·늦으면보상", "label": "토스 대체 상품" }
+  가 있으면 카드에 쿠팡·토스 2-스토어 버튼을 렌더링한다.
+  - toss.price 가 숫자면 `쿠팡 {price}원 | 토스 {toss.price}원` 비교 버튼을 렌더링하고
+    실결제 체감가(price + shippingFee)가 더 낮은 쪽에만 `더 저렴` 배지를 붙인다.
+  - toss.price 가 null 이면(토스 웹에 가격 미노출) 가격 비교·`더 저렴` 배지 없이
+    쿠팡 가격 버튼 + `토스 가격 확인` 버튼(확인된 배송 라벨·선택 label)만 렌더링한다.
+    가짜 가격·추정 가격·추정 배지는 절대 넣지 않는다.
   toss.url 이 없으면 기존 쿠팡 버튼만 렌더링한다(빈 버튼 없음).
   toss 링크가 1개 이상이면 상·하단 제휴 고지에 토스쇼핑 쉐어링크를 자동 병기한다.
 
@@ -194,21 +198,27 @@ def delivery_label(store: dict) -> str:
     return ""
 
 
+def toss_price_known(toss: dict) -> bool:
+    """toss.price 가 실제로 확인된 숫자인지(웹 미노출 = null 이면 False)."""
+    price = toss.get("price")
+    return isinstance(price, (int, float)) and not isinstance(price, bool)
+
+
 def render_store_row(p: dict) -> str:
-    """쿠팡 vs 토스 2-스토어 비교 버튼(실결제 체감가 = price + shippingFee 기준)."""
+    """쿠팡 vs 토스 2-스토어 버튼.
+
+    toss.price 가 숫자면 실결제 체감가(price + shippingFee)를 비교해 낮은 쪽에만 `더 저렴` 배지를 붙이고,
+    toss.price 가 null 이면(토스 웹 가격 미노출) 비교·배지 없이 `토스 가격 확인` 버튼만 렌더링한다.
+    """
     toss = toss_active(p)
     if not toss:
         raise BuildError(f"render_store_row called without toss: {p['id']}")
     if p.get("price") is None or not isinstance(p.get("price"), (int, float)):
         raise BuildError(f"toss requires numeric product price: {p['id']}")
-    if not isinstance(toss.get("price"), (int, float)) or isinstance(toss.get("price"), bool):
-        raise BuildError(f"toss.price must be numeric: {p['id']}")
+    price = toss.get("price")
+    if price is not None and not toss_price_known(toss):
+        raise BuildError(f"toss.price must be numeric or null: {p['id']}")
     c_fee = int(p.get("shippingFee") or 0)
-    t_fee = int(toss.get("shippingFee") or 0)
-    c_total = int(p["price"]) + c_fee
-    t_total = int(toss["price"]) + t_fee
-    c_cheaper = c_total < t_total
-    t_cheaper = t_total < c_total
 
     def btn(store_key: str, name: str, url: str, price: int, store: dict, fee: int, cheaper: bool) -> str:
         cls = f"store-btn {store_key}" + (" is-cheaper" if cheaper else "")
@@ -225,6 +235,37 @@ def render_store_row(p: dict) -> str:
             parts.append('<span class="store-badge">더 저렴</span>')
         parts.append("</a>")
         return "".join(parts)
+
+    if not toss_price_known(toss):
+        # 토스 웹에는 금액이 없다: 가짜 가격·`더 저렴` 배지 없이 `토스 가격 확인` 버튼만.
+        delivery = delivery_label(toss)
+        note = (toss.get("label") or "").strip()
+        aria = " · ".join(x for x in ("토스 가격 확인", note, delivery) if x)
+        title = (note + " · " if note else "") + "앱에서 가격 확인"
+        toss_parts = [
+            f'<a class="store-btn toss" href="{esc_attr(toss["url"])}" target="_blank" rel="sponsored noopener noreferrer" data-store="toss" data-price-state="app"',
+            f' aria-label="{esc_attr(aria)}" title="{esc_attr(title)}">',
+            '<span class="store-name">토스</span>',
+            '<span class="store-price">가격 확인</span>',
+        ]
+        if note:
+            toss_parts.append(f'<span class="store-label">{esc_text(note)}</span>')
+        if delivery:
+            toss_parts.append(f'<span class="store-delivery">{esc_text(delivery)}</span>')
+        toss_parts.append("</a>")
+        lines = [
+            '        <div class="store-row" role="group" aria-label="쿠팡·토스 상품 보기">',
+            "        " + btn("coupang", "쿠팡", p["link"], int(p["price"]), p, c_fee, False),
+            "        " + "".join(toss_parts),
+            "        </div>",
+        ]
+        return "\n".join(lines)
+
+    t_fee = int(toss.get("shippingFee") or 0)
+    c_total = int(p["price"]) + c_fee
+    t_total = int(toss["price"]) + t_fee
+    c_cheaper = c_total < t_total
+    t_cheaper = t_total < c_total
 
     lines = [
         '        <div class="store-row" role="group" aria-label="쿠팡·토스 실결제 기준 가격 비교">',
