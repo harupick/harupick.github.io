@@ -6,7 +6,7 @@
 <meta name="supported-color-schemes" content="light">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Harupick 精选馆 — 买之前先看缺点与劝退条件的高性价比对比笔记</title>
-<meta name="description" content="Harupick 精选馆（简体中文版）：来自韩国的 12 款高性价比选品。已核实参数、真实评价数、优点、缺点与劝退条件，价格按约 ¥1 ≈ ₩190 换算为人民币并附韩元参考价，另含 8 款 AliExpress 全球直邮精选（人民币参考价），内含 3 秒快速选品与电费迷你计算器。">
+<meta name="description" content="Harupick 精选馆（简体中文版）：来自韩国的 12 款高性价比选品。已核实参数、真实评价数、优点、缺点与劝退条件，价格按约 ¥1 ≈ ₩190 换算为人民币并附韩元参考价，另含 16 款 AliExpress 全球直邮精选（人民币参考价），内含 3 秒快速选品与电费迷你计算器。">
 <link rel="canonical" href="https://harupick.github.io/zh/">
 <link rel="alternate" hreflang="ko" href="https://harupick.github.io/">
 <link rel="alternate" hreflang="en" href="https://harupick.github.io/en/">
@@ -16,7 +16,7 @@
 <link rel="icon" type="image/png" href="/img/logo.png">
 <meta property="og:site_name" content="Harupick 精选馆">
 <meta property="og:title" content="Harupick 精选馆 — 买之前先看缺点与劝退条件（简体中文版）">
-<meta property="og:description" content="12 款韩国高性价比选品（优点、缺点与劝退条件，附韩元参考价与人民币换算）+ 8 款 AliExpress 全球直邮精选（人民币参考价）。">
+<meta property="og:description" content="12 款韩国高性价比选品（优点、缺点与劝退条件，附韩元参考价与人民币换算）+ 16 款 AliExpress 全球直邮精选（人民币参考价）。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://harupick.github.io/zh/">
 <meta property="og:image" content="https://harupick.github.io/img/og-cover.png?v=4">
@@ -1095,7 +1095,9 @@
   .gp-grid:focus { outline: none; }
   .gp-grid:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   .gp-card { flex: 0 0 78%; scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--canvas); min-width: 0; transition: border-color .15s, transform .15s, box-shadow .15s; }
-  .gp-dots { padding: 6px 0 0; }
+  .gp-dots { padding: 6px 0 0; flex-wrap: wrap; gap: 0; }
+  .gp-dots .c-dot { width: 6px; height: 6px; padding: 5px; }
+  .gp-dots .c-dot.active { width: 18px; }
   @media (min-width: 760px) {
     .gp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; overflow: visible; padding: 0; margin: 0; }
     .gp-card { flex: none; scroll-snap-align: none; }
@@ -1170,7 +1172,7 @@
   <section class="global-notice" id="globalNotice" aria-label="全球版说明">
     <span class="gn-badge">简体中文版 · ZH</span>
     <p><strong>AliExpress 全球直邮精选已上线 · 韩国选品为韩国参考价</strong>
-    「全球直邮精选」中的 8 款选品由 AliExpress 全球直邮，价格以人民币约合显示（截至 12/23）。下方 12 款韩国选品为已核实的韩国参考价（韩元），并按约 ¥1 ≈ ₩190 换算为人民币，仅限韩国境内配送。
+    「全球直邮精选」中的 16 款选品由 AliExpress 全球直邮，价格以人民币约合显示（截至 12/23）。下方 12 款韩国选品为已核实的韩国参考价（韩元），并按约 ¥1 ≈ ₩190 换算为人民币，仅限韩国境内配送。
     <a href="/" hreflang="ko" lang="ko">韩语原版（KR）</a> 提供实时 Coupang 商品链接，共 75 款选品。韩语首页还有每天午夜（KST）自动轮换的「今日对决」与「每日精选4款」。</p>
   </section>
 
@@ -1189,7 +1191,7 @@
       <div class="gp-head-main">
         <span class="gp-kicker">全球直购 · ALIEXPRESS</span>
         <h2 id="globalPicksTitle">🌍 全球直邮精选（AliExpress）</h2>
-        <p class="gp-sub"><strong>8 款已核实全球直邮选品</strong> · 价格为<strong>人民币约合参考</strong>（截至 12/23）· AliExpress 卖家全球直邮 · 每个按钮均为联盟推广链接</p>
+        <p class="gp-sub"><strong>16 款已核实全球直邮选品</strong> · 价格为<strong>人民币约合参考</strong>（截至 12/23）· AliExpress 卖家全球直邮 · 每个按钮均为联盟推广链接</p>
       </div>
       <span class="gp-live">已上线 · 全球直邮</span>
     </div>
@@ -1250,16 +1252,80 @@
         <div class="gp-price-row"><span class="gp-price">≈ ¥52.65</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
         <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4TjsPsO" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
       </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔗</span><span class="gp-cat">USB-C 数据线</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">60W PD Fast Charging Cable, Nylon Braided USB C to USB C Cable, Data Sync for iPhone 15/16/17/18 Pro Max, iPad, MacBook, 1m / 2m</h3>
+        <div class="gp-meta">★ 4.8 · 已售 4000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥7.95</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4eb98AQ" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">⚡</span><span class="gp-cat">GaN 充电器 160W</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">【Korean Plug】UGREEN 160W GaN Charger PD3.1 QC4.0 Quick Charge For Macbook Pro Laptop iPhone 18 17 Pro Max Xiaomi Tablet iPad</h3>
+        <div class="gp-meta">★ 4.9 · 已售 2000+</div>
+        <div class="gp-price-row"><span class="gp-price">US$55.98</span><span class="gp-note">≈ ¥373（美元换算）· 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c2IthyR0" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🎧</span><span class="gp-cat">无线耳机</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">JBL Live Beam 3 True Wireless Earbuds Noise Cancelling Technology 6 Microphones IP55 Waterproof Clear Communication</h3>
+        <div class="gp-meta">★ 4.6 · 已售 161</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥205.80</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4dYdN1g" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">📱</span><span class="gp-cat">手机支架</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Adjustable Phone Holder Stand Portable Foldable Desktop Phone Support Universal Cell Phone Stand for iPhone, Samsung</h3>
+        <div class="gp-meta">★ 4.6 · 已售 50000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥7.43</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3y9jjZY" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🖱️</span><span class="gp-cat">无线鼠标</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Wireless Mouse RGB Rechargeable USB 2.4GHz Bluetooth Mice Wireless Computer Mause LED Backlit Ergonomic Gaming Mouse For Laptops</h3>
+        <div class="gp-meta">★ 4.8 · 已售 313</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥16.48</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4asSd78" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🚗</span><span class="gp-cat">CarPlay 转换器</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">Mini 2in1 Wired to Wireless CarPlay Android Auto Dongle USB Type-c Plug and Play Universal Adapter for VW Toyota Nissan Honda</h3>
+        <div class="gp-meta">★ 4.9 · 已售 4000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥69.56</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c4ko1VeK" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">💨</span><span class="gp-cat">迷你充气泵</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">TOPUMP TB2 PRO Mini Portable Electric Pump for Bike Cordless Tire Inflator 120PSI Max 450mAh Battery with Screen Fast Charging</h3>
+        <div class="gp-meta">★ 4.8 · 已售 5000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥269.11</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3hiVNjG" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
+      <article class="gp-card">
+        <div class="gp-top"><span class="gp-icon" aria-hidden="true">🔌</span><span class="gp-cat">5 口插座扩展</span><span class="gp-ad">广告</span></div>
+        <h3 class="gp-title">5 Way Multi Plug Outlet Extender, Wall Outlet Expander, Small Electrical Outlet Splitter for Travel, Home, Office, Dorm</h3>
+        <div class="gp-meta">★ 4.8 · 已售 10000+</div>
+        <div class="gp-price-row"><span class="gp-price">≈ ¥17.04</span><span class="gp-note">CNY 约合 · 12/23 参考</span></div>
+        <a class="gp-cta" href="https://s.click.aliexpress.com/e/_c3eivZVC" target="_blank" rel="sponsored noopener noreferrer">前往 AliExpress 查看 ↗</a>
+      </article>
     </div>
     <div class="c-dots gp-dots" id="gpDots" role="tablist" aria-label="全球直邮精选幻灯片">
-      <button class="c-dot active" type="button" role="tab" data-gp-go="0" aria-label="第 1 / 8 张" aria-current="true"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="1" aria-label="第 2 / 8 张"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="2" aria-label="第 3 / 8 张"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="3" aria-label="第 4 / 8 张"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="4" aria-label="第 5 / 8 张"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="5" aria-label="第 6 / 8 张"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="6" aria-label="第 7 / 8 张"></button>
-      <button class="c-dot" type="button" role="tab" data-gp-go="7" aria-label="第 8 / 8 张"></button>
+      <button class="c-dot active" type="button" role="tab" data-gp-go="0" aria-label="第 1 / 16 张" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="1" aria-label="第 2 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="2" aria-label="第 3 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="3" aria-label="第 4 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="4" aria-label="第 5 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="5" aria-label="第 6 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="6" aria-label="第 7 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="7" aria-label="第 8 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="8" aria-label="第 9 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="9" aria-label="第 10 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="10" aria-label="第 11 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="11" aria-label="第 12 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="12" aria-label="第 13 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="13" aria-label="第 14 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="14" aria-label="第 15 / 16 张"></button>
+      <button class="c-dot" type="button" role="tab" data-gp-go="15" aria-label="第 16 / 16 张"></button>
     </div>
     <p class="gp-foot"><b>广告披露</b> — 本区「前往 AliExpress 查看」链接均为 AliExpress 联盟推广链接；你通过链接购买时我们可能获得佣金，不会增加你的花费。价格为 2026-12-23 的美元价并按当日汇率约合人民币，可能随国家、库存与运费变动 — 请以商品页最终价格为准。</p>
   </section>
@@ -1833,7 +1899,7 @@
     </div>
     <div class="foot-bottom">
       <span>© 2026 Harupick · 简体中文版（ZH）</span>
-      <span>精选 12 款韩国选品 + 8 款全球直邮 · 更新于 2026-12-23</span>
+      <span>精选 12 款韩国选品 + 16 款全球直邮 · 更新于 2026-12-23</span>
     </div>
   </footer>
 </main>
@@ -1876,7 +1942,7 @@
       </div>
       <p class="dm-con" id="dmCon" hidden></p>
       <div class="dm-links" id="dmLinks"></div>
-      <p class="dm-soon">🌍 想找全球直邮？页面顶部「全球直邮精选」有 8 款 AliExpress 直邮选品。</p>
+      <p class="dm-soon">🌍 想找全球直邮？页面顶部「全球直邮精选」有 16 款 AliExpress 直邮选品。</p>
       <div class="dm-actions">
         <button class="dm-save" id="dmSave" type="button" aria-pressed="false">♡ 收藏并对比</button>
         <button class="dm-share" id="dmShare" type="button" aria-label="复制这款选品的链接">🔗 复制链接</button>
