@@ -1384,7 +1384,9 @@
   .hc-item strong { font-size: 16px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; white-space: nowrap; }
   .hc-item small { font-size: 11px; color: var(--sub); line-height: 1.4; white-space: normal; }
   .hc-vs { align-self: center; font-size: 10px; font-weight: 800; color: var(--muted); letter-spacing: .08em; }
-  .hero .btn-row { margin-top: 6px; width: 100%; max-width: 470px; }
+  .hero .btn-row { margin-top: 6px; width: 100%; max-width: 470px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .hero .btn-row .btn { width: 100%; min-width: 0; padding: 0 6px; white-space: nowrap; }
+  @media (max-width: 380px) { .hero .btn-row .btn { font-size: 12px; padding: 0 4px; } }
   .hero-media { position: relative; background: #EAF0F7; aspect-ratio: 16 / 9; order: -1; }
   @media (min-width: 800px) { .hero-media { order: 0; aspect-ratio: auto; min-height: 100%; } }
   .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1517,6 +1519,12 @@
     transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
   }
   .p-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(15,23,42,.09); border-color: #D7DFEA; }
+  .p-card.deep-target { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,.30), 0 18px 40px rgba(37,99,235,.16); animation: deepPulse .95s ease-out 2; }
+  @keyframes deepPulse {
+    0% { box-shadow: 0 0 0 12px rgba(37,99,235,.34), 0 18px 40px rgba(37,99,235,.16); }
+    100% { box-shadow: 0 0 0 3px rgba(37,99,235,.30), 0 18px 40px rgba(37,99,235,.16); }
+  }
+  @media (prefers-reduced-motion: reduce) { .p-card.deep-target { animation: none; } }
   .p-thumb { position: relative; aspect-ratio: 4 / 3; background: #EDF1F6; overflow: hidden; }
   .p-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
   .p-card:hover .p-thumb img { transform: scale(1.035); }
@@ -1732,6 +1740,15 @@
   .cmp-link { display: inline-flex; align-items: center; justify-content: center; height: 38px; padding: 0 12px; border-radius: 10px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
   .cmp-link.ghost { background: var(--canvas); color: var(--ink); border: 1px solid var(--line); }
   .cmp-note { padding: 12px 20px 0; margin: 0; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
+  .cmp-preview { margin: 0 20px 10px; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); border: 1px solid #DBE8FF; font-size: 12px; line-height: 1.55; color: var(--accent-ink); font-weight: 700; }
+  .cmp-preview[hidden] { display: none; }
+  .cmp-badge.example { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cmp-prev-actions { display: flex; flex-direction: column; gap: 6px; margin-top: 2px; }
+  .cmp-add, .cmp-open { display: inline-flex; align-items: center; justify-content: center; height: 34px; padding: 0 10px; border-radius: 9px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
+  .cmp-add { border: 1px solid #FECDD3; background: var(--rose-soft); color: var(--rose); }
+  .cmp-add:hover { border-color: var(--rose); }
+  .cmp-open { border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); }
+  .cmp-open:hover { border-color: var(--ink); }
   @media (max-width: 520px) {
     .cmp-table { min-width: 440px; }
     .cmp-table th, .cmp-table td { padding: 10px 8px; font-size: 12.5px; }
@@ -1791,6 +1808,16 @@
   .intro-stats strong { color: var(--ink); font-weight: 800; }
   .intro-stats .ls-live { margin-left: 0; }
   .intro-notice { margin: 0; font-size: 11.5px; line-height: 1.55; color: var(--muted); }
+  .intro-cta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; width: 100%; margin: 3px 0 1px; }
+  .intro-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+    height: 40px; min-width: 0; padding: 0 4px; border-radius: 11px; border: 1px solid #DBE8FF;
+    background: #FFFFFF; color: var(--accent-ink); font-size: 12px; font-weight: 800;
+    letter-spacing: -0.02em; white-space: nowrap; transition: border-color .15s, background .15s, transform .05s;
+  }
+  .intro-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .intro-btn:active { transform: scale(.985); }
+  @media (max-width: 380px) { .intro-btn { font-size: 11px; gap: 2px; } }
 
   .p-con {
     margin: 0; font-size: 12px; line-height: 1.5; color: #92400E; font-weight: 600;
@@ -1987,7 +2014,12 @@
 <main class="wrap" id="top">
   <!-- v6.1 intro strip: value proposition + stats + affiliate notice -->
   <section class="intro-strip" id="introStrip" aria-label="하루픽 소개">
-    <p class="intro-title">사기 전에 단점까지 따져 고르는 가성비 비교 노트</p>
+    <p class="intro-title">단점까지 따져 고르는 가성비 비교 노트</p>
+    <div class="intro-cta" role="group" aria-label="빠른 입구">
+      <button class="intro-btn" type="button" data-goto-finder="match">🎯 3초 맞춤 추천</button>
+      <button class="intro-btn" type="button" data-goto-finder="calc">⚡ 전기세 계산</button>
+      <button class="intro-btn" type="button" data-open-compare>♡ 찜 비교</button>
+    </div>
     <p class="intro-stats"><strong>검증 상품 65종</strong> · 정보 4편 · 2026-12-22 업데이트 · 카테고리 13 · <span class="ls-live" id="resultCount" aria-live="polite">전체 69개</span></p>
     <p class="intro-notice">일부 상품 링크는 제휴 수수료가 발생할 수 있으며, 가격·재고는 판매 페이지에서 달라질 수 있습니다.</p>
   </section>
@@ -3938,6 +3970,7 @@
       </div>
       <button class="modal-close" type="button" data-close aria-label="닫기" style="position:absolute;top:12px;right:12px">✕</button>
     </div>
+    <p class="cmp-preview" id="cmpPreview" hidden></p>
     <div class="cmp-scroll">
       <table class="cmp-table" id="cmpTable"></table>
     </div>
@@ -4047,6 +4080,7 @@
   const menuModal = $("#menuModal");
   const compareTable = $("#cmpTable");
   const cmpMore = $("#cmpMore");
+  const cmpPreview = $("#cmpPreview");
   const toTop = $("#toTop");
 
   const TAB_LABEL = Object.assign({ home: "홈", all: "전체 상품", saved: "찜한 상품" }, CAT_NAME);
@@ -4067,8 +4101,9 @@
   function countByCat(key){ return cards.filter(c => c.dataset.cat === key).length; }
 
   /* ---------- Home curation: clone the canonical cards ---------- */
-  const BEST_IDS = ["rice-hetbahn", "water-suksu", "steam-mw801", "mc607b", "massager-zepa", "socks-duballo"];
+  const BEST_IDS = ["rice-hetbahn", "multitap-sseazio", "water-suksu", "mat-hanil", "dishsoap-pongpong", "softener-downy"];
   const PICK_IDS = ["airpurifier-samsung", "robot-teendow", "lactofit-plus", "moodlight-hp"];
+  const COMPARE_EXAMPLE_IDS = ["mc607b", "wl05"];
   const INFO_IDS = ["info-heating", "info-standby", "info-export", "info-tax"];
 
   function cloneCard(id, opts){
@@ -4378,6 +4413,29 @@
     if(!menuModal) return;
     openModal(menuModal);
   }
+  function openCompareModal(){
+    compareOpen = true;
+    renderCompare();
+    openModal(compareModal);
+  }
+  function openFinder(which){
+    const target = (which === "calc") ? "calc" : "match";
+    if(!isHomeMode()){
+      bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
+      setChipUI(); q.value = ""; sortSel.value = "recommended";
+      applySort(); setNav(); applyFilter();
+    }
+    const tabBtn = document.querySelector('[data-finder-tab="' + target + '"]');
+    if(tabBtn) tabBtn.click();
+    const el = $("#finder");
+    if(el){
+      requestAnimationFrame(() => {
+        const h = headEl ? headEl.offsetHeight : 0;
+        const y = el.getBoundingClientRect().top + window.scrollY - h - 12;
+        window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+      });
+    }
+  }
 
   /* ---------- Detail sheet ---------- */
   function syncDetailSave(){
@@ -4458,8 +4516,17 @@
   }
   function renderCompare(){
     const saved = cards.filter(c => isSaved(c.dataset.id));
-    if(saved.length < 2){ closeModal(compareModal); return; }
-    const list = saved.slice(0, 4);
+    const preview = saved.length < 2;
+    // Empty-state preview: show 2 helpful example products (labeled 예시 비교) instead of a blank table.
+    let list;
+    if(preview){
+      const extra = COMPARE_EXAMPLE_IDS.map(id => cardById.get(id)).filter(c => c && saved.indexOf(c) === -1);
+      list = saved.concat(extra).slice(0, 2);
+    } else {
+      list = saved.slice(0, 4);
+    }
+    if(!list.length){ closeModal(compareModal); return; }
+    const exampleSet = new Set(preview ? list.filter(c => saved.indexOf(c) === -1).map(c => c.dataset.id) : []);
     const prices = list.map(c => numAttr(c.dataset.price));
     const revs = list.map(c => numAttr(c.dataset.reviews));
     const nPrices = prices.filter(v => v !== null), nRevs = revs.filter(v => v !== null);
@@ -4470,10 +4537,13 @@
     list.forEach(c => {
       const img = c.querySelector(".p-thumb img");
       const isInfo = c.dataset.kind === "info";
+      const isExample = exampleSet.has(c.dataset.id);
       html += '<th><div class="cmp-prod"><img src="' + esc(img.getAttribute("src")) + '" alt="' + esc(img.alt) + '">'
-        + (isInfo ? '<span class="cmp-badge">순수 정보</span>' : '<span class="cmp-badge ad">광고</span>')
+        + (isExample ? '<span class="cmp-badge example">예시 비교</span>' : (isInfo ? '<span class="cmp-badge">순수 정보</span>' : '<span class="cmp-badge ad">광고</span>'))
         + '<strong>' + esc(c.querySelector(".p-title").textContent) + '</strong>'
-        + '<button type="button" class="cmp-remove" data-unsave="' + esc(c.dataset.id) + '">♡ 빼기</button>'
+        + (isExample
+            ? '<div class="cmp-prev-actions"><button type="button" class="cmp-add" data-save="' + esc(c.dataset.id) + '">♡ 찜해서 담기</button><button type="button" class="cmp-open" data-cmp-open="' + esc(c.dataset.id) + '">상품 보기 →</button></div>'
+            : '<button type="button" class="cmp-remove" data-unsave="' + esc(c.dataset.id) + '">♡ 빼기</button>')
         + '</div></th>';
     });
     html += '</tr></thead><tbody>';
@@ -4539,8 +4609,16 @@
 
     html += '</tbody>';
     compareTable.innerHTML = html;
-    cmpMore.hidden = saved.length <= 4;
-    if(saved.length > 4) cmpMore.textContent = "찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.";
+    if(cmpPreview){
+      cmpPreview.hidden = !preview;
+      cmpPreview.textContent = preview
+        ? (saved.length === 0
+            ? "아직 찜한 상품이 없어요. 아래 예시 비교로 비교표를 미리 보여드려요 — ‘♡ 찜해서 담기’를 누르면 내 상품끼리 나란히 비교할 수 있어요."
+            : "찜한 상품 1개에 예시 1개를 더해 비교표를 보여드려요. 예시 상품을 찜하면 내 상품끼리 비교할 수 있어요.")
+        : "";
+    }
+    cmpMore.hidden = preview || saved.length <= 4;
+    cmpMore.textContent = (!preview && saved.length > 4) ? ("찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.") : "";
   }
 
   /* ---------- Wiring ---------- */
@@ -4569,9 +4647,7 @@
   cbCompare.addEventListener("click", () => {
     const saved = cards.filter(c => isSaved(c.dataset.id));
     if(saved.length < 2) return;
-    compareOpen = true;
-    renderCompare();
-    openModal(compareModal);
+    openCompareModal();
   });
   cbClear.addEventListener("click", () => {
     cards.forEach(c => store.del("save:" + c.dataset.id));
@@ -4580,7 +4656,9 @@
   });
   compareTable.addEventListener("click", e => {
     const b = e.target.closest("[data-unsave]");
-    if(b) toggleSave(b.dataset.unsave);
+    if(b){ toggleSave(b.dataset.unsave); return; }
+    const op = e.target.closest("[data-cmp-open]");
+    if(op){ const id = op.dataset.cmpOpen; closeModal(compareModal); openDetail(id); }
   });
   toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   window.addEventListener("scroll", () => { toTop.classList.toggle("show", window.scrollY > 560); }, { passive: true });
@@ -4604,6 +4682,10 @@
     }
     const closer = e.target.closest("[data-close]");
     if(closer){ const m = closer.closest(".modal"); if(m) closeModal(m); return; }
+    const gf = e.target.closest("[data-goto-finder]");
+    if(gf){ e.preventDefault(); openFinder(gf.dataset.gotoFinder); return; }
+    const cmpBtn = e.target.closest("[data-open-compare]");
+    if(cmpBtn){ e.preventDefault(); openCompareModal(); return; }
     const heart = e.target.closest("[data-save]");
     if(heart){ e.preventDefault(); e.stopPropagation(); toggleSave(heart.dataset.save); return; }
     const opener = e.target.closest("[data-open]");
@@ -4666,18 +4748,42 @@
   }
   function clearProductHash(id){
     if(!location.hash) return;
-    if(productIdFromHash() || (id && location.hash === "#" + encodeURIComponent(id))){
+    const cur = productIdFromHash();
+    if(id ? cur === id : !!cur){
       try { history.replaceState(null, "", location.pathname + location.search); } catch(e){}
     }
   }
+  let deepTimer = null;
+  function focusCardFromHash(id){
+    const card = cardById.get(id);
+    if(!card) return false;
+    // Auto-expand: leave home curation / search / filters so the target card is visible on its shelf
+    bestMode = false; activeGroup = null; activeChip = "all";
+    q.value = ""; sortSel.value = "recommended";
+    activeTab = card.dataset.cat || "all";
+    setChipUI(); applySort(); setNav(); applyFilter();
+    $$(".p-card.deep-target").forEach(c => c.classList.remove("deep-target"));
+    requestAnimationFrame(() => {
+      const h = headEl ? headEl.offsetHeight : 0;
+      const y = card.getBoundingClientRect().top + window.scrollY - h - 14;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+      card.classList.add("deep-target");
+      clearTimeout(deepTimer);
+      deepTimer = setTimeout(() => card.classList.remove("deep-target"), 3200);
+    });
+    return true;
+  }
   function onHashChange(){
     const id = productIdFromHash();
-    if(id){ if(currentDetailId !== id) openDetail(id); }
+    if(id){
+      if(currentDetailId && detailModal.classList.contains("open")) closeModal(detailModal);
+      focusCardFromHash(id);
+    }
     else if(currentDetailId && detailModal.classList.contains("open")) closeModal(detailModal);
   }
   function openFromHash(){
     const id = productIdFromHash();
-    if(id){ openDetail(id); return true; }
+    if(id) return focusCardFromHash(id);
     return false;
   }
   function copyProductLink(id){
