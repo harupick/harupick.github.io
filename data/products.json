@@ -216,10 +216,6 @@
       "imgAlt": "홈플래닛 MC607B",
       "badges": [
         {
-          "class": "p-pill hot",
-          "text": "베스트 비교"
-        },
-        {
           "class": "ad-tag",
           "text": "광고"
         }
@@ -250,10 +246,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "space",
-        "noise"
-      ],
+      "passTags": [],
       "situations": [
         "studio"
       ]
@@ -314,9 +307,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "noise"
-      ],
+      "passTags": [],
       "situations": [
         "desk",
         "camping"
@@ -461,10 +452,6 @@
       "imgAlt": "틴도우 스마트 물걸레 로봇청소기 BR151",
       "badges": [
         {
-          "class": "p-pill hot",
-          "text": "고단가"
-        },
-        {
           "class": "ad-tag",
           "text": "광고"
         }
@@ -486,8 +473,7 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "clean",
-        "noise"
+        "clean"
       ],
       "situations": [
         "studio"
@@ -543,11 +529,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "consumables",
-        "space",
-        "noise"
-      ],
+      "passTags": [],
       "situations": [
         "studio"
       ]
@@ -639,10 +621,6 @@
       "meta": "리뷰 10,517개 · 800W · 가격 변동 가능 · 12/22 기준",
       "imgAlt": "신일 석영관 히터",
       "badges": [
-        {
-          "class": "p-pill hot",
-          "text": "인기"
-        },
         {
           "class": "ad-tag",
           "text": "광고"
@@ -827,10 +805,6 @@
       "imgAlt": "한일의료기 탄소열선 전기방석",
       "badges": [
         {
-          "class": "p-pill hot",
-          "text": "인기"
-        },
-        {
           "class": "ad-tag",
           "text": "광고"
         }
@@ -851,9 +825,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "studio",
         "desk"
@@ -930,7 +902,7 @@
       "imgUrl": "https://harupick.github.io/img/airpurifier.jpg",
       "updatedAt": "2026-12-23",
       "tags": [
-        "19만원 고단가",
+        "19만원대",
         "33.1㎡",
         "로켓배송"
       ],
@@ -960,10 +932,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "space",
-        "consumables"
-      ],
+      "passTags": [],
       "situations": [
         "studio",
         "parents"
@@ -1086,7 +1055,7 @@
       "brand": "브루마",
       "price": 7110,
       "priceText": "7,110원",
-      "unitPrice": "개당 7,110원 · 건전지 포함",
+      "unitPrice": "",
       "reviews": 2428,
       "fit": "가습기·제습기를 감이 아니라 숫자로 켜고 끌 수 있게 해 주는 실내 온습도계. 겨울 건조함과 여름 습기를 같이 관리하는 원룸용.",
       "con": "단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음",
@@ -1184,8 +1153,7 @@
       "toss": null,
       "passTags": [
         "space",
-        "clean",
-        "noise"
+        "clean"
       ],
       "situations": [
         "studio"
@@ -1272,10 +1240,6 @@
       "imgAlt": "키친아트 허브 무선 전기포트 1.5L",
       "badges": [
         {
-          "class": "p-pill hot",
-          "text": "가성비"
-        },
-        {
           "class": "ad-tag",
           "text": "광고"
         }
@@ -1296,9 +1260,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "app"
-      ],
+      "passTags": [],
       "situations": [
         "studio"
       ]
@@ -1407,8 +1369,7 @@
       "detailPage": true,
       "toss": null,
       "passTags": [
-        "clean",
-        "noise"
+        "clean"
       ],
       "situations": []
     },
@@ -1697,23 +1658,23 @@
       "kind": "ad",
       "name": "브리타 마렐라 XL 정수기",
       "brand": "브리타",
-      "price": 32870,
-      "priceText": "32,870원",
+      "price": 29610,
+      "priceText": "29,610원",
       "unitPrice": "필터 주전자 · XL",
-      "reviews": 9999,
+      "reviews": 23896,
       "fit": "생수를 사 나르지 않고 마실 물을 준비하기 쉬워요.",
       "con": "단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집",
       "link": "https://link.coupang.com/a/jH9XVDBLFs",
-      "img": "img/kettle.jpg",
-      "imgUrl": "https://harupick.github.io/img/kettle.jpg",
-      "updatedAt": "2026-12-23",
+      "img": "img/waterfilter-brita-marella-xl.jpg",
+      "imgUrl": "https://harupick.github.io/img/waterfilter-brita-marella-xl.jpg",
+      "updatedAt": "2026-12-24",
       "tags": [
         "정수필터",
         "1인 가구"
       ],
       "band": "mid",
       "search": "브리타 마렐라 XL 정수기",
-      "meta": "리뷰 9,999개 · 12/23 기준",
+      "meta": "리뷰 23,896개 · 12/24 기준",
       "imgAlt": "브리타 마렐라 XL 정수기",
       "badges": [
         {
@@ -1741,8 +1702,10 @@
         "space",
         "clean"
       ],
-      "situations": [],
-      "reviewNote": "리뷰 9,999개 표기 중복 확인 필요 (브리타·필립스 소닉케어 동일 수치, 판매 페이지 재확인 전 홍보 소재 제외 권장)"
+      "situations": [
+        "studio"
+      ],
+      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 23,896개 · 29,610원 — 기존 9,999/32,870 표기 정정"
     },
     {
       "id": "pan-tefal-28cm",
@@ -1790,9 +1753,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "clean"
-      ],
+      "passTags": [],
       "situations": []
     },
     {
@@ -1842,7 +1803,6 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "space",
         "clean"
       ],
       "situations": []
@@ -1861,8 +1821,8 @@
       "fit": "물을 자주 채우기 귀찮을 때 책상·차에서 오래 마시기 좋아요.",
       "con": "단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러",
       "link": "https://link.coupang.com/a/jIb9hpf3sG",
-      "img": "img/lunchbox-glasslock-1300.jpg",
-      "imgUrl": "https://harupick.github.io/img/lunchbox-glasslock-1300.jpg",
+      "img": "img/tumbler-stanley-quencher-887.jpg",
+      "imgUrl": "https://harupick.github.io/img/tumbler-stanley-quencher-887.jpg",
       "updatedAt": "2026-12-23",
       "tags": [
         "텀블러",
@@ -2119,8 +2079,7 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "noise",
-        "app"
+        "noise"
       ],
       "situations": []
     },
@@ -2172,9 +2131,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "consumables"
-      ],
+      "passTags": [],
       "situations": [
         "desk"
       ]
@@ -2280,9 +2237,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "camping"
       ]
@@ -2504,8 +2459,8 @@
       "fit": "노트북에 꽂아 둔 채 파일 저장 공간을 늘리기 좋아요.",
       "con": "단점: 작아서 잃어버리기 쉽고 발열이 있을 수 있음 · 패스: 클라우드만으로 충분하면 불필요",
       "link": "https://link.coupang.com/a/jIccHUdUiW",
-      "img": "img/smartplug-tapo-p110m.jpg",
-      "imgUrl": "https://harupick.github.io/img/smartplug-tapo-p110m.jpg",
+      "img": "img/usb-samsung-fitplus-128.jpg",
+      "imgUrl": "https://harupick.github.io/img/usb-samsung-fitplus-128.jpg",
       "updatedAt": "2026-12-23",
       "tags": [
         "USB 메모리",
@@ -2640,9 +2595,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "consumables"
-      ],
+      "passTags": [],
       "situations": [
         "desk"
       ]
@@ -2869,9 +2822,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "desk"
       ]
@@ -3075,9 +3026,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "desk"
       ]
@@ -3183,9 +3132,8 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "clean",
-        "noise",
-        "consumables"
+        "consumables",
+        "clean"
       ],
       "situations": [
         "desk"
@@ -3294,9 +3242,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": []
     },
     {
@@ -3406,9 +3352,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "clean"
-      ],
+      "passTags": [],
       "situations": [
         "studio"
       ]
@@ -3464,7 +3408,6 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "consumables",
         "clean"
       ],
       "situations": []
@@ -3516,7 +3459,6 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "noise",
         "space"
       ],
       "situations": []
@@ -3599,10 +3541,6 @@
       "imgAlt": "코멧 캔들워머 세트",
       "badges": [
         {
-          "class": "p-pill hot",
-          "text": "인기"
-        },
-        {
           "class": "ad-tag",
           "text": "광고"
         }
@@ -3635,7 +3573,9 @@
       "detailPage": false,
       "toss": null,
       "passTags": [],
-      "situations": []
+      "situations": [
+        "studio"
+      ]
     },
     {
       "id": "moodlight-hp",
@@ -3848,9 +3788,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "desk",
         "camping",
@@ -3909,8 +3847,12 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [],
-      "situations": []
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ]
     },
     {
       "id": "blackoutcurtain-onthefloor",
@@ -3960,9 +3902,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "consumables"
-      ],
+      "passTags": [],
       "situations": [
         "studio"
       ]
@@ -4066,9 +4006,7 @@
       "priceClass": "",
       "detailPage": false,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "camping"
       ]
@@ -4123,7 +4061,6 @@
       "toss": null,
       "passTags": [],
       "situations": [
-        "desk",
         "camping"
       ]
     },
@@ -4237,8 +4174,7 @@
       "detailPage": true,
       "toss": null,
       "passTags": [
-        "space",
-        "clean"
+        "space"
       ],
       "situations": [
         "camping"
@@ -4344,8 +4280,7 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "noise",
-        "space"
+        "noise"
       ],
       "situations": [
         "camping"
@@ -4510,9 +4445,7 @@
       "priceClass": "",
       "detailPage": true,
       "toss": null,
-      "passTags": [
-        "space"
-      ],
+      "passTags": [],
       "situations": [
         "parents"
       ]
@@ -5581,20 +5514,20 @@
       "price": 54900,
       "priceText": "54,900원",
       "unitPrice": "압력 알림 · 강도 조절",
-      "reviews": 9999,
+      "reviews": 13341,
       "fit": "전동칫솔 처음 쓰는 사람이 압력 알림 보며 익히기 좋아요.",
       "con": "단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔",
       "link": "https://link.coupang.com/a/jH85NpjYDQ",
-      "img": "img/toothbrush-utorex-utc83uv.jpg",
-      "imgUrl": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
-      "updatedAt": "2026-12-23",
+      "img": "img/toothbrush-philips-hx4031.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-philips-hx4031.jpg",
+      "updatedAt": "2026-12-24",
       "tags": [
         "전동칫솔",
         "입문용"
       ],
       "band": "mid",
       "search": "필립스 소닉케어 3100 HX4031/21",
-      "meta": "리뷰 9,999개 · 12/23 기준",
+      "meta": "리뷰 13,341개 · 12/24 기준",
       "imgAlt": "필립스 소닉케어 3100 HX4031/21",
       "badges": [
         {
@@ -5621,7 +5554,7 @@
         "consumables"
       ],
       "situations": [],
-      "reviewNote": "리뷰 9,999개 표기 중복 확인 필요 (브리타·필립스 소닉케어 동일 수치, 판매 페이지 재확인 전 홍보 소재 제외 권장)"
+      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 13,341개 · 54,900원 — 기존 9,999 표기 정정"
     },
     {
       "id": "waterflosser-aquapick-aq207",
@@ -5721,8 +5654,8 @@
       "detailPage": false,
       "toss": null,
       "passTags": [
-        "noise",
-        "consumables"
+        "consumables",
+        "noise"
       ],
       "situations": []
     }
@@ -5748,7 +5681,7 @@
       "tags": [],
       "band": null,
       "search": "겨울 난방비 보일러 설정법 실내 20도 가스비 절약",
-      "meta": "표 1개 · FAQ 3문항 · 2,100자+",
+      "meta": "",
       "links": [
         {
           "label": "구글 블로거",
@@ -5808,7 +5741,7 @@
       "tags": [],
       "band": null,
       "search": "전기세 대기전력 차단 가전 사용 습관 멀티탭 요금",
-      "meta": "표 1개 · FAQ 3문항 · 1,900자+",
+      "meta": "",
       "links": [
         {
           "label": "구글 블로거",

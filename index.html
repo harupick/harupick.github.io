@@ -663,12 +663,12 @@
               "name": "브리타"
             },
             "description": "생수를 사 나르지 않고 마실 물을 준비하기 쉬워요. 단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집",
-            "image": "https://harupick.github.io/img/kettle.jpg",
+            "image": "https://harupick.github.io/img/waterfilter-brita-marella-xl.jpg",
             "url": "https://link.coupang.com/a/jH9XVDBLFs",
             "category": "주방·식기",
             "offers": {
               "@type": "Offer",
-              "price": "32870",
+              "price": "29610",
               "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://link.coupang.com/a/jH9XVDBLFs"
@@ -732,7 +732,7 @@
               "name": "스탠리"
             },
             "description": "물을 자주 채우기 귀찮을 때 책상·차에서 오래 마시기 좋아요. 단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러",
-            "image": "https://harupick.github.io/img/lunchbox-glasslock-1300.jpg",
+            "image": "https://harupick.github.io/img/tumbler-stanley-quencher-887.jpg",
             "url": "https://link.coupang.com/a/jIb9hpf3sG",
             "category": "주방·식기",
             "offers": {
@@ -1008,7 +1008,7 @@
               "name": "삼성전자"
             },
             "description": "노트북에 꽂아 둔 채 파일 저장 공간을 늘리기 좋아요. 단점: 작아서 잃어버리기 쉽고 발열이 있을 수 있음 · 패스: 클라우드만으로 충분하면 불필요",
-            "image": "https://harupick.github.io/img/smartplug-tapo-p110m.jpg",
+            "image": "https://harupick.github.io/img/usb-samsung-fitplus-128.jpg",
             "url": "https://link.coupang.com/a/jIccHUdUiW",
             "category": "디지털·PC·주변기기",
             "offers": {
@@ -2296,7 +2296,7 @@
               "name": "필립스"
             },
             "description": "전동칫솔 처음 쓰는 사람이 압력 알림 보며 익히기 좋아요. 단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔",
-            "image": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+            "image": "https://harupick.github.io/img/toothbrush-philips-hx4031.jpg",
             "url": "https://link.coupang.com/a/jH85NpjYDQ",
             "category": "건강·영양제·마사지",
             "offers": {
@@ -3611,6 +3611,21 @@
   .chip.active .chip-n { background: transparent; color: #fff; opacity: .65; }
   .toolbar-meta { font-size: 11.5px; color: var(--muted); padding: 0; }
 
+  /* ---- Situation / pass-condition filters ---- */
+  .fgroups { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--line); min-width: 0; }
+  .fgroup { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .fgroup-label { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: -0.01em; }
+  .fgroup-label small { font-size: 10.5px; font-weight: 500; color: var(--muted); }
+  .fchips { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+  .fchip { display: inline-flex; align-items: center; justify-content: center; height: 32px; padding: 0 11px; border-radius: 4px; border: 1px solid var(--line); background: #fff; color: var(--sub); font-size: 11.5px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
+  .fchip:hover { border-color: var(--ink); color: var(--ink); }
+  .fchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .fchip-reset { border-style: dashed; }
+  .fchip-reset:hover { border-style: solid; }
+  @media (max-width: 600px) {
+    .fchip { height: 38px; padding: 0 12px; font-size: 12px; }
+  }
+
   /* ---- Home sections with hairline rules ---- */
   .home-view { gap: 30px; }
   .home-view > .home-sec, .home-view > .promo-sec { border-top: 1px solid var(--line); padding-top: 26px; }
@@ -4064,6 +4079,28 @@
       <button class="chip" type="button" data-chip="high">10만 원+ 가전·IT <span class="chip-n" aria-hidden="true"></span></button>
       <button class="chip" type="button" data-chip="info">무링크 순수정보 <span class="chip-n" aria-hidden="true"></span></button>
     </div>
+    <div class="fgroups" id="fgroups">
+      <div class="fgroup" role="group" aria-labelledby="sitFilterLabel">
+        <span class="fgroup-label" id="sitFilterLabel">상황 <small>고른 상황에 맞는 상품만 모아 보여요</small></span>
+        <div class="fchips">
+          <button class="fchip" type="button" data-sit="studio" aria-pressed="false">원룸·자취</button>
+          <button class="fchip" type="button" data-sit="parents" aria-pressed="false">부모님 선물</button>
+          <button class="fchip" type="button" data-sit="desk" aria-pressed="false">책상·사무실</button>
+          <button class="fchip" type="button" data-sit="camping" aria-pressed="false">휴대·캠핑</button>
+        </div>
+      </div>
+      <div class="fgroup" role="group" aria-labelledby="passFilterLabel">
+        <span class="fgroup-label" id="passFilterLabel">패스 조건 제외 <small>싫은 조건을 고르면 그 단점이 있는 상품을 빼요</small></span>
+        <div class="fchips">
+          <button class="fchip" type="button" data-pass="noise" aria-pressed="false">소음 싫음</button>
+          <button class="fchip" type="button" data-pass="consumables" aria-pressed="false">소모품비 싫음</button>
+          <button class="fchip" type="button" data-pass="app" aria-pressed="false">앱 설정 싫음</button>
+          <button class="fchip" type="button" data-pass="space" aria-pressed="false">자리 차지 싫음</button>
+          <button class="fchip" type="button" data-pass="clean" aria-pressed="false">세척·관리 싫음</button>
+          <button class="fchip fchip-reset" type="button" id="fastReset" hidden>전체 초기화</button>
+        </div>
+      </div>
+    </div>
     <div class="toolbar-meta">
       <span id="activeSummary">홈 큐레이션</span>
       <span class="meta-sep">·</span>
@@ -4211,7 +4248,7 @@
       <div class="sec-head">
         <div>
           <h2 id="homePicksTitle">에디터 추천</h2>
-          <p class="sec-sub">가성비·고단가 밸런스 4종</p>
+          <p class="sec-sub">가성비·가격대 밸런스 4종</p>
         </div>
       </div>
       <div class="p-grid picks home-rail" id="homePicks"></div>
@@ -4283,10 +4320,10 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시" data-unit="월 전기세 약 600원 (하루 10분·30일·600W 기준)" data-id="mc607b" data-cat="cleaning" data-kind="ad" data-price="21990" data-reviews="22005" data-band="mid" data-search="홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세">
+<article class="p-card" data-con="단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시" data-unit="월 전기세 약 600원 (하루 10분·30일·600W 기준)" data-id="mc607b" data-cat="cleaning" data-kind="ad" data-price="21990" data-reviews="22005" data-band="mid" data-search="홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/vacuum.jpg" alt="홈플래닛 MC607B" loading="lazy">
-        <div class="p-badges"><span class="p-pill hot">베스트 비교</span><span class="ad-tag">광고</span></div>
+        <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="mc607b" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
@@ -4306,7 +4343,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용" data-unit="월 전기세 약 40원 (월 8회 충전·5W 기준)" data-id="wl05" data-cat="cleaning" data-kind="ad" data-price="27990" data-reviews="7735" data-band="mid" data-search="홈플래닛 무선 핸디 청소기 WL05 6000Pa 초경량 로켓배송 부스러기">
+<article class="p-card" data-con="단점: 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용" data-unit="월 전기세 약 40원 (월 8회 충전·5W 기준)" data-id="wl05" data-cat="cleaning" data-kind="ad" data-price="27990" data-reviews="7735" data-band="mid" data-search="홈플래닛 무선 핸디 청소기 WL05 6000Pa 초경량 로켓배송 부스러기" data-sit="desk,camping" data-pass="">
         <div class="p-thumb">
         <img src="img/vacuum.jpg" alt="홈플래닛 WL05" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4329,7 +4366,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시" data-id="steam-mw801" data-cat="cleaning" data-kind="ad" data-price="26990" data-reviews="53810" data-band="mid" data-search="홈플래닛 핸디형 스탠드 스팀다리미 MW-801 셔츠 의류 스팀 관리 로켓배송">
+<article class="p-card" data-con="단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시" data-id="steam-mw801" data-cat="cleaning" data-kind="ad" data-price="26990" data-reviews="53810" data-band="mid" data-search="홈플래닛 핸디형 스탠드 스팀다리미 MW-801 셔츠 의류 스팀 관리 로켓배송" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/steam.jpg" alt="홈플래닛 핸디형 스탠드 스팀다리미 MW-801" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 5만+</span><span class="ad-tag">광고</span></div>
@@ -4349,7 +4386,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 물통 비움 필요·컴프레서 소음 · 패스: 침실 무소음 선호 시" data-id="dehumidifier-duplex" data-cat="cleaning" data-kind="ad" data-price="118000" data-reviews="2204" data-band="high" data-search="듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송">
+<article class="p-card" data-con="단점: 물통 비움 필요·컴프레서 소음 · 패스: 침실 무소음 선호 시" data-id="dehumidifier-duplex" data-cat="cleaning" data-kind="ad" data-price="118000" data-reviews="2204" data-band="high" data-search="듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송" data-sit="studio" data-pass="noise,clean">
         <div class="p-thumb">
         <img src="img/dehumidifier.jpg" alt="듀플렉스 제습기 11L D11" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4368,10 +4405,10 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시" data-id="robot-teendow" data-cat="cleaning" data-kind="ad" data-price="124060" data-reviews="3808" data-band="high" data-search="틴도우 스마트 물걸레 로봇청소기 BR151 자동충전 1년보증 원룸 로켓배송">
+<article class="p-card" data-con="단점: 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시" data-id="robot-teendow" data-cat="cleaning" data-kind="ad" data-price="124060" data-reviews="3808" data-band="high" data-search="틴도우 스마트 물걸레 로봇청소기 BR151 자동충전 1년보증 원룸 로켓배송" data-sit="studio" data-pass="clean">
         <div class="p-thumb">
         <img src="img/robotvac.jpg" alt="틴도우 스마트 물걸레 로봇청소기 BR151" loading="lazy">
-        <div class="p-badges"><span class="p-pill hot">고단가</span><span class="ad-tag">광고</span></div>
+        <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="robot-teendow" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
@@ -4387,7 +4424,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시" data-unit="본체 1.5kg · 최대 50분 · 충전 5시간 · 물걸레 키트 별매" data-id="vacuum-mihol-m22" data-cat="cleaning" data-kind="ad" data-price="141550" data-reviews="180" data-band="high" data-search="미홀 M22 무선청소기 화이트에디션 1.5kg BLDC 22000Pa 원룸 로켓배송">
+<article class="p-card" data-con="단점: 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시" data-unit="본체 1.5kg · 최대 50분 · 충전 5시간 · 물걸레 키트 별매" data-id="vacuum-mihol-m22" data-cat="cleaning" data-kind="ad" data-price="141550" data-reviews="180" data-band="high" data-search="미홀 M22 무선청소기 화이트에디션 1.5kg BLDC 22000Pa 원룸 로켓배송" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/vacuum-mihol-m22.jpg" alt="미홀 M22 무선청소기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4408,7 +4445,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음" data-unit="펼친 크기 약 1240×520×1070mm · 접이식 2단" data-id="dryrack-comet" data-cat="cleaning" data-kind="ad" data-price="15210" data-reviews="23881" data-band="low" data-search="코멧 홈 접이식 대형 빨래건조대 그레이 실내 건조 이불 건조대">
+<article class="p-card" data-con="단점: 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음" data-unit="펼친 크기 약 1240×520×1070mm · 접이식 2단" data-id="dryrack-comet" data-cat="cleaning" data-kind="ad" data-price="15210" data-reviews="23881" data-band="low" data-search="코멧 홈 접이식 대형 빨래건조대 그레이 실내 건조 이불 건조대" data-sit="studio" data-pass="space">
         <div class="p-thumb">
         <img src="img/dryrack-comet.jpg" alt="코멧 홈 접이식 대형 빨래건조대" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 2.3만+</span><span class="ad-tag">광고</span></div>
@@ -4452,10 +4489,10 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시" data-id="heater-seh" data-cat="winter" data-kind="ad" data-price="19900" data-reviews="10517" data-band="low" data-search="신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸">
+<article class="p-card" data-con="단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시" data-id="heater-seh" data-cat="winter" data-kind="ad" data-price="19900" data-reviews="10517" data-band="low" data-search="신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸" data-sit="studio,desk" data-pass="">
         <div class="p-thumb">
         <img src="img/heater.jpg" alt="신일 석영관 히터" loading="lazy">
-        <div class="p-badges"><span class="p-pill hot">인기</span><span class="ad-tag">광고</span></div>
+        <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="heater-seh" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
@@ -4474,7 +4511,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시" data-id="mat-hanil" data-cat="winter" data-kind="ad" data-price="27900" data-reviews="81551" data-band="mid" data-search="한일의료기 탄소열선 전기요 HL-D205 겨울 침구 난방비">
+<article class="p-card" data-con="단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시" data-id="mat-hanil" data-cat="winter" data-kind="ad" data-price="27900" data-reviews="81551" data-band="mid" data-search="한일의료기 탄소열선 전기요 HL-D205 겨울 침구 난방비" data-sit="studio,parents" data-pass="">
         <div class="p-thumb">
         <img src="img/mat.jpg" alt="한일의료기 전기요" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4495,7 +4532,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시" data-id="humidifier-rd210" data-cat="winter" data-kind="ad" data-price="23690" data-reviews="52301" data-band="mid" data-search="홈플래닛 초음파 가습기 4L RD210 건조 원룸 침실">
+<article class="p-card" data-con="단점: 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시" data-id="humidifier-rd210" data-cat="winter" data-kind="ad" data-price="23690" data-reviews="52301" data-band="mid" data-search="홈플래닛 초음파 가습기 4L RD210 건조 원룸 침실" data-sit="studio,parents" data-pass="clean">
         <div class="p-thumb">
         <img src="img/humidifier.jpg" alt="홈플래닛 가습기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4516,10 +4553,10 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시" data-id="mat-hanil101" data-cat="winter" data-kind="ad" data-price="14850" data-reviews="8033" data-band="low" data-search="한일의료기 탄소열선 전기방석 HL-100(20) 황토 45x45 사무실 의자 좌식 겨울 20W">
+<article class="p-card" data-con="단점: 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시" data-id="mat-hanil101" data-cat="winter" data-kind="ad" data-price="14850" data-reviews="8033" data-band="low" data-search="한일의료기 탄소열선 전기방석 HL-100(20) 황토 45x45 사무실 의자 좌식 겨울 20W" data-sit="studio,desk" data-pass="">
         <div class="p-thumb">
         <img src="img/seatcushion.jpg" alt="한일의료기 탄소열선 전기방석" loading="lazy">
-        <div class="p-badges"><span class="p-pill hot">인기</span><span class="ad-tag">광고</span></div>
+        <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="mat-hanil101" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
@@ -4536,7 +4573,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 165W 보조용·책상 밑 한정 · 패스: 방 전체 빠른 난방 시" data-id="heater-ab992ph" data-cat="winter" data-kind="ad" data-price="37800" data-reviews="2296" data-band="mid" data-search="에어보나 판넬식 접이식 파티션 히터 AB-992PH 책상 밑 발난로 165W">
+<article class="p-card" data-con="단점: 165W 보조용·책상 밑 한정 · 패스: 방 전체 빠른 난방 시" data-id="heater-ab992ph" data-cat="winter" data-kind="ad" data-price="37800" data-reviews="2296" data-band="mid" data-search="에어보나 판넬식 접이식 파티션 히터 AB-992PH 책상 밑 발난로 165W" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/partition.jpg" alt="에어보나 판넬식 접이식 파티션 히터" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4555,7 +4592,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시" data-id="airpurifier-samsung" data-cat="winter" data-kind="ad" data-price="190000" data-reviews="1897" data-band="high" data-search="삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD 그레이지 어스브라운 로켓배송">
+<article class="p-card" data-con="단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시" data-id="airpurifier-samsung" data-cat="winter" data-kind="ad" data-price="190000" data-reviews="1897" data-band="high" data-search="삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD 그레이지 어스브라운 로켓배송" data-sit="studio,parents" data-pass="">
         <div class="p-thumb">
         <img src="img/airpurifier.jpg" alt="삼성전자 블루스카이 3100 공기청정기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4566,7 +4603,7 @@
         <h3 class="p-title">삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)</h3>
         <div class="p-price-row"><span class="p-price">190,000원</span></div>
         <div class="p-meta">리뷰 1,897개 · 33.1㎡ · 그레이지+어스브라운 · 로켓배송 · 12/23 기준</div>
-        <div class="p-tags"><span class="tag blue">19만원 고단가</span><span class="tag">33.1㎡</span><span class="tag">로켓배송</span></div>
+        <div class="p-tags"><span class="tag blue">19만원대</span><span class="tag">33.1㎡</span><span class="tag">로켓배송</span></div>
         <p class="p-fit">원룸·거실 겸용으로 브랜드 공기청정기를 20만원 안팎에 들일 때.</p>
         <p class="p-con">단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시</p>
         <div class="btn-row">
@@ -4575,7 +4612,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시" data-unit="2,000W · 하루 4시간×30일 = 월 240kWh (누진 구간에 따라 전기요금 급증 가능)" data-id="heater-nico-nkh1001s" data-cat="winter" data-kind="ad" data-price="19800" data-reviews="192" data-band="low" data-search="니코 컨벡션 히터 NKH-1001S 2000W 무풍 침실 보조 난방 전기세">
+<article class="p-card" data-con="단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시" data-unit="2,000W · 하루 4시간×30일 = 월 240kWh (누진 구간에 따라 전기요금 급증 가능)" data-id="heater-nico-nkh1001s" data-cat="winter" data-kind="ad" data-price="19800" data-reviews="192" data-band="low" data-search="니코 컨벡션 히터 NKH-1001S 2000W 무풍 침실 보조 난방 전기세" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/heater-nico-nkh1001s.jpg" alt="니코 컨벡션 히터 NKH-1001S" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4596,7 +4633,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 · 패스: 방 전체 난방 원할 시" data-unit="1,000W · 하루 4시간×30일 = 월 120kWh (누진 구간에 따라 실제 요금 차이)" data-id="heater-hanil-hef1000ue" data-cat="winter" data-kind="ad" data-price="48000" data-reviews="479" data-band="mid" data-search="한일 PTC 미니 온풍기 HEF-1000UE 1000W 책상 침대 옆 개인 난방 로켓배송">
+<article class="p-card" data-con="단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 · 패스: 방 전체 난방 원할 시" data-unit="1,000W · 하루 4시간×30일 = 월 120kWh (누진 구간에 따라 실제 요금 차이)" data-id="heater-hanil-hef1000ue" data-cat="winter" data-kind="ad" data-price="48000" data-reviews="479" data-band="mid" data-search="한일 PTC 미니 온풍기 HEF-1000UE 1000W 책상 침대 옆 개인 난방 로켓배송" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/heater-hanil-hef1000ue.jpg" alt="한일 PTC 미니 온풍기 HEF-1000UE" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4617,7 +4654,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음" data-unit="개당 7,110원 · 건전지 포함" data-id="hygrometer-bruma-bt11" data-cat="winter" data-kind="ad" data-price="7110" data-reviews="2428" data-band="low" data-search="브루마 온습도계 BT11 건전지 디지털 실내 습도계 온도계 원룸 건조함">
+<article class="p-card" data-con="단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음" data-id="hygrometer-bruma-bt11" data-cat="winter" data-kind="ad" data-price="7110" data-reviews="2428" data-band="low" data-search="브루마 온습도계 BT11 건전지 디지털 실내 습도계 온도계 원룸 건조함" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/hygrometer-bruma-bt11.jpg" alt="브루마 온습도계 BT11" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4627,7 +4664,6 @@
         <div class="p-top"><span class="p-cat">난방·계절가전</span><button class="quick-view" type="button" data-open="hygrometer-bruma-bt11">빠른 보기 →</button></div>
         <h3 class="p-title">브루마 온습도계 BT11 + 건전지</h3>
         <div class="p-price-row"><span class="p-price">7,110원</span></div>
-        <div class="p-unit" data-unit="개당 7,110원 · 건전지 포함">개당 7,110원 · 건전지 포함</div>
         <div class="p-meta">리뷰 2,428개 · 디지털 · 건전지 포함 · 12/22 기준</div>
         <div class="p-tags"><span class="tag blue">온습도 표시</span><span class="tag">건전지 포함</span><span class="tag">로켓배송</span></div>
         <p class="p-fit">가습기·제습기를 감이 아니라 숫자로 켜고 끌 수 있게 해 주는 실내 온습도계. 겨울 건조함과 여름 습기를 같이 관리하는 원룸용.</p>
@@ -4659,7 +4695,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시" data-id="airfryer-oyeah" data-cat="kitchen" data-kind="ad" data-price="49800" data-reviews="4401" data-band="mid" data-search="OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방">
+<article class="p-card" data-con="단점: 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시" data-id="airfryer-oyeah" data-cat="kitchen" data-kind="ad" data-price="49800" data-reviews="4401" data-band="mid" data-search="OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방" data-sit="studio" data-pass="space,clean">
         <div class="p-thumb">
         <img src="img/airfryer.jpg" alt="OYEAH 에어프라이어" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4680,7 +4716,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 1인용 소용량·전기보온식(압력 아님) · 패스: 2인 이상·압력밥솥 식감 선호 시" data-id="ricecooker-cuckoo" data-cat="kitchen" data-kind="ad" data-price="38000" data-reviews="1500" data-band="mid" data-search="쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린 자취 미니 밥솥 로켓배송">
+<article class="p-card" data-con="단점: 1인용 소용량·전기보온식(압력 아님) · 패스: 2인 이상·압력밥솥 식감 선호 시" data-id="ricecooker-cuckoo" data-cat="kitchen" data-kind="ad" data-price="38000" data-reviews="1500" data-band="mid" data-search="쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린 자취 미니 밥솥 로켓배송" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/ricecooker.jpg" alt="쿠쿠 전기보온 소담밥솥 1인용" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4699,10 +4735,10 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 1.5L·온도 조절 기능 없음 · 패스: 보온·온도 설정 필요 시" data-id="kettle-kaep1516" data-cat="kitchen" data-kind="ad" data-price="8900" data-reviews="3167" data-band="low" data-search="키친아트 허브 무선 전기포트 1.5L KAEP-1516NK 자취 주전자 로켓배송">
+<article class="p-card" data-con="단점: 1.5L·온도 조절 기능 없음 · 패스: 보온·온도 설정 필요 시" data-id="kettle-kaep1516" data-cat="kitchen" data-kind="ad" data-price="8900" data-reviews="3167" data-band="low" data-search="키친아트 허브 무선 전기포트 1.5L KAEP-1516NK 자취 주전자 로켓배송" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/kettle.jpg" alt="키친아트 허브 무선 전기포트 1.5L" loading="lazy">
-        <div class="p-badges"><span class="p-pill hot">가성비</span><span class="ad-tag">광고</span></div>
+        <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="kettle-kaep1516" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
@@ -4718,7 +4754,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 표시창·자동 메뉴 없음 · 패스: 자동 해동·오븐 기능 원할 시" data-id="microwave-cuckoo" data-cat="kitchen" data-kind="ad" data-price="54560" data-reviews="52155" data-band="" data-search="쿠쿠 전자레인지 다이얼식 20L CMW-A201DW 자취 1인 데우기 로켓배송">
+<article class="p-card" data-con="단점: 표시창·자동 메뉴 없음 · 패스: 자동 해동·오븐 기능 원할 시" data-id="microwave-cuckoo" data-cat="kitchen" data-kind="ad" data-price="54560" data-reviews="52155" data-band="" data-search="쿠쿠 전자레인지 다이얼식 20L CMW-A201DW 자취 1인 데우기 로켓배송" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/microwave-cuckoo.jpg" alt="쿠쿠 전자레인지 다이얼식 20L" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4738,7 +4774,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시" data-id="chopper-ninja" data-cat="kitchen" data-kind="ad" data-price="50000" data-reviews="14087" data-band="mid" data-search="닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR 마늘 양파 다지기 500ml 로켓배송">
+<article class="p-card" data-con="단점: 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시" data-id="chopper-ninja" data-cat="kitchen" data-kind="ad" data-price="50000" data-reviews="14087" data-band="mid" data-search="닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR 마늘 양파 다지기 500ml 로켓배송" data-sit="" data-pass="clean">
         <div class="p-thumb">
         <img src="img/chopper-ninja.jpg" alt="닌자 프로페셔널 초퍼 핸드블렌더" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4758,7 +4794,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시" data-id="toaster-philips" data-cat="kitchen" data-kind="ad" data-price="25520" data-reviews="26407" data-band="mid" data-search="필립스 토스터기 데일리 컬렉션 HD2582 2구 8단계 해동 토스트 아침 로켓배송">
+<article class="p-card" data-con="단점: 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시" data-id="toaster-philips" data-cat="kitchen" data-kind="ad" data-price="25520" data-reviews="26407" data-band="mid" data-search="필립스 토스터기 데일리 컬렉션 HD2582 2구 8단계 해동 토스트 아침 로켓배송" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/toaster-philips.jpg" alt="필립스 데일리 컬렉션 토스터기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4778,7 +4814,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 캡슐 비용이 계속 들고 물통·추출구 세척을 미루면 맛이 떨어짐 · 패스: 하루 한 잔도 안 마시면 본전 뽑기 어려움" data-unit="본체 66,240원 · 캡슐 별매(종류별 가격 상이)" data-id="coffee-dolce-genio-s" data-cat="kitchen" data-kind="ad" data-price="66240" data-reviews="7516" data-band="high" data-search="돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트 소형 가성비 커피">
+<article class="p-card" data-con="단점: 캡슐 비용이 계속 들고 물통·추출구 세척을 미루면 맛이 떨어짐 · 패스: 하루 한 잔도 안 마시면 본전 뽑기 어려움" data-unit="본체 66,240원 · 캡슐 별매(종류별 가격 상이)" data-id="coffee-dolce-genio-s" data-cat="kitchen" data-kind="ad" data-price="66240" data-reviews="7516" data-band="high" data-search="돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트 소형 가성비 커피" data-sit="studio" data-pass="consumables,clean">
         <div class="p-thumb">
         <img src="img/coffee-dolce-genio-s.jpg" alt="돌체구스토 지니오S 베이직 캡슐 커피머신" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4798,7 +4834,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요" data-unit="최대 1kg · 스테인레스 · 백라이트" data-id="scale-homeplanet-1kg" data-cat="kitchen" data-kind="ad" data-price="6590" data-reviews="44864" data-band="low" data-search="홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg 베이킹 다이어트 계량">
+<article class="p-card" data-con="단점: 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요" data-unit="최대 1kg · 스테인레스 · 백라이트" data-id="scale-homeplanet-1kg" data-cat="kitchen" data-kind="ad" data-price="6590" data-reviews="44864" data-band="low" data-search="홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg 베이킹 다이어트 계량" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/scale-homeplanet-1kg.jpg" alt="홈플래닛 스테인레스 디지털 주방저울 1kg" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 4.4만+</span><span class="ad-tag">광고</span></div>
@@ -4819,7 +4855,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 전용 비닐 비용이 들고 물기 많은 재료는 밀봉이 약해질 수 있음 · 패스: 장을 자주 조금씩 보면 활용도가 낮음" data-unit="구성: 본체 + 비닐팩 50장 + 멀티커터기 · 비닐 별매" data-id="vacuumsealer-oku" data-cat="kitchen" data-kind="ad" data-price="35190" data-reviews="313" data-band="mid" data-search="오쿠 무선 진공포장기 OCS-VP3000 비닐팩 50장 멀티커터기 가정용 진공 밀봉">
+<article class="p-card" data-con="단점: 전용 비닐 비용이 들고 물기 많은 재료는 밀봉이 약해질 수 있음 · 패스: 장을 자주 조금씩 보면 활용도가 낮음" data-unit="구성: 본체 + 비닐팩 50장 + 멀티커터기 · 비닐 별매" data-id="vacuumsealer-oku" data-cat="kitchen" data-kind="ad" data-price="35190" data-reviews="313" data-band="mid" data-search="오쿠 무선 진공포장기 OCS-VP3000 비닐팩 50장 멀티커터기 가정용 진공 밀봉" data-sit="studio" data-pass="consumables">
         <div class="p-thumb">
         <img src="img/vacuumsealer-oku.jpg" alt="오쿠 무선 진공포장기 OCS-VP3000" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4839,7 +4875,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 보온 시간이 지나면 미지근해지고 세척할 부품이 많으면 매일 쓰기 번거로움 · 패스: 회사에 전자레인지가 있으면 일반 도시락통이 가벼움" data-id="lunchbox-glasslock-1300" data-cat="kitchen" data-kind="ad" data-price="31210" data-reviews="361" data-band="mid" data-search="글라스락 플레인 보온도시락 세트 1300mL 베이지 가방 수저 포함 직장인">
+<article class="p-card" data-con="단점: 보온 시간이 지나면 미지근해지고 세척할 부품이 많으면 매일 쓰기 번거로움 · 패스: 회사에 전자레인지가 있으면 일반 도시락통이 가벼움" data-id="lunchbox-glasslock-1300" data-cat="kitchen" data-kind="ad" data-price="31210" data-reviews="361" data-band="mid" data-search="글라스락 플레인 보온도시락 세트 1300mL 베이지 가방 수저 포함 직장인" data-sit="" data-pass="clean">
         <div class="p-thumb">
         <img src="img/lunchbox-glasslock-1300.jpg" alt="글라스락 플레인 보온도시락 세트 1300mL" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4858,18 +4894,18 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집" data-unit="필터 주전자 · XL" data-id="waterfilter-brita-marella-xl" data-cat="kitchen" data-kind="ad" data-price="32870" data-reviews="9999" data-band="mid" data-search="브리타 마렐라 XL 정수기">
+<article class="p-card" data-con="단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집" data-unit="필터 주전자 · XL" data-id="waterfilter-brita-marella-xl" data-cat="kitchen" data-kind="ad" data-price="29610" data-reviews="23896" data-band="mid" data-search="브리타 마렐라 XL 정수기" data-sit="studio" data-pass="consumables,space,clean">
         <div class="p-thumb">
-        <img src="img/kettle.jpg" alt="브리타 마렐라 XL 정수기" loading="lazy">
+        <img src="img/waterfilter-brita-marella-xl.jpg" alt="브리타 마렐라 XL 정수기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="waterfilter-brita-marella-xl" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
         <div class="p-top"><span class="p-cat">주방·식기</span><button class="quick-view" type="button" data-open="waterfilter-brita-marella-xl">빠른 보기 →</button></div>
         <h3 class="p-title">브리타 마렐라 XL 정수기</h3>
-        <div class="p-price-row"><span class="p-price">32,870원</span></div>
+        <div class="p-price-row"><span class="p-price">29,610원</span></div>
         <div class="p-unit" data-unit="필터 주전자 · XL">필터 주전자 · XL</div>
-        <div class="p-meta">리뷰 9,999개 · 12/23 기준</div>
+        <div class="p-meta">리뷰 23,896개 · 12/24 기준</div>
         <div class="p-tags"><span class="tag blue">정수필터</span><span class="tag">1인 가구</span></div>
         <p class="p-fit">생수를 사 나르지 않고 마실 물을 준비하기 쉬워요.</p>
         <p class="p-con">단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집</p>
@@ -4878,7 +4914,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 코팅 팬은 금속 조리도구·강한 불에 수명이 짧아짐 · 패스: 스테인리스 팬 관리에 익숙하면 불필요" data-unit="28cm · 인덕션 가능" data-id="pan-tefal-28cm" data-cat="kitchen" data-kind="ad" data-price="56660" data-reviews="374" data-band="mid" data-search="테팔 인덕션 프라이팬 28cm">
+<article class="p-card" data-con="단점: 코팅 팬은 금속 조리도구·강한 불에 수명이 짧아짐 · 패스: 스테인리스 팬 관리에 익숙하면 불필요" data-unit="28cm · 인덕션 가능" data-id="pan-tefal-28cm" data-cat="kitchen" data-kind="ad" data-price="56660" data-reviews="374" data-band="mid" data-search="테팔 인덕션 프라이팬 28cm" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/chopper-ninja.jpg" alt="테팔 인덕션 프라이팬 28cm" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4898,7 +4934,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 뚜껑 패킹 세척을 미루면 냄새가 배임 · 패스: 배달 위주라 보관 재료가 적으면 불필요" data-unit="밀폐용기 · 직사각" data-id="container-locknlock-bisfree" data-cat="kitchen" data-kind="ad" data-price="31320" data-reviews="178" data-band="mid" data-search="락앤락 비스프리 밀폐용기">
+<article class="p-card" data-con="단점: 뚜껑 패킹 세척을 미루면 냄새가 배임 · 패스: 배달 위주라 보관 재료가 적으면 불필요" data-unit="밀폐용기 · 직사각" data-id="container-locknlock-bisfree" data-cat="kitchen" data-kind="ad" data-price="31320" data-reviews="178" data-band="mid" data-search="락앤락 비스프리 밀폐용기" data-sit="" data-pass="clean">
         <div class="p-thumb">
         <img src="img/lunchbox-glasslock-1300.jpg" alt="락앤락 비스프리 밀폐용기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4918,9 +4954,9 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러" data-unit="887ml · 손잡이·빨대" data-id="tumbler-stanley-quencher-887" data-cat="kitchen" data-kind="ad" data-price="48400" data-reviews="51582" data-band="mid" data-search="스탠리 퀜처 텀블러 887ml">
+<article class="p-card" data-con="단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러" data-unit="887ml · 손잡이·빨대" data-id="tumbler-stanley-quencher-887" data-cat="kitchen" data-kind="ad" data-price="48400" data-reviews="51582" data-band="mid" data-search="스탠리 퀜처 텀블러 887ml" data-sit="desk,camping" data-pass="space">
         <div class="p-thumb">
-        <img src="img/lunchbox-glasslock-1300.jpg" alt="스탠리 퀜처 텀블러 887ml" loading="lazy">
+        <img src="img/tumbler-stanley-quencher-887.jpg" alt="스탠리 퀜처 텀블러 887ml" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="tumbler-stanley-quencher-887" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
@@ -4961,7 +4997,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 유선·풀배열(108키)로 책상 폭 차지 · 패스: 무선·텐키리스 선호 시" data-id="keyboard-aula" data-cat="digital" data-kind="ad" data-price="54870" data-reviews="4708" data-band="" data-search="AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송">
+<article class="p-card" data-con="단점: 유선·풀배열(108키)로 책상 폭 차지 · 패스: 무선·텐키리스 선호 시" data-id="keyboard-aula" data-cat="digital" data-kind="ad" data-price="54870" data-reviews="4708" data-band="" data-search="AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송" data-sit="desk" data-pass="space">
         <div class="p-thumb">
         <img src="img/keyboard.jpg" alt="AULA 독거미 한글 유선 기계식 키보드" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4980,7 +5016,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 눈높이 거치 시 노트북 자판 치기 불편 · 패스: 자판 그대로 쓰는 받침 원할 시" data-id="laptopstand-jabatap" data-cat="digital" data-kind="ad" data-price="13800" data-reviews="733" data-band="low" data-search="자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대">
+<article class="p-card" data-con="단점: 눈높이 거치 시 노트북 자판 치기 불편 · 패스: 자판 그대로 쓰는 받침 원할 시" data-id="laptopstand-jabatap" data-cat="digital" data-kind="ad" data-price="13800" data-reviews="733" data-band="low" data-search="자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/laptopstand-jabatap.jpg" alt="자바탭 360도 회전 노트북 메탈 거치대" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -4999,7 +5035,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 앱 연결·와이파이 설정 번거로움, 공유기에서 멀면 끊길 수 있음 · 패스: 앱 설정을 싫어하면 일반 멀티탭이 나음" data-unit="최대 16A·3,680W · 실시간 전력량 확인" data-id="smartplug-tapo-p110m" data-cat="digital" data-kind="ad" data-price="15400" data-reviews="5095" data-band="low" data-search="타포 Tapo P110M 스마트 플러그 전력 측정 16A 3680W 에너지 모니터링 와이파이">
+<article class="p-card" data-con="단점: 앱 연결·와이파이 설정 번거로움, 공유기에서 멀면 끊길 수 있음 · 패스: 앱 설정을 싫어하면 일반 멀티탭이 나음" data-unit="최대 16A·3,680W · 실시간 전력량 확인" data-id="smartplug-tapo-p110m" data-cat="digital" data-kind="ad" data-price="15400" data-reviews="5095" data-band="low" data-search="타포 Tapo P110M 스마트 플러그 전력 측정 16A 3680W 에너지 모니터링 와이파이" data-sit="desk" data-pass="app">
         <div class="p-thumb">
         <img src="img/smartplug-tapo-p110m.jpg" alt="타포 Tapo P110M 스마트 플러그" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5020,7 +5056,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 오픈형이라 소음 차단 어려움·시끄러운 곳 통화 품질 · 패스: 노이즈캔슬링 원할 시" data-unit="한쪽 5.5g · 클립형 오픈이어 · 최대 9시간(케이스 포함 38시간)" data-id="earphone-xiaomi-clip" data-cat="digital" data-kind="ad" data-price="167800" data-reviews="" data-band="high" data-search="샤오미 클립 이어폰 M2529E1 오픈형 블루투스 클립형 5.5g 로켓배송">
+<article class="p-card" data-con="단점: 오픈형이라 소음 차단 어려움·시끄러운 곳 통화 품질 · 패스: 노이즈캔슬링 원할 시" data-unit="한쪽 5.5g · 클립형 오픈이어 · 최대 9시간(케이스 포함 38시간)" data-id="earphone-xiaomi-clip" data-cat="digital" data-kind="ad" data-price="167800" data-reviews="" data-band="high" data-search="샤오미 클립 이어폰 M2529E1 오픈형 블루투스 클립형 5.5g 로켓배송" data-sit="" data-pass="noise">
         <div class="p-thumb">
         <img src="img/earphone-xiaomi-clip.jpg" alt="샤오미 클립 이어폰" loading="lazy">
         <div class="p-badges"><span class="p-pill newhot">신규 등록 · 리뷰 0</span><span class="ad-tag">광고</span></div>
@@ -5040,7 +5076,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 3포트 동시 사용 시 출력이 나뉘고 케이블 별매 · 패스: 단일 기기 100W 이상 초고속 원할 시" data-unit="GaN 65W · USB-C 3포트 · 접지형 플러그" data-id="charger-gan65-goodvalue" data-cat="digital" data-kind="ad" data-price="16900" data-reviews="1155" data-band="low" data-search="굿밸류 GaN 65W 멀티 3포트 초고속 충전기 화이트 USB-C PD PPS 접지 노트북 충전기">
+<article class="p-card" data-con="단점: 3포트 동시 사용 시 출력이 나뉘고 케이블 별매 · 패스: 단일 기기 100W 이상 초고속 원할 시" data-unit="GaN 65W · USB-C 3포트 · 접지형 플러그" data-id="charger-gan65-goodvalue" data-cat="digital" data-kind="ad" data-price="16900" data-reviews="1155" data-band="low" data-search="굿밸류 GaN 65W 멀티 3포트 초고속 충전기 화이트 USB-C PD PPS 접지 노트북 충전기" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/charger-gan65-goodvalue.jpg" alt="굿밸류 GaN 65W 멀티 3포트 초고속 충전기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5060,7 +5096,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 10,000mAh는 폰 1~2회 충전 분량 · 패스: 노트북 충전 가능한 20,000mAh 이상 원할 시" data-unit="10,000mAh · PD 20W · C타입 케이블 포함" data-id="powerbank-spidy-10000" data-cat="digital" data-kind="ad" data-price="12990" data-reviews="5768" data-band="low" data-search="스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh C타입 케이블 SPE-B2PA10DPQ 블랙">
+<article class="p-card" data-con="단점: 10,000mAh는 폰 1~2회 충전 분량 · 패스: 노트북 충전 가능한 20,000mAh 이상 원할 시" data-unit="10,000mAh · PD 20W · C타입 케이블 포함" data-id="powerbank-spidy-10000" data-cat="digital" data-kind="ad" data-price="12990" data-reviews="5768" data-band="low" data-search="스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh C타입 케이블 SPE-B2PA10DPQ 블랙" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/powerbank-spidy-10000.jpg" alt="스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 5천+</span><span class="ad-tag">광고</span></div>
@@ -5081,7 +5117,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 기기 호환 속도를 안 보면 제 속도가 안 남 · 패스: 저장 공간이 이미 남으면 불필요" data-unit="256GB · GB당 약 276원" data-id="microsd-sandisk-256" data-cat="digital" data-kind="ad" data-price="70540" data-reviews="3907" data-band="mid" data-search="샌디스크 microSD 256GB">
+<article class="p-card" data-con="단점: 기기 호환 속도를 안 보면 제 속도가 안 남 · 패스: 저장 공간이 이미 남으면 불필요" data-unit="256GB · GB당 약 276원" data-id="microsd-sandisk-256" data-cat="digital" data-kind="ad" data-price="70540" data-reviews="3907" data-band="mid" data-search="샌디스크 microSD 256GB" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/scale-homeplanet-1kg.jpg" alt="샌디스크 microSD 256GB" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5101,7 +5137,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 전원 필요한 기기를 여러 개 꽂으면 불안정할 수 있음 · 패스: 포트 하나로 충분하면 불필요" data-unit="USB-C 허브 · 5-in-1" data-id="usbhub-ugreen-cm478" data-cat="digital" data-kind="ad" data-price="64700" data-reviews="0" data-band="mid" data-search="유그린 USB 허브 CM478">
+<article class="p-card" data-con="단점: 전원 필요한 기기를 여러 개 꽂으면 불안정할 수 있음 · 패스: 포트 하나로 충분하면 불필요" data-unit="USB-C 허브 · 5-in-1" data-id="usbhub-ugreen-cm478" data-cat="digital" data-kind="ad" data-price="64700" data-reviews="0" data-band="mid" data-search="유그린 USB 허브 CM478" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/smartplug-tapo-p110m.jpg" alt="유그린 USB 허브 CM478" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5121,7 +5157,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 노트북까지 충전하려면 출력이 부족할 수 있음 · 패스: 이미 65W 이상 충전기가 있으면 중복" data-unit="30W · USB-C" data-id="charger-anker-nano3-30w" data-cat="digital" data-kind="ad" data-price="23900" data-reviews="413" data-band="low" data-search="앤커 나노3 충전기 30W">
+<article class="p-card" data-con="단점: 노트북까지 충전하려면 출력이 부족할 수 있음 · 패스: 이미 65W 이상 충전기가 있으면 중복" data-unit="30W · USB-C" data-id="charger-anker-nano3-30w" data-cat="digital" data-kind="ad" data-price="23900" data-reviews="413" data-band="low" data-search="앤커 나노3 충전기 30W" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/charger-gan65-goodvalue.jpg" alt="앤커 나노3 충전기 30W" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5141,7 +5177,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 길어서 휴대할 때 엉키기 쉬움 · 패스: 짧은 케이블로 충분하면 불필요" data-unit="2m · 2개 · 개당 9,450원" data-id="cable-belkin-usbc-2m" data-cat="digital" data-kind="ad" data-price="18900" data-reviews="1432" data-band="low" data-search="벨킨 USB-C 케이블 2m 2개">
+<article class="p-card" data-con="단점: 길어서 휴대할 때 엉키기 쉬움 · 패스: 짧은 케이블로 충분하면 불필요" data-unit="2m · 2개 · 개당 9,450원" data-id="cable-belkin-usbc-2m" data-cat="digital" data-kind="ad" data-price="18900" data-reviews="1432" data-band="low" data-search="벨킨 USB-C 케이블 2m 2개" data-sit="desk,camping" data-pass="">
         <div class="p-thumb">
         <img src="img/charger-sinjimoru.jpg" alt="벨킨 USB-C 케이블 2m 2개" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5161,7 +5197,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 무겁고 완충까지 시간이 오래 걸림 · 패스: 가볍게 들고 다닐 거면 10,000mAh" data-unit="20,000mAh · 대용량" data-id="powerbank-xiaomi-20000" data-cat="digital" data-kind="ad" data-price="37600" data-reviews="0" data-band="mid" data-search="샤오미 보조배터리 20000mAh">
+<article class="p-card" data-con="단점: 무겁고 완충까지 시간이 오래 걸림 · 패스: 가볍게 들고 다닐 거면 10,000mAh" data-unit="20,000mAh · 대용량" data-id="powerbank-xiaomi-20000" data-cat="digital" data-kind="ad" data-price="37600" data-reviews="0" data-band="mid" data-search="샤오미 보조배터리 20000mAh" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/powerbank-spidy-10000.jpg" alt="샤오미 보조배터리 20000mAh" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5181,9 +5217,9 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 작아서 잃어버리기 쉽고 발열이 있을 수 있음 · 패스: 클라우드만으로 충분하면 불필요" data-unit="128GB · GB당 약 412원" data-id="usb-samsung-fitplus-128" data-cat="digital" data-kind="ad" data-price="52770" data-reviews="7541" data-band="mid" data-search="삼성전자 USB FIT Plus 128GB">
+<article class="p-card" data-con="단점: 작아서 잃어버리기 쉽고 발열이 있을 수 있음 · 패스: 클라우드만으로 충분하면 불필요" data-unit="128GB · GB당 약 412원" data-id="usb-samsung-fitplus-128" data-cat="digital" data-kind="ad" data-price="52770" data-reviews="7541" data-band="mid" data-search="삼성전자 USB FIT Plus 128GB" data-sit="" data-pass="">
         <div class="p-thumb">
-        <img src="img/smartplug-tapo-p110m.jpg" alt="삼성전자 USB FIT Plus 128GB" loading="lazy">
+        <img src="img/usb-samsung-fitplus-128.jpg" alt="삼성전자 USB FIT Plus 128GB" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="usb-samsung-fitplus-128" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
@@ -5223,7 +5259,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 3단 높이만 조절(무단계 아님) · 패스: 무단계·모니터암 선호 시" data-id="monitorstand-hp" data-cat="desk" data-kind="ad" data-price="12010" data-reviews="2423" data-band="low" data-search="홈플래닛 3단 높이조절 모니터 받침대 책상 정리">
+<article class="p-card" data-con="단점: 3단 높이만 조절(무단계 아님) · 패스: 무단계·모니터암 선호 시" data-id="monitorstand-hp" data-cat="desk" data-kind="ad" data-price="12010" data-reviews="2423" data-band="low" data-search="홈플래닛 3단 높이조절 모니터 받침대 책상 정리" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/monitorstand-hp.jpg" alt="홈플래닛 3단 높이조절 모니터 받침대" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5242,7 +5278,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 펜슬·키보드 별매로 총비용 급등 · 패스: 문서 작업 중심이면 노트북과 총비용 비교" data-id="ipad-a16" data-cat="desk" data-kind="ad" data-price="693500" data-reviews="9690" data-band="high" data-search="Apple 애플 아이패드 A16 128GB Wi-Fi 실버 11세대 태블릿 공부 강의 로켓배송">
+<article class="p-card" data-con="단점: 펜슬·키보드 별매로 총비용 급등 · 패스: 문서 작업 중심이면 노트북과 총비용 비교" data-id="ipad-a16" data-cat="desk" data-kind="ad" data-price="693500" data-reviews="9690" data-band="high" data-search="Apple 애플 아이패드 A16 128GB Wi-Fi 실버 11세대 태블릿 공부 강의 로켓배송" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/ipad-a16.jpg" alt="애플 아이패드 A16 128GB" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5262,7 +5298,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 배터리·충전 관리 필요, 손이 큰 사람에겐 작을 수 있고 1,000dpi로 감도가 낮은 편 · 패스: 게임용 고성능 마우스가 필요하면 맞지 않음" data-unit="무소음 클릭 · 1,000dpi · 무선" data-id="mouse-logitech-m331" data-cat="desk" data-kind="ad" data-price="24870" data-reviews="27472" data-band="mid" data-search="로지텍 무소음 무선 마우스 M331 블랙 저소음 1000dpi 재택 사무용">
+<article class="p-card" data-con="단점: 배터리·충전 관리 필요, 손이 큰 사람에겐 작을 수 있고 1,000dpi로 감도가 낮은 편 · 패스: 게임용 고성능 마우스가 필요하면 맞지 않음" data-unit="무소음 클릭 · 1,000dpi · 무선" data-id="mouse-logitech-m331" data-cat="desk" data-kind="ad" data-price="24870" data-reviews="27472" data-band="mid" data-search="로지텍 무소음 무선 마우스 M331 블랙 저소음 1000dpi 재택 사무용" data-sit="desk" data-pass="clean">
         <div class="p-thumb">
         <img src="img/mouse-logitech-m331.jpg" alt="로지텍 무소음 무선 마우스 M331" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 2.7만+</span><span class="ad-tag">광고</span></div>
@@ -5283,7 +5319,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함" data-unit="최대 9kg · 최대 32인치 · 가스스프링" data-id="monitorarm-nb-f80" data-cat="desk" data-kind="ad" data-price="29000" data-reviews="8315" data-band="mid" data-search="노스바유 싱글 모니터암 NB F80 화이트 가스스프링 베사 책상 정리">
+<article class="p-card" data-con="단점: 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함" data-unit="최대 9kg · 최대 32인치 · 가스스프링" data-id="monitorarm-nb-f80" data-cat="desk" data-kind="ad" data-price="29000" data-reviews="8315" data-band="mid" data-search="노스바유 싱글 모니터암 NB F80 화이트 가스스프링 베사 책상 정리" data-sit="studio,desk" data-pass="">
         <div class="p-thumb">
         <img src="img/monitorarm-nb-f80.jpg" alt="노스바유 싱글 모니터암 NB F80" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5304,7 +5340,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 모니터 상단 거치형이라 두꺼운 베젤·후면 구조에 따라 걸이 제한 · 패스: 책상에 세우는 스탠드형 조명 원할 시" data-unit="터치식 · 모니터 상단 거치형 LED 스크린바" data-id="monitorlight-homeplanet" data-cat="desk" data-kind="ad" data-price="16730" data-reviews="832" data-band="low" data-search="홈플래닛 LED 모니터 조명 터치식 스크린바 블랙 모니터 라이트바 데스크 조명">
+<article class="p-card" data-con="단점: 모니터 상단 거치형이라 두꺼운 베젤·후면 구조에 따라 걸이 제한 · 패스: 책상에 세우는 스탠드형 조명 원할 시" data-unit="터치식 · 모니터 상단 거치형 LED 스크린바" data-id="monitorlight-homeplanet" data-cat="desk" data-kind="ad" data-price="16730" data-reviews="832" data-band="low" data-search="홈플래닛 LED 모니터 조명 터치식 스크린바 블랙 모니터 라이트바 데스크 조명" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/monitorlight-homeplanet.jpg" alt="홈플래닛 LED 모니터 조명 터치식 스크린바" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5324,7 +5360,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 캐릭터 무늬·780×300mm 사이즈 · 패스: 단색·900mm 이상 대형 장패드 원할 시" data-unit="1장당 약 7,400원 (14,800원÷2)" data-id="deskmat-leto" data-cat="desk" data-kind="ad" data-price="14800" data-reviews="5221" data-band="low" data-search="레토 짱구는 못말려 대형 마우스 장패드 파자마 2개 장패드 책상 매트">
+<article class="p-card" data-con="단점: 캐릭터 무늬·780×300mm 사이즈 · 패스: 단색·900mm 이상 대형 장패드 원할 시" data-unit="1장당 약 7,400원 (14,800원÷2)" data-id="deskmat-leto" data-cat="desk" data-kind="ad" data-price="14800" data-reviews="5221" data-band="low" data-search="레토 짱구는 못말려 대형 마우스 장패드 파자마 2개 장패드 책상 매트" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/deskmat-leto.jpg" alt="레토 짱구는 못말려 대형 마우스 장패드" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 5천+</span><span class="ad-tag">광고</span></div>
@@ -5344,7 +5380,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 숫자패드 없고 키 간격이 좁음 · 패스: 숫자 입력 많으면 풀배열" data-unit="블루투스 · 텐키리스" data-id="keyboard-logitech-k380s" data-cat="desk" data-kind="ad" data-price="35600" data-reviews="8068" data-band="mid" data-search="로지텍 K380S 키보드">
+<article class="p-card" data-con="단점: 숫자패드 없고 키 간격이 좁음 · 패스: 숫자 입력 많으면 풀배열" data-unit="블루투스 · 텐키리스" data-id="keyboard-logitech-k380s" data-cat="desk" data-kind="ad" data-price="35600" data-reviews="8068" data-band="mid" data-search="로지텍 K380S 키보드" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/keyboard.jpg" alt="로지텍 K380S 키보드" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5365,7 +5401,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 모니터 위 거치라 각도 조절 폭이 제한됨 · 패스: 회의가 거의 없으면 불필요" data-unit="HD Pro · 모니터 거치" data-id="webcam-logitech-c920" data-cat="desk" data-kind="ad" data-price="142690" data-reviews="712" data-band="high" data-search="로지텍 C920 웹캠">
+<article class="p-card" data-con="단점: 모니터 위 거치라 각도 조절 폭이 제한됨 · 패스: 회의가 거의 없으면 불필요" data-unit="HD Pro · 모니터 거치" data-id="webcam-logitech-c920" data-cat="desk" data-kind="ad" data-price="142690" data-reviews="712" data-band="high" data-search="로지텍 C920 웹캠" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/monitorstand-hp.jpg" alt="로지텍 C920 웹캠" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5385,7 +5421,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 책상 아래가 좁으면 발 뻗을 때 걸림 · 패스: 본체·서랍이 꽉 찬 책상" data-unit="발 높이 조절" data-id="footrest-fellowes" data-cat="desk" data-kind="ad" data-price="18200" data-reviews="37" data-band="low" data-search="펠로우즈 발 받침대">
+<article class="p-card" data-con="단점: 책상 아래가 좁으면 발 뻗을 때 걸림 · 패스: 본체·서랍이 꽉 찬 책상" data-unit="발 높이 조절" data-id="footrest-fellowes" data-cat="desk" data-kind="ad" data-price="18200" data-reviews="37" data-band="low" data-search="펠로우즈 발 받침대" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/seatcushion.jpg" alt="펠로우즈 발 받침대" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5405,7 +5441,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 유선이라 자리에서 움직이면 선이 걸림 · 패스: 무선 이어폰으로 회의가 충분하면 불필요" data-unit="USB · 마이크 일체형" data-id="headset-logitech-h390" data-cat="desk" data-kind="ad" data-price="38690" data-reviews="195" data-band="mid" data-search="로지텍 H390 헤드셋">
+<article class="p-card" data-con="단점: 유선이라 자리에서 움직이면 선이 걸림 · 패스: 무선 이어폰으로 회의가 충분하면 불필요" data-unit="USB · 마이크 일체형" data-id="headset-logitech-h390" data-cat="desk" data-kind="ad" data-price="38690" data-reviews="195" data-band="mid" data-search="로지텍 H390 헤드셋" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/earphone-xiaomi-clip.jpg" alt="로지텍 H390 헤드셋" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5425,7 +5461,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 라벨 테이프 소모품 비용이 계속 듦 · 패스: 손글씨 라벨로 충분하면 불필요" data-unit="블루투스 · 앱 편집" data-id="labelprinter-brother-ptp300bt" data-cat="desk" data-kind="ad" data-price="79000" data-reviews="854" data-band="mid" data-search="브라더 PT-P300BT 라벨프린터">
+<article class="p-card" data-con="단점: 라벨 테이프 소모품 비용이 계속 듦 · 패스: 손글씨 라벨로 충분하면 불필요" data-unit="블루투스 · 앱 편집" data-id="labelprinter-brother-ptp300bt" data-cat="desk" data-kind="ad" data-price="79000" data-reviews="854" data-band="mid" data-search="브라더 PT-P300BT 라벨프린터" data-sit="desk" data-pass="consumables,app">
         <div class="p-thumb">
         <img src="img/shelf.jpg" alt="브라더 PT-P300BT 라벨프린터" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5445,7 +5481,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 잉크 비용과 노즐 막힘 관리가 필요 · 패스: 출력이 거의 없으면 편의점 출력이 쌈" data-unit="인쇄·스캔·복사" data-id="printer-canon-ts3490" data-cat="desk" data-kind="ad" data-price="84900" data-reviews="2344" data-band="mid" data-search="캐논 PIXMA TS3490 복합기">
+<article class="p-card" data-con="단점: 잉크 비용과 노즐 막힘 관리가 필요 · 패스: 출력이 거의 없으면 편의점 출력이 쌈" data-unit="인쇄·스캔·복사" data-id="printer-canon-ts3490" data-cat="desk" data-kind="ad" data-price="84900" data-reviews="2344" data-band="mid" data-search="캐논 PIXMA TS3490 복합기" data-sit="desk" data-pass="consumables,clean">
         <div class="p-thumb">
         <img src="img/shelf.jpg" alt="캐논 PIXMA TS3490 복합기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5487,7 +5523,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 리뷰 100개·필터 소모품 교체 필요 · 패스: 필터 없는 샤워기 선호 시" data-id="shower-kometh" data-cat="living" data-kind="ad" data-price="6290" data-reviews="100" data-band="low" data-search="코멧 홈 파워수압 필터 샤워기 본품 필터 2개입 욕실 샤워기헤드 로켓배송">
+<article class="p-card" data-con="단점: 리뷰 100개·필터 소모품 교체 필요 · 패스: 필터 없는 샤워기 선호 시" data-id="shower-kometh" data-cat="living" data-kind="ad" data-price="6290" data-reviews="100" data-band="low" data-search="코멧 홈 파워수압 필터 샤워기 본품 필터 2개입 욕실 샤워기헤드 로켓배송" data-sit="studio" data-pass="consumables">
         <div class="p-thumb">
         <img src="img/shower.jpg" alt="코멧 홈 파워수압 필터 샤워기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5506,7 +5542,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 슬림 틈새형(폭 제한)·이동식 바퀴 · 패스: 넓은 수납장 필요 시" data-id="shelf-janbio" data-cat="living" data-kind="ad" data-price="10990" data-reviews="1582" data-band="low" data-search="잔비오 이동식 슬림 틈새 선반 화이트 주방 세탁실 수납장 로켓배송">
+<article class="p-card" data-con="단점: 슬림 틈새형(폭 제한)·이동식 바퀴 · 패스: 넓은 수납장 필요 시" data-id="shelf-janbio" data-cat="living" data-kind="ad" data-price="10990" data-reviews="1582" data-band="low" data-search="잔비오 이동식 슬림 틈새 선반 화이트 주방 세탁실 수납장 로켓배송" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/shelf.jpg" alt="잔비오 이동식 슬림 틈새 선반" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5525,7 +5561,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시" data-unit="2장 기준 장당 약 4,455원 (8,910원÷2)" data-id="bathmat-natureliving" data-cat="living" data-kind="ad" data-price="8910" data-reviews="1988" data-band="low" data-search="네이쳐리빙 모던데일 뽀송 욕실 발매트 2P 2장 미끄럼방지 로켓배송">
+<article class="p-card" data-con="단점: 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시" data-unit="2장 기준 장당 약 4,455원 (8,910원÷2)" data-id="bathmat-natureliving" data-cat="living" data-kind="ad" data-price="8910" data-reviews="1988" data-band="low" data-search="네이쳐리빙 모던데일 뽀송 욕실 발매트 2P 2장 미끄럼방지 로켓배송" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/bathmat-natureliving.jpg" alt="네이쳐리빙 모던데일 뽀송 욕실 발매트 2P" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5546,7 +5582,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복" data-id="multitap-sseazio" data-cat="living" data-kind="ad" data-price="11500" data-reviews="94817" data-band="low" data-search="써지오 개별 멀티탭 3구 DH-2039-RT 스위치 콘센트 안전커버 원룸 대기전력">
+<article class="p-card" data-con="단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복" data-id="multitap-sseazio" data-cat="living" data-kind="ad" data-price="11500" data-reviews="94817" data-band="low" data-search="써지오 개별 멀티탭 3구 DH-2039-RT 스위치 콘센트 안전커버 원룸 대기전력" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/multitap-sseazio.jpg" alt="써지오 개별 멀티탭 3구" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 9만+</span><span class="ad-tag">광고</span></div>
@@ -5566,7 +5602,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 충전·청소 관리 필요, 살균 효과는 제품 표기 범위를 넘어 단정할 수 없음 · 패스: 칫솔을 자주 교체하고 통풍이 잘되면 필요성이 낮음" data-unit="스탠드·벽걸이 겸용 · UV LED + 세라믹 히팅 건조 표기" data-id="toothbrush-utorex-utc83uv" data-cat="living" data-kind="ad" data-price="49900" data-reviews="761" data-band="mid" data-search="유토렉스 칫솔살균기 UTC-83UV 벽걸이 스탠드 UV LED 세라믹 히팅 건조">
+<article class="p-card" data-con="단점: 충전·청소 관리 필요, 살균 효과는 제품 표기 범위를 넘어 단정할 수 없음 · 패스: 칫솔을 자주 교체하고 통풍이 잘되면 필요성이 낮음" data-unit="스탠드·벽걸이 겸용 · UV LED + 세라믹 히팅 건조 표기" data-id="toothbrush-utorex-utc83uv" data-cat="living" data-kind="ad" data-price="49900" data-reviews="761" data-band="mid" data-search="유토렉스 칫솔살균기 UTC-83UV 벽걸이 스탠드 UV LED 세라믹 히팅 건조" data-sit="" data-pass="clean">
         <div class="p-thumb">
         <img src="img/toothbrush-utorex-utc83uv.jpg" alt="유토렉스 UTC-83UV 칫솔 살균기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5586,7 +5622,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 비싸고 본체가 커서 좁은 선반에 불편 · 패스: 짧은 머리면 기존 드라이어로 충분" data-unit="나노이 · 노즐 4종" data-id="dryer-panasonic-ehna0j" data-cat="living" data-kind="ad" data-price="229000" data-reviews="95" data-band="high" data-search="파나소닉 헤어드라이어 EH-NA0J">
+<article class="p-card" data-con="단점: 비싸고 본체가 커서 좁은 선반에 불편 · 패스: 짧은 머리면 기존 드라이어로 충분" data-unit="나노이 · 노즐 4종" data-id="dryer-panasonic-ehna0j" data-cat="living" data-kind="ad" data-price="229000" data-reviews="95" data-band="high" data-search="파나소닉 헤어드라이어 EH-NA0J" data-sit="" data-pass="space">
         <div class="p-thumb">
         <img src="img/shower.jpg" alt="파나소닉 헤어드라이어 EH-NA0J" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5606,7 +5642,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 물통이 작아 셔츠 몇 벌마다 물을 채워야 하고, 두꺼운 코트 주름은 여러 번 지나가야 함 · 패스: 정장·셔츠를 매일 각 잡아 다려야 하면 스탠드형이 나음" data-unit="핸디형 · 스팀다리미" data-id="steamiron-tefal-dt2026" data-cat="living" data-kind="ad" data-price="41990" data-reviews="899" data-band="mid" data-search="테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0">
+<article class="p-card" data-con="단점: 물통이 작아 셔츠 몇 벌마다 물을 채워야 하고, 두꺼운 코트 주름은 여러 번 지나가야 함 · 패스: 정장·셔츠를 매일 각 잡아 다려야 하면 스탠드형이 나음" data-unit="핸디형 · 스팀다리미" data-id="steamiron-tefal-dt2026" data-cat="living" data-kind="ad" data-price="41990" data-reviews="899" data-band="mid" data-search="테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0" data-sit="" data-pass="clean">
         <div class="p-thumb">
         <img src="img/steam.jpg" alt="테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5648,10 +5684,10 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: On/Off만·할로겐 전구 발열 · 패스: 밝기 조절·타이머 원할 시" data-id="candle-comet" data-cat="interior" data-kind="ad" data-price="20990" data-reviews="3132" data-band="mid" data-search="코멧 캔들워머 캔들 할로겐전구 2P 블랙체리 화이트 무드등 향기">
+<article class="p-card" data-con="단점: On/Off만·할로겐 전구 발열 · 패스: 밝기 조절·타이머 원할 시" data-id="candle-comet" data-cat="interior" data-kind="ad" data-price="20990" data-reviews="3132" data-band="mid" data-search="코멧 캔들워머 캔들 할로겐전구 2P 블랙체리 화이트 무드등 향기" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/candle.jpg" alt="코멧 캔들워머 세트" loading="lazy">
-        <div class="p-badges"><span class="p-pill hot">인기</span><span class="ad-tag">광고</span></div>
+        <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="candle-comet" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
         <div class="p-info">
@@ -5669,7 +5705,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 충전식 내장 배터리·무드등 용도 · 패스: 밝은 책상 조명 필요 시" data-id="moodlight-hp" data-cat="interior" data-kind="ad" data-price="9890" data-reviews="3500" data-band="low" data-search="홈플래닛 충전식 LED 스탠드 무드등 리모컨 세트 수면등">
+<article class="p-card" data-con="단점: 충전식 내장 배터리·무드등 용도 · 패스: 밝은 책상 조명 필요 시" data-id="moodlight-hp" data-cat="interior" data-kind="ad" data-price="9890" data-reviews="3500" data-band="low" data-search="홈플래닛 충전식 LED 스탠드 무드등 리모컨 세트 수면등" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/moodlight-hp.jpg" alt="홈플래닛 충전식 LED 스탠드 무드등" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5688,7 +5724,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 겨울용 극세사(사계절 사용 어려움) · 패스: 사계절 이불 원할 시" data-id="blanket-kurua" data-cat="interior" data-kind="ad" data-price="22100" data-reviews="1529" data-band="mid" data-search="KURUA 두툼포근 극세사 겨울 이불 양털이불">
+<article class="p-card" data-con="단점: 겨울용 극세사(사계절 사용 어려움) · 패스: 사계절 이불 원할 시" data-id="blanket-kurua" data-cat="interior" data-kind="ad" data-price="22100" data-reviews="1529" data-band="mid" data-search="KURUA 두툼포근 극세사 겨울 이불 양털이불" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/blanket-kurua.jpg" alt="KURUA 두툼포근 극세사 겨울 이불" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5707,7 +5743,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 유선 플러그형·책상 전용 스탠드 · 패스: 무선·배터리 무드등 원할 시" data-id="lamp-homeplanet" data-cat="interior" data-kind="ad" data-price="23760" data-reviews="20500" data-band="mid" data-search="홈플래닛 LED 안티 블루라이트 학습용 스탠드 책상 공부 조명 독서등">
+<article class="p-card" data-con="단점: 유선 플러그형·책상 전용 스탠드 · 패스: 무선·배터리 무드등 원할 시" data-id="lamp-homeplanet" data-cat="interior" data-kind="ad" data-price="23760" data-reviews="20500" data-band="mid" data-search="홈플래닛 LED 안티 블루라이트 학습용 스탠드 책상 공부 조명 독서등" data-sit="desk" data-pass="">
         <div class="p-thumb">
         <img src="img/lamp-homeplanet.jpg" alt="홈플래닛 LED 안티 블루라이트 학습용 스탠드" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 2만+</span><span class="ad-tag">광고</span></div>
@@ -5727,7 +5763,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 무릎·어깨용 작은 크기(70×100cm) · 패스: 침대용 대형 담요 원할 시" data-unit="70×100cm · 극세사 와플" data-id="blanket-geumkkaebi" data-cat="interior" data-kind="ad" data-price="8250" data-reviews="1589" data-band="low" data-search="금깨비 극세사 와플 무릎담요 사무실 차량 겨울 담요">
+<article class="p-card" data-con="단점: 무릎·어깨용 작은 크기(70×100cm) · 패스: 침대용 대형 담요 원할 시" data-unit="70×100cm · 극세사 와플" data-id="blanket-geumkkaebi" data-cat="interior" data-kind="ad" data-price="8250" data-reviews="1589" data-band="low" data-search="금깨비 극세사 와플 무릎담요 사무실 차량 겨울 담요" data-sit="desk,camping,parents" data-pass="">
         <div class="p-thumb">
         <img src="img/blanket-geumkkaebi.jpg" alt="금깨비 극세사 와플 무릎담요" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5747,7 +5783,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 충전식이라 주기적 충전 필요·부착 면에 따라 접착력 차이 · 패스: 콘센트 상시 전원 조명 원할 시" data-unit="USB 충전식 · 동작·조도 감지 · LED" data-id="sensorlight-hizn" data-cat="interior" data-kind="ad" data-price="8700" data-reviews="8189" data-band="low" data-search="히즈엔 무선 충전식 동작 감지 센서등 자동인식 LED 붙이는 조명 웜옐로우">
+<article class="p-card" data-con="단점: 충전식이라 주기적 충전 필요·부착 면에 따라 접착력 차이 · 패스: 콘센트 상시 전원 조명 원할 시" data-unit="USB 충전식 · 동작·조도 감지 · LED" data-id="sensorlight-hizn" data-cat="interior" data-kind="ad" data-price="8700" data-reviews="8189" data-band="low" data-search="히즈엔 무선 충전식 동작 감지 센서등 자동인식 LED 붙이는 조명 웜옐로우" data-sit="studio" data-pass="clean">
         <div class="p-thumb">
         <img src="img/sensorlight-hizn.jpg" alt="히즈엔 무선 충전식 동작 감지 센서등" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 8천+</span><span class="ad-tag">광고</span></div>
@@ -5768,7 +5804,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 커튼봉 별매·사이즈 옵션(140×170cm 등) 확인 필요 · 패스: 창문에 맞춘 맞춤 커튼 원할 시" data-unit="1장당 약 13,775원 (27,550원÷2) · 2장(2P) · 99.9% 암막 표기" data-id="blackoutcurtain-onthefloor" data-cat="interior" data-kind="ad" data-price="27550" data-reviews="698" data-band="mid" data-search="온더플로어 딥슬립 방한 99.9% 암막커튼 2P 아일렛 방한 커튼">
+<article class="p-card" data-con="단점: 커튼봉 별매·사이즈 옵션(140×170cm 등) 확인 필요 · 패스: 창문에 맞춘 맞춤 커튼 원할 시" data-unit="1장당 약 13,775원 (27,550원÷2) · 2장(2P) · 99.9% 암막 표기" data-id="blackoutcurtain-onthefloor" data-cat="interior" data-kind="ad" data-price="27550" data-reviews="698" data-band="mid" data-search="온더플로어 딥슬립 방한 99.9% 암막커튼 2P 아일렛 방한 커튼" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/blackoutcurtain-onthefloor.jpg" alt="온더플로어 딥슬립 방한 99.9% 암막커튼 2P" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5788,7 +5824,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 앱·브리지 설정이 필요하고 일반 전구보다 비쌈 · 패스: 벽 스위치만으로 충분하면 일반 전구" data-unit="9W · 1,100루멘" data-id="bulb-philips-hue-white" data-cat="interior" data-kind="ad" data-price="41700" data-reviews="103" data-band="mid" data-search="필립스 휴 화이트 전구 9W">
+<article class="p-card" data-con="단점: 앱·브리지 설정이 필요하고 일반 전구보다 비쌈 · 패스: 벽 스위치만으로 충분하면 일반 전구" data-unit="9W · 1,100루멘" data-id="bulb-philips-hue-white" data-cat="interior" data-kind="ad" data-price="41700" data-reviews="103" data-band="mid" data-search="필립스 휴 화이트 전구 9W" data-sit="" data-pass="app">
         <div class="p-thumb">
         <img src="img/moodlight-hp.jpg" alt="필립스 휴 화이트 전구 9W" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5830,7 +5866,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 충전식 소형(감성 조명 용도) · 패스: 대형·장시간 주광 필요 시" data-id="lantern-kometh" data-cat="outdoor" data-kind="ad" data-price="7990" data-reviews="2663" data-band="low" data-search="코멧 충전식 LED 감성 캠핑 랜턴 카키">
+<article class="p-card" data-con="단점: 충전식 소형(감성 조명 용도) · 패스: 대형·장시간 주광 필요 시" data-id="lantern-kometh" data-cat="outdoor" data-kind="ad" data-price="7990" data-reviews="2663" data-band="low" data-search="코멧 충전식 LED 감성 캠핑 랜턴 카키" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/lantern-kometh.jpg" alt="코멧 충전식 LED 감성 캠핑 랜턴" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5849,7 +5885,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 시거잭 전용(차량에서만 사용) · 패스: 집·사무실 멀티 충전기 필요 시" data-id="charger-sinjimoru" data-cat="outdoor" data-kind="ad" data-price="9900" data-reviews="1391" data-band="low" data-search="신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기">
+<article class="p-card" data-con="단점: 시거잭 전용(차량에서만 사용) · 패스: 집·사무실 멀티 충전기 필요 시" data-id="charger-sinjimoru" data-cat="outdoor" data-kind="ad" data-price="9900" data-reviews="1391" data-band="low" data-search="신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/charger-sinjimoru.jpg" alt="신지모루 51W 차량용 시거잭 초고속 충전기" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5868,7 +5904,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 흡입력은 본격 청소기 수준 아님 · 패스: 강력 진공·물걸레 청소 원할 시" data-id="airgun-freelabel" data-cat="outdoor" data-kind="ad" data-price="26900" data-reviews="9483" data-band="mid" data-search="프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 차량 청소기 캠핑 눈 낙엽 송풍기">
+<article class="p-card" data-con="단점: 흡입력은 본격 청소기 수준 아님 · 패스: 강력 진공·물걸레 청소 원할 시" data-id="airgun-freelabel" data-cat="outdoor" data-kind="ad" data-price="26900" data-reviews="9483" data-band="mid" data-search="프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 차량 청소기 캠핑 눈 낙엽 송풍기" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/airgun-freelabel.jpg" alt="프리라벨 무선 차량용 진공 청소기 에어건" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 9천+</span><span class="ad-tag">광고</span></div>
@@ -5888,7 +5924,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 접었을 때 부피가 큼·무게감 있음 · 패스: 백패킹용 경량 의자 원할 시" data-unit="1개당 약 13,995원 (27,990원÷2)" data-id="campchair-comet" data-cat="outdoor" data-kind="ad" data-price="27990" data-reviews="13591" data-band="mid" data-search="코멧 편안한 아웃도어 와이드 캠핑 의자 2개 수납가방 세트 캠핑의자 차박 피크닉">
+<article class="p-card" data-con="단점: 접었을 때 부피가 큼·무게감 있음 · 패스: 백패킹용 경량 의자 원할 시" data-unit="1개당 약 13,995원 (27,990원÷2)" data-id="campchair-comet" data-cat="outdoor" data-kind="ad" data-price="27990" data-reviews="13591" data-band="mid" data-search="코멧 편안한 아웃도어 와이드 캠핑 의자 2개 수납가방 세트 캠핑의자 차박 피크닉" data-sit="camping" data-pass="space">
         <div class="p-thumb">
         <img src="img/campchair-comet.jpg" alt="코멧 편안한 아웃도어 와이드 캠핑 의자 2개 세트" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 1.3만+</span><span class="ad-tag">광고</span></div>
@@ -5909,7 +5945,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 맥세이프 호환 케이스·무선충전 지원 필요 · 패스: 맥세이프 미지원 폰·케이스 사용 시" data-id="carmount-sinjimoru" data-cat="outdoor" data-kind="ad" data-price="28900" data-reviews="2485" data-band="mid" data-search="신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대 25W Qi2.2 펠티어 쿨링 에어쿨러">
+<article class="p-card" data-con="단점: 맥세이프 호환 케이스·무선충전 지원 필요 · 패스: 맥세이프 미지원 폰·케이스 사용 시" data-id="carmount-sinjimoru" data-cat="outdoor" data-kind="ad" data-price="28900" data-reviews="2485" data-band="mid" data-search="신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대 25W Qi2.2 펠티어 쿨링 에어쿨러" data-sit="camping" data-pass="">
         <div class="p-thumb">
         <img src="img/carmount-sinjimoru.jpg" alt="신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5928,7 +5964,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 소음이 크고 충전 상태를 미리 확인해야 함 · 패스: 차량 운행이 드물면 불필요" data-unit="휴대용 · 충전식" data-id="airpump-xiaomi-2" data-cat="outdoor" data-kind="ad" data-price="39180" data-reviews="55" data-band="mid" data-search="샤오미 에어펌프 2">
+<article class="p-card" data-con="단점: 소음이 크고 충전 상태를 미리 확인해야 함 · 패스: 차량 운행이 드물면 불필요" data-unit="휴대용 · 충전식" data-id="airpump-xiaomi-2" data-cat="outdoor" data-kind="ad" data-price="39180" data-reviews="55" data-band="mid" data-search="샤오미 에어펌프 2" data-sit="camping" data-pass="noise">
         <div class="p-thumb">
         <img src="img/carmount-sinjimoru.jpg" alt="샤오미 에어펌프 2" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5948,7 +5984,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 무거운 냄비를 올리면 흔들릴 수 있음 · 패스: 캠핑을 연 1회 이하로 가면 보관만 차지" data-unit="접이식 · 롤테이블" data-id="camptable-naturehike" data-cat="outdoor" data-kind="ad" data-price="30000" data-reviews="0" data-band="mid" data-search="네이처하이크 접이식 테이블">
+<article class="p-card" data-con="단점: 무거운 냄비를 올리면 흔들릴 수 있음 · 패스: 캠핑을 연 1회 이하로 가면 보관만 차지" data-unit="접이식 · 롤테이블" data-id="camptable-naturehike" data-cat="outdoor" data-kind="ad" data-price="30000" data-reviews="0" data-band="mid" data-search="네이처하이크 접이식 테이블" data-sit="camping" data-pass="space">
         <div class="p-thumb">
         <img src="img/campchair-comet.jpg" alt="네이처하이크 접이식 테이블" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -5968,7 +6004,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 부피가 커서 원룸 보관 공간을 많이 차지함 · 패스: 보관 공간 없으면 소프트쿨러" data-id="cooler-coleman-28l" data-cat="outdoor" data-kind="ad" data-price="79910" data-reviews="84" data-band="mid" data-search="콜맨 하드쿨러 28L">
+<article class="p-card" data-con="단점: 부피가 커서 원룸 보관 공간을 많이 차지함 · 패스: 보관 공간 없으면 소프트쿨러" data-id="cooler-coleman-28l" data-cat="outdoor" data-kind="ad" data-price="79910" data-reviews="84" data-band="mid" data-search="콜맨 하드쿨러 28L" data-sit="studio,camping" data-pass="space">
         <div class="p-thumb">
         <img src="img/campchair-comet.jpg" alt="콜맨 하드쿨러 28L" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6009,7 +6045,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 두꺼운 파일(구두·실내화엔 부피) · 패스: 얇은 정장용 양말 선호 시" data-unit="1켤레당 약 1,290원" data-id="socks-duballo" data-cat="fashion" data-kind="ad" data-price="12900" data-reviews="17977" data-band="low" data-search="두발로 남성용 2중 파일 등산 양말 10켤레 겨울 양말">
+<article class="p-card" data-con="단점: 두꺼운 파일(구두·실내화엔 부피) · 패스: 얇은 정장용 양말 선호 시" data-unit="1켤레당 약 1,290원" data-id="socks-duballo" data-cat="fashion" data-kind="ad" data-price="12900" data-reviews="17977" data-band="low" data-search="두발로 남성용 2중 파일 등산 양말 10켤레 겨울 양말" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/socks-duballo.jpg" alt="두발로 남성용 2중 파일 등산 양말 10켤레" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 1.8만+</span><span class="ad-tag">광고</span></div>
@@ -6030,7 +6066,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 리뷰 204개·터치 겸용 기모(방한 한계) · 패스: 방수·고방한 장갑 필요 시" data-unit="1켤레당 약 2,900원" data-id="gloves-naesongpum" data-cat="fashion" data-kind="ad" data-price="5800" data-reviews="204" data-band="low" data-search="내손품 naespor 스마트폰 터치 기모 방한장갑 2개">
+<article class="p-card" data-con="단점: 리뷰 204개·터치 겸용 기모(방한 한계) · 패스: 방수·고방한 장갑 필요 시" data-unit="1켤레당 약 2,900원" data-id="gloves-naesongpum" data-cat="fashion" data-kind="ad" data-price="5800" data-reviews="204" data-band="low" data-search="내손품 naespor 스마트폰 터치 기모 방한장갑 2개" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/gloves-naesongpum.jpg" alt="내손품 스마트폰 터치 기모 방한장갑 2개" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6050,7 +6086,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 밀착형이라 안경 김서림·얼굴형 따라 압박감 · 패스: 넉넉한 목도리형 원할 시" data-unit="1개당 약 7,950원 (15,900원÷2)" data-id="balaclava-leolex" data-cat="fashion" data-kind="ad" data-price="15900" data-reviews="1303" data-band="low" data-search="레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 넥워머 2개">
+<article class="p-card" data-con="단점: 밀착형이라 안경 김서림·얼굴형 따라 압박감 · 패스: 넉넉한 목도리형 원할 시" data-unit="1개당 약 7,950원 (15,900원÷2)" data-id="balaclava-leolex" data-cat="fashion" data-kind="ad" data-price="15900" data-reviews="1303" data-band="low" data-search="레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 넥워머 2개" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/balaclava-leolex.jpg" alt="레오렉스 1+1 겨울 기모 바라클라바 넥워머" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6070,7 +6106,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 얇은 충전재(한겨울 단독 착용 한계) · 패스: 두꺼운 방한 조끼 원할 시" data-id="vest-topboy" data-cat="fashion" data-kind="ad" data-price="23700" data-reviews="10257" data-band="mid" data-search="TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 TC010 겨울 이너 조끼 빅사이즈">
+<article class="p-card" data-con="단점: 얇은 충전재(한겨울 단독 착용 한계) · 패스: 두꺼운 방한 조끼 원할 시" data-id="vest-topboy" data-cat="fashion" data-kind="ad" data-price="23700" data-reviews="10257" data-band="mid" data-search="TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 TC010 겨울 이너 조끼 빅사이즈" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/vest-topboy.jpg" alt="TOPBOY 남녀공용 초경량 U넥 패딩조끼" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 1만+</span><span class="ad-tag">광고</span></div>
@@ -6090,7 +6126,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 상의 단품 3매·하의 미포함 · 패스: 상하 세트 내복 원할 시" data-unit="1매당 약 5,310원 (15,930원÷3)" data-id="inner-armodes-ar34" data-cat="fashion" data-kind="ad" data-price="15930" data-reviews="444" data-band="low" data-search="아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34 겨울 내복">
+<article class="p-card" data-con="단점: 상의 단품 3매·하의 미포함 · 패스: 상하 세트 내복 원할 시" data-unit="1매당 약 5,310원 (15,930원÷3)" data-id="inner-armodes-ar34" data-cat="fashion" data-kind="ad" data-price="15930" data-reviews="444" data-band="low" data-search="아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34 겨울 내복" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/inner-armodes-ar34.jpg" alt="아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6110,7 +6146,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 얇은 플레인·체크 2종 구성·두께와 길이는 판매 페이지 확인 필요 · 패스: 도톰한 방한 목도리 원할 시" data-unit="1개당 약 2,495원 (4,990원÷2)" data-id="muffler-withers" data-cat="fashion" data-kind="ad" data-price="4990" data-reviews="746" data-band="low" data-search="위더스 플레인 체크 머플러 2종 세트 겨울 목도리">
+<article class="p-card" data-con="단점: 얇은 플레인·체크 2종 구성·두께와 길이는 판매 페이지 확인 필요 · 패스: 도톰한 방한 목도리 원할 시" data-unit="1개당 약 2,495원 (4,990원÷2)" data-id="muffler-withers" data-cat="fashion" data-kind="ad" data-price="4990" data-reviews="746" data-band="low" data-search="위더스 플레인 체크 머플러 2종 세트 겨울 목도리" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/muffler-withers.jpg" alt="위더스 플레인 체크 머플러 2종 세트" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6152,7 +6188,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시" data-unit="1매당 약 25원" data-id="wipes-magicbright" data-cat="daily" data-kind="ad" data-price="19900" data-reviews="7621" data-band="low" data-search="매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송">
+<article class="p-card" data-con="단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시" data-unit="1매당 약 25원" data-id="wipes-magicbright" data-cat="daily" data-kind="ad" data-price="19900" data-reviews="7621" data-band="low" data-search="매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송" data-sit="studio,camping" data-pass="">
         <div class="p-thumb">
         <img src="img/wipes.jpg" alt="매직브라이트 도톰한 엠보싱 빅사이즈 물티슈" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 7천+</span><span class="ad-tag">광고</span></div>
@@ -6173,7 +6209,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시" data-unit="1L당 약 1,786원" data-id="detergent-touch" data-cat="daily" data-kind="ad" data-price="17860" data-reviews="2306" data-band="low" data-search="터치 라이트 고농축 실내건조 세탁세제 에이프릴 2.5L 4개 대용량 빨래세제">
+<article class="p-card" data-con="단점: 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시" data-unit="1L당 약 1,786원" data-id="detergent-touch" data-cat="daily" data-kind="ad" data-price="17860" data-reviews="2306" data-band="low" data-search="터치 라이트 고농축 실내건조 세탁세제 에이프릴 2.5L 4개 대용량 빨래세제" data-sit="studio" data-pass="space">
         <div class="p-thumb">
         <img src="img/detergent-touch.jpg" alt="터치 라이트 고농축 실내건조 세탁세제" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">대용량</span><span class="ad-tag">광고</span></div>
@@ -6193,7 +6229,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시" data-unit="1롤당 약 483원" data-id="tissue-jalpul" data-cat="daily" data-kind="ad" data-price="14480" data-reviews="2490" data-band="low" data-search="잘풀리는집 두툼이화장지 3겹 30m 30롤 휴지 대용량">
+<article class="p-card" data-con="단점: 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시" data-unit="1롤당 약 483원" data-id="tissue-jalpul" data-cat="daily" data-kind="ad" data-price="14480" data-reviews="2490" data-band="low" data-search="잘풀리는집 두툼이화장지 3겹 30m 30롤 휴지 대용량" data-sit="studio" data-pass="space">
         <div class="p-thumb">
         <img src="img/tissue-jalpul.jpg" alt="잘풀리는집 두툼이화장지 3겹 30m 30롤" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6213,7 +6249,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 리필형(용기 별도)·민트향 호불호 · 패스: 무향·저자극 세제 원할 시" data-unit="100ml당 약 248원 (1L당 약 2,480원)" data-id="dishsoap-pongpong" data-cat="daily" data-kind="ad" data-price="5950" data-reviews="75775" data-band="low" data-search="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개 설거지 세제">
+<article class="p-card" data-con="단점: 리필형(용기 별도)·민트향 호불호 · 패스: 무향·저자극 세제 원할 시" data-unit="100ml당 약 248원 (1L당 약 2,480원)" data-id="dishsoap-pongpong" data-cat="daily" data-kind="ad" data-price="5950" data-reviews="75775" data-band="low" data-search="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개 설거지 세제" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/dishsoap-pongpong.jpg" alt="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 7.5만+</span><span class="ad-tag">광고</span></div>
@@ -6234,7 +6270,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시" data-unit="100ml당 약 538원 (1L당 약 5,380원)" data-id="softener-downy" data-cat="daily" data-kind="ad" data-price="22060" data-reviews="60835" data-band="mid" data-search="다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필 4.1L 대용량">
+<article class="p-card" data-con="단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시" data-unit="100ml당 약 538원 (1L당 약 5,380원)" data-id="softener-downy" data-cat="daily" data-kind="ad" data-price="22060" data-reviews="60835" data-band="mid" data-search="다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필 4.1L 대용량" data-sit="" data-pass="space">
         <div class="p-thumb">
         <img src="img/softener-downy.jpg" alt="다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 6만+</span><span class="ad-tag">광고</span></div>
@@ -6277,7 +6313,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시" data-unit="100ml당 약 28원" data-id="water-suksu" data-cat="food" data-kind="ad" data-price="13520" data-reviews="89354" data-band="low" data-search="석수 무라벨 생수 2L 24개 생수 대용량">
+<article class="p-card" data-con="단점: 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시" data-unit="100ml당 약 28원" data-id="water-suksu" data-cat="food" data-kind="ad" data-price="13520" data-reviews="89354" data-band="low" data-search="석수 무라벨 생수 2L 24개 생수 대용량" data-sit="camping" data-pass="space">
         <div class="p-thumb">
         <img src="img/water-suksu.jpg" alt="석수 무라벨 생수 2L 24개" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 8.9만+</span><span class="ad-tag">광고</span></div>
@@ -6298,7 +6334,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시" data-unit="1개당 약 1,115원 (26,770원÷24)" data-id="rice-hetbahn" data-cat="food" data-kind="ad" data-price="26770" data-reviews="104459" data-band="mid" data-search="햇반 현미 흑미 보리 잡곡밥 210g 24개 즉석밥">
+<article class="p-card" data-con="단점: 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시" data-unit="1개당 약 1,115원 (26,770원÷24)" data-id="rice-hetbahn" data-cat="food" data-kind="ad" data-price="26770" data-reviews="104459" data-band="mid" data-search="햇반 현미 흑미 보리 잡곡밥 210g 24개 즉석밥" data-sit="studio,camping" data-pass="">
         <div class="p-thumb">
         <img src="img/rice-hetbahn.jpg" alt="햇반 현미 흑미 보리 잡곡밥 210g 24개" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 10만+</span><span class="ad-tag">광고</span></div>
@@ -6319,7 +6355,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 20g 소포장·100봉 5만원대 일괄 지출 · 패스: 소량 맛보기 선호 시" data-unit="1봉당 약 529원" data-id="nuts-ugorabbit" data-cat="food" data-kind="ad" data-price="52900" data-reviews="3364" data-band="" data-search="우고래빗 밸런스 하루견과 20g 100개 견과류">
+<article class="p-card" data-con="단점: 20g 소포장·100봉 5만원대 일괄 지출 · 패스: 소량 맛보기 선호 시" data-unit="1봉당 약 529원" data-id="nuts-ugorabbit" data-cat="food" data-kind="ad" data-price="52900" data-reviews="3364" data-band="" data-search="우고래빗 밸런스 하루견과 20g 100개 견과류" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/nuts-ugorabbit.jpg" alt="우고래빗 밸런스 하루견과 20g 100개" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6339,7 +6375,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 10종 세트라 취향과 다른 맛이 섞일 수 있음 · 패스: 특정 맛만 골라 먹고 싶을 시" data-unit="100g당 약 1,257원 · 1개당 약 3,268원 (32,680원÷10)" data-id="cupbap-ottogi" data-cat="food" data-kind="ad" data-price="32680" data-reviews="3191" data-band="mid" data-search="오뚜기 컵밥 계란국 포함 인기 10종 세트 2.6kg 간편식 비상식량">
+<article class="p-card" data-con="단점: 10종 세트라 취향과 다른 맛이 섞일 수 있음 · 패스: 특정 맛만 골라 먹고 싶을 시" data-unit="100g당 약 1,257원 · 1개당 약 3,268원 (32,680원÷10)" data-id="cupbap-ottogi" data-cat="food" data-kind="ad" data-price="32680" data-reviews="3191" data-band="mid" data-search="오뚜기 컵밥 계란국 포함 인기 10종 세트 2.6kg 간편식 비상식량" data-sit="studio" data-pass="">
         <div class="p-thumb">
         <img src="img/cupbap-ottogi.jpg" alt="오뚜기 컵밥 계란국 포함 인기 10종 세트" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6359,7 +6395,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시" data-unit="100g당 약 1,318원 (1개당 1,318원 · 65,900원÷50)" data-id="chicken-hatsal" data-cat="food" data-kind="ad" data-price="65900" data-reviews="15607" data-band="" data-search="햇살닭 소스 통살 닭가슴살 맛보기 10종 50개 100g 단백질 간편식">
+<article class="p-card" data-con="단점: 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시" data-unit="100g당 약 1,318원 (1개당 1,318원 · 65,900원÷50)" data-id="chicken-hatsal" data-cat="food" data-kind="ad" data-price="65900" data-reviews="15607" data-band="" data-search="햇살닭 소스 통살 닭가슴살 맛보기 10종 50개 100g 단백질 간편식" data-sit="" data-pass="space">
         <div class="p-thumb">
         <img src="img/chicken-hatsal.jpg" alt="햇살닭 소스 통살 닭가슴살 맛보기 10종 50개" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 1.5만+</span><span class="ad-tag">광고</span></div>
@@ -6402,7 +6438,7 @@
       </details>
 
       <div class="p-grid shop">
-<article class="p-card" data-con="단점: 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시" data-id="massager-zepa" data-cat="health" data-kind="ad" data-price="39800" data-reviews="18473" data-band="mid" data-search="제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물">
+<article class="p-card" data-con="단점: 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시" data-id="massager-zepa" data-cat="health" data-kind="ad" data-price="39800" data-reviews="18473" data-band="mid" data-search="제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물" data-sit="parents,desk" data-pass="">
         <div class="p-thumb">
         <img src="img/massager-zepa.jpg" alt="제스파 플러스 목어깨 등 허리 마사지기" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 1.8만+</span><span class="ad-tag">광고</span></div>
@@ -6422,7 +6458,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 200포 대량(매일 1포 200일 분량) · 패스: 소량 체험분만 원할 시" data-unit="1포당 약 118원" data-id="lactofit-plus" data-cat="health" data-kind="ad" data-price="23520" data-reviews="9449" data-band="mid" data-search="종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p 유산균">
+<article class="p-card" data-con="단점: 200포 대량(매일 1포 200일 분량) · 패스: 소량 체험분만 원할 시" data-unit="1포당 약 118원" data-id="lactofit-plus" data-cat="health" data-kind="ad" data-price="23520" data-reviews="9449" data-band="mid" data-search="종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p 유산균" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/lactofit-plus.jpg" alt="종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6443,7 +6479,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음" data-unit="팔뚝형 · 커프 24~36cm · 120회 저장" data-id="bpmonitor-rosemax-mj701f" data-cat="health" data-kind="ad" data-price="33000" data-reviews="" data-band="mid" data-search="녹십자 로즈맥스 자동 전자 혈압계 MJ701f 가정용 팔뚝형 부모님 선물 혈압측정">
+<article class="p-card" data-con="단점: 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음" data-unit="팔뚝형 · 커프 24~36cm · 120회 저장" data-id="bpmonitor-rosemax-mj701f" data-cat="health" data-kind="ad" data-price="33000" data-reviews="" data-band="mid" data-search="녹십자 로즈맥스 자동 전자 혈압계 MJ701f 가정용 팔뚝형 부모님 선물 혈압측정" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/bpmonitor-rosemax-mj701f.jpg" alt="녹십자 로즈맥스 자동 전자 혈압계 MJ701f" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6463,7 +6499,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 450W 충전식(10분 충전·약 2시간 사용)이라 하루 종일 켜 두기 어려움 · 패스: 즉시 켜서 오래 쓰는 전기찜질기 원할 시" data-unit="450W 충전식 · 10분 충전 · 약 2시간 사용" data-id="heater-lzen-lzhb100" data-cat="health" data-kind="ad" data-price="25210" data-reviews="5260" data-band="mid" data-search="르젠 충전식 온수 찜질기 LZHB-100 GRAY 온수팩 찜질기 어깨 허리 복부">
+<article class="p-card" data-con="단점: 450W 충전식(10분 충전·약 2시간 사용)이라 하루 종일 켜 두기 어려움 · 패스: 즉시 켜서 오래 쓰는 전기찜질기 원할 시" data-unit="450W 충전식 · 10분 충전 · 약 2시간 사용" data-id="heater-lzen-lzhb100" data-cat="health" data-kind="ad" data-price="25210" data-reviews="5260" data-band="mid" data-search="르젠 충전식 온수 찜질기 LZHB-100 GRAY 온수팩 찜질기 어깨 허리 복부" data-sit="parents" data-pass="">
         <div class="p-thumb">
         <img src="img/heater-lzen-lzhb100.jpg" alt="르젠 충전식 온수 찜질기 LZHB-100" loading="lazy">
         <div class="p-badges"><span class="p-pill hot">리뷰 5천+</span><span class="ad-tag">광고</span></div>
@@ -6483,9 +6519,9 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔" data-unit="압력 알림 · 강도 조절" data-id="toothbrush-philips-hx4031" data-cat="health" data-kind="ad" data-price="54900" data-reviews="9999" data-band="mid" data-search="필립스 소닉케어 3100 HX4031/21">
+<article class="p-card" data-con="단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔" data-unit="압력 알림 · 강도 조절" data-id="toothbrush-philips-hx4031" data-cat="health" data-kind="ad" data-price="54900" data-reviews="13341" data-band="mid" data-search="필립스 소닉케어 3100 HX4031/21" data-sit="" data-pass="consumables">
         <div class="p-thumb">
-        <img src="img/toothbrush-utorex-utc83uv.jpg" alt="필립스 소닉케어 3100 HX4031/21" loading="lazy">
+        <img src="img/toothbrush-philips-hx4031.jpg" alt="필립스 소닉케어 3100 HX4031/21" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
         <button class="heart" type="button" data-save="toothbrush-philips-hx4031" aria-label="찜하기" aria-pressed="false"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
         </div>
@@ -6494,7 +6530,7 @@
         <h3 class="p-title">필립스 소닉케어 3100 HX4031/21</h3>
         <div class="p-price-row"><span class="p-price">54,900원</span></div>
         <div class="p-unit" data-unit="압력 알림 · 강도 조절">압력 알림 · 강도 조절</div>
-        <div class="p-meta">리뷰 9,999개 · 12/23 기준</div>
+        <div class="p-meta">리뷰 13,341개 · 12/24 기준</div>
         <div class="p-tags"><span class="tag blue">전동칫솔</span><span class="tag">입문용</span></div>
         <p class="p-fit">전동칫솔 처음 쓰는 사람이 압력 알림 보며 익히기 좋아요.</p>
         <p class="p-con">단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔</p>
@@ -6503,7 +6539,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 좁은 세면대에서 물이 튀고 물통 세척 필요 · 패스: 교정·잇몸 치료 중이면 치과 확인 먼저" data-unit="코드리스 · 물통 분리" data-id="waterflosser-aquapick-aq207" data-cat="health" data-kind="ad" data-price="64900" data-reviews="578" data-band="mid" data-search="아쿠아픽 구강세정기 AQ-207">
+<article class="p-card" data-con="단점: 좁은 세면대에서 물이 튀고 물통 세척 필요 · 패스: 교정·잇몸 치료 중이면 치과 확인 먼저" data-unit="코드리스 · 물통 분리" data-id="waterflosser-aquapick-aq207" data-cat="health" data-kind="ad" data-price="64900" data-reviews="578" data-band="mid" data-search="아쿠아픽 구강세정기 AQ-207" data-sit="" data-pass="clean">
         <div class="p-thumb">
         <img src="img/toothbrush-utorex-utc83uv.jpg" alt="아쿠아픽 구강세정기 AQ-207" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6523,7 +6559,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-con="단점: 칫솔모 교체비와 진동 소음이 있음 · 패스: 조용한 음파식이 좋으면 다른 모델" data-unit="회전식 · 압력 센서" data-id="toothbrush-oralb-pro1000" data-cat="health" data-kind="ad" data-price="49500" data-reviews="4348" data-band="mid" data-search="오랄비 전동칫솔 Pro 1000">
+<article class="p-card" data-con="단점: 칫솔모 교체비와 진동 소음이 있음 · 패스: 조용한 음파식이 좋으면 다른 모델" data-unit="회전식 · 압력 센서" data-id="toothbrush-oralb-pro1000" data-cat="health" data-kind="ad" data-price="49500" data-reviews="4348" data-band="mid" data-search="오랄비 전동칫솔 Pro 1000" data-sit="" data-pass="consumables,noise">
         <div class="p-thumb">
         <img src="img/toothbrush-utorex-utc83uv.jpg" alt="오랄비 전동칫솔 Pro 1000" loading="lazy">
         <div class="p-badges"><span class="ad-tag">광고</span></div>
@@ -6557,7 +6593,7 @@
       </div>
 
       <div class="p-grid doc">
-<article class="p-card" data-id="info-heating" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="겨울 난방비 보일러 설정법 실내 20도 가스비 절약">
+<article class="p-card" data-id="info-heating" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="겨울 난방비 보일러 설정법 실내 20도 가스비 절약" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/heating.jpg" alt="겨울 난방비 보일러 설정법" loading="lazy">
         <div class="p-badges"><span class="p-pill info">순수 정보</span></div>
@@ -6567,7 +6603,6 @@
         <div class="p-top"><span class="p-cat">절약·경제 정보</span><button class="quick-view" type="button" data-open="info-heating">빠른 보기 →</button></div>
         <h3 class="p-title">겨울 난방비 줄이는 보일러 설정법 | 실내 20도 기준</h3>
         <div class="p-price-row"><span class="p-price info-txt">제휴 링크 0개 · 무료 가이드</span></div>
-        <div class="p-meta">표 1개 · FAQ 3문항 · 2,100자+</div>
         <p class="p-rel">관련 상품: <button type="button" class="rel-link" data-goto-cat="winter">난방·계절가전 9종 보기 →</button></p>
         <div class="btn-row">
         <a class="btn primary" href="https://jjs0114-pick.blogspot.com/2026/12/blog-post.html" target="_blank" rel="noopener">구글 블로거</a>
@@ -6575,7 +6610,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-id="info-standby" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="전기세 대기전력 차단 가전 사용 습관 멀티탭 요금">
+<article class="p-card" data-id="info-standby" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="전기세 대기전력 차단 가전 사용 습관 멀티탭 요금" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/standby.jpg" alt="전기세 대기전력 차단" loading="lazy">
         <div class="p-badges"><span class="p-pill info">순수 정보</span></div>
@@ -6585,7 +6620,6 @@
         <div class="p-top"><span class="p-cat">절약·경제 정보</span><button class="quick-view" type="button" data-open="info-standby">빠른 보기 →</button></div>
         <h3 class="p-title">전기세 아끼는 대기전력 차단과 가전 사용 습관</h3>
         <div class="p-price-row"><span class="p-price info-txt">제휴 링크 0개 · 무료 가이드</span></div>
-        <div class="p-meta">표 1개 · FAQ 3문항 · 1,900자+</div>
         <p class="p-rel">관련 상품: <button type="button" class="rel-link" data-goto-cat="cleaning">청소·세탁 7종 보기 →</button> · <button type="button" class="rel-link" data-goto-cat="winter">난방·계절가전 9종 보기 →</button></p>
         <div class="btn-row">
         <a class="btn primary" href="https://jjs0114-pick.blogspot.com/2026/12/blog-post_22.html" target="_blank" rel="noopener">구글 블로거</a>
@@ -6593,7 +6627,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-id="info-export" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="12월 수출 789억 달러 반도체 소매판매 내수 경제">
+<article class="p-card" data-id="info-export" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="12월 수출 789억 달러 반도체 소매판매 내수 경제" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/export.jpg" alt="12월 수출 789억 달러" loading="lazy">
         <div class="p-badges"><span class="p-pill info">경제 이슈</span></div>
@@ -6611,7 +6645,7 @@
         </div>
         </div>
         </article>
-<article class="p-card" data-id="info-tax" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="연말정산 13월의 월급 연금저축 IRP 월세 혼인세액공제 환급">
+<article class="p-card" data-id="info-tax" data-cat="info" data-kind="info" data-price="" data-reviews="" data-band="" data-search="연말정산 13월의 월급 연금저축 IRP 월세 혼인세액공제 환급" data-sit="" data-pass="">
         <div class="p-thumb">
         <img src="img/tax.jpg" alt="연말정산 13월의 월급" loading="lazy">
         <div class="p-badges"><span class="p-pill info">절약·세금</span></div>
@@ -6650,7 +6684,7 @@
     <section class="support" id="support" aria-labelledby="supportTitle">
       <div class="support-txt">
         <h3 class="support-title" id="supportTitle">고객센터 · 피드백 · 협업 문의</h3>
-        <p class="support-desc">가격·링크 오류 제보, 상품 추천, 제휴·협업 문의는 전용 문의 폼으로 남겨 주세요. <span class="support-privacy">(이메일 비공개 · 익명 가능)</span></p>
+        <p class="support-desc">하루픽은 판매자가 아니에요. 배송·결제·반품 문의는 구매처(쿠팡 등) 고객센터로, 사이트 오류·정보 수정·제휴 문의만 아래 폼으로 보내 주세요. <span class="support-privacy">(이메일 비공개 · 익명 가능)</span></p>
       </div>
       <a class="support-btn" href="https://forms.gle/VxDvQ4DoahFLjwPcA" target="_blank" rel="noopener noreferrer">문의·협업 폼 열기 →</a>
     </section>
@@ -6830,6 +6864,13 @@
   const qClear = $("#qClear");
   const sortSel = $("#sortSel");
   const chips = $$(".chip");
+  const sitChips = $$(".fchip[data-sit]");
+  const passChips = $$(".fchip[data-pass]");
+  const fastReset = $("#fastReset");
+  const sitSel = new Set();
+  const passSel = new Set();
+  const SIT_LABEL = { studio: "원룸·자취", parents: "부모님 선물", desk: "책상·사무실", camping: "휴대·캠핑" };
+  const PASS_LABEL = { noise: "소음 싫음", consumables: "소모품비 싫음", app: "앱 설정 싫음", space: "자리 차지 싫음", clean: "세척·관리 싫음" };
   const navBtns = $$(".nav-tab");
   const menuBtn = $("#menuBtn");
   const navBest = $("#navBest");
@@ -7404,7 +7445,7 @@
 
   /* ---------- Filter / tabs / chips / sort ---------- */
   function isHomeMode(){
-    return activeTab === "home" && !activeGroup && !bestMode && activeChip === "all" && !q.value.trim();
+    return activeTab === "home" && !activeGroup && !bestMode && activeChip === "all" && !q.value.trim() && sitSel.size === 0 && passSel.size === 0;
   }
   function cardMatches(c){
     if(activeTab === "saved"){ if(!isSaved(c.dataset.id)) return false; }
@@ -7413,6 +7454,17 @@
     if(activeChip !== "all"){
       const ok = activeChip === "info" ? c.dataset.cat === "info" : c.dataset.band === activeChip;
       if(!ok) return false;
+    }
+    if(sitSel.size || passSel.size){
+      if(c.dataset.kind !== "ad") return false;
+      if(sitSel.size){
+        const sits = (c.dataset.sit || "").split(",").filter(Boolean);
+        if(!sits.some(s => sitSel.has(s))) return false;
+      }
+      if(passSel.size){
+        const pts = (c.dataset.pass || "").split(",").filter(Boolean);
+        if(pts.some(t => passSel.has(t))) return false;
+      }
     }
     const kw = q.value.trim().toLowerCase();
     if(kw){
@@ -7429,14 +7481,22 @@
     else if(activeTab === "all"){ if(!bestMode && !activeGroup) parts.push("전체 상품"); }
     else if(activeTab !== "home") parts.push(CAT_NAME[activeTab] || activeTab);
     if(activeChip !== "all") parts.push(CHIP_LABEL[activeChip]);
+    if(sitSel.size) parts.push("상황: " + Array.from(sitSel).map(x => SIT_LABEL[x] || x).join("·"));
+    if(passSel.size) parts.push("제외: " + Array.from(passSel).map(x => PASS_LABEL[x] || x).join("·"));
     const kw = q.value.trim();
     if(kw) parts.push('"' + kw + '" 검색');
     if(sortSel.value !== "recommended" && !bestMode) parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
     return parts.join(" · ");
   }
+  function syncFchips(){
+    sitChips.forEach(ch => ch.setAttribute("aria-pressed", sitSel.has(ch.dataset.sit) ? "true" : "false"));
+    passChips.forEach(ch => ch.setAttribute("aria-pressed", passSel.has(ch.dataset.pass) ? "true" : "false"));
+    if(fastReset) fastReset.hidden = isHomeMode();
+  }
   function syncQClear(){ if(qClear) qClear.hidden = !q.value.trim(); }
   function applyFilter(){
     syncQClear();
+    syncFchips();
     const kw = q.value.trim();
     const homeMode = isHomeMode();
     document.body.classList.toggle("home-mode", homeMode);
@@ -7472,6 +7532,8 @@
     if(activeTab !== "home" && activeTab !== "all") parts.push(TAB_LABEL[activeTab] || activeTab);
     if(activeTab === "all" && !activeGroup) parts.push("전체 상품");
     if(activeChip !== "all") parts.push(CHIP_LABEL[activeChip]);
+    if(sitSel.size) parts.push("상황: " + Array.from(sitSel).map(x => SIT_LABEL[x] || x).join("·"));
+    if(passSel.size) parts.push("제외: " + Array.from(passSel).map(x => PASS_LABEL[x] || x).join("·"));
     if(kw) parts.push('"' + kw + '" 검색');
     if(sortSel.value !== "recommended") parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
     resultCount.textContent = "조건 충족 " + visible + "개 · 전체 " + cards.length + "개";
@@ -7499,7 +7561,7 @@
   }
   function setTab(tab){
     bestMode = false; activeGroup = null;
-    if(tab === "home"){ activeChip = "all"; setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
+    if(tab === "home"){ activeChip = "all"; sitSel.clear(); passSel.clear(); setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
     activeTab = tab;
     setNav();
     applyFilter();
@@ -7509,17 +7571,20 @@
   function gotoCategory(key){
     if(!CAT_NAME[key]) return;
     bestMode = false; activeGroup = null; activeTab = key; activeChip = "all";
+    sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
   function goBest(){
     bestMode = true; activeGroup = null; activeTab = "all"; activeChip = "all";
+    sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "reviews";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
   function setGroup(key){
     if(!GROUPS.some(g => g.key === key)) return;
     bestMode = false; activeGroup = key; activeTab = "all"; activeChip = "all";
+    sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
@@ -7538,11 +7603,30 @@
     applyFilter();
     if(!isHomeMode()) scrollToResults();
   }
+  function ensureFilterVisible(){
+    if(activeTab === "home" || activeTab === "all" || activeTab === "saved") return;
+    if(!cards.some(c => cardMatches(c))){ activeTab = "all"; activeGroup = null; }
+  }
+  function toggleSit(key){
+    if(!SIT_LABEL[key]) return;
+    if(sitSel.has(key)) sitSel.delete(key); else sitSel.add(key);
+    if(sitSel.size || passSel.size) ensureFilterVisible();
+    applySort(); setNav(); applyFilter();
+    if(!isHomeMode()) scrollToResults();
+  }
+  function togglePass(key){
+    if(!PASS_LABEL[key]) return;
+    if(passSel.has(key)) passSel.delete(key); else passSel.add(key);
+    if(sitSel.size || passSel.size) ensureFilterVisible();
+    applySort(); setNav(); applyFilter();
+    if(!isHomeMode()) scrollToResults();
+  }
   function goSort(mode){
     bestMode = (mode === "reviews");
     activeGroup = null;
     activeTab = "all";
     activeChip = "all";
+    sitSel.clear(); passSel.clear();
     setChipUI();
     q.value = "";
     sortSel.value = mode;
@@ -7553,6 +7637,7 @@
   }
   function resetAll(){
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
+    sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -7902,6 +7987,9 @@
 
   /* ---------- Wiring ---------- */
   chips.forEach(ch => ch.addEventListener("click", () => setChip(ch.dataset.chip)));
+  sitChips.forEach(ch => ch.addEventListener("click", () => toggleSit(ch.dataset.sit)));
+  passChips.forEach(ch => ch.addEventListener("click", () => togglePass(ch.dataset.pass)));
+  if(fastReset) fastReset.addEventListener("click", resetAll);
   navBtns.forEach(b => b.addEventListener("click", () => {
     if(b === menuBtn){ openMenu(); return; }
     if(b === navBest){ goBest(); return; }

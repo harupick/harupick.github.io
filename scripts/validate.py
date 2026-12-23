@@ -46,6 +46,14 @@ PERSONAL = ["rjsdn0529", "김범준", "010-"]
 TOSS_HOSTS = ("toss.im", "toss.shopping", "tossplace.com")
 TOSS_URL_BAD = ["example.", "placeholder", "your-", "todo", "tbd"]
 
+# 패스 조건 태그 / 상황 태그 허용값 (data/products.json · 카드 data-pass/data-sit)
+PASS_TAGS = ("noise", "consumables", "app", "space", "clean")
+SITUATIONS = ("studio", "parents", "desk", "camping")
+# 기준 없는 소비자 관점 배지 (제거 대상)
+SUBJECTIVE_BADGES = ("고단가", "베스트 비교", "인기", "가성비")
+# 정보 글 제작 메타(표 개수·FAQ 개수·글자 수) 금지 패턴
+INFO_META_BAD = [re.compile(r"표\s*\d+개"), re.compile(r"FAQ\s*\d+"), re.compile(r"[\d,]+\s*자\+")]
+
 PROTECTED_FILES = [
     "google1e5d11ba7a3a1269.html",
     "naver154840d21e8ed106ba0238bd2286e79d.html",
@@ -62,7 +70,7 @@ PROTECTED_FILES = [
 SHARED_FIELDS = ["id", "cat", "catLabel", "kind", "name", "link", "img", "imgUrl", "search",
                  "priceText", "meta", "badges", "buttons", "imgAlt", "detailPage"]
 AD_FIELDS = SHARED_FIELDS + ["brand", "price", "unitPrice", "reviews", "fit", "con", "updatedAt",
-                             "tags", "tagStyles", "band", "priceClass"]
+                             "tags", "tagStyles", "band", "priceClass", "passTags", "situations"]
 INFO_FIELDS = SHARED_FIELDS + ["brand", "price", "unitPrice", "reviews", "fit", "con", "updatedAt",
                                "tags", "tagStyles", "band", "priceClass", "links", "relatedCats"]
 
@@ -247,6 +255,21 @@ def check_products(rep: Report, data: dict):
                     rep.err(f"search required: {pid}")
                 if not it.get("meta"):
                     rep.err(f"meta required: {pid}")
+                for fname, allowed in (("passTags", PASS_TAGS), ("situations", SITUATIONS)):
+                    vals = it.get(fname)
+                    if not isinstance(vals, list):
+                        rep.err(f"{fname} must be a list: {pid}")
+                        continue
+                    if any(not isinstance(v, str) for v in vals):
+                        rep.err(f"{fname} values must be strings: {pid}")
+                    if len(vals) != len(set(vals)):
+                        rep.err(f"{fname} has duplicate values: {pid} ({vals})")
+                    for v in vals:
+                        if v not in allowed:
+                            rep.err(f"{fname} invalid value '{v}': {pid} (allowed: {'/'.join(allowed)})")
+                for b in it.get("badges") or []:
+                    if b.get("text") in SUBJECTIVE_BADGES:
+                        rep.err(f"subjective badge should be removed: {pid} ({b.get('text')})")
             else:
                 for k in ("price", "brand", "reviews", "fit", "con", "updatedAt"):
                     if it.get(k) is not None:
@@ -254,6 +277,10 @@ def check_products(rep: Report, data: dict):
                 for rc in it.get("relatedCats") or []:
                     if rc not in cat_ids or rc == "info":
                         rep.err(f"relatedCats invalid: {pid} -> {rc}")
+                meta_txt = it.get("meta") or ""
+                for pat in INFO_META_BAD:
+                    if pat.search(meta_txt):
+                        rep.err(f"info meta must not contain production meta: {pid} ({meta_txt!r})")
                 links = it.get("links")
                 if not isinstance(links, list) or [b.get("url") for b in it.get("buttons") or []] != [x.get("url") for x in links]:
                     rep.err(f"info links must mirror buttons urls: {pid}")
@@ -365,6 +392,8 @@ def check_site(rep: Report, data: dict):
         'id="topDisclosure"', 'id="support"', "https://forms.gle/VxDvQ4DoahFLjwPcA",
         "color-scheme: light only", "og-cover.png?v=4", 'id="qClear"', "tabular-nums",
         'id="toTop"', "고르는 기준", "쿠팡에서 구매하기",
+        'data-sit="studio"', 'data-pass="noise"', 'id="fastReset"',
+        "하루픽은 판매자가 아니에요",
     ]
     for s in required_snippets:
         if s not in index_text:
@@ -445,6 +474,12 @@ def check_site(rep: Report, data: dict):
         if p.get("detailPage") and (ROOT / "p" / f"{p['id']}.html").is_file():
             if f'href="/p/{p["id"]}.html"' not in art:
                 rep.err(f"detail page link missing on home card: {p['id']}")
+        exp_sit = ",".join(p.get("situations") or [])
+        exp_pass = ",".join(p.get("passTags") or [])
+        if f'data-sit="{exp_sit}"' not in art:
+            rep.err(f"data-sit attribute mismatch on card: {p['id']} (expected '{exp_sit}')")
+        if f'data-pass="{exp_pass}"' not in art:
+            rep.err(f"data-pass attribute mismatch on card: {p['id']} (expected '{exp_pass}')")
     link_sources: dict[str, int] = {}
     for t in [index_text] + list(guide_texts.values()):
         for m in re.finditer(r'href="(?:https://harupick\.github\.io)?/?(p/[a-z0-9-]+\.html)"', t):

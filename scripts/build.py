@@ -259,6 +259,8 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
         attrs.append(f'data-reviews="{"" if rev is None else esc_attr(str(rev))}"')
         attrs.append(f'data-band="{esc_attr(p.get("band") or "")}"')
         attrs.append(f'data-search="{esc_attr(p.get("search") or "")}"')
+        attrs.append(f'data-sit="{esc_attr(",".join(p.get("situations") or []))}"')
+        attrs.append(f'data-pass="{esc_attr(",".join(p.get("passTags") or []))}"')
     else:
         attrs.append(f'data-id="{esc_attr(cid)}"')
         attrs.append(f'data-cat="{esc_attr(p["cat"])}"')
@@ -267,6 +269,8 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
         attrs.append('data-reviews=""')
         attrs.append('data-band=""')
         attrs.append(f'data-search="{esc_attr(p.get("search") or "")}"')
+        attrs.append('data-sit=""')
+        attrs.append('data-pass=""')
 
     out = []
     out.append(f'<article class="p-card" {" ".join(attrs)}>')
@@ -313,7 +317,8 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
         if p.get("con"):
             out.append(f'        <p class="p-con">{esc_text(p["con"])}</p>')
     else:
-        out.append(f'        <div class="p-meta">{esc_text(p.get("meta") or "")}</div>')
+        if p.get("meta"):
+            out.append(f'        <div class="p-meta">{esc_text(p["meta"])}</div>')
         rel_cats = p.get("relatedCats") or []
         if rel_cats:
             btns = []
@@ -688,13 +693,16 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     counts = compute_counts(data)
     detail = detail_ids(root, data)
     tossn = len(toss_products(data))
+    pass_tagged = sum(1 for p in data["products"] if p.get("passTags"))
+    sit_tagged = sum(1 for p in data["products"] if p.get("situations"))
     guide_links = count_guide_detail_links(
         [f.read_text(encoding="utf-8") for f in sorted((root / "guide").glob("*.html"))]
     )
     summary = (
         f"cards={counts['total']} (products={counts['products']}, info={counts['info']}), "
         f"categories={counts['categories']}, detail_links_home={len(detail)}, "
-        f"detail_links_guide={guide_links}, toss_links={tossn}, updatedAt={data.get('updatedAt')}"
+        f"detail_links_guide={guide_links}, toss_links={tossn}, "
+        f"pass_tagged={pass_tagged}, sit_tagged={sit_tagged}, updatedAt={data.get('updatedAt')}"
     )
     if check:
         if changed:
