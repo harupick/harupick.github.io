@@ -18,8 +18,10 @@
   8. JSON-LD · 카운트 · 멀티스토어 버튼 · 가격 변동 시그널 · 제휴 고지 일관성
   9. sitemap.xml 유효성 · 실제 파일 매핑
  10. build.py --check (data/products.json → 생성 파일 동기화 여부)
- 11. 홈 초심플 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼,
-     #homeView는 단일 핵심 버튼(#guideStartBtn)만 · 툴 도크/인트로/카테고리/BEST 6/추천/기획전/최근 본 상품 없음,
+ 11. 홈 v11 초심플 1화면 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼,
+     #homeView = 1줄 정체성 헤드라인 + '120종 검증 · 쿠팡·토스 비교' 실시간 신뢰선(price-history.json 하락 0건이면 '· 매일 갱신'만,
+     실하락 시에만 hidden 해제되는 '오늘 확인된 할인 N건 →'·'오늘 할인 · 브랜드' 칩) + 인기 칩 3개(난방비·원룸 청소기·설날 선물)
+     + 2버튼(#guideStartBtn 다크 메인 + '제품 전체 보기 (N종) →' /all/) · 툴 도크/인트로/카테고리/BEST 6/추천/기획전/최근 본 상품 없음,
      BEST 6(#homeBest)는 베스트 탭(#bestView)으로 이동 보존, 히어로(#heroSection)는 숨김 보존(메뉴/튜토리얼로 열림),
      전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅(#filterBar/is-flash) · 메뉴 드로어 바로가기 존재
  12. BEST 6 매일 갱신 + Shared element 전환 보호: KST 날짜 시드(mulberry32) 리뷰 3,000+ 풀,
@@ -33,6 +35,8 @@
      진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
      건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·제품 전체 보기) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
+ 15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
+     Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널
 """
 from __future__ import annotations
 
@@ -600,19 +604,79 @@ def check_site(rep: Report, data: dict):
     hv_m = re.search(r'<div class="home-view hidden" id="homeView">(.*?)</div>\s*\n\s*<!-- =+ ALL CANONICAL CARDS', index_text, re.S)
     hv_html = ""
     if not hv_m:
-        rep.err("home diet: ultra-simple #homeView block not found")
+        rep.err("home_diet: v11 ultra-simple #homeView block not found")
     else:
         hv_html = hv_m.group(1)
+        products_n = len(data["products"])
+        # ① 1줄 정체성 헤드라인
+        if '<h1 class="v11-title">단점까지 따져 고르는 가성비 비교</h1>' not in hv_html:
+            rep.err("home_diet: #homeView must carry the 1-line identity headline '단점까지 따져 고르는 가성비 비교'")
+        # ② 실시간 신뢰·할인 1줄 (price-history.json 실데이터 직결 · 하락 0건이면 '· 매일 갱신'만)
+        if f'<span class="v11-trust-core">{products_n}종 검증 · 쿠팡·토스 비교</span>' not in hv_html:
+            rep.err(f"home_diet: #homeView trust line must read '{products_n}종 검증 · 쿠팡·토스 비교'")
+        if 'id="v11TrustTail"' not in hv_html or ' · 매일 갱신' not in hv_html:
+            rep.err("home_diet: #homeView must keep the '· 매일 갱신' fallback for zero-drop days")
+        if not re.search(r'<a class="v11-deal-link" id="v11DealLink"[^>]*\bhidden\b', hv_html):
+            rep.err("home_diet: #v11DealLink must start hidden (no discount wording until real price-history data proves a drop)")
+        # ③ 인기 칩 3개 + 오늘의 할인 칩 1개
+        for href, label in (("/guide/winter-heating-cost.html", "난방비"),
+                            ("/guide/vacuum-comparison.html", "원룸 청소기"),
+                            ("/guide/seollal-gifts-2027.html", "설날 선물")):
+            if f'<a class="v11-chip" href="{href}">{label}</a>' not in hv_html:
+                rep.err(f"home_diet: popular chip missing in #homeView: {label} → {href}")
+        if not re.search(r'<a class="v11-chip v11-chip-deal" id="v11DealChip"[^>]*\bhidden\b', hv_html):
+            rep.err("home_diet: #v11DealChip ('오늘 할인 · 브랜드') must start hidden until a real price drop loads")
+        # ④ 깔끔한 2버튼: 다크 메인(#guideStartBtn) + 화이트 아웃라인(/all/)
         if hv_html.count("<button") != 1 or hv_html.count('id="guideStartBtn"') != 1:
-            rep.err("home diet: #homeView must render exactly one button (#guideStartBtn)")
+            rep.err("home_diet: #homeView must render exactly one <button> (#guideStartBtn)")
+        if 'id="guideStartMain"' not in hv_html or 'id="guideStartSub"' not in hv_html:
+            rep.err("home_diet: #homeView single button must keep #guideStartMain/#guideStartSub")
+        if f'<a class="v11-all-btn" href="/all/">제품 전체 보기 ({products_n}종) →</a>' not in hv_html:
+            rep.err(f"home_diet: #homeView sub button must read '제품 전체 보기 ({products_n}종) →' and link to /all/")
         for gone in ('class="p-card"', 'id="homeBest"', 'id="catGrid"', 'class="tool-dock"',
                      'id="recentStrip"', 'class="promo', "home-sec", 'id="homeBestMeta"', 'id="homePicks"', 'id="homeInfo"'):
             if gone in hv_html:
-                rep.err(f"home diet: #homeView must contain only the single guide button (found {gone})")
-        if 'class="home-start"' not in hv_html:
-            rep.err("home diet: #homeView must center the single button in .home-start")
-        if 'id="guideStartMain"' not in hv_html or 'id="guideStartSub"' not in hv_html:
-            rep.err("home diet: #homeView single button must keep #guideStartMain/#guideStartSub")
+                rep.err(f"home diet: #homeView must contain only the v11 4 elements (found {gone})")
+        if 'class="v11-home"' not in hv_html or 'class="v11-actions"' not in hv_html or 'class="v11-chips"' not in hv_html:
+            rep.err("home diet: #homeView must keep the v11 layout hooks (.v11-home/.v11-chips/.v11-actions)")
+
+        # v11 할인 시그널 JS 훅 (price-history.json 실데이터만 · 하락 0건이면 '· 매일 갱신' 유지)
+        for need in ('function initV11Deal(', 'fetch("data/price-history.json"',
+                     '오늘 확인된 할인 " + drops.length + "건 →"', '오늘 할인 · " + short',
+                     'if(!drops.length) return;', 'data-deal-id', 'initV11Deal();'):
+            if need not in index_text:
+                rep.err(f"v11_deal: required hook missing in index.html: {need}")
+        if "오늘 확인된 할인" not in index_text:
+            rep.err("v11_deal: '오늘 확인된 할인' wording missing")
+
+        # v11 0.1초 즉시 검색 드롭다운 (#q → #searchSuggest · 최대 6개 · Esc/바깥 클릭/× 닫힘 · Enter 전체 검색)
+        sr_m = re.search(r'<div class="search-row">(.*?)</div>\s*\n\s*<nav class="cat-nav"', index_text, re.S)
+        if not sr_m or 'id="searchSuggest"' not in sr_m.group(1):
+            rep.err("v11_search: #searchSuggest must live directly under .search-row (right below #q)")
+        if 'aria-controls="searchSuggest"' not in index_text or 'aria-expanded="false"' not in index_text:
+            rep.err("v11_search: #q must declare aria-controls=searchSuggest / aria-expanded")
+        for need in ('const SS_MAX = 6;', '.slice(0, SS_MAX)', 'function updateSuggest(', 'function closeSuggest(',
+                     'q.addEventListener("input", () => { syncQClear(); updateSuggest(); });',
+                     'q.addEventListener("keydown"', 'if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); applyFilter(); return; }',
+                     'if(e.key === "Escape"){ e.preventDefault(); closeSuggest(); q.focus(); return; }',
+                     'closeSuggest(); applyFilter(); q.focus();',
+                     'if(searchSuggest && !searchSuggest.hidden && !e.target.closest(".search-row")) closeSuggest();',
+                     'if(searchSuggest && !searchSuggest.hidden){ closeSuggest(); return; }',
+                     'ss-item', 'ss-thumb', 'ss-price', 'ss-rev', 'ss-con', '단점:',
+                     'row.dataset.open = it.id', 'c.querySelector(".p-detail")'):
+            if need not in index_text:
+                rep.err(f"v11_search: required search-suggest hook missing in index.html: {need}")
+        if 'class="search-suggest" id="searchSuggest"' not in index_text:
+            rep.err("v11_search: #searchSuggest container class missing")
+        if '.search-row { position: relative; }' not in index_text or '#searchSuggest {' not in index_text:
+            rep.err("v11_search: #searchSuggest positioning CSS (.search-row relative + #searchSuggest absolute) missing")
+        rep.ok(f"home_diet: v11 ultra-simple 1-screen home — identity h1, trust line '{products_n}종 검증 · 쿠팡·토스 비교' + "
+               "price-history-driven '#v11DealLink'(hidden until real drop · '· 매일 갱신' fallback) + 3 popular chips + hidden deal chip + "
+               f"2 buttons (#guideStartBtn dark + '제품 전체 보기 ({products_n}종) →' /all/)")
+        rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/단점: 1줄), "
+               "Enter = full shelf search, Escape/outside click/#qClear close, click → /p/ detail or #detailModal data-open")
+        rep.ok("v11_deal: initV11Deal() fetches data/price-history.json, compares latest vs previous date, "
+               "shows '오늘 확인된 할인 N건 →' + '오늘 할인 · 브랜드' only when real drops exist (0 drops = '· 매일 갱신' only)")
 
     best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', index_text, re.S)
     if not best_m:
@@ -638,8 +702,7 @@ def check_site(rep: Report, data: dict):
         rep.err("home diet: home-mode CSS must hide #filterBar/#shelvesView")
     if not re.search(r'<body class="home-mode">', index_text):
         rep.err("home diet: <body> must start in home-mode (no flash of shelves/filter)")
-    rep.ok("home_diet: header right = 꿀팁 노트(/guide/) + 찜 only (EN/ZH only in footer), #homeView = single #guideStartBtn, "
-           "intro/dock/category/BEST6/picks/info/promo/recent removed from home, BEST 6 preserved in 베스트 탭 #bestView, "
+    rep.ok("home_diet: header right = 꿀팁 노트(/guide/) + 찜 only (EN/ZH only in footer), BEST 6 preserved in 베스트 탭 #bestView, "
            "hero hidden by default (openHero/showPassFilter/closeHero · menu shortcuts · calc modal · filter flash hooks kept)")
 
     # 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호
@@ -709,7 +772,7 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"nav_min: duplicate quick link still present in .menu-links: {dup}")
     if not re.search(r'<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>.*?<button class="saved-pill" id="savedNavBtn"', index_text, re.S):
         rep.err("nav_min: header right order must be 꿀팁 노트 button → 찜 button")
-    rep.ok("onboard_tour: #guideStartBtn single-button entry (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
+    rep.ok("onboard_tour: #guideStartBtn entry inside v11 2-button home (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
            "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, "
            "/all/, /guide/ 꿀팁 노트, telegram chips, skip/prev/next/start) · click-only (no auto popup); "
            "nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·제품 전체 보기) + header 꿀팁 노트 button + "
