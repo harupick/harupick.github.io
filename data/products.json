@@ -7,9 +7,9 @@
   "generatedAt": "2026-12-24T03:30:00+09:00",
   "updatedAt": "2026-12-24",
   "counts": {
-    "products": 100,
+    "products": 120,
     "info": 4,
-    "total": 104,
+    "total": 124,
     "categories": 13
   },
   "copy": {
@@ -73,7 +73,7 @@
         "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
         "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
       ],
-      "count": 12
+      "count": 14
     },
     {
       "id": "desk",
@@ -99,7 +99,7 @@
         "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
         "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
       ],
-      "count": 7
+      "count": 10
     },
     {
       "id": "interior",
@@ -125,7 +125,7 @@
         "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
         "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
       ],
-      "count": 8
+      "count": 11
     },
     {
       "id": "fashion",
@@ -138,7 +138,7 @@
         "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
         "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
       ],
-      "count": 6
+      "count": 9
     },
     {
       "id": "daily",
@@ -151,7 +151,7 @@
         "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
         "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
       ],
-      "count": 5
+      "count": 8
     },
     {
       "id": "food",
@@ -164,7 +164,7 @@
         "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
         "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
       ],
-      "count": 5
+      "count": 8
     },
     {
       "id": "health",
@@ -177,7 +177,7 @@
         "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
         "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
       ],
-      "count": 7
+      "count": 10
     },
     {
       "id": "info",
@@ -5999,6 +5999,1096 @@
         "noise"
       ],
       "situations": []
+    },
+    {
+      "id": "pantshanger-natureliving",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개",
+      "brand": "네이쳐리빙",
+      "price": 8910,
+      "priceText": "8,910원",
+      "unitPrice": "1개당 약 446원",
+      "reviews": 53154,
+      "fit": "바지를 집게 없이 한 벌씩 걸어 수납하는 1단 바지걸이 20개 묶음이에요.",
+      "con": "단점: 두꺼운 패딩·치마는 걸기 어려움 · 패스: 상의까지 한 번에 거는 옷걸이가 필요하면",
+      "link": "https://link.coupang.com/a/jJEsGhFrOu",
+      "img": "img/pantshanger-natureliving.jpg",
+      "imgUrl": "https://harupick.github.io/img/pantshanger-natureliving.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "20개 묶음",
+        "논슬립 코팅"
+      ],
+      "band": "low",
+      "search": "네이쳐리빙 논슬립 코팅 1단 바지걸이 그레이 20개 옷걸이",
+      "meta": "리뷰 53,154개 · 1개당 약 446원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "네이쳐리빙 논슬립 코팅 1단 바지걸이",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEsGhFrOu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "storagebox-comet-66l",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 6개",
+      "brand": "코멧",
+      "price": 37180,
+      "priceText": "37,180원",
+      "unitPrice": "1개당 약 6,197원",
+      "reviews": 18073,
+      "fit": "이불·겨울옷처럼 부피 큰 물건을 66L 통에 넣어 정리하는 와이어 리빙박스 6개 세트예요.",
+      "con": "단점: 6개가 66L라 놓을 자리와 보관 부피가 큼 · 패스: 작은 옷장·좁은 수납공간이면",
+      "link": "https://link.coupang.com/a/jJEtMe2sDI",
+      "img": "img/storagebox-comet-66l.jpg",
+      "imgUrl": "https://harupick.github.io/img/storagebox-comet-66l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "66L 대용량",
+        "6개 세트"
+      ],
+      "band": "mid",
+      "search": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L 그레이 6개 수납 정리",
+      "meta": "리뷰 18,073개 · 1개당 약 6,197원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 홈 와이어 리빙박스 66L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEtMe2sDI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "towel-softtouch-hotel",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "소프트터치 프라임 호텔수건 180g 30수 면사, 진그레이, 10개",
+      "brand": "소프트터치",
+      "price": 26500,
+      "priceText": "26,500원",
+      "unitPrice": "1개당 약 2,650원",
+      "reviews": 6038,
+      "fit": "180g·30수 면사 호텔 수건 10장 묶음으로, 손님용·세탁 여유분을 한 번에 채우기 좋아요.",
+      "con": "단점: 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
+      "link": "https://link.coupang.com/a/jJEuxekhKC",
+      "img": "img/towel-softtouch-hotel.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-softtouch-hotel.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "180g 30수",
+        "10장 세트"
+      ],
+      "band": "mid",
+      "search": "소프트터치 프라임 호텔수건 180g 30수 면사 진그레이 10개 수건",
+      "meta": "리뷰 6,038개 · 1개당 약 2,650원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "소프트터치 프라임 호텔수건 180g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEuxekhKC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "sleepingbag-vinson",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "빈슨메시프 레아 머미형 캠핑 침낭, 그린, 4개",
+      "brand": "빈슨메시프",
+      "price": 63000,
+      "priceText": "63,000원",
+      "unitPrice": "1개당 약 15,750원",
+      "reviews": 7189,
+      "fit": "머미형 캠핑 침낭 4개가 한 묶음이라 가족·단체 캠핑에서 인원수만큼 챙기기 좋아요.",
+      "con": "단점: 4개 묶음이라 1개만 필요해도 4개 구매 · 패스: 1인 캠핑·계절별 침낭을 따로 고르려면",
+      "link": "https://link.coupang.com/a/jJEvmJyZTE",
+      "img": "img/sleepingbag-vinson.jpg",
+      "imgUrl": "https://harupick.github.io/img/sleepingbag-vinson.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "4개 묶음",
+        "머미형"
+      ],
+      "band": "mid",
+      "search": "빈슨메시프 레아 머미형 캠핑 침낭 그린 4개",
+      "meta": "리뷰 7,189개 · 4개 묶음 · 1개당 약 15,750원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "빈슨메시프 레아 머미형 캠핑 침낭",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEvmJyZTE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "firewood-comet",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "코멧 3중 방습 국산 참나무 장작, 10kg, 1개",
+      "brand": "코멧",
+      "price": 10390,
+      "priceText": "10,390원",
+      "unitPrice": "100g당 약 104원",
+      "reviews": 25574,
+      "fit": "국산 참나무 장작 10kg을 3중 방습 포장으로 담아 캠핑 화로·벽난로용으로 쓰기 좋아요.",
+      "con": "단점: 10kg이라 무겁고 피우면 재·연기 정리가 필요 · 패스: 연기 없는 실내 난방을 찾으면",
+      "link": "https://link.coupang.com/a/jJEv9KSILc",
+      "img": "img/firewood-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/firewood-comet.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "국산 참나무",
+        "10kg"
+      ],
+      "band": "low",
+      "search": "코멧 3중 방습 국산 참나무 장작 10kg 캠핑 화로",
+      "meta": "리뷰 25,574개 · 10kg · 100g당 약 104원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 3중 방습 국산 참나무 장작",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEv9KSILc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "coolbag-apdm",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "에이피디엠 심플스타일 보냉백, 레드, 3개",
+      "brand": "에이피디엠",
+      "price": 15360,
+      "priceText": "15,360원",
+      "unitPrice": "3개 묶음",
+      "reviews": 5266,
+      "fit": "장보기·나들이 음식을 담는 심플스타일 보냉백 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 1개만 필요하면 남음 · 패스: 보냉 시간이 긴 쿨러백이 필요하면",
+      "link": "https://link.coupang.com/a/jJEwVrFzyu",
+      "img": "img/coolbag-apdm.jpg",
+      "imgUrl": "https://harupick.github.io/img/coolbag-apdm.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "3개 묶음",
+        "보냉백"
+      ],
+      "band": "low",
+      "search": "에이피디엠 심플스타일 보냉백 레드 3개",
+      "meta": "리뷰 5,266개 · 3개 묶음 · 로켓배송 · 12/24 기준",
+      "imgAlt": "에이피디엠 심플스타일 보냉백",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEwVrFzyu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ]
+    },
+    {
+      "id": "muffler-susda",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "수스다 베이직 파시미나 소프트 머플러",
+      "brand": "수스다",
+      "price": 5400,
+      "priceText": "5,400원",
+      "unitPrice": "1개",
+      "reviews": 2884,
+      "fit": "가볍게 두르기 좋은 파시미나 소재 베이직 머플러 한 장이에요.",
+      "con": "단점: 얇은 소재라 한겨울 방한은 부족할 수 있음 · 패스: 두꺼운 기모 머플러를 찾으면",
+      "link": "https://link.coupang.com/a/jJExGNyHTM",
+      "img": "img/muffler-susda.jpg",
+      "imgUrl": "https://harupick.github.io/img/muffler-susda.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "파시미나",
+        "베이직"
+      ],
+      "band": "low",
+      "search": "수스다 베이직 파시미나 소프트 머플러",
+      "meta": "리뷰 2,884개 · 로켓배송 · 12/24 기준",
+      "imgAlt": "수스다 베이직 파시미나 소프트 머플러",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJExGNyHTM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "neckwarmer-incon",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "인콘트로 이중 후드 넥 워머, 블랙, 1개",
+      "brand": "인콘트로",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "1개당 9,900원",
+      "reviews": 2441,
+      "fit": "목과 귀까지 덮는 이중 후드형 넥 워머로, 자전거·오토바이 출퇴근에 쓰기 좋아요.",
+      "con": "단점: 후드형이라 모자·헬멧과 겹치면 답답할 수 있음 · 패스: 얇은 목만 감싸는 형태가 좋으면",
+      "link": "https://link.coupang.com/a/jJEyrtzQXY",
+      "img": "img/neckwarmer-incon.jpg",
+      "imgUrl": "https://harupick.github.io/img/neckwarmer-incon.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "이중 후드",
+        "방한"
+      ],
+      "band": "low",
+      "search": "인콘트로 이중 후드 넥 워머 블랙",
+      "meta": "리뷰 2,441개 · 로켓배송 · 12/24 기준",
+      "imgAlt": "인콘트로 이중 후드 넥 워머",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEyrtzQXY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping",
+        "parents"
+      ]
+    },
+    {
+      "id": "gloves-zeco-zmg1605",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "제코 파워터치 방한 장갑 ZMG1605, 네이비, 1개",
+      "brand": "제코",
+      "price": 5930,
+      "priceText": "5,930원",
+      "unitPrice": "1세트당 5,930원",
+      "reviews": 1397,
+      "fit": "손가락 터치가 되는 방한 장갑 한 켤레로, 겨울 출퇴근용으로 부담 없는 가격이에요.",
+      "con": "단점: 한 켤레 구성이라 여분이 필요하면 추가 구매 · 패스: 방수·고방한 기능이 필요하면",
+      "link": "https://link.coupang.com/a/jJEzc4Whum",
+      "img": "img/gloves-zeco-zmg1605.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-zeco-zmg1605.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "터치 겸용",
+        "방한 장갑"
+      ],
+      "band": "low",
+      "search": "제코 파워터치 방한 장갑 ZMG1605 네이비",
+      "meta": "리뷰 1,397개 · 1켤레 · 로켓배송 · 12/24 기준",
+      "imgAlt": "제코 파워터치 방한 장갑 ZMG1605",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEzc4Whum",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "massager-hyuplus-c11",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "휴플러스 프리미엄 커브건 C11 마사지기, CORDZERO-C11, 네이비",
+      "brand": "휴플러스",
+      "price": 85000,
+      "priceText": "85,000원",
+      "unitPrice": "무선 커브건 · 네이비",
+      "reviews": 1125,
+      "fit": "손에 잡기 쉬운 커브형 무선 마사지기로, 목·어깨·허리를 집에서 풀 때 쓰기 좋아요.",
+      "con": "단점: 무선 충전식이라 사용 시간 제한과 모터 소음이 있음 · 패스: 조용한 온열 마사지기를 찾으면",
+      "link": "https://link.coupang.com/a/jJEA5DxX0S",
+      "img": "img/massager-hyuplus-c11.jpg",
+      "imgUrl": "https://harupick.github.io/img/massager-hyuplus-c11.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "무선 커브건",
+        "마사지기"
+      ],
+      "band": "mid",
+      "search": "휴플러스 프리미엄 커브건 C11 마사지기 CORDZERO-C11 네이비",
+      "meta": "리뷰 1,125개 · 로켓배송 · 12/24 기준",
+      "imgAlt": "휴플러스 프리미엄 커브건 C11 마사지기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEA5DxX0S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ]
+    },
+    {
+      "id": "mask-kleenex-kf80",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "크리넥스 입체형 라이트핏 마스크 대형 KF80, 1개입, 40개, 블랙",
+      "brand": "크리넥스",
+      "price": 15950,
+      "priceText": "15,950원",
+      "unitPrice": "1개당 약 399원",
+      "reviews": 18022,
+      "fit": "입체형 라이트핏 KF80 마스크 대형 40개입으로, 겨울철 외출·출퇴근용으로 챙기기 좋아요.",
+      "con": "단점: 1회용이라 40개를 다 쓰면 재구매 필요 · 패스: 세탁해서 다시 쓰는 마스크를 찾으면",
+      "link": "https://link.coupang.com/a/jJECP6I5FQ",
+      "img": "img/mask-kleenex-kf80.jpg",
+      "imgUrl": "https://harupick.github.io/img/mask-kleenex-kf80.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "KF80",
+        "40개입"
+      ],
+      "band": "low",
+      "search": "크리넥스 입체형 라이트핏 마스크 대형 KF80 블랙 40개",
+      "meta": "리뷰 18,022개 · 1개당 약 399원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "크리넥스 라이트핏 마스크 대형 KF80",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJECP6I5FQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "vitc-chongkundang-1000",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "종근당건강 프리미엄 비타C 1000플러스, 100정, 4개",
+      "brand": "종근당건강",
+      "price": 34740,
+      "priceText": "34,740원",
+      "unitPrice": "1정당 약 87원",
+      "reviews": 30023,
+      "fit": "비타C 1000플러스 100정 4개 묶음, 총 400정 대용량이에요.",
+      "con": "단점: 총 400정 대용량이라 보관·소비 기간이 길어짐 · 패스: 짧게 체험할 소량 제품을 찾으면",
+      "link": "https://link.coupang.com/a/jJEDBj4djw",
+      "img": "img/vitc-chongkundang-1000.jpg",
+      "imgUrl": "https://harupick.github.io/img/vitc-chongkundang-1000.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "400정 대용량",
+        "비타민C"
+      ],
+      "band": "mid",
+      "search": "종근당건강 프리미엄 비타C 1000플러스 100정 4개 비타민",
+      "meta": "리뷰 30,023개 · 1정당 약 87원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "종근당건강 프리미엄 비타C 1000플러스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEDBj4djw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "tissue-kleenex-deco",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
+      "brand": "크리넥스",
+      "price": 31900,
+      "priceText": "31,900원",
+      "unitPrice": "10m당 약 201원",
+      "reviews": 335619,
+      "fit": "3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.",
+      "con": "단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면",
+      "link": "https://link.coupang.com/a/jJEEonmncG",
+      "img": "img/tissue-kleenex-deco.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-kleenex-deco.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "3겹",
+        "48롤 대용량"
+      ],
+      "band": "mid",
+      "search": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 33m 24개입 2개 화장지",
+      "meta": "리뷰 335,619개 · 10m당 약 201원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "크리넥스 데코앤소프트 3겹 화장지",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEEonmncG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "kitchentowel-comet-150",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 6개",
+      "brand": "코멧",
+      "price": 32480,
+      "priceText": "32,480원",
+      "unitPrice": "1m당 약 21원",
+      "reviews": 251513,
+      "fit": "천연펄프 2겹 키친타월 150매 8롤 6묶음, 총 48롤 대용량이에요.",
+      "con": "단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면",
+      "link": "https://link.coupang.com/a/jJEFa7LmJo",
+      "img": "img/kitchentowel-comet-150.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-comet-150.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2겹",
+        "48롤 대용량"
+      ],
+      "band": "mid",
+      "search": "코멧 깨끗한 천연펄프 2겹 키친타월 150매 8롤 6개",
+      "meta": "리뷰 251,513개 · 1m당 약 21원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 천연펄프 2겹 키친타월",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEFa7LmJo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "drain-punklin-2l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "펑크린 배수구세정제, 2L, 6개",
+      "brand": "펑크린",
+      "price": 21420,
+      "priceText": "21,420원",
+      "unitPrice": "100ml당 약 179원",
+      "reviews": 113627,
+      "fit": "싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.",
+      "con": "단점: 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면",
+      "link": "https://link.coupang.com/a/jJEFUgyffw",
+      "img": "img/drain-punklin-2l.jpg",
+      "imgUrl": "https://harupick.github.io/img/drain-punklin-2l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2L×6개",
+        "배수구세정제"
+      ],
+      "band": "mid",
+      "search": "펑크린 배수구세정제 2L 6개 배수구 뚫기",
+      "meta": "리뷰 113,627개 · 100ml당 약 179원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "펑크린 배수구세정제 2L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEFUgyffw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "ramen-ottogi-jin",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 진라면 매운맛 120g, 75개",
+      "brand": "오뚜기",
+      "price": 39400,
+      "priceText": "39,400원",
+      "unitPrice": "100g당 약 438원",
+      "reviews": 595235,
+      "fit": "진라면 매운맛 120g 75개 묶음으로, 매운 라면을 자주 끓여 먹는 자취·원룸에 좋아요.",
+      "con": "단점: 75개 대용량이라 보관 공간과 소비 기간이 길어짐 · 패스: 다양한 라면을 섞어 먹고 싶으면",
+      "link": "https://link.coupang.com/a/jJEGCobwUS",
+      "img": "img/ramen-ottogi-jin.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-ottogi-jin.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "75개 대용량",
+        "매운맛"
+      ],
+      "band": "mid",
+      "search": "오뚜기 진라면 매운맛 120g 75개",
+      "meta": "리뷰 595,235개 · 1개당 약 525원 · 100g당 약 438원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "오뚜기 진라면 매운맛",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEGCobwUS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ]
+    },
+    {
+      "id": "barleytea-haneul-15l",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "하늘보리, 1.5L, 72개",
+      "brand": "하늘보리",
+      "price": 80730,
+      "priceText": "80,730원",
+      "unitPrice": "100ml당 약 75원",
+      "reviews": 326790,
+      "fit": "1.5L 하늘보리 72병 세트로, 물 대신 보리차를 자주 마시는 집에 좋아요.",
+      "con": "단점: 72병이면 약 108L로 무겁고 보관 공간이 필요 · 패스: 소량씩 자주 사고 싶으면",
+      "link": "https://link.coupang.com/a/jJEHnNT5Vs",
+      "img": "img/barleytea-haneul-15l.jpg",
+      "imgUrl": "https://harupick.github.io/img/barleytea-haneul-15l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "1.5L×72병",
+        "보리차"
+      ],
+      "band": "mid",
+      "search": "하늘보리 1.5L 72개 보리차",
+      "meta": "리뷰 326,790개 · 1.5L×72병 · 100ml당 약 75원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "하늘보리 1.5L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEHnNT5Vs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "milk-seoul-23l",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "서울우유 1급A우유, 2.3L, 3개",
+      "brand": "서울우유",
+      "price": 18710,
+      "priceText": "18,710원",
+      "unitPrice": "100ml당 약 271원",
+      "reviews": 1707592,
+      "fit": "서울우유 1급A우유 2.3L 3개 묶음으로, 우유를 자주 마시는 가정에 좋아요.",
+      "con": "단점: 신선식품이라 냉장 보관·유통기한 확인이 필요하고 가격 변동 가능 · 패스: 자주 소량 구매하는 편이면",
+      "link": "https://link.coupang.com/a/jJEI0yvPsO",
+      "img": "img/milk-seoul-23l.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-seoul-23l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2.3L×3개",
+        "신선식품"
+      ],
+      "band": "low",
+      "search": "서울우유 1급A우유 2.3L 3개",
+      "meta": "리뷰 1,707,592개 · 2.3L×3개 · 100ml당 약 271원 · 신선식품·가격 변동 가능 · 로켓배송 · 12/24 기준",
+      "imgAlt": "서울우유 1급A우유 2.3L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEI0yvPsO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "speaker-pleigo-bs15",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "PLEIGO LED 패브릭 블루투스 스피커, BS15, 블랙",
+      "brand": "PLEIGO",
+      "price": 11200,
+      "priceText": "11,200원",
+      "unitPrice": "LED 패브릭 · 블루투스",
+      "reviews": 5208,
+      "fit": "LED 불빛이 들어오는 패브릭 블루투스 스피커로, 책상·침실 분위기용으로 부담 없는 가격이에요.",
+      "con": "단점: 소형 블루투스 스피커라 저음·최대 음량에 한계 · 패스: 큰 소리·고음질을 원하면",
+      "link": "https://link.coupang.com/a/jJEJLq47J6",
+      "img": "img/speaker-pleigo-bs15.jpg",
+      "imgUrl": "https://harupick.github.io/img/speaker-pleigo-bs15.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "LED 패브릭",
+        "블루투스"
+      ],
+      "band": "low",
+      "search": "PLEIGO LED 패브릭 블루투스 스피커 BS15 블랙",
+      "meta": "리뷰 5,208개 · 로켓배송 · 12/24 기준",
+      "imgAlt": "PLEIGO LED 패브릭 블루투스 스피커 BS15",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEJLq47J6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "camping"
+      ]
+    },
+    {
+      "id": "watch-galaxy8-l330n",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 갤럭시워치 8 SM-L330N, 실버, 44mm, 블루투스",
+      "brand": "삼성전자",
+      "price": 385580,
+      "priceText": "385,580원",
+      "unitPrice": "44mm · 블루투스 · 실버",
+      "reviews": 9520,
+      "fit": "44mm 실버 갤럭시워치 8 블루투스 모델로, 손목에서 알림·운동 기록을 보는 스마트워치예요.",
+      "con": "단점: 블루투스 모델이라 스마트폰과 가까이 있어야 하고 앱 설정·충전이 필요 · 패스: 단독 통화가 필요하면 LTE 모델",
+      "link": "https://link.coupang.com/a/jJEKumTBWC",
+      "img": "img/watch-galaxy8-l330n.jpg",
+      "imgUrl": "https://harupick.github.io/img/watch-galaxy8-l330n.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "44mm",
+        "블루투스"
+      ],
+      "band": "high",
+      "search": "삼성전자 갤럭시워치 8 SM-L330N 실버 44mm 블루투스",
+      "meta": "리뷰 9,520개 · 44mm · 블루투스 · 로켓배송 · 12/24 기준",
+      "imgAlt": "삼성전자 갤럭시워치 8 SM-L330N",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEKumTBWC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "app"
+      ],
+      "situations": [
+        "desk"
+      ]
     }
   ],
   "info": [

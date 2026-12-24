@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://harupick.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-24T08:15:00+09:00",
+  "updatedAt": "2026-12-24T14:40:00+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24"
@@ -812,6 +812,86 @@
       "toothbrush-oralb-pro1000": {
         "price": 49500,
         "reviews": 4348
+      },
+      "pantshanger-natureliving": {
+        "price": 8910,
+        "reviews": 53154
+      },
+      "storagebox-comet-66l": {
+        "price": 37180,
+        "reviews": 18073
+      },
+      "towel-softtouch-hotel": {
+        "price": 26500,
+        "reviews": 6038
+      },
+      "sleepingbag-vinson": {
+        "price": 63000,
+        "reviews": 7189
+      },
+      "firewood-comet": {
+        "price": 10390,
+        "reviews": 25574
+      },
+      "coolbag-apdm": {
+        "price": 15360,
+        "reviews": 5266
+      },
+      "muffler-susda": {
+        "price": 5400,
+        "reviews": 2884
+      },
+      "neckwarmer-incon": {
+        "price": 9900,
+        "reviews": 2441
+      },
+      "gloves-zeco-zmg1605": {
+        "price": 5930,
+        "reviews": 1397
+      },
+      "massager-hyuplus-c11": {
+        "price": 85000,
+        "reviews": 1125
+      },
+      "mask-kleenex-kf80": {
+        "price": 15950,
+        "reviews": 18022
+      },
+      "vitc-chongkundang-1000": {
+        "price": 34740,
+        "reviews": 30023
+      },
+      "tissue-kleenex-deco": {
+        "price": 31900,
+        "reviews": 335619
+      },
+      "kitchentowel-comet-150": {
+        "price": 32480,
+        "reviews": 251513
+      },
+      "drain-punklin-2l": {
+        "price": 21420,
+        "reviews": 113627
+      },
+      "ramen-ottogi-jin": {
+        "price": 39400,
+        "reviews": 595235
+      },
+      "speaker-pleigo-bs15": {
+        "price": 11200,
+        "reviews": 5208
+      },
+      "watch-galaxy8-l330n": {
+        "price": 385580,
+        "reviews": 9520
+      },
+      "barleytea-haneul-15l": {
+        "price": 80730,
+        "reviews": 326790
+      },
+      "milk-seoul-23l": {
+        "price": 18710,
+        "reviews": 1707592
       }
     }
   }

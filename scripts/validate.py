@@ -31,7 +31,8 @@
  14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(하루픽이 처음이신가요? →
      사용법 다시 보기 축소, hp_onboard_done) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·전체 보기) + 헤더 꿀팁 노트
+     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·제품 전체 보기) + 헤더 꿀팁 노트 ·
+     메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
 """
 from __future__ import annotations
 
@@ -495,13 +496,15 @@ def check_all_page(rep: Report, data: dict):
         rep.err("all page: affiliate disclosure must appear both top and bottom")
     if text.count('aria-pressed=') < 4:
         rep.err("all page: toggle chips / view switch aria-pressed hooks missing")
-    # 홈 → /all/ 링크 (cat-nav '전체 보기' 탭 · 메뉴 드로어 · 푸터)
+    # 홈 → /all/ 링크 (cat-nav '제품 전체 보기' 탭 · 푸터)
     index_text = (ROOT / "index.html").read_text(encoding="utf-8")
     home_links = index_text.count('href="/all/"')
     if home_links < 2:
         rep.err(f"home does not link to /all/ enough times: href=\"/all/\" x{home_links}")
-    if 'href="/all/">전체 보기</a>' not in index_text:
-        rep.err("home missing cat-nav '전체 보기' link text for /all/")
+    if 'href="/all/">제품 전체 보기</a>' not in index_text:
+        rep.err("home missing cat-nav '제품 전체 보기' link text for /all/")
+    if 'href="/all/">전체 보기</a>' in index_text:
+        rep.err("home still has old '전체 보기' link text (should be '제품 전체 보기')")
     rep.ok(f"all_page: fetch('/data/products.json') dynamic render (list/card), v9 tokens, disclosures top+bottom, "
            f"search/category/sort/toggle/view hooks, forbidden 0, home /all/ links={home_links}")
 
@@ -679,24 +682,39 @@ def check_site(rep: Report, data: dict):
         nav_html = nav_m.group(1)
         if nav_html.count('class="nav-tab') != 4:
             rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=.nav-tab')})")
-        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">전체 보기</a>'):
+        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">제품 전체 보기</a>'):
             if need not in nav_html:
                 rep.err(f"nav_min: required top-nav item missing: {need}")
         for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"',
                      'href="/guide/"', "꿀팁 노트"):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
-    for need in ('id="menuBody"', "data-menu-pass", 'class="menu-link" href="/all/"',
-                 'class="menu-link" href="/guide/">꿀팁 노트</a>', "data-menu-hero", "data-menu-calc", "data-menu-compare"):
-        if need not in index_text:
-            rep.err(f"nav_min: menu drawer shortcut missing: {need}")
+    if 'id="menuBody"' not in index_text:
+        rep.err("nav_min: menu drawer body (#menuBody) missing")
+    # 전체 메뉴 드로어 '빠른 이동' = 알짜 4종만 (헤더/상단 바와 중복 3종 제거: 찜 비교·전체 상품 한눈에·꿀팁 노트)
+    ml_m = re.search(r'<div class="menu-links"[^>]*>(.*?)</div>', index_text, re.S)
+    if not ml_m:
+        rep.err("nav_min: menu drawer quick-link row (.menu-links) not found")
+    else:
+        ml_html = ml_m.group(1)
+        if ml_html.count('class="menu-link"') != 4:
+            rep.err(f"nav_min: .menu-links must carry exactly 4 quick links (found {ml_html.count('class=.menu-link')})")
+        for need in ('data-menu-hero>오늘의 맞대결</button>', 'data-menu-pass>패스 필터</button>',
+                     'data-menu-calc>전기세 계산</button>',
+                     '<a class="menu-link" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>'):
+            if need not in ml_html:
+                rep.err(f"nav_min: menu drawer quick link missing: {need}")
+        for dup in ('data-menu-compare', 'href="/all/"', 'href="/guide/"', '찜 비교', '전체 상품 한눈에', '꿀팁 노트'):
+            if dup in ml_html:
+                rep.err(f"nav_min: duplicate quick link still present in .menu-links: {dup}")
     if not re.search(r'<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>.*?<button class="saved-pill" id="savedNavBtn"', index_text, re.S):
         rep.err("nav_min: header right order must be 꿀팁 노트 button → 찜 button")
     rep.ok("onboard_tour: #guideStartBtn single-button entry (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
            "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, "
            "/all/, /guide/ 꿀팁 노트, telegram chips, skip/prev/next/start) · click-only (no auto popup); "
-           "nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·전체 보기) + header 꿀팁 노트 button + "
-           "menu drawer keeps 13 categories with hero/pass-filter/calc/compare/link shortcuts")
+           "nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·제품 전체 보기) + header 꿀팁 노트 button + "
+           "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림) "
+           "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
 
     # BEST 6 매일 KST 날짜 시드 갱신 + Shared element 전환(View Transitions API) 보호
     for need in (
