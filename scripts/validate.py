@@ -23,7 +23,7 @@
      #homeView = 히어로 밴드 단일 라운드 카드(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px · 풀블리드 트릭 0 · 46px/28px 타이포 · 2버튼 가로/세로)
      = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 + 고정 신뢰선 '120종 검증 · 쿠팡·토스 비교 · 매일 갱신'(할인 링크 0)
      + 인기 칩 3개만(난방비·원룸 청소기·설날 선물 · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest())
-     → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(오늘 확인된 할인 단 1곳 · 실하락 1건 이상일 때만 노출 · 0건 hidden)
+     → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(오늘 확인된 할인 TOP 3 · 할인율 % 최대 · 리뷰 1,000+ 우선 · 실하락 1건=1장·2건=2장·3건+=3장 · 0건 hidden)
      / 우 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) — #v12DealCard hidden이면 #heroSection 이 grid-column: 1 / -1 전체 폭
      → 베스트 상품 TOP 10(#v12Top10 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 120종 보기 →' /all/)
      · 오늘의 픽 3종 없음 · 툴 도크/인트로/카테고리 BEST 6/추천/기획전/최근 본 상품 없음,
@@ -684,12 +684,12 @@ def check_site(rep: Report, data: dict):
         if '--container: 1200px;' not in index_text:
             rep.err("v13_layout: --container must be 1200px (wide desktop flagship grid)")
 
-        # ⑤ #v12DealCard — price-history.json 실하락 1건 이상일 때만 노출되는 에디토리얼 할인 피처 카드
-        if not re.search(r'<a class="v12-deal-card" id="v12DealCard"[^>]*\bhidden\b', hv_html):
-            rep.err("home_diet: #v12DealCard must start hidden (only shown when price-history proves a real drop)")
-        for need in ('id="v12DealImg"', 'id="v12DealName"', 'id="v12DealCat"', 'id="v12DealWas"', 'id="v12DealNow"',
-                     'id="v12DealBadge"', 'id="v12DealCon"', '<span class="v12-deal-tag">오늘 확인된 할인</span>',
-                     '<s class="v12-deal-was" id="v12DealWas"></s>', 'class="v12-deal-badge"'):
+        # ⑤ #v12DealCard — price-history.json 실하락 1건 이상일 때만 노출되는 '오늘 확인된 할인' TOP 3 리스트
+        if not re.search(r'<div class="v13-deal-list" id="v12DealCard"[^>]*\bhidden\b', hv_html):
+            rep.err("home_diet: #v12DealCard deal list must start hidden (only shown when price-history proves real drops)")
+        for need in ('class="v12-deal-card"', 'class="v12-deal-media"', 'class="v12-deal-name"',
+                     'class="v12-deal-was"', 'class="v12-deal-now"', 'class="v12-deal-badge"', 'class="v12-deal-con"',
+                     'class="v12-deal-more"', '<span class="v12-deal-tag">오늘 확인된 할인</span>'):
             if need not in hv_html:
                 rep.err(f"home_diet: #v12DealCard missing element: {need}")
 
@@ -752,23 +752,34 @@ def check_site(rep: Report, data: dict):
 
         # v11/v13 할인 시그널 + 피처 카드 JS 훅 (price-history.json 실데이터만 · #v12DealCard 단 1곳 · 하락 0건이면 hidden 유지)
         for need in ('function initV11Deal(', 'fetch("data/price-history.json"',
-                     'const dealCard = $("#v12DealCard");',
+                     'const dealBox = $("#v12DealCard");',
                      'const DEAL_MIN_REVIEWS = 1000;',
+                     'const DEAL_TOP = 3;',
                      'rate: (wasP - nowP) / wasP * 100',
                      'const aHi = a.reviews >= DEAL_MIN_REVIEWS ? 1 : 0;',
                      'if(aHi !== bHi) return bHi - aHi;',
                      'if(Math.abs(b.rate - a.rate) > 1e-9) return b.rate - a.rate;',
                      'if(b.reviews !== a.reviews) return b.reviews - a.reviews;',
                      'return b.diff - a.diff;',
-                     r'const rateText = (Math.round(top.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");',
-                     'wonComma(top.diff) + " 할인 · " + rateText + "%"',
-                     'if(dBadge) dBadge.textContent = dealBadgeText;',
+                     r'const rateText = (Math.round(it.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");',
+                     'wonComma(it.diff) + " 할인 · " + rateText + "%"',
+                     'const picks = drops.slice(0, DEAL_TOP);',
+                     'dealBox.innerHTML = picks.map(dealCardHtml).join("");',
+                     'dealBox.setAttribute("data-count", String(picks.length));',
                      'if(!drops.length) return;', 'data-deal-id', 'initV11Deal();',
-                     'dealCard.hidden = false;',
-                     'dWas.textContent = wonComma(top.was)', '"<b>단점:</b> " + esc(',
-                     'dealCard.setAttribute("href", href || "#")'):
+                     'dealBox.hidden = false;',
+                     'esc(wonComma(it.was))', "<b>단점:</b> ' + esc(",
+                     'esc(href || "#")'):
             if need not in index_text:
                 rep.err(f"v12_deal: required hook missing in index.html: {need}")
+        # TOP 3: 하락 1건=1장 · 2건=2장 · 3건+=할인율 상위 3장 (가짜 할인 0 · 0건 hidden 유지)
+        for need in ('.v13-deal-list {', '.v13-deal-list[hidden] { display: none; }',
+                     '.v13-deal-list[data-count="2"] > .v12-deal-card,',
+                     '.v13-deal-list[data-count="3"] > .v12-deal-card {',
+                     'drops.slice(0, DEAL_TOP)',
+                     'const dealCardHtml = it => {'):
+            if need not in index_text:
+                rep.err(f"v12_deal: TOP 3 deal list hook missing: {need}")
         # 구 금액 차 정렬 단독(b.diff - a.diff)으로의 회귀 금지 — 할인율 % 기준
         if re.search(r'drops\.sort\(\(a, b\) => b\.diff - a\.diff\);', index_text):
             rep.err("v12_deal: deal must be picked by discount rate % (not by amount diff alone)")
@@ -802,14 +813,14 @@ def check_site(rep: Report, data: dict):
         rep.ok(f"home_diet: v13 flagship home — hero band(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px 단일 카드 · 풀블리드 트릭 0 · 46px/28px) + date kicker #v12Today '<날짜> · 하루픽 셀렉션' "
                f"+ fixed trust line '{products_n}종 검증 · 쿠팡·토스 비교 · 매일 갱신' (deal link removed) + 3 popular chips only (deal chip removed) + "
                "2 buttons (#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() #bestView · desktop row / mobile column) + "
-               "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(hidden until real drop · 단 1곳) / right #heroSection "
+               "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(오늘 확인된 할인 TOP 3 · hidden until real drops · 1건=1장) / right #heroSection "
                "(hidden deal 시 hero grid-column 1 / -1) + #v12Top10 2-col×5-row ranking board (header '전체 120종 보기 →' /all/) · 오늘의 픽 3종 없음 · --container 1200px")
         rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/단점: 1줄), "
                "Enter = full shelf search, Escape/outside click/#qClear close, click → /p/ detail or #detailModal data-open")
         rep.ok("v12_deal: initV11Deal() fetches data/price-history.json, compares latest vs previous date, "
                "picks highest 할인율 % = (이전가−현재가)/이전가×100 (리뷰 1,000건 이상 우선 · 동률 시 리뷰 많은 순 · 금액 큰 순), "
-               "shows ONLY #v12DealCard(실사진·취소선 이전가·현재가·'N원 할인 · N%' 배지·단점 1줄·클릭 /p/ 또는 상세 모달) when real drops exist "
-               "(0 drops = #v12DealCard hidden · 중복 노출 0 · 링크/칩/신뢰선 할인 배지 0)")
+               "renders #v12DealCard TOP 3 (하락 1건=1장 · 2건=2장 · 3건+=상위 3장 · 카드마다 실사진·취소선 이전가·현재가·'N원 할인 · N%' 배지·단점 1줄·클릭 /p/ 또는 상세 모달 · 가짜 할인 0) "
+               "(0 drops = #v12DealCard hidden 유지 · 중복 노출 0 · 링크/칩/신뢰선 할인 배지 0)")
 
     best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', index_text, re.S)
     if not best_m:

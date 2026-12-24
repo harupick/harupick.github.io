@@ -4790,6 +4790,39 @@
     width: 100%; max-width: 1160px; margin: 30px auto 0;
   }
   .v13-showcase > #v12DealCard[hidden] + #heroSection { grid-column: 1 / -1; }
+  /* v13.1 오늘 확인된 할인 TOP 3 — 1장이면 에디토리얼 카드 1장(컬럼 전체) · 2~3장이면 컴팩트 가로 카드 세로 스택 */
+  .v13-deal-list { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .v13-deal-list[hidden] { display: none; }
+  .v13-deal-list > .v12-deal-card { flex: 1 1 auto; }
+  .v13-deal-list[data-count="2"] > .v12-deal-card,
+  .v13-deal-list[data-count="3"] > .v12-deal-card {
+    display: grid; grid-template-columns: 104px minmax(0, 1fr); align-items: center;
+    gap: 12px; padding: 10px; border-radius: 14px; height: auto; overflow: hidden;
+  }
+  .v13-deal-list[data-count="2"] .v12-deal-media,
+  .v13-deal-list[data-count="3"] .v12-deal-media {
+    flex: 0 0 auto; aspect-ratio: 1 / 1; min-height: 0; border-radius: 10px;
+  }
+  .v13-deal-list[data-count="2"] .v12-deal-body,
+  .v13-deal-list[data-count="3"] .v12-deal-body { padding: 0; }
+  .v13-deal-list[data-count="2"] .v12-deal-eyebrow,
+  .v13-deal-list[data-count="3"] .v12-deal-eyebrow { margin-bottom: 5px; gap: 6px; }
+  .v13-deal-list[data-count="2"] .v12-deal-tag,
+  .v13-deal-list[data-count="3"] .v12-deal-tag { height: 20px; padding: 0 6px; font-size: 10.5px; }
+  .v13-deal-list[data-count="2"] .v12-deal-name,
+  .v13-deal-list[data-count="3"] .v12-deal-name { font-size: 13.5px; line-height: 1.34; }
+  .v13-deal-list[data-count="2"] .v12-deal-prices,
+  .v13-deal-list[data-count="3"] .v12-deal-prices { margin-top: 5px; gap: 2px 7px; }
+  .v13-deal-list[data-count="2"] .v12-deal-was,
+  .v13-deal-list[data-count="3"] .v12-deal-was { font-size: 11.5px; }
+  .v13-deal-list[data-count="2"] .v12-deal-now,
+  .v13-deal-list[data-count="3"] .v12-deal-now { font-size: 18px; }
+  .v13-deal-list[data-count="2"] .v12-deal-badge,
+  .v13-deal-list[data-count="3"] .v12-deal-badge { height: 20px; padding: 0 6px; font-size: 10.5px; }
+  .v13-deal-list[data-count="2"] .v12-deal-con,
+  .v13-deal-list[data-count="3"] .v12-deal-con { margin-top: 5px; font-size: 11px; -webkit-line-clamp: 1; }
+  .v13-deal-list[data-count="2"] .v12-deal-more,
+  .v13-deal-list[data-count="3"] .v12-deal-more { margin-top: 5px; font-size: 11.5px; }
   .v13-showcase .v12-deal-card {
     display: flex; flex-direction: column; align-items: stretch; gap: 0;
     width: 100%; max-width: none; height: 100%; margin: 0; padding: 0; overflow: hidden;
@@ -5053,18 +5086,20 @@
       </div>
     </section>
 
-    <!-- ① 2단 에디토리얼 쇼케이스: 좌 = 오늘 확인된 할인 단 1곳(#v12DealCard) / 우 = 오늘의 맞대결(#heroSection) · 실하락 0건이면 #v12DealCard hidden → #heroSection 전체 폭 -->
+    <!-- ① 2단 에디토리얼 쇼케이스: 좌 = 오늘 확인된 할인 TOP 3(#v12DealCard · 실하락 1건=1장 · 2건=2장 · 3건+=할인율 상위 3장 · 0건이면 hidden → #heroSection 전체 폭) / 우 = 오늘의 맞대결(#heroSection) -->
     <div class="v13-showcase" id="v13Showcase">
-      <a class="v12-deal-card" id="v12DealCard" href="#" data-deal-id="" hidden>
-        <span class="v12-deal-media"><img id="v12DealImg" alt="" width="720" height="450" loading="lazy"></span>
-        <span class="v12-deal-body">
-          <span class="v12-deal-eyebrow"><span class="v12-deal-tag">오늘 확인된 할인</span><span class="v12-deal-cat" id="v12DealCat"></span></span>
-          <strong class="v12-deal-name" id="v12DealName"></strong>
-          <span class="v12-deal-prices"><s class="v12-deal-was" id="v12DealWas"></s><strong class="v12-deal-now" id="v12DealNow"></strong><span class="v12-deal-badge" id="v12DealBadge"></span></span>
-          <span class="v12-deal-con" id="v12DealCon"></span>
-          <span class="v12-deal-more">상세 보기 →</span>
-        </span>
-      </a>
+      <div class="v13-deal-list" id="v12DealCard" data-count="0" hidden>
+        <a class="v12-deal-card" href="#" data-deal-id="">
+          <span class="v12-deal-media"><img alt="" width="720" height="450" loading="lazy"></span>
+          <span class="v12-deal-body">
+            <span class="v12-deal-eyebrow"><span class="v12-deal-tag">오늘 확인된 할인</span><span class="v12-deal-cat"></span></span>
+            <strong class="v12-deal-name"></strong>
+            <span class="v12-deal-prices"><s class="v12-deal-was"></s><strong class="v12-deal-now"></strong><span class="v12-deal-badge"></span></span>
+            <span class="v12-deal-con"></span>
+            <span class="v12-deal-more">상세 보기 →</span>
+          </span>
+        </a>
+      </div>
 
   <section class="hero-wrap" id="heroSection" aria-label="오늘의 맞대결">
     <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><div class="hero-head-tools"><span class="hero-head-hint">7일 순환</span><button class="hero-close" id="heroClose" type="button" hidden>홈으로</button></div></div>
@@ -9664,11 +9699,12 @@
     q.setAttribute("aria-expanded", "true");
   }
 
-  /* ---------- v11/v13: price-history.json 실데이터 — 오늘 확인된 할인 피처 카드(#v12DealCard) 단 1곳 ---------- */
+  /* ---------- v11/v13: price-history.json 실데이터 — 오늘 확인된 할인 TOP 3(#v12DealCard · 하락 0건이면 hidden) ---------- */
   async function initV11Deal(){
-    const dealCard = $("#v12DealCard");
-    if(!dealCard) return;
+    const dealBox = $("#v12DealCard");
+    if(!dealBox) return;
     const DEAL_MIN_REVIEWS = 1000; /* 리뷰 1,000건 이상 상품 우선 */
+    const DEAL_TOP = 3;            /* 할인율 % 상위 최대 3장 (하락 1건=1장 · 2건=2장 · 3건+=3장 · 가짜 할인 0) */
     let drops = [];
     try{
       const res = await fetch("data/price-history.json", { cache: "no-store" });
@@ -9701,33 +9737,35 @@
       if(b.reviews !== a.reviews) return b.reviews - a.reviews;
       return b.diff - a.diff;
     });
-    const top = drops[0];
-    const rateText = (Math.round(top.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");
-    const dealBadgeText = wonComma(top.diff) + " 할인 · " + rateText + "%";
-    const el = cardById.get(top.id);
-    const detail = el.querySelector("a.p-detail");
-    const href = detail ? detail.getAttribute("href") : "";
-    const titleEl = el.querySelector(".p-title");
-    const img = el.querySelector(".p-thumb img");
-    const priceEl = el.querySelector(".p-price");
-    const catEl = el.querySelector(".p-cat");
-    const conRaw = (el.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
-    const dImg = $("#v12DealImg"), dName = $("#v12DealName"), dCat = $("#v12DealCat"),
-          dWas = $("#v12DealWas"), dNow = $("#v12DealNow"), dBadge = $("#v12DealBadge"), dCon = $("#v12DealCon");
-    const title = titleEl ? titleEl.textContent.trim() : "";
-    const priceTxt = priceEl ? priceEl.textContent.trim() : "";
-    if(dImg){ dImg.src = img ? img.getAttribute("src") : ""; dImg.alt = title; }
-    if(dName) dName.textContent = title;
-    if(dCat) dCat.textContent = catEl ? catEl.textContent.trim() : "";
-    if(dWas) dWas.textContent = wonComma(top.was);
-    if(dNow) dNow.textContent = /^\d[\d,]*원?$/.test(priceTxt) ? (priceTxt.indexOf("원") === -1 ? priceTxt + "원" : priceTxt) : wonComma(top.now);
-    if(dBadge) dBadge.textContent = dealBadgeText;
-    if(dCon) dCon.innerHTML = "<b>단점:</b> " + esc(conRaw || "정보 없음");
-    dealCard.setAttribute("href", href || "#");
-    dealCard.setAttribute("data-deal-id", top.id);
-    dealCard.setAttribute("aria-label", title + " " + wonComma(top.was) + "에서 " + wonComma(top.now) + " · " + wonComma(top.diff) + " 할인 (" + rateText + "%) 상세 보기");
-    if(href) dealCard.removeAttribute("role"); else dealCard.setAttribute("role", "button");
-    dealCard.hidden = false;
+    const dealCardHtml = it => {
+      const el = cardById.get(it.id);
+      const detail = el.querySelector("a.p-detail");
+      const href = detail ? detail.getAttribute("href") : "";
+      const titleEl = el.querySelector(".p-title");
+      const img = el.querySelector(".p-thumb img");
+      const priceEl = el.querySelector(".p-price");
+      const catEl = el.querySelector(".p-cat");
+      const conRaw = (el.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
+      const title = titleEl ? titleEl.textContent.trim() : "";
+      const priceTxt = priceEl ? priceEl.textContent.trim() : "";
+      const rateText = (Math.round(it.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");
+      const badgeTxt = wonComma(it.diff) + " 할인 · " + rateText + "%";
+      const nowTxt = /^\d[\d,]*원?$/.test(priceTxt) ? (priceTxt.indexOf("원") === -1 ? priceTxt + "원" : priceTxt) : wonComma(it.now);
+      const aria = title + " " + wonComma(it.was) + "에서 " + wonComma(it.now) + " · " + badgeTxt + " 상세 보기";
+      return '<a class="v12-deal-card" href="' + esc(href || "#") + '" data-deal-id="' + esc(it.id) + '"' + (href ? "" : ' role="button"') + ' aria-label="' + esc(aria) + '">'
+        + '<span class="v12-deal-media"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="' + esc(title) + '" width="720" height="450" loading="lazy"></span>'
+        + '<span class="v12-deal-body">'
+        + '<span class="v12-deal-eyebrow"><span class="v12-deal-tag">오늘 확인된 할인</span><span class="v12-deal-cat">' + esc(catEl ? catEl.textContent.trim() : "") + '</span></span>'
+        + '<strong class="v12-deal-name">' + esc(title) + '</strong>'
+        + '<span class="v12-deal-prices"><s class="v12-deal-was">' + esc(wonComma(it.was)) + '</s><strong class="v12-deal-now">' + esc(nowTxt) + '</strong><span class="v12-deal-badge">' + esc(badgeTxt) + '</span></span>'
+        + '<span class="v12-deal-con"><b>단점:</b> ' + esc(conRaw || "정보 없음") + '</span>'
+        + '<span class="v12-deal-more">상세 보기 →</span>'
+        + '</span></a>';
+    };
+    const picks = drops.slice(0, DEAL_TOP);
+    dealBox.innerHTML = picks.map(dealCardHtml).join("");
+    dealBox.setAttribute("data-count", String(picks.length));
+    dealBox.hidden = false;
   }
 
   /* ---------- Wiring ---------- */
