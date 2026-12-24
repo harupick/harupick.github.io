@@ -4734,10 +4734,16 @@
      ========================================================================== */
   .v12-home.v13-hero-band {
     display: block; position: relative;
-    margin: 0 calc(50% - 50vw);
+    margin: 0;
     padding: clamp(30px, 3.6vw, 52px) 20px clamp(30px, 3vw, 44px);
     background: #F7F7F5;
     border-bottom: 1px solid #E6E6E2;
+    box-shadow: 0 0 0 100vmax #F7F7F5;
+    clip-path: inset(0 -100vmax);
+  }
+  .v12-home.v13-hero-band::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+    background: #E6E6E2; box-shadow: 0 0 0 100vmax #E6E6E2; clip-path: inset(0 -100vmax);
   }
   .v13-hero-band .v13-hero { max-width: 1160px; margin: 0 auto; }
   .v13-hero-band .v12-kicker {
@@ -5082,6 +5088,7 @@
       <button class="c-dot" type="button" role="tab" data-hero-go="6" aria-label="맞대결 7 / 7 보기"></button>
     </div>
   </section>
+    </div>
 
     <!-- ② 베스트 상품 TOP 10 — 카테고리별 리뷰 1위(실데이터) 중 리뷰 상위 10종 · 데스크톱 2열×5행 대칭 랭킹 보드(1~5위 좌열 / 6~10위 우열) · 모바일 1열 -->
     <section class="v12-top10 v13-top10" id="v12Top10" aria-label="베스트 상품 TOP 10">

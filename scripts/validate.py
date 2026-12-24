@@ -666,6 +666,7 @@ def check_site(rep: Report, data: dict):
             rep.err("home_diet: #homeView must keep the v13 layout hooks (.v12-home.v13-hero-band/.v12-hero.v13-hero/.v12-chips/.v12-actions)")
         # v13 히어로 밴드 정밀: 풀-블리드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
         for need in ('.v12-home.v13-hero-band {', 'background: #F7F7F5;', 'border-bottom: 1px solid #E6E6E2;',
+                     'box-shadow: 0 0 0 100vmax #F7F7F5;', 'clip-path: inset(0 -100vmax);',
                      'font-size: clamp(34px, 3.6vw, 46px)', '.v13-hero-band .v12-title { font-size: 28px;',
                      '.v13-hero-band .v12-actions {', 'flex-direction: row;',
                      '.v13-hero-band .v12-actions { flex-direction: column;'):
