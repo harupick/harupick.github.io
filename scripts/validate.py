@@ -28,7 +28,7 @@
      → 베스트 상품 TOP 10(#v12Top10 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 120종 보기 →' /all/)
      · 오늘의 픽 3종 없음 · 툴 도크/인트로/카테고리 BEST 6/추천/기획전/최근 본 상품 없음,
      .is-mini / '사용법 다시 보기' 축소 로직 0, 베스트 탭(#bestView)은 같은 TOP 10 목록으로 동기화,
-     전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅(#filterBar/is-flash) · 메뉴 드로어 바로가기 존재 · 푸터 리틀리 링크
+     전기세 계산 모달(#calcModal/#finderCalc) · 조건 설정 강조 훅(#filterBar/is-flash) · 메뉴 드로어 바로가기 존재 · 푸터 리틀리 링크
  12. 베스트 상품 TOP 10 + Shared element 전환 보호: 카테고리별 리뷰 1위(리뷰 3,000+) → 리뷰 상위 10종(중복 0),
      홈 #v12Top10Grid 컴팩트 랭킹(1~10 순위·썸네일·상품명·가격·리뷰) + 베스트 탭 #bestView(#homeBest) 같은 10종 rank 배지,
      view-transition-name(hp-shared-img)·startViewTransition·
@@ -40,8 +40,8 @@
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 초보자용 쉬운 말 4단계(고민될 땐, 딱 2개만 비교해요 → 싫은 건 먼저 빼고 보세요 → 한눈에 보고 편한 곳에서 사세요 → 돈 아끼는 도구도 같이 써요) ·
      단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 빼기 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(홈·전체 제품·조건 빼기 · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + 헤더 꿀팁 노트 ·
-     메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
+     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(v14: 할인 레이더·홈·1:1 비교함 → #radarModal · #vsModal · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + 헤더 꿀팁 노트 ·
+     메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·조건 설정·전기세 계산·가격 할인 알림, 중복 3종 제거) · 문구 통일: 조건 빼기/패스 필터 → 조건 설정
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
      Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널(할인율 % 최대 상품 · 리뷰 1,000+ 우선 · 배지 'N원 할인 · N%')
 """
@@ -683,7 +683,7 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"time_chips: sit chip key not in SIT_LABEL: {sit}")
         markup_body = index_text.split("function timeChipMarkup(c){", 1)[-1][:500]
         if 'data-menu-pass>' not in markup_body:
-            rep.err("time_chips: '조건 빼기' chip must use data-menu-pass → showPassFilter()")
+            rep.err("time_chips: '조건 설정' chip must use data-menu-pass → showPassFilter()")
         # 24시간 시뮬레이션: 인접 정각마다 3칩 조합이 실제로 달라야 함 (예: 18시 ≠ 19시) + 대표 조합 일치
         pools = {}
         for m in re.finditer(r'\{ key: "(\w+)",\s*from: (\d+),\s*to: (\d+),\s*pool: \[([^\]]+)\] \}', index_text):
@@ -1095,43 +1095,53 @@ def check_site(rep: Report, data: dict):
         if nav_html.count('class="nav-tab') != 4:
             rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=\"nav-tab')})")
         for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'href="/all/">제품 전체 보기</a>',
-                     '<button class="nav-tab nav-pass-tab" type="button" data-menu-pass>조건 빼기</button>'):
+                     '<button class="nav-tab nav-pass-tab" type="button" data-menu-pass>조건 설정</button>'):
             if need not in nav_html:
                 rep.err(f"nav_min: required top-nav item missing: {need}")
-        # 4탭 순서: ☰ 전체 메뉴 → 홈 → 제품 전체 보기 → 조건 빼기
+        # 4탭 순서: ☰ 전체 메뉴 → 홈 → 제품 전체 보기 → 조건 설정
         tab_idx = [nav_html.find(x) for x in ('id="menuBtn"', 'data-tab="home"', 'href="/all/"', 'data-menu-pass')]
         if -1 in tab_idx or tab_idx != sorted(tab_idx):
-            rep.err("nav_min: .cat-nav 4 tabs must be ordered 전체 메뉴 → 홈 → 제품 전체 보기 → 조건 빼기")
+            rep.err("nav_min: .cat-nav 4 tabs must be ordered 전체 메뉴 → 홈 → 제품 전체 보기 → 조건 설정")
         # 구 '전기세 계산' 상단 탭은 제거 (☰ 전체 메뉴 드로어의 data-menu-calc · 튜토리얼 4/4 calc 칩은 보존)
         if 'data-open-calc' in nav_html or '전기세 계산' in nav_html or 'nav-calc-tab' in nav_html:
             rep.err("nav_min: old top-nav '전기세 계산' tab (data-open-calc / nav-calc-tab) must be removed from .cat-nav")
         if 'const mp = e.target.closest("[data-menu-pass]");' not in index_text or 'if(mp){ e.preventDefault(); const mm = mp.closest(".modal"); if(mm) closeModal(mm); showPassFilter(); return; }' not in index_text:
-            rep.err("nav_min: '조건 빼기' top tab must call showPassFilter() via [data-menu-pass]")
+            rep.err("nav_min: '조건 설정' top tab must call showPassFilter() via [data-menu-pass]")
         if '.nav-tab.nav-pass-tab {' not in index_text:
             rep.err("nav_min: .nav-tab.nav-pass-tab CSS hook missing")
         for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"',
                      'href="/guide/"', "꿀팁 노트", 'id="navBest"', ">베스트</button>", 'navBest'):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
-    # v13.1 모바일 하단 고정 바 #mobileBottomNav — 3칸 균등(홈 · 전체 제품 · 조건 빼기) + 모바일 상단 cat-nav 은 '전체 메뉴' 1개만
+    # v14 모바일 하단 고정 바 #mobileBottomNav — 3칸 균등(할인 레이더 · 홈 · 1:1 비교함) + 모바일 상단 cat-nav 은 '전체 메뉴' 1개만
     mb_m = re.search(r'<nav class="mobile-bottom-nav" id="mobileBottomNav"[^>]*>(.*?)</nav>', index_text, re.S)
     if not mb_m:
         rep.err("nav_min: mobile bottom nav (#mobileBottomNav) not found")
     else:
-        mb_html = mb_m.group(1)
+        mb_html = mb_m.group(0)
         if mb_html.count('class="mbn-item') != 3:
             rep.err(f"nav_min: #mobileBottomNav must carry exactly 3 items (found {mb_html.count('class=\"mbn-item')})")
-        for need in ('data-mbn="home"', ">홈</span>", 'href="/all/" data-mbn="all"', ">전체 제품</span>", 'data-mbn="pass"', ">조건 빼기</span>"):
+        for need in ('id="mbnDeals"', 'data-mbn="deals"', 'aria-controls="radarModal"', '>할인 레이더</span>',
+                     'id="mbnHome"', 'data-mbn="home"', '>홈</span>',
+                     'id="mbnCompare"', 'data-mbn="compare"', 'aria-controls="vsModal"', '>1:1 비교함</span>',
+                     'id="mbnCompareBadge"'):
             if need not in mb_html:
-                rep.err(f"nav_min: #mobileBottomNav item missing: {need}")
-        mb_idx = [mb_html.find(x) for x in ('data-mbn="home"', 'data-mbn="all"', 'data-mbn="pass"')]
+                rep.err(f"nav_min: #mobileBottomNav v14 item missing: {need}")
+        mb_idx = [mb_html.find(x) for x in ('data-mbn="deals"', 'data-mbn="home"', 'data-mbn="compare"')]
         if -1 in mb_idx or mb_idx != sorted(mb_idx):
-            rep.err("nav_min: #mobileBottomNav must be ordered 홈 → 전체 제품 → 조건 빼기")
+            rep.err("nav_min: #mobileBottomNav must be ordered 할인 레이더 → 홈 → 1:1 비교함")
         for need in ('function updateBottomNav()', 'function initBottomNav()',
-                     'else if(act === "pass"){ showPassFilter(); }',
-                     'if(act === "home"){ setTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }'):
+                     'if(act === "deals"){ openRadarModal(); }',
+                     'else if(act === "compare"){ openVsModal(); }',
+                     'else if(act === "home"){',
+                     '$$(".modal.open").forEach(m => closeModalNow(m));',
+                     'setTab("home");',
+                     'window.scrollTo({ top: 0, behavior: "smooth" });'):
             if need not in index_text:
-                rep.err(f"nav_min: #mobileBottomNav JS wiring missing: {need}")
+                rep.err(f"nav_min: #mobileBottomNav v14 JS wiring missing: {need}")
+        for gone in ('data-mbn="all"', 'data-mbn="pass"', 'else if(act === "pass"){ showPassFilter(); }'):
+            if gone in index_text:
+                rep.err(f"nav_min: old v13.1 #mobileBottomNav item/wiring must be replaced: {gone}")
         for legacy in ('id="appBar"', 'class="appbar"', 'initAppBar', 'updateAppBar', 'data-ab='):
             if legacy in index_text:
                 rep.err(f"nav_min: legacy .appbar reference must be removed: {legacy}")
@@ -1144,9 +1154,93 @@ def check_site(rep: Report, data: dict):
         '.cat-nav .nav-tab:not(.menu-tab) { display: none; }',
         'body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }',
         '.to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }',
+        '.mbn-badge {', '.radar-sheet {', '.vs-sheet {', '.radar-deal {', '.vs-low {', '.vs-table {',
     ):
         if need not in index_text:
             rep.err(f"nav_min: mobile bottom nav CSS hook missing: {need}")
+    # v14: 신규 할인 레이더 #radarModal — price-history.json 실데이터 공유(fetch 1회) · 가짜 할인 0
+    toss_n = len(builder.toss_products(data))
+    radar_m = re.search(r'<div class="modal" id="radarModal".*?<!-- v14: 1:1 비교함 modal', index_text, re.S)
+    if not radar_m:
+        rep.err("v14_radar: #radarModal block not found")
+    else:
+        radar_html = radar_m.group(0)
+        for need in ('<h2 id="radarTitle">할인 레이더</h2>', '최신 스냅샷 기준 · 확인된 할인',
+                     'id="radarDeals"', '>오늘 확인된 할인</h3>', '할인율 순 · 리뷰 1,000건+ 우선',
+                     '>가격·리뷰 변동 함께 보기</h3>', f'토스 비교 가능 {toss_n}종', 'id="radarTossCount"',
+                     '<a class="radar-all" href="/all/">제품 전체 보기 →</a>',
+                     'id="radarRevs"',
+                     '<a class="radar-tg" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">텔레그램 할인 알림 받기 →</a>',
+                     'data-close'):
+            if need not in radar_html:
+                rep.err(f"v14_radar: #radarModal markup missing: {need}")
+    for need in ('function loadDealData()', 'function radarDealHtml(it, idx)', 'function renderRadar()',
+                 'function openRadarModal()',
+                 'radar-deal-flag">오늘 최대 할인</span>', 'data-radar-open="',
+                 'const radarOpenBtn = e.target.closest("[data-radar-open]");',
+                 'if(radarModal) closeModal(radarModal); if(rid) openDetail(rid);',
+                 '최신 스냅샷 기준 · 확인된 할인 " + drops.length + "건"',
+                 '오늘 직전일 대비 확인된 가격 변동안내가 없어요. 다음 자동 점검(하루 4회) 때 다시 확인해요.',
+                 '토스 비교 가능 " + tossN + "종"',
+                 'radar-rev-up">리뷰 +', 'out.reviewUp.push', 'out.reviewUp.sort',
+                 'const data = await loadDealData();'):
+        if need not in index_text:
+            rep.err(f"v14_radar: #radarModal JS wiring missing: {need}")
+    if index_text.count('fetch("data/price-history.json"') != 1:
+        rep.err(f"v14_radar: price-history.json must be fetched once and shared (found {index_text.count('fetch(\"data/price-history.json\"')} fetches)")
+    if index_text.count('await loadDealData()') != 2:
+        rep.err(f"v14_radar: both #v12DealCard and #radarModal must share loadDealData() (found {index_text.count('await loadDealData()')} calls)")
+    # v14: 신규 1:1 비교함 #vsModal — 아무 상품 2개 나란히 비교 · localStorage.hp_vs_pair
+    vs_m = re.search(r'<div class="modal" id="vsModal".*?<div class="toast"', index_text, re.S)
+    if not vs_m:
+        rep.err("v14_vs: #vsModal block not found")
+    else:
+        vs_html = vs_m.group(0)
+        for need in ('<h2 id="vsTitle">1:1 비교함</h2>', '아무 상품 2개를 나란히 비교해요',
+                     'id="vsSlotA"', 'id="vsSlotB"', 'data-vs-pick="a">상품 바꾸기</button>',
+                     'data-vs-pick="b">상품 바꾸기</button>', 'id="vsPicker"', 'id="vsSaved"',
+                     'id="vsSearch"', 'placeholder="상품명으로 검색 (120종)"', 'id="vsResults"',
+                     'id="vsTable"', '<button class="vs-reset" type="button" id="vsReset">추천 조합으로 초기화</button>',
+                     '<button class="vs-closeall" type="button" id="vsCloseAll">모두 닫기</button>'):
+            if need not in vs_html:
+                rep.err(f"v14_vs: #vsModal markup missing: {need}")
+        if "최저가" in vs_html:
+            rep.err("v14_vs: forbidden word '최저가' must never appear in #vsModal")
+    for need in ('const VS_KEY = "hp_vs_pair";', 'const VS_DEFAULT = ["mc607b", "wl05"];',
+                 'store.set(VS_KEY, JSON.stringify({ a: vsA, b: vsB }));', 'store.get(VS_KEY)',
+                 'function vsLoad()', 'function vsSave()', 'function vsInfo(id)',
+                 'function vsOpenPicker(slot)', 'function vsClosePicker()', 'function vsChoose(id)',
+                 'function vsReset()', 'function vsRenderSaved()', 'function vsRenderResults()',
+                 'function renderVs()', 'function openVsModal()', 'function initVs()', 'initVs();',
+                 '찜한 상품에서 고르기', 'vs-low">더 낮음</span>', 'vs-more">리뷰 더 많음</span>',
+                 'vs-buy-note">쿠팡 + 토스 비교</span>',
+                 'target="_blank" rel="sponsored noopener noreferrer">쿠팡</a>',
+                 'target="_blank" rel="sponsored noopener noreferrer">토스</a>',
+                 'if(id === vsB) vsB = vsA; vsA = id;',
+                 'else { if(id === vsA) vsA = vsB; vsB = id; }',
+                 'if(p.toss) h += \'<span class="vs-buy-note">',
+                 'th class="vs-rowhead" scope="row">상품</th>',
+                 '>가격</th>', '>리뷰 수</th>', '>카테고리</th>', '>추천 이유</th>', '>아쉬운 점</th>', '>구매처</th>'):
+        if need not in index_text:
+            rep.err(f"v14_vs: #vsModal JS wiring missing: {need}")
+    if 'vs-detail-view' in index_text or 'href="/p/' in (vs_m.group(0) if vs_m else ""):
+        rep.err("v14_vs: #vsModal must not hardcode detail-page links")
+    # v14: 조건 빼기 → 조건 설정 문구 통일 (데스크톱 탭 · 매시간 칩 · 메뉴 드로어)
+    if "조건 빼기" in index_text:
+        rep.err("v14_wording: old wording '조건 빼기' must be replaced with '조건 설정'")
+    if "패스 필터" in index_text:
+        rep.err("v14_wording: old wording '패스 필터' must be replaced with '조건 설정'")
+    for need in ('<button class="nav-tab nav-pass-tab" type="button" data-menu-pass>조건 설정</button>',
+                 'data-menu-pass>조건 설정</button>',
+                 'pass:    { label: "조건 설정",     kind: "pass" }'):
+        if need not in index_text:
+            rep.err(f"v14_wording: '조건 설정' wording hook missing: {need}")
+    rep.ok("v14_radar_vs: #mobileBottomNav 3칸 = 할인 레이더 · 홈 · 1:1 비교함 (deals/home/compare · #mbnDeals/#mbnHome/#mbnCompare · #mbnCompareBadge) · "
+           "#radarModal = 할인 레이더(실데이터 price-history.json 공유 fetch 1회 · 오늘 최대 할인 · N원 할인 · N% · 단점 1줄 · 정직한 0건 안내 · "
+           f"가격·리뷰 변동 함께 보기 · 토스 비교 가능 {toss_n}종 · /all/ · 텔레그램 할인 알림) · "
+           "#vsModal = 1:1 비교함(mc607b vs wl05 기본 · 상품 바꾸기 인라인 120종 검색 + 찜한 상품에서 고르기 · "
+           "상품/가격(더 낮음)/리뷰 수(리뷰 더 많음)/카테고리/추천 이유/아쉬운 점/구매처(쿠팡 · 쿠팡 + 토스 비교 · rel sponsored) · "
+           "추천 조합으로 초기화 · 모두 닫기 · localStorage.hp_vs_pair 저장) · 문구 통일: 조건 빼기/패스 필터 → 조건 설정")
     # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn) — viewport width=1280 ↔ device-width · localStorage.hp_view_mode
     for need in ('<meta name="viewport" id="viewportMeta" content="width=device-width,initial-scale=1,viewport-fit=cover">',
                  'localStorage.getItem("hp_view_mode") === "pc"',
@@ -1181,7 +1275,7 @@ def check_site(rep: Report, data: dict):
         ml_html = ml_m.group(1)
         if ml_html.count('class="menu-link"') != 4:
             rep.err(f"nav_min: .menu-links must carry exactly 4 quick links (found {ml_html.count('class=.menu-link')})")
-        for need in ('data-menu-hero>오늘의 맞대결</button>', 'data-menu-pass>패스 필터</button>',
+        for need in ('data-menu-hero>오늘의 맞대결</button>', 'data-menu-pass>조건 설정</button>',
                      'data-menu-calc>전기세 계산</button>',
                      '<a class="menu-link" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>'):
             if need not in ml_html:
@@ -1197,10 +1291,10 @@ def check_site(rep: Report, data: dict):
            "3/4 한눈에 보고 편한 곳에서 사세요 · 4/4 돈 아끼는 도구도 같이 써요 · no hard words) + progress bar + "
            "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
            "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
-           "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 빼기 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
-           "#mobileBottomNav 3칸 고정 바(홈·전체 제품·조건 빼기 · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
+           "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
+           "#mobileBottomNav 3칸 고정 바(v14: 할인 레이더·홈·1:1 비교함 · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
            "footer .foot-links #viewModeBtn('PC 버전으로 보기' ↔ '모바일 버전으로 보기' · viewport width=1280 ↔ device-width · localStorage.hp_view_mode 즉시 적용) + header 꿀팁 노트 button + "
-           "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림) "
+           "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·조건 설정·전기세 계산·가격 할인 알림) "
            "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
 
     # 베스트 상품 TOP 10 (실데이터) + 베스트 탭 동기화 + Shared element 전환(View Transitions API) 보호
