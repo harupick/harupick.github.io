@@ -652,6 +652,64 @@ def check_site(rep: Report, data: dict):
                     rep.err(f"home_diet: old popular chip wording/link must be replaced (v13.3): {old}")
             if "data-sit-chip=\"studio\"" not in chips_html:
                 rep.err("home_diet: '원룸 필수템' chip must carry data-sit-chip=\"studio\"")
+        # ③-2 v13.4 KST 매시간 자동 전환: HTML 기본 3칩은 SEO·JS 미실행 fallback으로 보존,
+        #      JS(renderTimeChips)가 KST 시각에 맞춰 검증된 실제 목적지 칩 3개로 교체
+        for hook in ('const TIME_CHIP_POOL = {', 'const TIME_CHIP_BANDS = [', 'function getKstHour(d){',
+                     'function getTimeChips(hour){', 'function timeChipMarkup(c){',
+                     'function renderTimeChips(hourOverride){',
+                     'window.hpTimeChips = { hour: getKstHour, chips: getTimeChips, render: renderTimeChips };',
+                     'renderTimeChips();', 'tc.getAttribute("data-time-hour") !== String(th)'):
+            if hook not in index_text:
+                rep.err(f"time_chips: hourly chip hook missing: {hook}")
+        if 'id="v12Chips"' not in index_text:
+            rep.err("time_chips: .v12-chips must carry id=\"v12Chips\" for renderTimeChips()")
+        for band, pool in (("morning", '["vacuum", "heat", "desk", "studio", "pass"]'),
+                           ("afternoon", '["desk", "studio", "gift", "vacuum", "heat"]'),
+                           ("evening", '["heat", "studio", "gift", "desk", "pass"]'),
+                           ("night", '["heat", "camping", "parents", "gift", "studio"]')):
+            if f'key: "{band}"' not in index_text or pool not in index_text:
+                rep.err(f"time_chips: KST band {band} pool missing: {pool}")
+        # 풀의 모든 칩 = 100% 검증된 실제 목적지 (깨진 링크 0 · 가짜 데이터 0)
+        for chip_id, href in (("heat", "/guide/winter-heating-cost.html"),
+                              ("vacuum", "/guide/vacuum-comparison.html"),
+                              ("gift", "/guide/seollal-gifts-2027.html")):
+            if href not in index_text or not (ROOT / href.lstrip("/")).is_file():
+                rep.err(f"time_chips: link chip destination missing ({chip_id}): {href}")
+        sit_label_body = index_text.split("const SIT_LABEL = {", 1)[-1].split("};", 1)[0]
+        for sit in ("studio", "desk", "camping", "parents"):
+            if f'sit: "{sit}"' not in index_text:
+                rep.err(f"time_chips: sit chip destination missing in TIME_CHIP_POOL: {sit}")
+            if f"{sit}:" not in sit_label_body:
+                rep.err(f"time_chips: sit chip key not in SIT_LABEL: {sit}")
+        markup_body = index_text.split("function timeChipMarkup(c){", 1)[-1][:500]
+        if 'data-menu-pass>' not in markup_body:
+            rep.err("time_chips: '조건 빼기' chip must use data-menu-pass → showPassFilter()")
+        # 24시간 시뮬레이션: 인접 정각마다 3칩 조합이 실제로 달라야 함 (예: 18시 ≠ 19시) + 대표 조합 일치
+        pools = {}
+        for m in re.finditer(r'\{ key: "(\w+)",\s*from: (\d+),\s*to: (\d+),\s*pool: \[([^\]]+)\] \}', index_text):
+            pools[m.group(1)] = (int(m.group(2)), int(m.group(3)), re.findall(r'"(\w+)"', m.group(4)))
+        if len(pools) != 4:
+            rep.err(f"time_chips: expected 4 KST bands in TIME_CHIP_BANDS, parsed {len(pools)}")
+        else:
+            def _chips_at(h):
+                for _k, (_frm, _to, _pool) in pools.items():
+                    if (_frm <= h <= _to) if _frm <= _to else (h >= _frm or h <= _to):
+                        _off = ((h - _frm) % 24) % len(_pool)
+                        return [_pool[(_off + i) % len(_pool)] for i in range(3)]
+                return None
+            seq = {h: _chips_at(h) for h in range(24)}
+            for h in range(24):
+                nxt = (h + 1) % 24
+                if seq[h] is None or len(seq[h]) != 3 or len(set(seq[h])) != 3:
+                    rep.err(f"time_chips: invalid 3-chip combo at KST {h:02d}: {seq[h]}")
+                if seq[h] == seq[nxt]:
+                    rep.err(f"time_chips: chips must change every hour — KST {h:02d} == {nxt:02d} ({seq[h]})")
+            for h, want in ((6, ["vacuum", "heat", "desk"]), (11, ["desk", "studio", "gift"]),
+                            (17, ["heat", "studio", "gift"]), (22, ["heat", "camping", "parents"])):
+                if seq[h] != want:
+                    rep.err(f"time_chips: band representative combo mismatch at KST {h:02d}: got {seq[h]} want {want}")
+            if not (0 <= 18 and 18 < 24 and seq[18] != seq[19]):
+                rep.err("time_chips: 18시 and 19시 must show different chip combinations")
         # '원룸 필수템' 클릭 → gotoSitChip('studio') → 상황 필터 studio 활성 + #shelvesView 표시
         if 'function gotoSitChip(key){' not in index_text or 'const sitChip = e.target.closest("[data-sit-chip]");' not in index_text:
             rep.err("home_diet: '원룸 필수템' data-sit-chip must be wired to gotoSitChip() (studio 상황 필터 + #shelvesView)")

@@ -5067,7 +5067,7 @@
         <p class="v12-kicker" id="v12Today">12월 24일 (목) · 하루픽 셀렉션</p>
         <h1 class="v12-title">단점까지 따져 고르는 가성비 비교</h1>
         <p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 공개한 120종</span><span class="v11-trust-tail"> · 쿠팡·토스 한눈에</span></p>
-        <div class="v12-chips" role="group" aria-label="인기 주제">
+        <div class="v12-chips" id="v12Chips" role="group" aria-label="인기 주제">
           <a class="v12-chip" href="/guide/winter-heating-cost.html">전기세 아끼기</a>
           <button class="v12-chip" type="button" data-sit-chip="studio">원룸 필수템</button>
           <a class="v12-chip" href="/guide/seollal-gifts-2027.html">가성비 선물</a>
@@ -9121,6 +9121,58 @@
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
+  /* v13.4 히어로 인기 칩: KST 시각(매시간)마다 알맞은 검증 칩 3개로 자동 전환 (외부 라이브러리 0 · 서버 비용 0 · 검증된 목적지만) */
+  const TIME_CHIP_POOL = {
+    heat:    { label: "전기세 아끼기", kind: "link", href: "/guide/winter-heating-cost.html" },
+    vacuum:  { label: "원룸 청소기",   kind: "link", href: "/guide/vacuum-comparison.html" },
+    studio:  { label: "원룸 필수템",   kind: "sit",  sit: "studio" },
+    gift:    { label: "가성비 선물",   kind: "link", href: "/guide/seollal-gifts-2027.html" },
+    desk:    { label: "책상템 추천",   kind: "sit",  sit: "desk" },
+    camping: { label: "캠핑·차박템",   kind: "sit",  sit: "camping" },
+    parents: { label: "부모님 선물",   kind: "sit",  sit: "parents" },
+    pass:    { label: "조건 빼기",     kind: "pass" }
+  };
+  /* KST 시간대별 5칩 풀 — 첫 3개가 그 시간대의 대표 조합이고, 매시간 한 칸씩 밀려 3개 조합이 자연스럽게 순환 */
+  const TIME_CHIP_BANDS = [
+    { key: "morning",   from: 6,  to: 10, pool: ["vacuum", "heat", "desk", "studio", "pass"] },
+    { key: "afternoon", from: 11, to: 16, pool: ["desk", "studio", "gift", "vacuum", "heat"] },
+    { key: "evening",   from: 17, to: 21, pool: ["heat", "studio", "gift", "desk", "pass"] },
+    { key: "night",     from: 22, to: 5,  pool: ["heat", "camping", "parents", "gift", "studio"] }
+  ];
+  function getKstHour(d){
+    const now = d || new Date();
+    try {
+      return Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }).format(now)) % 24;
+    } catch(e){
+      return new Date(now.getTime() + (now.getTimezoneOffset() + 540) * 60000).getHours();
+    }
+  }
+  function getTimeChips(hour){
+    const h = ((Math.floor(Number(hour) || 0) % 24) + 24) % 24;
+    let band = TIME_CHIP_BANDS[3];
+    for(const b of TIME_CHIP_BANDS){
+      if(b.from <= b.to ? (h >= b.from && h <= b.to) : (h >= b.from || h <= b.to)){ band = b; break; }
+    }
+    const since = ((h - band.from) % 24 + 24) % 24;
+    const offset = since % band.pool.length;
+    const ids = [0, 1, 2].map(i => band.pool[(offset + i) % band.pool.length]);
+    return { hour: h, band: band.key, offset: offset, ids: ids, chips: ids.map(id => TIME_CHIP_POOL[id]) };
+  }
+  function timeChipMarkup(c){
+    if(c.kind === "link") return '<a class="v12-chip" href="' + c.href + '">' + c.label + '</a>';
+    if(c.kind === "sit") return '<button class="v12-chip" type="button" data-sit-chip="' + c.sit + '">' + c.label + '</button>';
+    return '<button class="v12-chip" type="button" data-menu-pass>' + c.label + '</button>';
+  }
+  function renderTimeChips(hourOverride){
+    const box = $("#v12Chips") || document.querySelector(".v12-chips");
+    if(!box) return null;
+    const info = getTimeChips(typeof hourOverride === "number" ? hourOverride : getKstHour());
+    box.innerHTML = info.chips.map(timeChipMarkup).join("");
+    box.setAttribute("data-time-band", info.band);
+    box.setAttribute("data-time-hour", String(info.hour));
+    return info;
+  }
+  window.hpTimeChips = { hour: getKstHour, chips: getTimeChips, render: renderTimeChips };
   function togglePass(key){
     if(!PASS_LABEL[key]) return;
     if(passSel.has(key)) passSel.delete(key); else passSel.add(key);
@@ -10226,8 +10278,15 @@
   applySort();
   applyFilter();
   renderHero();
+  renderTimeChips();
   initV11Deal();
-  setInterval(() => { const t = kstToday(); if(heroIso && t.iso !== heroIso) renderHero(); }, 60000);
+  setInterval(() => {
+    const t = kstToday();
+    if(heroIso && t.iso !== heroIso) renderHero();
+    const tc = $("#v12Chips");
+    const th = getKstHour();
+    if(tc && tc.getAttribute("data-time-hour") !== String(th)) renderTimeChips(th);
+  }, 60000);
   const catNavEl = $(".cat-nav");
   if(catNavEl) catNavEl.scrollLeft = 0;
 
