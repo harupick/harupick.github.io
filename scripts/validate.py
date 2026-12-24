@@ -854,19 +854,75 @@ def check_site(rep: Report, data: dict):
            "오늘의 맞대결 #heroSection = home 본문 상시 표시(applyFilter !homeMode hide · heroClose 숨김 · openHero 스크롤/closeHero 홈 전환 · "
            "menu shortcuts · calc modal · filter flash hooks kept)")
 
-    # 푸터 리틀리 링크 (하루픽 전체 채널 모음)
-    foot_hub_m = re.search(r'<section class="foot-hub"[^>]*>(.*?)</section>', index_text, re.S)
+    # 푸터 리틀리 링크 (v13.2 초슬림 3타일 · 전체 채널 모음)
+    foot_hub_m = re.search(r'<a class="foot-tile foot-hub"[^>]*>(.*?)</a>', index_text, re.S)
     if not foot_hub_m:
-        rep.err("footer_hub: .foot-hub (하루픽 전체 채널 모음) missing in footer")
+        rep.err("footer_hub: .foot-tile.foot-hub (전체 채널 모음) missing in footer")
     else:
         hub_html = foot_hub_m.group(0)
-        for need in ('하루픽 전체 채널 모음', 'href="https://litt.ly/harupick_note"', 'target="_blank"',
-                     'rel="noopener noreferrer"', '링크 모음 (리틀리)'):
+        for need in ('전체 채널 모음', 'href="https://litt.ly/harupick_note"', 'target="_blank"',
+                     'rel="noopener noreferrer"', '리틀리 · 유튜브·블로그'):
             if need not in hub_html:
                 rep.err(f"footer_hub: required footer link hook missing: {need}")
-        if not re.search(r'<footer class="site-foot">.*?<section class="foot-hub"', index_text, re.S):
-            rep.err("footer_hub: .foot-hub must live inside footer.site-foot")
-        rep.ok("footer_hub: footer '하루픽 전체 채널 모음' + '링크 모음 (리틀리) →' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
+        if not re.search(r'<footer class="site-foot">.*?<a class="foot-tile foot-hub"', index_text, re.S):
+            rep.err("footer_hub: .foot-hub tile must live inside footer.site-foot")
+        rep.ok("footer_hub: footer '전체 채널 모음' tile + '리틀리 · 유튜브·블로그' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
+
+    # v13.2 초슬림 푸터 4종 압축 (소개 1~2줄 · 3타일 · 11px 광고 안내 · 메타+링크 1줄)
+    foot_slim_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
+    if not foot_slim_m:
+        rep.err("slim_footer: footer.site-foot not found")
+    else:
+        slim = foot_slim_m.group(0)
+        tile_hrefs = re.findall(r'<a class="foot-tile[^"]*" id="([^"]+)" href="([^"]+)"', slim)
+        expect_tiles = [("telegram", "https://t.me/harupick_deals"),
+                        ("footHub", "https://litt.ly/harupick_note"),
+                        ("support", "https://forms.gle/VxDvQ4DoahFLjwPcA")]
+        if tile_hrefs != expect_tiles:
+            rep.err(f"slim_footer: 3 tiles order/href mismatch: {tile_hrefs}")
+        for need in ('<p class="foot-about">', '‘순수 정보’ 글엔 제휴 링크가 없어요.',
+                     '텔레그램 할인 알림', '가격 할인 소식·꿀팁',
+                     '전체 채널 모음', '리틀리 · 유튜브·블로그',
+                     '고객센터 · 협업 문의', '익명 · 오류·제휴 제보',
+                     'class="ft-arrow" aria-hidden="true">→</span>',
+                     '하루픽은 판매자가 아니에요', '이메일 비공개 · 익명 가능',
+                     '<div class="foot-end">', '© 2026 하루픽 · 익명 운영 · 검증 상품 ',
+                     '전체 상품 한눈에', 'English', '中文', 'id="viewModeBtn"',
+                     '쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
+                     '‘순수 정보’ 표시 글에는 제휴 링크가 없으며'):
+            if need not in slim:
+                rep.err(f"slim_footer: required slim footer content missing: {need}")
+        if slim.count('class="ft-arrow"') != 3:
+            rep.err("slim_footer: must render exactly 3 arrow tiles")
+        for gone in ('tg-card', 'tg-btn', 'foot-hub-btn', 'support-btn', 'class="support"',
+                     '하루픽 전체 채널 모음', '가격 할인 알림 받기</a>', '문의·협업 폼 열기'):
+            if gone in slim:
+                rep.err(f"slim_footer: old bulky footer markup still present: {gone}")
+        for need_css in (
+            '.foot-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }',
+            'padding: 14px 16px; border: 1px solid #E6E6E2; border-radius: 10px;',
+            '.foot-tile:hover { border-color: #141414;',
+            '@media (max-width: 640px) {',
+            '.foot-tiles { grid-template-columns: 1fr; gap: 2px; }',
+            '.foot-tile { padding: 12px 14px; min-height: 48px; border-radius: 8px;',
+            '.disclosure { background: transparent; border: 0; border-radius: 0; padding: 10px 0; font-size: 11px; color: #5F6368; line-height: 1.55; }',
+        ):
+            if need_css not in index_text:
+                rep.err(f"slim_footer: slim footer CSS hook missing: {need_css}")
+        disc_m2 = re.search(r'<div id="disclosure" class="disclosure">(.*?)</div>', slim, re.S)
+        if not disc_m2:
+            rep.err("slim_footer: #disclosure missing in footer")
+        else:
+            disc_txt = disc_m2.group(1)
+            if '광고·제휴 안내' not in disc_txt or '일정액의 수수료를 제공받습니다' not in disc_txt:
+                rep.err("slim_footer: #disclosure missing legal wording")
+            if '‘순수 정보’ 표시 글에는 제휴 링크가 없으며' not in disc_txt:
+                rep.err("slim_footer: #disclosure missing ‘순수 정보’ notice")
+            if not re.search(r'최근 업데이트: \d{4}-\d{2}-\d{2}', disc_txt):
+                rep.err("slim_footer: #disclosure missing 최근 업데이트 date")
+            if '<br>' in disc_txt:
+                rep.err("slim_footer: disclosure must be a flowing 11px text block (no <br>)")
+        rep.ok("slim_footer: v13.2 초슬림 푸터 — 소개 1~2줄 + 3타일(텔레그램·리틀리·고객센터) 3열(>640px)/1열(≤640px) + 11px 광고·제휴 안내(박스 제거) + 메타·링크 1줄 (#viewModeBtn 보존)")
 
     # 30초 안내(4단계 온보딩 투어) + 상단 3탭 내비 보호
     for need in (
@@ -1097,13 +1153,12 @@ def check_site(rep: Report, data: dict):
 
     # 텔레그램 알림 문구 '가격 할인 알림' 통일 보호 (구 '가격 하락 알림' 재발 방지)
     for need in (
-        '<h3 class="tg-title" id="telegramTitle">텔레그램 가격 할인 알림</h3>',
-        '>가격 할인 알림 받기</a>',
-        "가격 할인 소식과 꿀팁 노트",
+        '<span class="ft-title" id="telegramTitle">텔레그램 할인 알림</span>',
+        '가격 할인 소식·꿀팁',
         'href="https://t.me/harupick_deals"',
     ):
         if need not in index_text:
-            rep.err(f"telegram_alert: home Telegram card missing: {need}")
+            rep.err(f"telegram_alert: home Telegram tile missing: {need}")
     all_pages = {"index.html": index_text}
     all_pages.update({f"p/{k}.html": v for k, v in p_texts.items()})
     all_pages.update({f"guide/{k}": v for k, v in guide_texts.items()})

@@ -547,8 +547,8 @@ def render_disclosures(data: dict) -> tuple[str, str]:
     footer = (
         '    <div id="disclosure" class="disclosure">\n'
         '      <span class="disclosure-title">광고·제휴 안내</span>\n'
-        f"      <p>이 페이지의 상품 링크는 <strong>{partner} 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>\n"
-        "      ‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. "
+        f"      <p>이 페이지의 상품 링크는 <strong>{partner} 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> "
+        "‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. "
         f"(최근 업데이트: {esc_text(date)} · 익명 운영)</p>\n"
         "    </div>"
     )

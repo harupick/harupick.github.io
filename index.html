@@ -4234,35 +4234,54 @@
   .channels .btn:hover { background: rgba(255,255,255,.08); color: #fff; }
   .channels .btn.primary { background: #fff; border-color: #fff; color: var(--ink); }
   .channels .btn.primary:hover { background: #EDEDEA; }
-  .site-foot { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line); gap: 14px; }
-  .foot-about { font-size: 12.5px; color: var(--sub); }
-  .support { background: var(--canvas); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
-  .support-title { font-size: 13.5px; font-weight: 700; }
-  .support-desc { font-size: 12px; color: var(--sub); }
-  .support-privacy { color: var(--green); font-weight: 600; }
-  .support-btn { height: 42px; border-radius: 4px; background: var(--ink); font-size: 12px; font-weight: 600; }
-  .support-btn:hover { background: #2A2A2A; }
-  .tg-card { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; }
-  .tg-txt { flex: 1 1 240px; min-width: 0; }
-  .tg-title { margin: 0 0 4px; font-size: 13.5px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
-  .tg-desc { margin: 0; font-size: 12px; color: var(--sub); line-height: 1.65; }
-  .tg-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto; height: 42px; padding: 0 18px; border-radius: 4px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background .15s; }
-  .tg-btn:hover { background: #2A2A2A; color: #fff; }
-  .disclosure { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 15px 16px; font-size: 11.5px; color: var(--sub); line-height: 1.7; }
-  .disclosure-title { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--sub); }
-  .foot-bottom { font-size: 11px; color: var(--muted); }
-  .foot-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .site-foot { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); gap: 10px; }
+  .foot-about { font-size: 12px; color: var(--sub); line-height: 1.55; margin: 0; max-width: 720px; }
+  .foot-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .foot-tile {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0;
+    padding: 14px 16px; border: 1px solid #E6E6E2; border-radius: 10px; background: var(--surface);
+    color: var(--ink); text-decoration: none; transition: border-color .15s, background .15s;
+  }
+  .foot-tile:hover { border-color: #141414; color: var(--ink); }
+  .foot-tile:hover .ft-arrow { color: #141414; transform: translateX(3px); }
+  .ft-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .ft-title { font-size: 13.5px; font-weight: 700; letter-spacing: -.02em; line-height: 1.35; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ft-desc { font-size: 11.5px; color: var(--sub); line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ft-arrow { flex: 0 0 auto; font-size: 15px; line-height: 1; color: var(--muted); transition: transform .15s, color .15s; }
+  .foot-note { margin: 0; font-size: 11px; color: var(--muted); line-height: 1.45; }
+  .foot-note-privacy { color: var(--green); font-weight: 600; }
+  .disclosure { background: transparent; border: 0; border-radius: 0; padding: 10px 0; font-size: 11px; color: #5F6368; line-height: 1.55; }
+  .disclosure-title { display: inline; font-size: 11px; font-weight: 700; letter-spacing: 0; color: #5F6368; margin: 0 4px 0 0; }
+  .disclosure strong { color: #5F6368; font-weight: 700; }
+  .disclosure p { display: inline; margin: 0; }
+  .foot-end { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
+  .foot-bottom { display: block; font-size: 11px; color: var(--muted); }
+  .foot-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 500; color: var(--muted); }
   .foot-links a { color: var(--sub); text-decoration: none; font-weight: 600; }
   .foot-links a:hover { color: var(--ink); text-decoration: underline; }
   .foot-sep { color: var(--muted); }
   .foot-viewmode {
-    display: inline-flex; align-items: center; height: 30px; padding: 0 10px;
+    display: inline-flex; align-items: center; height: 28px; padding: 0 10px;
     border: 1px solid var(--line-strong); border-radius: 4px; background: #fff; color: var(--ink);
-    font-size: 11.5px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; cursor: pointer;
+    font-size: 11px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; cursor: pointer;
     transition: border-color .15s, background .15s, color .15s;
   }
   .foot-viewmode:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
   .foot-viewmode:active { opacity: .7; }
+  @media (max-width: 640px) {
+    .site-foot { margin-top: 24px; padding-top: 14px; gap: 8px; }
+    .foot-about { line-height: 1.5; }
+    .foot-tiles { grid-template-columns: 1fr; gap: 2px; }
+    .foot-tile { padding: 12px 14px; min-height: 48px; border-radius: 8px; gap: 8px; }
+    .ft-txt { flex-direction: row; align-items: baseline; gap: 6px; }
+    .ft-title { font-size: 13px; }
+    .ft-desc { font-size: 11px; }
+    .ft-arrow { font-size: 14px; }
+    .disclosure { padding: 8px 0; }
+    .foot-end { gap: 6px; }
+    .foot-links { gap: 6px; }
+    .foot-viewmode { height: 28px; padding: 0 9px; }
+  }
 
   /* ---- Compare bar / to-top / toast ---- */
   .compare-bar { border-radius: 8px; background: rgba(20,20,20,.97); box-shadow: 0 12px 30px rgba(20,20,20,.18); padding: 10px 12px; }
@@ -4661,23 +4680,6 @@
   .v12-rank-price { font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
   .v12-rank-rev { font-size: 10.5px; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-  /* 푸터: 하루픽 전체 채널 모음 (리틀리) */
-  .foot-hub {
-    display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap;
-    background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px;
-  }
-  .foot-hub-txt { flex: 1 1 240px; min-width: 0; }
-  .foot-hub-title { margin: 0 0 4px; font-size: 13.5px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); }
-  .foot-hub-desc { margin: 0; font-size: 12px; color: var(--sub); line-height: 1.65; }
-  .foot-hub-btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto;
-    height: 42px; padding: 0 16px; border-radius: 10px;
-    border: 1px solid rgba(44,74,110,.28); background: var(--accent-soft); color: var(--accent-ink);
-    font-size: 12px; font-weight: 700; letter-spacing: -.01em; text-decoration: none; white-space: nowrap;
-    transition: border-color .15s, background .15s;
-  }
-  .foot-hub-btn:hover { border-color: var(--accent-ink); background: #E7ECF2; color: var(--accent-ink); }
-
   @media (max-width: 680px) {
     .v12-top10-grid { grid-template-columns: minmax(0, 1fr); gap: 7px; }
   }
@@ -4718,8 +4720,6 @@
     .v12-rank-name { font-size: 12px; }
     .v12-rank-price { font-size: 13px; }
     .v12-rank-rev { font-size: 10.5px; }
-    .foot-hub { padding: 14px 15px; border-radius: 12px; }
-    .foot-hub-btn { width: 100%; height: 44px; }
     .ss-item { padding: 8px 10px; gap: 8px; }
     .ss-thumb { width: 40px; height: 40px; flex-basis: 40px; }
     .ss-name { font-size: 12.5px; }
@@ -8087,48 +8087,51 @@
   </section>
 
   <footer class="site-foot">
-    <p class="foot-about">하루픽은 원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·전기세 기준으로 정리하는 셀렉트샵입니다. ‘순수 정보’ 글에는 제휴 링크를 넣지 않아요.</p>
-    <section class="tg-card" id="telegram" aria-labelledby="telegramTitle">
-      <div class="tg-txt">
-        <h3 class="tg-title" id="telegramTitle">텔레그램 가격 할인 알림</h3>
-        <p class="tg-desc">광고 도배 없이 가격 할인 소식과 꿀팁 노트만 조용히 보내드려요.</p>
-      </div>
-      <a class="tg-btn" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">가격 할인 알림 받기</a>
-    </section>
-    <section class="foot-hub" aria-labelledby="footHubTitle">
-      <div class="foot-hub-txt">
-        <h3 class="foot-hub-title" id="footHubTitle">하루픽 전체 채널 모음</h3>
-        <p class="foot-hub-desc">유튜브·블로그·티스토리·텔레그램 링크를 한 곳에 정리했어요.</p>
-      </div>
-      <a class="foot-hub-btn" href="https://litt.ly/harupick_note" target="_blank" rel="noopener noreferrer">링크 모음 (리틀리) →</a>
-    </section>
-    <section class="support" id="support" aria-labelledby="supportTitle">
-      <div class="support-txt">
-        <h3 class="support-title" id="supportTitle">고객센터 · 피드백 · 협업 문의</h3>
-        <p class="support-desc">하루픽은 판매자가 아니에요. 배송·결제·반품 문의는 구매처(쿠팡 등) 고객센터로, 사이트 오류·정보 수정·제휴 문의만 아래 폼으로 보내 주세요. <span class="support-privacy">(이메일 비공개 · 익명 가능)</span></p>
-      </div>
-      <a class="support-btn" href="https://forms.gle/VxDvQ4DoahFLjwPcA" target="_blank" rel="noopener noreferrer">문의·협업 폼 열기 →</a>
-    </section>
+    <p class="foot-about">원룸·자취 가성비 가전·생활용품을 가격·리뷰·스펙으로 정리한 셀렉트샵. ‘순수 정보’ 글엔 제휴 링크가 없어요.</p>
+    <nav class="foot-tiles" aria-label="하루픽 채널 · 고객센터">
+      <a class="foot-tile" id="telegram" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">
+        <span class="ft-txt">
+          <span class="ft-title" id="telegramTitle">텔레그램 할인 알림</span>
+          <span class="ft-desc">가격 할인 소식·꿀팁</span>
+        </span>
+        <span class="ft-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="foot-tile foot-hub" id="footHub" href="https://litt.ly/harupick_note" target="_blank" rel="noopener noreferrer">
+        <span class="ft-txt">
+          <span class="ft-title" id="footHubTitle">전체 채널 모음</span>
+          <span class="ft-desc">리틀리 · 유튜브·블로그</span>
+        </span>
+        <span class="ft-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="foot-tile" id="support" href="https://forms.gle/VxDvQ4DoahFLjwPcA" target="_blank" rel="noopener noreferrer">
+        <span class="ft-txt">
+          <span class="ft-title" id="supportTitle">고객센터 · 협업 문의</span>
+          <span class="ft-desc">익명 · 오류·제휴 제보</span>
+        </span>
+        <span class="ft-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+    <p class="foot-note">하루픽은 판매자가 아니에요 · 배송·결제·반품 문의는 구매처(쿠팡 등) 고객센터로 보내 주세요. <span class="foot-note-privacy">이메일 비공개 · 익명 가능</span></p>
     <!-- BUILD:FOOTER_DISCLOSURE_START -->
     <div id="disclosure" class="disclosure">
       <span class="disclosure-title">광고·제휴 안내</span>
-      <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
-      ‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. (최근 업데이트: 2026-12-24 · 익명 운영)</p>
+      <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> ‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. (최근 업데이트: 2026-12-24 · 익명 운영)</p>
     </div>
 <!-- BUILD:FOOTER_DISCLOSURE_END -->
-    <div class="foot-bottom">
-      <span>© 2026 하루픽 · 익명 운영</span>
-      <span>검증 상품 <!--BUILD:COUNT:products-->120<!--/BUILD:COUNT:products-->종 · 정보 글 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편 · 전체 <!--BUILD:COUNT:total-->124<!--/BUILD:COUNT:total-->개 카드 · 최근 업데이트 <!--BUILD:DATE-->2026-12-24<!--/BUILD:DATE--></span>
+    <div class="foot-end">
+      <div class="foot-bottom">
+        <span>© 2026 하루픽 · 익명 운영 · 검증 상품 <!--BUILD:COUNT:products-->120<!--/BUILD:COUNT:products-->종 · 정보 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편</span>
+      </div>
+      <nav class="foot-links" aria-label="사이트 링크">
+        <a href="/all/">전체 상품 한눈에</a>
+        <span class="foot-sep" aria-hidden="true">·</span>
+        <a href="/en/" hreflang="en" lang="en">English</a>
+        <span class="foot-sep" aria-hidden="true">·</span>
+        <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+        <span class="foot-sep" aria-hidden="true">·</span>
+        <button class="foot-viewmode" id="viewModeBtn" type="button" aria-pressed="false">PC 버전으로 보기</button>
+      </nav>
     </div>
-    <nav class="foot-links" aria-label="사이트 링크">
-      <a href="/all/">전체 상품 한눈에</a>
-      <span class="foot-sep" aria-hidden="true">·</span>
-      <a href="/en/" hreflang="en" lang="en">English</a>
-      <span class="foot-sep" aria-hidden="true">·</span>
-      <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-      <span class="foot-sep" aria-hidden="true">·</span>
-      <button class="foot-viewmode" id="viewModeBtn" type="button" aria-pressed="false">PC 버전으로 보기</button>
-    </nav>
   </footer>
 </main>
 
