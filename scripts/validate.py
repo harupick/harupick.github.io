@@ -19,7 +19,7 @@
   9. sitemap.xml 유효성 · 실제 파일 매핑
  10. build.py --check (data/products.json → 생성 파일 동기화 여부)
  11. 홈 다이어트 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 툴 도크 4칸(패스 필터·전기세 계산·
-     비교 가이드·찜 비교), 제거된 3초 추천 퀴즈(#finderSection)와 오늘의 추천 4선 없음,
+     꿀팁 노트·찜 비교), 제거된 3초 추천 퀴즈(#finderSection)와 오늘의 추천 4선 없음,
      전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅 존재
  12. BEST 6 매일 갱신 + Shared element 전환 보호: KST 날짜 시드(mulberry32) 리뷰 3,000+ 풀,
      #homeBestMeta '매일 갱신', view-transition-name(hp-shared-img)·startViewTransition·
@@ -29,8 +29,8 @@
      상·하단 공식 대가성 문구 · 검색/카테고리/정렬/토글/보기 전환 훅 · 금지어 0 · 홈 /all/ 링크
  14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(하루픽이 처음이신가요? →
      사용법 다시 보기 축소, hp_onboard_done) · #onboardModal 4단계(data-ob-step 0~3) ·
-     진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ · 텔레그램) ·
-     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·전체 보기)
+     진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
+     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 5탭(전체 메뉴·홈·베스트·전체 보기·꿀팁 노트)
 """
 from __future__ import annotations
 
@@ -576,7 +576,7 @@ def check_site(rep: Report, data: dict):
     else:
         dock_html = index_text[dock_start:dock_end]
         names = re.findall(r'<span class="dock-name">([^<]+)</span>', dock_html)
-        if names != ["패스 필터", "전기세 계산", "비교 가이드", "찜 비교"]:
+        if names != ["패스 필터", "전기세 계산", "꿀팁 노트", "찜 비교"]:
             rep.err(f"home diet: tool dock 4 cells mismatch: {names}")
         if len(re.findall(r'class="dock-btn', dock_html)) != 4:
             rep.err("home diet: tool dock must render exactly 4 buttons")
@@ -591,7 +591,7 @@ def check_site(rep: Report, data: dict):
     for need in ('id="calcModal"', 'id="finderCalc"', 'id="filterBar"', "is-flash", "scrollToPassFilter", "openCalcModal"):
         if need not in index_text:
             rep.err(f"home diet: tool element missing: {need}")
-    rep.ok("home_diet: header EN/ZH removed, footer EN/ZH present, dock=4 (패스 필터·전기세 계산·비교 가이드·찜 비교), "
+    rep.ok("home_diet: header EN/ZH removed, footer EN/ZH present, dock=4 (패스 필터·전기세 계산·꿀팁 노트·찜 비교), "
            "quiz/todayPick removed, calc modal + pass-filter flash hooks present")
 
     # 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호
@@ -602,7 +602,7 @@ def check_site(rep: Report, data: dict):
         'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"',
         'data-ob-step="0"', 'data-ob-step="1"', 'data-ob-step="2"', 'data-ob-step="3"',
         'data-ob-action="hero"', 'data-ob-action="filter"', 'data-ob-action="calc"',
-        "맞대결 보기", "필터 써 보기", "전체 상품 보기", "전기세 계산", "비교 가이드", "가격 할인 알림",
+        "맞대결 보기", "필터 써 보기", "전체 상품 보기", "전기세 계산", "꿀팁 노트", "가격 할인 알림",
         "건너뛰기", "시작하기", "scrollToPassFilter", "openCalcModal", "scrollToHero",
         'aria-haspopup="dialog"', 'aria-controls="onboardModal"',
     ):
@@ -616,7 +616,7 @@ def check_site(rep: Report, data: dict):
         rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn (no auto popup)")
     if not re.search(r'<a class="ob-action" href="/all/">전체 상품 보기</a>', index_text):
         rep.err("onboard_tour: step 3 deep action must link to /all/")
-    if '<a class="ob-chip" href="/guide/">비교 가이드</a>' not in index_text:
+    if '<a class="ob-chip" href="/guide/">꿀팁 노트</a>' not in index_text:
         rep.err("onboard_tour: step 4 must link to /guide/")
     if '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>' not in index_text:
         rep.err("onboard_tour: step 4 must link to telegram price discount alerts")
@@ -628,20 +628,20 @@ def check_site(rep: Report, data: dict):
         rep.err("nav_min: .cat-nav not found")
     else:
         nav_html = nav_m.group(1)
-        if nav_html.count('class="nav-tab') != 4:
-            rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=.nav-tab')})")
-        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">전체 보기</a>'):
+        if nav_html.count('class="nav-tab') != 5:
+            rep.err(f"nav_min: .cat-nav must show exactly 5 tabs (found {nav_html.count('class=.nav-tab')})")
+        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">전체 보기</a>', 'href="/guide/">꿀팁 노트</a>'):
             if need not in nav_html:
                 rep.err(f"nav_min: required top-nav item missing: {need}")
         for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"'):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
-    for need in ('id="menuBody"', "data-menu-pass", 'class="menu-link" href="/all/"', 'class="menu-link" href="/guide/"'):
+    for need in ('id="menuBody"', "data-menu-pass", 'class="menu-link" href="/all/"', 'class="menu-link" href="/guide/">꿀팁 노트</a>'):
         if need not in index_text:
             rep.err(f"nav_min: menu drawer shortcut missing: {need}")
     rep.ok("onboard_tour: #guideStartBtn 2-line entry (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
-           "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions, /all/, /guide/, telegram chips, "
-           "skip/prev/next/start) · click-only (no auto popup); nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·전체 보기) + "
+           "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions, /all/, /guide/ 꿀팁 노트, telegram chips, "
+           "skip/prev/next/start) · click-only (no auto popup); nav_min: cat-nav = 5 tabs (전체 메뉴·홈·베스트·전체 보기·꿀팁 노트) + "
            "menu drawer keeps 13 categories with filter/link shortcuts")
 
     # BEST 6 매일 KST 날짜 시드 갱신 + Shared element 전환(View Transitions API) 보호
@@ -670,7 +670,7 @@ def check_site(rep: Report, data: dict):
     for need in (
         '<h3 class="tg-title" id="telegramTitle">텔레그램 가격 할인 알림</h3>',
         '>가격 할인 알림 받기</a>',
-        "가격 할인·비교 가이드",
+        "가격 할인 소식과 꿀팁 노트",
         'href="https://t.me/harupick_deals"',
     ):
         if need not in index_text:
