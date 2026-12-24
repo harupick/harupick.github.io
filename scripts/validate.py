@@ -35,8 +35,9 @@
      상·하단 공식 대가성 문구 · 검색/카테고리/정렬/토글/보기 전환 훅 · 금지어 0 · 홈 /all/ 링크
  14. 30초 안내(4단계 온보딩 투어) + 상단 3탭 내비 보호: #guideStartBtn(영구 대형 다크 버튼 · 하루픽이 처음이신가요? /
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
-     진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 3탭(전체 메뉴·홈·제품 전체 보기 · 베스트 탭 제거 · #navBest JS null-guarded) + 헤더 꿀팁 노트 ·
+     진행 표시(1 / 4 · 프로그레스 바) · 초보자용 쉬운 말 4단계(고민될 땐, 딱 2개만 비교해요 → 싫은 건 먼저 빼고 보세요 → 한눈에 보고 편한 곳에서 사세요 → 돈 아끼는 도구도 같이 써요) ·
+     단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
+     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 3탭(전체 메뉴·홈·제품 전체 보기 · 베스트 탭 제거 · #navBest JS null-guarded) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
      Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널
@@ -782,12 +783,48 @@ def check_site(rep: Report, data: dict):
         'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"',
         'data-ob-step="0"', 'data-ob-step="1"', 'data-ob-step="2"', 'data-ob-step="3"',
         'data-ob-action="hero"', 'data-ob-action="filter"', 'data-ob-action="calc"',
-        "맞대결 보기", "필터 써 보기", "전체 상품 보기", "전기세 계산", "꿀팁 노트", "가격 할인 알림",
-        "건너뛰기", "시작하기", "scrollToPassFilter", "openCalcModal", "scrollToHero",
+        # 초보자용 쉬운 말 4단계 (스펙·패스 조건·제외 필터·맞대결·카테고리 같은 어려운 말 0)
+        'aria-label="1단계 고민될 땐, 딱 2개만 비교해요"',
+        'aria-label="2단계 싫은 건 먼저 빼고 보세요"',
+        'aria-label="3단계 한눈에 보고 편한 곳에서 사세요"',
+        'aria-label="4단계 돈 아끼는 도구도 같이 써요"',
+        '<h2 class="ob-title">고민될 땐, 딱 2개만 비교해요</h2>',
+        '<p class="ob-desc">잘 팔리는 2개를 나란히 놓고, 좋은 점뿐 아니라 아쉬운 점까지 솔직하게 알려 줘요.</p>',
+        '<button class="ob-action" type="button" data-ob-action="hero">둘 중 뭐가 좋을지 보기</button>',
+        '<h2 class="ob-title">싫은 건 먼저 빼고 보세요</h2>',
+        '<p class="ob-desc">시끄러운 거, 자꾸 사야 하는 거처럼 안 맞는 조건을 끄면 마음에 드는 것만 남아요.</p>',
+        '<button class="ob-action" type="button" data-ob-action="filter">직접 빼 보기</button>',
+        '<h2 class="ob-title">한눈에 보고 편한 곳에서 사세요</h2>',
+        '<p class="ob-desc">120개 물건을 한 표에서 쭉 훑어보고, 쿠팡이랑 토스 중 더 편한 곳을 고르면 돼요.</p>',
+        '<a class="ob-action" href="/all/">120개 한눈에 보기</a>',
+        '<h2 class="ob-title">돈 아끼는 도구도 같이 써요</h2>',
+        '<p class="ob-desc">전기세가 얼마나 나올지 계산해 보고, 가격이 내려가면 텔레그램으로 조용히 알려 줘요.</p>',
+        '>전기세 계산</button>', '<a class="ob-chip" href="/guide/">꿀팁 노트</a>',
+        '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">할인 알림 받기</a>',
+        "건너뛰기", 'onboardIdx === ONBOARD_TOTAL - 1 ? "알겠어요, 시작하기" : "다음"',
+        "scrollToPassFilter", "openCalcModal", "scrollToHero",
         'aria-haspopup="dialog"', 'aria-controls="onboardModal"',
     ):
         if need not in index_text:
             rep.err(f"onboard_tour: required hook missing in index.html: {need}")
+    # 온보딩 모달 문구에서 어려운 말 0 · 예전 문구 부재
+    ob_m = re.search(r'<div class="modal" id="onboardModal".*?<!-- v7: mobile bottom app bar', index_text, re.S)
+    if not ob_m:
+        rep.err("onboard_tour: #onboardModal block not found")
+    else:
+        ob_html = ob_m.group(0)
+        for hard in ("스펙", "패스 조건", "제외 필터", "맞대결", "카테고리"):
+            if hard in ob_html:
+                rep.err(f"onboard_tour: hard word must be removed from #onboardModal copy: {hard}")
+        for old in ("맞대결 보기", "필터 써 보기", "전체 상품 보기", "가격 할인 알림"):
+            if old in ob_html:
+                rep.err(f"onboard_tour: old tour wording still present in #onboardModal: {old}")
+    for gone in ("<button class=\"ob-action\" type=\"button\" data-ob-action=\"hero\">맞대결 보기</button>",
+                 '<a class="ob-action" href="/all/">전체 상품 보기</a>',
+                 '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>',
+                 '? "시작하기" : "다음"'):
+        if gone in index_text:
+            rep.err(f"onboard_tour: old tour wording/button must be removed: {gone}")
     if "사용법 다시 보기" in index_text or "is-mini" in index_text:
         rep.err("onboard_tour: #guideStartBtn must stay the permanent large dark button (no '사용법 다시 보기' / .is-mini shrink)")
     if len(re.findall(r'class="ob-step', index_text)) != 4:
@@ -797,15 +834,15 @@ def check_site(rep: Report, data: dict):
     if len(re.findall(r"openOnboard\(", index_text)) != 1 or len(re.findall(r"\bopenOnboard\b", index_text)) != 2:
         rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn (no auto popup)")
     if 'if(act === "hero"){ closeModal(onboardModal); openHero(); }' not in index_text:
-        rep.err("onboard_tour: step 1 '맞대결 보기' must jump to the home hero (#heroSection)")
+        rep.err("onboard_tour: step 1 '둘 중 뭐가 좋을지 보기' must jump to the home hero (#heroSection)")
     if 'if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }' not in index_text:
-        rep.err("onboard_tour: step 2 '필터 써 보기' must switch to #shelvesView + #filterBar")
-    if not re.search(r'<a class="ob-action" href="/all/">전체 상품 보기</a>', index_text):
-        rep.err("onboard_tour: step 3 deep action must link to /all/")
+        rep.err("onboard_tour: step 2 '직접 빼 보기' must switch to #shelvesView + #filterBar")
+    if not re.search(r'<a class="ob-action" href="/all/">120개 한눈에 보기</a>', index_text):
+        rep.err("onboard_tour: step 3 deep action must read '120개 한눈에 보기' and link to /all/")
     if '<a class="ob-chip" href="/guide/">꿀팁 노트</a>' not in index_text:
         rep.err("onboard_tour: step 4 must link to /guide/")
-    if '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>' not in index_text:
-        rep.err("onboard_tour: step 4 must link to telegram price discount alerts")
+    if '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">할인 알림 받기</a>' not in index_text:
+        rep.err("onboard_tour: step 4 must link to telegram discount alerts with label '할인 알림 받기'")
     if 'id="onboardModal"' in index_text and re.search(r'setTimeout\([^)]*openOnboard', index_text):
         rep.err("onboard_tour: tour must never auto-open on a timer")
 
@@ -854,8 +891,10 @@ def check_site(rep: Report, data: dict):
         rep.err("nav_min: header right order must be 꿀팁 노트 button → 찜 button")
     rep.ok("onboard_tour: #guideStartBtn = permanent large dark CTA (하루픽이 처음이신가요? / 고민 줄이는 법, 30초면 충분해요 → · "
            "no .is-mini / no '사용법 다시 보기' · hp_onboard_done stored) + "
-           "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, "
-           "/all/, /guide/ 꿀팁 노트, telegram chips, skip/prev/next/start) · click-only (no auto popup); "
+           "#onboardModal 4 steps in plain beginner words (1/4 고민될 땐, 딱 2개만 비교해요 · 2/4 싫은 건 먼저 빼고 보세요 · "
+           "3/4 한눈에 보고 편한 곳에서 사세요 · 4/4 돈 아끼는 도구도 같이 써요 · no hard words) + progress bar + "
+           "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
+           "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
            "nav_min: cat-nav = 3 tabs (전체 메뉴·홈·제품 전체 보기 · 베스트 탭 제거 · #navBest JS null-guarded) + header 꿀팁 노트 button + "
            "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림) "
            "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
