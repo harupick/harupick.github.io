@@ -6,7 +6,9 @@
 <script>
 var p = new URLSearchParams(location.search);
 var w = Number(p.get('w')||390), h = Number(p.get('h')||844), u = p.get('u')||'/';
+var sb = p.get('sb') === '1';
 var f = document.getElementById('f');
+if(sb) f.setAttribute('sandbox', 'allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox');
 f.style.width = w + 'px'; f.style.height = h + 'px'; f.src = u;
 document.title = 'Harupick preview ' + w + 'px ' + u;
 </script></body></html>
