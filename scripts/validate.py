@@ -854,7 +854,7 @@ def check_site(rep: Report, data: dict):
         'no.textContent = String(i + 1)', 'rv.textContent = "리뷰 " + commaNum(rev) + "개"',
         'src.querySelector("a.p-detail")',
         'bestMeta.textContent = "리뷰 수 기준 TOP 10 · 카테고리 대표 10종"',
-        'cloneCard(id, { rank: i + 1 })', 'else if(goto.dataset.gotoBest){ goBest(); }',
+        'cloneCard(id, { rank: i + 1 })', 'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
         "hp-shared-img", "startViewTransition", "view-transition-name",
         "cubic-bezier(0.22, 1, 0.36, 1)", "prefers-reduced-motion: reduce",
         "hp-fade-in", "hpFadeIn",

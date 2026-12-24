@@ -9630,7 +9630,7 @@
       if(goto.dataset.gotoTab){ setTab(goto.dataset.gotoTab); }
       else if(goto.dataset.gotoChip){ setChip(goto.dataset.gotoChip); }
       else if(goto.dataset.gotoSort){ goSort(goto.dataset.gotoSort); }
-      else if(goto.dataset.gotoBest){ goBest(); }
+      else if(goto.hasAttribute("data-goto-best")){ goBest(); }
       return;
     }
     const oba = e.target.closest("[data-ob-action]");
