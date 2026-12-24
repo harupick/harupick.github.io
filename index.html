@@ -4033,9 +4033,82 @@
     .cat-nav { justify-content: space-between; gap: 0; overflow-x: visible; padding-left: 2px; padding-right: 2px; margin-left: 0; margin-right: 0; }
   }
 
+  /* ============ v10: 초심플 홈 (헤더 꿀팁 노트 · 단일 버튼 · 베스트 탭) ============ */
+  .head-guide {
+    display: inline-flex; align-items: center; justify-content: center; height: 30px; padding: 0 11px;
+    border-radius: 4px; border: 1px solid var(--ink); background: #fff; color: var(--ink);
+    font-size: 11.5px; font-weight: 700; letter-spacing: -.02em; text-decoration: none;
+    white-space: nowrap; flex-shrink: 0; transition: background .15s, color .15s, border-color .15s;
+  }
+  .head-guide:hover { background: var(--ink); color: #fff; }
+  @media (max-width: 520px) {
+    .head-guide { height: 32px; padding: 0 9px; font-size: 11px; }
+  }
+  @media (max-width: 380px) {
+    .head-guide { padding: 0 8px; }
+  }
+
+  /* home-mode: 홈에서는 초심플 본문·법정 고지·푸터만 (필터바·선반·채널·앱바 숨김) */
+  body.home-mode #filterBar,
+  body.home-mode #shelvesView,
+  body.home-mode #bestView { display: none !important; }
+  body.home-mode .channels,
+  body.home-mode .appbar { display: none !important; }
+  @media (max-width: 768px) {
+    body.home-mode .wrap { padding-bottom: 40px; }
+  }
+
+  /* 홈 단일 시작 버튼 */
+  .home-start {
+    display: flex; align-items: center; justify-content: center;
+    min-height: clamp(300px, 48vh, 460px); padding: 28px 0 36px;
+  }
+  .guide-start {
+    display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; max-width: 420px; min-height: 132px; padding: 26px 22px; margin: 0;
+    border: 1px solid var(--ink); border-radius: 6px; background: #fff; color: var(--ink);
+    text-align: center; cursor: pointer; box-shadow: 0 1px 2px rgba(20,20,20,.04);
+    transition: background .16s, color .16s, border-color .16s, transform .06s;
+  }
+  .guide-start:hover { background: var(--ink); color: #fff; }
+  .guide-start:active { transform: scale(.985); }
+  .guide-start:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .gs-main { font-size: 19px; font-weight: 700; letter-spacing: -.035em; line-height: 1.35; color: inherit; }
+  .gs-sub { margin-top: 0; font-size: 13px; font-weight: 500; letter-spacing: -.01em; line-height: 1.5; color: var(--sub); }
+  .guide-start:hover .gs-sub { color: rgba(255,255,255,.78); }
+  .guide-start.is-mini {
+    min-height: 0; width: auto; max-width: none; padding: 12px 22px; margin: 0;
+    border-color: var(--line); background: #fff; color: var(--ink);
+  }
+  .guide-start.is-mini .gs-main { font-size: 13px; font-weight: 600; letter-spacing: -.02em; color: var(--ink); }
+  .guide-start.is-mini:hover { background: var(--canvas); color: var(--ink); }
+  .guide-start.is-mini:hover .gs-main { color: var(--ink); }
+  .guide-start .gs-sub[hidden] { display: none; }
+  @media (max-width: 520px) {
+    .home-start { min-height: clamp(260px, 44vh, 380px); padding: 22px 0 30px; }
+    .guide-start { min-height: 124px; padding: 24px 18px; }
+    .gs-main { font-size: 17.5px; }
+    .gs-sub { font-size: 12.5px; }
+  }
+
+  /* 베스트 탭: BEST 6 (홈에서 이동) */
+  #bestView { gap: 14px; margin: 0 0 28px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
+  #bestView .sec-head { margin-bottom: 0; }
+  #bestView .sec-head h2 { font-size: 19px; font-weight: 700; letter-spacing: -.04em; }
+  #bestView .sec-sub { margin-top: 3px; font-size: 12px; color: var(--sub); font-weight: 500; }
+  #bestView .more-btn { font-size: 12px; font-weight: 600; color: var(--accent-ink); padding: 6px 0; }
+
+  /* 오늘의 맞대결: 요청 시에만 표시 */
+  .hero-head-tools { display: flex; align-items: center; gap: 8px; }
+  .hero-close {
+    height: 30px; padding: 0 10px; border: 1px solid var(--line); border-radius: 4px;
+    background: #fff; color: var(--sub); font-size: 11.5px; font-weight: 600; white-space: nowrap;
+  }
+  .hero-close:hover { border-color: var(--ink); color: var(--ink); }
+
 </style>
 </head>
-<body>
+<body class="home-mode">
 
 <header class="site-head">
   <div class="head-inner">
@@ -4048,7 +4121,7 @@
         </span>
       </a>
       <div class="head-actions">
-        <a class="head-link hide-sm" href="#disclosure">제휴 고지 ↓</a>
+        <a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>
         <button class="saved-pill" id="savedNavBtn" type="button"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg> <span class="saved-label">찜</span> <b id="savedCnt">0</b></button>
       </div>
     </div>
@@ -4069,7 +4142,6 @@
       <button class="nav-tab active" type="button" data-tab="home">홈</button>
       <button class="nav-tab" id="navBest" type="button">베스트</button>
       <a class="nav-tab nav-all-link" href="/all/">전체 보기</a>
-      <a class="nav-tab nav-guide-link" href="/guide/">꿀팁 노트</a>
     </nav>
   </div>
 </header>
@@ -4079,26 +4151,9 @@
   <p class="top-disclosure" id="topDisclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.</p>
 <!-- BUILD:TOP_DISCLOSURE_END -->
 
-  <!-- v8: minimal intro line + tool dock -->
-  <section class="intro-strip" id="introStrip" aria-label="하루픽 소개">
-    <div class="intro-head">
-      <p class="intro-title">단점까지 따져 고르는 가성비 비교</p>
-      <p class="intro-stats"><strong>상품 <!--BUILD:COUNT:products-->100<!--/BUILD:COUNT:products-->종</strong> · 정보 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편 · <span class="ls-live" id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:total-->104<!--/BUILD:COUNT:total-->개</span> · <a class="intro-all-link" href="/all/">전체 보기 →</a></p>
-      <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
-    </div>
-    <div class="tool-dock" id="toolDock" role="group" aria-label="하루픽 도구">
-      <div class="dock-grid">
-        <button class="dock-btn" type="button" data-pass-filter aria-label="상황·패스 필터로 이동"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg><span class="dock-name">패스 필터</span></button>
-        <button class="dock-btn" type="button" data-open-calc aria-label="전기세 계산기 열기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span class="dock-name">전기세 계산</span></button>
-        <a class="dock-btn" href="/guide/" aria-label="알아두면 좋은 꿀팁 노트 보기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span class="dock-name">꿀팁 노트</span></a>
-        <button class="dock-btn" type="button" data-open-compare aria-label="찜 비교 열기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="dock-name">찜 비교</span></button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Hero · 오늘의 맞대결 (가로 스와이프 캐러셀: KST 날짜 시드 7개 맞대결, JS가 전체 렌더 · 아래는 2026-12-23 정적 폴백) -->
-  <section class="hero-wrap" id="heroSection" aria-label="오늘의 맞대결">
-    <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><span class="hero-head-hint">7일 순환</span></div>
+  <!-- Hero · 오늘의 맞대결 (홈에서는 숨김 · 튜토리얼 `맞대결 보기`/전체 메뉴에서만 표시) -->
+  <section class="hero-wrap hidden" id="heroSection" aria-label="오늘의 맞대결">
+    <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><div class="hero-head-tools"><span class="hero-head-hint">7일 순환</span><button class="hero-close" id="heroClose" type="button">홈으로</button></div></div>
     <div class="hero" id="heroCard">
       <div class="hero-track" id="heroTrack" role="group" aria-label="오늘의 맞대결 — 좌우로 넘겨 보세요" tabindex="0">
         <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="humidifier-rd210,airpurifier-samsung" aria-roledescription="slide" aria-label="오늘의 맞대결">
@@ -4140,7 +4195,7 @@
   </section>
 
   <!-- Quick filter bar -->
-  <section id="filterBar" aria-label="빠른 필터">
+  <section id="filterBar" class="hidden" aria-label="빠른 필터">
     <div class="loc-row hidden" id="locRow">
       <button class="loc-chip" id="locChip" type="button" aria-live="polite">현재: 전체 상품 · <b>× 해제</b></button>
     </div>
@@ -4186,92 +4241,22 @@
     <button type="button" id="resetFilter">홈으로 돌아가기</button>
   </div>
 
-  <!-- ================= HOME CURATION (JS clones canonical cards) ================= -->
+  <!-- ================= BEST tab: BEST 6 (moved from home) ================= -->
+  <section class="home-view best-view hidden" id="bestView" aria-label="인기 베스트">
+    <div class="sec-head">
+      <div>
+        <h2 id="homeBestTitle">인기 베스트</h2>
+        <p class="sec-sub" id="homeBestMeta">매일 갱신</p>
+      </div>
+      <button class="more-btn" type="button" data-goto-sort="reviews">리뷰순 전체 →</button>
+    </div>
+    <div class="p-grid shop home-rail" id="homeBest"></div>
+  </section>
+
+  <!-- ================= HOME (ultra-simple · single guide button only) ================= -->
   <div class="home-view hidden" id="homeView">
-
-    <!-- Browse by category -->
-    <section class="home-sec cat-sec" aria-labelledby="catGridTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="catGridTitle">카테고리</h2>
-          <p class="sec-sub"><!--BUILD:COUNT:categories-->13<!--/BUILD:COUNT:categories-->개 · 탭 한 번에 모아 보기</p>
-        </div>
-      </div>
-      <div class="cat-grid" id="catGrid"></div>
-      <button class="see-all" type="button" data-goto-tab="all">전체 <!--BUILD:COUNT:total-->104<!--/BUILD:COUNT:total-->개 한 번에 보기 →</button>
-    </section>
-
-    <!-- Best 6: KST 날짜 시드로 리뷰 3,000건 이상 상위 풀에서 매일 서로 다른 카테고리 6종 -->
-    <section class="home-sec" aria-labelledby="homeBestTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="homeBestTitle">인기 베스트</h2>
-          <p class="sec-sub" id="homeBestMeta">매일 갱신</p>
-        </div>
-        <button class="more-btn" type="button" data-goto-sort="reviews">리뷰순 전체 →</button>
-      </div>
-      <div class="p-grid shop home-rail" id="homeBest"></div>
-    </section>
-
-    <!-- v7: 최근 본 상품 -->
-    <section class="recent-strip" id="recentStrip" aria-label="최근 본 상품" hidden>
-      <div class="rs-head">
-        <span class="rs-title">최근 본 상품</span>
-        <button class="rs-clear" id="recentClear" type="button">기록 지우기</button>
-      </div>
-      <div class="rs-track" id="recentTrack"></div>
-    </section>
-
-    <!-- Editor picks 4 -->
-    <section class="home-sec" aria-labelledby="homePicksTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="homePicksTitle">에디터 추천</h2>
-          <p class="sec-sub">가성비·가격대 밸런스 4종</p>
-        </div>
-      </div>
-      <div class="p-grid picks home-rail" id="homePicks"></div>
-    </section>
-
-    <!-- Info magazine highlights -->
-    <section class="home-sec" aria-labelledby="homeInfoTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="homeInfoTitle">돈 아끼는 정보</h2>
-          <p class="sec-sub">제휴 링크 없는 글 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편</p>
-        </div>
-        <button class="more-btn" type="button" data-goto-tab="info">정보 글 모아보기 →</button>
-      </div>
-      <div class="p-grid doc home-rail" id="homeInfo"></div>
-      <p class="rel-line">
-        <span class="rel-k">글 ↔ 상품 바로가기</span>
-        <button class="rel-chip" type="button" data-open="info-heating">난방비 절약 글</button><span class="rel-arrow">→</span><button class="rel-chip" type="button" data-goto-cat="winter">난방·계절가전 <!--BUILD:CAT:winter-->9<!--/BUILD:CAT:winter-->종</button>
-        <button class="rel-chip" type="button" data-open="info-standby">대기전력·전기세 글</button><span class="rel-arrow">→</span><button class="rel-chip" type="button" data-goto-cat="cleaning">청소·세탁 <!--BUILD:CAT:cleaning-->7<!--/BUILD:CAT:cleaning-->종</button>
-      </p>
-    </section>
-
-    <!-- Seasonal promo banners -->
-    <section class="promo-sec" aria-label="기획전">
-      <div class="promo-track">
-        <button type="button" class="promo promo-winter" data-goto-tab="winter">
-          <span class="promo-kicker">겨울 기획</span>
-          <span class="promo-title">겨울 난방비·전기세<br>절약 기획전</span>
-          <span class="promo-desc">보일러 부담 덜어 주는 난방·가습·공기청정 <!--BUILD:CAT:winter-->9<!--/BUILD:CAT:winter-->종 + 절약 가이드</span>
-          <span class="promo-cta">겨울템 보기 →</span>
-        </button>
-        <button type="button" class="promo promo-under20" data-goto-chip="low">
-          <span class="promo-kicker">2만 원 이하</span>
-          <span class="promo-title">2만 원 이하<br>가성비 꿀템 모음</span>
-          <span class="promo-desc">샤워기·방한장갑·캠핑랜턴·생수까지 2만 원 이하만 모아 보기</span>
-          <span class="promo-cta">꿀템만 보기 →</span>
-        </button>
-        <button type="button" class="promo promo-reviews" data-goto-sort="reviews">
-          <span class="promo-kicker">리뷰 5,000+</span>
-          <span class="promo-title">리뷰 5,000개+<br>검증 베스트</span>
-          <span class="promo-desc">리뷰 5천 개 넘는 스테디셀러가 먼저 보이도록 인기순 정렬</span>
-          <span class="promo-cta">인기순으로 보기 →</span>
-        </button>
-      </div>
+    <section class="home-start" aria-label="하루픽 시작">
+      <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
     </section>
   </div>
 
@@ -6871,7 +6856,10 @@
     </div>
     <div class="menu-body" id="menuBody"></div>
     <div class="menu-links" aria-label="빠른 이동">
+      <button class="menu-link" type="button" data-menu-hero>오늘의 맞대결</button>
       <button class="menu-link" type="button" data-menu-pass>패스 필터</button>
+      <button class="menu-link" type="button" data-menu-calc>전기세 계산</button>
+      <button class="menu-link" type="button" data-menu-compare>찜 비교</button>
       <a class="menu-link" href="/all/">전체 상품 한눈에</a>
       <a class="menu-link" href="/guide/">꿀팁 노트</a>
       <a class="menu-link" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>
@@ -7096,6 +7084,7 @@
   const hero = $("#heroSection");
   const homeView = $("#homeView");
   const shelvesView = $("#shelvesView");
+  const bestView = $("#bestView");
   const emptyBox = $("#emptyBox");
   const filterBar = $("#filterBar");
   const q = $("#q");
@@ -7148,6 +7137,7 @@
   let activeChip = "all";
   let activeGroup = null;
   let bestMode = false;
+  let heroOpen = false;
   let currentDetailId = null;
   let compareOpen = false;
   let sharedCompareIds = null;
@@ -7674,17 +7664,22 @@
     syncFchips();
     const kw = q.value.trim();
     const homeMode = isHomeMode();
+    if(!homeMode) heroOpen = false;
+    const showHero = homeMode && heroOpen;
+    const showBest = bestMode && !kw && activeChip === "all" && sitSel.size === 0 && passSel.size === 0;
     document.body.classList.toggle("home-mode", homeMode);
-    hero.classList.toggle("hidden", !homeMode);
-    homeView.classList.toggle("hidden", !homeMode);
+    hero.classList.toggle("hidden", !showHero);
+    homeView.classList.toggle("hidden", !homeMode || heroOpen);
+    bestView.classList.toggle("hidden", !showBest);
+    filterBar.classList.toggle("hidden", homeMode);
     shelvesView.classList.toggle("hidden", homeMode);
     locRow.classList.toggle("hidden", homeMode);
 
     if(homeMode){
       emptyBox.classList.add("hidden");
-      resultCount.textContent = "전체 " + cards.length + "개";
-      activeSummary.textContent = "홈 큐레이션";
-      hpFadeIn(homeView);
+      if(resultCount) resultCount.textContent = "전체 " + cards.length + "개";
+      if(activeSummary) activeSummary.textContent = "홈 큐레이션";
+      if(!heroOpen) hpFadeIn(homeView);
       return;
     }
     const locText = locationText() || "전체 상품";
@@ -7712,8 +7707,8 @@
     if(passSel.size) parts.push("제외: " + Array.from(passSel).map(x => PASS_LABEL[x] || x).join("·"));
     if(kw) parts.push('"' + kw + '" 검색');
     if(sortSel.value !== "recommended") parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
-    resultCount.textContent = "조건 충족 " + visible + "개 · 전체 " + cards.length + "개";
-    activeSummary.textContent = parts.length ? parts.join(" · ") : "전체 상품";
+    if(resultCount) resultCount.textContent = "조건 충족 " + visible + "개 · 전체 " + cards.length + "개";
+    if(activeSummary) activeSummary.textContent = parts.length ? parts.join(" · ") : "전체 상품";
     hpFadeIn(shelvesView);
   }
   function setNav(){
@@ -7748,7 +7743,7 @@
     filterFlashTimer = setTimeout(() => filterBar.classList.remove("is-flash"), 1800);
   }
   function setTab(tab){
-    bestMode = false; activeGroup = null;
+    bestMode = false; activeGroup = null; heroOpen = false;
     if(tab === "home"){ activeChip = "all"; sitSel.clear(); passSel.clear(); setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
     activeTab = tab;
     setNav();
@@ -7759,15 +7754,25 @@
   function gotoCategory(key){
     if(!CAT_NAME[key]) return;
     bestMode = false; activeGroup = null; activeTab = key; activeChip = "all";
+    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
+  function scrollToBest(){
+    requestAnimationFrame(() => {
+      if(!bestView) return;
+      const h = headEl ? headEl.offsetHeight : 0;
+      const y = bestView.getBoundingClientRect().top + window.scrollY - h - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+    });
+  }
   function goBest(){
     bestMode = true; activeGroup = null; activeTab = "all"; activeChip = "all";
+    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "reviews";
-    applySort(); setNav(); applyFilter(); scrollToResults();
+    applySort(); setNav(); applyFilter(); scrollToBest();
   }
   function setGroup(key){
     if(!GROUPS.some(g => g.key === key)) return;
@@ -7810,10 +7815,11 @@
     if(!isHomeMode()) scrollToResults();
   }
   function goSort(mode){
-    bestMode = (mode === "reviews");
+    bestMode = false;
     activeGroup = null;
     activeTab = "all";
     activeChip = "all";
+    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI();
     q.value = "";
@@ -7825,6 +7831,7 @@
   }
   function resetAll(){
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
+    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
@@ -8023,6 +8030,27 @@
     const h = headEl ? headEl.offsetHeight : 0;
     const y = hero.getBoundingClientRect().top + window.scrollY - h - 12;
     window.scrollTo({ top: Math.max(0, y), behavior: vtReducedMotion() ? "auto" : "smooth" });
+  }
+  function openHero(){
+    bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
+    sitSel.clear(); passSel.clear();
+    setChipUI(); q.value = ""; sortSel.value = "recommended";
+    heroOpen = true;
+    applySort(); setNav(); applyFilter();
+    requestAnimationFrame(() => scrollToHero());
+  }
+  function closeHero(){
+    heroOpen = false;
+    setNav(); applyFilter();
+    window.scrollTo({ top: 0, behavior: vtReducedMotion() ? "auto" : "smooth" });
+  }
+  function showPassFilter(){
+    bestMode = false; activeGroup = null; activeTab = "all"; activeChip = "all";
+    heroOpen = false;
+    sitSel.clear(); passSel.clear();
+    setChipUI(); q.value = ""; sortSel.value = "recommended";
+    applySort(); setNav(); applyFilter();
+    requestAnimationFrame(() => scrollToPassFilter());
   }
 
   /* ---------- Detail sheet ---------- */
@@ -8337,6 +8365,8 @@
   });
   if(cmpCopy) cmpCopy.addEventListener("click", copyCompareLink);
   if(guideStartBtn) guideStartBtn.addEventListener("click", openOnboard);
+  const heroCloseBtn = $("#heroClose");
+  if(heroCloseBtn) heroCloseBtn.addEventListener("click", closeHero);
   if(onboardPrev) onboardPrev.addEventListener("click", () => renderOnboard(onboardIdx - 1));
   if(onboardNext) onboardNext.addEventListener("click", () => {
     if(onboardIdx >= ONBOARD_TOTAL - 1) finishOnboard(); else renderOnboard(onboardIdx + 1);
@@ -8366,13 +8396,19 @@
     const oba = e.target.closest("[data-ob-action]");
     if(oba){
       const act = oba.dataset.obAction;
-      if(act === "hero"){ closeModal(onboardModal); scrollToHero(); }
-      else if(act === "filter"){ closeModal(onboardModal); scrollToPassFilter(); }
+      if(act === "hero"){ closeModal(onboardModal); openHero(); }
+      else if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }
       else if(act === "calc"){ closeModal(onboardModal); openCalcModal(); }
       return;
     }
     const mp = e.target.closest("[data-menu-pass]");
-    if(mp){ e.preventDefault(); const mm = mp.closest(".modal"); if(mm) closeModal(mm); scrollToPassFilter(); return; }
+    if(mp){ e.preventDefault(); const mm = mp.closest(".modal"); if(mm) closeModal(mm); showPassFilter(); return; }
+    const mh = e.target.closest("[data-menu-hero]");
+    if(mh){ e.preventDefault(); const mm = mh.closest(".modal"); if(mm) closeModal(mm); openHero(); return; }
+    const mc = e.target.closest("[data-menu-calc]");
+    if(mc){ e.preventDefault(); const mm = mc.closest(".modal"); if(mm) closeModal(mm); openCalcModal(); return; }
+    const mcmp = e.target.closest("[data-menu-compare]");
+    if(mcmp){ e.preventDefault(); const mm = mcmp.closest(".modal"); if(mm) closeModal(mm); openCompareModal(); return; }
     const closer = e.target.closest("[data-close]");
     if(closer){ const m = closer.closest(".modal"); if(m) closeModal(m); return; }
     const heroCmp = e.target.closest("[data-hero-cmp]");

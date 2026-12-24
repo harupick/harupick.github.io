@@ -18,9 +18,10 @@
   8. JSON-LD · 카운트 · 멀티스토어 버튼 · 가격 변동 시그널 · 제휴 고지 일관성
   9. sitemap.xml 유효성 · 실제 파일 매핑
  10. build.py --check (data/products.json → 생성 파일 동기화 여부)
- 11. 홈 다이어트 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 툴 도크 4칸(패스 필터·전기세 계산·
-     꿀팁 노트·찜 비교), 제거된 3초 추천 퀴즈(#finderSection)와 오늘의 추천 4선 없음,
-     전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅 존재
+ 11. 홈 초심플 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼,
+     #homeView는 단일 핵심 버튼(#guideStartBtn)만 · 툴 도크/인트로/카테고리/BEST 6/추천/기획전/최근 본 상품 없음,
+     BEST 6(#homeBest)는 베스트 탭(#bestView)으로 이동 보존, 히어로(#heroSection)는 숨김 보존(메뉴/튜토리얼로 열림),
+     전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅(#filterBar/is-flash) · 메뉴 드로어 바로가기 존재
  12. BEST 6 매일 갱신 + Shared element 전환 보호: KST 날짜 시드(mulberry32) 리뷰 3,000+ 풀,
      #homeBestMeta '매일 갱신', view-transition-name(hp-shared-img)·startViewTransition·
      prefers-reduced-motion 비활성화·hp-fade-in(0.18s) 훅 존재, 고정 BEST_IDS 제거
@@ -30,7 +31,7 @@
  14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(하루픽이 처음이신가요? →
      사용법 다시 보기 축소, hp_onboard_done) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 5탭(전체 메뉴·홈·베스트·전체 보기·꿀팁 노트)
+     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·전체 보기) + 헤더 꿀팁 노트
 """
 from __future__ import annotations
 
@@ -494,13 +495,13 @@ def check_all_page(rep: Report, data: dict):
         rep.err("all page: affiliate disclosure must appear both top and bottom")
     if text.count('aria-pressed=') < 4:
         rep.err("all page: toggle chips / view switch aria-pressed hooks missing")
-    # 홈 → /all/ 링크 (cat-nav · intro-stats · footer)
+    # 홈 → /all/ 링크 (cat-nav '전체 보기' 탭 · 메뉴 드로어 · 푸터)
     index_text = (ROOT / "index.html").read_text(encoding="utf-8")
     home_links = index_text.count('href="/all/"')
     if home_links < 2:
         rep.err(f"home does not link to /all/ enough times: href=\"/all/\" x{home_links}")
-    if "전체 보기 →" not in index_text:
-        rep.err("home missing '전체 보기 →' link text for /all/")
+    if 'href="/all/">전체 보기</a>' not in index_text:
+        rep.err("home missing cat-nav '전체 보기' link text for /all/")
     rep.ok(f"all_page: fetch('/data/products.json') dynamic render (list/card), v9 tokens, disclosures top+bottom, "
            f"search/category/sort/toggle/view hooks, forbidden 0, home /all/ links={home_links}")
 
@@ -553,7 +554,7 @@ def check_site(rep: Report, data: dict):
         if s not in index_text:
             rep.err(f"protected element missing in index.html: {s}")
 
-    # 홈 다이어트 보호: 헤더 EN/中文 없음 + 푸터 EN/中文 있음, 툴 도크 4칸, 제거된 퀴즈·오늘의 추천 4선 없음, 전기세 계산 모달
+    # 홈 초심플 보호: 헤더 오른쪽 꿀팁 노트 + 찜 · EN/中文은 푸터만 · #homeView 단일 버튼 · BEST 6는 베스트 탭(#bestView)
     head_m = re.search(r'<header class="site-head">.*?</header>', index_text, re.S)
     if not head_m:
         rep.err("home diet: header.site-head not found")
@@ -561,6 +562,22 @@ def check_site(rep: Report, data: dict):
         head_html = head_m.group(0)
         if "lang-switch" in head_html or 'href="/en/"' in head_html or 'href="/zh/"' in head_html:
             rep.err("home diet: header must not carry EN/ZH language links (moved to footer)")
+        actions_m = re.search(r'<div class="head-actions">(.*?)</div>', head_html, re.S)
+        if not actions_m:
+            rep.err("home diet: header .head-actions not found")
+        else:
+            actions_html = actions_m.group(1)
+            guide_btn = '<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>'
+            if guide_btn not in actions_html:
+                rep.err("home diet: header right must carry the 꿀팁 노트 → /guide/ button")
+            if 'id="savedNavBtn"' not in actions_html or 'id="savedCnt"' not in actions_html:
+                rep.err("home diet: header right must keep the ♡ saved button (#savedNavBtn/#savedCnt)")
+            if "<a " in actions_html.replace(guide_btn, ""):
+                rep.err("home diet: header .head-actions must only carry 꿀팁 노트 + 찜 buttons")
+            if actions_html.count("<button") != 1:
+                rep.err("home diet: header .head-actions must render exactly one button (찜)")
+        if 'href="#disclosure"' in head_html:
+            rep.err("home diet: old 제휴 고지 header link must be removed")
     foot_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
     if not foot_m:
         rep.err("home diet: footer.site-foot not found")
@@ -569,30 +586,58 @@ def check_site(rep: Report, data: dict):
         for href, label in (('href="/en/"', "English"), ('href="/zh/"', "中文")):
             if href not in foot_html or label not in foot_html:
                 rep.err(f"home diet: footer missing language link {label} ({href})")
-    dock_start = index_text.find('id="toolDock"')
-    dock_end = index_text.find("</section>", dock_start) if dock_start != -1 else -1
-    if dock_start == -1 or dock_end == -1:
-        rep.err("home diet: tool dock not found")
-    else:
-        dock_html = index_text[dock_start:dock_end]
-        names = re.findall(r'<span class="dock-name">([^<]+)</span>', dock_html)
-        if names != ["패스 필터", "전기세 계산", "꿀팁 노트", "찜 비교"]:
-            rep.err(f"home diet: tool dock 4 cells mismatch: {names}")
-        if len(re.findall(r'class="dock-btn', dock_html)) != 4:
-            rep.err("home diet: tool dock must render exactly 4 buttons")
-        for need in ("data-pass-filter", "data-open-calc", 'href="/guide/"', "data-open-compare"):
-            if need not in dock_html:
-                rep.err(f"home diet: tool dock missing action {need}")
-        if "data-goto-finder" in dock_html:
-            rep.err("home diet: tool dock still points to removed finder quiz")
-    for gone in ('id="finderSection"', 'id="finderMatch"', 'id="todayPick"', "오늘의 추천 4선", "3초 추천", "data-goto-finder", "hpTodayPick"):
+
+    for gone in ('id="introStrip"', 'id="toolDock"', 'id="catGrid"', 'id="homePicks"', 'id="homeInfo"',
+                 'id="recentStrip"', 'class="promo-sec"', "단점까지 따져 고르는 가성비 비교</p>",
+                 'id="finderSection"', 'id="finderMatch"', 'id="todayPick"', "오늘의 추천 4선", "3초 추천",
+                 "data-goto-finder", "hpTodayPick"):
         if gone in index_text:
-            rep.err(f"home diet: removed element still present: {gone}")
-    for need in ('id="calcModal"', 'id="finderCalc"', 'id="filterBar"', "is-flash", "scrollToPassFilter", "openCalcModal"):
+            rep.err(f"home diet: removed home element still present: {gone}")
+
+    hv_m = re.search(r'<div class="home-view hidden" id="homeView">(.*?)</div>\s*\n\s*<!-- =+ ALL CANONICAL CARDS', index_text, re.S)
+    hv_html = ""
+    if not hv_m:
+        rep.err("home diet: ultra-simple #homeView block not found")
+    else:
+        hv_html = hv_m.group(1)
+        if hv_html.count("<button") != 1 or hv_html.count('id="guideStartBtn"') != 1:
+            rep.err("home diet: #homeView must render exactly one button (#guideStartBtn)")
+        for gone in ('class="p-card"', 'id="homeBest"', 'id="catGrid"', 'class="tool-dock"',
+                     'id="recentStrip"', 'class="promo', "home-sec", 'id="homeBestMeta"', 'id="homePicks"', 'id="homeInfo"'):
+            if gone in hv_html:
+                rep.err(f"home diet: #homeView must contain only the single guide button (found {gone})")
+        if 'class="home-start"' not in hv_html:
+            rep.err("home diet: #homeView must center the single button in .home-start")
+        if 'id="guideStartMain"' not in hv_html or 'id="guideStartSub"' not in hv_html:
+            rep.err("home diet: #homeView single button must keep #guideStartMain/#guideStartSub")
+
+    best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', index_text, re.S)
+    if not best_m:
+        rep.err("home diet: #bestView (BEST 6 moved from home) not found")
+    else:
+        best_html = best_m.group(1)
+        for need in ('id="homeBestTitle"', 'id="homeBestMeta"', 'id="homeBest"'):
+            if need not in best_html:
+                rep.err(f"home diet: #bestView missing BEST 6 hook: {need}")
+        if 'class="home-view best-view hidden"' not in best_m.group(0):
+            rep.err("home diet: #bestView must be hidden by default (home-view best-view hidden)")
+    if 'id="homeBest"' in hv_html:
+        rep.err("home diet: BEST 6 must live in #bestView, not #homeView")
+    for need in ('id="calcModal"', 'id="finderCalc"', 'id="filterBar"', "is-flash", "scrollToPassFilter", "openCalcModal",
+                 'id="heroSection"', "function openHero(", "function closeHero(", "function showPassFilter(",
+                 "function scrollToBest(", "function goBest()", "data-menu-hero", "data-menu-pass",
+                 "data-menu-calc", "data-menu-compare", "openCompareModal", 'id="heroClose"'):
         if need not in index_text:
-            rep.err(f"home diet: tool element missing: {need}")
-    rep.ok("home_diet: header EN/ZH removed, footer EN/ZH present, dock=4 (패스 필터·전기세 계산·꿀팁 노트·찜 비교), "
-           "quiz/todayPick removed, calc modal + pass-filter flash hooks present")
+            rep.err(f"home diet: preserved function/hook missing: {need}")
+    if not re.search(r'<section class="hero-wrap hidden" id="heroSection"', index_text):
+        rep.err("home diet: #heroSection must stay in DOM but hidden by default (revealed via menu/tutorial)")
+    if "body.home-mode #filterBar" not in index_text or "body.home-mode #shelvesView" not in index_text:
+        rep.err("home diet: home-mode CSS must hide #filterBar/#shelvesView")
+    if not re.search(r'<body class="home-mode">', index_text):
+        rep.err("home diet: <body> must start in home-mode (no flash of shelves/filter)")
+    rep.ok("home_diet: header right = 꿀팁 노트(/guide/) + 찜 only (EN/ZH only in footer), #homeView = single #guideStartBtn, "
+           "intro/dock/category/BEST6/picks/info/promo/recent removed from home, BEST 6 preserved in 베스트 탭 #bestView, "
+           "hero hidden by default (openHero/showPassFilter/closeHero · menu shortcuts · calc modal · filter flash hooks kept)")
 
     # 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호
     for need in (
@@ -614,6 +659,10 @@ def check_site(rep: Report, data: dict):
         rep.err("onboard_tour: #guideStartBtn click must open the tour")
     if len(re.findall(r"openOnboard\(", index_text)) != 1 or len(re.findall(r"\bopenOnboard\b", index_text)) != 2:
         rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn (no auto popup)")
+    if 'if(act === "hero"){ closeModal(onboardModal); openHero(); }' not in index_text:
+        rep.err("onboard_tour: step 1 '맞대결 보기' must open the hidden hero (#heroSection)")
+    if 'if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }' not in index_text:
+        rep.err("onboard_tour: step 2 '필터 써 보기' must switch to #shelvesView + #filterBar")
     if not re.search(r'<a class="ob-action" href="/all/">전체 상품 보기</a>', index_text):
         rep.err("onboard_tour: step 3 deep action must link to /all/")
     if '<a class="ob-chip" href="/guide/">꿀팁 노트</a>' not in index_text:
@@ -628,25 +677,30 @@ def check_site(rep: Report, data: dict):
         rep.err("nav_min: .cat-nav not found")
     else:
         nav_html = nav_m.group(1)
-        if nav_html.count('class="nav-tab') != 5:
-            rep.err(f"nav_min: .cat-nav must show exactly 5 tabs (found {nav_html.count('class=.nav-tab')})")
-        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">전체 보기</a>', 'href="/guide/">꿀팁 노트</a>'):
+        if nav_html.count('class="nav-tab') != 4:
+            rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=.nav-tab')})")
+        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">전체 보기</a>'):
             if need not in nav_html:
                 rep.err(f"nav_min: required top-nav item missing: {need}")
-        for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"'):
+        for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"',
+                     'href="/guide/"', "꿀팁 노트"):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
-    for need in ('id="menuBody"', "data-menu-pass", 'class="menu-link" href="/all/"', 'class="menu-link" href="/guide/">꿀팁 노트</a>'):
+    for need in ('id="menuBody"', "data-menu-pass", 'class="menu-link" href="/all/"',
+                 'class="menu-link" href="/guide/">꿀팁 노트</a>', "data-menu-hero", "data-menu-calc", "data-menu-compare"):
         if need not in index_text:
             rep.err(f"nav_min: menu drawer shortcut missing: {need}")
-    rep.ok("onboard_tour: #guideStartBtn 2-line entry (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
-           "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions, /all/, /guide/ 꿀팁 노트, telegram chips, "
-           "skip/prev/next/start) · click-only (no auto popup); nav_min: cat-nav = 5 tabs (전체 메뉴·홈·베스트·전체 보기·꿀팁 노트) + "
-           "menu drawer keeps 13 categories with filter/link shortcuts")
+    if not re.search(r'<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>.*?<button class="saved-pill" id="savedNavBtn"', index_text, re.S):
+        rep.err("nav_min: header right order must be 꿀팁 노트 button → 찜 button")
+    rep.ok("onboard_tour: #guideStartBtn single-button entry (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
+           "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, "
+           "/all/, /guide/ 꿀팁 노트, telegram chips, skip/prev/next/start) · click-only (no auto popup); "
+           "nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·전체 보기) + header 꿀팁 노트 button + "
+           "menu drawer keeps 13 categories with hero/pass-filter/calc/compare/link shortcuts")
 
     # BEST 6 매일 KST 날짜 시드 갱신 + Shared element 전환(View Transitions API) 보호
     for need in (
-        'id="homeBestMeta"', "매일 갱신",
+        'id="homeBestMeta"', "매일 갱신", 'id="bestView"', 'bestView.classList.toggle("hidden"',
         "renderHomeBest", "pickDailyBest", "hpBestPool", "mulberry32",
         "BEST_POOL_MIN_REVIEWS = 3000", "BEST_DAILY_COUNT = 6", "BEST_CAT_TOP",
         "window.hpBestToday", "window.hpBestFor",
@@ -662,7 +716,7 @@ def check_site(rep: Report, data: dict):
         rep.err("best6_vt: old fixed BEST subtitle still present")
     if not re.search(r'<p class="sec-sub" id="homeBestMeta">매일 갱신</p>', index_text):
         rep.err("best6_vt: #homeBestMeta static fallback text must be '매일 갱신'")
-    rep.ok("best6_vt: BEST 6 daily KST-seeded pool (reviews>=3000, distinct categories, mulberry32) + "
+    rep.ok("best6_vt: BEST 6 daily KST-seeded pool (reviews>=3000, distinct categories, mulberry32) shown in 베스트 탭 #bestView + "
            "shared element view transition (hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), "
            "reduced-motion disabled, hp-fade-in .18s) hooks present")
 
