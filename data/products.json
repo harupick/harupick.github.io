@@ -498,7 +498,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/768wqL2n",
         "price": null,
@@ -1355,7 +1355,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/5CW5c2Cb",
         "price": null,
@@ -1820,7 +1820,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "consumables",
@@ -4456,7 +4456,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/TyjsyyO6",
         "price": null,
@@ -5104,7 +5104,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/PHkR9Gzc",
         "price": null,
@@ -5166,7 +5166,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/3TPNCcGw",
         "price": null,
@@ -5869,7 +5869,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/zSo8eUU7",
         "price": null,
@@ -5986,7 +5986,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": {
         "url": "https://toss.shopping/_m/1D6Zb7V2",
         "price": null,
@@ -6046,7 +6046,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [],
       "situations": [
@@ -6099,7 +6099,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "space"
@@ -6263,7 +6263,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [],
       "situations": [
@@ -6588,7 +6588,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "consumables"
@@ -6644,7 +6644,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "consumables"
@@ -6699,7 +6699,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "space"
@@ -6754,7 +6754,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "space"
@@ -6809,7 +6809,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [],
       "situations": [
@@ -6862,7 +6862,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "space"
@@ -6918,7 +6918,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "space"
@@ -6974,7 +6974,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [],
       "situations": [
@@ -7081,7 +7081,7 @@
         "tag"
       ],
       "priceClass": "",
-      "detailPage": false,
+      "detailPage": true,
       "toss": null,
       "passTags": [
         "app"
