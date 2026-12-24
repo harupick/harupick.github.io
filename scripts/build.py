@@ -712,7 +712,7 @@ DETAIL_STORE_CSS = (
 )
 DETAIL_TG_LINE = (
     '  <p class="tg-line"><a href="https://t.me/harupick_deals" target="_blank" '
-    'rel="noopener noreferrer">텔레그램 가격 하락 알림 →</a></p>\n'
+    'rel="noopener noreferrer">텔레그램 가격 할인 알림 →</a></p>\n'
 )
 DETAIL_FOOT_HOVER = ".foot-links a:hover{color:var(--ink);text-decoration:underline}\n"
 DETAIL_CTA_PRIMARY_RE = re.compile(

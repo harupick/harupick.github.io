@@ -391,7 +391,7 @@ def check_detail_pages(rep: Report, data: dict, p_texts: dict[str, str]):
                 rep.err(f"telegram link href wrong on p/{pid}.html")
             if 'target="_blank"' not in block or 'rel="noopener noreferrer"' not in block:
                 rep.err(f"telegram link attributes wrong on p/{pid}.html")
-            if "텔레그램 가격 하락 알림 →" not in block:
+            if "텔레그램 가격 할인 알림 →" not in block:
                 rep.err(f"telegram link text wrong on p/{pid}.html")
             tg_pages += 1
 
@@ -552,6 +552,26 @@ def check_site(rep: Report, data: dict):
     rep.ok("best6_vt: BEST 6 daily KST-seeded pool (reviews>=3000, distinct categories, mulberry32) + "
            "shared element view transition (hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), "
            "reduced-motion disabled, hp-fade-in .18s) hooks present")
+
+    # 텔레그램 알림 문구 '가격 할인 알림' 통일 보호 (구 '가격 하락 알림' 재발 방지)
+    for need in (
+        '<h3 class="tg-title" id="telegramTitle">텔레그램 가격 할인 알림</h3>',
+        '>가격 할인 알림 받기</a>',
+        "가격 할인·비교 가이드",
+        'href="https://t.me/harupick_deals"',
+    ):
+        if need not in index_text:
+            rep.err(f"telegram_alert: home Telegram card missing: {need}")
+    all_pages = {"index.html": index_text}
+    all_pages.update({f"p/{k}.html": v for k, v in p_texts.items()})
+    all_pages.update({f"guide/{k}": v for k, v in guide_texts.items()})
+    for rel, txt in all_pages.items():
+        if "가격 하락 알림" in txt or "가격 하락·비교" in txt:
+            rep.err(f"telegram_alert: old wording '가격 하락 알림' remains in {rel}")
+    for rel in ("p/index.html", "guide/index.html"):
+        if "텔레그램 가격 할인 알림 →" not in all_pages.get(rel, ""):
+            rep.err(f"telegram_alert: '텔레그램 가격 할인 알림 →' missing in {rel}")
+    rep.ok("telegram_alert: home/detail/guide wording unified to '가격 할인 알림' (old '가격 하락 알림' 0)")
     if "#2563EB" in index_text.upper():
         rep.err("index.html still contains Tailwind #2563EB (v9 palette violation)")
     emoji = re.findall("[\U0001F000-\U0001FAFF\u2600-\u27BF]", index_text)
