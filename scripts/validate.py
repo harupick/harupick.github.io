@@ -21,7 +21,7 @@
  11. 홈 v12 에디토리얼 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼,
      #homeView = 1줄 정체성 헤드라인 + 날짜 kicker + '120종 검증 · 쿠팡·토스 비교' 실시간 신뢰선(price-history.json 하락 0건이면 '· 매일 갱신'만,
      실하락 시에만 hidden 해제되는 '오늘 확인된 할인 N건 →'·'오늘 할인 · 브랜드' 칩) + 인기 칩(난방비·원룸 청소기·설날 선물·오늘 할인)
-     + 2버튼(#guideStartBtn 영구 대형 다크 메인 + '제품 전체 보기 (N종) →' /all/) + #v12DealCard(실하락 1건 이상일 때만 노출 · 하락 0건 hidden)
+     + 2버튼(#guideStartBtn 영구 대형 다크 메인 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() 베스트 TOP 10) + #v12DealCard(실하락 1건 이상일 때만 노출 · 하락 0건 hidden)
      + 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) + 베스트 상품 TOP 10(#v12Top10, 카테고리별 리뷰 1위 실데이터 상위 10종)
      · 오늘의 픽 3종 없음 · 툴 도크/인트로/카테고리 BEST 6/추천/기획전/최근 본 상품 없음,
      .is-mini / '사용법 다시 보기' 축소 로직 0, 베스트 탭(#bestView)은 같은 TOP 10 목록으로 동기화,
@@ -33,10 +33,10 @@
  13. /all/ 전체 상품 한눈에 페이지: all/index.html 존재 · fetch('/data/products.json') 동적 렌더 ·
      외부 스크립트 라이브러리 0 · v9 에디토리얼 토큰(#141414/#F7F7F5/#E6E6E2/#2C4A6E) ·
      상·하단 공식 대가성 문구 · 검색/카테고리/정렬/토글/보기 전환 훅 · 금지어 0 · 홈 /all/ 링크
- 14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(영구 대형 다크 버튼 · 하루픽이 처음이신가요? /
+ 14. 30초 안내(4단계 온보딩 투어) + 상단 3탭 내비 보호: #guideStartBtn(영구 대형 다크 버튼 · 하루픽이 처음이신가요? /
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·제품 전체 보기) + 헤더 꿀팁 노트 ·
+     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 3탭(전체 메뉴·홈·제품 전체 보기 · 베스트 탭 제거 · #navBest JS null-guarded) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
      Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널
@@ -641,8 +641,13 @@ def check_site(rep: Report, data: dict):
         for gone in ("is-mini", "사용법 다시 보기", "syncGuideStart"):
             if gone in index_text:
                 rep.err(f"home_diet: permanent large dark CTA violated — '{gone}' must be removed completely")
-        if f'<a class="v12-all-btn" href="/all/">제품 전체 보기 ({products_n}종) →</a>' not in hv_html:
-            rep.err(f"home_diet: #homeView sub button must read '제품 전체 보기 ({products_n}종) →' and link to /all/")
+        # ④-2 서브 버튼 = '바로 사용해보기 →' (#tryNowBtn · data-goto-best → goBest() → #bestView 베스트 TOP 10 · 구 /all/ 링크 제거)
+        if '<button class="v12-all-btn" id="tryNowBtn" type="button" data-goto-best>바로 사용해보기 →</button>' not in hv_html:
+            rep.err("home_diet: #homeView sub button must be <button class=\"v12-all-btn\" id=\"tryNowBtn\" type=\"button\" data-goto-best>바로 사용해보기 →</button>")
+        if f'제품 전체 보기 ({products_n}종)' in hv_html or 'class="v12-all-btn" href="/all/"' in hv_html:
+            rep.err("home_diet: old #homeView sub button '제품 전체 보기 (N종) →' (/all/) must be removed (제품 전체 보기 lives in cat-nav only)")
+        if 'else if(goto.hasAttribute("data-goto-best")){ goBest(); }' not in index_text:
+            rep.err("home_diet: #tryNowBtn data-goto-best must be wired to goBest()")
         if ('class="v12-home"' not in hv_html or 'class="v12-hero"' not in hv_html
                 or 'class="v12-chips"' not in hv_html or 'class="v12-actions"' not in hv_html):
             rep.err("home_diet: #homeView must keep the v12 layout hooks (.v12-home/.v12-hero/.v12-chips/.v12-actions)")
@@ -714,7 +719,7 @@ def check_site(rep: Report, data: dict):
             rep.err("v11_search: #searchSuggest positioning CSS (.search-row relative + #searchSuggest absolute) missing")
         rep.ok(f"home_diet: v12 editorial home — identity h1(.v12-title) + date kicker #v12Today, trust line '{products_n}종 검증 · 쿠팡·토스 비교' + "
                "price-history-driven '#v11DealLink'(hidden until real drop · '· 매일 갱신' fallback) + 3 popular chips + hidden deal chip + "
-               f"2 buttons (#guideStartBtn 영구 대형 다크 + '제품 전체 보기 ({products_n}종) →' /all/) + "
+               f"2 buttons (#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() #bestView) + "
                "#v12DealCard(hidden until real drop · img/name/~~was~~/now/할인 badge/단점 1줄) + "
                "#heroSection 오늘의 맞대결 홈 상시 표시(heroClose 숨김) + #v12Top10 베스트 상품 TOP 10 랭킹 · 오늘의 픽 3종 없음")
         rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/단점: 1줄), "
@@ -769,7 +774,7 @@ def check_site(rep: Report, data: dict):
             rep.err("footer_hub: .foot-hub must live inside footer.site-foot")
         rep.ok("footer_hub: footer '하루픽 전체 채널 모음' + '링크 모음 (리틀리) →' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
 
-    # 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호
+    # 30초 안내(4단계 온보딩 투어) + 상단 3탭 내비 보호
     for need in (
         'id="guideStartBtn"', "하루픽이 처음이신가요?", "고민 줄이는 법, 30초면 충분해요 →",
         "hp_onboard_done", 'store.set(ONBOARD_KEY, "1")',
@@ -809,15 +814,24 @@ def check_site(rep: Report, data: dict):
         rep.err("nav_min: .cat-nav not found")
     else:
         nav_html = nav_m.group(1)
-        if nav_html.count('class="nav-tab') != 4:
-            rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=.nav-tab')})")
-        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">제품 전체 보기</a>'):
+        if nav_html.count('class="nav-tab') != 3:
+            rep.err(f"nav_min: .cat-nav must show exactly 3 tabs (found {nav_html.count('class=\"nav-tab')})")
+        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'href="/all/">제품 전체 보기</a>'):
             if need not in nav_html:
                 rep.err(f"nav_min: required top-nav item missing: {need}")
         for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"',
-                     'href="/guide/"', "꿀팁 노트"):
+                     'href="/guide/"', "꿀팁 노트", 'id="navBest"', ">베스트</button>", 'navBest'):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
+    # 상단 3탭 정리로 제거된 #navBest — 요소는 부재, JS 참조는 전부 null 가드 (null 에러 0)
+    if 'id="navBest"' in index_text:
+        rep.err("nav_min: removed #navBest tab element must not exist in index.html")
+    for need in ('const navBest = $("#navBest");', 'else if(navBest && b === navBest) on = bestMode;',
+                 'if(navBest && b === navBest){ goBest(); return; }'):
+        if need not in index_text:
+            rep.err(f"nav_min: #navBest JS reference must be null-guarded: {need}")
+    if re.search(r'(?<!navBest && )b === navBest', index_text):
+        rep.err("nav_min: every 'b === navBest' comparison must be guarded with 'navBest &&'")
     if 'id="menuBody"' not in index_text:
         rep.err("nav_min: menu drawer body (#menuBody) missing")
     # 전체 메뉴 드로어 '빠른 이동' = 알짜 4종만 (헤더/상단 바와 중복 3종 제거: 찜 비교·전체 상품 한눈에·꿀팁 노트)
@@ -842,7 +856,7 @@ def check_site(rep: Report, data: dict):
            "no .is-mini / no '사용법 다시 보기' · hp_onboard_done stored) + "
            "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, "
            "/all/, /guide/ 꿀팁 노트, telegram chips, skip/prev/next/start) · click-only (no auto popup); "
-           "nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·제품 전체 보기) + header 꿀팁 노트 button + "
+           "nav_min: cat-nav = 3 tabs (전체 메뉴·홈·제품 전체 보기 · 베스트 탭 제거 · #navBest JS null-guarded) + header 꿀팁 노트 button + "
            "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림) "
            "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
 

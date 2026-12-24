@@ -4461,7 +4461,7 @@
     .guide-start { margin-top: 2px; }
   }
 
-  /* 상단 4탭 내비 · 메뉴 드로어 바로가기 */
+  /* 상단 3탭 내비 · 메뉴 드로어 바로가기 */
   .menu-links { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 16px 0; }
   .menu-link {
     display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 4px;
@@ -4767,7 +4767,6 @@
     <nav class="cat-nav" aria-label="카테고리">
       <button class="nav-tab menu-tab" id="menuBtn" type="button" aria-haspopup="dialog"><svg class="menu-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체 메뉴</button>
       <button class="nav-tab active" type="button" data-tab="home">홈</button>
-      <button class="nav-tab" id="navBest" type="button">베스트</button>
       <a class="nav-tab nav-all-link" href="/all/">제품 전체 보기</a>
     </nav>
   </div>
@@ -4852,7 +4851,7 @@
         </div>
         <div class="v12-actions">
           <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
-          <a class="v12-all-btn" href="/all/">제품 전체 보기 (120종) →</a>
+          <button class="v12-all-btn" id="tryNowBtn" type="button" data-goto-best>바로 사용해보기 →</button>
         </div>
       </div>
 
@@ -8801,7 +8800,7 @@
     navBtns.forEach(b => {
       let on = false;
       if(b === menuBtn) on = menuActive;
-      else if(b === navBest) on = bestMode;
+      else if(navBest && b === navBest) on = bestMode;
       else if(b.dataset.group) on = activeGroup === b.dataset.group;
       else if(b.dataset.tab) on = !bestMode && !activeGroup && activeTab === b.dataset.tab;
       b.classList.toggle("active", on);
@@ -9546,7 +9545,7 @@
   if(fastReset) fastReset.addEventListener("click", resetAll);
   navBtns.forEach(b => b.addEventListener("click", () => {
     if(b === menuBtn){ openMenu(); return; }
-    if(b === navBest){ goBest(); return; }
+    if(navBest && b === navBest){ goBest(); return; }
     if(b.dataset.group){ setGroup(b.dataset.group); return; }
     if(b.dataset.tab){ setTab(b.dataset.tab); }
   }));
