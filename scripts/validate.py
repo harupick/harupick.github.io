@@ -43,7 +43,7 @@
      건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 빼기 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(홈·전체 제품·조건 빼기 · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
-     Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널
+     Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널(할인율 % 최대 상품 · 리뷰 1,000+ 우선 · 배지 'N원 할인 · N%')
 """
 from __future__ import annotations
 
@@ -753,12 +753,25 @@ def check_site(rep: Report, data: dict):
         # v11/v13 할인 시그널 + 피처 카드 JS 훅 (price-history.json 실데이터만 · #v12DealCard 단 1곳 · 하락 0건이면 hidden 유지)
         for need in ('function initV11Deal(', 'fetch("data/price-history.json"',
                      'const dealCard = $("#v12DealCard");',
+                     'const DEAL_MIN_REVIEWS = 1000;',
+                     'rate: (wasP - nowP) / wasP * 100',
+                     'const aHi = a.reviews >= DEAL_MIN_REVIEWS ? 1 : 0;',
+                     'if(aHi !== bHi) return bHi - aHi;',
+                     'if(Math.abs(b.rate - a.rate) > 1e-9) return b.rate - a.rate;',
+                     'if(b.reviews !== a.reviews) return b.reviews - a.reviews;',
+                     'return b.diff - a.diff;',
+                     r'const rateText = (Math.round(top.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");',
+                     'wonComma(top.diff) + " 할인 · " + rateText + "%"',
+                     'if(dBadge) dBadge.textContent = dealBadgeText;',
                      'if(!drops.length) return;', 'data-deal-id', 'initV11Deal();',
-                     'dealCard.hidden = false;', 'wonComma(top.diff) + " 할인"',
+                     'dealCard.hidden = false;',
                      'dWas.textContent = wonComma(top.was)', '"<b>단점:</b> " + esc(',
                      'dealCard.setAttribute("href", href || "#")'):
             if need not in index_text:
                 rep.err(f"v12_deal: required hook missing in index.html: {need}")
+        # 구 금액 차 정렬 단독(b.diff - a.diff)으로의 회귀 금지 — 할인율 % 기준
+        if re.search(r'drops\.sort\(\(a, b\) => b\.diff - a\.diff\);', index_text):
+            rep.err("v12_deal: deal must be picked by discount rate % (not by amount diff alone)")
         for gone in ('오늘 확인된 할인 " + drops.length', '오늘 할인 · " + short', 'v11DealLink', 'v11DealChip', 'v11TrustTail'):
             if gone in index_text:
                 rep.err(f"v12_deal: v13 dedupe violated — duplicate deal exposure '{gone}' must be removed")
@@ -794,7 +807,8 @@ def check_site(rep: Report, data: dict):
         rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/단점: 1줄), "
                "Enter = full shelf search, Escape/outside click/#qClear close, click → /p/ detail or #detailModal data-open")
         rep.ok("v12_deal: initV11Deal() fetches data/price-history.json, compares latest vs previous date, "
-               "shows ONLY #v12DealCard(실사진·취소선 이전가·현재가·'N원 할인' 배지·단점 1줄·클릭 /p/ 또는 상세 모달) when real drops exist "
+               "picks highest 할인율 % = (이전가−현재가)/이전가×100 (리뷰 1,000건 이상 우선 · 동률 시 리뷰 많은 순 · 금액 큰 순), "
+               "shows ONLY #v12DealCard(실사진·취소선 이전가·현재가·'N원 할인 · N%' 배지·단점 1줄·클릭 /p/ 또는 상세 모달) when real drops exist "
                "(0 drops = #v12DealCard hidden · 중복 노출 0 · 링크/칩/신뢰선 할인 배지 0)")
 
     best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', index_text, re.S)

@@ -9668,6 +9668,7 @@
   async function initV11Deal(){
     const dealCard = $("#v12DealCard");
     if(!dealCard) return;
+    const DEAL_MIN_REVIEWS = 1000; /* 리뷰 1,000건 이상 상품 우선 */
     let drops = [];
     try{
       const res = await fetch("data/price-history.json", { cache: "no-store" });
@@ -9684,12 +9685,25 @@
         const nowP = cur[id] && Number(cur[id].price);
         const wasP = prev[id] && Number(prev[id].price);
         if(!el || el.dataset.kind !== "ad") return;
-        if(isFinite(nowP) && isFinite(wasP) && nowP < wasP) drops.push({ id: id, diff: wasP - nowP, was: wasP, now: nowP });
+        if(isFinite(nowP) && isFinite(wasP) && nowP < wasP){
+          const reviews = Number(cur[id].reviews) || Number(el.dataset.reviews) || Number((prev[id] || {}).reviews) || 0;
+          drops.push({ id: id, diff: wasP - nowP, was: wasP, now: nowP, rate: (wasP - nowP) / wasP * 100, reviews: reviews });
+        }
       });
     } catch(e){ return; }
     if(!drops.length) return;
-    drops.sort((a, b) => b.diff - a.diff);
+    /* 할인율 %((이전가 − 현재가) / 이전가 × 100) 가장 큰 검증 상품 — 리뷰 1,000건 이상 우선 · 동률 시 리뷰 많은 순 · 금액 큰 순 */
+    drops.sort((a, b) => {
+      const aHi = a.reviews >= DEAL_MIN_REVIEWS ? 1 : 0;
+      const bHi = b.reviews >= DEAL_MIN_REVIEWS ? 1 : 0;
+      if(aHi !== bHi) return bHi - aHi;
+      if(Math.abs(b.rate - a.rate) > 1e-9) return b.rate - a.rate;
+      if(b.reviews !== a.reviews) return b.reviews - a.reviews;
+      return b.diff - a.diff;
+    });
     const top = drops[0];
+    const rateText = (Math.round(top.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");
+    const dealBadgeText = wonComma(top.diff) + " 할인 · " + rateText + "%";
     const el = cardById.get(top.id);
     const detail = el.querySelector("a.p-detail");
     const href = detail ? detail.getAttribute("href") : "";
@@ -9707,11 +9721,11 @@
     if(dCat) dCat.textContent = catEl ? catEl.textContent.trim() : "";
     if(dWas) dWas.textContent = wonComma(top.was);
     if(dNow) dNow.textContent = /^\d[\d,]*원?$/.test(priceTxt) ? (priceTxt.indexOf("원") === -1 ? priceTxt + "원" : priceTxt) : wonComma(top.now);
-    if(dBadge) dBadge.textContent = wonComma(top.diff) + " 할인";
+    if(dBadge) dBadge.textContent = dealBadgeText;
     if(dCon) dCon.innerHTML = "<b>단점:</b> " + esc(conRaw || "정보 없음");
     dealCard.setAttribute("href", href || "#");
     dealCard.setAttribute("data-deal-id", top.id);
-    dealCard.setAttribute("aria-label", title + " " + wonComma(top.was) + "에서 " + wonComma(top.now) + " · " + wonComma(top.diff) + " 할인 상세 보기");
+    dealCard.setAttribute("aria-label", title + " " + wonComma(top.was) + "에서 " + wonComma(top.now) + " · " + wonComma(top.diff) + " 할인 (" + rateText + "%) 상세 보기");
     if(href) dealCard.removeAttribute("role"); else dealCard.setAttribute("role", "button");
     dealCard.hidden = false;
   }
