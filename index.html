@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="color-scheme" content="light only">
 <meta name="supported-color-schemes" content="light only">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" id="viewportMeta" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+(function(){
+  /* v13.1 PC 버전으로 보기 — 초기 로드 시 localStorage.hp_view_mode === 'pc' 이면 즉시 PC viewport(width=1280) 적용 (깜빡임 0) */
+  try {
+    if(localStorage.getItem("hp_view_mode") === "pc"){
+      var vm = document.getElementById("viewportMeta");
+      if(vm) vm.setAttribute("content", "width=1280");
+    }
+  } catch(e){}
+})();
+</script>
 <title>하루픽 | 셀렉트샵·비교 노트</title>
 <!-- BUILD:META_DESC_START -->
 <meta name="description" content="하루픽 셀렉트샵 | 원룸·자취 가성비 가전과 생활용품, 식품까지 가격·리뷰·단위가격·단점 기준으로 비교한 쇼핑 노트. 사기 전에 단점과 패스 조건까지 따져 고르는 13개 카테고리 검증 상품 120종과 제휴 링크 없는 절약·경제 정보 글 4편을 모았어요.">
@@ -4240,10 +4251,18 @@
   .disclosure { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 15px 16px; font-size: 11.5px; color: var(--sub); line-height: 1.7; }
   .disclosure-title { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--sub); }
   .foot-bottom { font-size: 11px; color: var(--muted); }
-  .foot-links { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .foot-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--muted); }
   .foot-links a { color: var(--sub); text-decoration: none; font-weight: 600; }
   .foot-links a:hover { color: var(--ink); text-decoration: underline; }
   .foot-sep { color: var(--muted); }
+  .foot-viewmode {
+    display: inline-flex; align-items: center; height: 30px; padding: 0 10px;
+    border: 1px solid var(--line-strong); border-radius: 4px; background: #fff; color: var(--ink);
+    font-size: 11.5px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; cursor: pointer;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .foot-viewmode:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
+  .foot-viewmode:active { opacity: .7; }
 
   /* ---- Compare bar / to-top / toast ---- */
   .compare-bar { border-radius: 8px; background: rgba(20,20,20,.97); box-shadow: 0 12px 30px rgba(20,20,20,.18); padding: 10px 12px; }
@@ -4725,23 +4744,20 @@
 
   /* ==========================================================================
      v13 — 대기업 플래그십 홈 (중복 0 + 1,200px 2단 쇼케이스)
-     · v13-hero-band: 풀-블리드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
+     · v13-hero-band: 단일 라운드 카드 #F7F7F5 + 1px #E6E6E2 (v13.1 풀블리드 트릭 제거) · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
      · v13-showcase: 5fr 7fr · gap 24px · stretch — 좌 #v12DealCard(오늘 확인된 할인 단 1곳) / 우 #heroSection
        (실하락 0건이면 #v12DealCard[hidden] + #heroSection 이 grid-column: 1 / -1 전체 폭)
      · v13-top10: 1200px 2열×5행 대칭 랭킹 보드 (1~5위 좌열 / 6~10위 우열) · 모바일 1열
      ========================================================================== */
+  /* v13.1: 풀-블리드 확장 트릭 제거(삼성 인터넷 강제 다크모드에서 양옆 색 이음새) →
+     실제 background: #F7F7F5 를 쓰는 단일 라운드 카드(1160px 정렬 · 1px #E6E6E2) */
   .v12-home.v13-hero-band {
     display: block; position: relative;
     margin: 0;
-    padding: clamp(30px, 3.6vw, 52px) 0 clamp(30px, 3vw, 44px);
+    padding: clamp(30px, 3.6vw, 52px) clamp(18px, 3.2vw, 44px) clamp(30px, 3vw, 44px);
     background: #F7F7F5;
-    border-bottom: 1px solid #E6E6E2;
-    box-shadow: 0 0 0 100vmax #F7F7F5;
-    clip-path: inset(0 -100vmax);
-  }
-  .v12-home.v13-hero-band::after {
-    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
-    background: #E6E6E2; box-shadow: 0 0 0 100vmax #E6E6E2; clip-path: inset(0 -100vmax);
+    border: 1px solid #E6E6E2;
+    border-radius: 16px;
   }
   .v13-hero-band .v13-hero { max-width: 1160px; margin: 0 auto; }
   .v13-hero-band .v12-kicker {
@@ -4867,7 +4883,7 @@
   }
 
   @media (max-width: 640px) {
-    .v12-home.v13-hero-band { padding: 26px 0 28px; }
+    .v12-home.v13-hero-band { padding: 24px 14px 26px; }
     .v13-hero-band .v12-kicker { margin-bottom: 10px; font-size: 11px; }
     .v13-hero-band .v12-title { font-size: 28px; letter-spacing: -.03em; line-height: 1.2; }
     .v13-hero-band .v12-trust { margin-top: 12px; font-size: 12px; }
@@ -8075,6 +8091,8 @@
       <a href="/en/" hreflang="en" lang="en">English</a>
       <span class="foot-sep" aria-hidden="true">·</span>
       <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <span class="foot-sep" aria-hidden="true">·</span>
+      <button class="foot-viewmode" id="viewModeBtn" type="button" aria-pressed="false">PC 버전으로 보기</button>
     </nav>
   </footer>
 </main>
@@ -10090,6 +10108,36 @@
     updateBottomNav();
   }
 
+  /* ---------- v13.1: PC 버전으로 보기 (#viewModeBtn · viewport width=1280 ↔ device-width · localStorage.hp_view_mode) ---------- */
+  const VIEW_MODE_KEY = "hp_view_mode";
+  const VIEWPORT_MOBILE = "width=device-width,initial-scale=1,viewport-fit=cover";
+  const VIEWPORT_PC = "width=1280";
+  function getViewMode(){ return store.get(VIEW_MODE_KEY) === "pc" ? "pc" : "mobile"; }
+  function syncViewModeUI(){
+    const mode = getViewMode();
+    const vm = $("#viewportMeta");
+    if(vm) vm.setAttribute("content", mode === "pc" ? VIEWPORT_PC : VIEWPORT_MOBILE);
+    const btn = $("#viewModeBtn");
+    if(btn){
+      const label = mode === "pc" ? "모바일 버전으로 보기" : "PC 버전으로 보기";
+      btn.textContent = label;
+      btn.setAttribute("aria-pressed", mode === "pc" ? "true" : "false");
+      btn.setAttribute("aria-label", label);
+    }
+  }
+  function initViewMode(){
+    const btn = $("#viewModeBtn");
+    if(btn){
+      btn.addEventListener("click", () => {
+        const next = getViewMode() === "pc" ? "mobile" : "pc";
+        store.set(VIEW_MODE_KEY, next);
+        syncViewModeUI();
+        showToast(next === "pc" ? "PC 버전으로 전환했어요" : "모바일 버전으로 전환했어요");
+      });
+    }
+    syncViewModeUI();
+  }
+
   function updateChipCounts(){
     chips.forEach(ch => {
       const key = ch.dataset.chip, n = ch.querySelector(".chip-n");
@@ -10118,6 +10166,7 @@
   /* ---------- v7 init ---------- */
   initCalc();
   initBottomNav();
+  initViewMode();
   renderRecent();
   const cmpParamIds = readCmpParam();
   if(cmpParamIds.length) openCompareModal(cmpParamIds);

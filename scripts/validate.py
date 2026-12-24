@@ -18,9 +18,9 @@
   8. JSON-LD · 카운트 · 멀티스토어 버튼 · 가격 변동 시그널 · 제휴 고지 일관성
   9. sitemap.xml 유효성 · 실제 파일 매핑
  10. build.py --check (data/products.json → 생성 파일 동기화 여부)
- 11. 홈 v13 대기업 플래그십 보호 (중복 0 + 1,200px 2단 쇼케이스): 헤더 EN/中文 제거 + 푸터 EN/中文 링크,
+ 11. 홈 v13 대기업 플래그십 보호 (중복 0 + 1,200px 2단 쇼케이스): 헤더 EN/中文 제거 + 푸터 EN/中文 링크 + #viewModeBtn(PC 버전으로 보기 · viewport 1280↔device-width · hp_view_mode),
      헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼, --container 1200px,
-     #homeView = 풀-블리드 히어로 밴드(.v12-home.v13-hero-band · #F7F7F5 + 하단 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로/세로)
+     #homeView = 히어로 밴드 단일 라운드 카드(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px · 풀블리드 트릭 0 · 46px/28px 타이포 · 2버튼 가로/세로)
      = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 + 고정 신뢰선 '120종 검증 · 쿠팡·토스 비교 · 매일 갱신'(할인 링크 0)
      + 인기 칩 3개만(난방비·원룸 청소기·설날 선물 · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest())
      → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(오늘 확인된 할인 단 1곳 · 실하락 1건 이상일 때만 노출 · 0건 hidden)
@@ -664,14 +664,21 @@ def check_site(rep: Report, data: dict):
         if ('class="v12-home v13-hero-band"' not in hv_html or 'class="v12-hero v13-hero"' not in hv_html
                 or 'class="v12-chips"' not in hv_html or 'class="v12-actions"' not in hv_html):
             rep.err("home_diet: #homeView must keep the v13 layout hooks (.v12-home.v13-hero-band/.v12-hero.v13-hero/.v12-chips/.v12-actions)")
-        # v13 히어로 밴드 정밀: 풀-블리드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
-        for need in ('.v12-home.v13-hero-band {', 'background: #F7F7F5;', 'border-bottom: 1px solid #E6E6E2;',
-                     'box-shadow: 0 0 0 100vmax #F7F7F5;', 'clip-path: inset(0 -100vmax);',
+        # v13.1 히어로 밴드: 풀-블리드 확장 트릭 제거(삼성 인터넷 강제 다크모드 양옆 색 이음새) → 단일 라운드 카드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
+        for need in ('.v12-home.v13-hero-band {', 'background: #F7F7F5;', 'border: 1px solid #E6E6E2;',
+                     'border-radius: 16px;',
                      'font-size: clamp(34px, 3.6vw, 46px)', '.v13-hero-band .v12-title { font-size: 28px;',
                      '.v13-hero-band .v12-actions {', 'flex-direction: row;',
                      '.v13-hero-band .v12-actions { flex-direction: column;'):
             if need not in index_text:
                 rep.err(f"v13_layout: hero band CSS hook missing: {need}")
+        # 강제 다크모드 색 이음새 원인(박스섀도우/클립패스 풀블리드 · ::after) 완전 제거 확인
+        for banned in ('100vmax', 'clip-path', '.v12-home.v13-hero-band::after'):
+            if banned in index_text:
+                rep.err(f"v13_layout: hero band full-bleed trick must be removed (forced-dark side seam): {banned}")
+        hb_m = re.search(r'\.v12-home\.v13-hero-band \{([^}]*)\}', index_text, re.S)
+        if not hb_m or 'box-shadow' in hb_m.group(1):
+            rep.err("v13_layout: .v12-home.v13-hero-band must be a single plain background card (no box-shadow bleed)")
         if 'info.label + " · 하루픽 셀렉션"' not in index_text or '오늘의 셀렉션' in index_text:
             rep.err("v13_layout: date kicker must read '<날짜> · 하루픽 셀렉션' (v13)")
         if '--container: 1200px;' not in index_text:
@@ -779,7 +786,7 @@ def check_site(rep: Report, data: dict):
             rep.err("v11_search: #searchSuggest container class missing")
         if '.search-row { position: relative; }' not in index_text or '#searchSuggest {' not in index_text:
             rep.err("v11_search: #searchSuggest positioning CSS (.search-row relative + #searchSuggest absolute) missing")
-        rep.ok(f"home_diet: v13 flagship home — hero band(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 46px/28px) + date kicker #v12Today '<날짜> · 하루픽 셀렉션' "
+        rep.ok(f"home_diet: v13 flagship home — hero band(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px 단일 카드 · 풀블리드 트릭 0 · 46px/28px) + date kicker #v12Today '<날짜> · 하루픽 셀렉션' "
                f"+ fixed trust line '{products_n}종 검증 · 쿠팡·토스 비교 · 매일 갱신' (deal link removed) + 3 popular chips only (deal chip removed) + "
                "2 buttons (#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() #bestView · desktop row / mobile column) + "
                "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(hidden until real drop · 단 1곳) / right #heroSection "
@@ -967,6 +974,21 @@ def check_site(rep: Report, data: dict):
     ):
         if need not in index_text:
             rep.err(f"nav_min: mobile bottom nav CSS hook missing: {need}")
+    # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn) — viewport width=1280 ↔ device-width · localStorage.hp_view_mode
+    for need in ('<meta name="viewport" id="viewportMeta" content="width=device-width,initial-scale=1,viewport-fit=cover">',
+                 'localStorage.getItem("hp_view_mode") === "pc"',
+                 'id="viewModeBtn"', '>PC 버전으로 보기</button>',
+                 'const VIEW_MODE_KEY = "hp_view_mode";',
+                 'const VIEWPORT_MOBILE = "width=device-width,initial-scale=1,viewport-fit=cover";',
+                 'const VIEWPORT_PC = "width=1280";',
+                 'const label = mode === "pc" ? "모바일 버전으로 보기" : "PC 버전으로 보기";',
+                 'function syncViewModeUI()', 'function initViewMode()', 'initViewMode();',
+                 '.foot-viewmode {'):
+        if need not in index_text:
+            rep.err(f"nav_min: view mode toggle hook missing: {need}")
+    fl_m = re.search(r'<nav class="foot-links"[^>]*>(.*?)</nav>', index_text, re.S)
+    if not fl_m or 'id="viewModeBtn"' not in fl_m.group(1):
+        rep.err("nav_min: #viewModeBtn must sit inside footer .foot-links next to 전체 상품 한눈에 · English · 中文")
     # 상단 3탭 정리로 제거된 #navBest — 요소는 부재, JS 참조는 전부 null 가드 (null 에러 0)
     if 'id="navBest"' in index_text:
         rep.err("nav_min: removed #navBest tab element must not exist in index.html")
@@ -1003,7 +1025,8 @@ def check_site(rep: Report, data: dict):
            "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
            "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
            "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 빼기 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
-           "#mobileBottomNav 3칸 고정 바(홈·전체 제품·조건 빼기 · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + header 꿀팁 노트 button + "
+           "#mobileBottomNav 3칸 고정 바(홈·전체 제품·조건 빼기 · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
+           "footer .foot-links #viewModeBtn('PC 버전으로 보기' ↔ '모바일 버전으로 보기' · viewport width=1280 ↔ device-width · localStorage.hp_view_mode 즉시 적용) + header 꿀팁 노트 button + "
            "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림) "
            "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
 
