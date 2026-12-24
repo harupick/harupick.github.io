@@ -18,6 +18,9 @@
   8. JSON-LD · 카운트 · 멀티스토어 버튼 · 가격 변동 시그널 · 제휴 고지 일관성
   9. sitemap.xml 유효성 · 실제 파일 매핑
  10. build.py --check (data/products.json → 생성 파일 동기화 여부)
+ 11. 홈 다이어트 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 툴 도크 4칸(패스 필터·전기세 계산·
+     비교 가이드·찜 비교), 제거된 3초 추천 퀴즈(#finderSection)와 오늘의 추천 4선 없음,
+     전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅 존재
 """
 from __future__ import annotations
 
@@ -483,6 +486,47 @@ def check_site(rep: Report, data: dict):
     for s in required_snippets:
         if s not in index_text:
             rep.err(f"protected element missing in index.html: {s}")
+
+    # 홈 다이어트 보호: 헤더 EN/中文 없음 + 푸터 EN/中文 있음, 툴 도크 4칸, 제거된 퀴즈·오늘의 추천 4선 없음, 전기세 계산 모달
+    head_m = re.search(r'<header class="site-head">.*?</header>', index_text, re.S)
+    if not head_m:
+        rep.err("home diet: header.site-head not found")
+    else:
+        head_html = head_m.group(0)
+        if "lang-switch" in head_html or 'href="/en/"' in head_html or 'href="/zh/"' in head_html:
+            rep.err("home diet: header must not carry EN/ZH language links (moved to footer)")
+    foot_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
+    if not foot_m:
+        rep.err("home diet: footer.site-foot not found")
+    else:
+        foot_html = foot_m.group(0)
+        for href, label in (('href="/en/"', "English"), ('href="/zh/"', "中文")):
+            if href not in foot_html or label not in foot_html:
+                rep.err(f"home diet: footer missing language link {label} ({href})")
+    dock_start = index_text.find('id="toolDock"')
+    dock_end = index_text.find("</section>", dock_start) if dock_start != -1 else -1
+    if dock_start == -1 or dock_end == -1:
+        rep.err("home diet: tool dock not found")
+    else:
+        dock_html = index_text[dock_start:dock_end]
+        names = re.findall(r'<span class="dock-name">([^<]+)</span>', dock_html)
+        if names != ["패스 필터", "전기세 계산", "비교 가이드", "찜 비교"]:
+            rep.err(f"home diet: tool dock 4 cells mismatch: {names}")
+        if len(re.findall(r'class="dock-btn', dock_html)) != 4:
+            rep.err("home diet: tool dock must render exactly 4 buttons")
+        for need in ("data-pass-filter", "data-open-calc", 'href="/guide/"', "data-open-compare"):
+            if need not in dock_html:
+                rep.err(f"home diet: tool dock missing action {need}")
+        if "data-goto-finder" in dock_html:
+            rep.err("home diet: tool dock still points to removed finder quiz")
+    for gone in ('id="finderSection"', 'id="finderMatch"', 'id="todayPick"', "오늘의 추천 4선", "3초 추천", "data-goto-finder", "hpTodayPick"):
+        if gone in index_text:
+            rep.err(f"home diet: removed element still present: {gone}")
+    for need in ('id="calcModal"', 'id="finderCalc"', 'id="filterBar"', "is-flash", "scrollToPassFilter", "openCalcModal"):
+        if need not in index_text:
+            rep.err(f"home diet: tool element missing: {need}")
+    rep.ok("home_diet: header EN/ZH removed, footer EN/ZH present, dock=4 (패스 필터·전기세 계산·비교 가이드·찜 비교), "
+           "quiz/todayPick removed, calc modal + pass-filter flash hooks present")
     if "#2563EB" in index_text.upper():
         rep.err("index.html still contains Tailwind #2563EB (v9 palette violation)")
     emoji = re.findall("[\U0001F000-\U0001FAFF\u2600-\u27BF]", index_text)

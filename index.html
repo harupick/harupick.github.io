@@ -2710,48 +2710,6 @@
   .sec-head h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.035em; color: var(--ink); }
   .sec-sub { margin: 3px 0 0; font-size: 13px; color: var(--sub); }
 
-  /* 오늘의 픽 (KST 날짜 시드 · 매일 자동 로테이션) */
-  .today-pick {
-    background: linear-gradient(180deg, #FFFFFF 0%, #FAFAF8 100%);
-    border: 1px solid #E4E4DF; border-radius: 22px; padding: 16px 14px 14px; box-shadow: var(--shadow-sm);
-  }
-  .today-pick .sec-head { margin-bottom: 10px; padding: 0 4px; }
-  .today-pick .sec-head h2 .tp-date { color: var(--accent); }
-  .tp-grid {
-    display: flex; flex-wrap: nowrap; gap: 10px; overflow-x: auto; overflow-y: hidden;
-    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-    scrollbar-width: none; overscroll-behavior-x: contain; scroll-behavior: auto;
-  }
-  .tp-grid::-webkit-scrollbar { display: none; }
-  .tp-grid:focus { outline: none; }
-  .tp-grid:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 12px; }
-  .tp-card { flex: 0 0 76%; min-width: 0; display: flex; scroll-snap-align: start; }
-  @media (min-width: 760px) {
-    .tp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; overflow: visible; }
-    .tp-card { flex: initial; }
-  }
-  .tp-dots { padding: 10px 0 0; }
-  @media (min-width: 760px) { .tp-dots { display: none; } }
-  .tp-open {
-    width: 100%; height: 100%; display: flex; flex-direction: column; text-align: left;
-    background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 0;
-    overflow: hidden; cursor: pointer; box-shadow: var(--shadow-sm); font: inherit; color: inherit;
-    transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
-  }
-  .tp-open:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 12px 28px rgba(20,20,20,.09); }
-  .tp-thumb { display: block; aspect-ratio: 16 / 10; background: #F2F2EF; overflow: hidden; }
-  .tp-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
-  .tp-open:hover .tp-thumb img { transform: scale(1.04); }
-  .tp-body { display: flex; flex-direction: column; gap: 4px; padding: 10px 11px 11px; min-width: 0; flex: 1; }
-  .tp-cat { font-size: 10.5px; font-weight: 800; color: var(--accent); letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .tp-title { font-size: 13px; font-weight: 800; line-height: 1.36; letter-spacing: -0.03em; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
-  .tp-price { font-size: 15.5px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
-  .tp-unit { font-size: 10.5px; color: var(--sub); font-weight: 600; overflow-wrap: anywhere; }
-  .tp-con { font-size: 11px; line-height: 1.45; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .tp-more { margin-top: auto; padding-top: 4px; font-size: 11.5px; font-weight: 800; color: var(--accent); }
-  .tp-note { margin: 9px 4px 0; font-size: 11.5px; color: var(--sub); line-height: 1.5; }
-  @media (max-width: 380px) { .tp-body { padding: 9px 9px 10px; } .tp-title { font-size: 12.5px; } }
-
   /* Category shortcut grid */
   .cat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
   @media (min-width: 640px) { .cat-grid { grid-template-columns: repeat(3, 1fr); } }
@@ -3369,7 +3327,7 @@
   body.home-mode .toolbar-meta { display: none; }
   body.home-mode #filterBar { margin-bottom: 10px; }
 
-  /* 5) Collapsible inline tools (#finderSection) */
+  /* 5) Inline tool shell styles (legacy; calc modal reuses .finder-pane) */
   .finder-shell { display: flex; flex-direction: column; gap: 8px; }
   .finder-toggle {
     display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%;
@@ -3401,10 +3359,6 @@
   .home-view .sec-head h2 { font-size: 18.5px; letter-spacing: -0.04em; }
   .home-view .sec-sub { margin-top: 2px; font-size: 12px; }
   .home-view .more-btn { font-size: 12px; }
-  .today-pick { padding: 14px 12px 12px; border-radius: 20px; }
-  .today-pick .sec-head { margin-bottom: 8px; padding: 0 2px; }
-  .tp-dots { padding: 8px 0 0; }
-  .tp-note { margin: 6px 2px 0; font-size: 11px; }
   .see-all { margin-top: 12px; height: 40px; font-size: 12.5px; }
 
   /* 7) Compact category quick-tile grid (icon + short name + count) */
@@ -3497,8 +3451,8 @@
   .ico { display: inline-block; width: 16px; height: 16px; flex: 0 0 auto; vertical-align: -2px; }
   .ico-heart { width: 15px; height: 15px; }
   .pill-ico { display: inline-block; width: 13px; height: 13px; flex: 0 0 auto; vertical-align: -2px; }
-  .p-price, .tp-price, .dm-price, .cmp-price, .cmp-rev, .cmp-total-main b, .calc-main strong,
-  .hc-item strong, .p-unit, .p-meta, .tp-unit, .ct-count, .chip-n, .intro-stats, .ls-live,
+  .p-price, .dm-price, .cmp-price, .cmp-rev, .cmp-total-main b, .calc-main strong,
+  .hc-item strong, .p-unit, .p-meta, .ct-count, .chip-n, .intro-stats, .ls-live,
   .saved-pill b, .rank-badge, .calc-side, .cmp-total-sub, .foot-bottom, .promo-desc,
   .hero-compare, .dm-meta, .cmp-table td, .cmp-table th, .fr-price, .cb-text strong {
     font-variant-numeric: tabular-nums;
@@ -3601,7 +3555,8 @@
   .hero-dots { padding: 12px 0 0; }
 
   /* ---- Filter chips ---- */
-  #filterBar { margin: 0 0 18px; gap: 0; }
+  #filterBar { margin: 0 0 18px; gap: 0; transition: box-shadow .25s ease; }
+  #filterBar.is-flash { box-shadow: 0 0 0 2px var(--ink); }
   body.home-mode #filterBar { margin-bottom: 16px; }
   .chips { gap: 6px; padding: 2px 0 4px; }
   .chip { height: 36px; padding: 0 13px; border-radius: 4px; border: 1px solid var(--line); background: #fff; color: var(--sub); font-size: 12px; font-weight: 600; gap: 5px; }
@@ -3634,21 +3589,6 @@
   .home-view .sec-head h2 { font-size: 19px; font-weight: 700; letter-spacing: -0.04em; }
   .home-view .sec-sub { margin-top: 3px; font-size: 12px; color: var(--sub); font-weight: 500; }
   .home-view .more-btn { font-size: 12px; font-weight: 600; color: var(--accent-ink); padding: 6px 0; }
-  .today-pick { padding: 26px 0 0; margin: 0; background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; }
-  .today-pick .sec-head { margin-bottom: 14px; padding: 0; }
-  .tp-date { color: var(--sub); }
-  .tp-grid { gap: 12px; }
-  .tp-open { border-radius: 6px; border: 1px solid var(--line); box-shadow: none; }
-  .tp-open:hover { transform: none; border-color: var(--ink); box-shadow: none; }
-  .tp-thumb { background: #F2F2EF; aspect-ratio: 4 / 3; }
-  .tp-body { padding: 11px 12px 13px; gap: 3px; }
-  .tp-cat { font-size: 10.5px; font-weight: 500; color: var(--sub); }
-  .tp-title { font-size: 13px; font-weight: 600; line-height: 1.42; letter-spacing: -0.025em; }
-  .tp-price { font-size: 16px; font-weight: 700; letter-spacing: -0.03em; }
-  .tp-unit { font-size: 10.5px; font-weight: 500; color: var(--muted); }
-  .tp-con { font-size: 11px; line-height: 1.5; color: var(--sub); }
-  .tp-more, .tp-note { display: none; }
-  .tp-dots { padding: 10px 0 0; }
 
   /* ---- Category quick tiles ---- */
   .cat-grid { gap: 8px; }
@@ -3828,6 +3768,10 @@
   .disclosure { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 15px 16px; font-size: 11.5px; color: var(--sub); line-height: 1.7; }
   .disclosure-title { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--sub); }
   .foot-bottom { font-size: 11px; color: var(--muted); }
+  .foot-links { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .foot-links a { color: var(--sub); text-decoration: none; font-weight: 600; }
+  .foot-links a:hover { color: var(--ink); text-decoration: underline; }
+  .foot-sep { color: var(--muted); }
 
   /* ---- Compare bar / to-top / toast ---- */
   .compare-bar { border-radius: 8px; background: rgba(20,20,20,.97); box-shadow: 0 12px 30px rgba(20,20,20,.18); padding: 10px 12px; }
@@ -3868,6 +3812,11 @@
   .dm-share:hover { border-color: var(--ink); background: var(--canvas); }
   .dm-note { font-size: 11px; color: var(--muted); }
   .compare-sheet { padding: 22px 0 18px; }
+  .calc-sheet { max-width: 600px; padding: 22px 0 16px; display: flex; flex-direction: column; }
+  .calc-head { padding: 0 20px 12px; }
+  .calc-kicker { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--sub); }
+  .calc-head h2 { margin: 2px 0 0; font-size: 19px; font-weight: 700; letter-spacing: -0.03em; }
+  .calc-head p { margin: 4px 0 0; font-size: 12px; color: var(--sub); }
   .cmp-kicker { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--sub); }
   .cmp-head h2 { font-size: 19px; font-weight: 700; }
   .cmp-scroll { border-top: 1px solid var(--line); }
@@ -3924,7 +3873,6 @@
     .hero-compare { max-width: 100%; }
     .home-view { gap: 24px; }
     .home-view > .home-sec, .home-view > .promo-sec { padding-top: 22px; }
-    .today-pick { padding-top: 22px; }
   }
   @media (max-width: 768px) {
     .to-top { bottom: calc(var(--appbar-total) + 16px); right: 14px; }
@@ -3951,7 +3899,6 @@
     .heart { width: 38px; height: 38px; top: 8px; right: 8px; }
     .home-view .p-card[data-clone="1"] .heart { width: 36px; height: 36px; }
     .hero .btn-row .btn { min-height: 44px; }
-    .tp-open { min-height: 44px; }
     .cat-tile { min-height: 52px; }
     .search-clear { width: 34px; height: 34px; right: 4px; }
     .saved-pill { height: 32px; }
@@ -3980,9 +3927,6 @@
         </span>
       </a>
       <div class="head-actions">
-        <a class="head-link lang-switch" href="/en/" hreflang="en" lang="en" aria-label="English edition (Global)">EN</a>
-        <span class="lang-sep" aria-hidden="true">·</span>
-        <a class="head-link lang-switch" href="/zh/" hreflang="zh-Hans" lang="zh-Hans" aria-label="简体中文版">中文</a>
         <a class="head-link hide-sm" href="#disclosure">제휴 고지 ↓</a>
         <button class="saved-pill" id="savedNavBtn" type="button"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg> <span class="saved-label">찜</span> <b id="savedCnt">0</b></button>
       </div>
@@ -4024,8 +3968,8 @@
     </div>
     <div class="tool-dock" id="toolDock" role="group" aria-label="하루픽 도구">
       <div class="dock-grid">
-        <button class="dock-btn" type="button" data-goto-finder="match" aria-label="3초 맞춤 추천 열기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg><span class="dock-name">3초 추천</span></button>
-        <button class="dock-btn" type="button" data-goto-finder="calc" aria-label="전기세 계산기 열기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span class="dock-name">전기세 계산</span></button>
+        <button class="dock-btn" type="button" data-pass-filter aria-label="상황·패스 필터로 이동"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg><span class="dock-name">패스 필터</span></button>
+        <button class="dock-btn" type="button" data-open-calc aria-label="전기세 계산기 열기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span class="dock-name">전기세 계산</span></button>
         <a class="dock-btn" href="/guide/" aria-label="비교 가이드 보기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span class="dock-name">비교 가이드</span></a>
         <button class="dock-btn" type="button" data-open-compare aria-label="찜 비교 열기"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="dock-name">찜 비교</span></button>
       </div>
@@ -4124,99 +4068,6 @@
 
   <!-- ================= HOME CURATION (JS clones canonical cards) ================= -->
   <div class="home-view hidden" id="homeView">
-
-    <!-- v8: collapsible inline tools (3초 맞춤 추천 · 전기세 계산기) — 기본 접힘, 툴 독/바에서 열기 -->
-    <section class="finder-shell" id="finderSection" aria-label="하루픽 도구">
-      <button class="finder-toggle" id="finderToggle" type="button" aria-expanded="false" aria-controls="finder">
-        <span class="ft-left"><svg class="ft-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg><span class="ft-title">비교 도구</span><span class="ft-sub">맞춤 추천 · 전기세 계산기</span></span>
-        <span class="ft-state" id="finderToggleState">열기</span>
-      </button>
-    <!-- v7: 내 상황 3초 맞춤 추천 + 전기세 계산기 (하루픽 시그니처) -->
-    <section class="finder" id="finder" aria-label="내 상황 3초 맞춤 추천과 전기세 계산기" hidden>
-      <div class="finder-tabs" role="tablist" aria-label="하루픽 도구">
-        <button class="finder-tab active" id="finderTabMatch" type="button" role="tab" aria-selected="true" aria-controls="finderMatch" data-finder-tab="match">내 상황 3초 추천</button>
-        <button class="finder-tab" id="finderTabCalc" type="button" role="tab" aria-selected="false" aria-controls="finderCalc" data-finder-tab="calc">전기세 계산기 <span class="sig-badge">하루픽 시그니처</span></button>
-      </div>
-      <div class="finder-pane" id="finderMatch" role="tabpanel" aria-labelledby="finderTabMatch">
-        <div class="f-row">
-          <span class="f-q">누가 쓰나요?</span>
-          <div class="f-opts" role="group" aria-label="누가 쓰나요">
-            <button class="f-opt active" type="button" data-who="all" aria-pressed="true">전체</button>
-            <button class="f-opt" type="button" data-who="solo" aria-pressed="false">1인 자취</button>
-            <button class="f-opt" type="button" data-who="parents" aria-pressed="false">부모님·효도</button>
-            <button class="f-opt" type="button" data-who="desk" aria-pressed="false">데스크·공부</button>
-            <button class="f-opt" type="button" data-who="food" aria-pressed="false">식비·생필품</button>
-          </div>
-        </div>
-        <div class="f-row">
-          <span class="f-q">예산은?</span>
-          <div class="f-opts" role="group" aria-label="예산">
-            <button class="f-opt active" type="button" data-budget="all" aria-pressed="true">전체</button>
-            <button class="f-opt" type="button" data-budget="low" aria-pressed="false">2만 이하</button>
-            <button class="f-opt" type="button" data-budget="mid" aria-pressed="false">2~5만</button>
-            <button class="f-opt" type="button" data-budget="high" aria-pressed="false">5만+</button>
-          </div>
-        </div>
-        <div class="finder-result">
-          <div class="fr-head">
-            <span class="fr-count" id="finderCount" aria-live="polite">조건에 맞는 상품</span>
-            <button class="fr-reset" id="finderReset" type="button">초기화</button>
-          </div>
-          <div class="fr-grid" id="finderGrid"></div>
-          <p class="fr-note">카드에 적힌 카테고리·가격·단점만으로 골랐어요.</p>
-        </div>
-      </div>
-      <div class="finder-pane hidden" id="finderCalc" role="tabpanel" aria-labelledby="finderTabCalc">
-        <div class="f-row">
-          <span class="f-q">제품</span>
-          <div class="f-opts" id="calcProds" role="group" aria-label="소비전력이 표기된 상품"></div>
-        </div>
-        <div class="f-row">
-          <span class="f-q">하루 사용</span>
-          <div class="f-opts" id="calcDurs" role="group" aria-label="하루 사용 시간">
-            <button class="f-opt active" type="button" data-min="10" aria-pressed="true">10분</button>
-            <button class="f-opt" type="button" data-min="30" aria-pressed="false">30분</button>
-            <button class="f-opt" type="button" data-min="60" aria-pressed="false">1시간</button>
-            <button class="f-opt" type="button" data-min="180" aria-pressed="false">3시간</button>
-          </div>
-        </div>
-        <div class="calc-out" aria-live="polite">
-          <div class="calc-main">
-            <span class="calc-k">월 예상 전기세</span>
-            <strong id="calcMonth">약 600원</strong>
-          </div>
-          <div class="calc-side">
-            <span>연 예상 <b id="calcYear">약 7,200원</b></span>
-            <span id="calcDetail">600W × 하루 10분 × 30일 = 월 3kWh</span>
-          </div>
-          <button class="calc-go" id="calcOpen" type="button">이 상품 보기 →</button>
-        </div>
-        <p class="calc-note">1kWh당 약 200원 기준이며 누진 구간과 사용 환경에 따라 달라질 수 있어요. 카드에 소비전력(W)이 적힌 상품만 계산합니다.</p>
-      </div>
-    </section>
-    </section>
-
-    <!-- 오늘의 픽: KST 날짜를 시드로 매일 자정에 다른 카테고리 4종을 자동으로 뽑아 보여줍니다 (아래는 2026-12-23 기준 정적 폴백) -->
-    <section class="home-sec today-pick" id="todayPick" aria-labelledby="todayPickTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="todayPickTitle">오늘의 추천 4선</h2>
-          <p class="sec-sub"><span class="tp-date" id="todayPickDate">12월 23일 (수)</span> · 매일 자정에 새로 고릅니다</p>
-        </div>
-      </div>
-      <div class="tp-grid" id="todayPickGrid" data-date="2026-12-23" role="group" aria-label="오늘의 추천 4선 — 좌우로 넘겨 보세요" tabindex="0">
-        <article class="tp-card"><button class="tp-open" type="button" data-open="vest-topboy" aria-label="TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 (TC010) 자세히 보기"><span class="tp-thumb"><img src="img/vest-topboy.jpg" alt="" loading="lazy"></span><span class="tp-body"><span class="tp-cat">방한·패션잡화</span><span class="tp-title">TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 (TC010)</span><span class="tp-price">23,700원</span><span class="tp-con">단점: 얇은 충전재(한겨울 단독 착용 한계) · 패스: 두꺼운 방한 조끼 원할 시</span></span></button></article>
-        <article class="tp-card"><button class="tp-open" type="button" data-open="monitorarm-nb-f80" aria-label="노스바유 싱글 모니터암 NB F80 화이트 자세히 보기"><span class="tp-thumb"><img src="img/monitorarm-nb-f80.jpg" alt="" loading="lazy"></span><span class="tp-body"><span class="tp-cat">사무·공부·책상템</span><span class="tp-title">노스바유 싱글 모니터암 NB F80 화이트</span><span class="tp-price">29,000</span><span class="tp-unit">최대 9kg · 최대 32인치 · 가스스프링</span><span class="tp-con">단점: 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함</span></span></button></article>
-        <article class="tp-card"><button class="tp-open" type="button" data-open="charger-sinjimoru" aria-label="신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기, CCR_1PD 자세히 보기"><span class="tp-thumb"><img src="img/charger-sinjimoru.jpg" alt="" loading="lazy"></span><span class="tp-body"><span class="tp-cat">차량·캠핑·아웃도어</span><span class="tp-title">신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기, CCR_1PD</span><span class="tp-price">9,900원</span><span class="tp-con">단점: 시거잭 전용(차량에서만 사용) · 패스: 집·사무실 멀티 충전기 필요 시</span></span></button></article>
-        <article class="tp-card"><button class="tp-open" type="button" data-open="hygrometer-bruma-bt11" aria-label="브루마 온습도계 BT11 + 건전지 자세히 보기"><span class="tp-thumb"><img src="img/hygrometer-bruma-bt11.jpg" alt="" loading="lazy"></span><span class="tp-body"><span class="tp-cat">난방·계절가전</span><span class="tp-title">브루마 온습도계 BT11 + 건전지</span><span class="tp-price">7,110</span><span class="tp-unit">개당 7,110원 · 건전지 포함</span><span class="tp-con">단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음</span></span></button></article>
-      </div>
-      <div class="c-dots tp-dots" id="todayPickDots" role="tablist" aria-label="오늘의 추천 4선 선택">
-        <button class="c-dot active" type="button" role="tab" data-tp-go="0" aria-label="추천 1번째 상품 보기" aria-current="true"></button>
-        <button class="c-dot" type="button" role="tab" data-tp-go="1" aria-label="추천 2번째 상품 보기"></button>
-        <button class="c-dot" type="button" role="tab" data-tp-go="2" aria-label="추천 3번째 상품 보기"></button>
-        <button class="c-dot" type="button" role="tab" data-tp-go="3" aria-label="추천 4번째 상품 보기"></button>
-      </div>
-    </section>
 
     <!-- Browse by category -->
     <section class="home-sec cat-sec" aria-labelledby="catGridTitle">
@@ -6862,6 +6713,11 @@
       <span>© 2026 하루픽 · 익명 운영</span>
       <span>검증 상품 <!--BUILD:COUNT:products-->100<!--/BUILD:COUNT:products-->종 · 정보 글 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편 · 전체 <!--BUILD:COUNT:total-->104<!--/BUILD:COUNT:total-->개 카드 · 최근 업데이트 <!--BUILD:DATE-->2026-12-24<!--/BUILD:DATE--></span>
     </div>
+    <nav class="foot-links" aria-label="언어별 사이트">
+      <a href="/en/" hreflang="en" lang="en">English</a>
+      <span class="foot-sep" aria-hidden="true">·</span>
+      <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    </nav>
   </footer>
 </main>
 
@@ -6945,6 +6801,48 @@
       <button class="cmp-copy" id="cmpCopy" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg> 비교표 링크 복사</button>
     </div>
     <p class="cmp-note">최대 4개까지 나란히 비교할 수 있어요. <span id="cmpMore" hidden></span> 가격·리뷰 수는 각 카드에 표기된 확인일 기준이며 변동될 수 있어요.</p>
+  </div>
+</div>
+
+<!-- Electricity calculator modal (opened from the tool dock) -->
+<div class="modal" id="calcModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="sheet calc-sheet" role="dialog" aria-modal="true" aria-labelledby="calcTitle">
+    <div class="calc-head">
+      <div>
+        <span class="calc-kicker">하루픽 시그니처</span>
+        <h2 id="calcTitle">전기세 계산기</h2>
+        <p>카드에 소비전력(W)이 적힌 상품만 골라 한 달 전기세를 계산합니다.</p>
+      </div>
+      <button class="modal-close" type="button" data-close aria-label="닫기" style="position:absolute;top:12px;right:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="finder-pane" id="finderCalc">
+      <div class="f-row">
+        <span class="f-q">제품</span>
+        <div class="f-opts" id="calcProds" role="group" aria-label="소비전력이 표기된 상품"></div>
+      </div>
+      <div class="f-row">
+        <span class="f-q">하루 사용</span>
+        <div class="f-opts" id="calcDurs" role="group" aria-label="하루 사용 시간">
+          <button class="f-opt active" type="button" data-min="10" aria-pressed="true">10분</button>
+          <button class="f-opt" type="button" data-min="30" aria-pressed="false">30분</button>
+          <button class="f-opt" type="button" data-min="60" aria-pressed="false">1시간</button>
+          <button class="f-opt" type="button" data-min="180" aria-pressed="false">3시간</button>
+        </div>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <div class="calc-main">
+          <span class="calc-k">월 예상 전기세</span>
+          <strong id="calcMonth">약 600원</strong>
+        </div>
+        <div class="calc-side">
+          <span>연 예상 <b id="calcYear">약 7,200원</b></span>
+          <span id="calcDetail">600W × 하루 10분 × 30일 = 월 3kWh</span>
+        </div>
+        <button class="calc-go" id="calcOpen" type="button">이 상품 보기 →</button>
+      </div>
+      <p class="calc-note">1kWh당 약 200원 기준이며 누진 구간과 사용 환경에 따라 달라질 수 있어요. 카드에 소비전력(W)이 적힌 상품만 계산합니다.</p>
+    </div>
   </div>
 </div>
 
@@ -7055,6 +6953,7 @@
 
   const detailModal = $("#detailModal");
   const compareModal = $("#compareModal");
+  const calcModal = $("#calcModal");
   const menuModal = $("#menuModal");
   const compareTable = $("#cmpTable");
   const cmpMore = $("#cmpMore");
@@ -7145,8 +7044,7 @@
     if(info) INFO_IDS.forEach(id => { const c = cloneCard(id); if(c) info.appendChild(c); });
   })();
 
-  /* ---------- 오늘의 픽: KST 날짜 시드 기반 일일 로테이션 ---------- */
-  const TODAY_PICK_COUNT = 4;
+  /* ---------- KST 오늘 날짜 (히어로 맞대결 날짜 시드) ---------- */
   const KST_WEEKDAY = ["일", "월", "화", "수", "목", "금", "토"];
   function kstToday(){
     let iso;
@@ -7164,151 +7062,6 @@
       label: p[1] + "월 " + p[2] + "일 (" + KST_WEEKDAY[new Date(utc).getUTCDay()] + ")"
     };
   }
-  function todayRng(seed){
-    let a = (seed ^ 0x9E3779B9) >>> 0;
-    return function(){
-      a = (a + 0x6D2B79F5) >>> 0;
-      let t = Math.imul(a ^ (a >>> 15), a | 1);
-      t = ((t + Math.imul(t ^ (t >>> 7), t | 61)) ^ t) >>> 0;
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
-  function todayPickIds(dayNum){
-    const pool = cards.filter(c => c.dataset.kind !== "info" && c.dataset.cat !== "info" && c.dataset.id);
-    const byCat = new Map();
-    pool.forEach(c => {
-      const k = c.dataset.cat;
-      if(!byCat.has(k)) byCat.set(k, []);
-      byCat.get(k).push(c.dataset.id);
-    });
-    const cats = Array.from(byCat.keys()).sort();
-    const rnd = todayRng(dayNum);
-    for(let i = cats.length - 1; i > 0; i--){
-      const j = Math.floor(rnd() * (i + 1));
-      const tmp = cats[i]; cats[i] = cats[j]; cats[j] = tmp;
-    }
-    const out = [];
-    for(const cat of cats){
-      if(out.length >= TODAY_PICK_COUNT) break;
-      const arr = byCat.get(cat);
-      out.push(arr[Math.floor(rnd() * arr.length)]);
-    }
-    return out;
-  }
-  function todayPickMarkup(id){
-    const c = cardById.get(id);
-    if(!c) return "";
-    const img = c.querySelector(".p-thumb img");
-    const title = c.querySelector(".p-title");
-    const price = c.querySelector(".p-price");
-    const unit = c.querySelector(".p-unit");
-    const con = c.querySelector(".p-con");
-    const cat = c.querySelector(".p-cat");
-    const titleTxt = title ? title.textContent : "";
-    return '<article class="tp-card">'
-      + '<button class="tp-open" type="button" data-open="' + esc(id) + '" aria-label="' + esc(titleTxt) + ' 자세히 보기">'
-      + '<span class="tp-thumb"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy"></span>'
-      + '<span class="tp-body">'
-      + '<span class="tp-cat">' + esc(cat ? cat.textContent : "") + '</span>'
-      + '<span class="tp-title">' + esc(titleTxt) + '</span>'
-      + '<span class="tp-price">' + esc(price ? price.textContent : "") + '</span>'
-      + (unit ? '<span class="tp-unit">' + esc(unit.textContent) + '</span>' : '')
-      + '<span class="tp-con">' + esc(con ? con.textContent : "") + '</span>'
-      + ''
-      + '</span>'
-      + '</button>'
-      + '</article>';
-  }
-  let todayPickIso = null;
-  let todayPickActive = 0;
-  function tpSetActive(i){
-    const dots = $("#todayPickDots");
-    if(dots){
-      for(let k = 0; k < dots.children.length; k++){
-        const d = dots.children[k];
-        const on = k === i;
-        d.classList.toggle("active", on);
-        if(on){ d.setAttribute("aria-current", "true"); d.setAttribute("aria-selected", "true"); }
-        else { d.removeAttribute("aria-current"); d.removeAttribute("aria-selected"); }
-      }
-    }
-    const grid = $("#todayPickGrid");
-    if(grid) grid.setAttribute("data-tp-active", String(i));
-  }
-  function tpStride(grid){
-    const cards = grid.children;
-    let stride = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : 0;
-    if(stride <= 0 && cards.length) stride = cards[0].getBoundingClientRect().width + 10;
-    return stride;
-  }
-  function tpUpdateFromScroll(){
-    const grid = $("#todayPickGrid");
-    if(!grid) return;
-    const cards = grid.children;
-    if(!cards.length) return;
-    const stride = tpStride(grid);
-    if(!stride) return;
-    const i = Math.max(0, Math.min(cards.length - 1, Math.round(grid.scrollLeft / stride)));
-    if(i !== todayPickActive){ todayPickActive = i; tpSetActive(i); }
-  }
-  function tpGoTo(i){
-    const grid = $("#todayPickGrid");
-    if(!grid) return;
-    const cards = grid.children;
-    if(!cards.length) return;
-    const idx = Math.max(0, Math.min(cards.length - 1, i));
-    const card = cards[idx];
-    const left = grid.scrollLeft + (card.getBoundingClientRect().left - grid.getBoundingClientRect().left);
-    if(grid.scrollTo) grid.scrollTo({ left: left, behavior: "smooth" });
-    else grid.scrollLeft = left;
-  }
-  function renderTodayPick(){
-    const grid = $("#todayPickGrid");
-    if(!grid) return;
-    const info = kstToday();
-    todayPickIso = info.iso;
-    const dateEl = $("#todayPickDate");
-    if(dateEl) dateEl.textContent = info.label;
-    const ids = todayPickIds(info.dayNum);
-    grid.innerHTML = ids.map(todayPickMarkup).join("");
-    grid.setAttribute("data-date", info.iso);
-    const dots = $("#todayPickDots");
-    if(dots){
-      dots.innerHTML = ids.map((id, i) => '<button class="c-dot' + (i === 0 ? ' active' : '') + '" type="button" role="tab" data-tp-go="' + i + '" aria-label="추천 ' + (i + 1) + '번째 상품 보기"' + (i === 0 ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
-    }
-    grid.scrollLeft = 0;
-    todayPickActive = 0;
-    tpSetActive(0);
-  }
-  renderTodayPick();
-  (function initTodayPickCarousel(){
-    const grid = $("#todayPickGrid");
-    if(!grid) return;
-    let raf = 0, lastW = grid.clientWidth;
-    grid.addEventListener("scroll", () => {
-      if(raf) return;
-      raf = requestAnimationFrame(() => { raf = 0; tpUpdateFromScroll(); });
-    }, { passive: true });
-    const dots = $("#todayPickDots");
-    if(dots) dots.addEventListener("click", e => {
-      const b = e.target.closest("[data-tp-go]");
-      if(!b) return;
-      tpGoTo(Number(b.dataset.tpGo));
-    });
-    const realign = () => {
-      const w = grid.clientWidth;
-      if(w && w !== lastW){
-        lastW = w;
-        const stride = tpStride(grid);
-        if(stride) grid.scrollLeft = todayPickActive * stride;
-        tpSetActive(todayPickActive);
-      }
-    };
-    window.addEventListener("resize", realign);
-    if(window.ResizeObserver) new ResizeObserver(realign).observe(grid);
-  })();
-  setInterval(() => { if(kstToday().iso !== todayPickIso){ renderTodayPick(); renderHero(); } }, 60000);
-  window.hpTodayPick = { picks: todayPickIds, render: renderTodayPick, kst: kstToday, activeIdx: () => todayPickActive };
 
   /* ---------- 메인 히어로: KST 날짜 시드 일일 A vs B 비교 ---------- */
   const HERO_PAIRS = [
@@ -7722,6 +7475,17 @@
       window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
     });
   }
+  let filterFlashTimer = 0;
+  function scrollToPassFilter(){
+    const h = headEl ? headEl.offsetHeight : 0;
+    const y = filterBar.getBoundingClientRect().top + window.scrollY - h - 12;
+    window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+    filterBar.classList.remove("is-flash");
+    void filterBar.offsetWidth;
+    filterBar.classList.add("is-flash");
+    clearTimeout(filterFlashTimer);
+    filterFlashTimer = setTimeout(() => filterBar.classList.remove("is-flash"), 1800);
+  }
   function setTab(tab){
     bestMode = false; activeGroup = null;
     if(tab === "home"){ activeChip = "all"; sitSel.clear(); passSel.clear(); setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
@@ -7866,32 +7630,9 @@
     renderCompare();
     openModal(compareModal);
   }
-  function setFinderOpen(open){
-    const sec = $("#finderSection"), panel = $("#finder"), btn = $("#finderToggle"), state = $("#finderToggleState");
-    if(!sec || !panel) return;
-    panel.hidden = !open;
-    sec.classList.toggle("is-open", open);
-    if(btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
-    if(state) state.textContent = open ? "접기" : "열기";
-  }
-  function openFinder(which){
-    const target = (which === "calc") ? "calc" : "match";
-    if(!isHomeMode()){
-      bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
-      setChipUI(); q.value = ""; sortSel.value = "recommended";
-      applySort(); setNav(); applyFilter();
-    }
-    setFinderOpen(true);
-    const tabBtn = document.querySelector('[data-finder-tab="' + target + '"]');
-    if(tabBtn) tabBtn.click();
-    const el = $("#finderSection");
-    if(el){
-      requestAnimationFrame(() => {
-        const h = headEl ? headEl.offsetHeight : 0;
-        const y = el.getBoundingClientRect().top + window.scrollY - h - 12;
-        window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
-      });
-    }
+  /* ---------- 전기세 계산기 모달 (툴 도크에서 열기) ---------- */
+  function openCalcModal(){
+    if(calcModal) openModal(calcModal);
   }
 
   /* ---------- Detail sheet ---------- */
@@ -8221,8 +7962,10 @@
       if(ids.length) openCompareModal(ids);
       return;
     }
-    const gf = e.target.closest("[data-goto-finder]");
-    if(gf){ e.preventDefault(); openFinder(gf.dataset.gotoFinder); return; }
+    const pf = e.target.closest("[data-pass-filter]");
+    if(pf){ e.preventDefault(); scrollToPassFilter(); return; }
+    const oc = e.target.closest("[data-open-calc]");
+    if(oc){ e.preventDefault(); openCalcModal(); return; }
     const cmpBtn = e.target.closest("[data-open-compare]");
     if(cmpBtn){ e.preventDefault(); openCompareModal(); return; }
     const heart = e.target.closest("[data-save]");
@@ -8408,88 +8151,6 @@
     }).join("");
   }
 
-  /* ---------- 3-sec finder (real data-cat / data-price / data-con only) ---------- */
-  const WHO_SETS = {
-    all: null,
-    solo: ["cleaning", "kitchen", "living", "interior", "daily", "food", "outdoor", "fashion"],
-    parents: ["health", "winter", "interior", "food"],
-    desk: ["desk", "digital", "interior", "winter"],
-    food: ["food", "daily", "kitchen"]
-  };
-  const BUDGET_FILTER = {
-    all: () => true,
-    low: p => p !== null && p <= 20000,
-    mid: p => p !== null && p > 20000 && p <= 50000,
-    high: p => p !== null && p > 50000
-  };
-  const WHO_LABEL = { all: "전체", solo: "1인 자취", parents: "부모님·효도", desk: "데스크·공부", food: "식비·생필품" };
-  const BUDGET_LABEL = { all: "예산 전체", low: "2만 이하", mid: "2~5만", high: "5만+" };
-  const adCards = cards.filter(c => c.dataset.kind !== "info");
-  let finderWho = "all", finderBudget = "all";
-
-  function finderMatches(){
-    const set = WHO_SETS[finderWho] || null;
-    const bf = BUDGET_FILTER[finderBudget] || BUDGET_FILTER.all;
-    return adCards.filter(c => {
-      if(set && set.indexOf(c.dataset.cat) === -1) return false;
-      return bf(numAttr(c.dataset.price));
-    }).sort((a, b) => (numAttr(b.dataset.reviews) || 0) - (numAttr(a.dataset.reviews) || 0));
-  }
-  function syncFinderUI(){
-    $$("#finderMatch [data-who]").forEach(b => { const on = b.dataset.who === finderWho; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
-    $$("#finderMatch [data-budget]").forEach(b => { const on = b.dataset.budget === finderBudget; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
-  }
-  function renderFinder(){
-    const grid = $("#finderGrid"), cnt = $("#finderCount");
-    if(!grid || !cnt) return;
-    const list = finderMatches();
-    const top = list.slice(0, 4);
-    cnt.textContent = WHO_LABEL[finderWho] + " · " + BUDGET_LABEL[finderBudget] + " — 조건에 맞는 상품 " + list.length + "개" + (list.length > 4 ? " (리뷰 많은 순 4개)" : "");
-    if(!top.length){
-      grid.innerHTML = '<p class="fr-empty">조건에 맞는 상품이 없어요. 예산이나 대상을 한 단계 넓혀 보세요.</p>';
-      return;
-    }
-    grid.innerHTML = top.map(c => {
-      const img = c.querySelector(".p-thumb img");
-      const titleEl = c.querySelector(".p-title");
-      const priceEl = c.querySelector(".p-price");
-      const fitEl = c.querySelector(".p-fit");
-      const fitTxt = fitEl ? fitEl.textContent : "";
-      const con = (c.dataset.con || "").split(" · 패스")[0];
-      return '<button class="fr-card" type="button" data-open="' + esc(c.dataset.id) + '">'
-        + '<span class="fr-top"><img src="' + esc(img.getAttribute("src")) + '" alt="" loading="lazy">'
-        + '<span class="fr-tt"><strong class="fr-title">' + esc(titleEl ? titleEl.textContent : "") + '</strong><span class="fr-price">' + esc(priceEl ? priceEl.textContent : "") + '</span></span></span>'
-        + (fitTxt ? '<span class="fr-fit">' + esc(fitTxt) + '</span>' : "")
-        + (con ? '<span class="fr-con">' + esc(con) + '</span>' : "")
-        + '</button>';
-    }).join("");
-  }
-  function initFinder(){
-    const box = $("#finderMatch");
-    if(!box) return;
-    box.addEventListener("click", e => {
-      const wb = e.target.closest("[data-who]");
-      if(wb){ finderWho = wb.dataset.who; syncFinderUI(); renderFinder(); return; }
-      const bb = e.target.closest("[data-budget]");
-      if(bb){ finderBudget = bb.dataset.budget; syncFinderUI(); renderFinder(); return; }
-      if(e.target.closest("#finderReset")){ finderWho = "all"; finderBudget = "all"; syncFinderUI(); renderFinder(); }
-    });
-    $$("[data-finder-tab]").forEach(b => b.addEventListener("click", () => {
-      const which = b.dataset.finderTab;
-      $$("[data-finder-tab]").forEach(x => { const on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-selected", on ? "true" : "false"); });
-      const mp = $("#finderMatch"), cp = $("#finderCalc");
-      if(mp) mp.classList.toggle("hidden", which !== "match");
-      if(cp) cp.classList.toggle("hidden", which !== "calc");
-    }));
-    const fToggle = $("#finderToggle");
-    if(fToggle) fToggle.addEventListener("click", () => {
-      const panel = $("#finder");
-      if(panel) setFinderOpen(panel.hidden);
-    });
-    syncFinderUI();
-    renderFinder();
-  }
-
   /* ---------- electricity mini calculator: ONLY cards that state W on the card ---------- */
   const POWER_ITEMS = [
     { id: "mc607b", w: 600, label: "유선 청소기 600W", note: "600W" },
@@ -8533,7 +8194,7 @@
       if(pb){ calcId = pb.dataset.calcId; updateCalc(); return; }
       const db = e.target.closest("[data-min]");
       if(db){ calcMin = Number(db.dataset.min) || 10; updateCalc(); return; }
-      if(e.target.closest("#calcOpen")){ openDetail(calcId); }
+      if(e.target.closest("#calcOpen")){ closeModal(calcModal); openDetail(calcId); }
     });
     updateCalc();
   }
@@ -8598,11 +8259,11 @@
   applySort();
   applyFilter();
   renderHero();
+  setInterval(() => { if(heroIso && kstToday().iso !== heroIso) renderHero(); }, 60000);
   const catNavEl = $(".cat-nav");
   if(catNavEl) catNavEl.scrollLeft = 0;
 
   /* ---------- v7 init ---------- */
-  initFinder();
   initCalc();
   initAppBar();
   renderRecent();
