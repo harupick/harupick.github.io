@@ -3054,8 +3054,8 @@
   @media (min-width: 800px) { .hero-copy { padding: 40px 44px 40px 54px; } }
   .hero-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
   .hero-kicker::before { content: ""; width: 18px; height: 2px; background: var(--accent); border-radius: 2px; }
-  .hero h1 { margin: 0; font-size: clamp(26px, 3.1vw, 38px); line-height: 1.24; letter-spacing: -0.045em; font-weight: 800; color: var(--ink); overflow-wrap: anywhere; }
-  .hero h1 .hl { color: var(--accent); }
+  .hero h2 { margin: 0; font-size: clamp(26px, 3.1vw, 38px); line-height: 1.24; letter-spacing: -0.045em; font-weight: 800; color: var(--ink); overflow-wrap: anywhere; }
+  .hero h2 .hl { color: var(--accent); }
   .hero-lead { margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--ink-2); }
   .hero-lead strong { color: var(--ink); font-weight: 700; }
   .hero-compare { display: flex; align-items: stretch; gap: 8px; width: 100%; max-width: 430px; margin-top: 2px; }
@@ -3775,7 +3775,7 @@
   .hero-dots { padding: 8px 0 0; }
   @media (max-width: 759px) {
     .hero-copy { padding: 18px 16px 16px; gap: 9px; }
-    .hero h1 { font-size: 23px; line-height: 1.25; }
+    .hero h2 { font-size: 23px; line-height: 1.25; }
     .hero-lead { font-size: 13px; line-height: 1.55; }
     .hero-compare { gap: 6px; }
     .hc-item { padding: 8px 9px; border-radius: 12px; }
@@ -3994,8 +3994,8 @@
   .hero-copy { padding: 22px 18px 20px; gap: 12px; }
   .hero-kicker { font-size: 11px; font-weight: 600; letter-spacing: .08em; color: var(--muted); }
   .hero-kicker::before { display: none; }
-  .hero h1 { font-size: clamp(26px, 3vw, 36px); line-height: 1.22; letter-spacing: -0.045em; font-weight: 700; }
-  .hero h1 .hl { color: var(--accent-ink); }
+  .hero h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.22; letter-spacing: -0.045em; font-weight: 700; }
+  .hero h2 .hl { color: var(--accent-ink); }
   .hero-lead { font-size: 14px; line-height: 1.7; color: var(--sub); }
   .hero-lead strong { color: var(--ink); font-weight: 600; }
   .hero-compare { gap: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; max-width: 440px; }
@@ -4336,7 +4336,7 @@
   }
   @media (max-width: 759px) {
     .hero-copy { padding: 18px 16px 18px; gap: 10px; }
-    .hero h1 { font-size: 23px; }
+    .hero h2 { font-size: 23px; }
     .hero-compare { max-width: 100%; }
     .home-view { gap: 24px; }
     .home-view > .home-sec, .home-view > .promo-sec { padding-top: 22px; }
@@ -4414,26 +4414,6 @@
     [data-vt], #dmImg { view-transition-name: none !important; }
   }
   /* ============ Onboard tour: 30초 안내 (4단계 · v9 editorial) ============ */
-  .guide-start {
-    display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0;
-    margin: 0 0 0 auto; padding: 2px 0; border: 0; background: none;
-    color: var(--ink); text-align: left; cursor: pointer;
-  }
-  .gs-main {
-    font-size: 12px; font-weight: 700; letter-spacing: -.02em; line-height: 1.4; color: var(--ink);
-    border-bottom: 1px solid var(--ink); padding-bottom: 1px;
-  }
-  .gs-sub { margin-top: 2px; font-size: 11px; font-weight: 500; letter-spacing: -.01em; line-height: 1.4; color: var(--sub); }
-  .guide-start:hover .gs-sub { color: var(--ink); }
-  .guide-start:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
-  .guide-start.is-mini { padding: 0; }
-  .guide-start.is-mini .gs-main {
-    font-size: 11px; font-weight: 500; color: var(--muted); border-bottom-color: transparent;
-    text-decoration: underline; text-underline-offset: 2px;
-  }
-  .guide-start.is-mini:hover .gs-main { color: var(--sub); }
-  .guide-start .gs-sub[hidden] { display: none; }
-
   .onboard-sheet { max-width: 440px; padding: 0; display: flex; flex-direction: column; }
   .ob-head { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 18px 0; }
   .ob-count { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--sub); font-variant-numeric: tabular-nums; }
@@ -4518,40 +4498,7 @@
     body.home-mode .wrap { padding-bottom: 40px; }
   }
 
-  /* 홈 단일 시작 버튼 */
-  .home-start {
-    display: flex; align-items: center; justify-content: center;
-    min-height: clamp(300px, 48vh, 460px); padding: 28px 0 36px;
-  }
-  .guide-start {
-    display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
-    width: 100%; max-width: 420px; min-height: 132px; padding: 26px 22px; margin: 0;
-    border: 1px solid var(--ink); border-radius: 6px; background: #fff; color: var(--ink);
-    text-align: center; cursor: pointer; box-shadow: 0 1px 2px rgba(20,20,20,.04);
-    transition: background .16s, color .16s, border-color .16s, transform .06s;
-  }
-  .guide-start:hover { background: var(--ink); color: #fff; }
-  .guide-start:active { transform: scale(.985); }
-  .guide-start:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-  .gs-main { font-size: 19px; font-weight: 700; letter-spacing: -.035em; line-height: 1.35; color: inherit; border-bottom: 0; padding-bottom: 0; text-decoration: none; }
-  .gs-sub { margin-top: 0; font-size: 13px; font-weight: 500; letter-spacing: -.01em; line-height: 1.5; color: var(--sub); }
-  .guide-start:hover .gs-sub { color: rgba(255,255,255,.78); }
-  .guide-start.is-mini {
-    min-height: 0; width: auto; max-width: none; padding: 12px 22px; margin: 0;
-    border-color: var(--line); background: #fff; color: var(--ink);
-  }
-  .guide-start.is-mini .gs-main { font-size: 13px; font-weight: 600; letter-spacing: -.02em; color: var(--ink); text-decoration: none; }
-  .guide-start.is-mini:hover { background: var(--canvas); color: var(--ink); }
-  .guide-start.is-mini:hover .gs-main { color: var(--ink); }
-  .guide-start .gs-sub[hidden] { display: none; }
-  @media (max-width: 520px) {
-    .home-start { min-height: clamp(260px, 44vh, 380px); padding: 22px 0 30px; }
-    .guide-start { min-height: 124px; padding: 24px 18px; }
-    .gs-main { font-size: 17.5px; }
-    .gs-sub { font-size: 12.5px; }
-  }
-
-  /* ============ v11: 초심플 1화면 홈 (정체성·할인 시그널·인기 칩·2버튼·즉시 검색) ============ */
+  /* ============ v12: 에디토리얼 홈 (정체성·할인 피처 카드·오늘의 맞대결·베스트 TOP 10·2버튼·즉시 검색) ============ */
   .search-row { position: relative; }
   #searchSuggest {
     position: absolute; top: calc(100% + 6px); left: 0; width: min(640px, 100%);
@@ -4578,64 +4525,191 @@
   .ss-con b { color: var(--rose); font-weight: 700; }
   .ss-empty { padding: 14px 12px; font-size: 12px; color: var(--sub); }
 
-  .v11-home {
-    display: flex; flex-direction: column; align-items: center; text-align: center;
-    padding: clamp(30px, 7vh, 72px) 0 clamp(30px, 7vh, 64px);
+  .v12-home {
+    display: flex; flex-direction: column; align-items: center;
+    padding: clamp(22px, 4.4vh, 44px) 0 0;
   }
-  .v11-title {
-    margin: 0; font-size: clamp(20px, 2.6vw, 32px); font-weight: 800; letter-spacing: -.05em;
-    line-height: 1.3; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere;
+  .v12-hero { display: flex; flex-direction: column; align-items: center; width: 100%; text-align: center; }
+  .v12-kicker {
+    margin: 0 0 10px; font-size: 11.5px; font-weight: 700; letter-spacing: .05em;
+    color: var(--sub); font-variant-numeric: tabular-nums;
   }
-  .v11-trust {
+  .v12-title {
+    margin: 0; font-size: clamp(22px, 2.7vw, 34px); font-weight: 800; letter-spacing: -.055em;
+    line-height: 1.28; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere;
+  }
+  .v12-trust {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-    margin: 12px 0 0; font-size: 12.5px; font-weight: 500; letter-spacing: -.01em; color: var(--sub); line-height: 1.5;
+    margin: 12px 0 0; font-size: 13px; font-weight: 500; letter-spacing: -.01em; color: var(--sub); line-height: 1.5;
   }
   .v11-trust-core, .v11-trust-tail { white-space: nowrap; }
   .v11-deal-link {
-    color: var(--green); font-weight: 700; text-decoration: none; white-space: nowrap;
-    border-bottom: 1px solid rgba(47,107,79,.35); padding-bottom: 1px;
+    color: var(--accent-ink); font-weight: 700; text-decoration: none; white-space: nowrap;
+    border-bottom: 1px solid rgba(44,74,110,.35); padding-bottom: 1px;
   }
-  .v11-deal-link:hover { border-bottom-color: var(--green); }
-  .v11-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 18px 0 0; }
-  .v11-chip {
-    display: inline-flex; align-items: center; height: 32px; padding: 0 11px; border-radius: 4px;
-    border: 1px solid var(--line-strong); background: #fff; color: var(--ink-2);
-    font-size: 12px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; text-decoration: none;
-    transition: border-color .15s, color .15s;
+  .v11-deal-link:hover { border-bottom-color: var(--accent-ink); }
+  .v12-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin: 18px 0 0; }
+  .v12-chip {
+    display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 999px;
+    border: 1px solid var(--line); background: #fff; color: var(--ink-2);
+    font-size: 12.5px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; text-decoration: none;
+    transition: border-color .15s, color .15s, background .15s;
   }
-  .v11-chip:hover { border-color: var(--ink); color: var(--ink); }
-  .v11-chip-deal { border-color: rgba(47,107,79,.35); background: var(--green-soft); color: var(--green); }
-  .v11-chip-deal:hover { border-color: var(--green); color: var(--green); }
-  .v11-actions { display: flex; flex-direction: column; align-items: stretch; gap: 10px; width: 100%; max-width: 420px; margin: clamp(24px, 5vh, 44px) auto 0; }
-  .v11-actions .guide-start {
-    width: 100%; max-width: none; min-height: 0; padding: 16px 18px; gap: 5px; border-radius: 6px;
-    background: var(--ink); border-color: var(--ink); color: #fff; box-shadow: 0 1px 2px rgba(20,20,20,.08);
+  .v12-chip:hover { border-color: var(--ink); color: var(--ink); }
+  .v12-chip-deal { border-color: rgba(44,74,110,.28); background: var(--accent-soft); color: var(--accent-ink); }
+  .v12-chip-deal:hover { border-color: var(--accent-ink); color: var(--accent-ink); }
+  .v12-actions { display: flex; flex-direction: column; align-items: stretch; gap: 10px; width: 100%; max-width: 420px; margin: clamp(22px, 4.4vh, 38px) auto 0; }
+  .v12-actions .guide-start {
+    display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+    width: 100%; min-height: 72px; padding: 15px 18px; margin: 0;
+    border: 1px solid var(--ink); border-radius: 12px; background: var(--ink); color: #fff;
+    text-align: center; cursor: pointer; box-shadow: 0 1px 2px rgba(20,20,20,.08);
+    transition: background .16s, border-color .16s, transform .06s;
   }
-  .v11-actions .guide-start .gs-main { font-size: 17.5px; color: inherit; }
-  .v11-actions .guide-start .gs-sub { font-size: 12.5px; color: rgba(255,255,255,.78); }
-  .v11-actions .guide-start:hover { background: #2A2A2A; border-color: #2A2A2A; color: #fff; }
-  .v11-actions .guide-start:hover .gs-sub { color: rgba(255,255,255,.88); }
-  .v11-actions .guide-start.is-mini { width: 100%; min-height: 0; padding: 11px 16px; background: #fff; border-color: var(--line-strong); color: var(--ink); }
-  .v11-actions .guide-start.is-mini .gs-main { font-size: 13px; font-weight: 600; letter-spacing: -.02em; color: var(--ink); }
-  .v11-actions .guide-start.is-mini:hover { background: var(--canvas); border-color: var(--ink); color: var(--ink); }
-  .v11-all-btn {
-    display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 46px; padding: 0 16px;
-    border: 1px solid var(--line-strong); border-radius: 6px; background: #fff; color: var(--ink);
-    font-size: 13px; font-weight: 600; letter-spacing: -.02em; text-decoration: none;
+  .v12-actions .guide-start:hover { background: #2A2A2A; border-color: #2A2A2A; color: #fff; }
+  .v12-actions .guide-start:active { transform: scale(.99); }
+  .v12-actions .guide-start:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .v12-actions .guide-start .gs-main { font-size: 17px; font-weight: 800; letter-spacing: -.035em; line-height: 1.35; color: inherit; }
+  .v12-actions .guide-start .gs-sub { font-size: 12.5px; font-weight: 500; letter-spacing: -.01em; line-height: 1.4; color: rgba(255,255,255,.82); }
+  .v12-actions .guide-start:hover .gs-sub { color: rgba(255,255,255,.92); }
+  .v12-all-btn {
+    display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; padding: 0 16px;
+    border: 1px solid var(--line-strong); border-radius: 12px; background: #fff; color: var(--ink);
+    font-size: 13.5px; font-weight: 700; letter-spacing: -.02em; text-decoration: none;
     transition: border-color .15s, background .15s;
   }
-  .v11-all-btn:hover { border-color: var(--ink); background: var(--canvas); color: var(--ink); }
+  .v12-all-btn:hover { border-color: var(--ink); background: var(--canvas); color: var(--ink); }
+
+  /* ① 오늘 확인된 할인 — 에디토리얼 피처 카드 (실하락 1건 이상일 때만 JS가 노출 · 0건이면 hidden 유지) */
+  .v12-deal-card {
+    display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center; gap: 22px;
+    width: 100%; max-width: 820px; margin: 30px auto 0; padding: 18px 22px 18px 18px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    color: var(--ink); text-align: left; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(20,20,20,.03);
+    transition: border-color .16s, box-shadow .16s;
+  }
+  .v12-deal-card:hover { border-color: var(--ink); box-shadow: 0 6px 20px rgba(20,20,20,.06); }
+  .v12-deal-card:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .v12-deal-media { display: block; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: var(--canvas); }
+  .v12-deal-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .v12-deal-body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+  .v12-deal-eyebrow { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 8px; min-width: 0; }
+  .v12-deal-tag {
+    display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 5px;
+    background: var(--accent-soft); color: var(--accent-ink); font-size: 11px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap;
+  }
+  .v12-deal-cat { font-size: 11.5px; font-weight: 600; color: var(--sub); white-space: nowrap; }
+  .v12-deal-name { display: block; font-size: 16.5px; font-weight: 800; letter-spacing: -.035em; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
+  .v12-deal-prices { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 9px; margin-top: 8px; }
+  .v12-deal-was { font-size: 12.5px; font-weight: 500; color: var(--muted); text-decoration: line-through; font-variant-numeric: tabular-nums; }
+  .v12-deal-now { font-size: 22px; font-weight: 800; letter-spacing: -.035em; line-height: 1.2; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .v12-deal-badge {
+    display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 5px;
+    background: var(--accent-ink); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: -.01em;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .v12-deal-con { display: block; margin-top: 7px; max-width: 100%; font-size: 12px; line-height: 1.5; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .v12-deal-con b { color: var(--rose); font-weight: 700; }
+  .v12-deal-more { display: inline-block; margin-top: 9px; font-size: 12px; font-weight: 700; letter-spacing: -.01em; color: var(--accent-ink); }
+  .v12-deal-card:hover .v12-deal-more { text-decoration: underline; text-underline-offset: 2px; }
+
+  /* 오늘의 맞대결 — 홈 본문 상시 표시 (v12 에디토리얼 정렬) */
+  #homeView .hero-wrap { width: 100%; max-width: 820px; margin: 0 auto; }
+  #homeView .hero-head { padding: 0 0 12px; align-items: baseline; }
+  #homeView .hero-head-title { font-size: 17px; font-weight: 800; letter-spacing: -.045em; color: var(--ink); }
+  #homeView .hero-head-hint { font-size: 11.5px; font-weight: 500; color: var(--sub); }
+  #homeView .hero { border-radius: 14px; }
+  #homeView .hero-close { display: none; }
+
+  /* ② 베스트 상품 TOP 10 — 카테고리별 리뷰 1위 실데이터 중 리뷰 상위 10종 (1~10위 중복 0) */
+  .v12-top10 { width: 100%; max-width: 820px; margin: 0 auto; text-align: left; padding-bottom: 6px; }
+  .v12-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+  .v12-sec-title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; min-width: 0; }
+  .v12-sec-head h2 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -.045em; color: var(--ink); }
+  .v12-sec-meta { font-size: 11.5px; font-weight: 500; color: var(--sub); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .v12-top10-more { border: 0; background: none; padding: 4px 0; font-size: 11.5px; font-weight: 700; letter-spacing: -.01em; color: var(--accent-ink); white-space: nowrap; }
+  .v12-top10-more:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .v12-top10-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .v12-rank {
+    display: flex; align-items: center; gap: 12px; min-width: 0; padding: 10px 14px 10px 12px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s;
+  }
+  .v12-rank:hover { border-color: var(--ink); box-shadow: 0 6px 18px rgba(20,20,20,.05); }
+  .v12-rank:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .v12-rank-no {
+    flex: 0 0 auto; min-width: 26px; text-align: center;
+    font-size: 19px; font-weight: 800; letter-spacing: -.04em; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums;
+  }
+  .v12-rank.is-top .v12-rank-no { color: var(--accent-ink); }
+  .v12-rank-thumb { flex: 0 0 auto; width: 72px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--canvas); }
+  .v12-rank-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .v12-rank-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1 1 auto; }
+  .v12-rank-name { font-size: 12.5px; font-weight: 600; letter-spacing: -.02em; line-height: 1.38; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .v12-rank-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 6px; font-size: 11px; color: var(--sub); line-height: 1.3; }
+  .v12-rank-price { font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .v12-rank-rev { font-size: 10.5px; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* 푸터: 하루픽 전체 채널 모음 (리틀리) */
+  .foot-hub {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap;
+    background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px;
+  }
+  .foot-hub-txt { flex: 1 1 240px; min-width: 0; }
+  .foot-hub-title { margin: 0 0 4px; font-size: 13.5px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); }
+  .foot-hub-desc { margin: 0; font-size: 12px; color: var(--sub); line-height: 1.65; }
+  .foot-hub-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto;
+    height: 42px; padding: 0 16px; border-radius: 10px;
+    border: 1px solid rgba(44,74,110,.28); background: var(--accent-soft); color: var(--accent-ink);
+    font-size: 12px; font-weight: 700; letter-spacing: -.01em; text-decoration: none; white-space: nowrap;
+    transition: border-color .15s, background .15s;
+  }
+  .foot-hub-btn:hover { border-color: var(--accent-ink); background: #E7ECF2; color: var(--accent-ink); }
+
+  @media (max-width: 680px) {
+    .v12-top10-grid { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  }
   @media (max-width: 520px) {
-    .v11-home { padding: 26px 0 30px; }
-    .v11-title { font-size: 19.5px; }
-    .v11-trust { font-size: 11.5px; margin-top: 10px; }
-    .v11-chips { margin-top: 14px; gap: 5px; }
-    .v11-chip { height: 30px; padding: 0 9px; font-size: 11.5px; }
-    .v11-actions { margin-top: 22px; gap: 8px; }
-    .v11-actions .guide-start { padding: 14px 16px; }
-    .v11-actions .guide-start .gs-main { font-size: 16.5px; }
-    .v11-actions .guide-start .gs-sub { font-size: 12px; }
-    .v11-all-btn { min-height: 44px; font-size: 12.5px; }
+    .v12-home { padding: 20px 0 0; }
+    .v12-kicker { margin-bottom: 8px; font-size: 10.5px; }
+    .v12-title { font-size: 20px; }
+    .v12-trust { margin-top: 9px; font-size: 11.5px; }
+    .v12-chips { margin-top: 13px; gap: 5px; }
+    .v12-chip { height: 31px; padding: 0 10px; font-size: 11.5px; }
+    .v12-actions { margin-top: 20px; gap: 8px; }
+    .v12-actions .guide-start { min-height: 66px; padding: 13px 16px; }
+    .v12-actions .guide-start .gs-main { font-size: 16.5px; }
+    .v12-actions .guide-start .gs-sub { font-size: 12px; }
+    .v12-all-btn { min-height: 45px; font-size: 12.5px; }
+    .v12-deal-card { grid-template-columns: 102px minmax(0, 1fr); gap: 12px; padding: 12px; margin-top: 20px; }
+    .v12-deal-media { border-radius: 8px; }
+    .v12-deal-eyebrow { margin-bottom: 6px; gap: 6px; }
+    .v12-deal-tag { height: 20px; padding: 0 6px; font-size: 10.5px; }
+    .v12-deal-cat { font-size: 10.5px; }
+    .v12-deal-name { font-size: 13.5px; line-height: 1.34; }
+    .v12-deal-prices { margin-top: 6px; gap: 2px 7px; }
+    .v12-deal-was { font-size: 11.5px; }
+    .v12-deal-now { font-size: 18px; }
+    .v12-deal-badge { height: 20px; padding: 0 6px; font-size: 10.5px; }
+    .v12-deal-con { margin-top: 5px; font-size: 11px; }
+    .v12-deal-more { margin-top: 6px; font-size: 11.5px; }
+    #homeView .hero-head { padding-bottom: 9px; }
+    #homeView .hero-head-title { font-size: 15px; }
+    #homeView .hero-head-hint { font-size: 10.5px; }
+    .v12-sec-head { margin-bottom: 9px; }
+    .v12-sec-head h2 { font-size: 15px; }
+    .v12-sec-meta { font-size: 10.5px; }
+    .v12-top10-more { font-size: 10.5px; }
+    .v12-rank { gap: 9px; padding: 8px 10px 8px 8px; border-radius: 11px; }
+    .v12-rank-no { min-width: 22px; font-size: 17px; }
+    .v12-rank-thumb { width: 60px; border-radius: 7px; }
+    .v12-rank-name { font-size: 12px; }
+    .v12-rank-price { font-size: 13px; }
+    .v12-rank-rev { font-size: 10.5px; }
+    .foot-hub { padding: 14px 15px; border-radius: 12px; }
+    .foot-hub-btn { width: 100%; height: 44px; }
     .ss-item { padding: 8px 10px; gap: 8px; }
     .ss-thumb { width: 40px; height: 40px; flex-basis: 40px; }
     .ss-name { font-size: 12.5px; }
@@ -4704,49 +4778,6 @@
   <p class="top-disclosure" id="topDisclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.</p>
 <!-- BUILD:TOP_DISCLOSURE_END -->
 
-  <!-- Hero · 오늘의 맞대결 (홈에서는 숨김 · 튜토리얼 `맞대결 보기`/전체 메뉴에서만 표시) -->
-  <section class="hero-wrap hidden" id="heroSection" aria-label="오늘의 맞대결">
-    <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><div class="hero-head-tools"><span class="hero-head-hint">7일 순환</span><button class="hero-close" id="heroClose" type="button">홈으로</button></div></div>
-    <div class="hero" id="heroCard">
-      <div class="hero-track" id="heroTrack" role="group" aria-label="오늘의 맞대결 — 좌우로 넘겨 보세요" tabindex="0">
-        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="humidifier-rd210,airpurifier-samsung" aria-roledescription="slide" aria-label="오늘의 맞대결">
-          <div class="hero-copy">
-            <span class="hero-kicker">2026.12.23</span>
-            <h1>겨울 실내,<br><span class="hl">가습기 4L</span> vs <span class="hl">공기청정기</span></h1>
-            <p class="hero-lead">건조한 밤엔 <strong>4L 가습기(23,690원)</strong>, 미세먼지가 걱정이면 <strong>33.1㎡ 공기청정기(190,000원)</strong>. 예산 차이부터 비교했어요.</p>
-            <div class="hero-compare">
-              <div class="hc-item"><span class="hc-tag">A · 가습기</span><strong>23,690원</strong><small>4L 대용량 · 최대 16시간</small></div>
-              <span class="hc-vs">VS</span>
-              <div class="hc-item"><span class="hc-tag">B · 공기청정기</span><strong>190,000원</strong><small>33.1㎡ · 그레이지+어스브라운</small></div>
-            </div>
-            <div class="hero-pills"><span class="hero-pill rec"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span>추천 · 건조한 원룸 침실엔 가습기</span></span><span class="hero-pill pass"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg> <span>패스 · 가열식·통세척 선호면 다른 가습기</span></span></div>
-            <div class="btn-row hero-btns">
-              <a class="btn primary" href="https://link.coupang.com/a/jBCZPsyiKP" target="_blank" rel="sponsored noopener noreferrer">A 가격 확인</a>
-              <a class="btn primary" href="https://link.coupang.com/a/jGttS5TRwy" target="_blank" rel="sponsored noopener noreferrer">B 가격 확인</a>
-              <a class="btn" href="?cmp=humidifier-rd210,airpurifier-samsung" data-hero-cmp="humidifier-rd210,airpurifier-samsung">비교표</a>
-            </div>
-          </div>
-          <div class="hero-media">
-            <img src="img/humidifier.jpg" alt="겨울 실내 가습기 vs 공기청정기">
-            <span class="hero-badge">오늘의 맞대결</span>
-            <span class="ad-badge">광고 포함</span>
-          </div>
-        </article>
-      </div>
-      <button class="hero-arrow hero-arrow-prev" id="heroPrev" type="button" aria-label="이전 맞대결">‹</button>
-      <button class="hero-arrow hero-arrow-next" id="heroNext" type="button" aria-label="다음 맞대결">›</button>
-    </div>
-    <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="맞대결 슬라이드 선택">
-      <button class="c-dot active" type="button" role="tab" data-hero-go="0" aria-label="오늘의 맞대결 보기" aria-current="true"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="맞대결 2 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="2" aria-label="맞대결 3 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="맞대결 4 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="맞대결 5 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="맞대결 6 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="6" aria-label="맞대결 7 / 7 보기"></button>
-    </div>
-  </section>
-
   <!-- Quick filter bar -->
   <section id="filterBar" class="hidden" aria-label="빠른 필터">
     <div class="loc-row hidden" id="locRow">
@@ -4794,33 +4825,99 @@
     <button type="button" id="resetFilter">홈으로 돌아가기</button>
   </div>
 
-  <!-- ================= BEST tab: BEST 6 (moved from home) ================= -->
-  <section class="home-view best-view hidden" id="bestView" aria-label="인기 베스트">
+  <!-- ================= BEST tab: 베스트 상품 TOP 10 (홈 TOP 10과 동일 목록) ================= -->
+  <section class="home-view best-view hidden" id="bestView" aria-label="베스트 상품 TOP 10">
     <div class="sec-head">
       <div>
-        <h2 id="homeBestTitle">인기 베스트</h2>
-        <p class="sec-sub" id="homeBestMeta">매일 갱신</p>
+        <h2 id="homeBestTitle">베스트 상품 TOP 10</h2>
+        <p class="sec-sub" id="homeBestMeta">리뷰 수 기준 TOP 10 · 카테고리 대표 10종</p>
       </div>
       <button class="more-btn" type="button" data-goto-sort="reviews">리뷰순 전체 →</button>
     </div>
     <div class="p-grid shop home-rail" id="homeBest"></div>
   </section>
 
-  <!-- ================= HOME v11 (초심플 1화면: 정체성 1줄 · 할인 시그널 · 인기 칩 · 2버튼) ================= -->
+  <!-- ================= HOME v12 (에디토리얼 홈: 정체성 · 할인 피처 카드 · 오늘의 맞대결 · 베스트 상품 TOP 10) ================= -->
   <div class="home-view hidden" id="homeView">
-    <section class="v11-home" aria-label="하루픽 소개">
-      <h1 class="v11-title">단점까지 따져 고르는 가성비 비교</h1>
-      <p class="v11-trust" id="v11Trust"><span class="v11-trust-core">120종 검증 · 쿠팡·토스 비교</span><span class="v11-trust-tail" id="v11TrustTail"> · 매일 갱신</span><a class="v11-deal-link" id="v11DealLink" href="#" data-deal-id="" hidden></a></p>
-      <div class="v11-chips" role="group" aria-label="인기 주제">
-        <a class="v11-chip" href="/guide/winter-heating-cost.html">난방비</a>
-        <a class="v11-chip" href="/guide/vacuum-comparison.html">원룸 청소기</a>
-        <a class="v11-chip" href="/guide/seollal-gifts-2027.html">설날 선물</a>
-        <a class="v11-chip v11-chip-deal" id="v11DealChip" href="#" data-deal-id="" hidden></a>
+    <section class="v12-home" aria-label="하루픽 소개">
+      <div class="v12-hero">
+        <p class="v12-kicker" id="v12Today">오늘의 셀렉션</p>
+        <h1 class="v12-title">단점까지 따져 고르는 가성비 비교</h1>
+        <p class="v12-trust" id="v11Trust"><span class="v11-trust-core">120종 검증 · 쿠팡·토스 비교</span><span class="v11-trust-tail" id="v11TrustTail"> · 매일 갱신</span><a class="v11-deal-link" id="v11DealLink" href="#" data-deal-id="" hidden></a></p>
+        <div class="v12-chips" role="group" aria-label="인기 주제">
+          <a class="v12-chip" href="/guide/winter-heating-cost.html">난방비</a>
+          <a class="v12-chip" href="/guide/vacuum-comparison.html">원룸 청소기</a>
+          <a class="v12-chip" href="/guide/seollal-gifts-2027.html">설날 선물</a>
+          <a class="v12-chip v12-chip-deal" id="v11DealChip" href="#" data-deal-id="" hidden></a>
+        </div>
+        <div class="v12-actions">
+          <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
+          <a class="v12-all-btn" href="/all/">제품 전체 보기 (120종) →</a>
+        </div>
       </div>
-      <div class="v11-actions">
-        <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
-        <a class="v11-all-btn" href="/all/">제품 전체 보기 (120종) →</a>
+
+      <!-- ① 오늘 확인된 할인 피처 카드: price-history.json 실하락 1건 이상일 때만 JS가 노출 (0건이면 hidden 유지 · 가짜 데이터 0) -->
+      <a class="v12-deal-card" id="v12DealCard" href="#" data-deal-id="" hidden>
+        <span class="v12-deal-media"><img id="v12DealImg" alt="" width="720" height="450" loading="lazy"></span>
+        <span class="v12-deal-body">
+          <span class="v12-deal-eyebrow"><span class="v12-deal-tag">오늘 확인된 할인</span><span class="v12-deal-cat" id="v12DealCat"></span></span>
+          <strong class="v12-deal-name" id="v12DealName"></strong>
+          <span class="v12-deal-prices"><s class="v12-deal-was" id="v12DealWas"></s><strong class="v12-deal-now" id="v12DealNow"></strong><span class="v12-deal-badge" id="v12DealBadge"></span></span>
+          <span class="v12-deal-con" id="v12DealCon"></span>
+          <span class="v12-deal-more">상세 보기 →</span>
+        </span>
+      </a>
+    </section>
+
+  <section class="hero-wrap" id="heroSection" aria-label="오늘의 맞대결">
+    <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><div class="hero-head-tools"><span class="hero-head-hint">7일 순환</span><button class="hero-close" id="heroClose" type="button" hidden>홈으로</button></div></div>
+    <div class="hero" id="heroCard">
+      <div class="hero-track" id="heroTrack" role="group" aria-label="오늘의 맞대결 — 좌우로 넘겨 보세요" tabindex="0">
+        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="humidifier-rd210,airpurifier-samsung" aria-roledescription="slide" aria-label="오늘의 맞대결">
+          <div class="hero-copy">
+            <span class="hero-kicker">2026.12.23</span>
+            <h2>겨울 실내,<br><span class="hl">가습기 4L</span> vs <span class="hl">공기청정기</span></h2>
+            <p class="hero-lead">건조한 밤엔 <strong>4L 가습기(23,690원)</strong>, 미세먼지가 걱정이면 <strong>33.1㎡ 공기청정기(190,000원)</strong>. 예산 차이부터 비교했어요.</p>
+            <div class="hero-compare">
+              <div class="hc-item"><span class="hc-tag">A · 가습기</span><strong>23,690원</strong><small>4L 대용량 · 최대 16시간</small></div>
+              <span class="hc-vs">VS</span>
+              <div class="hc-item"><span class="hc-tag">B · 공기청정기</span><strong>190,000원</strong><small>33.1㎡ · 그레이지+어스브라운</small></div>
+            </div>
+            <div class="hero-pills"><span class="hero-pill rec"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span>추천 · 건조한 원룸 침실엔 가습기</span></span><span class="hero-pill pass"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg> <span>패스 · 가열식·통세척 선호면 다른 가습기</span></span></div>
+            <div class="btn-row hero-btns">
+              <a class="btn primary" href="https://link.coupang.com/a/jBCZPsyiKP" target="_blank" rel="sponsored noopener noreferrer">A 가격 확인</a>
+              <a class="btn primary" href="https://link.coupang.com/a/jGttS5TRwy" target="_blank" rel="sponsored noopener noreferrer">B 가격 확인</a>
+              <a class="btn" href="?cmp=humidifier-rd210,airpurifier-samsung" data-hero-cmp="humidifier-rd210,airpurifier-samsung">비교표</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="img/humidifier.jpg" alt="겨울 실내 가습기 vs 공기청정기">
+            <span class="hero-badge">오늘의 맞대결</span>
+            <span class="ad-badge">광고 포함</span>
+          </div>
+        </article>
       </div>
+      <button class="hero-arrow hero-arrow-prev" id="heroPrev" type="button" aria-label="이전 맞대결">‹</button>
+      <button class="hero-arrow hero-arrow-next" id="heroNext" type="button" aria-label="다음 맞대결">›</button>
+    </div>
+    <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="맞대결 슬라이드 선택">
+      <button class="c-dot active" type="button" role="tab" data-hero-go="0" aria-label="오늘의 맞대결 보기" aria-current="true"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="맞대결 2 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="2" aria-label="맞대결 3 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="맞대결 4 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="맞대결 5 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="맞대결 6 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="6" aria-label="맞대결 7 / 7 보기"></button>
+    </div>
+  </section>
+
+    <!-- ② 베스트 상품 TOP 10 — 카테고리별 리뷰 1위(실데이터) 중 리뷰 상위 10종 · 베스트 탭(#bestView)과 동일 목록 -->
+    <section class="v12-top10" id="v12Top10" aria-label="베스트 상품 TOP 10">
+      <div class="v12-sec-head">
+        <div class="v12-sec-title-row"><h2>베스트 상품 TOP 10</h2><span class="v12-sec-meta" id="v12Top10Meta">리뷰 수 기준 · 카테고리 대표 10종</span></div>
+        <button class="v12-top10-more" type="button" data-goto-best>베스트 탭에서 크게 보기 →</button>
+      </div>
+      <div class="v12-top10-grid" id="v12Top10Grid"></div>
     </section>
   </div>
 
@@ -7751,7 +7848,7 @@
       <a class="btn primary" href="https://www.youtube.com/@harupick_note" target="_blank" rel="noopener">유튜브 @harupick_note</a>
       <a class="btn" href="https://jjs0114-pick.blogspot.com/" target="_blank" rel="noopener">구글 블로거</a>
       <a class="btn" href="https://jjs0114-pick.tistory.com/" target="_blank" rel="noopener">티스토리</a>
-      <a class="btn" href="https://litt.ly/harupick_note" target="_blank" rel="noopener">리틀리</a>
+      <a class="btn" href="https://litt.ly/harupick_note" target="_blank" rel="noopener noreferrer">리틀리</a>
     </div>
   </section>
 
@@ -7763,6 +7860,13 @@
         <p class="tg-desc">광고 도배 없이 가격 할인 소식과 꿀팁 노트만 조용히 보내드려요.</p>
       </div>
       <a class="tg-btn" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">가격 할인 알림 받기</a>
+    </section>
+    <section class="foot-hub" aria-labelledby="footHubTitle">
+      <div class="foot-hub-txt">
+        <h3 class="foot-hub-title" id="footHubTitle">하루픽 전체 채널 모음</h3>
+        <p class="foot-hub-desc">유튜브·블로그·티스토리·텔레그램 링크를 한 곳에 정리했어요.</p>
+      </div>
+      <a class="foot-hub-btn" href="https://litt.ly/harupick_note" target="_blank" rel="noopener noreferrer">링크 모음 (리틀리) →</a>
     </section>
     <section class="support" id="support" aria-labelledby="supportTitle">
       <div class="support-txt">
@@ -8099,7 +8203,6 @@
   let activeChip = "all";
   let activeGroup = null;
   let bestMode = false;
-  let heroOpen = false;
   let currentDetailId = null;
   let compareOpen = false;
   let sharedCompareIds = null;
@@ -8138,75 +8241,95 @@
   const COMPARE_EXAMPLE_IDS = ["mc607b", "wl05"];
   const INFO_IDS = ["info-heating", "info-standby", "info-export", "info-tax"];
 
-  /* ---------- BEST 6: 매일 KST 날짜 시드로 리뷰 3,000+ 상위 풀 → 서로 다른 카테고리 6종 ---------- */
-  const BEST_POOL_MIN_REVIEWS = 3000;   // products.json 실수치(data-reviews) 기준 · 가짜 수치 없음
-  const BEST_DAILY_COUNT = 6;           // 카테고리 1종씩 6개
-  const BEST_CAT_TOP = 3;               // 카테고리별 리뷰 상위 3종 안에서만 선정
-  let hpBestTodayIds = [];
+  /* ---------- v12: 베스트 상품 TOP 10 — 카테고리별 리뷰 1위(실데이터) 중 리뷰 상위 10종 · 1~10위 중복 0 ---------- */
+  const TOP10_MIN_REVIEWS = 3000;   // products.json 실수치(data-reviews) 기준 · 가짜 수치 없음
+  const TOP10_COUNT = 10;           // 서로 다른 카테고리 10종
+  let hpTop10Ids = [];
 
-  function mulberry32(a){
-    return function(){
-      a |= 0; a = (a + 0x6D2B79F5) | 0;
-      let t = Math.imul(a ^ (a >>> 15), a | 1);
-      t = (t + Math.imul(t ^ (t >>> 7), t | 61)) ^ t;
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
-  function hpBestPool(){
+  function commaNum(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function wonComma(n){ return commaNum(n) + "원"; }
+  function computeTop10Ids(){
     const byCat = new Map();
     cards.forEach(c => {
       if(c.dataset.kind !== "ad") return;
       const rev = numAttr(c.dataset.reviews);
-      if(rev === null || rev < BEST_POOL_MIN_REVIEWS) return;
+      if(rev === null || rev < TOP10_MIN_REVIEWS) return;
       const cat = c.dataset.cat || "";
       if(!cat || cat === "info") return;
       if(!byCat.has(cat)) byCat.set(cat, []);
       byCat.get(cat).push({ id: c.dataset.id, reviews: rev, cat: cat });
     });
-    return Array.from(byCat.keys()).sort().map(cat =>
-      byCat.get(cat).sort((a, b) => (b.reviews - a.reviews) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)).slice(0, BEST_CAT_TOP)
+    const leaders = Array.from(byCat.keys()).map(cat =>
+      byCat.get(cat).sort((a, b) => (b.reviews - a.reviews) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))[0]
     );
+    leaders.sort((a, b) => (b.reviews - a.reviews) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    return leaders.slice(0, TOP10_COUNT).map(l => l.id);
   }
-  function pickDailyBest(dayNum){
-    const groups = hpBestPool();
-    if(!groups.length) return [];
-    const rnd = mulberry32(dayNum | 0);
-    const order = groups.map(g => g[0].cat);
-    for(let i = order.length - 1; i > 0; i--){
-      const j = Math.floor(rnd() * (i + 1));
-      const tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  function renderTop10(){
+    const ids = computeTop10Ids();
+    hpTop10Ids = ids.slice();
+    window.hpTop10 = hpTop10Ids.slice();
+    window.hpBestToday = hpTop10Ids.slice();
+    const grid = $("#v12Top10Grid"), meta = $("#v12Top10Meta");
+    if(meta) meta.textContent = "리뷰 수 기준 · 카테고리 대표 10종";
+    if(grid){
+      grid.innerHTML = "";
+      ids.forEach((id, i) => {
+        const src = cardById.get(id);
+        if(!src) return;
+        const img = src.querySelector(".p-thumb img");
+        const titleEl = src.querySelector(".p-title");
+        const priceEl = src.querySelector(".p-price");
+        const rev = numAttr(src.dataset.reviews);
+        const detail = src.querySelector("a.p-detail");
+        const title = titleEl ? titleEl.textContent.trim() : "";
+        const a = document.createElement("a");
+        a.className = "v12-rank" + (i < 3 ? " is-top" : "");
+        a.dataset.rank = String(i + 1);
+        a.dataset.topId = id;
+        if(detail){ a.setAttribute("href", detail.getAttribute("href")); }
+        else { a.setAttribute("href", "#"); a.dataset.open = id; a.setAttribute("role", "button"); }
+        a.setAttribute("aria-label", "베스트 " + (i + 1) + "위 " + title + " · " + (priceEl ? priceEl.textContent.trim() : ""));
+        const no = document.createElement("span");
+        no.className = "v12-rank-no";
+        no.textContent = String(i + 1);
+        const th = document.createElement("span");
+        th.className = "v12-rank-thumb";
+        const im = document.createElement("img");
+        im.src = img ? img.getAttribute("src") : "";
+        im.alt = title;
+        im.width = 720; im.height = 450; im.loading = "lazy";
+        th.appendChild(im);
+        const body = document.createElement("span");
+        body.className = "v12-rank-body";
+        const name = document.createElement("span");
+        name.className = "v12-rank-name";
+        name.textContent = title;
+        const metaRow = document.createElement("span");
+        metaRow.className = "v12-rank-meta";
+        const price = document.createElement("strong");
+        price.className = "v12-rank-price";
+        price.textContent = priceEl ? priceEl.textContent.trim() : "";
+        metaRow.appendChild(price);
+        if(rev !== null){
+          const rv = document.createElement("span");
+          rv.className = "v12-rank-rev";
+          rv.textContent = "리뷰 " + commaNum(rev) + "개";
+          metaRow.appendChild(rv);
+        }
+        body.appendChild(name); body.appendChild(metaRow);
+        a.appendChild(no); a.appendChild(th); a.appendChild(body);
+        grid.appendChild(a);
+      });
     }
-    const byCat = new Map(groups.map(g => [g[0].cat, g]));
-    const picks = order.slice(0, Math.min(BEST_DAILY_COUNT, order.length)).map(cat => {
-      const list = byCat.get(cat);
-      const idx = Math.min(list.length - 1, Math.floor(rnd() * list.length));
-      return list[idx];
-    });
-    picks.sort((a, b) => (b.reviews - a.reviews) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-    return picks.map(p => p.id);
-  }
-  function isoDayNum(iso){
-    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ""));
-    if(!m) return null;
-    return Math.floor(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) / 86400000);
-  }
-  function renderHomeBest(today){
-    today = today || kstToday();
-    const box = $("#homeBest"), meta = $("#homeBestMeta");
-    const ids = pickDailyBest(today.dayNum);
-    if(meta) meta.textContent = today.iso.slice(5).replace("-", ".") + " 기준 · 매일 갱신";
+    const box = $("#homeBest"), bestMeta = $("#homeBestMeta");
+    if(bestMeta) bestMeta.textContent = "리뷰 수 기준 TOP 10 · 카테고리 대표 10종";
     if(box){
       box.innerHTML = "";
       ids.forEach((id, i) => { const c = cloneCard(id, { rank: i + 1 }); if(c) box.appendChild(c); });
     }
-    hpBestTodayIds = ids.slice();
-    window.hpBestToday = hpBestTodayIds.slice();
-    return today.iso;
+    return ids.length;
   }
-  window.hpBestFor = function(iso){
-    const dn = isoDayNum(iso);
-    return dn === null ? null : pickDailyBest(dn);
-  };
 
   function cloneCard(id, opts){
     const src = cardById.get(id);
@@ -8261,7 +8384,7 @@
   }
 
   buildHome();
-  let hpBestIso = renderHomeBest();
+  renderTop10();
 
   /* ---------- 메인 히어로: KST 날짜 시드 일일 A vs B 비교 ---------- */
   const HERO_PAIRS = [
@@ -8325,7 +8448,7 @@
     return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '맞대결 ' + (idx + 1) + ' / ' + n) + '">'
       + '<div class="hero-copy">'
       + '<span class="hero-kicker">' + (isToday ? esc(info.iso.replace(/-/g, ".")) : '맞대결 ' + (idx + 1) + ' / ' + n) + '</span>'
-      + '<h1>' + esc(pair.head) + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h1>'
+      + '<h2>' + esc(pair.head) + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
       + '<p class="hero-lead">' + pair.lead + '</p>'
       + '<div class="hero-compare">'
       + '<div class="hc-item"><span class="hc-tag">A · ' + esc(pair.tags[0]) + '</span><strong>' + esc(heroPriceText(a)) + '</strong><small>' + heroSpecHtml(a) + '</small></div>'
@@ -8388,6 +8511,8 @@
     if(!heroEl) return null;
     const info = kstToday();
     heroIso = info.iso;
+    const kicker = $("#v12Today");
+    if(kicker) kicker.textContent = info.label + " · 오늘의 셀렉션";
     const n = HERO_PAIRS.length;
     const todayIdx = ((info.dayNum % n) + n) % n;
     /* 오늘의 맞대결이 항상 슬라이드 0(맨앞) — 오늘 → 어제 → 그제 → … 순으로 회전 정렬 */
@@ -8626,12 +8751,10 @@
     syncFchips();
     const kw = q.value.trim();
     const homeMode = isHomeMode();
-    if(!homeMode) heroOpen = false;
-    const showHero = homeMode && heroOpen;
     const showBest = bestMode && !kw && activeChip === "all" && sitSel.size === 0 && passSel.size === 0;
     document.body.classList.toggle("home-mode", homeMode);
-    hero.classList.toggle("hidden", !showHero);
-    homeView.classList.toggle("hidden", !homeMode || heroOpen);
+    hero.classList.toggle("hidden", !homeMode);
+    homeView.classList.toggle("hidden", !homeMode);
     bestView.classList.toggle("hidden", !showBest);
     filterBar.classList.toggle("hidden", homeMode);
     shelvesView.classList.toggle("hidden", homeMode);
@@ -8641,7 +8764,7 @@
       emptyBox.classList.add("hidden");
       if(resultCount) resultCount.textContent = "전체 " + cards.length + "개";
       if(activeSummary) activeSummary.textContent = "홈 큐레이션";
-      if(!heroOpen) hpFadeIn(homeView);
+      hpFadeIn(homeView);
       return;
     }
     const locText = locationText() || "전체 상품";
@@ -8705,7 +8828,7 @@
     filterFlashTimer = setTimeout(() => filterBar.classList.remove("is-flash"), 1800);
   }
   function setTab(tab){
-    bestMode = false; activeGroup = null; heroOpen = false;
+    bestMode = false; activeGroup = null;
     if(tab === "home"){ activeChip = "all"; sitSel.clear(); passSel.clear(); setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
     activeTab = tab;
     setNav();
@@ -8716,7 +8839,6 @@
   function gotoCategory(key){
     if(!CAT_NAME[key]) return;
     bestMode = false; activeGroup = null; activeTab = key; activeChip = "all";
-    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
@@ -8731,7 +8853,6 @@
   }
   function goBest(){
     bestMode = true; activeGroup = null; activeTab = "all"; activeChip = "all";
-    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "reviews";
     applySort(); setNav(); applyFilter(); scrollToBest();
@@ -8781,7 +8902,6 @@
     activeGroup = null;
     activeTab = "all";
     activeChip = "all";
-    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI();
     q.value = "";
@@ -8793,7 +8913,6 @@
   }
   function resetAll(){
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
-    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
@@ -8959,15 +9078,6 @@
   const ONBOARD_TOTAL = onboardSteps.length || 4;
   let onboardIdx = 0;
 
-  function syncGuideStart(){
-    if(!guideStartBtn) return;
-    const done = store.get(ONBOARD_KEY) === "1";
-    guideStartBtn.classList.toggle("is-mini", done);
-    const main = $("#guideStartMain"), sub = $("#guideStartSub");
-    if(main) main.textContent = done ? "사용법 다시 보기" : "하루픽이 처음이신가요?";
-    if(sub) sub.hidden = done;
-    guideStartBtn.setAttribute("aria-label", done ? "사용법 다시 보기" : "하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요");
-  }
   function renderOnboard(i){
     onboardIdx = Math.max(0, Math.min(ONBOARD_TOTAL - 1, i));
     onboardSteps.forEach((s, n) => s.classList.toggle("active", n === onboardIdx));
@@ -8984,7 +9094,6 @@
   }
   function finishOnboard(){
     store.set(ONBOARD_KEY, "1");
-    syncGuideStart();
     if(onboardModal) closeModal(onboardModal);
   }
   function scrollToHero(){
@@ -8993,22 +9102,19 @@
     const y = hero.getBoundingClientRect().top + window.scrollY - h - 12;
     window.scrollTo({ top: Math.max(0, y), behavior: vtReducedMotion() ? "auto" : "smooth" });
   }
+  /* v12: 오늘의 맞대결은 홈 본문에 상시 표시 — 메뉴/튜토리얼의 '맞대결 보기'는 홈 전환 후 해당 섹션으로 스크롤 */
   function openHero(){
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
-    heroOpen = true;
     applySort(); setNav(); applyFilter();
     requestAnimationFrame(() => scrollToHero());
   }
   function closeHero(){
-    heroOpen = false;
-    setNav(); applyFilter();
-    window.scrollTo({ top: 0, behavior: vtReducedMotion() ? "auto" : "smooth" });
+    setTab("home");
   }
   function showPassFilter(){
     bestMode = false; activeGroup = null; activeTab = "all"; activeChip = "all";
-    heroOpen = false;
     sitSel.clear(); passSel.clear();
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
@@ -9366,9 +9472,9 @@
     q.setAttribute("aria-expanded", "true");
   }
 
-  /* ---------- v11: price-history.json 실데이터 할인 시그널 (하락 0건이면 '· 매일 갱신'만) ---------- */
+  /* ---------- v11/v12: price-history.json 실데이터 — 할인 시그널 + 에디토리얼 피처 카드 (#v12DealCard) ---------- */
   async function initV11Deal(){
-    const link = $("#v11DealLink"), chip = $("#v11DealChip"), tail = $("#v11TrustTail");
+    const link = $("#v11DealLink"), chip = $("#v11DealChip"), tail = $("#v11TrustTail"), dealCard = $("#v12DealCard");
     if(!link || !chip) return;
     let drops = [];
     try{
@@ -9382,20 +9488,20 @@
       const cur = hist[dates[dates.length - 1]] || {};
       const prev = hist[dates[dates.length - 2]] || {};
       Object.keys(cur).forEach(id => {
-        const card = cardById.get(id);
+        const el = cardById.get(id);
         const nowP = cur[id] && Number(cur[id].price);
         const wasP = prev[id] && Number(prev[id].price);
-        if(!card || card.dataset.kind !== "ad") return;
-        if(isFinite(nowP) && isFinite(wasP) && nowP < wasP) drops.push({ id, diff: wasP - nowP });
+        if(!el || el.dataset.kind !== "ad") return;
+        if(isFinite(nowP) && isFinite(wasP) && nowP < wasP) drops.push({ id: id, diff: wasP - nowP, was: wasP, now: nowP });
       });
     } catch(e){ return; }
     if(!drops.length) return;
     drops.sort((a, b) => b.diff - a.diff);
     const top = drops[0];
-    const card = cardById.get(top.id);
-    const detail = card.querySelector("a.p-detail");
+    const el = cardById.get(top.id);
+    const detail = el.querySelector("a.p-detail");
     const href = detail ? detail.getAttribute("href") : "";
-    const titleEl = card.querySelector(".p-title");
+    const titleEl = el.querySelector(".p-title");
     const short = ((titleEl ? titleEl.textContent : "").trim().split(/\s+/)[0]) || "상품";
     if(tail) tail.hidden = true;
     link.hidden = false;
@@ -9408,6 +9514,29 @@
     chip.setAttribute("href", href || "#");
     chip.setAttribute("data-deal-id", top.id);
     if(!href) chip.setAttribute("role", "button");
+    /* v12: 에디토리얼 피처 카드 1장 — 실하락 1건 이상일 때만 노출 (0건이면 hidden 유지 · 가짜 데이터 0) */
+    if(dealCard){
+      const img = el.querySelector(".p-thumb img");
+      const priceEl = el.querySelector(".p-price");
+      const catEl = el.querySelector(".p-cat");
+      const conRaw = (el.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
+      const dImg = $("#v12DealImg"), dName = $("#v12DealName"), dCat = $("#v12DealCat"),
+            dWas = $("#v12DealWas"), dNow = $("#v12DealNow"), dBadge = $("#v12DealBadge"), dCon = $("#v12DealCon");
+      const title = titleEl ? titleEl.textContent.trim() : "";
+      const priceTxt = priceEl ? priceEl.textContent.trim() : "";
+      if(dImg){ dImg.src = img ? img.getAttribute("src") : ""; dImg.alt = title; }
+      if(dName) dName.textContent = title;
+      if(dCat) dCat.textContent = catEl ? catEl.textContent.trim() : "";
+      if(dWas) dWas.textContent = wonComma(top.was);
+      if(dNow) dNow.textContent = /^\d[\d,]*원?$/.test(priceTxt) ? (priceTxt.indexOf("원") === -1 ? priceTxt + "원" : priceTxt) : wonComma(top.now);
+      if(dBadge) dBadge.textContent = wonComma(top.diff) + " 할인";
+      if(dCon) dCon.innerHTML = "<b>단점:</b> " + esc(conRaw || "정보 없음");
+      dealCard.setAttribute("href", href || "#");
+      dealCard.setAttribute("data-deal-id", top.id);
+      dealCard.setAttribute("aria-label", title + " " + wonComma(top.was) + "에서 " + wonComma(top.now) + " · " + wonComma(top.diff) + " 할인 상세 보기");
+      if(href) dealCard.removeAttribute("role"); else dealCard.setAttribute("role", "button");
+      dealCard.hidden = false;
+    }
   }
 
   /* ---------- Wiring ---------- */
@@ -9494,13 +9623,14 @@
       gotoCategory(catBtn.dataset.gotoCat);
       return;
     }
-    const goto = e.target.closest("[data-goto-tab],[data-goto-chip],[data-goto-sort]");
+    const goto = e.target.closest("[data-goto-tab],[data-goto-chip],[data-goto-sort],[data-goto-best]");
     if(goto){
       const gm = goto.closest(".modal");
       if(gm) closeModal(gm);
       if(goto.dataset.gotoTab){ setTab(goto.dataset.gotoTab); }
       else if(goto.dataset.gotoChip){ setChip(goto.dataset.gotoChip); }
       else if(goto.dataset.gotoSort){ goSort(goto.dataset.gotoSort); }
+      else if(goto.dataset.gotoBest){ goBest(); }
       return;
     }
     const oba = e.target.closest("[data-ob-action]");
@@ -9829,12 +9959,11 @@
   buildMenuBoard();
   updateChipCounts();
   updateSavedUI();
-  syncGuideStart();
   applySort();
   applyFilter();
   renderHero();
   initV11Deal();
-  setInterval(() => { const t = kstToday(); if(heroIso && t.iso !== heroIso) renderHero(); if(hpBestIso && t.iso !== hpBestIso) hpBestIso = renderHomeBest(t); }, 60000);
+  setInterval(() => { const t = kstToday(); if(heroIso && t.iso !== heroIso) renderHero(); }, 60000);
   const catNavEl = $(".cat-nav");
   if(catNavEl) catNavEl.scrollLeft = 0;
 
