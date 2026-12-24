@@ -4846,6 +4846,11 @@
     .v13-showcase .hero .btn-row { max-width: none; gap: 6px; margin-top: 2px; }
     .v13-showcase .hero .btn { min-height: 40px; font-size: 12px; }
     .v13-showcase .hero-dots { padding: 10px 0 0; }
+    /* 좌우 화살표를 텍스트 위가 아닌 이미지 영역 우하단으로 이동 (복사 영역 가림 0) */
+    .v13-showcase .hero-arrow { top: auto; bottom: 12px; transform: none; }
+    .v13-showcase .hero-arrow:active { transform: scale(.94); }
+    .v13-showcase .hero-arrow-prev { left: auto; right: 52px; }
+    .v13-showcase .hero-arrow-next { right: 12px; }
   }
 
   @media (max-width: 959px) {
