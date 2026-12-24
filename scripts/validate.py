@@ -40,7 +40,7 @@
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 초보자용 쉬운 말 4단계(고민될 땐, 딱 2개만 비교해요 → 싫은 건 먼저 빼고 보세요 → 한눈에 보고 편한 곳에서 사세요 → 돈 아끼는 도구도 같이 써요) ·
      단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·전기세 계산 → openCalcModal() · 베스트 탭 제거 · #navBest JS null-guarded) + 헤더 꿀팁 노트 ·
+     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 빼기 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(홈·전체 제품·조건 빼기 · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림, 중복 3종 제거)
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
      Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널
@@ -869,7 +869,7 @@ def check_site(rep: Report, data: dict):
         if need not in index_text:
             rep.err(f"onboard_tour: required hook missing in index.html: {need}")
     # 온보딩 모달 문구에서 어려운 말 0 · 예전 문구 부재
-    ob_m = re.search(r'<div class="modal" id="onboardModal".*?<!-- v7: mobile bottom app bar', index_text, re.S)
+    ob_m = re.search(r'<div class="modal" id="onboardModal".*?<!-- v13\.1: mobile bottom fixed nav', index_text, re.S)
     if not ob_m:
         rep.err("onboard_tour: #onboardModal block not found")
     else:
@@ -915,21 +915,58 @@ def check_site(rep: Report, data: dict):
         if nav_html.count('class="nav-tab') != 4:
             rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=\"nav-tab')})")
         for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'href="/all/">제품 전체 보기</a>',
-                     '<button class="nav-tab nav-calc-tab" type="button" data-open-calc>전기세 계산</button>'):
+                     '<button class="nav-tab nav-pass-tab" type="button" data-menu-pass>조건 빼기</button>'):
             if need not in nav_html:
                 rep.err(f"nav_min: required top-nav item missing: {need}")
-        # 4탭 순서: ☰ 전체 메뉴 → 홈 → 제품 전체 보기 → 전기세 계산
-        tab_idx = [nav_html.find(x) for x in ('id="menuBtn"', 'data-tab="home"', 'href="/all/"', 'data-open-calc')]
+        # 4탭 순서: ☰ 전체 메뉴 → 홈 → 제품 전체 보기 → 조건 빼기
+        tab_idx = [nav_html.find(x) for x in ('id="menuBtn"', 'data-tab="home"', 'href="/all/"', 'data-menu-pass')]
         if -1 in tab_idx or tab_idx != sorted(tab_idx):
-            rep.err("nav_min: .cat-nav 4 tabs must be ordered 전체 메뉴 → 홈 → 제품 전체 보기 → 전기세 계산")
-        if 'const oc = e.target.closest("[data-open-calc]");' not in index_text or 'if(oc){ e.preventDefault(); openCalcModal(); return; }' not in index_text:
-            rep.err("nav_min: '전기세 계산' nav tab must open #calcModal via [data-open-calc] → openCalcModal()")
-        if '.nav-tab.nav-calc-tab {' not in index_text:
-            rep.err("nav_min: .nav-tab.nav-calc-tab CSS hook missing")
+            rep.err("nav_min: .cat-nav 4 tabs must be ordered 전체 메뉴 → 홈 → 제품 전체 보기 → 조건 빼기")
+        # 구 '전기세 계산' 상단 탭은 제거 (☰ 전체 메뉴 드로어의 data-menu-calc · 튜토리얼 4/4 calc 칩은 보존)
+        if 'data-open-calc' in nav_html or '전기세 계산' in nav_html or 'nav-calc-tab' in nav_html:
+            rep.err("nav_min: old top-nav '전기세 계산' tab (data-open-calc / nav-calc-tab) must be removed from .cat-nav")
+        if 'const mp = e.target.closest("[data-menu-pass]");' not in index_text or 'if(mp){ e.preventDefault(); const mm = mp.closest(".modal"); if(mm) closeModal(mm); showPassFilter(); return; }' not in index_text:
+            rep.err("nav_min: '조건 빼기' top tab must call showPassFilter() via [data-menu-pass]")
+        if '.nav-tab.nav-pass-tab {' not in index_text:
+            rep.err("nav_min: .nav-tab.nav-pass-tab CSS hook missing")
         for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"',
                      'href="/guide/"', "꿀팁 노트", 'id="navBest"', ">베스트</button>", 'navBest'):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
+    # v13.1 모바일 하단 고정 바 #mobileBottomNav — 3칸 균등(홈 · 전체 제품 · 조건 빼기) + 모바일 상단 cat-nav 은 '전체 메뉴' 1개만
+    mb_m = re.search(r'<nav class="mobile-bottom-nav" id="mobileBottomNav"[^>]*>(.*?)</nav>', index_text, re.S)
+    if not mb_m:
+        rep.err("nav_min: mobile bottom nav (#mobileBottomNav) not found")
+    else:
+        mb_html = mb_m.group(1)
+        if mb_html.count('class="mbn-item') != 3:
+            rep.err(f"nav_min: #mobileBottomNav must carry exactly 3 items (found {mb_html.count('class=\"mbn-item')})")
+        for need in ('data-mbn="home"', ">홈</span>", 'href="/all/" data-mbn="all"', ">전체 제품</span>", 'data-mbn="pass"', ">조건 빼기</span>"):
+            if need not in mb_html:
+                rep.err(f"nav_min: #mobileBottomNav item missing: {need}")
+        mb_idx = [mb_html.find(x) for x in ('data-mbn="home"', 'data-mbn="all"', 'data-mbn="pass"')]
+        if -1 in mb_idx or mb_idx != sorted(mb_idx):
+            rep.err("nav_min: #mobileBottomNav must be ordered 홈 → 전체 제품 → 조건 빼기")
+        for need in ('function updateBottomNav()', 'function initBottomNav()',
+                     'else if(act === "pass"){ showPassFilter(); }',
+                     'if(act === "home"){ setTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }'):
+            if need not in index_text:
+                rep.err(f"nav_min: #mobileBottomNav JS wiring missing: {need}")
+        for legacy in ('id="appBar"', 'class="appbar"', 'initAppBar', 'updateAppBar', 'data-ab='):
+            if legacy in index_text:
+                rep.err(f"nav_min: legacy .appbar reference must be removed: {legacy}")
+    for need in (
+        '#mobileBottomNav { display: none; }',
+        'grid-template-columns: repeat(3, 1fr);',
+        'position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;',
+        'height: var(--mbn-total); padding-bottom: env(safe-area-inset-bottom);',
+        'border-top: 1px solid #E6E6E2;',
+        '.cat-nav .nav-tab:not(.menu-tab) { display: none; }',
+        'body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }',
+        '.to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }',
+    ):
+        if need not in index_text:
+            rep.err(f"nav_min: mobile bottom nav CSS hook missing: {need}")
     # 상단 3탭 정리로 제거된 #navBest — 요소는 부재, JS 참조는 전부 null 가드 (null 에러 0)
     if 'id="navBest"' in index_text:
         rep.err("nav_min: removed #navBest tab element must not exist in index.html")
@@ -965,7 +1002,8 @@ def check_site(rep: Report, data: dict):
            "3/4 한눈에 보고 편한 곳에서 사세요 · 4/4 돈 아끼는 도구도 같이 써요 · no hard words) + progress bar + "
            "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
            "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
-           "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·전기세 계산 → openCalcModal · 베스트 탭 제거 · #navBest JS null-guarded) + header 꿀팁 노트 button + "
+           "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 빼기 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
+           "#mobileBottomNav 3칸 고정 바(홈·전체 제품·조건 빼기 · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + header 꿀팁 노트 button + "
            "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·패스 필터·전기세 계산·가격 할인 알림) "
            "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
 

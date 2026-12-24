@@ -3681,29 +3681,34 @@
   .toast.show { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
   .search-field.flash .search-input { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(20,20,20,.18); }
 
-  /* ============ v7: mobile bottom app bar ============ */
-  .appbar { display: none; }
+  /* ============ v13.1: mobile bottom fixed nav (<=768px) — 홈 · 전체 제품 · 조건 빼기 ============ */
+  #mobileBottomNav { display: none; }
   @media (max-width: 768px) {
-    :root { --appbar-h: 58px; --appbar-total: calc(var(--appbar-h) + env(safe-area-inset-bottom)); }
-    .appbar {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-      display: grid; grid-template-columns: repeat(5, 1fr); align-items: stretch;
-      height: var(--appbar-total); padding-bottom: env(safe-area-inset-bottom);
-      background: rgba(255,255,255,.95); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
-      border-top: 1px solid var(--line); box-shadow: 0 -8px 24px rgba(20,20,20,.08);
+    :root { --mbn-h: 60px; --mbn-total: calc(var(--mbn-h) + env(safe-area-inset-bottom)); }
+    #mobileBottomNav {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+      display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch;
+      height: var(--mbn-total); padding-bottom: env(safe-area-inset-bottom);
+      background: rgba(255,255,255,.97); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+      border-top: 1px solid #E6E6E2; box-shadow: 0 -6px 20px rgba(20,20,20,.06);
     }
-    .ab-item { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: none; border: 0; padding: 3px 0 2px; color: var(--sub); font-size: 10.5px; font-weight: 700; letter-spacing: -0.01em; }
-    .ab-svg { width: 22px; height: 22px; display: block; }
-    .ab-item.active { color: var(--accent); }
-    .ab-item:active { opacity: .7; }
-    .ab-center .ab-svg { width: 19px; height: 19px; padding: 9px; box-sizing: content-box; border-radius: 50%; background: var(--accent); color: #FFFFFF; box-shadow: 0 6px 14px rgba(20,20,20,.34); margin-top: -20px; border: 3px solid #FFFFFF; stroke-width: 2.3; }
-    .ab-center { color: var(--ink); font-weight: 800; }
-    .ab-badge { position: absolute; top: 4px; left: calc(50% + 7px); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: var(--rose); color: #FFFFFF; font-size: 9.5px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
-    .wrap { padding-bottom: calc(150px + env(safe-area-inset-bottom)); }
-    .compare-bar { bottom: calc(var(--appbar-total) + 10px); }
-    .to-top { bottom: calc(var(--appbar-total) + 12px); right: 14px; }
-    body.has-compare .to-top { bottom: calc(var(--appbar-total) + 84px); }
-    .toast { bottom: calc(var(--appbar-total) + 14px); }
+    .mbn-item {
+      position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+      background: none; border: 0; padding: 4px 0 2px; color: var(--sub); font-size: 11px; font-weight: 600;
+      letter-spacing: -0.01em; line-height: 1.1; text-decoration: none; cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .mbn-svg { width: 22px; height: 22px; display: block; }
+    .mbn-item.active { color: #141414; font-weight: 800; }
+    .mbn-item:active { opacity: .65; }
+    /* 모바일 상단 .cat-nav 은 '전체 메뉴' 1개만 (홈·전체 제품·조건 빼기는 하단 고정 바 3칸) */
+    .cat-nav .nav-tab:not(.menu-tab) { display: none; }
+    body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+    .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+    .compare-bar { bottom: calc(var(--mbn-total) + 10px); }
+    .to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }
+    body.has-compare .to-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
+    .toast { bottom: calc(var(--mbn-total) + 14px); }
   }
 
   /* ============ v8: Home minimal (tool dock · collapsible tools) ============ */
@@ -4317,13 +4322,7 @@
   .menu-tile .mt-name { font-weight: 600; }
   .menu-all { border-radius: 4px; border-color: var(--ink); font-weight: 600; }
 
-  /* ---- Mobile app bar ---- */
-  .appbar { background: rgba(255,255,255,.97); border-top: 1px solid var(--line); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .ab-item { font-weight: 500; color: var(--sub); }
-  .ab-item.active { color: var(--ink); font-weight: 700; }
-  .ab-center .ab-svg { background: var(--ink); box-shadow: none; border: 3px solid #fff; stroke-width: 2; }
-  .ab-center { color: var(--ink); font-weight: 600; }
-  .ab-badge { background: var(--rose); }
+  /* ---- Mobile bottom nav (v13.1 · #mobileBottomNav) — 스타일은 v13.1 블록에서 정의 ---- */
 
   /* ---- Responsive ---- */
   @media (min-width: 760px) {
@@ -4342,15 +4341,15 @@
     .home-view > .home-sec, .home-view > .promo-sec { padding-top: 22px; }
   }
   @media (max-width: 768px) {
-    .to-top { bottom: calc(var(--appbar-total) + 16px); right: 14px; }
-    body.has-compare .to-top { bottom: calc(var(--appbar-total) + 88px); }
-    .wrap { padding-bottom: calc(162px + env(safe-area-inset-bottom)); }
+    .to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }
+    body.has-compare .to-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
+    .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   }
   @media (max-width: 560px) {
     .head-inner { padding: 8px 14px 0; }
     .search-input, .sort-sel { height: 42px; }
     .nav-tab { padding: 9px 1px 10px; }
-    .wrap { padding: 12px 14px calc(158px + env(safe-area-inset-bottom)); }
+    .wrap { padding: 12px 14px calc(72px + env(safe-area-inset-bottom)); }
     .dock-btn { flex-direction: column; gap: 5px; padding: 10px 4px; min-height: 60px; }
     .dock-name { font-size: 12px; }
   }
@@ -4492,10 +4491,9 @@
   body.home-mode #filterBar,
   body.home-mode #shelvesView,
   body.home-mode #bestView { display: none !important; }
-  body.home-mode .channels,
-  body.home-mode .appbar { display: none !important; }
+  body.home-mode .channels { display: none !important; }
   @media (max-width: 768px) {
-    body.home-mode .wrap { padding-bottom: 40px; }
+    body.home-mode .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   }
 
   /* ============ v12: 에디토리얼 홈 (정체성·할인 피처 카드·오늘의 맞대결·베스트 TOP 10·2버튼·즉시 검색) ============ */
@@ -4804,9 +4802,9 @@
   #homeView .v13-showcase .hero { flex: 1 1 auto; display: flex; flex-direction: column; border-radius: 16px; }
   .v13-showcase .hero-track { flex: 1 1 auto; }
 
-  /* 상단 .cat-nav 4탭 — 전체 메뉴 · 홈 · 제품 전체 보기 · 전기세 계산 */
-  .nav-tab.nav-calc-tab { display: inline-flex; align-items: center; color: var(--ink-2); font-weight: 600; }
-  .nav-tab.nav-calc-tab:hover { color: var(--ink); }
+  /* 상단 .cat-nav 4탭 — 전체 메뉴 · 홈 · 제품 전체 보기 · 조건 빼기 */
+  .nav-tab.nav-pass-tab { display: inline-flex; align-items: center; color: var(--ink-2); font-weight: 600; }
+  .nav-tab.nav-pass-tab:hover { color: var(--ink); }
 
   /* ③ 베스트 상품 TOP 10 — 1200px 2열×5행 대칭 랭킹 보드 */
   .v13-top10 { width: 100%; max-width: 1160px; margin: 40px auto 6px; }
@@ -4951,7 +4949,7 @@
       <button class="nav-tab menu-tab" id="menuBtn" type="button" aria-haspopup="dialog"><svg class="menu-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체 메뉴</button>
       <button class="nav-tab active" type="button" data-tab="home">홈</button>
       <a class="nav-tab nav-all-link" href="/all/">제품 전체 보기</a>
-      <button class="nav-tab nav-calc-tab" type="button" data-open-calc>전기세 계산</button>
+      <button class="nav-tab nav-pass-tab" type="button" data-menu-pass>조건 빼기</button>
     </nav>
   </div>
 </header>
@@ -8261,28 +8259,19 @@
   </div>
 </div>
 
-<!-- v7: mobile bottom app bar (<=768px) -->
-<nav class="appbar" id="appBar" aria-label="모바일 빠른 메뉴">
-  <button class="ab-item active" type="button" data-ab="home" aria-label="홈">
-    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg>
+<!-- v13.1: mobile bottom fixed nav (<=768px) — 홈 · 전체 제품 · 조건 빼기 -->
+<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="모바일 하단 고정 메뉴">
+  <button class="mbn-item active" type="button" data-mbn="home" aria-label="홈">
+    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg>
     <span>홈</span>
   </button>
-  <button class="ab-item" type="button" data-ab="menu" aria-label="전체 메뉴">
-    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    <span>메뉴</span>
-  </button>
-  <button class="ab-item ab-center" type="button" data-ab="search" aria-label="상품 찾기">
-    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <span>찾기</span>
-  </button>
-  <button class="ab-item" type="button" data-ab="saved" aria-label="찜한 상품">
-    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1c0 5.4-7.5 10-7.5 10z"/></svg>
-    <span class="ab-badge" id="abSaved" hidden>0</span>
-    <span>찜</span>
-  </button>
-  <button class="ab-item" type="button" data-ab="info" aria-label="정보 글">
-    <svg class="ab-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg>
-    <span>정보</span>
+  <a class="mbn-item" href="/all/" data-mbn="all" aria-label="전체 제품">
+    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.2"/></svg>
+    <span>전체 제품</span>
+  </a>
+  <button class="mbn-item" type="button" data-mbn="pass" aria-label="조건 빼기">
+    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+    <span>조건 빼기</span>
   </button>
 </nav>
 
@@ -8860,7 +8849,7 @@
     }
     if(currentDetailId) syncDetailSave();
     if(compareOpen) renderCompare();
-    updateAppBar();
+    updateBottomNav();
   }
   function toggleSave(id){
     if(!id) return;
@@ -8991,7 +8980,7 @@
       else if(b.dataset.tab) on = !bestMode && !activeGroup && activeTab === b.dataset.tab;
       b.classList.toggle("active", on);
     });
-    updateAppBar();
+    updateBottomNav();
   }
   function setChipUI(){ chips.forEach(ch => ch.classList.toggle("active", ch.dataset.chip === activeChip)); }
   function scrollToResults(){
@@ -10072,44 +10061,33 @@
     updateCalc();
   }
 
-  /* ---------- mobile bottom app bar ---------- */
-  function updateAppBar(){
-    const bar = $("#appBar");
+  /* ---------- v13.1: mobile bottom fixed nav (홈 · 전체 제품 · 조건 빼기) ---------- */
+  function updateBottomNav(){
+    const bar = $("#mobileBottomNav");
     if(!bar) return;
-    $$(".ab-item", bar).forEach(b => {
-      const k = b.dataset.ab;
-      let on = false;
-      if(k === "home") on = activeTab === "home" && !activeGroup && !bestMode;
-      else if(k === "saved") on = activeTab === "saved";
-      else if(k === "info") on = activeTab === "info";
-      b.classList.toggle("active", on);
+    const home = isHomeMode();
+    $$(".mbn-item", bar).forEach(b => {
+      const k = b.dataset.mbn;
+      b.classList.toggle("active", (k === "home" && home) || (k === "pass" && !home));
     });
-    const n = cards.filter(c => isSaved(c.dataset.id)).length;
-    const badge = $("#abSaved");
-    if(badge){ badge.hidden = n === 0; badge.textContent = n > 9 ? "9+" : String(n); }
   }
-  function initAppBar(){
-    const bar = $("#appBar");
-    if(!bar) return;
-    bar.addEventListener("click", e => {
-      const b = e.target.closest("[data-ab]"); if(!b) return;
-      const act = b.dataset.ab;
-      if(act === "home"){ setTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }
-      else if(act === "menu"){ openMenu(); }
-      else if(act === "search"){
-        try { q.focus({ preventScroll: true }); } catch(err){ q.focus(); }
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        const fld = q.closest(".search-field");
-        if(fld){ fld.classList.add("flash"); setTimeout(() => fld.classList.remove("flash"), 900); }
-      }
-      else if(act === "saved"){ setTab("saved"); }
-      else if(act === "info"){ setTab("info"); }
-    });
+  function initBottomNav(){
+    const bar = $("#mobileBottomNav");
+    if(bar){
+      bar.addEventListener("click", e => {
+        const b = e.target.closest("[data-mbn]"); if(!b) return;
+        const act = b.dataset.mbn;
+        if(act === "all") return; /* <a href="/all/"> 기본 이동 */
+        e.preventDefault();
+        if(act === "home"){ setTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }
+        else if(act === "pass"){ showPassFilter(); }
+      });
+    }
     const rc = $("#recentClear");
     if(rc) rc.addEventListener("click", () => { store.del(RECENT_KEY); renderRecent(); showToast("최근 본 상품 기록을 지웠어요"); });
     const sh = $("#dmShare");
     if(sh) sh.addEventListener("click", () => { if(currentDetailId) copyProductLink(currentDetailId); });
-    updateAppBar();
+    updateBottomNav();
   }
 
   function updateChipCounts(){
@@ -10139,7 +10117,7 @@
 
   /* ---------- v7 init ---------- */
   initCalc();
-  initAppBar();
+  initBottomNav();
   renderRecent();
   const cmpParamIds = readCmpParam();
   if(cmpParamIds.length) openCompareModal(cmpParamIds);
