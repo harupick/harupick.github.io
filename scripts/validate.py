@@ -27,6 +27,10 @@
  13. /all/ 전체 상품 한눈에 페이지: all/index.html 존재 · fetch('/data/products.json') 동적 렌더 ·
      외부 스크립트 라이브러리 0 · v9 에디토리얼 토큰(#141414/#F7F7F5/#E6E6E2/#2C4A6E) ·
      상·하단 공식 대가성 문구 · 검색/카테고리/정렬/토글/보기 전환 훅 · 금지어 0 · 홈 /all/ 링크
+ 14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(하루픽이 처음이신가요? →
+     사용법 다시 보기 축소, hp_onboard_done) · #onboardModal 4단계(data-ob-step 0~3) ·
+     진행 표시(1 / 4 · 프로그레스 바) · 단계별 딥액션(hero/filter/calc · /all/ · /guide/ · 텔레그램) ·
+     건너뛰기/이전/다음/시작하기 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(전체 메뉴·홈·베스트·전체 보기)
 """
 from __future__ import annotations
 
@@ -589,6 +593,56 @@ def check_site(rep: Report, data: dict):
             rep.err(f"home diet: tool element missing: {need}")
     rep.ok("home_diet: header EN/ZH removed, footer EN/ZH present, dock=4 (패스 필터·전기세 계산·비교 가이드·찜 비교), "
            "quiz/todayPick removed, calc modal + pass-filter flash hooks present")
+
+    # 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호
+    for need in (
+        'id="guideStartBtn"', "하루픽이 처음이신가요?", "고민 줄이는 법, 30초면 충분해요 →",
+        "사용법 다시 보기", "hp_onboard_done",
+        'id="onboardModal"', 'id="onboardCount"', 'id="onboardBar"', 'id="onboardProgress"',
+        'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"',
+        'data-ob-step="0"', 'data-ob-step="1"', 'data-ob-step="2"', 'data-ob-step="3"',
+        'data-ob-action="hero"', 'data-ob-action="filter"', 'data-ob-action="calc"',
+        "맞대결 보기", "필터 써 보기", "전체 상품 보기", "전기세 계산", "비교 가이드", "가격 할인 알림",
+        "건너뛰기", "시작하기", "scrollToPassFilter", "openCalcModal", "scrollToHero",
+        'aria-haspopup="dialog"', 'aria-controls="onboardModal"',
+    ):
+        if need not in index_text:
+            rep.err(f"onboard_tour: required hook missing in index.html: {need}")
+    if len(re.findall(r'class="ob-step', index_text)) != 4:
+        rep.err(f"onboard_tour: must render exactly 4 .ob-step sections (found {len(re.findall(r'class=.ob-step', index_text))})")
+    if 'guideStartBtn.addEventListener("click", openOnboard)' not in index_text:
+        rep.err("onboard_tour: #guideStartBtn click must open the tour")
+    if len(re.findall(r"openOnboard\(", index_text)) != 1 or len(re.findall(r"\bopenOnboard\b", index_text)) != 2:
+        rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn (no auto popup)")
+    if not re.search(r'<a class="ob-action" href="/all/">전체 상품 보기</a>', index_text):
+        rep.err("onboard_tour: step 3 deep action must link to /all/")
+    if '<a class="ob-chip" href="/guide/">비교 가이드</a>' not in index_text:
+        rep.err("onboard_tour: step 4 must link to /guide/")
+    if '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>' not in index_text:
+        rep.err("onboard_tour: step 4 must link to telegram price discount alerts")
+    if 'id="onboardModal"' in index_text and re.search(r'setTimeout\([^)]*openOnboard', index_text):
+        rep.err("onboard_tour: tour must never auto-open on a timer")
+
+    nav_m = re.search(r'<nav class="cat-nav"[^>]*>(.*?)</nav>', index_text, re.S)
+    if not nav_m:
+        rep.err("nav_min: .cat-nav not found")
+    else:
+        nav_html = nav_m.group(1)
+        if nav_html.count('class="nav-tab') != 4:
+            rep.err(f"nav_min: .cat-nav must show exactly 4 tabs (found {nav_html.count('class=.nav-tab')})")
+        for need in ('id="menuBtn"', ">전체 메뉴</button>", 'data-tab="home">홈</button>', 'id="navBest"', 'href="/all/">전체 보기</a>'):
+            if need not in nav_html:
+                rep.err(f"nav_min: required top-nav item missing: {need}")
+        for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"'):
+            if gone in nav_html:
+                rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
+    for need in ('id="menuBody"', "data-menu-pass", 'class="menu-link" href="/all/"', 'class="menu-link" href="/guide/"'):
+        if need not in index_text:
+            rep.err(f"nav_min: menu drawer shortcut missing: {need}")
+    rep.ok("onboard_tour: #guideStartBtn 2-line entry (하루픽이 처음이신가요? → 사용법 다시 보기 via hp_onboard_done) + "
+           "#onboardModal 4 steps (1/4 progress bar, hero/filter/calc deep actions, /all/, /guide/, telegram chips, "
+           "skip/prev/next/start) · click-only (no auto popup); nav_min: cat-nav = 4 tabs (전체 메뉴·홈·베스트·전체 보기) + "
+           "menu drawer keeps 13 categories with filter/link shortcuts")
 
     # BEST 6 매일 KST 날짜 시드 갱신 + Shared element 전환(View Transitions API) 보호
     for need in (
