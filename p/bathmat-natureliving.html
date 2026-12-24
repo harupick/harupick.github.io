@@ -268,6 +268,14 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11.5px;font-weight:600;color:var(--sub)}
 .foot-links a{text-decoration:none}
 .foot-links a:hover{color:var(--ink);text-decoration:underline}
+.store-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%}
+.cta-row .store-row{flex:1 1 100%}
+.store-btn{position:relative;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:46px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);text-decoration:none;line-height:1.25}
+.store-btn:hover{border-color:var(--ink);background:var(--canvas);color:var(--ink)}
+.store-name{font-size:10.5px;font-weight:600;color:var(--sub);letter-spacing:.01em}
+.store-price{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.store-delivery{font-size:10px;font-weight:500;color:var(--sub)}
+.store-label{display:inline-block;font-size:9.5px;font-weight:600;line-height:1.2;padding:1px 4px;border:1px solid var(--line);border-radius:3px;background:var(--canvas);color:var(--sub);letter-spacing:.01em}
 .tg-line{margin:0;font-size:11.5px;font-weight:600;color:var(--sub)}
 .tg-line a{color:var(--accent-ink);text-decoration:none}
 .tg-line a:hover{text-decoration:underline}
@@ -304,7 +312,7 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
   </div>
 </header>
 <main class="wrap" id="top">
-  <p class="top-disclosure" id="topDisclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.</p>
+  <p class="top-disclosure" id="topDisclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.</p>
   <nav class="crumb" aria-label="위치">
     <a href="/">하루픽</a><span class="sep">/</span>
     <a href="/p/">상품 페이지</a><span class="sep">/</span>
@@ -343,7 +351,12 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
         </div>
 
         <div class="cta-row">
-          <a class="btn primary" href="https://link.coupang.com/a/jGFIDC4JmS" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 구매하기 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <!-- BUILD:STORE_HERO_START -->
+          <div class="store-row" role="group" aria-label="쿠팡·토스 상품 보기">
+          <a class="store-btn coupang" href="https://link.coupang.com/a/jGFIDC4JmS" target="_blank" rel="sponsored noopener noreferrer" data-store="coupang" aria-label="쿠팡 8,910원"><span class="store-name">쿠팡</span><span class="store-price">8,910원</span></a>
+          <a class="store-btn toss" href="https://toss.shopping/_m/LYom97dD" target="_blank" rel="sponsored noopener noreferrer" data-store="toss" data-price-state="app" aria-label="토스 가격 확인 · 토스 대체 상품 · 모레 도착 예정" title="토스 대체 상품 · 앱에서 가격 확인"><span class="store-name">토스</span><span class="store-price">가격 확인</span><span class="store-label">토스 대체 상품</span><span class="store-delivery">모레 도착 예정</span></a>
+          </div>
+<!-- BUILD:STORE_HERO_END -->
           <a class="btn sec" href="/p/">전체 상품 목록</a>
           <a class="btn sec" href="/guide/">비교 가이드</a>
         </div>
@@ -435,10 +448,15 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
 
     <section class="sec" id="buy" aria-labelledby="buyTitle">
       <p class="sec-kicker">CHECK PRICE</p>
-      <h2 id="buyTitle">쿠팡에서 최신 가격 확인하기</h2>
-      <p>네이쳐리빙 모던데일 뽀송 욕실 발매트 2P의 가격·재고·배송 조건은 시간에 따라 달라질 수 있습니다. 아래 링크는 쿠팡 파트너스 제휴 링크로, 구매 시 하루픽이 일정액의 수수료를 제공받습니다.</p>
+      <h2 id="buyTitle">쿠팡·토스에서 최신 가격 확인하기</h2>
+      <p>네이쳐리빙 모던데일 뽀송 욕실 발매트 2P의 가격·재고·배송 조건은 시간에 따라 달라질 수 있습니다. 아래 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크 제휴 링크로, 구매 시 하루픽이 일정액의 수수료를 제공받습니다. 토스쇼핑 가격은 앱에서 확인할 수 있습니다.</p>
       <div class="cta-row">
-        <a class="btn primary" href="https://link.coupang.com/a/jGFIDC4JmS" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 구매하기 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <!-- BUILD:STORE_BUY_START -->
+        <div class="store-row" role="group" aria-label="쿠팡·토스 상품 보기">
+        <a class="store-btn coupang" href="https://link.coupang.com/a/jGFIDC4JmS" target="_blank" rel="sponsored noopener noreferrer" data-store="coupang" aria-label="쿠팡 8,910원"><span class="store-name">쿠팡</span><span class="store-price">8,910원</span></a>
+        <a class="store-btn toss" href="https://toss.shopping/_m/LYom97dD" target="_blank" rel="sponsored noopener noreferrer" data-store="toss" data-price-state="app" aria-label="토스 가격 확인 · 토스 대체 상품 · 모레 도착 예정" title="토스 대체 상품 · 앱에서 가격 확인"><span class="store-name">토스</span><span class="store-price">가격 확인</span><span class="store-label">토스 대체 상품</span><span class="store-delivery">모레 도착 예정</span></a>
+        </div>
+<!-- BUILD:STORE_BUY_END -->
         <a class="btn sec" href="/p/">다른 상품 보기</a>
       </div>
     </section>
@@ -457,7 +475,7 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
   <p class="tg-line"><a href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">텔레그램 가격 하락 알림 →</a></p>
   <div id="disclosure" class="disclosure">
     <span class="disclosure-title">광고·제휴 안내</span>
-    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
+    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
     가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2026-12-24 · 익명 운영)</p>
   </div>
   <div class="foot-bottom">
