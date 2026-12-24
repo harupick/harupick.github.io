@@ -21,6 +21,9 @@
  11. 홈 다이어트 보호: 헤더 EN/中文 제거 + 푸터 EN/中文 링크, 툴 도크 4칸(패스 필터·전기세 계산·
      비교 가이드·찜 비교), 제거된 3초 추천 퀴즈(#finderSection)와 오늘의 추천 4선 없음,
      전기세 계산 모달(#calcModal/#finderCalc) · 패스 필터 강조 훅 존재
+ 12. BEST 6 매일 갱신 + Shared element 전환 보호: KST 날짜 시드(mulberry32) 리뷰 3,000+ 풀,
+     #homeBestMeta '매일 갱신', view-transition-name(hp-shared-img)·startViewTransition·
+     prefers-reduced-motion 비활성화·hp-fade-in(0.18s) 훅 존재, 고정 BEST_IDS 제거
 """
 from __future__ import annotations
 
@@ -527,6 +530,28 @@ def check_site(rep: Report, data: dict):
             rep.err(f"home diet: tool element missing: {need}")
     rep.ok("home_diet: header EN/ZH removed, footer EN/ZH present, dock=4 (패스 필터·전기세 계산·비교 가이드·찜 비교), "
            "quiz/todayPick removed, calc modal + pass-filter flash hooks present")
+
+    # BEST 6 매일 KST 날짜 시드 갱신 + Shared element 전환(View Transitions API) 보호
+    for need in (
+        'id="homeBestMeta"', "매일 갱신",
+        "renderHomeBest", "pickDailyBest", "hpBestPool", "mulberry32",
+        "BEST_POOL_MIN_REVIEWS = 3000", "BEST_DAILY_COUNT = 6", "BEST_CAT_TOP",
+        "window.hpBestToday", "window.hpBestFor",
+        "hp-shared-img", "startViewTransition", "view-transition-name",
+        "cubic-bezier(0.22, 1, 0.36, 1)", "prefers-reduced-motion: reduce",
+        "hp-fade-in", "hpFadeIn",
+    ):
+        if need not in index_text:
+            rep.err(f"best6_vt: required hook missing in index.html: {need}")
+    if "BEST_IDS" in index_text:
+        rep.err("best6_vt: fixed BEST_IDS must be replaced by the daily KST-seeded pool")
+    if "리뷰 많은 순 6종" in index_text:
+        rep.err("best6_vt: old fixed BEST subtitle still present")
+    if not re.search(r'<p class="sec-sub" id="homeBestMeta">매일 갱신</p>', index_text):
+        rep.err("best6_vt: #homeBestMeta static fallback text must be '매일 갱신'")
+    rep.ok("best6_vt: BEST 6 daily KST-seeded pool (reviews>=3000, distinct categories, mulberry32) + "
+           "shared element view transition (hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), "
+           "reduced-motion disabled, hp-fade-in .18s) hooks present")
     if "#2563EB" in index_text.upper():
         rep.err("index.html still contains Tailwind #2563EB (v9 palette violation)")
     emoji = re.findall("[\U0001F000-\U0001FAFF\u2600-\u27BF]", index_text)
