@@ -24,6 +24,9 @@
  12. BEST 6 매일 갱신 + Shared element 전환 보호: KST 날짜 시드(mulberry32) 리뷰 3,000+ 풀,
      #homeBestMeta '매일 갱신', view-transition-name(hp-shared-img)·startViewTransition·
      prefers-reduced-motion 비활성화·hp-fade-in(0.18s) 훅 존재, 고정 BEST_IDS 제거
+ 13. /all/ 전체 상품 한눈에 페이지: all/index.html 존재 · fetch('/data/products.json') 동적 렌더 ·
+     외부 스크립트 라이브러리 0 · v9 에디토리얼 토큰(#141414/#F7F7F5/#E6E6E2/#2C4A6E) ·
+     상·하단 공식 대가성 문구 · 검색/카테고리/정렬/토글/보기 전환 훅 · 금지어 0 · 홈 /all/ 링크
 """
 from __future__ import annotations
 
@@ -443,6 +446,61 @@ def check_detail_pages(rep: Report, data: dict, p_texts: dict[str, str]):
     rep.ok(f"detail_tg_pages={tg_pages} toss_detail_pages={len(toss_pages)} ({','.join(sorted(toss_pages))})")
 
 
+def check_all_page(rep: Report, data: dict):
+    """/all/ 전체 상품 한눈에: fetch(data/products.json) 동적 렌더 · v9 톤 · 상하단 대가성 문구 · 필터/정렬/보기 훅 · 금지어 0."""
+    path = ROOT / "all" / "index.html"
+    if not path.is_file():
+        rep.err("all page missing: all/index.html")
+        return
+    text, _ = scan_html(path, rep, check_ids=True)
+    check_forbidden(rep, path, text)
+    need_snippets = [
+        'href="/all/"', "전체 상품 한눈에", "홈으로 ←",
+        "color-scheme: light only", "og-cover.png?v=4",
+        'id="topDisclosure"', 'id="support"', "https://forms.gle/VxDvQ4DoahFLjwPcA",
+        "<b>광고 포함</b> · 쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.",
+        "쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "https://t.me/harupick_deals", "텔레그램 가격 할인 알림 →",
+        'id="q"', 'id="qClear"', 'id="resetBtn"', 'id="catSel"', 'id="sortSel"',
+        'id="tossOnly"', 'id="detailOnly"', 'id="viewList"', 'id="viewCard"',
+        'id="listBody"', 'id="cardView"', 'id="countLine"', 'id="shownCount"', 'id="totalCount"',
+        'id="emptyMsg"', 'id="stateMsg"', 'id="toTop"',
+        'var DATA_URL = "/data/products.json";', "fetch(DATA_URL", ".then(function(res)", "data.products",
+        "토스 비교 가능만", "상세 비교표(/p/)만", "목록(표)", "카드(그리드)",
+        "리뷰 많은순", "가격 낮은순", "가격 높은순", "이름순", "초기화",
+        'rel="nofollow sponsored noopener"', 'target="_blank"',
+        '"/p/" + encodeURIComponent(id) + ".html"', 'HOME + "#" + encodeURIComponent(id)',
+        "--canvas:#F7F7F5", "--ink:#141414", "--line:#E6E6E2", "--accent-ink:#2C4A6E",
+        "tabular-nums", "prefers-reduced-motion: reduce",
+    ]
+    for s in need_snippets:
+        if s not in text:
+            rep.err(f"all page missing required snippet: {s}")
+    if ('stroke-width:1.6' not in text) and ('stroke-width="1.6"' not in text) and ("stroke-width='1.6'" not in text):
+        rep.err("all page: 1.6px monochrome SVG stroke hooks missing")
+    if re.search(r"<script[^>]+src=", text, re.I):
+        rep.err("all page must not load external script libraries (found <script src=...>)")
+    if "#2563EB" in text.upper():
+        rep.err("all page uses legacy blue #2563EB (must keep v9 editorial tone)")
+    if not re.search(r'<div id="listBody"></div>', text):
+        rep.err("all page: #listBody must be an empty container filled by fetch('/data/products.json')")
+    if not re.search(r'<section[^>]*id="cardView"[^>]*></section>', text):
+        rep.err("all page: #cardView must be an empty container filled by fetch('/data/products.json')")
+    if text.count("일정액의 수수료를 제공받습니다") < 2:
+        rep.err("all page: affiliate disclosure must appear both top and bottom")
+    if text.count('aria-pressed=') < 4:
+        rep.err("all page: toggle chips / view switch aria-pressed hooks missing")
+    # 홈 → /all/ 링크 (cat-nav · intro-stats · footer)
+    index_text = (ROOT / "index.html").read_text(encoding="utf-8")
+    home_links = index_text.count('href="/all/"')
+    if home_links < 2:
+        rep.err(f"home does not link to /all/ enough times: href=\"/all/\" x{home_links}")
+    if "전체 보기 →" not in index_text:
+        rep.err("home missing '전체 보기 →' link text for /all/")
+    rep.ok(f"all_page: fetch('/data/products.json') dynamic render (list/card), v9 tokens, disclosures top+bottom, "
+           f"search/category/sort/toggle/view hooks, forbidden 0, home /all/ links={home_links}")
+
+
 def check_site(rep: Report, data: dict):
     index_path = ROOT / "index.html"
     index_text, _ = scan_html(index_path, rep, check_ids=True)
@@ -459,6 +517,7 @@ def check_site(rep: Report, data: dict):
         check_forbidden(rep, f, t)
         guide_texts[f.name] = t
     check_detail_pages(rep, data, p_texts)
+    check_all_page(rep, data)
     # data files too (no personal info / hard forbidden words)
     for f in [ROOT / "data" / "products.json", ROOT / "data" / "price-history.json"]:
         if f.exists():
@@ -798,7 +857,7 @@ def check_site(rep: Report, data: dict):
                 f = ROOT / path
             if not f.is_file():
                 rep.err(f"sitemap url has no file: {loc} -> {f.relative_to(ROOT)}")
-        expected = {f"{SITE}/", f"{SITE}/en/", f"{SITE}/zh/", f"{SITE}/guide/", f"{SITE}/p/"}
+        expected = {f"{SITE}/", f"{SITE}/en/", f"{SITE}/zh/", f"{SITE}/guide/", f"{SITE}/all/", f"{SITE}/p/"}
         expected |= {f"{SITE}/guide/{f.name}" for f in (ROOT / "guide").glob("*.html") if f.name != "index.html"}
         expected |= {f"{SITE}/p/{f.name}" for f in (ROOT / "p").glob("*.html") if f.name != "index.html"}
         missing = sorted(expected - seen)

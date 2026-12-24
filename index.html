@@ -2547,6 +2547,11 @@
   .nav-tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2.5px; border-radius: 2px; background: transparent; }
   .nav-tab.active { color: var(--accent); }
   .nav-tab.active::after { background: var(--accent); }
+  a.nav-tab { text-decoration: none; }
+  .nav-tab.nav-all-link { color: var(--accent-ink); font-weight: 700; }
+  .nav-tab.nav-all-link:hover { color: var(--ink); }
+  .intro-all-link { color: var(--accent-ink); font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .intro-all-link:hover { text-decoration: underline; }
 
   /* ============ Layout ============ */
   .wrap { max-width: var(--container); margin: 0 auto; padding: 16px 20px 110px; }
@@ -3981,6 +3986,7 @@
       <button class="nav-tab menu-tab" id="menuBtn" type="button" aria-haspopup="dialog"><svg class="menu-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체 메뉴</button>
       <button class="nav-tab active" type="button" data-tab="home">홈</button>
       <button class="nav-tab" id="navBest" type="button">베스트</button>
+      <a class="nav-tab nav-all-link" href="/all/">전체 보기 →</a>
       <button class="nav-tab" type="button" data-group="appliance">가전·IT</button>
       <button class="nav-tab" type="button" data-group="daily">식품·생필품</button>
       <button class="nav-tab" type="button" data-tab="info">정보</button>
@@ -3998,7 +4004,7 @@
   <section class="intro-strip" id="introStrip" aria-label="하루픽 소개">
     <div class="intro-head">
       <p class="intro-title">단점까지 따져 고르는 가성비 비교</p>
-      <p class="intro-stats"><strong>상품 <!--BUILD:COUNT:products-->100<!--/BUILD:COUNT:products-->종</strong> · 정보 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편 · <span class="ls-live" id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:total-->104<!--/BUILD:COUNT:total-->개</span></p>
+      <p class="intro-stats"><strong>상품 <!--BUILD:COUNT:products-->100<!--/BUILD:COUNT:products-->종</strong> · 정보 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편 · <span class="ls-live" id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:total-->104<!--/BUILD:COUNT:total-->개</span> · <a class="intro-all-link" href="/all/">전체 보기 →</a></p>
     </div>
     <div class="tool-dock" id="toolDock" role="group" aria-label="하루픽 도구">
       <div class="dock-grid">
@@ -6747,7 +6753,9 @@
       <span>© 2026 하루픽 · 익명 운영</span>
       <span>검증 상품 <!--BUILD:COUNT:products-->100<!--/BUILD:COUNT:products-->종 · 정보 글 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편 · 전체 <!--BUILD:COUNT:total-->104<!--/BUILD:COUNT:total-->개 카드 · 최근 업데이트 <!--BUILD:DATE-->2026-12-24<!--/BUILD:DATE--></span>
     </div>
-    <nav class="foot-links" aria-label="언어별 사이트">
+    <nav class="foot-links" aria-label="사이트 링크">
+      <a href="/all/">전체 상품 한눈에</a>
+      <span class="foot-sep" aria-hidden="true">·</span>
       <a href="/en/" hreflang="en" lang="en">English</a>
       <span class="foot-sep" aria-hidden="true">·</span>
       <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>

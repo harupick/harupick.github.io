@@ -611,6 +611,7 @@ def render_sitemap(data: dict, root: Path) -> str:
         ("daily", "0.8", f"{SITE}/en/", ""),
         ("daily", "0.8", f"{SITE}/zh/", ""),
         ("daily", "0.8", f"{SITE}/guide/", ""),
+        ("daily", "0.8", f"{SITE}/all/", ""),
     ]
     for f in sorted((root / "guide").glob("*.html")):
         if f.name == "index.html":
