@@ -25,12 +25,13 @@
      + 인기 칩 3개만(전기세 아끼기 → /guide/winter-heating-cost.html · 원룸 필수템 → data-sit-chip="studio" 상황 필터 · 가성비 선물 → /guide/seollal-gifts-2027.html · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest())
      → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(1등 카드 '오늘 최대 할인' + 2~3등 카드 '오늘 확인된 할인' TOP 3 · 할인율 % 최대 · 리뷰 1,000+ 우선 · 실하락 1건=1장·2건=2장·3건+=3장 · 0건 hidden)
      / 우 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) — #v12DealCard hidden이면 #heroSection 이 grid-column: 1 / -1 전체 폭
-     → 베스트 상품 TOP 10(#v12Top10 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 120종 보기 →' /all/)
+     → 베스트 상품 TOP 10(#v12Top10 · v15 실시간 랭킹 엔진: 실데이터 price-history 할인/리뷰증가 가산 + KST 정각 순환 · ▲/▼/NEW/— 배지 · live dot 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 120종 보기 →' /all/)
      · 오늘의 픽 3종 없음 · 툴 도크/인트로/카테고리 BEST 6/추천/기획전/최근 본 상품 없음,
      .is-mini / '사용법 다시 보기' 축소 로직 0, 베스트 탭(#bestView)은 같은 TOP 10 목록으로 동기화,
      전기세 계산 모달(#calcModal/#finderCalc) · 조건 설정 강조 훅(#filterBar/is-flash) · 메뉴 드로어 바로가기 존재 · 푸터 리틀리 링크
- 12. 베스트 상품 TOP 10 + Shared element 전환 보호: 카테고리별 리뷰 1위(리뷰 3,000+) → 리뷰 상위 10종(중복 0),
-     홈 #v12Top10Grid 컴팩트 랭킹(1~10 순위·썸네일·상품명·가격·리뷰) + 베스트 탭 #bestView(#homeBest) 같은 10종 rank 배지,
+ 12. 베스트 상품 TOP 10 v15 실시간 + Shared element 전환 보호: 카테고리 대표 10종(리뷰 3,000+ 실수치 · 10개 카테고리 중복 0) +
+     price-history 최신 스냅샷 대비 실제 할인율·리뷰 증가 가산 + KST 날짜·정각 시드 미세 순환(60초 인터벌 정각 갱신) · ▲/▼/NEW/— 배지 · live dot · 'M/D HH:00 기준 · 매시간 갱신',
+     홈 #v12Top10Grid 컴팩트 랭킹(1~10 순위·썸네일·상품명·가격·리뷰·변동 배지) + 베스트 탭 #bestView(#homeBest) 같은 10종 rank/변동 배지,
      view-transition-name(hp-shared-img)·startViewTransition·
      prefers-reduced-motion 비활성화·hp-fade-in(0.18s) 훅 존재
  13. /all/ 전체 상품 한눈에 페이지: all/index.html 존재 · fetch('/data/products.json') 동적 렌더 ·
@@ -40,7 +41,7 @@
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 초보자용 쉬운 말 4단계(고민될 땐, 딱 2개만 비교해요 → 싫은 건 먼저 빼고 보세요 → 한눈에 보고 편한 곳에서 사세요 → 돈 아끼는 도구도 같이 써요) ·
      단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(v14: 할인 레이더·홈·1:1 비교함 → #radarModal · #vsModal · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + 헤더 꿀팁 노트 ·
+     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(v15: 검색·홈·카테고리 → 검색 시트 #searchSheet(최근 검색 hp_recent_searches · 추천 키워드 · 즉시 필터 · 실시간 결과 20건) · 카테고리 #menuModal 드로어 · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거 · v14 레이더/비교함 제거) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·조건 설정·전기세 계산·가격 할인 알림, 중복 3종 제거) · 문구 통일: 조건 빼기/패스 필터 → 조건 설정
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
      Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널(할인율 % 최대 상품 · 리뷰 1,000+ 우선 · 배지 'N원 할인 · N%')
@@ -48,6 +49,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import subprocess
 import sys
@@ -1113,7 +1115,7 @@ def check_site(rep: Report, data: dict):
                      'href="/guide/"', "꿀팁 노트", 'id="navBest"', ">베스트</button>", 'navBest'):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
-    # v14 모바일 하단 고정 바 #mobileBottomNav — 3칸 균등(할인 레이더 · 홈 · 1:1 비교함) + 모바일 상단 cat-nav 은 '전체 메뉴' 1개만
+    # v15 모바일 하단 고정 바 #mobileBottomNav — 3칸 균등(검색 · 홈 · 카테고리) + 모바일 상단 cat-nav 은 '전체 메뉴' 1개만
     mb_m = re.search(r'<nav class="mobile-bottom-nav" id="mobileBottomNav"[^>]*>(.*?)</nav>', index_text, re.S)
     if not mb_m:
         rep.err("nav_min: mobile bottom nav (#mobileBottomNav) not found")
@@ -1121,27 +1123,31 @@ def check_site(rep: Report, data: dict):
         mb_html = mb_m.group(0)
         if mb_html.count('class="mbn-item') != 3:
             rep.err(f"nav_min: #mobileBottomNav must carry exactly 3 items (found {mb_html.count('class=\"mbn-item')})")
-        for need in ('id="mbnDeals"', 'data-mbn="deals"', 'aria-controls="radarModal"', '>할인 레이더</span>',
-                     'id="mbnHome"', 'data-mbn="home"', '>홈</span>',
-                     'id="mbnCompare"', 'data-mbn="compare"', 'aria-controls="vsModal"', '>1:1 비교함</span>',
-                     'id="mbnCompareBadge"'):
+        for need in ('id="mbnSearch"', 'data-mbn="search"', 'aria-controls="searchSheet"', '<span>검색</span>',
+                     'id="mbnHome"', 'data-mbn="home"', '<span>홈</span>',
+                     'id="mbnCategories"', 'data-mbn="categories"', 'aria-controls="menuModal"', '<span>카테고리</span>'):
             if need not in mb_html:
-                rep.err(f"nav_min: #mobileBottomNav v14 item missing: {need}")
-        mb_idx = [mb_html.find(x) for x in ('data-mbn="deals"', 'data-mbn="home"', 'data-mbn="compare"')]
+                rep.err(f"nav_min: #mobileBottomNav v15 item missing: {need}")
+        mb_idx = [mb_html.find(x) for x in ('data-mbn="search"', 'data-mbn="home"', 'data-mbn="categories"')]
         if -1 in mb_idx or mb_idx != sorted(mb_idx):
-            rep.err("nav_min: #mobileBottomNav must be ordered 할인 레이더 → 홈 → 1:1 비교함")
-        for need in ('function updateBottomNav()', 'function initBottomNav()',
-                     'if(act === "deals"){ openRadarModal(); }',
-                     'else if(act === "compare"){ openVsModal(); }',
+            rep.err("nav_min: #mobileBottomNav must be ordered 검색 → 홈 → 카테고리")
+        for need in ('function updateBottomNav()', 'function initBottomNav()', 'function openSearchSheet(',
+                     'function openCategoryDrawer()', 'function initSearchSheet()',
+                     'if(act === "search"){ openSearchSheet(); }',
+                     'else if(act === "categories"){ openCategoryDrawer(); }',
                      'else if(act === "home"){',
                      '$$(".modal.open").forEach(m => closeModalNow(m));',
                      'setTab("home");',
-                     'window.scrollTo({ top: 0, behavior: "smooth" });'):
+                     'window.scrollTo({ top: 0, behavior: "smooth" });',
+                     'openMenu();'):
             if need not in index_text:
-                rep.err(f"nav_min: #mobileBottomNav v14 JS wiring missing: {need}")
-        for gone in ('data-mbn="all"', 'data-mbn="pass"', 'else if(act === "pass"){ showPassFilter(); }'):
+                rep.err(f"nav_min: #mobileBottomNav v15 JS wiring missing: {need}")
+        for gone in ('id="mbnDeals"', 'id="mbnCompare"', 'id="mbnCompareBadge"', 'data-mbn="deals"', 'data-mbn="compare"',
+                     'mbn-badge', 'id="radarModal"', 'id="vsModal"', 'hp_vs_pair', 'radarDealHtml', 'openRadarModal',
+                     'openVsModal', 'initVs(', 'renderRadar', 'vsRenderSaved', 'vsPicker', 'data-vs-pick', 'data-radar-open',
+                     'radar-deal', 'vs-sheet', 'vs-table', 'vs-table-wrap', 'vs-low'):
             if gone in index_text:
-                rep.err(f"nav_min: old v13.1 #mobileBottomNav item/wiring must be replaced: {gone}")
+                rep.err(f"nav_min: removed v14 radar/vs hook still present in index.html: {gone}")
         for legacy in ('id="appBar"', 'class="appbar"', 'initAppBar', 'updateAppBar', 'data-ab='):
             if legacy in index_text:
                 rep.err(f"nav_min: legacy .appbar reference must be removed: {legacy}")
@@ -1154,77 +1160,75 @@ def check_site(rep: Report, data: dict):
         '.cat-nav .nav-tab:not(.menu-tab) { display: none; }',
         'body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }',
         '.to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }',
-        '.mbn-badge {', '.radar-sheet {', '.vs-sheet {', '.radar-deal {', '.vs-low {', '.vs-table {',
+        '.search-sheet {', '.qs-input {', '.qs-item {', '.qs-fchip.active {', '.qs-empty {', '.qs-badge.is-deal {', '.qs-badge.is-toss {',
+        '.v12-rank-delta {', '.v12-rank-delta.is-up {', '.v12-rank-delta.is-down {', '.v12-rank-delta.is-new {', '.v12-rank-delta.is-same {',
+        '.v15-live-dot {',
     ):
         if need not in index_text:
-            rep.err(f"nav_min: mobile bottom nav CSS hook missing: {need}")
-    # v14: 신규 할인 레이더 #radarModal — price-history.json 실데이터 공유(fetch 1회) · 가짜 할인 0
+            rep.err(f"nav_min: mobile bottom nav v15 CSS hook missing: {need}")
+
+    # v15: 검색 시트 #searchSheet — 하단 '검색' 탭: 즉시 포커스 대형 입력 · 최근 검색어(hp_recent_searches 최대 6) · 추천 키워드 · 즉시 필터 · 실시간 결과 최대 20건
     toss_n = len(builder.toss_products(data))
-    radar_m = re.search(r'<div class="modal" id="radarModal".*?<!-- v14: 1:1 비교함 modal', index_text, re.S)
-    if not radar_m:
-        rep.err("v14_radar: #radarModal block not found")
+    ss_m = re.search(r'<div class="modal" id="searchSheet".*?<div class="toast"', index_text, re.S)
+    if not ss_m:
+        rep.err("v15_search: #searchSheet block not found")
     else:
-        radar_html = radar_m.group(0)
-        for need in ('<h2 id="radarTitle">할인 레이더</h2>', '최신 스냅샷 기준 · 확인된 할인',
-                     'id="radarDeals"', '>오늘 확인된 할인</h3>', '할인율 순 · 리뷰 1,000건+ 우선',
-                     '>가격·리뷰 변동 함께 보기</h3>', f'토스 비교 가능 {toss_n}종', 'id="radarTossCount"',
-                     '<a class="radar-all" href="/all/">제품 전체 보기 →</a>',
-                     'id="radarRevs"',
-                     '<a class="radar-tg" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">텔레그램 할인 알림 받기 →</a>',
-                     'data-close'):
-            if need not in radar_html:
-                rep.err(f"v14_radar: #radarModal markup missing: {need}")
-    for need in ('function loadDealData()', 'function radarDealHtml(it, idx)', 'function renderRadar()',
-                 'function openRadarModal()',
-                 'radar-deal-flag">오늘 최대 할인</span>', 'data-radar-open="',
-                 'const radarOpenBtn = e.target.closest("[data-radar-open]");',
-                 'if(radarModal) closeModal(radarModal); if(rid) openDetail(rid);',
-                 '최신 스냅샷 기준 · 확인된 할인 " + drops.length + "건"',
-                 '오늘 직전일 대비 확인된 가격 변동안내가 없어요. 다음 자동 점검(하루 4회) 때 다시 확인해요.',
-                 '토스 비교 가능 " + tossN + "종"',
-                 'radar-rev-up">리뷰 +', 'out.reviewUp.push', 'out.reviewUp.sort',
-                 'const data = await loadDealData();'):
+        ss_html = ss_m.group(0)
+        for need in ('id="qsInput"', 'class="qs-input"', 'type="search"', 'id="qsClear"', 'id="qsCancel"', '>취소</button>',
+                     'id="qsRecentSec"', 'id="qsRecent"', 'id="qsRecentClear"', '>최근 검색어</h3>', '>전체 삭제</button>',
+                     'id="qsKwSec"', '>추천 검색 키워드</h3>', 'id="qsKeywords"',
+                     'id="qsFilters"', 'data-qs-filter="all"', 'data-qs-filter="toss"', 'data-qs-filter="deal"', 'data-qs-filter="reviews"',
+                     '>토스 비교</button>', '>할인 확인</button>', '>리뷰 1만+</button>',
+                     'id="qsCount"', 'id="qsResults"', 'id="qsEmpty"', 'data-close'):
+            if need not in ss_html:
+                rep.err(f"v15_search: #searchSheet markup missing: {need}")
+        for w in ("최저가", "가격 하락", "역대 최저", "땡처리", "가격 오류", "안 사면 후회"):
+            if w in ss_html:
+                rep.err(f"v15_search: forbidden word '{w}' must never appear in #searchSheet")
+    for need in ('const QS_RECENT_KEY = "hp_recent_searches";', 'const QS_RECENT_MAX = 6;', 'const QS_MAX = 20;',
+                 'const QS_KEYWORDS = ["원룸", "청소기", "난방비", "브리타", "설날", "가습기", "전자레인지", "캠핑"];',
+                 'function qsAdCards()', 'function qsCardHay(c)', 'function qsHasToss(c)', 'function qsMatches(c, kw, filter)',
+                 'function qsFiltered()', 'function qsKeywordList()', 'function qsKeywordChipsHtml()', 'function renderQsKeywords()',
+                 'function qsGetRecent()', 'function qsSaveRecent(kw)', 'function qsDeleteRecent(i)', 'function qsClearRecent()',
+                 'function renderQsRecent()', 'function qsItemHtml(c)', 'function qsRender()', 'function openSearchSheet(prefill)',
+                 'function initSearchSheet()', 'function warmDealData()', 'initSearchSheet();', 'warmDealData();',
+                 'if(filter === "toss" && !qsHasToss(c)) return false;',
+                 'if(filter === "deal" && !dealDrops.has(c.dataset.id)) return false;',
+                 'if(filter === "reviews"){ const r = numAttr(c.dataset.reviews); if(r === null || r < 10000) return false; }',
+                 'const shown = all.slice(0, QS_MAX);',
+                 'store.set(QS_RECENT_KEY, JSON.stringify(list.slice(0, QS_RECENT_MAX)));',
+                 'store.del(QS_RECENT_KEY);',
+                 'data-qs-recent-del="', 'data-qs-kw="', 'data-qs-open="', 'data-qs-filter', 'data-qs-recent-del',
+                 'qs-badge is-deal">할인 ', '>쿠팡+토스</span>', '>쿠팡</span>',
+                 '<b>단점:</b> ', 'qs-item-con', 'qs-count', 'qs-empty',
+                 'if(qsInput && qsInput.value.trim()) qsSaveRecent(qsInput.value);',
+                 'closeModal(searchSheet);', 'openDetail(oid);',
+                 'qsInput.addEventListener("input", qsRender);',
+                 'e.key === "Enter"', 'qsSaveRecent(qsInput.value)',
+                 'setTimeout(() => { try { if(qsInput) qsInput.focus(); } catch(e){} }, 70);',
+                 'qsKeywordChipsHtml()', '결과가 있는 키워드만'):
         if need not in index_text:
-            rep.err(f"v14_radar: #radarModal JS wiring missing: {need}")
+            rep.err(f"v15_search: #searchSheet JS wiring missing: {need}")
+    if "hp_recent_searches" not in index_text:
+        rep.err("v15_search: recent searches must persist under localStorage key hp_recent_searches")
     if index_text.count('fetch("data/price-history.json"') != 1:
-        rep.err(f"v14_radar: price-history.json must be fetched once and shared (found {index_text.count('fetch(\"data/price-history.json\"')} fetches)")
+        rep.err(f"v15_search: price-history.json must be fetched once and shared (found {index_text.count('fetch(\\\"data/price-history.json\\\"')} fetches)")
     if index_text.count('await loadDealData()') != 2:
-        rep.err(f"v14_radar: both #v12DealCard and #radarModal must share loadDealData() (found {index_text.count('await loadDealData()')} calls)")
-    # v14: 신규 1:1 비교함 #vsModal — 아무 상품 2개 나란히 비교 · localStorage.hp_vs_pair
-    vs_m = re.search(r'<div class="modal" id="vsModal".*?<div class="toast"', index_text, re.S)
-    if not vs_m:
-        rep.err("v14_vs: #vsModal block not found")
-    else:
-        vs_html = vs_m.group(0)
-        for need in ('<h2 id="vsTitle">1:1 비교함</h2>', '아무 상품 2개를 나란히 비교해요',
-                     'id="vsSlotA"', 'id="vsSlotB"', 'data-vs-pick="a">상품 바꾸기</button>',
-                     'data-vs-pick="b">상품 바꾸기</button>', 'id="vsPicker"', 'id="vsSaved"',
-                     'id="vsSearch"', 'placeholder="상품명으로 검색 (120종)"', 'id="vsResults"',
-                     'id="vsTable"', '<button class="vs-reset" type="button" id="vsReset">추천 조합으로 초기화</button>',
-                     '<button class="vs-closeall" type="button" id="vsCloseAll">모두 닫기</button>'):
-            if need not in vs_html:
-                rep.err(f"v14_vs: #vsModal markup missing: {need}")
-        if "최저가" in vs_html:
-            rep.err("v14_vs: forbidden word '최저가' must never appear in #vsModal")
-    for need in ('const VS_KEY = "hp_vs_pair";', 'const VS_DEFAULT = ["mc607b", "wl05"];',
-                 'store.set(VS_KEY, JSON.stringify({ a: vsA, b: vsB }));', 'store.get(VS_KEY)',
-                 'function vsLoad()', 'function vsSave()', 'function vsInfo(id)',
-                 'function vsOpenPicker(slot)', 'function vsClosePicker()', 'function vsChoose(id)',
-                 'function vsReset()', 'function vsRenderSaved()', 'function vsRenderResults()',
-                 'function renderVs()', 'function openVsModal()', 'function initVs()', 'initVs();',
-                 '찜한 상품에서 고르기', 'vs-low">더 낮음</span>', 'vs-more">리뷰 더 많음</span>',
-                 'vs-buy-note">쿠팡 + 토스 비교</span>',
-                 'target="_blank" rel="sponsored noopener noreferrer">쿠팡</a>',
-                 'target="_blank" rel="sponsored noopener noreferrer">토스</a>',
-                 'if(id === vsB) vsB = vsA; vsA = id;',
-                 'else { if(id === vsA) vsA = vsB; vsB = id; }',
-                 'if(p.toss) h += \'<span class="vs-buy-note">',
-                 'th class="vs-rowhead" scope="row">상품</th>',
-                 '>가격</th>', '>리뷰 수</th>', '>카테고리</th>', '>추천 이유</th>', '>아쉬운 점</th>', '>구매처</th>'):
+        rep.err(f"v15_search: #v12DealCard and warmDealData (TOP 10 + 검색 시트) must share loadDealData() (found {index_text.count('await loadDealData()')} calls)")
+    for need in ('function loadDealData()', 'const dealBox = $("#v12DealCard");', 'function initV11Deal(',
+                 'const data = await loadDealData();', 'dealDrops = new Map((data.drops || []).map(d => [d.id, d]));',
+                 'dealReviewUp = new Map((data.reviewUp || []).map(d => [d.id, d]));',
+                 'if(searchSheet && searchSheet.classList.contains("open")) qsRender();'):
         if need not in index_text:
-            rep.err(f"v14_vs: #vsModal JS wiring missing: {need}")
-    if 'vs-detail-view' in index_text or 'href="/p/' in (vs_m.group(0) if vs_m else ""):
-        rep.err("v14_vs: #vsModal must not hardcode detail-page links")
+            rep.err(f"v15_search: shared price-history loader hook missing: {need}")
+    for w in ("최저가", "가격 하락", "역대 최저", "땡처리", "가격 오류", "안 사면 후회"):
+        if w in index_text:
+            rep.err(f"v15_search: forbidden word '{w}' present in index.html")
+    for fake in ("가짜 판매량", "실시간 판매량", "실시간 클릭", "클릭수"):
+        if fake in index_text:
+            rep.err(f"v15_search: fabricated realtime metric wording present: {fake}")
+
+    # v14: 조건 빼기 → 조건 설정 문구 통일 (데스크톱 탭 · 매시간 칩 · 메뉴 드로어)
     # v14: 조건 빼기 → 조건 설정 문구 통일 (데스크톱 탭 · 매시간 칩 · 메뉴 드로어)
     if "조건 빼기" in index_text:
         rep.err("v14_wording: old wording '조건 빼기' must be replaced with '조건 설정'")
@@ -1235,13 +1239,15 @@ def check_site(rep: Report, data: dict):
                  'pass:    { label: "조건 설정",     kind: "pass" }'):
         if need not in index_text:
             rep.err(f"v14_wording: '조건 설정' wording hook missing: {need}")
-    rep.ok("v14_radar_vs: #mobileBottomNav 3칸 = 할인 레이더 · 홈 · 1:1 비교함 (deals/home/compare · #mbnDeals/#mbnHome/#mbnCompare · #mbnCompareBadge) · "
-           "#radarModal = 할인 레이더(실데이터 price-history.json 공유 fetch 1회 · 오늘 최대 할인 · N원 할인 · N% · 단점 1줄 · 정직한 0건 안내 · "
-           f"가격·리뷰 변동 함께 보기 · 토스 비교 가능 {toss_n}종 · /all/ · 텔레그램 할인 알림) · "
-           "#vsModal = 1:1 비교함(mc607b vs wl05 기본 · 상품 바꾸기 인라인 120종 검색 + 찜한 상품에서 고르기 · "
-           "상품/가격(더 낮음)/리뷰 수(리뷰 더 많음)/카테고리/추천 이유/아쉬운 점/구매처(쿠팡 · 쿠팡 + 토스 비교 · rel sponsored) · "
-           "추천 조합으로 초기화 · 모두 닫기 · localStorage.hp_vs_pair 저장) · 문구 통일: 조건 빼기/패스 필터 → 조건 설정")
-    # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn) — viewport width=1280 ↔ device-width · localStorage.hp_view_mode
+    rep.ok("v15_nav_search: #mobileBottomNav 3칸 = 검색 · 홈 · 카테고리 (search/home/categories · #mbnSearch/#mbnHome/#mbnCategories · centered 홈 active) · "
+           "#mbnSearch → #searchSheet (즉시 포커스 #qsInput · 지우기 #qsClear · 취소 #qsCancel · 최근 검색어 hp_recent_searches 최대 6 · 개별 × / 전체 삭제 · "
+           "추천 키워드 [원룸, 청소기, 난방비, 브리타, 설날, 가습기, 전자레인지, 캠핑] 중 실제 결과 있는 키워드만 · "
+           "필터 전체/토스 비교/할인 확인/리뷰 1만+ · 실시간 결과 최대 20건: 썸네일+상품명+현재가+리뷰+단점 1줄+쿠팡/쿠팡+토스/할인 배지 · "
+           "항목 탭 → 최근 검색어 저장 + 시트 닫고 openDetail() · 0건 정직 안내 + 추천 키워드 재노출 · ESC/닫기/배경 탭 닫힘 · "
+           "price-history.json 공유 fetch 1회(할인 실데이터 연동)) · "
+           "#mbnCategories → #menuModal 전체 카테고리 드로어 바로 열기 · #mbnHome → 모달 닫고 setTab('home') + 맨 위 · "
+           "문구 통일: 조건 빼기/패스 필터 → 조건 설정")
+    # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn)    # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn) — viewport width=1280 ↔ device-width · localStorage.hp_view_mode
     for need in ('<meta name="viewport" id="viewportMeta" content="width=device-width,initial-scale=1,viewport-fit=cover">',
                  'localStorage.getItem("hp_view_mode") === "pc"',
                  'id="viewModeBtn"', '>PC 버전으로 보기</button>',
@@ -1292,49 +1298,123 @@ def check_site(rep: Report, data: dict):
            "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
            "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
            "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
-           "#mobileBottomNav 3칸 고정 바(v14: 할인 레이더·홈·1:1 비교함 · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
+           "#mobileBottomNav 3칸 고정 바(v15: 검색·홈·카테고리 · 검색 시트 #searchSheet · 카테고리 #menuModal · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
            "footer .foot-links #viewModeBtn('PC 버전으로 보기' ↔ '모바일 버전으로 보기' · viewport width=1280 ↔ device-width · localStorage.hp_view_mode 즉시 적용) + header 꿀팁 노트 button + "
            "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·조건 설정·전기세 계산·가격 할인 알림) "
            "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
 
-    # 베스트 상품 TOP 10 (실데이터) + 베스트 탭 동기화 + Shared element 전환(View Transitions API) 보호
+    # v15: 베스트 상품 TOP 10 실시간 랭킹 엔진(실데이터 + KST 정각 순환) + 베스트 탭 동기화 + Shared element 전환 보호
     for need in (
         'id="homeBestMeta"', 'id="bestView"', 'bestView.classList.toggle("hidden"',
-        "function computeTop10Ids(", "function renderTop10(", "const TOP10_MIN_REVIEWS = 3000;", "const TOP10_COUNT = 10;",
+        "function computeTop10Ids(", "function renderTop10(", "function top10RankAt(", "function top10BoardAt(",
+        "function top10BaseScore(", "function kstNow(", "function hashUnit(", "function top10MetaAt(", "function setTop10Meta(",
+        "function top10SlotNow(", "window.hpTop10Engine",
+        "const TOP10_MIN_REVIEWS = 3000;", "const TOP10_COUNT = 10;", "const TOP10_JITTER = 6;",
         "window.hpTop10", 'a.className = "v12-rank"', 'a.dataset.rank = String(i + 1)', 'a.dataset.topId = id',
         'no.textContent = String(i + 1)', 'rv.textContent = "리뷰 " + commaNum(rev) + "개"',
         'src.querySelector("a.p-detail")',
-        'bestMeta.textContent = "리뷰 수 기준 TOP 10 · 카테고리 대표 10종"',
-        'cloneCard(id, { rank: i + 1 })', 'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
+        'v12-rank-delta ', 'it.delta.cls', 'it.delta.text', '"is-up"', '"is-down"', '"is-new"', '"is-same"',
+        '"▲"', '"▼"', '"NEW"', '"—"', 'v15-live-dot', '":00 기준 · 매시간 갱신"',
+        'if(hpTop10Slot !== top10SlotNow()) renderTop10();',
+        'let dealDrops = new Map();', 'let dealReviewUp = new Map();',
+        'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'Math.min(6, (Number(up.up) || 0) / 3000)',
+        'hashUnit(l.id + ":" + s) * TOP10_JITTER',
+        'cloneCard(it.id, { rank: i + 1, delta: it.delta })',
+        'setTop10Meta(meta, metaText);', 'setTop10Meta(bestMeta, metaText);',
+        'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
         "hp-shared-img", "startViewTransition", "view-transition-name",
         "cubic-bezier(0.22, 1, 0.36, 1)", "prefers-reduced-motion: reduce",
         "hp-fade-in", "hpFadeIn",
     ):
         if need not in index_text:
             rep.err(f"top10_vt: required hook missing in index.html: {need}")
-    for gone in ("BEST_IDS", "pickDailyBest", "hpBestPool", "renderHomeBest", "리뷰 많은 순 6종"):
+    for gone in ("BEST_IDS", "pickDailyBest", "hpBestPool", "renderHomeBest", "리뷰 많은 순 6종",
+                 "리뷰 수 기준 TOP 10 · 카테고리 대표 10종", "리뷰 수 기준 · 카테고리 대표 10종"):
         if gone in index_text:
-            rep.err(f"top10_vt: old BEST 6 daily-seed hook still present: {gone}")
+            rep.err(f"top10_vt: old static TOP 10 hook still present: {gone}")
     if not re.search(r'<h2 id="homeBestTitle">베스트 상품 TOP 10</h2>', index_text):
         rep.err("top10_vt: #homeBestTitle must read '베스트 상품 TOP 10'")
-    if not re.search(r'<p class="sec-sub" id="homeBestMeta">리뷰 수 기준 TOP 10 · 카테고리 대표 10종</p>', index_text):
-        rep.err("top10_vt: #homeBestMeta static fallback text must match TOP 10")
-    # 실데이터 기준 TOP 10 (카테고리별 리뷰 1위 → 리뷰 상위 10종 · 중복 0 · 서로 다른 10개 카테고리)
+    if not re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:00 기준 · 매시간 갱신</p>', index_text):
+        rep.err("top10_vt: #homeBestMeta static fallback must carry live dot + 'M/D HH:00 기준 · 매시간 갱신'")
+    if not re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:00 기준 · 매시간 갱신</span>', index_text):
+        rep.err("top10_vt: #v12Top10Meta static fallback must carry live dot + 'M/D HH:00 기준 · 매시간 갱신'")
+
+    # v15 실시간 TOP 10 랭킹 엔진 — Python 동일식 재현(24시간 창): 10개 카테고리 중복 0 · KST 정각 순위 변동 · 할인/리뷰증가 가산 반영
     ad_pool = [p for p in data["products"]
                if p.get("kind") == "ad" and p.get("cat") and p.get("cat") != "info"
                and isinstance(p.get("reviews"), (int, float)) and p["reviews"] >= 3000]
-    cat_leaders = {}
-    for p in ad_pool:
-        cur = cat_leaders.get(p["cat"])
-        if cur is None or p["reviews"] > cur["reviews"] or (p["reviews"] == cur["reviews"] and p["id"] < cur["id"]):
-            cat_leaders[p["cat"]] = p
-    top10 = sorted(cat_leaders.values(), key=lambda x: (-x["reviews"], x["id"]))[:10]
-    top10_ids = [p["id"] for p in top10]
-    if len(top10_ids) != 10 or len(set(top10_ids)) != 10 or len({p["cat"] for p in top10}) != 10:
-        rep.err(f"top10_vt: TOP 10 must be 10 unique products from 10 categories (got {top10_ids})")
-    rep.ok("top10_vt: 베스트 상품 TOP 10 — 카테고리별 리뷰 1위(리뷰 3,000+ 실데이터) → 리뷰 상위 10종 "
-           f"({', '.join(top10_ids)}) · 홈 #v12Top10Grid 컴팩트 랭킹(1~10 순위·썸네일·상품명·가격·리뷰) + "
-           "베스트 탭 #bestView 같은 10종 rank 배지로 동기화 + shared element view transition "
+    ph = json.loads((ROOT / "data" / "price-history.json").read_text(encoding="utf-8"))
+    ph_dates = sorted(ph.get("dates") or [])
+    ph_drops, ph_ups = {}, {}
+    if len(ph_dates) >= 2:
+        h_cur = ph["history"].get(ph_dates[-1], {})
+        h_prev = ph["history"].get(ph_dates[-2], {})
+        for pid, cur_v in h_cur.items():
+            prev_v = h_prev.get(pid)
+            if not isinstance(prev_v, dict) or not isinstance(cur_v, dict):
+                continue
+            np_, pp_ = cur_v.get("price"), prev_v.get("price")
+            if isinstance(np_, (int, float)) and isinstance(pp_, (int, float)) and np_ < pp_:
+                ph_drops[pid] = (pp_ - np_) / pp_ * 100
+            nr, pr_ = cur_v.get("reviews"), prev_v.get("reviews")
+            if isinstance(nr, (int, float)) and isinstance(pr_, (int, float)) and nr > pr_:
+                ph_ups[pid] = nr - pr_
+
+    def _v15_hash_unit(s):
+        h = 2166136261
+        for ch in s:
+            h = ((h ^ ord(ch)) * 16777619) & 0xFFFFFFFF
+        h = (h ^ (h >> 13)) & 0xFFFFFFFF
+        h = (h * 0x5BD1E995) & 0xFFFFFFFF
+        h = (h ^ (h >> 15)) & 0xFFFFFFFF
+        return h / 4294967295.0
+
+    def _v15_base(p):
+        sc = math.log10(max(p["reviews"], 1)) * 10
+        if p["id"] in ph_drops:
+            sc += 4 + ph_drops[p["id"]] * 0.6
+        if p["id"] in ph_ups:
+            sc += min(6, ph_ups[p["id"]] / 3000)
+        return sc
+
+    def _v15_rank(slot):
+        by = {}
+        for p in ad_pool:
+            b = _v15_base(p)
+            c = p["cat"]
+            cur = by.get(c)
+            if cur is None or b > cur[1] + 1e-9 or (abs(b - cur[1]) <= 1e-9 and (
+                    p["reviews"] > cur[2] or (p["reviews"] == cur[2] and p["id"] < cur[0]))):
+                by[c] = (p["id"], b, p["reviews"])
+        rows = [(pid, b + _v15_hash_unit(f"{pid}:{slot}") * 6) for pid, b, _ in by.values()]
+        rows.sort(key=lambda x: (-x[1], x[0]))
+        return [r[0] for r in rows]
+
+    base_slot = 20000 * 24 + 9   # 임의 KST 기준 시각 — 24시간 창의 상대 슬롯 비교
+    v15_rank_changes, v15_new_entries = 0, 0
+    for off in range(24):
+        cur_ids = _v15_rank(base_slot + off)[:10]
+        prev_ids = _v15_rank(base_slot + off - 1)[:10]
+        if len(cur_ids) != 10 or len(set(cur_ids)) != 10:
+            rep.err(f"top10_live: hour {off} TOP 10 must have 10 unique products (got {cur_ids})")
+        if len({p["cat"] for p in ad_pool if p["id"] in cur_ids}) != 10:
+            rep.err(f"top10_live: hour {off} TOP 10 must cover 10 distinct categories")
+        v15_rank_changes += sum(1 for i, pid in enumerate(cur_ids) if pid not in prev_ids or prev_ids.index(pid) != i)
+        v15_new_entries += sum(1 for pid in cur_ids if pid not in prev_ids)
+    if v15_rank_changes == 0:
+        rep.err("top10_live: KST hourly rotation produced zero rank changes across 24 hours")
+    if v15_new_entries == 0:
+        rep.err("top10_live: no NEW entries appeared across 24 hours of rotation")
+    if ph_drops and not any(p["id"] in ph_drops for p in ad_pool):
+        rep.err("top10_live: price-history drops exist but no ad_pool product received the discount bonus")
+    if ph_ups and not any(p["id"] in ph_ups for p in ad_pool):
+        rep.err("top10_live: price-history review growth exists but no ad_pool product received the review-delta bonus")
+    top10_ids = _v15_rank(base_slot)[:10]
+    rep.ok("top10_vt: 베스트 상품 TOP 10 v15 실시간 — 카테고리 대표 10종(리뷰 3,000+ 실수치) + price-history 실제 할인율·리뷰증가 가산 "
+           f"+ KST 정각 시드 미세 순환({ph_dates[-1] if ph_dates else 'n/a'} 스냅샷 · 할인 {len(ph_drops)}종 · 리뷰증가 {len(ph_ups)}종) · "
+           f"임의 시각 기준 TOP 10 = {', '.join(top10_ids)} · 24시간 창 순위 변동 {v15_rank_changes}건/NEW 진입 {v15_new_entries}건 · 10개 카테고리 중복 0 · "
+           "▲/▼/NEW/— 배지 + live dot + 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 정각 갱신 · "
+           "베스트 탭 #bestView 같은 10종 rank/변동 배지 동기화 + shared element view transition "
            "(hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), reduced-motion disabled, hp-fade-in .18s) hooks present")
 
     # 텔레그램 알림 문구 '가격 할인 알림' 통일 보호 (구 '가격 하락 알림' 재발 방지)

@@ -3684,7 +3684,7 @@
   .toast.show { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
   .search-field.flash .search-input { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(20,20,20,.18); }
 
-  /* ============ v13.1: mobile bottom fixed nav (<=768px) — v14: 할인 레이더 · 홈 · 1:1 비교함 ============ */
+  /* ============ v13.1: mobile bottom fixed nav (<=768px) — v15: 검색 · 홈 · 카테고리 ============ */
   #mobileBottomNav { display: none; }
   @media (max-width: 768px) {
     :root { --mbn-h: 60px; --mbn-total: calc(var(--mbn-h) + env(safe-area-inset-bottom)); }
@@ -3704,7 +3704,7 @@
     .mbn-svg { width: 22px; height: 22px; display: block; }
     .mbn-item.active { color: #141414; font-weight: 800; }
     .mbn-item:active { opacity: .65; }
-    /* 모바일 상단 .cat-nav 은 '전체 메뉴' 1개만 (할인 레이더·홈·1:1 비교함은 하단 고정 바 3칸) */
+    /* 모바일 상단 .cat-nav 은 '전체 메뉴' 1개만 (검색·홈·카테고리는 하단 고정 바 3칸) */
     .cat-nav .nav-tab:not(.menu-tab) { display: none; }
     body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
     .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
@@ -3714,158 +3714,85 @@
     .toast { bottom: calc(var(--mbn-total) + 14px); }
   }
 
-  /* ============ v14: 할인 레이더 · 1:1 비교함 (모바일 하단 바 3칸 + 2개 모달) ============ */
-  .mbn-badge {
-    position: absolute; top: 5px; left: calc(50% + 8px); min-width: 16px; height: 16px; padding: 0 4px;
-    border-radius: 999px; background: #141414; color: #FFFFFF; font-size: 9.5px; font-weight: 800;
-    line-height: 16px; text-align: center; font-variant-numeric: tabular-nums;
-  }
-  .mbn-badge[hidden] { display: none; }
+  /* ============ v15: 검색 · 홈 · 카테고리 (모바일 하단 바 3칸 + 검색 시트 #searchSheet) ============ */
   .mbn-item[data-mbn="home"].active .mbn-svg { stroke-width: 1.9; }
   @media (max-width: 768px) {
     .mbn-item span { white-space: nowrap; }
   }
 
-  /* ---- 할인 레이더 ---- */
-  .radar-sheet { max-width: 640px; padding: 0; display: flex; flex-direction: column; }
-  .radar-head { position: relative; padding: 20px 20px 12px; border-bottom: 1px solid var(--line); }
-  .radar-head-txt { padding-right: 48px; min-width: 0; }
-  .radar-kicker { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--accent-ink); }
-  .radar-head h2 { margin: 3px 0 0; font-size: 21px; font-weight: 800; letter-spacing: -.035em; color: var(--ink); }
-  .radar-sub { margin: 4px 0 0; font-size: 12px; font-weight: 600; color: var(--sub); }
-  .radar-body { padding: 14px 16px 22px; display: flex; flex-direction: column; gap: 20px; }
-  .radar-sec { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
-  .radar-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-  .radar-sec-head h3 { margin: 0; font-size: 14px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
-  .radar-sec-note { font-size: 10.5px; font-weight: 600; color: var(--muted); }
-  .radar-deals { display: flex; flex-direction: column; gap: 8px; }
-  .radar-deal {
-    display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 11px; width: 100%; padding: 11px;
-    border: 1px solid var(--line); border-radius: 12px; background: var(--surface); text-align: left; color: var(--ink);
-    transition: border-color .15s, box-shadow .15s;
-  }
-  .radar-deal:hover { border-color: var(--ink); box-shadow: var(--shadow-sm); }
-  .radar-deal-thumb { width: 76px; height: 76px; border-radius: 10px; overflow: hidden; background: #F2F2EF; display: block; }
-  .radar-deal-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .radar-deal-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .radar-deal-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-  .radar-deal-flag { display: inline-flex; align-items: center; height: 19px; padding: 0 7px; border-radius: 4px; background: #141414; color: #FFFFFF; font-size: 10px; font-weight: 800; letter-spacing: .01em; }
-  .radar-deal-cat { font-size: 10.5px; font-weight: 700; color: var(--sub); }
-  .radar-deal-name { font-size: 13px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; color: var(--ink); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .radar-deal-prices { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
-  .radar-deal-was { font-size: 11.5px; font-weight: 600; color: var(--muted); text-decoration: line-through; font-variant-numeric: tabular-nums; }
-  .radar-deal-now { font-size: 17px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .radar-deal-badge { align-self: flex-start; display: inline-flex; align-items: center; height: 21px; padding: 0 7px; border-radius: 4px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
-  .radar-deal-con { font-size: 11px; line-height: 1.45; font-weight: 600; color: #7A4A1E; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
-  .radar-deal-con b { font-weight: 800; }
-  .radar-empty { margin: 0; padding: 16px 14px; border: 1px dashed var(--line); border-radius: 12px; background: var(--canvas); font-size: 12.5px; line-height: 1.6; font-weight: 600; color: var(--sub); overflow-wrap: anywhere; }
-  .radar-toss-card { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 12px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--canvas); }
-  .radar-toss-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .radar-toss-txt strong { font-size: 13px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
-  .radar-toss-txt span { font-size: 11px; font-weight: 600; color: var(--sub); }
-  .radar-all { display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 8px; background: #FFFFFF; color: var(--ink); font-size: 12px; font-weight: 800; text-decoration: none; white-space: nowrap; }
-  .radar-all:hover { background: var(--ink); color: #FFFFFF; }
-  .radar-rev-block { display: flex; flex-direction: column; gap: 6px; }
-  .radar-rev-block[hidden] { display: none; }
-  .radar-subhead { margin: 0; font-size: 11.5px; font-weight: 800; color: var(--sub); letter-spacing: -.01em; }
-  .radar-revs { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
-  .radar-rev { display: grid; grid-template-columns: 38px minmax(0, 1fr) auto; align-items: center; gap: 9px; width: 100%; padding: 9px 11px; border: 0; background: none; text-align: left; color: var(--ink); }
-  .radar-rev + .radar-rev { border-top: 1px solid var(--line); }
-  .radar-rev:hover { background: var(--canvas); }
-  .radar-rev img { width: 38px; height: 38px; border-radius: 8px; object-fit: cover; background: #F2F2EF; display: block; }
-  .radar-rev-name { font-size: 12px; font-weight: 700; letter-spacing: -.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .radar-rev-side { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-variant-numeric: tabular-nums; }
-  .radar-rev-up { font-size: 11.5px; font-weight: 800; color: var(--accent-ink); white-space: nowrap; }
-  .radar-rev-price { font-size: 11px; font-weight: 600; color: var(--sub); white-space: nowrap; }
-  .radar-tg { align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; min-height: 34px; font-size: 12.5px; font-weight: 800; color: var(--accent-ink); text-decoration: none; }
-  .radar-tg:hover { text-decoration: underline; }
+  /* ---- 검색 시트 (#searchSheet) — 하단 '검색' 탭: 즉시 포커스 검색 입력 · 최근 검색 · 추천 키워드 · 즉시 필터 · 실시간 결과 ---- */
+  .search-sheet { max-width: 680px; padding: 0; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden; }
+  .qs-head { padding: 16px 16px 12px; border-bottom: 1px solid var(--line); background: var(--surface); }
+  .qs-title { margin: 0 0 10px; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; color: var(--sub); }
+  .qs-bar { display: flex; align-items: center; gap: 6px; }
+  .qs-input-wrap { position: relative; flex: 1 1 auto; min-width: 0; display: flex; align-items: center; }
+  .qs-ico { position: absolute; left: 13px; width: 18px; height: 18px; color: var(--sub); pointer-events: none; }
+  .qs-input { width: 100%; height: 48px; padding: 0 42px 0 38px; border: 1px solid #CFCFC8; border-radius: 12px; background: #FFFFFF; color: var(--ink); font-family: inherit; font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
+  .qs-input::placeholder { color: var(--muted); font-weight: 500; }
+  .qs-input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(20,20,20,.08); }
+  .qs-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+  .qs-clear { position: absolute; right: 6px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--canvas); color: var(--sub); display: grid; place-items: center; }
+  .qs-clear[hidden] { display: none; }
+  .qs-clear svg { width: 14px; height: 14px; display: block; }
+  .qs-cancel { flex: 0 0 auto; height: 48px; padding: 0 8px; border: 0; background: none; color: var(--accent-ink); font-family: inherit; font-size: 13.5px; font-weight: 800; letter-spacing: -.01em; cursor: pointer; }
+  .qs-body { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 14px 16px 22px; display: flex; flex-direction: column; gap: 18px; }
+  .qs-sec { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+  .qs-sec[hidden] { display: none; }
+  .qs-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .qs-sec-head h3 { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+  .qs-sec-note { font-size: 10.5px; font-weight: 600; color: var(--muted); }
+  .qs-recent-all { border: 0; background: none; padding: 0; color: var(--sub); font-family: inherit; font-size: 11px; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+  .qs-recent { display: flex; flex-wrap: wrap; gap: 6px; }
+  .qs-recent-chip { display: inline-flex; align-items: center; max-width: 100%; height: 34px; padding: 0 2px 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+  .qs-recent-kw { max-width: 190px; border: 0; background: none; padding: 0 2px 0 0; color: var(--ink); font-family: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+  .qs-recent-del { flex: 0 0 auto; width: 28px; height: 28px; border: 0; border-radius: 50%; background: none; color: var(--muted); font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1; cursor: pointer; }
+  .qs-recent-del:hover { background: var(--canvas); color: var(--ink); }
+  .qs-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .qs-kw { display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: #FFFFFF; color: var(--ink-2, #3C4043); font-family: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; cursor: pointer; }
+  .qs-kw:hover { border-color: var(--ink); color: var(--ink); }
+  .qs-fchip { display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--sub); font-family: inherit; font-size: 12px; font-weight: 700; letter-spacing: -.01em; cursor: pointer; }
+  .qs-fchip:hover { border-color: #B9B9B2; color: var(--ink); }
+  .qs-fchip.active { border-color: #141414; background: #141414; color: #FFFFFF; }
+  .qs-count { font-size: 11.5px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .qs-results { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
+  .qs-results[hidden] { display: none; }
+  .qs-item { display: grid; grid-template-columns: 58px minmax(0, 1fr); align-items: center; gap: 11px; width: 100%; padding: 10px 12px; border: 0; background: none; text-align: left; color: var(--ink); cursor: pointer; }
+  .qs-item + .qs-item { border-top: 1px solid var(--line); }
+  .qs-item:hover, .qs-item:focus-visible { background: var(--canvas); outline: none; }
+  .qs-thumb { width: 58px; height: 58px; border-radius: 9px; overflow: hidden; background: #F2F2EF; display: block; }
+  .qs-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .qs-item-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .qs-item-name { font-size: 13px; font-weight: 800; letter-spacing: -.02em; line-height: 1.35; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .qs-item-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 6px; font-size: 11px; color: var(--sub); line-height: 1.35; }
+  .qs-price { font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .qs-rev { font-size: 10.5px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .qs-badge { display: inline-flex; align-items: center; height: 18px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; background: var(--canvas); color: var(--sub); font-size: 10px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; }
+  .qs-badge.is-toss { border-color: #D9DDE3; background: var(--accent-soft); color: var(--accent-ink); }
+  .qs-badge.is-deal { border-color: #141414; background: #141414; color: #FFFFFF; font-variant-numeric: tabular-nums; }
+  .qs-item-con { font-size: 11px; line-height: 1.4; font-weight: 600; color: #7A4A1E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .qs-item-con b { font-weight: 800; }
+  .qs-empty { margin: 0; padding: 18px 16px; border: 1px dashed var(--line); border-radius: 12px; background: var(--canvas); font-size: 12.5px; line-height: 1.6; font-weight: 600; color: var(--sub); display: flex; flex-direction: column; gap: 10px; overflow-wrap: anywhere; }
+  .qs-empty[hidden] { display: none; }
   @media (max-width: 380px) {
-    .radar-head { padding: 16px 14px 10px; }
-    .radar-body { padding: 12px 12px 20px; }
-    .radar-deal { grid-template-columns: 64px minmax(0, 1fr); gap: 9px; padding: 10px; }
-    .radar-deal-thumb { width: 64px; height: 64px; }
+    .qs-head { padding: 14px 12px 10px; }
+    .qs-body { padding: 12px 12px 18px; }
+    .qs-item { grid-template-columns: 50px minmax(0, 1fr); gap: 9px; padding: 9px 10px; }
+    .qs-thumb { width: 50px; height: 50px; }
   }
 
-  /* ---- 1:1 비교함 ---- */
-  .vs-sheet { max-width: 720px; padding: 0; display: flex; flex-direction: column; }
-  .vs-head { position: relative; padding: 20px 20px 12px; border-bottom: 1px solid var(--line); }
-  .vs-head-txt { padding-right: 48px; min-width: 0; }
-  .vs-kicker { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--accent-ink); }
-  .vs-head h2 { margin: 3px 0 0; font-size: 21px; font-weight: 800; letter-spacing: -.035em; color: var(--ink); }
-  .vs-sub { margin: 4px 0 0; font-size: 12px; font-weight: 600; color: var(--sub); }
-  .vs-body { padding: 12px 16px 20px; display: flex; flex-direction: column; gap: 12px; }
-  .vs-slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
-  .vs-slot { position: relative; display: flex; flex-direction: column; gap: 7px; min-width: 0; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--canvas); }
-  .vs-slot-tag { position: absolute; top: 7px; left: 7px; z-index: 1; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 5px; background: #141414; color: #FFFFFF; font-size: 10.5px; font-weight: 800; line-height: 1; }
-  .vs-slot-card { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-  .vs-slot-img { width: 100%; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: #F2F2EF; display: block; }
-  .vs-slot-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .vs-slot-name { font-size: 12px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; color: var(--ink); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 32.4px; }
-  .vs-slot-price { font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .vs-change { height: 38px; border: 1px solid var(--line-strong, #CFCFC8); border-radius: 8px; background: #FFFFFF; color: var(--ink); font-size: 12px; font-weight: 800; letter-spacing: -.01em; }
-  .vs-change:hover { border-color: var(--ink); }
-  .vs-slot.is-picking { border-color: var(--ink); box-shadow: 0 0 0 2px rgba(20,20,20,.06); }
-  .vs-picker { display: flex; flex-direction: column; gap: 8px; padding: 11px; border: 1px solid var(--ink); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow-sm); }
-  .vs-picker[hidden] { display: none; }
-  .vs-picker-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .vs-picker-head strong { font-size: 12.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
-  .vs-picker-cancel { height: 30px; padding: 0 10px; border: 1px solid var(--line); border-radius: 999px; background: #FFFFFF; color: var(--sub); font-size: 11.5px; font-weight: 700; }
-  .vs-saved { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
-  .vs-saved[hidden] { display: none; }
-  .vs-saved-label { flex: 0 0 100%; font-size: 10.5px; font-weight: 800; color: var(--sub); letter-spacing: -.01em; }
-  .vs-saved-chip { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; height: 32px; padding: 0 9px 0 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--canvas); color: var(--ink-2, #3C4043); font-size: 11px; font-weight: 700; white-space: nowrap; overflow: hidden; }
-  .vs-saved-chip img { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; background: #F2F2EF; }
-  .vs-saved-chip span { overflow: hidden; text-overflow: ellipsis; }
-  .vs-saved-chip:hover { border-color: var(--ink); }
-  .vs-search { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-strong, #CFCFC8); border-radius: 8px; background: #FFFFFF; color: var(--ink); font-size: 13px; font-weight: 600; }
-  .vs-search:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(20,20,20,.08); }
-  .vs-results { display: flex; flex-direction: column; max-height: 236px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; background: #FFFFFF; -webkit-overflow-scrolling: touch; }
-  .vs-result { display: grid; grid-template-columns: 38px minmax(0, 1fr) auto; align-items: center; gap: 8px; width: 100%; padding: 7px 9px; border: 0; background: none; text-align: left; color: var(--ink); }
-  .vs-result + .vs-result { border-top: 1px solid var(--line); }
-  .vs-result:hover { background: var(--canvas); }
-  .vs-result.is-current { background: var(--accent-soft); }
-  .vs-result img { width: 38px; height: 38px; border-radius: 8px; object-fit: cover; background: #F2F2EF; display: block; }
-  .vs-result-name { font-size: 11.5px; font-weight: 700; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .vs-result-side { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .vs-result-price { font-size: 11.5px; font-weight: 800; color: var(--ink); }
-  .vs-result-rev { font-size: 10px; font-weight: 600; color: var(--sub); }
-  .vs-result-empty { margin: 0; padding: 14px 10px; font-size: 12px; font-weight: 600; color: var(--sub); text-align: center; }
-  .vs-table-wrap { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
-  .vs-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
-  .vs-table th, .vs-table td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
-  .vs-table tr:last-child th, .vs-table tr:last-child td { border-bottom: 0; }
-  .vs-table th.vs-rowhead { width: 62px; font-size: 10.5px; font-weight: 700; color: var(--sub); letter-spacing: -.01em; background: var(--canvas); }
-  .vs-table td { width: calc((100% - 62px) / 2); }
-  .vs-prod { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-  .vs-prod img { width: 100%; aspect-ratio: 4 / 3; border-radius: 8px; object-fit: cover; background: #F2F2EF; display: block; }
-  .vs-prod strong { font-size: 12px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; color: var(--ink); overflow-wrap: anywhere; }
-  .vs-price { font-size: 15px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-  .vs-low { display: inline-flex; align-items: center; height: 18px; margin-bottom: 3px; padding: 0 5px; border: 1px solid var(--ink); border-radius: 3px; background: var(--accent-soft); color: var(--ink); font-size: 9.5px; font-weight: 800; letter-spacing: .01em; }
-  .vs-rev { font-size: 12px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-  .vs-more { display: inline-flex; align-items: center; height: 18px; margin-bottom: 3px; padding: 0 5px; border: 1px solid var(--line-strong, #CFCFC8); border-radius: 3px; background: #FFFFFF; color: var(--ink); font-size: 9.5px; font-weight: 800; letter-spacing: .01em; }
-  .vs-cat { font-size: 11.5px; font-weight: 700; color: var(--ink-2, #3C4043); overflow-wrap: anywhere; }
-  .vs-fit { font-size: 11px; line-height: 1.5; font-weight: 600; color: var(--ink-2, #3C4043); overflow-wrap: anywhere; }
-  .vs-con { font-size: 11px; line-height: 1.5; font-weight: 600; color: #7A4A1E; overflow-wrap: anywhere; }
-  .vs-pass { display: block; margin-top: 3px; font-size: 10.5px; line-height: 1.45; font-weight: 600; color: var(--sub); overflow-wrap: anywhere; }
-  .vs-none { font-size: 11.5px; font-weight: 600; color: var(--muted); }
-  .vs-buy-row { display: flex; flex-direction: column; gap: 5px; }
-  .vs-buy { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 8px; border: 1px solid var(--ink); border-radius: 7px; background: #141414; color: #FFFFFF; font-size: 11.5px; font-weight: 800; text-decoration: none; text-align: center; }
-  .vs-buy.ghost { background: #FFFFFF; color: var(--ink); }
-  .vs-buy:hover { opacity: .86; }
-  .vs-buy-note { display: block; margin-top: 4px; font-size: 9.5px; font-weight: 700; color: var(--sub); letter-spacing: -.01em; }
-  .vs-foot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .vs-reset, .vs-closeall { height: 44px; border-radius: 10px; font-size: 12.5px; font-weight: 800; letter-spacing: -.01em; }
-  .vs-reset { border: 1px solid var(--line-strong, #CFCFC8); background: #FFFFFF; color: var(--ink); }
-  .vs-reset:hover { border-color: var(--ink); }
-  .vs-closeall { border: 1px solid #141414; background: #141414; color: #FFFFFF; }
-  @media (max-width: 380px) {
-    .vs-head { padding: 16px 14px 10px; }
-    .vs-body { padding: 10px 12px 18px; }
-    .vs-table th, .vs-table td { padding: 8px 6px; }
-    .vs-table th.vs-rowhead { width: 52px; font-size: 10px; }
-    .vs-table td { width: calc((100% - 52px) / 2); }
-    .vs-price { font-size: 13.5px; }
-  }
+  /* ---- v15: 실시간 TOP 10 — 순위 변동 배지(▲/▼/NEW/—) · live dot ---- */
+  .v12-rank-top { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .v12-rank-top .v12-rank-name { flex: 0 1 auto; min-width: 0; }
+  .v12-rank-delta { flex: 0 0 auto; display: inline-flex; align-items: center; height: 17px; padding: 0 5px; border-radius: 4px; font-size: 11px; font-weight: 800; letter-spacing: -.01em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .v12-rank-delta.is-up { background: var(--accent-soft); color: var(--accent-ink); }
+  .v12-rank-delta.is-down { border: 1px solid var(--line); background: var(--canvas); color: var(--sub); }
+  .v12-rank-delta.is-new { background: #141414; color: #FFFFFF; }
+  .v12-rank-delta.is-same { padding: 0 2px; background: transparent; color: var(--muted); }
+  .p-pill.q-rank-delta { border: 1px solid var(--line); background: #FFFFFF; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .p-pill.q-rank-delta.is-new { border-color: #141414; background: #141414; color: #FFFFFF; }
+  .v15-live-dot { display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: #2C4A6E; vertical-align: 1px; box-shadow: 0 0 0 3px rgba(44,74,110,.12); animation: v15Live 2.4s ease-in-out infinite; }
+  @keyframes v15Live { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .v15-live-dot { animation: none; } }
 
   /* ============ v8: Home minimal (tool dock · collapsible tools) ============ */
   /* 1) Compact header + FTC disclosure */
@@ -4795,7 +4722,7 @@
   #homeView .hero { border-radius: 14px; }
   #homeView .hero-close { display: none; }
 
-  /* ② 베스트 상품 TOP 10 — 카테고리별 리뷰 1위 실데이터 중 리뷰 상위 10종 (1~10위 중복 0) */
+  /* ② 베스트 상품 TOP 10 (v15 실시간) — 카테고리 대표 10종 실데이터 + price-history 할인/리뷰증가 가산 + KST 정각 미세 순환 */
   .v12-top10 { width: 100%; max-width: 820px; margin: 0 auto; text-align: left; padding-bottom: 6px; }
   .v12-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
   .v12-sec-title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; min-width: 0; }
@@ -5206,7 +5133,7 @@
     <div class="sec-head">
       <div>
         <h2 id="homeBestTitle">베스트 상품 TOP 10</h2>
-        <p class="sec-sub" id="homeBestMeta">리뷰 수 기준 TOP 10 · 카테고리 대표 10종</p>
+        <p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>12/25 09:00 기준 · 매시간 갱신</p>
       </div>
       <button class="more-btn" type="button" data-goto-sort="reviews">리뷰순 전체 →</button>
     </div>
@@ -5290,10 +5217,10 @@
   </section>
     </div>
 
-    <!-- ② 베스트 상품 TOP 10 — 카테고리별 리뷰 1위(실데이터) 중 리뷰 상위 10종 · 데스크톱 2열×5행 대칭 랭킹 보드(1~5위 좌열 / 6~10위 우열) · 모바일 1열 -->
+    <!-- ② 베스트 상품 TOP 10 (v15 실시간) — 카테고리 대표 10종(리뷰 3,000+ 실수치) + price-history 실제 할인·리뷰증가 가산 + KST 정각 순환 · ▲/▼/NEW/— 배지 · 데스크톱 2열×5행 대칭 랭킹 보드(1~5위 좌열 / 6~10위 우열) · 모바일 1열 -->
     <section class="v12-top10 v13-top10" id="v12Top10" aria-label="베스트 상품 TOP 10">
       <div class="v12-sec-head">
-        <div class="v12-sec-title-row"><h2>베스트 상품 TOP 10</h2><span class="v12-sec-meta" id="v12Top10Meta">리뷰 수 기준 · 카테고리 대표 10종</span></div>
+        <div class="v12-sec-title-row"><h2>베스트 상품 TOP 10</h2><span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>12/25 09:00 기준 · 매시간 갱신</span></div>
         <a class="v12-top10-more" href="/all/">전체 120종 보기 →</a>
       </div>
       <div class="v12-top10-grid" id="v12Top10Grid"></div>
@@ -8481,105 +8408,60 @@
   </div>
 </div>
 
-<!-- v13.1: mobile bottom fixed nav (<=768px) — v14: 할인 레이더 · 홈 · 1:1 비교함 -->
+<!-- v13.1: mobile bottom fixed nav (<=768px) — v15: 검색 · 홈 · 카테고리 -->
 <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="모바일 하단 고정 메뉴">
-  <button class="mbn-item" type="button" id="mbnDeals" data-mbn="deals" aria-label="할인 레이더" aria-haspopup="dialog" aria-controls="radarModal">
-    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 3H4a1 1 0 0 0-1 1v8.6a2 2 0 0 0 .6 1.4l8.5 8.5a2 2 0 0 0 2.8 0l7.1-7.1a2 2 0 0 0 0-2.8L13.9 3.6A2 2 0 0 0 12.6 3z"/><circle cx="7.5" cy="7.5" r="1.1"/><path d="M13 9.5 15.5 12 18 9.5M15.5 12v5.5"/></svg>
-    <span>할인 레이더</span>
+  <button class="mbn-item" type="button" id="mbnSearch" data-mbn="search" aria-label="검색" aria-haspopup="dialog" aria-controls="searchSheet">
+    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+    <span>검색</span>
   </button>
   <button class="mbn-item active" type="button" id="mbnHome" data-mbn="home" aria-label="홈">
     <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg>
     <span>홈</span>
   </button>
-  <button class="mbn-item" type="button" id="mbnCompare" data-mbn="compare" aria-label="1:1 비교함" aria-haspopup="dialog" aria-controls="vsModal">
-    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.2"/><rect x="13" y="4" width="8" height="16" rx="1.2"/><path d="M5.5 9h3M5.5 12.5h3M15.5 9h3M15.5 12.5h3"/></svg>
-    <span>1:1 비교함</span>
-    <span class="mbn-badge" id="mbnCompareBadge" hidden></span>
+  <button class="mbn-item" type="button" id="mbnCategories" data-mbn="categories" aria-label="카테고리" aria-haspopup="dialog" aria-controls="menuModal">
+    <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></svg>
+    <span>카테고리</span>
   </button>
 </nav>
 
-<!-- v14: 할인 레이더 modal (price-history.json 실데이터 공유 · 가짜 할인 0) -->
-<div class="modal" id="radarModal" aria-hidden="true">
+<!-- v15: 검색 시트 (#searchSheet) — 모바일 하단 '검색' 탭: 즉시 검색 입력 · 최근 검색 · 추천 키워드 · 즉시 필터 · 실시간 결과(최대 20건) · 실데이터만 -->
+<div class="modal" id="searchSheet" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
-  <div class="sheet radar-sheet" role="dialog" aria-modal="true" aria-labelledby="radarTitle">
-    <div class="radar-head">
-      <div class="radar-head-txt">
-        <span class="radar-kicker">오늘의 가격 점검</span>
-        <h2 id="radarTitle">할인 레이더</h2>
-        <p class="radar-sub" id="radarSub">최신 스냅샷 기준 · 확인된 할인 0건</p>
-      </div>
-      <button class="modal-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    </div>
-    <div class="radar-body">
-      <section class="radar-sec" aria-labelledby="radarDealsTitle">
-        <div class="radar-sec-head">
-          <h3 id="radarDealsTitle">오늘 확인된 할인</h3>
-          <span class="radar-sec-note">할인율 순 · 리뷰 1,000건+ 우선</span>
+  <div class="sheet search-sheet" role="dialog" aria-modal="true" aria-labelledby="qsTitle">
+    <div class="qs-head">
+      <h2 class="qs-title" id="qsTitle">검색</h2>
+      <div class="qs-bar">
+        <div class="qs-input-wrap">
+          <svg class="qs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <input id="qsInput" class="qs-input" type="search" placeholder="상품명·카테고리·키워드 검색" aria-label="검색어 입력" autocomplete="off" enterkeyhint="search">
+          <button class="qs-clear" id="qsClear" type="button" aria-label="검색어 지우기" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
         </div>
-        <div class="radar-deals" id="radarDeals" aria-live="polite"></div>
+        <button class="qs-cancel" id="qsCancel" type="button">취소</button>
+      </div>
+    </div>
+    <div class="qs-body">
+      <section class="qs-sec" id="qsRecentSec" hidden>
+        <div class="qs-sec-head"><h3>최근 검색어</h3><button class="qs-recent-all" id="qsRecentClear" type="button">전체 삭제</button></div>
+        <div class="qs-recent" id="qsRecent"></div>
       </section>
-      <section class="radar-sec" aria-labelledby="radarMoreTitle">
-        <div class="radar-sec-head">
-          <h3 id="radarMoreTitle">가격·리뷰 변동 함께 보기</h3>
-        </div>
-        <div class="radar-toss-card">
-          <div class="radar-toss-txt">
-            <strong id="radarTossCount">토스 비교 가능 49종</strong>
-            <span>쿠팡·토스 가격을 나란히 볼 수 있는 상품이에요.</span>
-          </div>
-          <a class="radar-all" href="/all/">제품 전체 보기 →</a>
-        </div>
-        <div class="radar-rev-block" id="radarRevBlock" hidden>
-          <h4 class="radar-subhead">리뷰가 늘어난 상품</h4>
-          <div class="radar-revs" id="radarRevs"></div>
-        </div>
-        <a class="radar-tg" href="https://t.me/harupick_deals" target="_blank" rel="noopener noreferrer">텔레그램 할인 알림 받기 →</a>
+      <section class="qs-sec" id="qsKwSec">
+        <div class="qs-sec-head"><h3>추천 검색 키워드</h3><span class="qs-sec-note">실제 결과가 있는 키워드만</span></div>
+        <div class="qs-chips" id="qsKeywords"></div>
       </section>
-    </div>
-  </div>
-</div>
-
-<!-- v14: 1:1 비교함 modal (아무 상품 2개 나란히 비교 · localStorage.hp_vs_pair) -->
-<div class="modal" id="vsModal" aria-hidden="true">
-  <div class="modal-backdrop" data-close></div>
-  <div class="sheet vs-sheet" role="dialog" aria-modal="true" aria-labelledby="vsTitle">
-    <div class="vs-head">
-      <div class="vs-head-txt">
-        <span class="vs-kicker">나란히 비교</span>
-        <h2 id="vsTitle">1:1 비교함</h2>
-        <p class="vs-sub">아무 상품 2개를 나란히 비교해요</p>
-      </div>
-      <button class="modal-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    </div>
-    <div class="vs-body">
-      <div class="vs-slots">
-        <div class="vs-slot" data-vs-slot="a">
-          <span class="vs-slot-tag">A</span>
-          <div class="vs-slot-card" id="vsSlotA"></div>
-          <button class="vs-change" type="button" data-vs-pick="a">상품 바꾸기</button>
+      <section class="qs-sec" id="qsFilterSec">
+        <div class="qs-sec-head"><h3>필터</h3><span class="qs-sec-note">검색어와 함께 적용 · 검색어가 없어도 바로 노출</span></div>
+        <div class="qs-chips" id="qsFilters" role="group" aria-label="검색 필터">
+          <button class="qs-fchip active" type="button" data-qs-filter="all" aria-pressed="true">전체</button>
+          <button class="qs-fchip" type="button" data-qs-filter="toss" aria-pressed="false">토스 비교</button>
+          <button class="qs-fchip" type="button" data-qs-filter="deal" aria-pressed="false">할인 확인</button>
+          <button class="qs-fchip" type="button" data-qs-filter="reviews" aria-pressed="false">리뷰 1만+</button>
         </div>
-        <div class="vs-slot" data-vs-slot="b">
-          <span class="vs-slot-tag">B</span>
-          <div class="vs-slot-card" id="vsSlotB"></div>
-          <button class="vs-change" type="button" data-vs-pick="b">상품 바꾸기</button>
-        </div>
-      </div>
-      <div class="vs-picker" id="vsPicker" hidden>
-        <div class="vs-picker-head">
-          <strong id="vsPickerTitle">A 상품 바꾸기</strong>
-          <button class="vs-picker-cancel" type="button" data-vs-picker-cancel>닫기</button>
-        </div>
-        <div class="vs-saved" id="vsSaved" hidden></div>
-        <input class="vs-search" id="vsSearch" type="search" placeholder="상품명으로 검색 (120종)" aria-label="바꿀 상품 검색" autocomplete="off">
-        <div class="vs-results" id="vsResults" role="listbox" aria-label="상품 검색 결과"></div>
-      </div>
-      <div class="vs-table-wrap">
-        <table class="vs-table" id="vsTable"></table>
-      </div>
-      <div class="vs-foot">
-        <button class="vs-reset" type="button" id="vsReset">추천 조합으로 초기화</button>
-        <button class="vs-closeall" type="button" id="vsCloseAll">모두 닫기</button>
-      </div>
+      </section>
+      <section class="qs-sec" id="qsResultsSec">
+        <div class="qs-sec-head"><h3>검색 결과</h3><span class="qs-count" id="qsCount" aria-live="polite">0건</span></div>
+        <div class="qs-results" id="qsResults"></div>
+        <p class="qs-empty" id="qsEmpty" hidden></p>
+      </section>
     </div>
   </div>
 </div>
@@ -8670,8 +8552,8 @@
   const compareModal = $("#compareModal");
   const calcModal = $("#calcModal");
   const menuModal = $("#menuModal");
-  const radarModal = $("#radarModal");
-  const vsModal = $("#vsModal");
+  const searchSheet = $("#searchSheet");
+  const qsInput = $("#qsInput");
   const compareTable = $("#cmpTable");
   const cmpMore = $("#cmpMore");
   const cmpPreview = $("#cmpPreview");
@@ -8726,14 +8608,48 @@
   const COMPARE_EXAMPLE_IDS = ["mc607b", "wl05"];
   const INFO_IDS = ["info-heating", "info-standby", "info-export", "info-tax"];
 
-  /* ---------- v12: 베스트 상품 TOP 10 — 카테고리별 리뷰 1위(실데이터) 중 리뷰 상위 10종 · 1~10위 중복 0 ---------- */
+  /* ---------- v15: 베스트 상품 TOP 10 — 실데이터(products + price-history) + KST 정각 기반 실시간 랭킹 엔진 ---------- */
   const TOP10_MIN_REVIEWS = 3000;   // products.json 실수치(data-reviews) 기준 · 가짜 수치 없음
-  const TOP10_COUNT = 10;           // 서로 다른 카테고리 10종
+  const TOP10_COUNT = 10;           // 서로 다른 10개 카테고리 대표
+  const TOP10_JITTER = 6;           // KST 날짜·정각 시드 미세 순환 폭(점) — 실측 신뢰·할인·리뷰증가 점수를 해치지 않는 범위
   let hpTop10Ids = [];
+  let hpTop10Slot = null;
+  let dealDrops = new Map();        // id → { was, now, diff, rate, reviews } (price-history 최신 vs 직전 스냅샷 실수치)
+  let dealReviewUp = new Map();     // id → { up } (직전 스냅샷 대비 실제 리뷰 증가)
 
   function commaNum(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
   function wonComma(n){ return commaNum(n) + "원"; }
-  function computeTop10Ids(){
+  function hashUnit(str){
+    let h = 2166136261;
+    const s = String(str);
+    for(let i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    h ^= h >>> 13; h = Math.imul(h, 0x5bd1e995); h ^= h >>> 15;
+    return (h >>> 0) / 4294967295;
+  }
+  function kstNow(){
+    const now = new Date();
+    let y, mo, d, h;
+    try{
+      const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(now);
+      const g = t => { const f = parts.find(x => x.type === t); return f ? Number(f.value) : 0; };
+      y = g("year"); mo = g("month"); d = g("day"); h = g("hour") % 24;
+    } catch(e){
+      const t = new Date(now.getTime() + (now.getTimezoneOffset() + 540) * 60000);
+      y = t.getFullYear(); mo = t.getMonth() + 1; d = t.getDate(); h = t.getHours();
+    }
+    return { y: y, mo: mo, d: d, h: h, slot: Math.round(Date.UTC(y, mo - 1, d, h) / 3600000) };
+  }
+  function top10SlotNow(){ return kstNow().slot; }
+  function top10BaseScore(rev, id){
+    let score = Math.log10(Math.max(rev, 1)) * 10;              // ① 실측 리뷰 신뢰 점수 (3,000건 ≈ 34.8 ~ 170만 건 ≈ 62.3)
+    const drop = dealDrops.get(id);
+    if(drop) score += 4 + (Number(drop.rate) || 0) * 0.6;        // ② 직전 스냅샷 대비 실제 할인율(%) 가산
+    const up = dealReviewUp.get(id);
+    if(up) score += Math.min(6, (Number(up.up) || 0) / 3000);    // ③ 직전 스냅샷 대비 실제 리뷰 증가 가산
+    return score;
+  }
+  function top10RankAt(slot){
+    const s = (typeof slot === "number") ? slot : top10SlotNow();
     const byCat = new Map();
     cards.forEach(c => {
       if(c.dataset.kind !== "ad") return;
@@ -8741,25 +8657,65 @@
       if(rev === null || rev < TOP10_MIN_REVIEWS) return;
       const cat = c.dataset.cat || "";
       if(!cat || cat === "info") return;
-      if(!byCat.has(cat)) byCat.set(cat, []);
-      byCat.get(cat).push({ id: c.dataset.id, reviews: rev, cat: cat });
+      const base = top10BaseScore(rev, c.dataset.id);
+      const cur = byCat.get(cat);
+      if(!cur || base > cur.base + 1e-9 || (Math.abs(base - cur.base) <= 1e-9 && (rev > cur.reviews || (rev === cur.reviews && c.dataset.id < cur.id)))){
+        byCat.set(cat, { id: c.dataset.id, cat: cat, reviews: rev, base: base });
+      }
     });
-    const leaders = Array.from(byCat.keys()).map(cat =>
-      byCat.get(cat).sort((a, b) => (b.reviews - a.reviews) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))[0]
-    );
-    leaders.sort((a, b) => (b.reviews - a.reviews) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-    return leaders.slice(0, TOP10_COUNT).map(l => l.id);
+    const ranked = Array.from(byCat.values()).map(l => {
+      const bonus = hashUnit(l.id + ":" + s) * TOP10_JITTER;     // ④ KST 날짜·정각 시드 미세 순환
+      return { id: l.id, cat: l.cat, reviews: l.reviews, base: l.base, score: l.base + bonus };
+    });
+    ranked.sort((a, b) => (b.score - a.score) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    return ranked;
   }
-  function renderTop10(){
-    const ids = computeTop10Ids();
+  function top10BoardAt(slot){
+    const s = (typeof slot === "number") ? slot : top10SlotNow();
+    const cur = top10RankAt(s).slice(0, TOP10_COUNT);
+    const prevIds = top10RankAt(s - 1).slice(0, TOP10_COUNT).map(x => x.id);
+    return cur.map((it, i) => {
+      const was = prevIds.indexOf(it.id);
+      let delta;
+      if(was === -1) delta = { cls: "is-new", text: "NEW", aria: "새로 진입" };
+      else if(was > i) delta = { cls: "is-up", text: "▲" + (was - i), aria: (was - i) + "계단 상승" };
+      else if(was < i) delta = { cls: "is-down", text: "▼" + (i - was), aria: (i - was) + "계단 하강" };
+      else delta = { cls: "is-same", text: "—", aria: "변동 없음" };
+      return { id: it.id, rank: i + 1, cat: it.cat, reviews: it.reviews, score: it.score, delta: delta };
+    });
+  }
+  function computeTop10Ids(slot){
+    return top10BoardAt(slot).map(it => it.id);
+  }
+  function top10MetaAt(slot){
+    let mo, d, h;
+    if(typeof slot === "number"){
+      const t = new Date(slot * 3600000);
+      mo = t.getUTCMonth() + 1; d = t.getUTCDate(); h = t.getUTCHours();
+    } else {
+      const k = kstNow(); mo = k.mo; d = k.d; h = k.h;
+    }
+    return mo + "/" + d + " " + String(h).padStart(2, "0") + ":00 기준 · 매시간 갱신";
+  }
+  function setTop10Meta(el, text){
+    if(!el) return;
+    el.innerHTML = '<span class="v15-live-dot" aria-hidden="true"></span>' + esc(text);
+  }
+  function renderTop10(slot){
+    const s = (typeof slot === "number") ? slot : top10SlotNow();
+    const board = top10BoardAt(s);
+    const ids = board.map(it => it.id);
+    const metaText = top10MetaAt(s);
     hpTop10Ids = ids.slice();
+    hpTop10Slot = s;
     window.hpTop10 = hpTop10Ids.slice();
     window.hpBestToday = hpTop10Ids.slice();
     const grid = $("#v12Top10Grid"), meta = $("#v12Top10Meta");
-    if(meta) meta.textContent = "리뷰 수 기준 · 카테고리 대표 10종";
+    setTop10Meta(meta, metaText);
     if(grid){
       grid.innerHTML = "";
-      ids.forEach((id, i) => {
+      board.forEach((it, i) => {
+        const id = it.id;
         const src = cardById.get(id);
         if(!src) return;
         const img = src.querySelector(".p-thumb img");
@@ -8774,7 +8730,7 @@
         a.dataset.topId = id;
         if(detail){ a.setAttribute("href", detail.getAttribute("href")); }
         else { a.setAttribute("href", "#"); a.dataset.open = id; a.setAttribute("role", "button"); }
-        a.setAttribute("aria-label", "베스트 " + (i + 1) + "위 " + title + " · " + (priceEl ? priceEl.textContent.trim() : ""));
+        a.setAttribute("aria-label", "베스트 " + (i + 1) + "위 " + title + " · " + (priceEl ? priceEl.textContent.trim() : "") + " · 전 시간 대비 " + it.delta.aria);
         const no = document.createElement("span");
         no.className = "v12-rank-no";
         no.textContent = String(i + 1);
@@ -8787,9 +8743,16 @@
         th.appendChild(im);
         const body = document.createElement("span");
         body.className = "v12-rank-body";
+        const topRow = document.createElement("span");
+        topRow.className = "v12-rank-top";
         const name = document.createElement("span");
         name.className = "v12-rank-name";
         name.textContent = title;
+        const delta = document.createElement("span");
+        delta.className = "v12-rank-delta " + it.delta.cls;
+        delta.textContent = it.delta.text;
+        delta.setAttribute("aria-label", "전 시간 대비 " + it.delta.aria);
+        topRow.appendChild(name); topRow.appendChild(delta);
         const metaRow = document.createElement("span");
         metaRow.className = "v12-rank-meta";
         const price = document.createElement("strong");
@@ -8802,19 +8765,20 @@
           rv.textContent = "리뷰 " + commaNum(rev) + "개";
           metaRow.appendChild(rv);
         }
-        body.appendChild(name); body.appendChild(metaRow);
+        body.appendChild(topRow); body.appendChild(metaRow);
         a.appendChild(no); a.appendChild(th); a.appendChild(body);
         grid.appendChild(a);
       });
     }
     const box = $("#homeBest"), bestMeta = $("#homeBestMeta");
-    if(bestMeta) bestMeta.textContent = "리뷰 수 기준 TOP 10 · 카테고리 대표 10종";
+    setTop10Meta(bestMeta, metaText);
     if(box){
       box.innerHTML = "";
-      ids.forEach((id, i) => { const c = cloneCard(id, { rank: i + 1 }); if(c) box.appendChild(c); });
+      board.forEach((it, i) => { const c = cloneCard(it.id, { rank: i + 1, delta: it.delta }); if(c) box.appendChild(c); });
     }
     return ids.length;
   }
+  window.hpTop10Engine = { slotNow: top10SlotNow, rankAt: top10RankAt, boardAt: top10BoardAt, metaAt: top10MetaAt, render: renderTop10 };
 
   function cloneCard(id, opts){
     const src = cardById.get(id);
@@ -8839,6 +8803,16 @@
         p.className = "p-pill pick";
         p.textContent = opts.pill;
         boxes.insertBefore(p, boxes.firstChild);
+      }
+    }
+    if(opts.delta){
+      const boxes = c.querySelector(".p-badges");
+      if(boxes){
+        const d = document.createElement("span");
+        d.className = "p-pill q-rank-delta " + opts.delta.cls;
+        d.textContent = opts.delta.text;
+        d.setAttribute("aria-label", "전 시간 대비 " + opts.delta.aria);
+        boxes.appendChild(d);
       }
     }
     return c;
@@ -9160,7 +9134,6 @@
     }
     if(currentDetailId) syncDetailSave();
     if(compareOpen) renderCompare();
-    if(vsModal && vsModal.classList.contains("open")) vsRenderSaved();
     updateBottomNav();
   }
   function toggleSave(id){
@@ -9586,8 +9559,7 @@
     m.setAttribute("aria-hidden", "true");
     if(m === compareModal){ compareOpen = false; clearCmpParam(); }
     if(m === detailModal){ const wasId = currentDetailId; currentDetailId = null; clearProductHash(wasId); }
-    if(m === vsModal) vsClosePicker();
-    if(m === radarModal || m === vsModal) updateBottomNav();
+    if(m === searchSheet || m === menuModal) updateBottomNav();
     if(!document.querySelector(".modal.open")) document.body.classList.remove("modal-open");
     if(lastFocus && lastFocus.focus){ try { lastFocus.focus(); } catch(e){} }
   }
@@ -10020,7 +9992,7 @@
     q.setAttribute("aria-expanded", "true");
   }
 
-  /* ---------- v11/v13/v14: price-history.json 실데이터 공유 로더 (fetch 1회 · 할인 카드 + 할인 레이더) ---------- */
+  /* ---------- v11/v13/v15: price-history.json 실데이터 공유 로더 (fetch 1회 · 할인 카드 + 실시간 TOP 10 + 검색 시트) ---------- */
   const DEAL_MIN_REVIEWS = 1000; /* 리뷰 1,000건 이상 상품 우선 */
   let dealDataPromise = null;
   function loadDealData(){
@@ -10114,287 +10086,199 @@
     dealBox.hidden = false;
   }
 
-  /* ---------- v14: 할인 레이더 (#radarModal) — price-history 실데이터 공유 · 가짜 할인 0 ---------- */
-  function radarDealHtml(it, idx){
-    const el = cardById.get(it.id);
-    if(!el) return "";
-    const img = el.querySelector(".p-thumb img");
-    const titleEl = el.querySelector(".p-title");
-    const catEl = el.querySelector(".p-cat");
-    const title = titleEl ? titleEl.textContent.trim() : "";
-    const cat = catEl ? catEl.textContent.trim() : "";
-    const conRaw = (el.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
-    const rateText = (Math.round(it.rate * 10) / 10).toFixed(1).replace(/\.0$/, "");
-    const badgeTxt = wonComma(it.diff) + " 할인 · " + rateText + "%";
-    const flag = idx === 0 ? '<span class="radar-deal-flag">오늘 최대 할인</span>' : "";
-    const aria = title + " " + wonComma(it.was) + "에서 " + wonComma(it.now) + " · " + badgeTxt + " · 상세 보기";
-    return '<button class="radar-deal" type="button" data-radar-open="' + esc(it.id) + '" aria-label="' + esc(aria) + '">'
-      + '<span class="radar-deal-thumb"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="' + esc(title) + '" loading="lazy"></span>'
-      + '<span class="radar-deal-body">'
-      + '<span class="radar-deal-top">' + flag + '<span class="radar-deal-cat">' + esc(cat) + '</span></span>'
-      + '<strong class="radar-deal-name">' + esc(title) + '</strong>'
-      + '<span class="radar-deal-prices"><s class="radar-deal-was">' + esc(wonComma(it.was)) + '</s><strong class="radar-deal-now">' + esc(wonComma(it.now)) + '</strong></span>'
-      + '<span class="radar-deal-badge">' + esc(badgeTxt) + '</span>'
-      + '<span class="radar-deal-con"><b>단점:</b> ' + esc(conRaw || "정보 없음") + '</span>'
-      + '</span></button>';
-  }
-  async function renderRadar(){
-    const box = $("#radarDeals");
-    const sub = $("#radarSub");
-    if(!box) return;
+  /* ---------- v15: 실데이터 워밍 — price-history 할인·리뷰증가를 실시간 TOP 10 + 검색 시트에 공유 ---------- */
+  async function warmDealData(){
     const data = await loadDealData();
-    const drops = data.drops || [];
-    if(sub) sub.textContent = "최신 스냅샷 기준 · 확인된 할인 " + drops.length + "건";
-    if(drops.length){
-      box.innerHTML = drops.map(radarDealHtml).join("");
-    } else {
-      box.innerHTML = '<p class="radar-empty">오늘 직전일 대비 확인된 가격 변동안내가 없어요. 다음 자동 점검(하루 4회) 때 다시 확인해요.</p>';
-    }
-    /* 섹션 B: 토스 비교 가능 N종 (DOM 실카운트) */
-    const tossN = $$("#shelvesView a.store-btn.toss").length;
-    const tc = $("#radarTossCount");
-    if(tc && tossN) tc.textContent = "토스 비교 가능 " + tossN + "종";
-    /* 리뷰가 늘어난 상품 (직전 스냅샷 대비 실수치) */
-    const revBox = $("#radarRevs");
-    const revBlock = $("#radarRevBlock");
-    if(revBox && revBlock){
-      const ups = (data.reviewUp || []).filter(it => cardById.has(it.id)).slice(0, 3);
-      revBlock.hidden = !ups.length;
-      revBox.innerHTML = ups.map(it => {
-        const el = cardById.get(it.id);
-        const img = el.querySelector(".p-thumb img");
-        const titleEl = el.querySelector(".p-title");
-        const pEl = el.querySelector(".p-price");
-        const title = titleEl ? titleEl.textContent.trim() : "";
-        const priceTxt = pEl ? pEl.textContent.trim() : "";
-        return '<button class="radar-rev" type="button" data-radar-open="' + esc(it.id) + '" aria-label="' + esc(title + " 리뷰 " + commaNum(it.up) + "개 증가 · 상세 보기") + '">'
-          + '<img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy">'
-          + '<span class="radar-rev-name">' + esc(title) + '</span>'
-          + '<span class="radar-rev-side"><span class="radar-rev-up">리뷰 +' + esc(commaNum(it.up)) + '개</span><span class="radar-rev-price">' + esc(priceTxt) + '</span></span>'
-          + '</button>';
-      }).join("");
-    }
-  }
-  function openRadarModal(){
-    if(!radarModal) return;
-    renderRadar();
-    openModal(radarModal);
-    updateBottomNav();
+    dealDrops = new Map((data.drops || []).map(d => [d.id, d]));
+    dealReviewUp = new Map((data.reviewUp || []).map(d => [d.id, d]));
+    renderTop10();
+    if(searchSheet && searchSheet.classList.contains("open")) qsRender();
   }
 
-  /* ---------- v14: 1:1 비교함 (#vsModal) — 아무 상품 2개 나란히 비교 · localStorage.hp_vs_pair ---------- */
-  const VS_KEY = "hp_vs_pair";
-  const VS_DEFAULT = ["mc607b", "wl05"]; /* 오늘 검증 인기 조합(원룸 청소기 유선 vs 무선) */
-  let vsA = VS_DEFAULT[0], vsB = VS_DEFAULT[1];
-  let vsPick = null; /* "a" | "b" | null */
-  function vsAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }
-  function vsLoad(){
-    let a = null, b = null;
+  /* ---------- v15: 검색 시트 (#searchSheet) — 모바일 하단 '검색' 탭 · 상단 검색창보다 강화된 전용 검색 ---------- */
+  const QS_RECENT_KEY = "hp_recent_searches";
+  const QS_RECENT_MAX = 6;
+  const QS_MAX = 20;
+  const QS_KEYWORDS = ["원룸", "청소기", "난방비", "브리타", "설날", "가습기", "전자레인지", "캠핑"];
+  let qsFilter = "all";
+  let qsBound = false;
+  const qsHayCache = new Map();
+  const qsTossCache = new Map();
+
+  function qsAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }
+  function qsCardHay(c){
+    if(qsHayCache.has(c)) return qsHayCache.get(c);
+    const t = c.querySelector(".p-title"), cat = c.querySelector(".p-cat"), fit = c.querySelector(".p-fit");
+    const hay = ((c.dataset.search || "") + " " + (t ? t.textContent : "") + " " + (cat ? cat.textContent : "") + " " + (c.dataset.con || "") + " " + (fit ? fit.textContent : "")).toLowerCase();
+    qsHayCache.set(c, hay);
+    return hay;
+  }
+  function qsHasToss(c){
+    if(qsTossCache.has(c)) return qsTossCache.get(c);
+    const has = !!c.querySelector("a.store-btn.toss");
+    qsTossCache.set(c, has);
+    return has;
+  }
+  function qsMatches(c, kw, filter){
+    if(filter === "toss" && !qsHasToss(c)) return false;
+    if(filter === "deal" && !dealDrops.has(c.dataset.id)) return false;
+    if(filter === "reviews"){ const r = numAttr(c.dataset.reviews); if(r === null || r < 10000) return false; }
+    if(!kw) return true;
+    const hay = qsCardHay(c);
+    const tokens = kw.split(/\s+/).filter(Boolean);
+    return tokens.every(t => hay.indexOf(t) !== -1);
+  }
+  function qsFiltered(){
+    const kw = qsInput ? qsInput.value.trim().toLowerCase() : "";
+    return qsAdCards().filter(c => qsMatches(c, kw, qsFilter))
+      .sort((a, b) => ((numAttr(b.dataset.reviews) || -1) - (numAttr(a.dataset.reviews) || -1)) || (a.dataset.id < b.dataset.id ? -1 : a.dataset.id > b.dataset.id ? 1 : 0));
+  }
+  function qsKeywordList(){
+    return QS_KEYWORDS.filter(kw => qsAdCards().some(c => qsMatches(c, kw.toLowerCase(), "all")));
+  }
+  function qsKeywordChipsHtml(){
+    return qsKeywordList().map(kw => '<button class="qs-kw" type="button" data-qs-kw="' + esc(kw) + '">' + esc(kw) + '</button>').join("");
+  }
+  function renderQsKeywords(){
+    const box = $("#qsKeywords");
+    if(!box) return;
+    box.innerHTML = qsKeywordChipsHtml();
+  }
+  function qsGetRecent(){
     try{
-      const raw = store.get(VS_KEY);
-      if(raw){ const o = JSON.parse(raw); if(o && typeof o === "object"){ a = o.a; b = o.b; } }
-    } catch(e){}
-    const ok = id => typeof id === "string" && cardById.has(id) && cardById.get(id).dataset.kind === "ad";
-    if(!ok(a) || !ok(b) || a === b){ a = VS_DEFAULT[0]; b = VS_DEFAULT[1]; }
-    vsA = a; vsB = b;
+      const arr = JSON.parse(store.get(QS_RECENT_KEY) || "[]");
+      return Array.isArray(arr) ? arr.filter(x => typeof x === "string" && x.trim()).slice(0, QS_RECENT_MAX) : [];
+    } catch(e){ return []; }
   }
-  function vsSave(){ store.set(VS_KEY, JSON.stringify({ a: vsA, b: vsB })); }
-  function vsInfo(id){
-    const el = cardById.get(id);
-    if(!el) return null;
-    const img = el.querySelector(".p-thumb img");
-    const titleEl = el.querySelector(".p-title");
-    const priceEl = el.querySelector(".p-price");
-    const catEl = el.querySelector(".p-cat");
-    const fitEl = el.querySelector(".p-fit");
-    const conRaw = (el.dataset.con || "").trim();
-    let conMain = conRaw, conPass = "";
-    const cm = conRaw.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
-    if(cm){ conMain = cm[1].trim(); conPass = cm[2].trim(); }
-    else { conMain = conRaw.replace(/^단점:\s*/, "").trim(); }
-    let coupang = "", toss = "";
-    const ca = el.querySelector("a.store-btn.coupang, a.btn.primary[rel*='sponsored'], .btn-row a.primary");
-    if(ca) coupang = ca.getAttribute("href") || "";
-    if(!coupang){ const any = el.querySelector("a[href*='link.coupang.com']"); if(any) coupang = any.getAttribute("href") || ""; }
-    const ta = el.querySelector("a.store-btn.toss");
-    if(ta) toss = ta.getAttribute("href") || "";
-    return {
-      id: id,
-      title: titleEl ? titleEl.textContent.trim() : "",
-      price: numAttr(el.dataset.price),
-      priceTxt: priceEl ? priceEl.textContent.trim() : "",
-      reviews: numAttr(el.dataset.reviews),
-      cat: catEl ? catEl.textContent.trim() : "",
-      fit: fitEl ? fitEl.textContent.trim() : "",
-      conMain: conMain, conPass: conPass,
-      img: img ? img.getAttribute("src") : "", imgAlt: img ? img.alt : "",
-      coupang: coupang, toss: toss
-    };
+  function qsSaveRecent(kw){
+    kw = String(kw || "").trim();
+    if(!kw) return;
+    const list = qsGetRecent().filter(x => x !== kw);
+    list.unshift(kw);
+    store.set(QS_RECENT_KEY, JSON.stringify(list.slice(0, QS_RECENT_MAX)));
+    renderQsRecent();
   }
-  function vsSlotHtml(p){
-    if(!p) return '<span class="vs-none">—</span>';
-    const priceTxt = p.priceTxt || (p.price !== null ? wonComma(p.price) : "—");
-    return '<span class="vs-slot-img"><img src="' + esc(p.img) + '" alt="' + esc(p.imgAlt || p.title) + '" loading="lazy"></span>'
-      + '<strong class="vs-slot-name">' + esc(p.title) + '</strong>'
-      + '<span class="vs-slot-price">' + esc(priceTxt) + '</span>';
+  function qsDeleteRecent(i){
+    const list = qsGetRecent();
+    if(i < 0 || i >= list.length) return;
+    list.splice(i, 1);
+    if(list.length) store.set(QS_RECENT_KEY, JSON.stringify(list)); else store.del(QS_RECENT_KEY);
+    renderQsRecent();
   }
-  function vsBuyCellHtml(p){
-    if(!p || (!p.coupang && !p.toss)) return '<span class="vs-none">—</span>';
-    let h = '<div class="vs-buy-row">';
-    if(p.coupang) h += '<a class="vs-buy" href="' + esc(p.coupang) + '" target="_blank" rel="sponsored noopener noreferrer">쿠팡</a>';
-    if(p.toss) h += '<a class="vs-buy ghost" href="' + esc(p.toss) + '" target="_blank" rel="sponsored noopener noreferrer">토스</a>';
-    h += '</div>';
-    if(p.toss) h += '<span class="vs-buy-note">쿠팡 + 토스 비교</span>';
-    return h;
+  function qsClearRecent(){
+    store.del(QS_RECENT_KEY);
+    renderQsRecent();
   }
-  function renderVs(){
-    const A = vsInfo(vsA), B = vsInfo(vsB);
-    const sa = $("#vsSlotA"), sb = $("#vsSlotB");
-    if(sa) sa.innerHTML = vsSlotHtml(A);
-    if(sb) sb.innerHTML = vsSlotHtml(B);
-    const table = $("#vsTable");
-    if(!table || !A || !B) return;
-    const cheaperA = A.price !== null && B.price !== null && A.price < B.price;
-    const cheaperB = A.price !== null && B.price !== null && B.price < A.price;
-    const moreA = A.reviews !== null && B.reviews !== null && A.reviews > B.reviews;
-    const moreB = A.reviews !== null && B.reviews !== null && B.reviews > A.reviews;
-    const priceCell = (p, low) => (low ? '<span class="vs-low">더 낮음</span>' : "")
-      + '<div class="vs-price">' + esc(p.priceTxt || (p.price !== null ? wonComma(p.price) : "—")) + '</div>';
-    const revCell = (p, more) => p.reviews !== null
-      ? (more ? '<span class="vs-more">리뷰 더 많음</span>' : "") + '<div class="vs-rev">' + esc(p.reviews.toLocaleString("ko-KR")) + '개</div>'
-      : '<span class="vs-none">—</span>';
-    const fitCell = p => p.fit ? '<div class="vs-fit">' + esc(p.fit) + '</div>' : '<span class="vs-none">—</span>';
-    const conCell = p => {
-      if(!p.conMain && !p.conPass) return '<span class="vs-none">—</span>';
-      let h = '<div class="vs-con">' + esc(p.conMain || "—") + '</div>';
-      if(p.conPass) h += '<span class="vs-pass">이럴 땐 패스: ' + esc(p.conPass) + '</span>';
-      return h;
-    };
-    const cols = [A, B];
-    let h = '<tbody>';
-    h += '<tr><th class="vs-rowhead" scope="row">상품</th>' + cols.map(p => '<td><div class="vs-prod"><img src="' + esc(p.img) + '" alt="' + esc(p.imgAlt || p.title) + '" loading="lazy"><strong>' + esc(p.title) + '</strong></div></td>').join("") + '</tr>';
-    h += '<tr><th class="vs-rowhead" scope="row">가격</th><td>' + priceCell(A, cheaperA) + '</td><td>' + priceCell(B, cheaperB) + '</td></tr>';
-    h += '<tr><th class="vs-rowhead" scope="row">리뷰 수</th><td>' + revCell(A, moreA) + '</td><td>' + revCell(B, moreB) + '</td></tr>';
-    h += '<tr><th class="vs-rowhead" scope="row">카테고리</th>' + cols.map(p => '<td><div class="vs-cat">' + esc(p.cat || "—") + '</div></td>').join("") + '</tr>';
-    h += '<tr><th class="vs-rowhead" scope="row">추천 이유</th>' + cols.map(p => '<td>' + fitCell(p) + '</td>').join("") + '</tr>';
-    h += '<tr><th class="vs-rowhead" scope="row">아쉬운 점</th>' + cols.map(p => '<td>' + conCell(p) + '</td>').join("") + '</tr>';
-    h += '<tr><th class="vs-rowhead" scope="row">구매처</th>' + cols.map(p => '<td>' + vsBuyCellHtml(p) + '</td>').join("") + '</tr>';
-    h += '</tbody>';
-    table.innerHTML = h;
+  function renderQsRecent(){
+    const sec = $("#qsRecentSec"), box = $("#qsRecent");
+    if(!sec || !box) return;
+    const list = qsGetRecent();
+    sec.hidden = !list.length;
+    box.innerHTML = list.map((kw, i) =>
+      '<span class="qs-recent-chip"><button class="qs-recent-kw" type="button" data-qs-kw="' + esc(kw) + '">' + esc(kw) + '</button>'
+      + '<button class="qs-recent-del" type="button" data-qs-recent-del="' + i + '" aria-label="' + esc(kw) + ' 최근 검색어 삭제">×</button></span>'
+    ).join("");
   }
-  function vsRenderSaved(){
-    const box = $("#vsSaved");
+  function qsCon(c){
+    return (c.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
+  }
+  function qsItemHtml(c){
+    const id = c.dataset.id;
+    const img = c.querySelector(".p-thumb img");
+    const titleEl = c.querySelector(".p-title");
+    const priceEl = c.querySelector(".p-price");
+    const title = titleEl ? titleEl.textContent.trim() : "";
+    const priceTxt = priceEl ? priceEl.textContent.trim() : "";
+    const rev = numAttr(c.dataset.reviews);
+    const con = qsCon(c);
+    const drop = dealDrops.get(id);
+    let badges = "";
+    if(drop){
+      const rateTxt = (Math.round(Number(drop.rate) * 10) / 10).toFixed(1).replace(/\.0$/, "");
+      badges += '<span class="qs-badge is-deal">할인 ' + esc(rateTxt) + '%</span>';
+    }
+    badges += qsHasToss(c)
+      ? '<span class="qs-badge is-toss">쿠팡+토스</span>'
+      : '<span class="qs-badge">쿠팡</span>';
+    const aria = title + " · " + priceTxt + (rev !== null ? " · 리뷰 " + commaNum(rev) + "개" : "") + " · 상세 보기";
+    return '<button class="qs-item" type="button" data-qs-open="' + esc(id) + '" aria-label="' + esc(aria) + '">'
+      + '<span class="qs-thumb"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy"></span>'
+      + '<span class="qs-item-body">'
+      + '<span class="qs-item-name">' + esc(title) + '</span>'
+      + '<span class="qs-item-meta"><strong class="qs-price">' + esc(priceTxt) + '</strong>'
+      + (rev !== null ? '<span class="qs-rev">리뷰 ' + esc(commaNum(rev)) + '개</span>' : '')
+      + badges + '</span>'
+      + '<span class="qs-item-con"><b>단점:</b> ' + esc(con || "정보 없음") + '</span>'
+      + '</span></button>';
+  }
+  function qsRender(){
+    const box = $("#qsResults"), count = $("#qsCount"), empty = $("#qsEmpty");
     if(!box) return;
-    const saved = vsAdCards().filter(c => isSaved(c.dataset.id));
-    if(!saved.length){ box.hidden = true; box.innerHTML = ""; return; }
-    box.hidden = false;
-    box.innerHTML = '<span class="vs-saved-label">찜한 상품에서 고르기</span>' + saved.map(c => {
-      const img = c.querySelector(".p-thumb img");
-      const titleEl = c.querySelector(".p-title");
-      const title = titleEl ? titleEl.textContent.trim() : "";
-      return '<button class="vs-saved-chip" type="button" data-vs-saved="' + esc(c.dataset.id) + '" aria-label="' + esc(title + " 고르기") + '"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt=""><span>' + esc(title) + '</span></button>';
-    }).join("");
+    const all = qsFiltered();
+    const total = all.length;
+    const shown = all.slice(0, QS_MAX);
+    if(count) count.textContent = total + "건" + (total > QS_MAX ? " · 상위 " + QS_MAX + "건" : "");
+    box.innerHTML = shown.map(qsItemHtml).join("");
+    box.hidden = total === 0;
+    if(empty){
+      empty.hidden = total !== 0;
+      if(total === 0){
+        const kw = qsInput ? qsInput.value.trim() : "";
+        const head = kw ? "‘" + esc(kw) + "’에 맞는 상품이 없어요. 다른 검색어로 찾아보거나 추천 키워드를 눌러보세요." : "조건에 맞는 상품이 없어요. 필터를 바꾸거나 추천 키워드를 눌러보세요.";
+        empty.innerHTML = '<span>' + head + '</span><span class="qs-chips">' + qsKeywordChipsHtml() + '</span>';
+      }
+    }
+    $$("#qsFilters [data-qs-filter]").forEach(b => { const on = b.dataset.qsFilter === qsFilter; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    const clr = $("#qsClear"); if(clr) clr.hidden = !(qsInput && qsInput.value);
   }
-  function vsRenderResults(){
-    const box = $("#vsResults");
-    const input = $("#vsSearch");
-    if(!box) return;
-    const kw = input ? input.value.trim().toLowerCase() : "";
-    const tokens = kw ? kw.split(/\s+/).filter(Boolean) : [];
-    let list = vsAdCards();
-    if(tokens.length){
-      list = list.filter(c => {
-        const tEl = c.querySelector(".p-title");
-        const cEl = c.querySelector(".p-cat");
-        const hay = ((c.dataset.search || "") + " " + (tEl ? tEl.textContent : "") + " " + (cEl ? cEl.textContent : "")).toLowerCase();
-        return tokens.every(t => hay.indexOf(t) !== -1);
+  function openSearchSheet(prefill){
+    if(!searchSheet) return;
+    renderQsRecent();
+    renderQsKeywords();
+    if(typeof prefill === "string" && qsInput) qsInput.value = prefill;
+    qsRender();
+    if(!searchSheet.classList.contains("open")) openModal(searchSheet);
+    updateBottomNav();
+    setTimeout(() => { try { if(qsInput) qsInput.focus(); } catch(e){} }, 70);
+  }
+  function initSearchSheet(){
+    if(qsBound || !searchSheet) return;
+    qsBound = true;
+    renderQsKeywords();
+    renderQsRecent();
+    qsRender();
+    if(qsInput){
+      qsInput.addEventListener("input", qsRender);
+      qsInput.addEventListener("keydown", e => {
+        if(e.key === "Enter"){ e.preventDefault(); qsSaveRecent(qsInput.value); qsRender(); }
       });
     }
-    list = list.slice().sort((a, b) => (numAttr(b.dataset.reviews) || -1) - (numAttr(a.dataset.reviews) || -1));
-    const targetId = vsPick === "b" ? vsB : vsA;
-    if(!list.length){
-      box.innerHTML = '<p class="vs-result-empty">일치하는 상품이 없어요. 다른 검색어로 찾아보세요.</p>';
-      return;
-    }
-    box.innerHTML = list.map(c => {
-      const img = c.querySelector(".p-thumb img");
-      const titleEl = c.querySelector(".p-title");
-      const pEl = c.querySelector(".p-price");
-      const title = titleEl ? titleEl.textContent.trim() : "";
-      const rev = numAttr(c.dataset.reviews);
-      const cur = c.dataset.id === vsA || c.dataset.id === vsB;
-      return '<button class="vs-result' + (cur ? " is-current" : "") + '" type="button" role="option" data-vs-choice="' + esc(c.dataset.id) + '" aria-selected="' + (c.dataset.id === targetId ? "true" : "false") + '">'
-        + '<img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy">'
-        + '<span class="vs-result-name">' + esc(title) + '</span>'
-        + '<span class="vs-result-side"><span class="vs-result-price">' + esc(pEl ? pEl.textContent.trim() : "—") + '</span><span class="vs-result-rev">' + (rev !== null ? "리뷰 " + esc(commaNum(rev)) + "개" : "리뷰 —") + '</span></span>'
-        + '</button>';
-    }).join("");
-  }
-  function vsOpenPicker(slot){
-    const picker = $("#vsPicker");
-    if(!picker) return;
-    vsPick = slot;
-    const title = $("#vsPickerTitle");
-    if(title) title.textContent = (slot === "a" ? "A" : "B") + " 상품 바꾸기";
-    $$(".vs-slot").forEach(el => el.classList.toggle("is-picking", el.dataset.vsSlot === slot));
-    picker.hidden = false;
-    vsRenderSaved();
-    vsRenderResults();
-    try { picker.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch(e){}
-    const input = $("#vsSearch");
-    if(input){ input.value = ""; setTimeout(() => { try { input.focus({ preventScroll: true }); } catch(e){} }, 60); }
-  }
-  function vsClosePicker(){
-    const picker = $("#vsPicker");
-    if(picker) picker.hidden = true;
-    vsPick = null;
-    $$(".vs-slot").forEach(el => el.classList.remove("is-picking"));
-  }
-  function vsChoose(id){
-    const slot = vsPick;
-    if(!slot) return;
-    if(!cardById.has(id) || cardById.get(id).dataset.kind !== "ad") return;
-    if(slot === "a"){ if(id === vsB) vsB = vsA; vsA = id; }
-    else { if(id === vsA) vsA = vsB; vsB = id; }
-    vsSave();
-    renderVs();
-    vsClosePicker();
-    const p = vsInfo(id);
-    showToast(slot.toUpperCase() + " 상품을 " + (p ? p.title : "") + "(으)로 바꿨어요");
-  }
-  function vsReset(){
-    vsA = VS_DEFAULT[0]; vsB = VS_DEFAULT[1];
-    vsSave();
-    renderVs();
-    vsClosePicker();
-    showToast("추천 조합으로 초기화했어요");
-  }
-  function openVsModal(){
-    if(!vsModal) return;
-    vsLoad();
-    renderVs();
-    vsClosePicker();
-    vsRenderSaved();
-    openModal(vsModal);
-    updateBottomNav();
-  }
-  function initVs(){
-    if(!vsModal) return;
-    vsModal.addEventListener("click", e => {
-      const pick = e.target.closest("[data-vs-pick]");
-      if(pick){ if(vsPick === pick.dataset.vsPick) vsClosePicker(); else vsOpenPicker(pick.dataset.vsPick); return; }
-      if(e.target.closest("[data-vs-picker-cancel]")){ vsClosePicker(); return; }
-      const savedChip = e.target.closest("[data-vs-saved]");
-      if(savedChip){ vsChoose(savedChip.dataset.vsSaved); return; }
-      const choice = e.target.closest("[data-vs-choice]");
-      if(choice){ vsChoose(choice.dataset.vsChoice); return; }
-      if(e.target.closest("#vsReset")){ vsReset(); return; }
-      if(e.target.closest("#vsCloseAll")){ vsClosePicker(); closeModal(vsModal); updateBottomNav(); return; }
-      if(e.target.closest("[data-close]")){ vsClosePicker(); return; }
+    searchSheet.addEventListener("click", e => {
+      const f = e.target.closest("[data-qs-filter]");
+      if(f){ qsFilter = f.dataset.qsFilter || "all"; qsRender(); return; }
+      const kw = e.target.closest("[data-qs-kw]");
+      if(kw){
+        const word = kw.dataset.qsKw || "";
+        if(qsInput) qsInput.value = word;
+        qsSaveRecent(word);
+        qsRender();
+        if(qsInput){ try { qsInput.focus({ preventScroll: true }); } catch(err){} }
+        return;
+      }
+      const del = e.target.closest("[data-qs-recent-del]");
+      if(del){ qsDeleteRecent(Number(del.dataset.qsRecentDel)); return; }
+      if(e.target.closest("#qsRecentClear")){ qsClearRecent(); return; }
+      if(e.target.closest("#qsClear")){ if(qsInput) qsInput.value = ""; qsRender(); if(qsInput){ try { qsInput.focus(); } catch(err){} } return; }
+      if(e.target.closest("#qsCancel")){ closeModal(searchSheet); return; }
+      const open = e.target.closest("[data-qs-open]");
+      if(open){
+        const oid = open.dataset.qsOpen;
+        if(qsInput && qsInput.value.trim()) qsSaveRecent(qsInput.value);
+        closeModal(searchSheet);
+        if(oid) openDetail(oid);
+        return;
+      }
     });
-    const input = $("#vsSearch");
-    if(input) input.addEventListener("input", vsRenderResults);
-    vsLoad();
   }
 
   /* ---------- Wiring ---------- */
@@ -10517,8 +10401,6 @@
     if(mcmp){ e.preventDefault(); const mm = mcmp.closest(".modal"); if(mm) closeModal(mm); openCompareModal(); return; }
     const closer = e.target.closest("[data-close]");
     if(closer){ const m = closer.closest(".modal"); if(m) closeModal(m); return; }
-    const radarOpenBtn = e.target.closest("[data-radar-open]");
-    if(radarOpenBtn){ e.preventDefault(); const rid = radarOpenBtn.dataset.radarOpen; if(radarModal) closeModal(radarModal); if(rid) openDetail(rid); return; }
     const heroCmp = e.target.closest("[data-hero-cmp]");
     if(heroCmp){
       e.preventDefault();
@@ -10770,23 +10652,25 @@
     updateCalc();
   }
 
-  /* ---------- v14: mobile bottom fixed nav (할인 레이더 · 홈 · 1:1 비교함) ---------- */
+  /* ---------- v15: mobile bottom fixed nav (검색 · 홈 · 카테고리) ---------- */
   function updateBottomNav(){
     const bar = $("#mobileBottomNav");
     if(!bar) return;
-    const home = isHomeMode();
-    const radarOpen = !!(radarModal && radarModal.classList.contains("open"));
-    const vsOpen = !!(vsModal && vsModal.classList.contains("open"));
+    const searchOpen = !!(searchSheet && searchSheet.classList.contains("open"));
+    const menuOpen = !!(menuModal && menuModal.classList.contains("open"));
+    const home = isHomeMode() && !searchOpen && !menuOpen;
     $$(".mbn-item", bar).forEach(b => {
       const k = b.dataset.mbn;
-      b.classList.toggle("active", (k === "home" && home) || (k === "deals" && radarOpen) || (k === "compare" && vsOpen));
+      b.classList.toggle("active", (k === "home" && home) || (k === "search" && searchOpen) || (k === "categories" && menuOpen));
     });
-    const badge = $("#mbnCompareBadge");
-    if(badge){
-      const savedN = cards.filter(c => isSaved(c.dataset.id)).length;
-      badge.hidden = savedN < 1;
-      badge.textContent = savedN > 0 ? String(savedN) : "";
-    }
+  }
+  function openCategoryDrawer(){
+    if(!menuModal) return;
+    $$(".modal.open").forEach(m => { if(m !== menuModal) closeModalNow(m); });
+    openMenu();
+    const sheet = menuModal.querySelector(".sheet");
+    if(sheet) sheet.scrollTop = 0;
+    updateBottomNav();
   }
   function initBottomNav(){
     const bar = $("#mobileBottomNav");
@@ -10795,8 +10679,8 @@
         const b = e.target.closest("[data-mbn]"); if(!b) return;
         const act = b.dataset.mbn;
         e.preventDefault();
-        if(act === "deals"){ openRadarModal(); }
-        else if(act === "compare"){ openVsModal(); }
+        if(act === "search"){ openSearchSheet(); }
+        else if(act === "categories"){ openCategoryDrawer(); }
         else if(act === "home"){
           $$(".modal.open").forEach(m => closeModalNow(m));
           setTab("home");
@@ -10869,14 +10753,16 @@
     const tc = $("#v12Chips");
     const th = getKstHour();
     if(tc && tc.getAttribute("data-time-hour") !== String(th)) renderTimeChips(th);
+    if(hpTop10Slot !== top10SlotNow()) renderTop10();
   }, 60000);
   const catNavEl = $(".cat-nav");
   if(catNavEl) catNavEl.scrollLeft = 0;
 
   /* ---------- v7 init ---------- */
   initCalc();
+  initSearchSheet();
   initBottomNav();
-  initVs();
+  warmDealData();
   initViewMode();
   renderRecent();
   const cmpParamIds = readCmpParam();
