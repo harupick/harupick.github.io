@@ -1,0 +1,745 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-25",
+  "category": {
+    "id": "appliance",
+    "label": "생활가전·헤어케어",
+    "num": "13",
+    "sub": "보풀제거기·전기이발기·구강세정기·미니블렌더·폴딩포트 실속 비교",
+    "rel": null,
+    "guide": [
+      "전원·배터리 방식 — 무선 구강세정기 HX3826/34·유무선 스타일러 SEI-GY58A처럼 충전·코드 방식을 먼저 확인.",
+      "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
+      "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
+    ],
+    "count": 12
+  },
+  "count": 12,
+  "order": [
+    "lintremover-philips-gc026",
+    "nosetrimmer-panasonic-ergn30",
+    "vacuum-catchwell-thc1000",
+    "blender-uniq-unba9100",
+    "blender-philips-hr2602",
+    "heatingpad-hanil-hly802sj",
+    "clipper-joas-jc5000",
+    "haircap-parkjun-pgcp001",
+    "kettle-kitchenart-kk750hf",
+    "waterflosser-philips-hx3826",
+    "toothbrushsterilizer-hanssem-hs600",
+    "iron-shinil-sei-gy58a"
+  ],
+  "items": [
+    {
+      "id": "lintremover-philips-gc026",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 보풀제거기, GC-026, 블루",
+      "brand": "필립스",
+      "price": 12900,
+      "priceText": "12,900원",
+      "unitPrice": "GC-026 · 블루",
+      "reviews": 43598,
+      "fit": "겨울 니트·코트에 덮인 보풀을 회전 날로 밀어 떼어 내는 필립스 보풀제거기예요.",
+      "con": "단점: 날이 닿는 부분만 제거되고 두꺼운 보풀은 반복 필요 · 패스: 무선·대용량 보풀제거기를 원하면",
+      "link": "https://link.coupang.com/a/jK9gTWAVSm",
+      "img": "img/lintremover-philips-gc026.jpg",
+      "imgUrl": "https://harupick.github.io/img/lintremover-philips-gc026.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "보풀제거기",
+        "GC-026",
+        "필립스"
+      ],
+      "band": "low",
+      "search": "필립스 보풀제거기 GC-026",
+      "meta": "리뷰 43,598개 · GC-026 · 블루 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 보풀제거기 GC-026",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9gTWAVSm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4947594003",
+      "itemId": "6529631478"
+    },
+    {
+      "id": "nosetrimmer-panasonic-ergn30",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "파나소닉 코털정리기, ER-GN30, 혼합색상",
+      "brand": "파나소닉",
+      "price": 14780,
+      "priceText": "14,780원",
+      "unitPrice": "ER-GN30 · 건전지형",
+      "reviews": 16217,
+      "fit": "코털·콧수염을 물로 씻어 쓸 수 있는 파나소닉 ER-GN30 회전식 코털정리기예요.",
+      "con": "단점: 건전지형이고 전신용 이발기 겸용은 아님 · 패스: 충전식 이발기를 원하면",
+      "link": "https://link.coupang.com/a/jK9iryzMjI",
+      "img": "img/nosetrimmer-panasonic-ergn30.jpg",
+      "imgUrl": "https://harupick.github.io/img/nosetrimmer-panasonic-ergn30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "코털정리기",
+        "ER-GN30",
+        "파나소닉"
+      ],
+      "band": "low",
+      "search": "파나소닉 코털정리기 ER-GN30",
+      "meta": "리뷰 16,217개 · ER-GN30 · 건전지형 · 로켓배송 · 12/25 기준",
+      "imgAlt": "파나소닉 코털정리기 ER-GN30",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9iryzMjI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "14459695",
+      "itemId": "59806526"
+    },
+    {
+      "id": "vacuum-catchwell-thc1000",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "캐치웰 텀블러 핸디형 무선 청소기, 아이언그레이, THC1000",
+      "brand": "캐치웰",
+      "price": 29900,
+      "priceText": "29,900원",
+      "unitPrice": "THC1000 · 핸디형",
+      "reviews": 14676,
+      "fit": "책상·차 시트·소파 틈새를 3만원대 핸디형 무선 청소기로 훑어내는 캐치웰 THC1000이에요.",
+      "con": "단점: 핸디형이라 바닥 전체 청소엔 배터리·흡입력이 부족 · 패스: 집 전체용 무선청소기를 원하면",
+      "link": "https://link.coupang.com/a/jK9jd2oPPE",
+      "img": "img/vacuum-catchwell-thc1000.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-catchwell-thc1000.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핸디형",
+        "무선청소기",
+        "THC1000"
+      ],
+      "band": "mid",
+      "search": "캐치웰 텀블러 핸디형 무선 청소기 THC1000",
+      "meta": "리뷰 14,676개 · THC1000 · 핸디형 · 로켓배송 · 12/25 기준",
+      "imgAlt": "캐치웰 THC1000 핸디 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9jd2oPPE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "2123858216",
+      "itemId": "3603970345"
+    },
+    {
+      "id": "blender-uniq-unba9100",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "유닉스 푸드 다용도 믹서기, UNB-A9100",
+      "brand": "유닉스",
+      "price": 38900,
+      "priceText": "38,900원",
+      "unitPrice": "UNB-A9100 · 다용도 믹서기",
+      "reviews": 11329,
+      "fit": "채소·과일·간단한 반죽까지 한 통으로 갈아 쓰는 유닉스 가정용 다용도 믹서기예요.",
+      "con": "단점: 대용량 고출력 블렌더보다 힘이 약함 · 패스: 얼음·견과 강력 분쇄를 원하면",
+      "link": "https://link.coupang.com/a/jK9keA8O6u",
+      "img": "img/blender-uniq-unba9100.jpg",
+      "imgUrl": "https://harupick.github.io/img/blender-uniq-unba9100.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "믹서기",
+        "UNB-A9100",
+        "주방가전"
+      ],
+      "band": "mid",
+      "search": "유닉스 푸드 다용도 믹서기 UNB-A9100",
+      "meta": "리뷰 11,329개 · UNB-A9100 · 다용도 믹서기 · 로켓배송 · 12/25 기준",
+      "imgAlt": "유닉스 UNB-A9100 다용도 믹서기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9keA8O6u",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "263161528",
+      "itemId": "824541921"
+    },
+    {
+      "id": "blender-philips-hr2602",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 미니 블렌더 데일리 컬렉션 시리즈 텀블러 구성 실크 베이지, HR2602/10",
+      "brand": "필립스",
+      "price": 35060,
+      "priceText": "35,060원",
+      "unitPrice": "HR2602/10 · 텀블러 포함",
+      "reviews": 6705,
+      "fit": "갓 간 과일 주스를 텀블러에 담아 바로 들고 나가는 필립스 미니 블렌더 HR2602예요.",
+      "con": "단점: 미니 사이즈라 한 번에 1~2잔 분량, 강력 분쇄는 아님 · 패스: 대용량 믹서기를 원하면",
+      "link": "https://link.coupang.com/a/jK9k8roRMa",
+      "img": "img/blender-philips-hr2602.jpg",
+      "imgUrl": "https://harupick.github.io/img/blender-philips-hr2602.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "미니 블렌더",
+        "텀블러",
+        "HR2602"
+      ],
+      "band": "mid",
+      "search": "필립스 미니 블렌더 데일리 컬렉션 HR2602/10",
+      "meta": "리뷰 6,705개 · HR2602/10 · 텀블러 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 미니 블렌더 HR2602",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9k8roRMa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "328338423",
+      "itemId": "1050236727"
+    },
+    {
+      "id": "heatingpad-hanil-hly802sj",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "HanilMedical 고급 전기요 HLY-802SJ, 작은별, 소 (67.5 x 180 cm)",
+      "brand": "한일의료기",
+      "price": 27900,
+      "priceText": "27,900원",
+      "unitPrice": "소형(67.5×180cm) · 작은별",
+      "reviews": 6636,
+      "fit": "1인용 침대·소파에 펴고 보일러 대신 국소 난방으로 쓰는 한일의료기 전기요(소형)예요.",
+      "con": "단점: 소형(67.5×180cm)이라 2인 침대엔 좁음 · 패스: 싱글·더블 대형 전기요를 원하면",
+      "link": "https://link.coupang.com/a/jK9lUrYt0C",
+      "img": "img/heatingpad-hanil-hly802sj.jpg",
+      "imgUrl": "https://harupick.github.io/img/heatingpad-hanil-hly802sj.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기요",
+        "소형",
+        "HLY-802SJ"
+      ],
+      "band": "mid",
+      "search": "한일의료기 고급 전기요 HLY-802SJ 작은별 소",
+      "meta": "리뷰 6,636개 · 소형(67.5×180cm) · 작은별 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일의료기 HLY-802SJ 전기요 소형",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9lUrYt0C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7340264545",
+      "itemId": "18864336622"
+    },
+    {
+      "id": "clipper-joas-jc5000",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "조아스 전문가용 전기이발기, JC-5000",
+      "brand": "조아스",
+      "price": 30190,
+      "priceText": "30,190원",
+      "unitPrice": "JC-5000 · 전문가용",
+      "reviews": 4050,
+      "fit": "아이 머리·앞머리·수염 정리를 집에서 끝내는 조아스 JC-5000 전기이발기예요.",
+      "con": "단점: 유선 전원이고 크기·소음이 있어 조용한 실내엔 부담 · 패스: 무선·저소음 이발기를 원하면",
+      "link": "https://link.coupang.com/a/jK9oy6aIOO",
+      "img": "img/clipper-joas-jc5000.jpg",
+      "imgUrl": "https://harupick.github.io/img/clipper-joas-jc5000.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기이발기",
+        "JC-5000",
+        "조아스"
+      ],
+      "band": "mid",
+      "search": "조아스 전문가용 전기이발기 JC-5000",
+      "meta": "리뷰 4,050개 · JC-5000 · 전문가용 · 로켓배송 · 12/25 기준",
+      "imgAlt": "조아스 JC-5000 전기이발기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9oy6aIOO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "14969398",
+      "itemId": "61628369"
+    },
+    {
+      "id": "haircap-parkjun-pgcp001",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "박준뷰티랩 홈케어 전기 헤어캡+비닐캡, PGCP-001, 블랙",
+      "brand": "박준뷰티랩",
+      "price": 22410,
+      "priceText": "22,410원",
+      "unitPrice": "PGCP-001 · 전기 헤어캡 + 비닐캡",
+      "reviews": 2751,
+      "fit": "집에서 염색·트리트먼트 후 적정 온도로 열을 가하는 박준뷰티랩 전기 헤어캡이에요.",
+      "con": "단점: 비닐캡을 같이 써야 하고 얼굴이 뜨거울 수 있음 · 패스: 스팀형 헤어케어기를 원하면",
+      "link": "https://link.coupang.com/a/jK9ppmxBro",
+      "img": "img/haircap-parkjun-pgcp001.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircap-parkjun-pgcp001.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기 헤어캡",
+        "홈케어",
+        "PGCP-001"
+      ],
+      "band": "mid",
+      "search": "박준뷰티랩 홈케어 전기 헤어캡 PGCP-001",
+      "meta": "리뷰 2,751개 · PGCP-001 · 전기 헤어캡 + 비닐캡 · 로켓배송 · 12/25 기준",
+      "imgAlt": "박준뷰티랩 전기 헤어캡",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9ppmxBro",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9752469353",
+      "itemId": "29202094412"
+    },
+    {
+      "id": "kettle-kitchenart-kk750hf",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "키친아트 프리미오 포터블 폴딩 전기포트 0.6L, KK-750HF",
+      "brand": "키친아트",
+      "price": 21900,
+      "priceText": "21,900원",
+      "unitPrice": "0.6L · 폴딩 · KK-750HF",
+      "reviews": 2633,
+      "fit": "접혀서 가방에 들어가는 0.6L 포터블 전기포트로, 여행·캠핑·원룸 커피 물로 쓰기 좋아요.",
+      "con": "단점: 0.6L 소용량이라 여러 잔은 반복 끓여야 함 · 패스: 1.5L 이상 가정용 전기포트를 원하면",
+      "link": "https://link.coupang.com/a/jK9qdXcY2e",
+      "img": "img/kettle-kitchenart-kk750hf.jpg",
+      "imgUrl": "https://harupick.github.io/img/kettle-kitchenart-kk750hf.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기포트",
+        "0.6L",
+        "접이식"
+      ],
+      "band": "mid",
+      "search": "키친아트 프리미오 포터블 폴딩 전기포트 0.6L KK-750HF",
+      "meta": "리뷰 2,633개 · 0.6L · 폴딩 · KK-750HF · 로켓배송 · 12/25 기준",
+      "imgAlt": "키친아트 프리미오 폴딩 전기포트 0.6L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9qdXcY2e",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7415455004",
+      "itemId": "19223332753"
+    },
+    {
+      "id": "waterflosser-philips-hx3826",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 소닉케어 무선 파워플로서 3000 구강세정기, HX3826/34",
+      "brand": "필립스",
+      "price": 102580,
+      "priceText": "102,580원",
+      "unitPrice": "HX3826/34 · 무선",
+      "reviews": 2421,
+      "fit": "칫솔질로 닿지 않는 치간을 물줄기로 씻어내는 필립스 무선 구강세정기(파워플로서 3000)예요.",
+      "con": "단점: 10만원대 가격이고 물통을 자주 비워야 함 · 패스: 3~5만원대 입문 구강세정기를 원하면",
+      "link": "https://link.coupang.com/a/jK9q2UGbAq",
+      "img": "img/waterflosser-philips-hx3826.jpg",
+      "imgUrl": "https://harupick.github.io/img/waterflosser-philips-hx3826.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "구강세정기",
+        "무선",
+        "HX3826"
+      ],
+      "band": "high",
+      "search": "필립스 소닉케어 무선 파워플로서 3000 HX3826",
+      "meta": "리뷰 2,421개 · HX3826/34 · 무선 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 파워플로서 3000 무선 구강세정기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9q2UGbAq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6120334482",
+      "itemId": "11981120562"
+    },
+    {
+      "id": "toothbrushsterilizer-hanssem-hs600",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기, HAF-HS600WH, 화이트",
+      "brand": "한샘",
+      "price": 12800,
+      "priceText": "12,800원",
+      "unitPrice": "HAF-HS600WH · USB 충전",
+      "reviews": 2176,
+      "fit": "욕실에 꽂아 두고 UV-C로 칫솔을 살균하는 한샘 USB 충전식 휴대용 칫솔살균기예요.",
+      "con": "단점: 칫솔 1~2자루만 들어가고 USB 충전식이라 배터리 소모가 있음 · 패스: 여러 자루 수납형 살균기를 원하면",
+      "link": "https://link.coupang.com/a/jK9rS2wlqf",
+      "img": "img/toothbrushsterilizer-hanssem-hs600.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrushsterilizer-hanssem-hs600.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔살균기",
+        "UV-C",
+        "USB 충전"
+      ],
+      "band": "low",
+      "search": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기 HAF-HS600WH",
+      "meta": "리뷰 2,176개 · HAF-HS600WH · USB 충전 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한샘 HAF-HS600WH 칫솔살균기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9rS2wlqf",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5913419687",
+      "itemId": "10459353701"
+    },
+    {
+      "id": "iron-shinil-sei-gy58a",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "신일 유무선 스팀다리미, SEI-GY58A, 혼합색상",
+      "brand": "신일",
+      "price": 37720,
+      "priceText": "37,720원",
+      "unitPrice": "SEI-GY58A · 유무선",
+      "reviews": 1660,
+      "fit": "셔츠·니트를 코드 없이 다릴 수 있는 신일 유무선 스팀다리미 SEI-GY58A예요.",
+      "con": "단점: 유무선이라 충전 시간이 필요하고 무게가 있음 · 패스: 가볍고 저렴한 핸디 다리미를 원하면",
+      "link": "https://link.coupang.com/a/jK9sGxooCa",
+      "img": "img/iron-shinil-sei-gy58a.jpg",
+      "imgUrl": "https://harupick.github.io/img/iron-shinil-sei-gy58a.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스팀다리미",
+        "유무선",
+        "SEI-GY58A"
+      ],
+      "band": "mid",
+      "search": "신일 유무선 스팀다리미 SEI-GY58A",
+      "meta": "리뷰 1,660개 · SEI-GY58A · 유무선 · 로켓배송 · 12/25 기준",
+      "imgAlt": "신일 유무선 스팀다리미 SEI-GY58A",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9sGxooCa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "80104555",
+      "itemId": "256389991"
+    }
+  ]
+}

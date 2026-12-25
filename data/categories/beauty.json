@@ -1,0 +1,680 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-25",
+  "category": {
+    "id": "beauty",
+    "label": "뷰티·헤어·바디",
+    "num": "14",
+    "sub": "샴푸·염색·보습크림·선크림·바디로션 대용량 단위가격 비교",
+    "rel": null,
+    "guide": [
+      "단위가격으로 비교 — 샴푸 980ml×15, 바디로션 500ml×3, 세안폼 200ml×3처럼 묶음의 ml당 가격을 확인.",
+      "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
+      "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
+    ],
+    "count": 11
+  },
+  "count": 11,
+  "order": [
+    "hairdye-miseenscene-hellobubble-4",
+    "shampoo-kerasys-perfume-980x15",
+    "cream-aestura-atobarrier-90",
+    "cleanser-drg-redblemish-200x3",
+    "hairwax-dashu-volume-curl-2",
+    "pact-abouttone-blurpowder-6",
+    "bodylotion-milkbaobab-500x3",
+    "eyeliner-tonymoly-backgel-3",
+    "shavinggel-gillette-fusion-195x3",
+    "aloe-touchme-soothing-550x2",
+    "suncream-cellfusion-laseruv-3"
+  ],
+  "items": [
+    {
+      "id": "hairdye-miseenscene-hellobubble-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "미쟝센 헬로 버블 염색제, 8MB매트브라운, 4개",
+      "brand": "미쟝센",
+      "price": 29460,
+      "priceText": "29,460원",
+      "unitPrice": "8MB 매트브라운 · 4개 (10g당 818원)",
+      "reviews": 200705,
+      "fit": "거품형이라 혼자서도 쉽게 염색하는 미쟝센 헬로버블 8MB 매트브라운 4개 묶음이에요.",
+      "con": "단점: 4개 대용량이라 자주 염색하지 않으면 남음 · 패스: 1회분 1개만 체험하려면",
+      "link": "https://link.coupang.com/a/jK9ETJLOyO",
+      "img": "img/hairdye-miseenscene-hellobubble-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/hairdye-miseenscene-hellobubble-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헤어염색",
+        "거품염색",
+        "4개"
+      ],
+      "band": "mid",
+      "search": "미쟝센 헬로 버블 염색제 8MB 매트브라운 4개",
+      "meta": "리뷰 200,705개 · 8MB 매트브라운 · 4개 (10g당 818원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "미쟝센 헬로버블 염색제 매트브라운 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9ETJLOyO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8194799546",
+      "itemId": "23464859515"
+    },
+    {
+      "id": "shampoo-kerasys-perfume-980x15",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향, 980ml, 15개",
+      "brand": "케라시스",
+      "price": 78600,
+      "priceText": "78,600원",
+      "unitPrice": "980ml × 15개 (100ml당 535원)",
+      "reviews": 138617,
+      "fit": "온 가족이 오래 쓰는 케라시스 퍼퓸 샴푸 980ml 15개 대용량 묶음이에요.",
+      "con": "단점: 15개라 욕실 보관 공간이 크게 필요함 · 패스: 1~2개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jK9FILGGDQ",
+      "img": "img/shampoo-kerasys-perfume-980x15.jpg",
+      "imgUrl": "https://harupick.github.io/img/shampoo-kerasys-perfume-980x15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "980ml×15",
+        "퍼퓸 샴푸",
+        "대용량"
+      ],
+      "band": "high",
+      "search": "케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향 980ml 15개",
+      "meta": "리뷰 138,617개 · 980ml × 15개 (100ml당 535원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "케라시스 퍼퓸 샴푸 980ml 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9FILGGDQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7151994731",
+      "itemId": "18627159560"
+    },
+    {
+      "id": "cream-aestura-atobarrier-90",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "에스트라 아토베리어365 크림 플러스, 90ml, 1개",
+      "brand": "에스트라",
+      "price": 26830,
+      "priceText": "26,830원",
+      "unitPrice": "90ml · 1개 (10ml당 2,981원)",
+      "reviews": 30432,
+      "fit": "건조한 피부 장벽을 보습으로 잡아 주는 에스트라 아토베리어365 크림 플러스 90ml예요.",
+      "con": "단점: 90ml 1개에 26,830원으로 가격 부담 · 패스: 저렴한 대용량 보습 크림을 원하면",
+      "link": "https://link.coupang.com/a/jK9HqyFPeC",
+      "img": "img/cream-aestura-atobarrier-90.jpg",
+      "imgUrl": "https://harupick.github.io/img/cream-aestura-atobarrier-90.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아토베리어",
+        "보습크림",
+        "90ml"
+      ],
+      "band": "mid",
+      "search": "에스트라 아토베리어365 크림 플러스 90ml",
+      "meta": "리뷰 30,432개 · 90ml · 1개 (10ml당 2,981원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "에스트라 아토베리어365 크림 플러스 90ml",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9HqyFPeC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8330725092",
+      "itemId": "23021736099"
+    },
+    {
+      "id": "cleanser-drg-redblemish-200x3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "닥터지 약산성 레드 블레미쉬 클리어 수딩 폼, 200ml, 3개",
+      "brand": "닥터지",
+      "price": 36260,
+      "priceText": "36,260원",
+      "unitPrice": "200ml × 3개 (10ml당 604원)",
+      "reviews": 30757,
+      "fit": "민감성·트러블 피부를 약산성으로 세안하는 닥터지 레드 블레미쉬 수딩 폼 3개 묶음이에요.",
+      "con": "단점: 600ml 3개 묶음이라 오래 써야 함 · 패스: 1개만 먼저 써 보려면",
+      "link": "https://link.coupang.com/a/jK9IhLkjOm",
+      "img": "img/cleanser-drg-redblemish-200x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleanser-drg-redblemish-200x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "약산성",
+        "세안폼",
+        "200ml×3"
+      ],
+      "band": "mid",
+      "search": "닥터지 약산성 레드 블레미쉬 클리어 수딩 폼 200ml 3개",
+      "meta": "리뷰 30,757개 · 200ml × 3개 (10ml당 604원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "닥터지 레드 블레미쉬 수딩 폼 200ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9IhLkjOm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7261408597",
+      "itemId": "23064254688"
+    },
+    {
+      "id": "hairwax-dashu-volume-curl-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "다슈 데일리 볼륨 업 컬크림, 150ml, 2개",
+      "brand": "다슈",
+      "price": 18500,
+      "priceText": "18,500원",
+      "unitPrice": "150ml × 2개",
+      "reviews": 23819,
+      "fit": "머리에 볼륨과 컬을 살려 주는 다슈 데일리 볼륨 업 컬크림 150ml 2개예요.",
+      "con": "단점: 2개라 남으면 굳을 수 있어 뚜껑을 잘 닫아야 함 · 패스: 가벼운 스프레이 왁스를 원하면",
+      "link": "https://link.coupang.com/a/jK9I69LpIG",
+      "img": "img/hairwax-dashu-volume-curl-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/hairwax-dashu-volume-curl-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컬크림",
+        "볼륨",
+        "다슈"
+      ],
+      "band": "low",
+      "search": "다슈 데일리 볼륨 업 컬크림 150ml 2개",
+      "meta": "리뷰 23,819개 · 150ml × 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "다슈 데일리 볼륨 업 컬크림 150ml 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9I69LpIG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6802099036",
+      "itemId": "565933332"
+    },
+    {
+      "id": "pact-abouttone-blurpowder-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "어바웃톤 블러 파우더 팩트 9g, 1.5 쿨페어, 6개",
+      "brand": "어바웃톤",
+      "price": 48310,
+      "priceText": "48,310원",
+      "unitPrice": "1.5 쿨페어 · 6개 (10g당 8,946원)",
+      "reviews": 26398,
+      "fit": "유분을 잡고 결을 매끈하게 하는 어바웃톤 블러 파우더 팩트 쿨페어 6개 묶음이에요.",
+      "con": "단점: 6개 대용량이라 다 쓰기 오래 걸림 · 패스: 1개만 써 보려면",
+      "link": "https://link.coupang.com/a/jK9JUWtoqa",
+      "img": "img/pact-abouttone-blurpowder-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/pact-abouttone-blurpowder-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "파우더 팩트",
+        "쿨페어",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "어바웃톤 블러 파우더 팩트 1.5 쿨페어 6개",
+      "meta": "리뷰 26,398개 · 1.5 쿨페어 · 6개 (10g당 8,946원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "어바웃톤 블러 파우더 팩트 쿨페어",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9JUWtoqa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6144566515",
+      "itemId": "22636880437"
+    },
+    {
+      "id": "bodylotion-milkbaobab-500x3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "밀크바오밥 바디로션 화이트머스크향, 500ml, 3개",
+      "brand": "밀크바오밥",
+      "price": 29400,
+      "priceText": "29,400원",
+      "unitPrice": "500ml × 3개 (100ml당 1,960원)",
+      "reviews": 24171,
+      "fit": "샤워 후 온몸에 바르는 밀크바오밥 화이트머스크향 바디로션 500ml 3개예요.",
+      "con": "단점: 1.5L 3개 묶음이라 보관 공간을 차지함 · 패스: 1개 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jK9KLLzbcy",
+      "img": "img/bodylotion-milkbaobab-500x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/bodylotion-milkbaobab-500x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "화이트머스크",
+        "바디로션",
+        "500ml×3"
+      ],
+      "band": "mid",
+      "search": "밀크바오밥 바디로션 화이트머스크향 500ml 3개",
+      "meta": "리뷰 24,171개 · 500ml × 3개 (100ml당 1,960원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "밀크바오밥 화이트머스크 바디로션 500ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9KLLzbcy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6169097183",
+      "itemId": "3986815205"
+    },
+    {
+      "id": "eyeliner-tonymoly-backgel-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "토니모리 백젤 아이라이너 롱 브러쉬 3.5g, 1호 블랙, 3개",
+      "brand": "토니모리",
+      "price": 20140,
+      "priceText": "20,140원",
+      "unitPrice": "1호 블랙 · 3개 (1개당 6,713원)",
+      "reviews": 23627,
+      "fit": "번지지 않고 오래가는 토니모리 백젤 아이라이너 1호 블랙 3개 묶음이에요.",
+      "con": "단점: 3개라 사용 기간이 길고 펜슬보다 브러시가 부드러움 · 패스: 얇은 펜슬 아이라이너를 원하면",
+      "link": "https://link.coupang.com/a/jK9LGTFE5I",
+      "img": "img/eyeliner-tonymoly-backgel-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-tonymoly-backgel-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "백젤 아이라이너",
+        "1호 블랙",
+        "3개"
+      ],
+      "band": "mid",
+      "search": "토니모리 백젤 아이라이너 롱브러쉬 1호 블랙 3개",
+      "meta": "리뷰 23,627개 · 1호 블랙 · 3개 (1개당 6,713원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "토니모리 백젤 아이라이너 1호 블랙 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9LGTFE5I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9182532154",
+      "itemId": "19166817839"
+    },
+    {
+      "id": "shavinggel-gillette-fusion-195x3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "질레트 퓨젼 하이드라 센서티브 스킨 쉐이빙 젤, 195g, 3개",
+      "brand": "질레트",
+      "price": 16060,
+      "priceText": "16,060원",
+      "unitPrice": "195g × 3개 (10g당 275원)",
+      "reviews": 21716,
+      "fit": "민감한 피부를 위한 질레트 퓨전 하이드라 센서티브 쉐이빙 젤 195g 3개예요.",
+      "con": "단점: 3개 묶음이라 1개만 필요하면 부담 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK9MxOCqqG",
+      "img": "img/shavinggel-gillette-fusion-195x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/shavinggel-gillette-fusion-195x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쉐이빙 젤",
+        "센서티브",
+        "195g×3"
+      ],
+      "band": "low",
+      "search": "질레트 퓨전 하이드라 센서티브 쉐이빙 젤 195g 3개",
+      "meta": "리뷰 21,716개 · 195g × 3개 (10g당 275원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "질레트 퓨전 하이드라 쉐이빙 젤 195g 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9MxOCqqG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8830570034",
+      "itemId": "26582193041"
+    },
+    {
+      "id": "aloe-touchme-soothing-550x2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "터치미 퓨리티 알로에베라 수딩 젤, 550ml, 2개",
+      "brand": "터치미",
+      "price": 7580,
+      "priceText": "7,580원",
+      "unitPrice": "550ml × 2개 (10ml당 69원)",
+      "reviews": 17670,
+      "fit": "햇볕·자극받은 피부에 붓처럼 바르는 터치미 알로에베라 수딩 젤 550ml 2개예요.",
+      "con": "단점: 큰 용량 2개라 다 쓰기 전에 마르면 남음 · 패스: 소형 튜브형을 원하면",
+      "link": "https://link.coupang.com/a/jK9NkT0no4",
+      "img": "img/aloe-touchme-soothing-550x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/aloe-touchme-soothing-550x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "알로에베라",
+        "수딩 젤",
+        "550ml×2"
+      ],
+      "band": "low",
+      "search": "터치미 퓨리티 알로에베라 수딩 젤 550ml 2개",
+      "meta": "리뷰 17,670개 · 550ml × 2개 (10ml당 69원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "터치미 알로에베라 수딩 젤 550ml 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9NkT0no4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "4971450115",
+      "itemId": "18889156943"
+    },
+    {
+      "id": "suncream-cellfusion-laseruv-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "셀퓨전씨 레이저 유브이 썬스크린 SPF50+ PA++++, 50ml, 3개",
+      "brand": "셀퓨전씨",
+      "price": 34880,
+      "priceText": "34,880원",
+      "unitPrice": "50ml × 3개 (10ml당 2,325원)",
+      "reviews": 14917,
+      "fit": "백탁 없이 가볍게 발리는 셀퓨전씨 레이저 유브이 썬스크린 50ml 3개 묶음이에요.",
+      "con": "단점: 50ml 3개라 계절 지나면 남을 수 있음 · 패스: 1개만 먼저 써 보려면",
+      "link": "https://link.coupang.com/a/jK9OePDl2y",
+      "img": "img/suncream-cellfusion-laseruv-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-cellfusion-laseruv-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "썬크림",
+        "SPF50+",
+        "50ml×3"
+      ],
+      "band": "mid",
+      "search": "셀퓨전씨 레이저 유브이 썬스크린 SPF50+ 50ml 3개",
+      "meta": "리뷰 14,917개 · 50ml × 3개 (10ml당 2,325원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "셀퓨전씨 레이저 유브이 썬스크린 50ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9OePDl2y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9182544997",
+      "itemId": "21351237844"
+    }
+  ]
+}

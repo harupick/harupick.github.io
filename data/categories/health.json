@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 15
+    "count": 20
   },
-  "count": 15,
+  "count": 20,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -32,7 +32,12 @@
     "lutein-iwon-60x5",
     "kneebrace-zamst-jkband-2",
     "handmassager-medinis-mvp7780",
-    "yogamat-comet-nbr-10-3"
+    "yogamat-comet-nbr-10-3",
+    "mask-mima-kf94-adult-5",
+    "phosphatidylserine-drrutem",
+    "protein-flymil-choco-630",
+    "toothbrushsterilizer-homeplanet-uvc",
+    "massager-omron-hvf022-2"
   ],
   "items": [
     {
@@ -885,6 +890,280 @@
       ],
       "productId": "4888844473",
       "itemId": "27904301255"
+    },
+    {
+      "id": "mask-mima-kf94-adult-5",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색",
+      "brand": "미마",
+      "price": 31450,
+      "priceText": "31,450원",
+      "unitPrice": "1개당 약 629원",
+      "reviews": 25465,
+      "fit": "미마 KF94 성인용 흰색 마스크 10개입 5팩(총 50매)으로 1매당 약 629원, 미세먼지·감기 대비에 좋아요.",
+      "con": "단점: 50매로 성인용 흰색 한 가지이고 밀착형이라 안경에 김이 설 수 있음 · 패스: 새부리형을 원하면",
+      "link": "https://link.coupang.com/a/jLbaO8sCui",
+      "img": "img/mask-mima-kf94-adult-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/mask-mima-kf94-adult-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "KF94 성인용",
+        "50매"
+      ],
+      "band": "mid",
+      "search": "미마 보건용 마스크 성인용 KF94 10개입 5개 흰색",
+      "meta": "리뷰 25,465개 · 1개당 약 629원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbaO8sCui",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6579070527",
+      "itemId": "25927034538"
+    },
+    {
+      "id": "phosphatidylserine-drrutem",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "닥터루템 정품 이시형박사 두뇌엔 PS 포스파티딜세린, 15회분, 1개",
+      "brand": "닥터루템",
+      "price": 18010,
+      "priceText": "18,010원",
+      "unitPrice": "1정당 약 1,201원",
+      "reviews": 21193,
+      "fit": "포스파티딜세린 기반 두뇌 영양제 15회분으로, 기억력·집중력 관리를 시작해 보기 좋아요.",
+      "con": "단점: 15회분이라 한 달도 안 되고 영양제는 효과가 사람마다 다름 · 패스: 오래 먹을 대용량을 찾으면",
+      "link": "https://link.coupang.com/a/jLbbGF7qGO",
+      "img": "img/phosphatidylserine-drrutem.jpg",
+      "imgUrl": "https://harupick.github.io/img/phosphatidylserine-drrutem.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "포스파티딜세린",
+        "15회분"
+      ],
+      "band": "low",
+      "search": "닥터루템 두뇌엔 PS 포스파티딜세린 15회분",
+      "meta": "리뷰 21,193개 · 1정당 약 1,201원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "닥터루템 정품 이시형박사 두뇌엔 PS 포스파티딜세린, 15회분, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbbGF7qGO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8082796415",
+      "itemId": "22798707121"
+    },
+    {
+      "id": "protein-flymil-choco-630",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "플라이밀 초코 고단백 쉐이크, 630g, 1개",
+      "brand": "플라이밀",
+      "price": 25780,
+      "priceText": "25,780원",
+      "unitPrice": "10g당 약 409원",
+      "reviews": 5038,
+      "fit": "초코맛 고단백 쉐이크 630g으로 10g당 약 409원, 물이나 우유에 타서 한 끼 단백질을 채우기 좋아요.",
+      "con": "단점: 단백질 파우더 특유의 텁텁함이 있고 630g이면 오래 못 감 · 패스: 가벼운 프로틴 음료를 원하면",
+      "link": "https://link.coupang.com/a/jLbjcsAwSW",
+      "img": "img/protein-flymil-choco-630.jpg",
+      "imgUrl": "https://harupick.github.io/img/protein-flymil-choco-630.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고단백 쉐이크",
+        "630g"
+      ],
+      "band": "mid",
+      "search": "플라이밀 초코 고단백 쉐이크 630g 1개",
+      "meta": "리뷰 5,038개 · 10g당 약 409원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "플라이밀 초코 고단백 쉐이크, 630g, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbjcsAwSW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7473190074",
+      "itemId": "23849700346"
+    },
+    {
+      "id": "toothbrushsterilizer-homeplanet-uvc",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 (자석 탈착 벽걸이 거치대 포함), MR-UVC01",
+      "brand": "홈플래닛",
+      "price": 13200,
+      "priceText": "13,200원",
+      "unitPrice": "",
+      "reviews": 3760,
+      "fit": "UVC-LED로 칫솔을 살균하는 충전식 휴대용 살균기로, 욕실 벽에 자석으로 붙여 두기 좋아요.",
+      "con": "단점: 칫솔 1~2개용이라 가족이 같이 쓰기엔 좁고 충전식이라 배터리 관리가 필요함 · 패스: 문형 대용량을 찾으면",
+      "link": "https://link.coupang.com/a/jLbkVVqOhE",
+      "img": "img/toothbrushsterilizer-homeplanet-uvc.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrushsterilizer-homeplanet-uvc.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "UVC-LED",
+        "칫솔살균기"
+      ],
+      "band": "low",
+      "search": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 MR-UVC01",
+      "meta": "리뷰 3,760개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 (자석 탈착 벽걸이 거치대 포함), MR-UVC01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbkVVqOhE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "2249810933",
+      "itemId": "3845229242"
+    },
+    {
+      "id": "massager-omron-hvf022-2",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "오므론 개인용 저주파 마사지기, HV-F022-V, 혼합색상, 2개",
+      "brand": "오므론",
+      "price": 103500,
+      "priceText": "103,500원",
+      "unitPrice": "",
+      "reviews": 1932,
+      "fit": "오므론 저주파 마사지기 2개 세트로, 어깨·허리·다리 아픈 부위를 집에서 저주파로 풀어 주기 좋아요.",
+      "con": "단점: 2개 세트라 하나면 충분한 집엔 남고 10만원대 가격이 부담 · 패스: 마사지건을 찾으면",
+      "link": "https://link.coupang.com/a/jLbnpkNRy8",
+      "img": "img/massager-omron-hvf022-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/massager-omron-hvf022-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "저주파 마사지기",
+        "2개"
+      ],
+      "band": "high",
+      "search": "오므론 개인용 저주파 마사지기 HV-F022-V 2개",
+      "meta": "리뷰 1,932개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오므론 개인용 저주파 마사지기, HV-F022-V, 혼합색상, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbnpkNRy8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "267727539",
+      "itemId": "29308844189"
     }
   ]
 }

@@ -1,0 +1,556 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-25",
+  "category": {
+    "id": "stationery",
+    "label": "문구·오피스",
+    "num": "16",
+    "sub": "볼펜·샤프·노트·파일·플래너 묶음 단위가격 비교",
+    "rel": null,
+    "guide": [
+      "낱개당 가격 — 제트스트림 40개, 보드마카 30개, 샤프펜슬 12개처럼 묶음의 1자루당 가격을 비교.",
+      "용도·심 굵기 — 볼펜 0.7mm·0.38mm, 샤프 0.5mm, 연필깎이 5단 조절 등 필기 용도에 맞는지 확인.",
+      "소모·보관 — 3색 볼펜은 전용 리필, 플래너 100DAYS·노트 15개는 쓸 기간과 보관 부피를 확인."
+    ],
+    "count": 9
+  },
+  "count": 9,
+  "order": [
+    "pen-jetstream-sxn150-40",
+    "sharpener-deli-5step-2",
+    "mechpencil-deli-guard-12",
+    "marker-monami-board-red-30",
+    "pencilcase-campus-zip-2",
+    "notebook-popofancy-campus-15",
+    "file-hopeoffice-recle-40x8",
+    "pen-pilot-frixion-ball-3c",
+    "planner-motemote-tenminit-2"
+  ],
+  "items": [
+    {
+      "id": "pen-jetstream-sxn150-40",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "제트스트림 볼펜 SXN-150 0.7mm, 블루, 40개",
+      "brand": "제트스트림",
+      "price": 34560,
+      "priceText": "34,560원",
+      "unitPrice": "0.7mm · 블루 · 40개 (1개당 864원)",
+      "reviews": 22221,
+      "fit": "부드럽게 써지고 번지지 않는 제트스트림 볼펜 SXN-150 0.7mm 블루 40개 묶음이에요.",
+      "con": "단점: 40개라 다 쓰기 전까지 보관 공간을 차지함 · 패스: 1~5개만 필요하면",
+      "link": "https://link.coupang.com/a/jK90JpsYSq",
+      "img": "img/pen-jetstream-sxn150-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/pen-jetstream-sxn150-40.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "제트스트림",
+        "0.7mm",
+        "40개"
+      ],
+      "band": "mid",
+      "search": "제트스트림 볼펜 SXN-150 0.7mm 블루 40개",
+      "meta": "리뷰 22,221개 · 0.7mm · 블루 · 40개 (1개당 864원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "제트스트림 SXN-150 볼펜 40개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK90JpsYSq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "11975730",
+      "itemId": "6719977424"
+    },
+    {
+      "id": "sharpener-deli-5step-2",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "델리 5단 심조절 레트로 우드 디자인 연필깎이 71160, 화이트, 2개",
+      "brand": "델리",
+      "price": 12760,
+      "priceText": "12,760원",
+      "unitPrice": "5단 심조절 · 화이트 · 2개 (1개당 6,380원)",
+      "reviews": 19806,
+      "fit": "심 굵기를 5단으로 조절하는 레트로 우드 디자인 연필깎이 2개 세트예요.",
+      "con": "단점: 5단 조절이라 구조가 복잡해 칼날 청소가 필요 · 패스: 저렴한 1단 연필깎이를 원하면",
+      "link": "https://link.coupang.com/a/jK91BtLE2m",
+      "img": "img/sharpener-deli-5step-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/sharpener-deli-5step-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "연필깎이",
+        "5단 조절",
+        "2개"
+      ],
+      "band": "low",
+      "search": "델리 5단 심조절 레트로 우드 연필깎이 71160 2개",
+      "meta": "리뷰 19,806개 · 5단 심조절 · 화이트 · 2개 (1개당 6,380원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "델리 5단 심조절 우드 연필깎이 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK91BtLE2m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "8858025714",
+      "itemId": "26039037217"
+    },
+    {
+      "id": "mechpencil-deli-guard-12",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "델가드 샤프펜슬 화이트, 0.5mm, 12개",
+      "brand": "델가드",
+      "price": 35020,
+      "priceText": "35,020원",
+      "unitPrice": "0.5mm · 12개 (1개당 2,918원)",
+      "reviews": 12243,
+      "fit": "필기·제도용으로 쓰는 델가드 샤프펜슬 0.5mm 화이트 12개 묶음이에요.",
+      "con": "단점: 12개라 다 쓰기 오래 걸림 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK93eVntbU",
+      "img": "img/mechpencil-deli-guard-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/mechpencil-deli-guard-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "샤프펜슬",
+        "0.5mm",
+        "12개"
+      ],
+      "band": "mid",
+      "search": "델가드 샤프펜슬 화이트 0.5mm 12개",
+      "meta": "리뷰 12,243개 · 0.5mm · 12개 (1개당 2,918원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "델가드 샤프펜슬 0.5mm 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK93eVntbU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "220878571",
+      "itemId": "25325992104"
+    },
+    {
+      "id": "marker-monami-board-red-30",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "모나미 보드마카, 적색, 30개",
+      "brand": "모나미",
+      "price": 11460,
+      "priceText": "11,460원",
+      "unitPrice": "적색 · 30개",
+      "reviews": 10572,
+      "fit": "화이트보드에 또렷하게 쓰이고 잘 지워지는 모나미 보드마카 적색 30개예요.",
+      "con": "단점: 적색 한 색 30개라 여러 색이 필요하면 따로 사야 함 · 패스: 4색 세트를 원하면",
+      "link": "https://link.coupang.com/a/jK935FrDiu",
+      "img": "img/marker-monami-board-red-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/marker-monami-board-red-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "보드마카",
+        "적색",
+        "30개"
+      ],
+      "band": "low",
+      "search": "모나미 보드마카 적색 30개",
+      "meta": "리뷰 10,572개 · 적색 · 30개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모나미 보드마카 적색 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK935FrDiu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1740133590",
+      "itemId": "29039366833"
+    },
+    {
+      "id": "pencilcase-campus-zip-2",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "캠퍼스 왕지퍼 펜파우치, 네이비, 2개",
+      "brand": "캠퍼스",
+      "price": 14910,
+      "priceText": "14,910원",
+      "unitPrice": "네이비 · 2개 (1개당 7,455원)",
+      "reviews": 8657,
+      "fit": "필기구를 큼직하게 담는 캠퍼스 왕지퍼 펜파우치 네이비 2개예요.",
+      "con": "단점: 크기가 커서 작은 가방엔 부담 · 패스: 작은 슬림 필통을 원하면",
+      "link": "https://link.coupang.com/a/jK95JWlGkm",
+      "img": "img/pencilcase-campus-zip-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/pencilcase-campus-zip-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "펜파우치",
+        "캠퍼스",
+        "2개"
+      ],
+      "band": "low",
+      "search": "캠퍼스 왕지퍼 펜파우치 네이비 2개",
+      "meta": "리뷰 8,657개 · 네이비 · 2개 (1개당 7,455원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "캠퍼스 왕지퍼 펜파우치 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK95JWlGkm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "95881081",
+      "itemId": "529142339"
+    },
+    {
+      "id": "notebook-popofancy-campus-15",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "포포팬시 캠퍼스 노트 3, 블랙, 15개",
+      "brand": "포포팬시",
+      "price": 12150,
+      "priceText": "12,150원",
+      "unitPrice": "블랙 · 15개 (1개당 810원)",
+      "reviews": 8336,
+      "fit": "수업 필기·오답노트로 쓰는 포포팬시 캠퍼스 노트 15개 묶음이에요.",
+      "con": "단점: 15개라 다 쓰기 오래 걸림 · 패스: 2~3개만 필요하면",
+      "link": "https://link.coupang.com/a/jK96ArhWSa",
+      "img": "img/notebook-popofancy-campus-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/notebook-popofancy-campus-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "노트",
+        "캠퍼스",
+        "15개"
+      ],
+      "band": "low",
+      "search": "포포팬시 캠퍼스 노트 3 블랙 15개",
+      "meta": "리뷰 8,336개 · 블랙 · 15개 (1개당 810원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "포포팬시 캠퍼스 노트 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK96ArhWSa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7225193399",
+      "itemId": "23518588189"
+    },
+    {
+      "id": "file-hopeoffice-recle-40x8",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "희망사무포인트 리클 클리어 파일 40매, 하늘, 8개",
+      "brand": "희망사무포인트",
+      "price": 14000,
+      "priceText": "14,000원",
+      "unitPrice": "40매 · 하늘 · 8개 (1개당 1,750원)",
+      "reviews": 7998,
+      "fit": "서류를 40매까지 끼워 정리하는 리클 클리어 파일 8개 묶음이에요.",
+      "con": "단점: 8개라 서류가 적으면 남음 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK97utVJ5U",
+      "img": "img/file-hopeoffice-recle-40x8.jpg",
+      "imgUrl": "https://harupick.github.io/img/file-hopeoffice-recle-40x8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "클리어파일",
+        "40매",
+        "8개"
+      ],
+      "band": "low",
+      "search": "희망사무포인트 리클 클리어 파일 40매 8개",
+      "meta": "리뷰 7,998개 · 40매 · 하늘 · 8개 (1개당 1,750원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "희망사무포인트 리클 클리어 파일 8개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK97utVJ5U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "8084916236",
+      "itemId": "23117287497"
+    },
+    {
+      "id": "pen-pilot-frixion-ball-3c",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "프릭션 볼 슬림 3색 볼펜 0.38mm, 펄핑크, 2개",
+      "brand": "프릭션",
+      "price": 8980,
+      "priceText": "8,980원",
+      "unitPrice": "3색 · 0.38mm · 2개 (1개당 4,490원)",
+      "reviews": 7212,
+      "fit": "지워지는 프릭션 볼 슬림 3색 볼펜(0.38mm) 펄핑크 2개예요.",
+      "con": "단점: 0.38mm 얇은 심이라 굵은 필기를 선호하면 아쉬움 · 패스: 0.5mm 굵기를 원하면",
+      "link": "https://link.coupang.com/a/jK99aUTCbA",
+      "img": "img/pen-pilot-frixion-ball-3c.jpg",
+      "imgUrl": "https://harupick.github.io/img/pen-pilot-frixion-ball-3c.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "프릭션",
+        "3색 볼펜",
+        "0.38mm"
+      ],
+      "band": "low",
+      "search": "프릭션 볼 슬림 3색 볼펜 0.38mm 펄핑크 2개",
+      "meta": "리뷰 7,212개 · 3색 · 0.38mm · 2개 (1개당 4,490원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "프릭션 볼 슬림 3색 볼펜 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK99aUTCbA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6171158559",
+      "itemId": "19668739950"
+    },
+    {
+      "id": "planner-motemote-tenminit-2",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "모트모트 텐미닛 플래너 100DAYS, 샤인피치, 2개",
+      "brand": "모트모트",
+      "price": 12340,
+      "priceText": "12,340원",
+      "unitPrice": "100DAYS · 샤인피치 · 2개 (1개당 6,170원)",
+      "reviews": 6721,
+      "fit": "하루 10분 단위로 계획을 쓰는 모트모트 텐미닛 플래너 100일 2개 세트예요.",
+      "con": "단점: 100일 분량 2개라 반년 이상 써야 함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK99Z6AN2G",
+      "img": "img/planner-motemote-tenminit-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/planner-motemote-tenminit-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "텐미닛 플래너",
+        "100DAYS",
+        "2개"
+      ],
+      "band": "low",
+      "search": "모트모트 텐미닛 플래너 100DAYS 샤인피치 2개",
+      "meta": "리뷰 6,721개 · 100DAYS · 샤인피치 · 2개 (1개당 6,170원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "모트모트 텐미닛 플래너 100DAYS 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK99Z6AN2G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1431728237",
+      "itemId": "23773342702"
+    }
+  ]
+}

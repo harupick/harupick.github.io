@@ -1,0 +1,744 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-25",
+  "category": {
+    "id": "pet",
+    "label": "반려동물",
+    "num": "15",
+    "sub": "배변패드·사료·고양이 간식·강아지 껌·탈취제 단위가격 비교",
+    "rel": null,
+    "guide": [
+      "반려견·반려묘 구분 — 고양이 캔·짜먹는 간식과 강아지 사료·껌은 대상 동물을 먼저 확인.",
+      "중량·단위가격 — 사료 1.2~5kg, 껌 60g×10개·1kg, 배변패드 50매×2의 1g·1매당 가격을 비교.",
+      "기능·보관 — 뼈/관절·장건강 기능성 사료는 성분을, 간식 120개·24캔은 보관 공간을 확인."
+    ],
+    "count": 12
+  },
+  "count": 12,
+  "order": [
+    "puppypad-tamsa-50x2",
+    "catsnack-temptations-mixup-75x5",
+    "catpuree-goodbalance-12x120",
+    "catcan-sajo-loveit-160x24",
+    "doggum-makopet-littledarling-60x10",
+    "dogfood-nutrena-health-12",
+    "dogtreat-sujee-beefslice-70x15",
+    "dogtreat-goodday-jerky-240",
+    "dogfood-drdooby-digest-5",
+    "dogfood-harim-bobiyak-34",
+    "doggum-superchew-1kg",
+    "petdeodor-cocobrown-baking-550x12"
+  ],
+  "items": [
+    {
+      "id": "puppypad-tamsa-50x2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "탐사 실속형 배변패드, 50개입, 2개",
+      "brand": "탐사",
+      "price": 17440,
+      "priceText": "17,440원",
+      "unitPrice": "50매 × 2개 (1매당 174원)",
+      "reviews": 199173,
+      "fit": "집에서 반려견 배변 훈련·실내 배변용으로 쓰는 탐사 실속형 패드 100매 묶음이에요.",
+      "con": "단점: 100매라 보관 공간이 필요하고 대형견엔 크기가 작음 · 패스: 대형 패드를 원하면",
+      "link": "https://link.coupang.com/a/jK9P18ez5o",
+      "img": "img/puppypad-tamsa-50x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/puppypad-tamsa-50x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배변패드",
+        "50매×2",
+        "강아지 용품"
+      ],
+      "band": "low",
+      "search": "탐사 실속형 강아지 배변패드 50개입 2개",
+      "meta": "리뷰 199,173개 · 50매 × 2개 (1매당 174원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "탐사 실속형 배변패드 50매 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9P18ez5o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7299719601",
+      "itemId": "19977611761"
+    },
+    {
+      "id": "catsnack-temptations-mixup-75x5",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "템테이션 고양이 믹스업 스낵, 혼합맛(닭고기/연어/체다치즈), 75g, 5개",
+      "brand": "템테이션",
+      "price": 12370,
+      "priceText": "12,370원",
+      "unitPrice": "75g × 5개 (10g당 330원)",
+      "reviews": 86217,
+      "fit": "고양이가 좋아하는 템테이션 믹스업 스낵 3가지 맛 75g 5개 묶음이에요.",
+      "con": "단점: 5개 묶음이라 간식 편식이 생길 수 있음 · 패스: 단일 맛 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jK9QXCIzy8",
+      "img": "img/catsnack-temptations-mixup-75x5.jpg",
+      "imgUrl": "https://harupick.github.io/img/catsnack-temptations-mixup-75x5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이 간식",
+        "75g×5",
+        "믹스"
+      ],
+      "band": "low",
+      "search": "템테이션 고양이 믹스업 스낵 75g 5개",
+      "meta": "리뷰 86,217개 · 75g × 5개 (10g당 330원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "템테이션 고양이 믹스업 스낵 75g 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9QXCIzy8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6810269534",
+      "itemId": "24430097854"
+    },
+    {
+      "id": "catpuree-goodbalance-12x120",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "굿밸런스 고양이 짜먹는 간식 플러스, 연어 + 치킨, 12g, 120개",
+      "brand": "굿밸런스",
+      "price": 30200,
+      "priceText": "30,200원",
+      "unitPrice": "12g × 120개 (10g당 210원)",
+      "reviews": 65910,
+      "fit": "고양이에게 한 개씩 짜 먹이는 굿밸런스 플러스 연어+치킨 12g 120개 대용량이에요.",
+      "con": "단점: 120개라 유통기한 안에 다 먹여야 함 · 패스: 소량 체험을 원하면",
+      "link": "https://link.coupang.com/a/jK9RQ3TjCm",
+      "img": "img/catpuree-goodbalance-12x120.jpg",
+      "imgUrl": "https://harupick.github.io/img/catpuree-goodbalance-12x120.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이 짜먹는 간식",
+        "120개",
+        "연어+치킨"
+      ],
+      "band": "mid",
+      "search": "굿밸런스 고양이 짜먹는 간식 플러스 연어 치킨 12g 120개",
+      "meta": "리뷰 65,910개 · 12g × 120개 (10g당 210원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "굿밸런스 고양이 짜먹는 간식 12g 120개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9RQ3TjCm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7105117822",
+      "itemId": "19790399785"
+    },
+    {
+      "id": "catcan-sajo-loveit-160x24",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "사조러브잇 고양이 레드라벨 간식캔, 혼합맛(흰살참치/맛살), 160g, 24개",
+      "brand": "사조",
+      "price": 19800,
+      "priceText": "19,800원",
+      "unitPrice": "160g × 24개 (10g당 52원)",
+      "reviews": 46158,
+      "fit": "흰살참치·맛살 혼합맛으로 밥과 함께 주는 사조 러브잇 고양이 간식캔 24개 묶음이에요.",
+      "con": "단점: 160g 대용량 캔 24개라 보관이 필요하고 습식만으로는 영양이 부족 · 패스: 85g 소형 캔을 원하면",
+      "link": "https://link.coupang.com/a/jK9SKyFGG4",
+      "img": "img/catcan-sajo-loveit-160x24.jpg",
+      "imgUrl": "https://harupick.github.io/img/catcan-sajo-loveit-160x24.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이 캔",
+        "160g×24",
+        "혼합맛"
+      ],
+      "band": "low",
+      "search": "사조 러브잇 고양이 레드라벨 간식캔 160g 24개",
+      "meta": "리뷰 46,158개 · 160g × 24개 (10g당 52원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "사조 러브잇 고양이 간식캔 160g 24개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9SKyFGG4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "35330985",
+      "itemId": "130979780"
+    },
+    {
+      "id": "doggum-makopet-littledarling-60x10",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "마코펫 리틀달링 강아지껌 6P, 치킨우유맛, 60g, 10개",
+      "brand": "마코펫",
+      "price": 7790,
+      "priceText": "7,790원",
+      "unitPrice": "60g × 10개 (10g당 130원)",
+      "reviews": 44898,
+      "fit": "치킨·우유맛으로 작은 강아지가 씹기 좋은 마코펫 리틀달링 껌 6P 10개 묶음이에요.",
+      "con": "단점: 소형견용 크기라 대형견에겐 작음 · 패스: 대형견용 덴탈껌을 원하면",
+      "link": "https://link.coupang.com/a/jK9TEU7Bw4",
+      "img": "img/doggum-makopet-littledarling-60x10.jpg",
+      "imgUrl": "https://harupick.github.io/img/doggum-makopet-littledarling-60x10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 껌",
+        "치킨우유맛",
+        "10개"
+      ],
+      "band": "low",
+      "search": "마코펫 리틀달링 강아지껌 6P 치킨우유맛 60g 10개",
+      "meta": "리뷰 44,898개 · 60g × 10개 (10g당 130원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "마코펫 리틀달링 강아지껌 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9TEU7Bw4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8595403612",
+      "itemId": "21718135227"
+    },
+    {
+      "id": "dogfood-nutrena-health-12",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "뉴트리나건강백서 강아지 기능성 사료, 뼈/관절강화, 1.2kg, 1개",
+      "brand": "뉴트리나",
+      "price": 9400,
+      "priceText": "9,400원",
+      "unitPrice": "1.2kg · 뼈/관절강화 (100g당 783원)",
+      "reviews": 43142,
+      "fit": "뼈와 관절이 신경 쓰이는 강아지에게 급여하는 뉴트리나 건강백서 1.2kg 사료예요.",
+      "con": "단점: 1.2kg 소용량이라 자주 사야 함 · 패스: 5~10kg 대용량 사료를 원하면",
+      "link": "https://link.coupang.com/a/jK9UBKA4aq",
+      "img": "img/dogfood-nutrena-health-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-nutrena-health-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 사료",
+        "뼈/관절",
+        "1.2kg"
+      ],
+      "band": "low",
+      "search": "뉴트리나 건강백서 강아지 기능성 사료 뼈 관절 1.2kg",
+      "meta": "리뷰 43,142개 · 1.2kg · 뼈/관절강화 (100g당 783원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "뉴트리나 건강백서 강아지 사료 1.2kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9UBKA4aq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "392378",
+      "itemId": "8536014540"
+    },
+    {
+      "id": "dogtreat-sujee-beefslice-70x15",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "더주스 수제의여왕 반려견을 위한 바른레시피 간식, 소고기슬라이스, 70g, 15개",
+      "brand": "더주스",
+      "price": 22000,
+      "priceText": "22,000원",
+      "unitPrice": "70g × 15개 (10g당 210원)",
+      "reviews": 42198,
+      "fit": "소고기 슬라이스를 수제 방식으로 만든 강아지 간식을 70g 15개 묶음으로 사는 구성이에요.",
+      "con": "단점: 15개 대용량이고 냉장 보관이 필요할 수 있음 · 패스: 단일 포장 소량을 원하면",
+      "link": "https://link.coupang.com/a/jK9Vx1K6RE",
+      "img": "img/dogtreat-sujee-beefslice-70x15.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogtreat-sujee-beefslice-70x15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 간식",
+        "소고기 슬라이스",
+        "15개"
+      ],
+      "band": "mid",
+      "search": "더주스 수제의여왕 강아지 바른레시피 소고기슬라이스 70g 15개",
+      "meta": "리뷰 42,198개 · 70g × 15개 (10g당 210원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "수제의여왕 강아지 소고기 슬라이스 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9Vx1K6RE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8595572766",
+      "itemId": "19790204742"
+    },
+    {
+      "id": "dogtreat-goodday-jerky-240",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "굿데이 강아지 건강한 육포, 1개, 240g, 닭가슴살말이 황태",
+      "brand": "굿데이",
+      "price": 9640,
+      "priceText": "9,640원",
+      "unitPrice": "240g · 닭가슴살말이 황태 (10g당 402원)",
+      "reviews": 38502,
+      "fit": "닭가슴살에 황태를 말아 만든 굿데이 강아지 건강한 육포 240g이에요.",
+      "con": "단점: 240g 1개라 소형견엔 오래 걸리고 황태 냄새가 있음 · 패스: 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jK9Wp59Djw",
+      "img": "img/dogtreat-goodday-jerky-240.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogtreat-goodday-jerky-240.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 육포",
+        "닭가슴살",
+        "240g"
+      ],
+      "band": "low",
+      "search": "굿데이 강아지 건강한 육포 240g 닭가슴살말이 황태",
+      "meta": "리뷰 38,502개 · 240g · 닭가슴살말이 황태 (10g당 402원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "굿데이 강아지 육포 240g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9Wp59Djw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9769975670",
+      "itemId": "3414066295"
+    },
+    {
+      "id": "dogfood-drdooby-digest-5",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "닥터도비 강아지 이지투다이제스트 기능성 사료, 장건강/유산균, 5kg, 1개",
+      "brand": "닥터도비",
+      "price": 26190,
+      "priceText": "26,190원",
+      "unitPrice": "5kg · 장건강/유산균 (100g당 524원)",
+      "reviews": 36220,
+      "fit": "장이 예민한 강아지를 위한 유산균·장건강 기능성 사료로, 5kg 한 포대 2.6만원대예요.",
+      "con": "단점: 5kg 한 포대라 소형견엔 유통기한이 길 수 있음 · 패스: 1~2kg 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jK9XjxPL8C",
+      "img": "img/dogfood-drdooby-digest-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-drdooby-digest-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 사료",
+        "장건강",
+        "5kg"
+      ],
+      "band": "mid",
+      "search": "닥터도비 강아지 이지투다이제스트 장건강 유산균 5kg",
+      "meta": "리뷰 36,220개 · 5kg · 장건강/유산균 (100g당 524원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "닥터도비 강아지 이지투다이제스트 5kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9XjxPL8C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5998144736",
+      "itemId": "29054181558"
+    },
+    {
+      "id": "dogfood-harim-bobiyak-34",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개",
+      "brand": "하림펫푸드",
+      "price": 29790,
+      "priceText": "29,790원",
+      "unitPrice": "3.4kg · 닭 (100g당 876원)",
+      "reviews": 34668,
+      "fit": "하림이 만든 밥이보약 강아지 기능성 사료 닭맛 3.4kg으로, 일반 건식사료보다 원료 비중이 높아요.",
+      "con": "단점: 100g당 876원으로 기본 사료보다 비쌈 · 패스: 가성비 건식사료를 찾으면",
+      "link": "https://link.coupang.com/a/jK9X8PYTu0",
+      "img": "img/dogfood-harim-bobiyak-34.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-harim-bobiyak-34.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 사료",
+        "하림",
+        "3.4kg"
+      ],
+      "band": "mid",
+      "search": "하림펫푸드 밥이보약 강아지 기능성 사료 닭 3.4kg",
+      "meta": "리뷰 34,668개 · 3.4kg · 닭 (100g당 876원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "하림 밥이보약 강아지 사료 3.4kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9X8PYTu0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7912980162",
+      "itemId": "2377178262"
+    },
+    {
+      "id": "doggum-superchew-1kg",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "슈퍼츄 강아지 일킬로그램 가득담은 껌, 혼합맛(오리/우유), 1kg, 1개",
+      "brand": "슈퍼츄",
+      "price": 18210,
+      "priceText": "18,210원",
+      "unitPrice": "1kg · 오리/우유 혼합맛 (10g당 182원)",
+      "reviews": 31906,
+      "fit": "오리·우유 혼합맛으로 1kg을 한 번에 사 두는 슈퍼츄 강아지 껌이에요.",
+      "con": "단점: 1kg 대용량이라 소형견엔 오래 걸림 · 패스: 소용량·개별 포장을 원하면",
+      "link": "https://link.coupang.com/a/jK9Y1L2mpU",
+      "img": "img/doggum-superchew-1kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/doggum-superchew-1kg.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지 껌",
+        "1kg",
+        "오리/우유"
+      ],
+      "band": "low",
+      "search": "슈퍼츄 강아지 일킬로그램 가득담은 껌 1kg",
+      "meta": "리뷰 31,906개 · 1kg · 오리/우유 혼합맛 (10g당 182원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "슈퍼츄 강아지 껌 1kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9Y1L2mpU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2155509062",
+      "itemId": "21400489558"
+    },
+    {
+      "id": "petdeodor-cocobrown-baking-550x12",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "코코브라운 반려동물 베이킹소다 탈취제 베이비파우더향, 550ml, 12개",
+      "brand": "코코브라운",
+      "price": 45980,
+      "priceText": "45,980원",
+      "unitPrice": "550ml × 12개 (10ml당 70원)",
+      "reviews": 22862,
+      "fit": "강아지·고양이 냄새를 베이킹소다와 베이비파우더향으로 잡는 탈취제 550ml 12개 묶음이에요.",
+      "con": "단점: 12개 대용량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK9ZSNExIO",
+      "img": "img/petdeodor-cocobrown-baking-550x12.jpg",
+      "imgUrl": "https://harupick.github.io/img/petdeodor-cocobrown-baking-550x12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "베이킹소다",
+        "탈취제",
+        "550ml×12"
+      ],
+      "band": "mid",
+      "search": "코코브라운 반려동물 베이킹소다 탈취제 베이비파우더향 550ml 12개",
+      "meta": "리뷰 22,862개 · 550ml × 12개 (10ml당 70원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코브라운 반려동물 탈취제 550ml 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9ZSNExIO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "175968",
+      "itemId": "28102977135"
+    }
+  ]
+}

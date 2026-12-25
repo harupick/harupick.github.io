@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://harupick.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-25T12:02:32+09:00",
+  "updatedAt": "2026-12-25T12:20:53+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -2099,6 +2099,642 @@
       "hotpack-livingsgongshik-foot-30": {
         "price": 9800,
         "reviews": 20970
+      },
+      "film-sinji-privacy-9h-2p": {
+        "price": 11340,
+        "reviews": 96868
+      },
+      "adapter-apple-20w-usbc": {
+        "price": 20990,
+        "reviews": 88898
+      },
+      "microsd-samsung-evoplus-256": {
+        "price": 31900,
+        "reviews": 34864
+      },
+      "keyboard-cox-ck420-mech": {
+        "price": 31580,
+        "reviews": 18159
+      },
+      "keyboard-logitech-k120": {
+        "price": 12900,
+        "reviews": 16861
+      },
+      "lancable-codeway-cat8-3m": {
+        "price": 9630,
+        "reviews": 19072
+      },
+      "keyboardset-qsen-mk210": {
+        "price": 15010,
+        "reviews": 4679
+      },
+      "powerstrip-swethome-4out-1m": {
+        "price": 9450,
+        "reviews": 2765
+      },
+      "lintremover-philips-gc026": {
+        "price": 12900,
+        "reviews": 43598
+      },
+      "nosetrimmer-panasonic-ergn30": {
+        "price": 14780,
+        "reviews": 16217
+      },
+      "vacuum-catchwell-thc1000": {
+        "price": 29900,
+        "reviews": 14676
+      },
+      "blender-uniq-unba9100": {
+        "price": 38900,
+        "reviews": 11329
+      },
+      "blender-philips-hr2602": {
+        "price": 35060,
+        "reviews": 6705
+      },
+      "heatingpad-hanil-hly802sj": {
+        "price": 27900,
+        "reviews": 6636
+      },
+      "clipper-joas-jc5000": {
+        "price": 30190,
+        "reviews": 4050
+      },
+      "haircap-parkjun-pgcp001": {
+        "price": 22410,
+        "reviews": 2751
+      },
+      "kettle-kitchenart-kk750hf": {
+        "price": 21900,
+        "reviews": 2633
+      },
+      "waterflosser-philips-hx3826": {
+        "price": 102580,
+        "reviews": 2421
+      },
+      "toothbrushsterilizer-hanssem-hs600": {
+        "price": 12800,
+        "reviews": 2176
+      },
+      "iron-shinil-sei-gy58a": {
+        "price": 37720,
+        "reviews": 1660
+      },
+      "kitchentowel-kleenex-12x2": {
+        "price": 20480,
+        "reviews": 108962
+      },
+      "capsule-dolcegusto-starbucks-12x4": {
+        "price": 30060,
+        "reviews": 84499
+      },
+      "trashbag-comet-large-100x5": {
+        "price": 11400,
+        "reviews": 40389
+      },
+      "cuttingboard-doble-antibac": {
+        "price": 17010,
+        "reviews": 29782
+      },
+      "gloves-mostpick-nitrile-3": {
+        "price": 10600,
+        "reviews": 27456
+      },
+      "drainstrainer-bluetrade-500": {
+        "price": 5000,
+        "reviews": 27398
+      },
+      "coffeefilter-komac-2y-100x4": {
+        "price": 8260,
+        "reviews": 22888
+      },
+      "ricestorage-locknlock-3": {
+        "price": 39330,
+        "reviews": 21090
+      },
+      "dishcloth-program-rainbow-20": {
+        "price": 62250,
+        "reviews": 20329
+      },
+      "tumbler-oslo-outback-350": {
+        "price": 19110,
+        "reviews": 14983
+      },
+      "fryingpan-locknlock-rosegold-28": {
+        "price": 21800,
+        "reviews": 14105
+      },
+      "saucepan-tamsa-ceramic-18": {
+        "price": 14070,
+        "reviews": 8008
+      },
+      "hairdye-miseenscene-hellobubble-4": {
+        "price": 29460,
+        "reviews": 200705
+      },
+      "shampoo-kerasys-perfume-980x15": {
+        "price": 78600,
+        "reviews": 138617
+      },
+      "cream-aestura-atobarrier-90": {
+        "price": 26830,
+        "reviews": 30432
+      },
+      "cleanser-drg-redblemish-200x3": {
+        "price": 36260,
+        "reviews": 30757
+      },
+      "hairwax-dashu-volume-curl-2": {
+        "price": 18500,
+        "reviews": 23819
+      },
+      "pact-abouttone-blurpowder-6": {
+        "price": 48310,
+        "reviews": 26398
+      },
+      "bodylotion-milkbaobab-500x3": {
+        "price": 29400,
+        "reviews": 24171
+      },
+      "eyeliner-tonymoly-backgel-3": {
+        "price": 20140,
+        "reviews": 23627
+      },
+      "shavinggel-gillette-fusion-195x3": {
+        "price": 16060,
+        "reviews": 21716
+      },
+      "aloe-touchme-soothing-550x2": {
+        "price": 7580,
+        "reviews": 17670
+      },
+      "suncream-cellfusion-laseruv-3": {
+        "price": 34880,
+        "reviews": 14917
+      },
+      "puppypad-tamsa-50x2": {
+        "price": 17440,
+        "reviews": 199173
+      },
+      "catsnack-temptations-mixup-75x5": {
+        "price": 12370,
+        "reviews": 86217
+      },
+      "catpuree-goodbalance-12x120": {
+        "price": 30200,
+        "reviews": 65910
+      },
+      "catcan-sajo-loveit-160x24": {
+        "price": 19800,
+        "reviews": 46158
+      },
+      "doggum-makopet-littledarling-60x10": {
+        "price": 7790,
+        "reviews": 44898
+      },
+      "dogfood-nutrena-health-12": {
+        "price": 9400,
+        "reviews": 43142
+      },
+      "dogtreat-sujee-beefslice-70x15": {
+        "price": 22000,
+        "reviews": 42198
+      },
+      "dogtreat-goodday-jerky-240": {
+        "price": 9640,
+        "reviews": 38502
+      },
+      "dogfood-drdooby-digest-5": {
+        "price": 26190,
+        "reviews": 36220
+      },
+      "dogfood-harim-bobiyak-34": {
+        "price": 29790,
+        "reviews": 34668
+      },
+      "doggum-superchew-1kg": {
+        "price": 18210,
+        "reviews": 31906
+      },
+      "petdeodor-cocobrown-baking-550x12": {
+        "price": 45980,
+        "reviews": 22862
+      },
+      "pen-jetstream-sxn150-40": {
+        "price": 34560,
+        "reviews": 22221
+      },
+      "sharpener-deli-5step-2": {
+        "price": 12760,
+        "reviews": 19806
+      },
+      "mechpencil-deli-guard-12": {
+        "price": 35020,
+        "reviews": 12243
+      },
+      "marker-monami-board-red-30": {
+        "price": 11460,
+        "reviews": 10572
+      },
+      "pencilcase-campus-zip-2": {
+        "price": 14910,
+        "reviews": 8657
+      },
+      "notebook-popofancy-campus-15": {
+        "price": 12150,
+        "reviews": 8336
+      },
+      "file-hopeoffice-recle-40x8": {
+        "price": 14000,
+        "reviews": 7998
+      },
+      "pen-pilot-frixion-ball-3c": {
+        "price": 8980,
+        "reviews": 7212
+      },
+      "planner-motemote-tenminit-2": {
+        "price": 12340,
+        "reviews": 6721
+      },
+      "facemask-blackyak-cool-3": {
+        "price": 16870,
+        "reviews": 10022
+      },
+      "socks-puma-cushion-10sets": {
+        "price": 88760,
+        "reviews": 9134
+      },
+      "capguard-cleanhat-10x2": {
+        "price": 9740,
+        "reviews": 8335
+      },
+      "facemask-9fx-cool": {
+        "price": 14300,
+        "reviews": 8264
+      },
+      "band-igozin-latex-2": {
+        "price": 5300,
+        "reviews": 8087
+      },
+      "gloves-adidas-velcro": {
+        "price": 11980,
+        "reviews": 7429
+      },
+      "yogamat-arif-nbr": {
+        "price": 13540,
+        "reviews": 6892
+      },
+      "golfball-volvik-v12-12": {
+        "price": 29080,
+        "reviews": 6765
+      },
+      "sunglasses-oklanz-q320": {
+        "price": 22800,
+        "reviews": 6643
+      },
+      "yogablock-daehan-eva-8": {
+        "price": 24100,
+        "reviews": 6368
+      },
+      "dumbbell-arif-octagon-18": {
+        "price": 28640,
+        "reviews": 5080
+      },
+      "ramen-nongshim-shin-20": {
+        "price": 13440,
+        "reviews": 449252
+      },
+      "banana-sumifru-12x3": {
+        "price": 12660,
+        "reviews": 291830
+      },
+      "soda-narangd-zero-245x60": {
+        "price": 21000,
+        "reviews": 251973
+      },
+      "yogurt-maeilbio-greek-400x3": {
+        "price": 8910,
+        "reviews": 251643
+      },
+      "mayo-ottogi-gold-500": {
+        "price": 5010,
+        "reviews": 214783
+      },
+      "almond-blue-diamond-unsweet-40": {
+        "price": 105800,
+        "reviews": 182955
+      },
+      "rice-hetbahn-brown-130x72": {
+        "price": 59990,
+        "reviews": 164280
+      },
+      "ssamjang-chungjungone-200x10": {
+        "price": 11730,
+        "reviews": 164075
+      },
+      "noodle-ottogi-somyeon-3x3": {
+        "price": 24600,
+        "reviews": 149077
+      },
+      "coffee-lucassnine-doubleshot-50x3": {
+        "price": 48550,
+        "reviews": 90608
+      },
+      "snack-margaret-176x2": {
+        "price": 3600,
+        "reviews": 96878
+      },
+      "snack-crown-butterwaffle-135x8": {
+        "price": 12960,
+        "reviews": 66695
+      },
+      "rollbag-cleanlab-xs-500-2": {
+        "price": 9360,
+        "reviews": 71931
+      },
+      "wrap-glad-pressseal-21-6": {
+        "price": 42010,
+        "reviews": 55357
+      },
+      "tumbler-locknlock-metro-mint-475-2": {
+        "price": 33800,
+        "reviews": 30066
+      },
+      "paperfoil-cleanlab-20-3": {
+        "price": 6850,
+        "reviews": 14785
+      },
+      "zipperbag-program-xl-10": {
+        "price": 24000,
+        "reviews": 11515
+      },
+      "slicer-locknlock-veg-gray": {
+        "price": 7280,
+        "reviews": 8678
+      },
+      "dishes-erato-creamono-12p-3": {
+        "price": 44040,
+        "reviews": 8558
+      },
+      "cable-homeplanet-usbc-2m-5": {
+        "price": 7990,
+        "reviews": 117636
+      },
+      "lenswipe-carlzeiss-600": {
+        "price": 38730,
+        "reviews": 26371
+      },
+      "earbuds-galaxy-buds4pro-black": {
+        "price": 319390,
+        "reviews": 8636
+      },
+      "pcstand-sujicnl-basic-gray": {
+        "price": 9250,
+        "reviews": 6186
+      },
+      "joycon-hssw506-orange-lime": {
+        "price": 24900,
+        "reviews": 4898
+      },
+      "hub-iptime-h8005": {
+        "price": 12560,
+        "reviews": 3521
+      },
+      "dock-nextu-852dcu3": {
+        "price": 25300,
+        "reviews": 2683
+      },
+      "speaker-ashton-at1000k": {
+        "price": 65500,
+        "reviews": 1606
+      },
+      "laminatingfilm-loadmail-a4-400": {
+        "price": 30240,
+        "reviews": 19853
+      },
+      "tape-monstergel-silicon-20": {
+        "price": 128340,
+        "reviews": 9983
+      },
+      "marker-monami-round-black-72": {
+        "price": 38940,
+        "reviews": 8583
+      },
+      "notebook-popofancy-campus-4": {
+        "price": 10550,
+        "reviews": 7217
+      },
+      "stationeryset-sanrio-mymelody-4": {
+        "price": 9600,
+        "reviews": 7086
+      },
+      "pencil-tukobi-triangle-b-144": {
+        "price": 35560,
+        "reviews": 6647
+      },
+      "pen-javapen-office-108": {
+        "price": 27170,
+        "reviews": 4788
+      },
+      "album-madstamp-kitsch-30": {
+        "price": 11380,
+        "reviews": 4559
+      },
+      "safe-pokemon-auto-red": {
+        "price": 15780,
+        "reviews": 4433
+      },
+      "paintbynumber-playerbout-retro": {
+        "price": 11510,
+        "reviews": 4409
+      },
+      "pencil-staedtler-925-15-3": {
+        "price": 8920,
+        "reviews": 3391
+      },
+      "sticky-postit-654-10": {
+        "price": 13100,
+        "reviews": 2867
+      },
+      "tray-sysmax-el3-3tier": {
+        "price": 10720,
+        "reviews": 2121
+      },
+      "tomato-gomgom-cherry-2kg-3": {
+        "price": 28830,
+        "reviews": 410466
+      },
+      "cabbage-albae-gi-5": {
+        "price": 9410,
+        "reviews": 405273
+      },
+      "milk-lacfree-mini-125-144": {
+        "price": 92880,
+        "reviews": 191920
+      },
+      "soysauce-haetsal-jin-500-2": {
+        "price": 5010,
+        "reviews": 158859
+      },
+      "sikhye-neurin-1l-12": {
+        "price": 34210,
+        "reviews": 147778
+      },
+      "tuna-dongwon-chili-250-36": {
+        "price": 117860,
+        "reviews": 145451
+      },
+      "apple-gosan-15kg-4": {
+        "price": 51200,
+        "reviews": 142344
+      },
+      "bulgogi-gomgom-1kg-2": {
+        "price": 28900,
+        "reviews": 139627
+      },
+      "oystersauce-leekumkee-2kg-2": {
+        "price": 19800,
+        "reviews": 113463
+      },
+      "mealkit-mychef-millefeuille-2": {
+        "price": 33520,
+        "reviews": 75473
+      },
+      "doenjang-chungjungwon-1kg-2": {
+        "price": 9660,
+        "reviews": 72270
+      },
+      "coffee-starbucks-dark-mix-50": {
+        "price": 13210,
+        "reviews": 38404
+      },
+      "kimchi-jongga-chonggak-5kg": {
+        "price": 42670,
+        "reviews": 73078
+      },
+      "mask-mima-kf94-adult-5": {
+        "price": 31450,
+        "reviews": 25465
+      },
+      "phosphatidylserine-drrutem": {
+        "price": 18010,
+        "reviews": 21193
+      },
+      "protein-flymil-choco-630": {
+        "price": 25780,
+        "reviews": 5038
+      },
+      "toothbrushsterilizer-homeplanet-uvc": {
+        "price": 13200,
+        "reviews": 3760
+      },
+      "massager-omron-hvf022-2": {
+        "price": 103500,
+        "reviews": 1932
+      },
+      "carheadrest-mayton-brown-4": {
+        "price": 22500,
+        "reviews": 12033
+      },
+      "badminton-prospecs-primary300-3": {
+        "price": 91410,
+        "reviews": 12560
+      },
+      "compound-bullsone-3step-mini-4": {
+        "price": 14400,
+        "reviews": 11599
+      },
+      "waterwax-bullsone-hybrid-600": {
+        "price": 4830,
+        "reviews": 9976
+      },
+      "carfilter-hana-pm25-hf15-5": {
+        "price": 17760,
+        "reviews": 8722
+      },
+      "rustremover-mas-4": {
+        "price": 27750,
+        "reviews": 8283
+      },
+      "steeringcover-todd-silicon-black": {
+        "price": 8020,
+        "reviews": 6855
+      },
+      "kickboard-mikou-kids-led": {
+        "price": 31900,
+        "reviews": 5595
+      },
+      "backpack-nike-brasilia-mini": {
+        "price": 38220,
+        "reviews": 3339
+      },
+      "waterproofpouch-sinji-ipx8-black": {
+        "price": 11900,
+        "reviews": 3110
+      },
+      "gloves-adidas-running": {
+        "price": 15730,
+        "reviews": 2631
+      },
+      "bikecover-funfunny-2": {
+        "price": 5610,
+        "reviews": 2254
+      },
+      "wristguard-zamst-wraplab-2": {
+        "price": 39920,
+        "reviews": 6030
+      },
+      "yogamat-tratac-tpe-reversible": {
+        "price": 15200,
+        "reviews": 2431
+      },
+      "socks-dubalro-lock-fake-12": {
+        "price": 8900,
+        "reviews": 34945
+      },
+      "socks-basealpha-halfgolji-10": {
+        "price": 9000,
+        "reviews": 24112
+      },
+      "socks-roji-color-mid-10": {
+        "price": 9460,
+        "reviews": 11147
+      },
+      "socks-basealpha-silicon-ankle-10": {
+        "price": 10520,
+        "reviews": 9698
+      },
+      "umbrella-simplebasic-auto-long": {
+        "price": 9900,
+        "reviews": 15095
+      },
+      "umbrella-dubalro-uv-3fold": {
+        "price": 9100,
+        "reviews": 10442
+      },
+      "carrier-brighton-v-hard": {
+        "price": 43900,
+        "reviews": 15854
+      },
+      "hairtie-cheonsasonyeo-elastic": {
+        "price": 4500,
+        "reviews": 6854
+      },
+      "headband-sband": {
+        "price": 4800,
+        "reviews": 8229
+      },
+      "socks-dubalro-sneaker-ankle-10": {
+        "price": 8900,
+        "reviews": 6030
+      },
+      "socks-dubalro-golji-mid-10": {
+        "price": 9300,
+        "reviews": 6579
+      },
+      "neckwarmer-tightend-hoodie": {
+        "price": 9900,
+        "reviews": 6221
       }
     }
   }

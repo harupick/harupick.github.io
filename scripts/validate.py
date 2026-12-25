@@ -1418,8 +1418,8 @@ def check_site(rep: Report, data: dict):
         if dom_sits.get(k, 0) != exp_sits.get(k, 0) or dom_sits.get(k, 0) <= 0:
             rep.err(f"v15_1_cat: DOM data-sit count mismatch for '{k}': dom={dom_sits.get(k, 0)} data={exp_sits.get(k, 0)}")
     live_cat_n = sum(1 for v in dom_cats.values() if v > 0)
-    if not (12 <= live_cat_n <= 13):
-        rep.err(f"v15_1_cat: expected 12~13 live categories in #catSheet (DOM has {live_cat_n})")
+    if not (17 <= live_cat_n <= 18):
+        rep.err(f"v15_1_cat: expected 17~18 live categories in #catSheet (DOM has {live_cat_n})")
     cat_keys = sorted(c["id"] for c in data["categories"])
     if sorted(dom_cats.keys()) != cat_keys:
         rep.err(f"v15_1_cat: CATS keys must cover all data categories: dom={sorted(dom_cats.keys())} data={cat_keys}")
@@ -1443,7 +1443,7 @@ def check_site(rep: Report, data: dict):
            "처음 오셨나요?: 30초 안내 보기·오늘의 맞대결 / 하루픽 소식·문의: 텔레그램·리틀리·고객센터·PC↔모바일 토글) · "
            "카테고리 목록 0 (타일·상황 칩·카테고리 라벨 0) · "
            "#catSheet = 쇼핑 탐색 전용 시트 (상황별 빠른 선택 4칩 원룸·자취/책상·사무실/캠핑·차박/부모님 선물 → gotoSitChip + "
-           "분야별 2열 타일 13개 아이콘·이름·N종·→ → gotoCategory + 하단 고정 CTA 전체 120종 /all/ · ESC/×/배경 닫힘) · "
+           "분야별 2열 타일 18개(쇼핑 17 + info) 아이콘·이름·N종·→ → gotoCategory + 하단 고정 CTA 전체 N종 /all/ · ESC/×/배경 닫힘) · "
            "실카운트 = DOM data-cat/data-sit 실시간 계산 (하드코딩 0)")
 
     # v15: 베스트 상품 TOP 10 실시간 랭킹 엔진(실데이터 + KST 정각 순환) + 베스트 탭 동기화 + Shared element 전환 보호
@@ -1452,17 +1452,17 @@ def check_site(rep: Report, data: dict):
         "function computeTop10Ids(", "function renderTop10(", "function top10RankAt(", "function top10BoardAt(",
         "function top10BaseScore(", "function kstNow(", "function hashUnit(", "function top10MetaAt(", "function setTop10Meta(",
         "function top10SlotNow(", "window.hpTop10Engine",
-        "const TOP10_MIN_REVIEWS = 3000;", "const TOP10_COUNT = 10;", "const TOP10_JITTER = 6;",
+        "const TOP10_MIN_REVIEWS = 3000;", "const TOP10_COUNT = 10;", "const TOP10_SLOT_MIN = 10;", "const TOP10_JITTER = 4;",
         "window.hpTop10", 'a.className = "v12-rank"', 'a.dataset.rank = String(i + 1)', 'a.dataset.topId = id',
-        'no.textContent = String(i + 1)', 'rv.textContent = "리뷰 " + commaNum(rev) + "개"',
+        'no.textContent = String(i + 1)', 'function top10Evidence(', 'sp.textContent = ev.text;', 'v12-rank-ev is-',
         'src.querySelector("a.p-detail")',
         'v12-rank-delta ', 'it.delta.cls', 'it.delta.text', '"is-up"', '"is-down"', '"is-new"', '"is-same"',
-        '"▲"', '"▼"', '"NEW"', '"—"', 'v15-live-dot', '":00 기준 · 매시간 갱신"',
+        '"▲"', '"▼"', '"NEW"', '"—"', 'v15-live-dot', ' 기준 · 10분마다 갱신', 'String(mi).padStart(2, "0")',
         'if(hpTop10Slot !== top10SlotNow()) renderTop10();',
         'let dealDrops = new Map();', 'let dealReviewUp = new Map();',
-        'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'Math.min(6, (Number(up.up) || 0) / 3000)',
+        'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'if(hasToss) score += 2;', 'top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)',
         'hashUnit(l.id + ":" + s) * TOP10_JITTER',
-        'cloneCard(it.id, { rank: i + 1, delta: it.delta })',
+        'cloneCard(it.id, { rank: i + 1, delta: it.delta, evidence: it.evidence })',
         'setTop10Meta(meta, metaText);', 'setTop10Meta(bestMeta, metaText);',
         'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
         "hp-shared-img", "startViewTransition", "view-transition-name",
@@ -1477,10 +1477,10 @@ def check_site(rep: Report, data: dict):
             rep.err(f"top10_vt: old static TOP 10 hook still present: {gone}")
     if not re.search(r'<h2 id="homeBestTitle">베스트 상품 TOP 10</h2>', index_text):
         rep.err("top10_vt: #homeBestTitle must read '베스트 상품 TOP 10'")
-    if not re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:00 기준 · 매시간 갱신</p>', index_text):
-        rep.err("top10_vt: #homeBestMeta static fallback must carry live dot + 'M/D HH:00 기준 · 매시간 갱신'")
-    if not re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:00 기준 · 매시간 갱신</span>', index_text):
-        rep.err("top10_vt: #v12Top10Meta static fallback must carry live dot + 'M/D HH:00 기준 · 매시간 갱신'")
+    if not re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</p>', index_text):
+        rep.err("top10_vt: #homeBestMeta static fallback must carry live dot + 'M/D HH:M0 기준 · 10분마다 갱신'")
+    if not re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</span>', index_text):
+        rep.err("top10_vt: #v12Top10Meta static fallback must carry live dot + 'M/D HH:M0 기준 · 10분마다 갱신'")
 
     # v15 실시간 TOP 10 랭킹 엔진 — Python 동일식 재현(24시간 창): 10개 카테고리 중복 0 · KST 정각 순위 변동 · 할인/리뷰증가 가산 반영
     ad_pool = [p for p in data["products"]
@@ -1516,8 +1516,8 @@ def check_site(rep: Report, data: dict):
         sc = math.log10(max(p["reviews"], 1)) * 10
         if p["id"] in ph_drops:
             sc += 4 + ph_drops[p["id"]] * 0.6
-        if p["id"] in ph_ups:
-            sc += min(6, ph_ups[p["id"]] / 3000)
+        if builder.toss_active(p):
+            sc += 2
         return sc
 
     def _v15_rank(slot):
@@ -1529,34 +1529,32 @@ def check_site(rep: Report, data: dict):
             if cur is None or b > cur[1] + 1e-9 or (abs(b - cur[1]) <= 1e-9 and (
                     p["reviews"] > cur[2] or (p["reviews"] == cur[2] and p["id"] < cur[0]))):
                 by[c] = (p["id"], b, p["reviews"])
-        rows = [(pid, b + _v15_hash_unit(f"{pid}:{slot}") * 6) for pid, b, _ in by.values()]
+        rows = [(pid, b + _v15_hash_unit(f"{pid}:{slot}") * 4) for pid, b, _ in by.values()]
         rows.sort(key=lambda x: (-x[1], x[0]))
         return [r[0] for r in rows]
 
-    base_slot = 20000 * 24 + 9   # 임의 KST 기준 시각 — 24시간 창의 상대 슬롯 비교
+    base_slot = 20000 * 144 + 9   # 임의 KST 기준 시각 — 24시간(10분 슬롯 144개) 창의 상대 슬롯 비교
     v15_rank_changes, v15_new_entries = 0, 0
-    for off in range(24):
+    for off in range(144):
         cur_ids = _v15_rank(base_slot + off)[:10]
         prev_ids = _v15_rank(base_slot + off - 1)[:10]
         if len(cur_ids) != 10 or len(set(cur_ids)) != 10:
-            rep.err(f"top10_live: hour {off} TOP 10 must have 10 unique products (got {cur_ids})")
+            rep.err(f"top10_live: slot {off} TOP 10 must have 10 unique products (got {cur_ids})")
         if len({p["cat"] for p in ad_pool if p["id"] in cur_ids}) != 10:
-            rep.err(f"top10_live: hour {off} TOP 10 must cover 10 distinct categories")
+            rep.err(f"top10_live: slot {off} TOP 10 must cover 10 distinct categories")
         v15_rank_changes += sum(1 for i, pid in enumerate(cur_ids) if pid not in prev_ids or prev_ids.index(pid) != i)
         v15_new_entries += sum(1 for pid in cur_ids if pid not in prev_ids)
     if v15_rank_changes == 0:
-        rep.err("top10_live: KST hourly rotation produced zero rank changes across 24 hours")
+        rep.err("top10_live: KST 10-min slot rotation produced zero rank changes across 24 hours")
     if v15_new_entries == 0:
-        rep.err("top10_live: no NEW entries appeared across 24 hours of rotation")
+        rep.err("top10_live: no NEW entries appeared across 24 hours of 10-min rotation")
     if ph_drops and not any(p["id"] in ph_drops for p in ad_pool):
         rep.err("top10_live: price-history drops exist but no ad_pool product received the discount bonus")
-    if ph_ups and not any(p["id"] in ph_ups for p in ad_pool):
-        rep.err("top10_live: price-history review growth exists but no ad_pool product received the review-delta bonus")
     top10_ids = _v15_rank(base_slot)[:10]
-    rep.ok("top10_vt: 베스트 상품 TOP 10 v15 실시간 — 카테고리 대표 10종(리뷰 3,000+ 실수치) + price-history 실제 할인율·리뷰증가 가산 "
-           f"+ KST 정각 시드 미세 순환({ph_dates[-1] if ph_dates else 'n/a'} 스냅샷 · 할인 {len(ph_drops)}종 · 리뷰증가 {len(ph_ups)}종) · "
-           f"임의 시각 기준 TOP 10 = {', '.join(top10_ids)} · 24시간 창 순위 변동 {v15_rank_changes}건/NEW 진입 {v15_new_entries}건 · 10개 카테고리 중복 0 · "
-           "▲/▼/NEW/— 배지 + live dot + 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 정각 갱신 · "
+    rep.ok("top10_vt: 베스트 상품 TOP 10 v19 실시간 — 카테고리 대표 10종(리뷰 3,000+ 후보 · 카테고리당 1종) + price-history 실할인·토스 비교 가능 가산 "
+           f"+ KST 10분 슬롯 시드 미세 순환({ph_dates[-1] if ph_dates else 'n/a'} 스냅샷 · 할인 {len(ph_drops)}종 · 토스 {sum(1 for p in ad_pool if builder.toss_active(p))}종) · "
+           f"임의 시각 기준 TOP 10 = {', '.join(top10_ids)} · 24시간 144슬롯 순위 변동 {v15_rank_changes}건/NEW 진입 {v15_new_entries}건 · 10개 카테고리 중복 0 · "
+           "▲/▼/NEW/— 배지 + live dot + 'M/D HH:M0 기준 · 10분마다 갱신' · 60초 인터벌 10분 슬롯 자동 전환 · "
            "베스트 탭 #bestView 같은 10종 rank/변동 배지 동기화 + shared element view transition "
            "(hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), reduced-motion disabled, hp-fade-in .18s) hooks present")
 
@@ -2083,9 +2081,9 @@ def check_v18(rep: Report, data: dict):
     products_n = len(data["products"])
     info_n = len(data["info"])
 
-    # 1) 상품 수 통일 — 광고 상품 301종 (정보 4편과 섞인 221/217 표기 제거)
-    if products_n != 301 or info_n != 4:
-        rep.err(f"v18_count: expected 301 products + 4 info (found {products_n} + {info_n})")
+    # 1) 상품 수 통일 — 광고 상품 460종 (v19에서 301→460 · 정보 4편과 섞인 221/217 표기 제거)
+    if products_n != 460 or info_n != 4:
+        rep.err(f"v18_count: expected 460 products + 4 info (found {products_n} + {info_n})")
     for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종</span>',
                  'if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";',
                  'if(resultCount) resultCount.textContent = "총 " + visible + "건";',
@@ -2196,7 +2194,155 @@ def check_v18(rep: Report, data: dict):
            "+ 카테고리 오분류 3종 이동(멀티탭→digital · 스팀다리미→cleaning · 요가매트→health) + 2026-12-25 스냅샷 301종")
 
 
+def check_v19(rep: Report, data: dict):
+    """v19 — Wave3-E+4-F 159종 병합(301→460) + 신규 5개 카테고리 + TOP 10 10분 갱신·산정 기준 재정립."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    products_n = len(data["products"])
+    info_n = len(data["info"])
+    cats = data["categories"]
+
+    # 1) 460종 + info 4편 + 쇼핑 카테고리 17개(+ info = 18)
+    if products_n != 460 or info_n != 4:
+        rep.err(f"v19_count: expected 460 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 460, "info": 4, "total": 464, "categories": 18}:
+        rep.err(f"v19_count: unexpected counts {data.get('counts')}")
+    want_new = {"appliance": "생활가전·헤어케어", "beauty": "뷰티·헤어·바디", "pet": "반려동물",
+                "stationery": "문구·오피스", "sports": "스포츠·레저·홈트"}
+    for cid, lab in want_new.items():
+        c = next((x for x in cats if x["id"] == cid), None)
+        if not c:
+            rep.err(f"v19_cat: new category missing in data/products.json: {cid}")
+            continue
+        if c.get("label") != lab:
+            rep.err(f"v19_cat: {cid} label must be {lab!r} (found {c.get('label')!r})")
+        if not c.get("num") or not c.get("sub") or len(c.get("guide") or []) != 3:
+            rep.err(f"v19_cat: {cid} must carry num/sub/guide(3)")
+        if c.get("count", 0) <= 0:
+            rep.err(f"v19_cat: {cid} count must be > 0")
+    if len(cats) != 18 or cats[-1]["id"] != "info":
+        rep.err(f"v19_cat: data categories must be 18 entries ending with info (found {len(cats)})")
+    if sum(1 for p in data["products"] if p["cat"] in want_new) != 55:
+        rep.err("v19_cat: expected 55 new products across the 5 new categories")
+
+    # 2) index.html CATS · CAT_ICON 에 신규 5개 등록
+    for cid, lab in want_new.items():
+        if f'{{ key:"{cid}", name:"{lab}"' not in idx:
+            rep.err(f"v19_cat: CATS entry missing for {cid} ({lab})")
+        if f"    {cid}: '<svg" not in idx:
+            rep.err(f"v19_cat: CAT_ICON entry missing for {cid}")
+    m = re.search(r"const CATS = \[(.*?)\];", idx, re.S)
+    if not m or len(re.findall(r"\{ key:\"", m.group(1))) != 18:
+        rep.err("v19_cat: CATS must carry 18 entries (17 shopping + info)")
+
+    # 3) TOP 10 — 10분 슬롯 갱신 + 산정 기준 재정립 + 리뷰 1위 배지 제거 + 실제 근거 한 줄
+    for need in ("const TOP10_SLOT_MIN = 10;",
+                 "const TOP10_JITTER = 4;",
+                 "Date.UTC(y, mo - 1, d, h, mi) / 600000",
+                 "const t = new Date(slot * 600000);",
+                 "mi = t.getUTCMinutes();",
+                 " 기준 · 10분마다 갱신\";",
+                 "if(hpTop10Slot !== top10SlotNow()) renderTop10();",
+                 "function top10Evidence(rev, hasDrop, hasToss){",
+                 'if(rev !== null && rev !== undefined) ev.push({ cls: "rev", text: "리뷰 " + commaNum(rev) + "개" });',
+                 'if(hasDrop) ev.push({ cls: "deal", text: "할인 확인" });',
+                 'if(hasToss) ev.push({ cls: "toss", text: "쿠팡+토스" });',
+                 "if(hasToss) score += 2;",
+                 "const hasToss = !!c.querySelector(\"a.store-btn.toss\");",
+                 "top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)",
+                 'sp.className = "v12-rank-rev v12-rank-ev is-" + ev.cls;',
+                 "const TOP10_MIN_REVIEWS = 3000;",
+                 "const TOP10_COUNT = 10;"):
+        if need not in idx:
+            rep.err(f"v19_top10: missing hook: {need}")
+    if "매시간 갱신" in idx:
+        rep.err("v19_top10: old '매시간 갱신' label must be removed (now '10분마다 갱신')")
+    if "리뷰 1위" in idx or "가장 저렴" in idx or "applyCategoryAwards" in idx:
+        rep.err("v19_top10: misleading '리뷰 1위'/'가장 저렴' award badges must be removed")
+    if re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</p>', idx) is None:
+        rep.err("v19_top10: #homeBestMeta static fallback must read 'M/D HH:M0 기준 · 10분마다 갱신'")
+    if re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</span>', idx) is None:
+        rep.err("v19_top10: #v12Top10Meta static fallback must read 'M/D HH:M0 기준 · 10분마다 갱신'")
+
+    # 4) Python 동일식 재현 — 10분 슬롯 144개 창: 10개 분야 다양성 · 미세 회전 · 극단적 역전 0
+    ad_pool = [p for p in data["products"]
+               if p.get("kind") == "ad" and p.get("cat") and p.get("cat") != "info"
+               and isinstance(p.get("reviews"), (int, float)) and p["reviews"] >= 3000]
+    ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
+    ph_dates = sorted(ph.get("dates") or [])
+    ph_drops = {}
+    if len(ph_dates) >= 2:
+        h_cur = ph["history"].get(ph_dates[-1], {})
+        h_prev = ph["history"].get(ph_dates[-2], {})
+        for pid, cur_v in h_cur.items():
+            prev_v = h_prev.get(pid)
+            if not isinstance(prev_v, dict) or not isinstance(cur_v, dict):
+                continue
+            np_, pp_ = cur_v.get("price"), prev_v.get("price")
+            if isinstance(np_, (int, float)) and isinstance(pp_, (int, float)) and np_ < pp_:
+                ph_drops[pid] = (pp_ - np_) / pp_ * 100
+
+    def _v19_hash_unit(s_):
+        h = 2166136261
+        for ch in s_:
+            h = ((h ^ ord(ch)) * 16777619) & 0xFFFFFFFF
+        h = (h ^ (h >> 13)) & 0xFFFFFFFF
+        h = (h * 0x5BD1E995) & 0xFFFFFFFF
+        h = (h ^ (h >> 15)) & 0xFFFFFFFF
+        return h / 4294967295.0
+
+    def _v19_base(p):
+        sc = math.log10(max(p["reviews"], 1)) * 10
+        if p["id"] in ph_drops:
+            sc += 4 + ph_drops[p["id"]] * 0.6
+        if builder.toss_active(p):
+            sc += 2
+        return sc
+
+    def _v19_rank(slot_):
+        by = {}
+        for p in ad_pool:
+            b = _v19_base(p)
+            c = p["cat"]
+            cur = by.get(c)
+            if cur is None or b > cur[1] + 1e-9 or (abs(b - cur[1]) <= 1e-9 and (
+                    p["reviews"] > cur[2] or (p["reviews"] == cur[2] and p["id"] < cur[0]))):
+                by[c] = (p["id"], b, p["reviews"])
+        rows = [(pid, b + _v19_hash_unit(f"{pid}:{slot_}") * 4) for pid, b, _ in by.values()]
+        rows.sort(key=lambda x: (-x[1], x[0]))
+        return [r[0] for r in rows]
+
+    rev_by_id = {p["id"]: p["reviews"] for p in ad_pool}
+    base_slot = 20000 * 144 + 9
+    changes, news, seen_members = 0, 0, set()
+    for off in range(144):
+        cur_ids = _v19_rank(base_slot + off)[:10]
+        prev_ids = _v19_rank(base_slot + off - 1)[:10]
+        seen_members.update(cur_ids)
+        if len(cur_ids) != 10 or len(set(cur_ids)) != 10:
+            rep.err(f"v19_top10: slot {off} TOP 10 must have 10 unique products")
+        if len({p["cat"] for p in ad_pool if p["id"] in cur_ids}) != 10:
+            rep.err(f"v19_top10: slot {off} TOP 10 must cover 10 distinct categories")
+        if rev_by_id[cur_ids[0]] < 100000:
+            rep.err(f"v19_top10: slot {off} 1위 must be a verified top-review product (극단적 역전 방지)")
+        changes += sum(1 for i, pid in enumerate(cur_ids) if pid not in prev_ids or prev_ids.index(pid) != i)
+        news += sum(1 for pid in cur_ids if pid not in prev_ids)
+    if changes == 0:
+        rep.err("v19_top10: 10-min slot micro rotation produced zero rank changes across 24 hours")
+    if news == 0:
+        rep.err("v19_top10: no NEW entries appeared across 24 hours of 10-min rotation")
+    if len(seen_members) > 13:
+        rep.err(f"v19_top10: rotation must stay within verified top categories (saw {len(seen_members)} distinct members)")
+
+    rep.ok(f"v19 (Wave3-E+4-F): products={products_n} + info={info_n} = total 464 · categories 18 (쇼핑 17 + info) · "
+           "신규 5개 카테고리(appliance 12 · beauty 11 · pet 12 · stationery 9 · sports 11 = 55종) + "
+           "TOP 10 재정립(리뷰 3,000+ 카테고리 대표 10종 · log10 리뷰 + 실할인 + 토스 가산 + 10분 슬롯 미세 회전 jitter 4 · "
+           "24시간 144슬롯 변동 %d건/NEW %d건/노출 후보 %d종 · 10개 분야 중복 0) + "
+           "'M/D HH:M0 기준 · 10분마다 갱신' · 60초 인터벌 10분 슬롯 자동 전환 · "
+           "'리뷰 1위'/'가장 저렴' 배지 제거 + 실제 근거 한 줄(리뷰 N개 · 할인 확인 · 쿠팡+토스)" % (changes, news, len(seen_members)))
+
+
 def main() -> int:
+
 
     rep = Report()
     try:
@@ -2209,6 +2355,7 @@ def main() -> int:
     check_pwa(rep)
     check_v17(rep)
     check_v18(rep, data)
+    check_v19(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

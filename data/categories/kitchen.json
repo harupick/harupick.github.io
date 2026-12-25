@@ -14,9 +14,9 @@
       "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
       "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
     ],
-    "count": 25
+    "count": 44
   },
-  "count": 25,
+  "count": 44,
   "order": [
     "airfryer-oyeah",
     "ricecooker-cuckoo",
@@ -42,7 +42,26 @@
     "tumbler-cleana-onetouch-500",
     "wok-kitchenart-induction-28",
     "microwave-magicchef-memgw20u",
-    "airfryer-zilec-oven-18l"
+    "airfryer-zilec-oven-18l",
+    "kitchentowel-kleenex-12x2",
+    "capsule-dolcegusto-starbucks-12x4",
+    "trashbag-comet-large-100x5",
+    "cuttingboard-doble-antibac",
+    "gloves-mostpick-nitrile-3",
+    "drainstrainer-bluetrade-500",
+    "coffeefilter-komac-2y-100x4",
+    "ricestorage-locknlock-3",
+    "dishcloth-program-rainbow-20",
+    "tumbler-oslo-outback-350",
+    "fryingpan-locknlock-rosegold-28",
+    "saucepan-tamsa-ceramic-18",
+    "rollbag-cleanlab-xs-500-2",
+    "wrap-glad-pressseal-21-6",
+    "tumbler-locknlock-metro-mint-475-2",
+    "paperfoil-cleanlab-20-3",
+    "zipperbag-program-xl-10",
+    "slicer-locknlock-veg-gray",
+    "dishes-erato-creamono-12p-3"
   ],
   "items": [
     {
@@ -1469,6 +1488,1106 @@
       ],
       "productId": "8493338943",
       "itemId": "24578865965"
+    },
+    {
+      "id": "kitchentowel-kleenex-12x2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "크리넥스 안심 천연펄프 키친타월, 12롤, 2개",
+      "brand": "크리넥스",
+      "price": 20480,
+      "priceText": "20,480원",
+      "unitPrice": "12롤 × 2개 (24롤, 1m당 26원)",
+      "reviews": 108962,
+      "fit": "기름기·물기를 닦아내는 크리넥스 천연펄프 키친타월 24롤 묶음이에요.",
+      "con": "단점: 24롤이라 보관 공간이 필요하고 2겹이라 두껍게 닦으면 빨리 소진 · 패스: 3겹 대용량 키친타월을 원하면",
+      "link": "https://link.coupang.com/a/jK9tttyxr2",
+      "img": "img/kitchentowel-kleenex-12x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-kleenex-12x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "24롤",
+        "천연펄프",
+        "키친타월"
+      ],
+      "band": "mid",
+      "search": "크리넥스 안심 천연펄프 키친타월 12롤 2개",
+      "meta": "리뷰 108,962개 · 12롤 × 2개 (24롤, 1m당 26원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "크리넥스 안심 천연펄프 키친타월 12롤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9tttyxr2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8291072955",
+      "itemId": "24723252032"
+    },
+    {
+      "id": "capsule-dolcegusto-starbucks-12x4",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "돌체구스토 스타벅스 하우스 블렌드 캡슐커피, 8.5g, 12개입, 4개",
+      "brand": "스타벅스",
+      "price": 30060,
+      "priceText": "30,060원",
+      "unitPrice": "12개입 × 4개 (48캡슐, 10g당 737원)",
+      "reviews": 84499,
+      "fit": "돌체구스토 기기에 넣는 스타벅스 하우스 블렌드 캡슐 48개입 대용량이에요.",
+      "con": "단점: 돌체구스토 전용이라 다른 캡슐머신엔 안 들어감 · 패스: 네스프레소용 캡슐을 찾으면",
+      "link": "https://link.coupang.com/a/jK9ulibtYa",
+      "img": "img/capsule-dolcegusto-starbucks-12x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-dolcegusto-starbucks-12x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "돌체구스토",
+        "스타벅스",
+        "48캡슐"
+      ],
+      "band": "mid",
+      "search": "돌체구스토 스타벅스 하우스 블렌드 캡슐커피 12개입 4개",
+      "meta": "리뷰 84,499개 · 12개입 × 4개 (48캡슐, 10g당 737원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "돌체구스토 스타벅스 하우스 블렌드 캡슐커피",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9ulibtYa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1555683108",
+      "itemId": "2844517212"
+    },
+    {
+      "id": "trashbag-comet-large-100x5",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "코멧 위생백, 대(L), 100개입, 5개",
+      "brand": "코멧",
+      "price": 11400,
+      "priceText": "11,400원",
+      "unitPrice": "대(L) 100매 × 5개 (1매당 23원)",
+      "reviews": 40389,
+      "fit": "주방·욕실 휴지통에 두루 쓰는 대형 위생백 500매 묶음이에요.",
+      "con": "단점: 500매 5개 묶음이라 다 쓰기 전까지 자리를 차지함 · 패스: 소형·롤형 위생백을 원하면",
+      "link": "https://link.coupang.com/a/jK9vkudN0L",
+      "img": "img/trashbag-comet-large-100x5.jpg",
+      "imgUrl": "https://harupick.github.io/img/trashbag-comet-large-100x5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "대형",
+        "500매",
+        "위생백"
+      ],
+      "band": "low",
+      "search": "코멧 위생백 대형 100매 5개",
+      "meta": "리뷰 40,389개 · 대(L) 100매 × 5개 (1매당 23원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 대형 위생백 100매 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9vkudN0L",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "170016350",
+      "itemId": "25438942598"
+    },
+    {
+      "id": "cuttingboard-doble-antibac",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "도블레 칼집나지 않는 항균 도마, 세이지그린, 1개",
+      "brand": "도블레",
+      "price": 17010,
+      "priceText": "17,010원",
+      "unitPrice": "세이지그린 · 1개",
+      "reviews": 29782,
+      "fit": "칼집이 잘 나지 않는 항균 소재 도마라 위생적으로 채소·고기 손질이 쉬워요.",
+      "con": "단점: 나무 도마보다 식감이 딱딱하고 큰 칼에는 미끄러질 수 있음 · 패스: 원목 도마를 원하면",
+      "link": "https://link.coupang.com/a/jK9wfqdnA4",
+      "img": "img/cuttingboard-doble-antibac.jpg",
+      "imgUrl": "https://harupick.github.io/img/cuttingboard-doble-antibac.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "항균",
+        "칼집 방지",
+        "세이지그린"
+      ],
+      "band": "low",
+      "search": "도블레 칼집나지 않는 항균 도마 세이지그린",
+      "meta": "리뷰 29,782개 · 세이지그린 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "도블레 항균 도마 세이지그린",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9wfqdnA4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "127817014",
+      "itemId": "26190537574"
+    },
+    {
+      "id": "gloves-mostpick-nitrile-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "모스트픽 끈질긴 니트릴 고무장갑, 화이트, 소(S), 3개",
+      "brand": "모스트픽",
+      "price": 10600,
+      "priceText": "10,600원",
+      "unitPrice": "소(S) · 3켤레 (1세트당 3,533원)",
+      "reviews": 27456,
+      "fit": "찢어짐에 강한 니트릴 소재 설거지·청소용 고무장갑 3켤레 묶음이에요.",
+      "con": "단점: 소(S) 사이즈 3켤레 한정이라 손이 크면 맞지 않음 · 패스: 대(L)·XL 사이즈를 원하면",
+      "link": "https://link.coupang.com/a/jK9w9eS1Xo",
+      "img": "img/gloves-mostpick-nitrile-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-mostpick-nitrile-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "니트릴",
+        "고무장갑",
+        "3켤레"
+      ],
+      "band": "low",
+      "search": "모스트픽 끈질긴 니트릴 고무장갑 소 3개",
+      "meta": "리뷰 27,456개 · 소(S) · 3켤레 (1세트당 3,533원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "모스트픽 니트릴 고무장갑 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9w9eS1Xo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6925510246",
+      "itemId": "25057836486"
+    },
+    {
+      "id": "drainstrainer-bluetrade-500",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "블루무역 배수구 거름망 , 500개입, 1세트",
+      "brand": "블루무역",
+      "price": 5000,
+      "priceText": "5,000원",
+      "unitPrice": "500매 · 1세트 (1매당 10원)",
+      "reviews": 27398,
+      "fit": "싱크대 배수구에 씌워 음식물 찌꺼기를 걸러 주는 일회용 거름망 500매예요.",
+      "con": "단점: 1매당 10원 일회용이라 자주 갈아 줘야 함 · 패스: 스테인리스 재사용 거름망을 원하면",
+      "link": "https://link.coupang.com/a/jK9x7xm8aG",
+      "img": "img/drainstrainer-bluetrade-500.jpg",
+      "imgUrl": "https://harupick.github.io/img/drainstrainer-bluetrade-500.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배수구 거름망",
+        "500매",
+        "일회용"
+      ],
+      "band": "low",
+      "search": "블루무역 배수구 거름망 500개입",
+      "meta": "리뷰 27,398개 · 500매 · 1세트 (1매당 10원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "블루무역 배수구 거름망 500매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9x7xm8aG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7123631494",
+      "itemId": "17842677348"
+    },
+    {
+      "id": "coffeefilter-komac-2y-100x4",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "코맥 커피여과지 2Y, 100개입, 4개",
+      "brand": "코맥",
+      "price": 8260,
+      "priceText": "8,260원",
+      "unitPrice": "100매 × 4개 (1매당 21원)",
+      "reviews": 22888,
+      "fit": "드립 커피 내릴 때 쓰는 2~4인용 커피여과지 400매 묶음이에요.",
+      "con": "단점: 2~4인용(2Y) 규격이라 1인용 드리퍼엔 큼 · 패스: 1~2인용 작은 여과지를 원하면",
+      "link": "https://link.coupang.com/a/jK9yVbbHye",
+      "img": "img/coffeefilter-komac-2y-100x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/coffeefilter-komac-2y-100x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "커피여과지",
+        "100매×4",
+        "2~4인용"
+      ],
+      "band": "low",
+      "search": "코맥 커피여과지 2Y 100개입 4개",
+      "meta": "리뷰 22,888개 · 100매 × 4개 (1매당 21원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "코맥 커피여과지 2Y 100매 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9yVbbHye",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7077808046",
+      "itemId": "17597601279"
+    },
+    {
+      "id": "ricestorage-locknlock-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 쌀통, 혼합색상, 3개",
+      "brand": "락앤락",
+      "price": 39330,
+      "priceText": "39,330원",
+      "unitPrice": "1개당 13,110원 · 3개",
+      "reviews": 21090,
+      "fit": "쌀을 밀폐 보관해 벌레와 습기를 막는 락앤락 쌀통 3개 세트예요.",
+      "con": "단점: 3개 세트라 1인 가구엔 남을 수 있음 · 패스: 5kg 소용량 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK9zI7hcqG",
+      "img": "img/ricestorage-locknlock-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/ricestorage-locknlock-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쌀통",
+        "밀폐",
+        "3개"
+      ],
+      "band": "mid",
+      "search": "락앤락 쌀통 3개",
+      "meta": "리뷰 21,090개 · 1개당 13,110원 · 3개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 쌀통 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9zI7hcqG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2749443",
+      "itemId": "11225607209"
+    },
+    {
+      "id": "dishcloth-program-rainbow-20",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "프로그 레인보우 극세사 행주, 20세트",
+      "brand": "프로그",
+      "price": 62250,
+      "priceText": "62,250원",
+      "unitPrice": "20세트 (1개당 3,113원)",
+      "reviews": 20329,
+      "fit": "싱크대·식탁 물기를 흡수하는 컬러별 극세사 행주 20세트 묶음이에요.",
+      "con": "단점: 20세트 대량이라 보관 공간이 필요함 · 패스: 몇 장만 필요한 경우",
+      "link": "https://link.coupang.com/a/jK9AzoLIGG",
+      "img": "img/dishcloth-program-rainbow-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishcloth-program-rainbow-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "극세사 행주",
+        "20세트",
+        "물기제거"
+      ],
+      "band": "mid",
+      "search": "프로그 레인보우 극세사 행주 20세트",
+      "meta": "리뷰 20,329개 · 20세트 (1개당 3,113원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "프로그 레인보우 극세사 행주 20세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9AzoLIGG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "35799091",
+      "itemId": "23973209533"
+    },
+    {
+      "id": "tumbler-oslo-outback-350",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "오슬로 아웃백 트래블 텀블러, 아이보리, 350ml, 1개",
+      "brand": "오슬로",
+      "price": 19110,
+      "priceText": "19,110원",
+      "unitPrice": "350ml · 아이보리",
+      "reviews": 14983,
+      "fit": "출근길 가방에 부담 없이 들어가는 350ml 오슬로 아웃백 트래블 텀블러예요.",
+      "con": "단점: 350ml 소용량이라 물을 자주 채워야 함 · 패스: 500ml 이상 대용량 텀블러를 원하면",
+      "link": "https://link.coupang.com/a/jK9BsSdfMq",
+      "img": "img/tumbler-oslo-outback-350.jpg",
+      "imgUrl": "https://harupick.github.io/img/tumbler-oslo-outback-350.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "350ml",
+        "트래블 텀블러",
+        "아이보리"
+      ],
+      "band": "low",
+      "search": "오슬로 아웃백 트래블 텀블러 아이보리 350ml",
+      "meta": "리뷰 14,983개 · 350ml · 아이보리 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오슬로 아웃백 트래블 텀블러 350ml",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9BsSdfMq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio",
+        "camping"
+      ],
+      "productId": "6796099330",
+      "itemId": "16025015763"
+    },
+    {
+      "id": "fryingpan-locknlock-rosegold-28",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 인덕션 로즈골드 프라이팬, 28cm, 1개",
+      "brand": "락앤락",
+      "price": 21800,
+      "priceText": "21,800원",
+      "unitPrice": "28cm · 1개",
+      "reviews": 14105,
+      "fit": "인덕션·가스레인지 겸용으로 쓰는 락앤락 로즈골드 28cm 프라이팬이에요.",
+      "con": "단점: 28cm라 1인 가구엔 크고 코팅 팬은 금속 조리도구에 약함 · 패스: 24~26cm 소형 팬을 원하면",
+      "link": "https://link.coupang.com/a/jK9ChkWCCi",
+      "img": "img/fryingpan-locknlock-rosegold-28.jpg",
+      "imgUrl": "https://harupick.github.io/img/fryingpan-locknlock-rosegold-28.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "28cm",
+        "인덕션 겸용",
+        "프라이팬"
+      ],
+      "band": "mid",
+      "search": "락앤락 인덕션 로즈골드 프라이팬 28cm",
+      "meta": "리뷰 14,105개 · 28cm · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 인덕션 로즈골드 프라이팬 28cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9ChkWCCi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8202504703",
+      "itemId": "23517882824"
+    },
+    {
+      "id": "saucepan-tamsa-ceramic-18",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "탐사 세라믹 편수 냄비 (인덕션 사용 가능), 18cm, 딥블랙, 1개",
+      "brand": "탐사",
+      "price": 14070,
+      "priceText": "14,070원",
+      "unitPrice": "18cm · 딥블랙",
+      "reviews": 8008,
+      "fit": "라면·찌개를 1인분으로 끓이기 좋은 18cm 세라믹 편수 냄비예요.",
+      "con": "단점: 18cm 소형이라 2인 이상 국물 요리엔 작음 · 패스: 24cm 양수냄비를 원하면",
+      "link": "https://link.coupang.com/a/jK9DaueDts",
+      "img": "img/saucepan-tamsa-ceramic-18.jpg",
+      "imgUrl": "https://harupick.github.io/img/saucepan-tamsa-ceramic-18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "18cm",
+        "편수냄비",
+        "인덕션 겸용"
+      ],
+      "band": "low",
+      "search": "탐사 세라믹 편수 냄비 18cm 인덕션",
+      "meta": "리뷰 8,008개 · 18cm · 딥블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "탐사 세라믹 편수 냄비 18cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9DaueDts",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6961960015",
+      "itemId": "16952282300"
+    },
+    {
+      "id": "rollbag-cleanlab-xs-500-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "크린랩 롤백 17cm x 25cm, 미니(XS), 500개입, 2개",
+      "brand": "크린랩",
+      "price": 9360,
+      "priceText": "9,360원",
+      "unitPrice": "1매당 약 9원",
+      "reviews": 71931,
+      "fit": "냉동·소분용 미니 롤백 500매입 2롤이 든 묶음이라, 주방에서 랩 대신 자주 뜯어 쓰기 좋아요.",
+      "con": "단점: 미니(XS) 17×25cm 소형 전용이고 냉동·해동을 반복하면 터질 수 있음 · 패스: 큰 지퍼백이 필요하면",
+      "link": "https://link.coupang.com/a/jLav2mM1LM",
+      "img": "img/rollbag-cleanlab-xs-500-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/rollbag-cleanlab-xs-500-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "미니 500매",
+        "2롤"
+      ],
+      "band": "low",
+      "search": "크린랩 롤백 17x25 미니 500개입 2개",
+      "meta": "리뷰 71,931개 · 1매당 약 9원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크린랩 롤백 17cm x 25cm, 미니(XS), 500개입, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLav2mM1LM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7825654282",
+      "itemId": "20219989676"
+    },
+    {
+      "id": "wrap-glad-pressseal-21-6",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "글래드 프레스앤씰 매직랩, 21.6m, 6개",
+      "brand": "글래드",
+      "price": 42010,
+      "priceText": "42,010원",
+      "unitPrice": "1m당 약 324원",
+      "reviews": 55357,
+      "fit": "눌러서 지퍼처럼 밀봉하는 프레스앤씰 랩 21.6m 6롤이라, 반찬·과일을 자주 밀봉하는 집에 좋아요.",
+      "con": "단점: 일반 랩보다 단가가 높고 1m당 약 324원 · 패스: 값싼 대용량 랩만 찾으면",
+      "link": "https://link.coupang.com/a/jLawQicJdk",
+      "img": "img/wrap-glad-pressseal-21-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/wrap-glad-pressseal-21-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "프레스앤씰",
+        "21.6m×6"
+      ],
+      "band": "mid",
+      "search": "글래드 프레스앤씰 매직랩 21.6m 6개",
+      "meta": "리뷰 55,357개 · 1m당 약 324원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "글래드 프레스앤씰 매직랩, 21.6m, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLawQicJdk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9445273260",
+      "itemId": "19445765653"
+    },
+    {
+      "id": "tumbler-locknlock-metro-mint-475-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 메트로 밀폐 머그 텀블러 LHC4263, 민트, 475ml, 2개",
+      "brand": "락앤락",
+      "price": 33800,
+      "priceText": "33,800원",
+      "unitPrice": "1개당 약 16,900원",
+      "reviews": 30066,
+      "fit": "밀폐 뚜껑이 있는 475ml 머그 텀블러 2개로, 사무실·차량에서 커피를 들고 다니기 좋아요.",
+      "con": "단점: 475ml라 대용량은 아니고 색상이 민트 한 가지 · 패스: 더 큰 용량 텀블러를 찾으면",
+      "link": "https://link.coupang.com/a/jLayvQfnd6",
+      "img": "img/tumbler-locknlock-metro-mint-475-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/tumbler-locknlock-metro-mint-475-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀폐 머그",
+        "475ml×2"
+      ],
+      "band": "mid",
+      "search": "락앤락 메트로 밀폐 머그 텀블러 LHC4263 민트 475ml 2개",
+      "meta": "리뷰 30,066개 · 1개당 약 16,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 메트로 밀폐 머그 텀블러 LHC4263, 민트, 475ml, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLayvQfnd6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1806706132",
+      "itemId": "29199165088"
+    },
+    {
+      "id": "paperfoil-cleanlab-20-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "크린랩 종이호일, 20m, 1개, 3개",
+      "brand": "크린랩",
+      "price": 6850,
+      "priceText": "6,850원",
+      "unitPrice": "1m당 약 114원",
+      "reviews": 14785,
+      "fit": "20m 종이호일 3롤로 1m당 약 114원이라, 에어프라이어·토스트기·그릴에 부담 없이 깔아 쓰기 좋아요.",
+      "con": "단점: 20m라 길이가 짧아 자주 갈아야 함 · 패스: 30m 이상 긴 호일을 원하면",
+      "link": "https://link.coupang.com/a/jLaziYKUDc",
+      "img": "img/paperfoil-cleanlab-20-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/paperfoil-cleanlab-20-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "종이호일",
+        "20m×3"
+      ],
+      "band": "low",
+      "search": "크린랩 종이호일 20m 3개",
+      "meta": "리뷰 14,785개 · 1m당 약 114원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크린랩 종이호일, 20m, 1개, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaziYKUDc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "124283155",
+      "itemId": "2544368440"
+    },
+    {
+      "id": "zipperbag-program-xl-10",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "프로그 더블 지퍼백, 특대(XL), 8개입, 10개",
+      "brand": "프로그",
+      "price": 24000,
+      "priceText": "24,000원",
+      "unitPrice": "1매당 약 300원",
+      "reviews": 11515,
+      "fit": "특대(XL) 더블 지퍼백 8매입 10팩(총 80매)이라, 큰 반찬·이불·옷 정리에 두루 쓰기 좋아요.",
+      "con": "단점: 특대라 작은 소분에는 커서 넘침 · 패스: 소형 지퍼백이 필요하면",
+      "link": "https://link.coupang.com/a/jLaz5FwUXk",
+      "img": "img/zipperbag-program-xl-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/zipperbag-program-xl-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "특대 XL",
+        "80매"
+      ],
+      "band": "mid",
+      "search": "프로그 더블 지퍼백 특대 XL 8개입 10개",
+      "meta": "리뷰 11,515개 · 1매당 약 300원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "프로그 더블 지퍼백, 특대(XL), 8개입, 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaz5FwUXk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2041243750",
+      "itemId": "24804342946"
+    },
+    {
+      "id": "slicer-locknlock-veg-gray",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 야채 슬라이서, 그레이, 1개",
+      "brand": "락앤락",
+      "price": 7280,
+      "priceText": "7,280원",
+      "unitPrice": "",
+      "reviews": 8678,
+      "fit": "손잡이에 칼날이 들어간 야채 슬라이서로, 채소를 얇게 썰어 샐러드·쌈밥 준비를 빠르게 해요.",
+      "con": "단점: 교체 칼날이 없고 손가락 베임 주의가 필요함 · 패스: 전동 채소 절단기를 찾으면",
+      "link": "https://link.coupang.com/a/jLaATnxFNA",
+      "img": "img/slicer-locknlock-veg-gray.jpg",
+      "imgUrl": "https://harupick.github.io/img/slicer-locknlock-veg-gray.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "야채 슬라이서",
+        "그레이"
+      ],
+      "band": "low",
+      "search": "락앤락 야채 슬라이서 그레이",
+      "meta": "리뷰 8,678개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 야채 슬라이서, 그레이, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaATnxFNA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "1740931491",
+      "itemId": "296170325"
+    },
+    {
+      "id": "dishes-erato-creamono-12p-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "에라토 크림모노 2인 그릇 홈세트 12p, 크림, 식기 7종, 3세트",
+      "brand": "에라토",
+      "price": 44040,
+      "priceText": "44,040원",
+      "unitPrice": "1세트당 약 14,680원",
+      "reviews": 8558,
+      "fit": "2인용 식기 7종 12p 세트 3박스로 1세트당 약 14,680원, 자취 시작이나 그릇 새로 맞출 때 좋아요.",
+      "con": "단점: 3세트라 한 집엔 많고 파손 시 낱개 보충이 어려움 · 패스: 1세트만 원하면",
+      "link": "https://link.coupang.com/a/jLaBMfcvM4",
+      "img": "img/dishes-erato-creamono-12p-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishes-erato-creamono-12p-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2인 12p",
+        "3세트"
+      ],
+      "band": "mid",
+      "search": "에라토 크림모노 2인 그릇 홈세트 12p 크림 3세트",
+      "meta": "리뷰 8,558개 · 1세트당 약 14,680원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에라토 크림모노 2인 그릇 홈세트 12p, 크림, 식기 7종, 3세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaBMfcvM4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "216738074",
+      "itemId": "29569631967"
     }
   ]
 }

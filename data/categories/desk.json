@@ -14,9 +14,9 @@
       "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.",
       "같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려."
     ],
-    "count": 21
+    "count": 34
   },
-  "count": 21,
+  "count": 34,
   "order": [
     "monitorstand-hp",
     "ipad-a16",
@@ -38,7 +38,20 @@
     "bookend-sysmax-42300",
     "calculator-casio-js40b",
     "chair-chairfocus-aladdin-al360",
-    "lamp-reto-lls01-desk"
+    "lamp-reto-lls01-desk",
+    "laminatingfilm-loadmail-a4-400",
+    "tape-monstergel-silicon-20",
+    "marker-monami-round-black-72",
+    "notebook-popofancy-campus-4",
+    "stationeryset-sanrio-mymelody-4",
+    "pencil-tukobi-triangle-b-144",
+    "pen-javapen-office-108",
+    "album-madstamp-kitsch-30",
+    "safe-pokemon-auto-red",
+    "paintbynumber-playerbout-retro",
+    "pencil-staedtler-925-15-3",
+    "sticky-postit-654-10",
+    "tray-sysmax-el3-3tier"
   ],
   "items": [
     {
@@ -1176,6 +1189,726 @@
       ],
       "productId": "9768018726",
       "itemId": "29231757124"
+    },
+    {
+      "id": "laminatingfilm-loadmail-a4-400",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "로드메일코리아 고급형 코팅필름 코팅지 100mic, A4, 400개",
+      "brand": "로드메일코리아",
+      "price": 30240,
+      "priceText": "30,240원",
+      "unitPrice": "1매당 약 76원",
+      "reviews": 19853,
+      "fit": "A4 100mic 코팅필름 400매라, 자격증·상장·스터디 자료를 코팅기로 보호할 때 좋아요.",
+      "con": "단점: 코팅기(라미네이터)가 있어야 하고 400매라 자료가 적으면 남음 · 패스: 코팅기 없이 셀프코팅이면",
+      "link": "https://link.coupang.com/a/jLaLkiziP6",
+      "img": "img/laminatingfilm-loadmail-a4-400.jpg",
+      "imgUrl": "https://harupick.github.io/img/laminatingfilm-loadmail-a4-400.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "A4 400매",
+        "100mic"
+      ],
+      "band": "mid",
+      "search": "로드메일코리아 고급형 코팅필름 A4 400개 100mic",
+      "meta": "리뷰 19,853개 · 1매당 약 76원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로드메일코리아 고급형 코팅필름 코팅지 100mic, A4, 400개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaLkiziP6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "346720292",
+      "itemId": "25073395458"
+    },
+    {
+      "id": "tape-monstergel-silicon-20",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "몬스터겔 다용도 초강력 실리콘 양면테이프 30mm x 1m, 투명, 20개",
+      "brand": "몬스터겔",
+      "price": 128340,
+      "priceText": "128,340원",
+      "unitPrice": "1개당 약 6,417원",
+      "reviews": 9983,
+      "fit": "잘 붙는 실리콘 양면테이프 30mm×1m 20개로, 선반·액자·욕실용품 고정에 두루 쓰기 좋아요.",
+      "con": "단점: 20개 묶음이라 한 곳만 쓰면 남고 벽지·페인트에 붙이면 뗄 때 손상될 수 있음 · 패스: 소량만 필요하면",
+      "link": "https://link.coupang.com/a/jLaL8a80Y0",
+      "img": "img/tape-monstergel-silicon-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/tape-monstergel-silicon-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "실리콘 양면테이프",
+        "30mm×20"
+      ],
+      "band": "high",
+      "search": "몬스터겔 다용도 초강력 실리콘 양면테이프 30mm 20개",
+      "meta": "리뷰 9,983개 · 1개당 약 6,417원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몬스터겔 다용도 초강력 실리콘 양면테이프 30mm x 1m, 투명, 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaL8a80Y0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1796207628",
+      "itemId": "29193961791"
+    },
+    {
+      "id": "marker-monami-round-black-72",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "모나미 둥근닙 유성매직, 흑색, 72개입",
+      "brand": "모나미",
+      "price": 38940,
+      "priceText": "38,940원",
+      "unitPrice": "",
+      "reviews": 8583,
+      "fit": "모나미 둥근닙 유성매직 흑색 72개입이라, 박스·라벨·플라스틱에 이름 쓰는 펜을 넉넉히 채워요.",
+      "con": "단점: 흑색 72개입 한 가지라 색상이 필요하면 별도 구매 · 패스: 1~12자루만 필요하면",
+      "link": "https://link.coupang.com/a/jLaNKVplT2",
+      "img": "img/marker-monami-round-black-72.jpg",
+      "imgUrl": "https://harupick.github.io/img/marker-monami-round-black-72.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "유성매직 흑색",
+        "72개"
+      ],
+      "band": "mid",
+      "search": "모나미 둥근닙 유성매직 흑색 72개입",
+      "meta": "리뷰 8,583개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모나미 둥근닙 유성매직, 흑색, 72개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaNKVplT2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "62693401",
+      "itemId": "24502849885"
+    },
+    {
+      "id": "notebook-popofancy-campus-4",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "포포팬시 3000 캠퍼스 스프링 노트, 네이비, 4개",
+      "brand": "포포팬시",
+      "price": 10550,
+      "priceText": "10,550원",
+      "unitPrice": "1개당 약 2,638원",
+      "reviews": 7217,
+      "fit": "스프링 제본 캠퍼스 노트 4권묶음이라, 강의 필기·스터디·아이디어 정리용으로 좋아요.",
+      "con": "단점: 네이비 한 가지 색상이고 스프링이라 낱장 정리가 불편함 · 패스: 무선 제본 노트를 원하면",
+      "link": "https://link.coupang.com/a/jLaOBoD1Fs",
+      "img": "img/notebook-popofancy-campus-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/notebook-popofancy-campus-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캠퍼스 노트",
+        "4권"
+      ],
+      "band": "low",
+      "search": "포포팬시 3000 캠퍼스 스프링 노트 네이비 4개",
+      "meta": "리뷰 7,217개 · 1개당 약 2,638원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "포포팬시 3000 캠퍼스 스프링 노트, 네이비, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaOBoD1Fs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "6690356169",
+      "itemId": "2139721240"
+    },
+    {
+      "id": "stationeryset-sanrio-mymelody-4",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "산리오 케이스 문구세트, 마이멜로디, 4개",
+      "brand": "산리오",
+      "price": 9600,
+      "priceText": "9,600원",
+      "unitPrice": "1세트당 약 2,400원",
+      "reviews": 7086,
+      "fit": "마이멜로디 케이스 문구세트 4개묶음 1세트당 약 2,400원이라, 문구 선물로 나눠 주기 좋아요.",
+      "con": "단점: 캐릭터 취향을 타고 4세트라 한 명이 쓰기엔 많음 · 패스: 실용 문구만 필요하면",
+      "link": "https://link.coupang.com/a/jLaQclbG8q",
+      "img": "img/stationeryset-sanrio-mymelody-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/stationeryset-sanrio-mymelody-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "마이멜로디",
+        "4세트"
+      ],
+      "band": "low",
+      "search": "산리오 케이스 문구세트 마이멜로디 4개",
+      "meta": "리뷰 7,086개 · 1세트당 약 2,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "산리오 케이스 문구세트, 마이멜로디, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaQclbG8q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "7567982798",
+      "itemId": "28522956510"
+    },
+    {
+      "id": "pencil-tukobi-triangle-b-144",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "투코비 코마 삼각 그립 교정연필 B 세트 TC-P02, 혼합색상, 144개",
+      "brand": "투코비",
+      "price": 35560,
+      "priceText": "35,560원",
+      "unitPrice": "1개당 약 247원",
+      "reviews": 6647,
+      "fit": "손에 잡기 편한 삼각 그립 교정연필 B 144개라, 학원·초등 자녀 필기용으로 넉넉해요.",
+      "con": "단점: 144개라 심 굵기가 안 맞으면 남고 깎아 쓰는 연필이라 샤프를 선호하면 · 패스: 샤프 심을 찾으면",
+      "link": "https://link.coupang.com/a/jLaQ3mhM2S",
+      "img": "img/pencil-tukobi-triangle-b-144.jpg",
+      "imgUrl": "https://harupick.github.io/img/pencil-tukobi-triangle-b-144.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "삼각 교정연필",
+        "144개"
+      ],
+      "band": "mid",
+      "search": "투코비 코마 삼각 그립 교정연필 B TC-P02 144개",
+      "meta": "리뷰 6,647개 · 1개당 약 247원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "투코비 코마 삼각 그립 교정연필 B 세트 TC-P02, 혼합색상, 144개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaQ3mhM2S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "5227262668",
+      "itemId": "24689720568"
+    },
+    {
+      "id": "pen-javapen-office-108",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "자바펜 e 오피스 볼펜 0.7mm, 블랙, 108개",
+      "brand": "자바펜",
+      "price": 27170,
+      "priceText": "27,170원",
+      "unitPrice": "1개당 약 252원",
+      "reviews": 4788,
+      "fit": "0.7mm 오피스 볼펜 108자루로 1자루당 약 252원이라, 사무실·매장에서 자주 사라지는 볼펜을 채워요.",
+      "con": "단점: 108자루 대용량이라 개인이 쓰기엔 많고 검정 단일 색상 · 패스: 소량으로 사고 싶으면",
+      "link": "https://link.coupang.com/a/jLaSDKcoDY",
+      "img": "img/pen-javapen-office-108.jpg",
+      "imgUrl": "https://harupick.github.io/img/pen-javapen-office-108.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "0.7mm 볼펜",
+        "108자루"
+      ],
+      "band": "mid",
+      "search": "자바펜 e 오피스 볼펜 0.7mm 블랙 108개",
+      "meta": "리뷰 4,788개 · 1개당 약 252원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "자바펜 e 오피스 볼펜 0.7mm, 블랙, 108개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaSDKcoDY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "11862347",
+      "itemId": "554733433"
+    },
+    {
+      "id": "album-madstamp-kitsch-30",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "매드스탬프 키치 포토앨범 프로, 화이트, 30매",
+      "brand": "매드스탬프",
+      "price": 11380,
+      "priceText": "11,380원",
+      "unitPrice": "",
+      "reviews": 4559,
+      "fit": "30매 포토앨범이라, 폴라로이드·간이 사진을 꽂아 추억을 정리하기 좋아요.",
+      "con": "단점: 30매라 사진이 많으면 여러 권이 필요하고 필름 크기 확인이 필요함 · 패스: 대용량 포토북을 찾으면",
+      "link": "https://link.coupang.com/a/jLaTo5ZGHk",
+      "img": "img/album-madstamp-kitsch-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/album-madstamp-kitsch-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키치 포토앨범",
+        "30매"
+      ],
+      "band": "low",
+      "search": "매드스탬프 키치 포토앨범 프로 화이트 30매",
+      "meta": "리뷰 4,559개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "매드스탬프 키치 포토앨범 프로, 화이트, 30매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaTo5ZGHk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6676290126",
+      "itemId": "24635313250"
+    },
+    {
+      "id": "safe-pokemon-auto-red",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "알라딘상사 포켓몬스터 자동 비밀금고, 레드, 1개",
+      "brand": "알라딘상사",
+      "price": 15780,
+      "priceText": "15,780원",
+      "unitPrice": "",
+      "reviews": 4433,
+      "fit": "포켓몬스터 디자인의 자동 비밀금고로, 지갑·열쇠·작은 소지품을 비밀번호로 잠가 두기 좋아요.",
+      "con": "단점: 크기가 작아 큰 물건은 안 들어가고 비밀번호를 잊으면 열기 어려움 · 패스: 큰 금고가 필요하면",
+      "link": "https://link.coupang.com/a/jLaUb9d26e",
+      "img": "img/safe-pokemon-auto-red.jpg",
+      "imgUrl": "https://harupick.github.io/img/safe-pokemon-auto-red.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "포켓몬스터",
+        "비밀금고"
+      ],
+      "band": "low",
+      "search": "알라딘상사 포켓몬스터 자동 비밀금고 레드",
+      "meta": "리뷰 4,433개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "알라딘상사 포켓몬스터 자동 비밀금고, 레드, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaUb9d26e",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "8486036852",
+      "itemId": "110398547"
+    },
+    {
+      "id": "paintbynumber-playerbout-retro",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm, 레트로 모먼트, 1개",
+      "brand": "플레이어바웃",
+      "price": 11510,
+      "priceText": "11,510원",
+      "unitPrice": "1세트당 약 11,510원",
+      "reviews": 4409,
+      "fit": "40×50cm 캔버스에 번호대로 색을 칠하는 DIY 명화 그리기 세트로, 취미·손맛 놀이로 좋아요.",
+      "con": "단점: 완성까지 시간이 꽤 들고 액자·거치는 별도 · 패스: 즉흥 취미를 원하면",
+      "link": "https://link.coupang.com/a/jLaU2fTLB6",
+      "img": "img/paintbynumber-playerbout-retro.jpg",
+      "imgUrl": "https://harupick.github.io/img/paintbynumber-playerbout-retro.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "DIY 명화",
+        "40×50cm"
+      ],
+      "band": "low",
+      "search": "플레이어바웃 DIY 명화 그리기 세트 40x50 레트로 모먼트",
+      "meta": "리뷰 4,409개 · 1세트당 약 11,510원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm, 레트로 모먼트, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaU2fTLB6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8405273773",
+      "itemId": "27181718248"
+    },
+    {
+      "id": "pencil-staedtler-925-15-3",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "스테들러 제도 샤프 블랙 925-15, 0.7mm, 3개",
+      "brand": "스테들러",
+      "price": 8920,
+      "priceText": "8,920원",
+      "unitPrice": "1개당 약 2,973원",
+      "reviews": 3391,
+      "fit": "스테들러 925-15 제도 샤프 0.7mm 3개묶음이라, 필기·도면에 단단한 샤프가 필요할 때 좋아요.",
+      "con": "단점: 0.7mm 심이라 굵어 세밀한 필기엔 0.5mm가 편함 · 패스: 0.5mm 샤프를 찾으면",
+      "link": "https://link.coupang.com/a/jLaVPvAqWa",
+      "img": "img/pencil-staedtler-925-15-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/pencil-staedtler-925-15-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "제도 샤프",
+        "0.7mm×3"
+      ],
+      "band": "low",
+      "search": "스테들러 제도 샤프 925-15 0.7mm 3개",
+      "meta": "리뷰 3,391개 · 1개당 약 2,973원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스테들러 제도 샤프 블랙 925-15, 0.7mm, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaVPvAqWa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "1268157972",
+      "itemId": "13986721377"
+    },
+    {
+      "id": "sticky-postit-654-10",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "포스트잇 노트 접착메모지 654, 노랑, 100매, 10개",
+      "brand": "포스트잇",
+      "price": 13100,
+      "priceText": "13,100원",
+      "unitPrice": "10매당 약 131원",
+      "reviews": 2867,
+      "fit": "100매 포스트잇 654 노랑 10권묶음이라, 책상·모니터에 붙여 메모하며 흐름을 적기 좋아요.",
+      "con": "단점: 654는 미니 사이즈라 긴 메모엔 좁음 · 패스: 큰 사이즈 포스트잇을 찾으면",
+      "link": "https://link.coupang.com/a/jLaXpoQmui",
+      "img": "img/sticky-postit-654-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/sticky-postit-654-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "포스트잇 654",
+        "100매×10"
+      ],
+      "band": "low",
+      "search": "포스트잇 노트 접착메모지 654 노랑 100매 10개",
+      "meta": "리뷰 2,867개 · 10매당 약 131원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "포스트잇 노트 접착메모지 654, 노랑, 100매, 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaXpoQmui",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "114999317",
+      "itemId": "29306462182"
+    },
+    {
+      "id": "tray-sysmax-el3-3tier",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "시스맥스 EL 3 서류받침, COOLGRAY, 3단",
+      "brand": "시스맥스",
+      "price": 10720,
+      "priceText": "10,720원",
+      "unitPrice": "",
+      "reviews": 2121,
+      "fit": "책상 위 서류를 3단으로 쌓아 두는 서류받침이라, 서류와 책을 구분 정리하기 좋아요.",
+      "con": "단점: 3단이라 A4 서류가 많으면 금방 차고 조립형이라 흔들림이 있을 수 있음 · 패스: 깊은 서류함을 원하면",
+      "link": "https://link.coupang.com/a/jLaYe4peuq",
+      "img": "img/tray-sysmax-el3-3tier.jpg",
+      "imgUrl": "https://harupick.github.io/img/tray-sysmax-el3-3tier.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "EL 3단",
+        "서류받침"
+      ],
+      "band": "low",
+      "search": "시스맥스 EL 3 서류받침 COOLGRAY 3단",
+      "meta": "리뷰 2,121개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "시스맥스 EL 3 서류받침, COOLGRAY, 3단",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaYe4peuq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "1973911312",
+      "itemId": "3381606763"
     }
   ]
 }

@@ -14,9 +14,9 @@
       "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
       "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
     ],
-    "count": 18
+    "count": 32
   },
-  "count": 18,
+  "count": 32,
   "order": [
     "lantern-kometh",
     "charger-sinjimoru",
@@ -35,7 +35,21 @@
     "hipass-tipass-tl720c",
     "fuel-bullsone-shot-extreme-500",
     "filter-hanil-c143-3",
-    "airfresh-cocodor-woodball-50x2"
+    "airfresh-cocodor-woodball-50x2",
+    "carheadrest-mayton-brown-4",
+    "badminton-prospecs-primary300-3",
+    "compound-bullsone-3step-mini-4",
+    "waterwax-bullsone-hybrid-600",
+    "carfilter-hana-pm25-hf15-5",
+    "rustremover-mas-4",
+    "steeringcover-todd-silicon-black",
+    "kickboard-mikou-kids-led",
+    "backpack-nike-brasilia-mini",
+    "waterproofpouch-sinji-ipx8-black",
+    "gloves-adidas-running",
+    "bikecover-funfunny-2",
+    "wristguard-zamst-wraplab-2",
+    "yogamat-tratac-tpe-reversible"
   ],
   "items": [
     {
@@ -1039,6 +1053,771 @@
       ],
       "productId": "8680115623",
       "itemId": "13656772987"
+    },
+    {
+      "id": "carheadrest-mayton-brown-4",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "메이튼 차량용 프리미엄 목쿠션, 브라운, 4개",
+      "brand": "메이튼",
+      "price": 22500,
+      "priceText": "22,500원",
+      "unitPrice": "1개당 약 5,625원",
+      "reviews": 12033,
+      "fit": "차량 시트에 두는 목쿠션 4개로 1개당 약 5,625원, 장거리 운전 목 피로를 덜어 주기 좋아요.",
+      "con": "단점: 4개라 운전석만 쓰면 남고 차량 시트 색상과 맞는지 확인이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLbob0MRZk",
+      "img": "img/carheadrest-mayton-brown-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/carheadrest-mayton-brown-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "차량 목쿠션",
+        "4개"
+      ],
+      "band": "mid",
+      "search": "메이튼 차량용 프리미엄 목쿠션 브라운 4개",
+      "meta": "리뷰 12,033개 · 1개당 약 5,625원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "메이튼 차량용 프리미엄 목쿠션, 브라운, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbob0MRZk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "1292198221",
+      "itemId": "22931171884"
+    },
+    {
+      "id": "badminton-prospecs-primary300-3",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "프로스펙스 배드민턴 라켓 세트, Primary-300, 3세트",
+      "brand": "프로스펙스",
+      "price": 91410,
+      "priceText": "91,410원",
+      "unitPrice": "1세트당 약 30,470원",
+      "reviews": 12560,
+      "fit": "프로스펙스 Primary-300 배드민턴 라켓 3세트로 1세트당 약 30,470원, 가족·동호회 라켓으로 나눠 쓰기 좋아요.",
+      "con": "단점: 3세트 9만원대라 한 사람이 쓰기엔 많고 셔틀콕은 따로 필요함 · 패스: 라켓 1자루만 필요하면",
+      "link": "https://link.coupang.com/a/jLbo2SwcBE",
+      "img": "img/badminton-prospecs-primary300-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/badminton-prospecs-primary300-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배드민턴 라켓",
+        "3세트"
+      ],
+      "band": "mid",
+      "search": "프로스펙스 배드민턴 라켓 세트 Primary-300 3세트",
+      "meta": "리뷰 12,560개 · 1세트당 약 30,470원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "프로스펙스 배드민턴 라켓 세트, Primary-300, 3세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbo2SwcBE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7473625668",
+      "itemId": "29196539283"
+    },
+    {
+      "id": "compound-bullsone-3step-mini-4",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "불스원 3스텝 컴파운드 마스터 미니 세트, 75ml, 4세트",
+      "brand": "불스원",
+      "price": 14400,
+      "priceText": "14,400원",
+      "unitPrice": "10ml당 약 480원",
+      "reviews": 11599,
+      "fit": "불스원 3스텝 컴파운드 미니 세트 4개로 10ml당 약 480원, 차량 흠집·스크래치를 직접 손보기 좋아요.",
+      "con": "단점: 75ml 미니라 넓은 면엔 부족하고 깊은 흠집은 완전히 안 지워짐 · 패스: 전문점 시공을 원하면",
+      "link": "https://link.coupang.com/a/jLbpQjW1q8",
+      "img": "img/compound-bullsone-3step-mini-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/compound-bullsone-3step-mini-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3스텝 컴파운드",
+        "75ml×4"
+      ],
+      "band": "low",
+      "search": "불스원 3스텝 컴파운드 마스터 미니 세트 75ml 4세트",
+      "meta": "리뷰 11,599개 · 10ml당 약 480원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불스원 3스텝 컴파운드 마스터 미니 세트, 75ml, 4세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbpQjW1q8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "354732",
+      "itemId": "29193179344"
+    },
+    {
+      "id": "waterwax-bullsone-hybrid-600",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "불스원 하이브리드 물왁스, 600ml, 1개",
+      "brand": "불스원",
+      "price": 4830,
+      "priceText": "4,830원",
+      "unitPrice": "100ml당 약 805원",
+      "reviews": 9976,
+      "fit": "물만 묻혀 닦는 불스원 하이브리드 물왁스 600ml로 100ml당 약 805원, 셀프 세차 초보도 쉽게 광택을 내요.",
+      "con": "단점: 한 달 이상 광택을 유지하긴 어렵고 흠집이 많으면 컴파운드가 먼저 · 패스: 코팅제를 찾으면",
+      "link": "https://link.coupang.com/a/jLbqGZQ2SG",
+      "img": "img/waterwax-bullsone-hybrid-600.jpg",
+      "imgUrl": "https://harupick.github.io/img/waterwax-bullsone-hybrid-600.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물왁스",
+        "600ml"
+      ],
+      "band": "low",
+      "search": "불스원 하이브리드 물왁스 600ml 1개",
+      "meta": "리뷰 9,976개 · 100ml당 약 805원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불스원 하이브리드 물왁스, 600ml, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbqGZQ2SG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "209472308",
+      "itemId": "21352632856"
+    },
+    {
+      "id": "carfilter-hana-pm25-hf15-5",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "하나필터 PM2.5 자동차 에어컨 필터, HF-15, 5개",
+      "brand": "하나필터",
+      "price": 17760,
+      "priceText": "17,760원",
+      "unitPrice": "1개당 약 3,552원",
+      "reviews": 8722,
+      "fit": "PM2.5 초미세먼지까지 거르는 자동차 에어컨 필터 5개로 1개당 약 3,552원, 계절마다 갈아 끼우기 좋아요.",
+      "con": "단점: 차종·연식에 맞는 HF-15 호환 여부를 확인해야 함 · 패스: 다른 차종이면",
+      "link": "https://link.coupang.com/a/jLbrxwuUcS",
+      "img": "img/carfilter-hana-pm25-hf15-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/carfilter-hana-pm25-hf15-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "PM2.5 필터",
+        "5개"
+      ],
+      "band": "low",
+      "search": "하나필터 PM2.5 자동차 에어컨 필터 HF-15 5개",
+      "meta": "리뷰 8,722개 · 1개당 약 3,552원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "하나필터 PM2.5 자동차 에어컨 필터, HF-15, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbrxwuUcS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8558691240",
+      "itemId": "29203385028"
+    },
+    {
+      "id": "rustremover-mas-4",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "마스 초강력 녹 제거제, 4개",
+      "brand": "마스",
+      "price": 27750,
+      "priceText": "27,750원",
+      "unitPrice": "",
+      "reviews": 8283,
+      "fit": "녹을 녹여 없애는 제거제 4개로, 공구·차량 볼트·배관의 붉은 녹을 집에서 손보기 좋아요.",
+      "con": "단점: 금속·도장에 맞는 사용법 확인이 필요하고 냄새·자극이 있음 · 패스: 녹 방지 코팅까지 원하면",
+      "link": "https://link.coupang.com/a/jLbsmuJKtU",
+      "img": "img/rustremover-mas-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/rustremover-mas-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "녹 제거제",
+        "4개"
+      ],
+      "band": "mid",
+      "search": "마스 초강력 녹 제거제 4개",
+      "meta": "리뷰 8,283개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "마스 초강력 녹 제거제, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbsmuJKtU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "1767198320",
+      "itemId": "29194504048"
+    },
+    {
+      "id": "steeringcover-todd-silicon-black",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "토드 실리콘 파워핸들, 블랙",
+      "brand": "토드",
+      "price": 8020,
+      "priceText": "8,020원",
+      "unitPrice": "",
+      "reviews": 6855,
+      "fit": "핸들에 끼워 미끄럼을 줄이는 실리콘 파워핸들로, 땀·미끄러움 때문에 핸들이 불안할 때 좋아요.",
+      "con": "단점: 핸들 둘레(사이즈)에 맞아야 하고 손에 따라 두께감이 있음 · 패스: 가죽 핸들커버를 찾으면",
+      "link": "https://link.coupang.com/a/jLbs9S7nFc",
+      "img": "img/steeringcover-todd-silicon-black.jpg",
+      "imgUrl": "https://harupick.github.io/img/steeringcover-todd-silicon-black.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "실리콘 파워핸들",
+        "블랙"
+      ],
+      "band": "low",
+      "search": "토드 실리콘 파워핸들 블랙",
+      "meta": "리뷰 6,855개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "토드 실리콘 파워핸들, 블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbs9S7nFc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6523619421",
+      "itemId": "14463559681"
+    },
+    {
+      "id": "kickboard-mikou-kids-led",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "미코우 아동용 접이식 발광 킥보드, 쿨스토리, 1개",
+      "brand": "미코우",
+      "price": 31900,
+      "priceText": "31,900원",
+      "unitPrice": "",
+      "reviews": 5595,
+      "fit": "발광 바퀴가 달린 접이식 아동 킥보드로, 아이가 밖에서 뛰노는 시간에 쓰기 좋아요.",
+      "con": "단점: 아동용이라 성인은 못 타고 발광은 시야 보조 수준임 · 패스: 성인용 킥보드를 찾으면",
+      "link": "https://link.coupang.com/a/jLbt0SIkfY",
+      "img": "img/kickboard-mikou-kids-led.jpg",
+      "imgUrl": "https://harupick.github.io/img/kickboard-mikou-kids-led.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아동 킥보드",
+        "발광"
+      ],
+      "band": "mid",
+      "search": "미코우 아동용 접이식 발광 킥보드 쿨스토리",
+      "meta": "리뷰 5,595개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "미코우 아동용 접이식 발광 킥보드, 쿨스토리, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbt0SIkfY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ],
+      "productId": "24092628",
+      "itemId": "93814063"
+    },
+    {
+      "id": "backpack-nike-brasilia-mini",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "나이키 브라질리아 JDL 미니 백팩 DR6091-017",
+      "brand": "나이키",
+      "price": 38220,
+      "priceText": "38,220원",
+      "unitPrice": "1개당 약 19,110원",
+      "reviews": 3339,
+      "fit": "나이키 브라질리아 미니 백팩으로, 아이 학교 가방이나 가벼운 외출용으로 좋아요.",
+      "con": "단점: 미니 사이즈라 노트북·큰 물건은 안 들어감 · 패스: 노트북 수납 백팩을 찾으면",
+      "link": "https://link.coupang.com/a/jLbxluOqui",
+      "img": "img/backpack-nike-brasilia-mini.jpg",
+      "imgUrl": "https://harupick.github.io/img/backpack-nike-brasilia-mini.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "나이키 미니 백팩",
+        "브라질리아"
+      ],
+      "band": "mid",
+      "search": "나이키 브라질리아 JDL 미니 백팩 DR6091-017",
+      "meta": "리뷰 3,339개 · 1개당 약 19,110원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "나이키 브라질리아 JDL 미니 백팩 DR6091-017",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbxluOqui",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7048515849",
+      "itemId": "29243242258"
+    },
+    {
+      "id": "waterproofpouch-sinji-ipx8-black",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩, 블랙, 1개",
+      "brand": "신지모루",
+      "price": 11900,
+      "priceText": "11,900원",
+      "unitPrice": "",
+      "reviews": 3110,
+      "fit": "IPX8 방수 등급의 에어쿠션 스마트폰 방수팩으로, 물놀이·비 오는 날 폰을 보호하기 좋아요.",
+      "con": "단점: 터치 감도가 조금 둔해질 수 있고 큰 폰+케이스는 들어가는지 확인이 필요함 · 패스: 하드 방수케이스를 찾으면",
+      "link": "https://link.coupang.com/a/jLbyhGB8vY",
+      "img": "img/waterproofpouch-sinji-ipx8-black.jpg",
+      "imgUrl": "https://harupick.github.io/img/waterproofpouch-sinji-ipx8-black.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "IPX8 방수팩",
+        "에어쿠션"
+      ],
+      "band": "low",
+      "search": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩 블랙",
+      "meta": "리뷰 3,110개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩, 블랙, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbyhGB8vY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7330566805",
+      "itemId": "18819192460"
+    },
+    {
+      "id": "gloves-adidas-running",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "아디다스피트니스 풀핑거 에센셜 러닝 장갑, 블랙, 1세트",
+      "brand": "아디다스",
+      "price": 15730,
+      "priceText": "15,730원",
+      "unitPrice": "1세트당 약 15,730원",
+      "reviews": 2631,
+      "fit": "손가락이 다 덮이는 러닝 장갑으로, 겨울 아침 조깅·자전거에서 손 시림을 줄여요.",
+      "con": "단점: 손 크기·터치 여부 확인이 필요하고 방한용으로는 얇음 · 패스: 두꺼운 방한장갑을 찾으면",
+      "link": "https://link.coupang.com/a/jLbzcfz9Lo",
+      "img": "img/gloves-adidas-running.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-adidas-running.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "러닝 장갑",
+        "풀핑거"
+      ],
+      "band": "low",
+      "search": "아디다스피트니스 풀핑거 에센셜 러닝 장갑 블랙 1세트",
+      "meta": "리뷰 2,631개 · 1세트당 약 15,730원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아디다스피트니스 풀핑거 에센셜 러닝 장갑, 블랙, 1세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbzcfz9Lo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6638354515",
+      "itemId": "15165390667"
+    },
+    {
+      "id": "bikecover-funfunny-2",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "펀퍼니 자전거 커버, 혼합색상, 2개",
+      "brand": "펀퍼니",
+      "price": 5610,
+      "priceText": "5,610원",
+      "unitPrice": "1개당 약 2,805원",
+      "reviews": 2254,
+      "fit": "야외에 세워 둔 자전거에 씌우는 커버 2개로 1개당 약 2,805원, 비·먼지·눈을 막아 주기 좋아요.",
+      "con": "단점: 자전거 크기(휠·핸들 폭)에 맞아야 하고 2개라 한 대만 있으면 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLbz3a57mu",
+      "img": "img/bikecover-funfunny-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bikecover-funfunny-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "자전거 커버",
+        "2개"
+      ],
+      "band": "low",
+      "search": "펀퍼니 자전거 커버 혼합색상 2개",
+      "meta": "리뷰 2,254개 · 1개당 약 2,805원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "펀퍼니 자전거 커버, 혼합색상, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbz3a57mu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7463066135",
+      "itemId": "23560068341"
+    },
+    {
+      "id": "wristguard-zamst-wraplab-2",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "잠스트 리스트 랩 손목 보호대, 2개, 블랙",
+      "brand": "잠스트",
+      "price": 39920,
+      "priceText": "39,920원",
+      "unitPrice": "1개당 약 19,960원",
+      "reviews": 6030,
+      "fit": "잠스트 리스트 랩 손목 보호대 2개로 1개당 약 19,960원, 운동·골프·컴퓨터 할 때 손목을 잡아 주기 좋아요.",
+      "con": "단점: 손목 보호대치고 비싸고 2개라 하나만 쓰면 남음 · 패스: 저렴한 손목 아대를 찾으면",
+      "link": "https://link.coupang.com/a/jLbAUqvrzw",
+      "img": "img/wristguard-zamst-wraplab-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/wristguard-zamst-wraplab-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "손목 보호대",
+        "2개"
+      ],
+      "band": "mid",
+      "search": "잠스트 리스트 랩 손목 보호대 2개 블랙",
+      "meta": "리뷰 6,030개 · 1개당 약 19,960원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "잠스트 리스트 랩 손목 보호대, 2개, 블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbAUqvrzw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8582585099",
+      "itemId": "22586461428"
+    },
+    {
+      "id": "yogamat-tratac-tpe-reversible",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "트라택 TPE 리버서블 요가매트, 올리브그레이 + 브라운, 1개",
+      "brand": "트라택",
+      "price": 15200,
+      "priceText": "15,200원",
+      "unitPrice": "",
+      "reviews": 2431,
+      "fit": "양면으로 쓸 수 있는 TPE 요가매트로, 홈트·스트레칭을 매트 없이 시작하기 좋아요.",
+      "con": "단점: 두께가 얇은 편이라 무릎·엎드린 자세에 쿠션이 덜함 · 패스: 두꺼운 NBR 매트를 찾으면",
+      "link": "https://link.coupang.com/a/jLbDP1Z3SK",
+      "img": "img/yogamat-tratac-tpe-reversible.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogamat-tratac-tpe-reversible.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "TPE 요가매트",
+        "양면"
+      ],
+      "band": "low",
+      "search": "트라택 TPE 리버서블 요가매트 올리브그레이 브라운",
+      "meta": "리뷰 2,431개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "트라택 TPE 리버서블 요가매트, 올리브그레이 + 브라운, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLbDP1Z3SK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6890690736",
+      "itemId": "16541629710"
     }
   ]
 }

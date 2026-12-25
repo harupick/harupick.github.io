@@ -1,0 +1,678 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-25",
+  "category": {
+    "id": "sports",
+    "label": "스포츠·레저·홈트",
+    "num": "17",
+    "sub": "요가매트·아령·헬스장갑·쿨마스크·골프공 실속 비교",
+    "rel": null,
+    "guide": [
+      "홈트 기구 무게·재질 — 아령 18kg, 라텍스밴드·EVA 요가블럭·NBR 요가매트는 재질과 두께를 확인.",
+      "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
+      "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
+    ],
+    "count": 11
+  },
+  "count": 11,
+  "order": [
+    "facemask-blackyak-cool-3",
+    "socks-puma-cushion-10sets",
+    "capguard-cleanhat-10x2",
+    "facemask-9fx-cool",
+    "band-igozin-latex-2",
+    "gloves-adidas-velcro",
+    "yogamat-arif-nbr",
+    "golfball-volvik-v12-12",
+    "sunglasses-oklanz-q320",
+    "yogablock-daehan-eva-8",
+    "dumbbell-arif-octagon-18"
+  ],
+  "items": [
+    {
+      "id": "facemask-blackyak-cool-3",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "블랙야크워크웨어 안면 햇빛가리개 쿨 흡한속건 스포츠 마스크, 블랙, 3개",
+      "brand": "블랙야크",
+      "price": 16870,
+      "priceText": "16,870원",
+      "unitPrice": "블랙 · 3개 (1개당 5,623원)",
+      "reviews": 10022,
+      "fit": "자전거·등산·러닝할 때 햇빛과 땀을 막아 주는 블랙야크 쿨 안면 마스크 3개예요.",
+      "con": "단점: 쿨 소재라 한겨울 보온용은 아님 · 패스: 방한용 넥워머를 원하면",
+      "link": "https://link.coupang.com/a/jLaaSWDTxI",
+      "img": "img/facemask-blackyak-cool-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/facemask-blackyak-cool-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿨 마스크",
+        "안면",
+        "3개"
+      ],
+      "band": "low",
+      "search": "블랙야크워크웨어 안면 햇빛가리개 쿨 스포츠 마스크 3개",
+      "meta": "리뷰 10,022개 · 블랙 · 3개 (1개당 5,623원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "블랙야크 쿨 안면 마스크 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaaSWDTxI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "7507760932",
+      "itemId": "29198506502"
+    },
+    {
+      "id": "socks-puma-cushion-10sets",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "푸마 남성용 이중쿠션 단목 양말 5족 세트, 그레이, 10세트",
+      "brand": "푸마",
+      "price": 88760,
+      "priceText": "88,760원",
+      "unitPrice": "5족 × 10세트 (50켤레, 1세트당 8,876원)",
+      "reviews": 9134,
+      "fit": "발바닥 쿠션이 있는 푸마 남성 단목 양말을 50켤레 묶음으로 채우는 구성이에요.",
+      "con": "단점: 50켤레 대량이라 한 색만 나옴 · 패스: 몇 켤레만 필요하면",
+      "link": "https://link.coupang.com/a/jLabGRQ9wy",
+      "img": "img/socks-puma-cushion-10sets.jpg",
+      "imgUrl": "https://harupick.github.io/img/socks-puma-cushion-10sets.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "단목 양말",
+        "푸마",
+        "50켤레"
+      ],
+      "band": "high",
+      "search": "푸마 남성용 이중쿠션 단목 양말 5족 10세트",
+      "meta": "리뷰 9,134개 · 5족 × 10세트 (50켤레, 1세트당 8,876원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "푸마 남성 이중쿠션 단목 양말 50켤레",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLabGRQ9wy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "1395650506",
+      "itemId": "29202647584"
+    },
+    {
+      "id": "capguard-cleanhat-10x2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "클린햇 땀 흡수 오염 방지 캡가드 10p, 화이트, 2세트",
+      "brand": "클린햇",
+      "price": 9740,
+      "priceText": "9,740원",
+      "unitPrice": "10p × 2세트 (1개당 4,870원)",
+      "reviews": 8335,
+      "fit": "모자 안쪽에 붙여 땀과 화장품 오염을 막는 일회용 캡가드 20매예요.",
+      "con": "단점: 일회용이라 자주 교체해야 함 · 패스: 세탁 가능한 모자 속패드를 원하면",
+      "link": "https://link.coupang.com/a/jLadqCbEDl",
+      "img": "img/capguard-cleanhat-10x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capguard-cleanhat-10x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡가드",
+        "땀 흡수",
+        "20매"
+      ],
+      "band": "low",
+      "search": "클린햇 땀 흡수 오염 방지 캡가드 10p 2세트",
+      "meta": "리뷰 8,335개 · 10p × 2세트 (1개당 4,870원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "클린햇 땀 흡수 캡가드 20매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLadqCbEDl",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8371726378",
+      "itemId": "27249742647"
+    },
+    {
+      "id": "facemask-9fx-cool",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "나인에프엑스 스포츠 쿨마스크 썸머 페이스가드, 트로피칼 레드, 1개",
+      "brand": "나인에프엑스",
+      "price": 14300,
+      "priceText": "14,300원",
+      "unitPrice": "트로피칼 레드 · 1개",
+      "reviews": 8264,
+      "fit": "자전거·러닝 중 얼굴을 시원하게 덮어 주는 나인에프엑스 썸머 페이스가드예요.",
+      "con": "단점: 여름용 쿨 마스크라 방한·방역용은 아님 · 패스: 겨울 방한 마스크를 원하면",
+      "link": "https://link.coupang.com/a/jLaeeEQht6",
+      "img": "img/facemask-9fx-cool.jpg",
+      "imgUrl": "https://harupick.github.io/img/facemask-9fx-cool.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿨마스크",
+        "페이스가드",
+        "나인에프엑스"
+      ],
+      "band": "low",
+      "search": "나인에프엑스 스포츠 쿨마스크 썸머 페이스가드",
+      "meta": "리뷰 8,264개 · 트로피칼 레드 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "나인에프엑스 쿨마스크 페이스가드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaeeEQht6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "227558249",
+      "itemId": "720915152"
+    },
+    {
+      "id": "band-igozin-latex-2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "이고진 더쎈 라텍스밴드, 핑크, 2개",
+      "brand": "이고진",
+      "price": 5300,
+      "priceText": "5,300원",
+      "unitPrice": "핑크 · 2개 (1개당 2,650원)",
+      "reviews": 8087,
+      "fit": "스트레칭·근력 홈트에 쓰는 이고진 더쎈 라텍스밴드 2개 세트예요.",
+      "con": "단점: 핑크 한 강도 2개라 세기를 바꾸려면 추가 구매 필요 · 패스: 5단계 강도 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLae1X4Mlo",
+      "img": "img/band-igozin-latex-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/band-igozin-latex-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "라텍스밴드",
+        "홈트",
+        "2개"
+      ],
+      "band": "low",
+      "search": "이고진 더쎈 라텍스밴드 핑크 2개",
+      "meta": "리뷰 8,087개 · 핑크 · 2개 (1개당 2,650원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "이고진 더쎈 라텍스밴드 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLae1X4Mlo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8508121103",
+      "itemId": "28303028370"
+    },
+    {
+      "id": "gloves-adidas-velcro",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "아디다스피트니스 에센셜 벨크로 헬스장갑, 화이트, 1개",
+      "brand": "아디다스피트니스",
+      "price": 11980,
+      "priceText": "11,980원",
+      "unitPrice": "화이트 · 벨크로 · 1개",
+      "reviews": 7429,
+      "fit": "철봉·덤벨을 잡을 때 손바닥을 보호하는 아디다스 에센셜 벨크로 헬스장갑이에요.",
+      "con": "단점: 손목 밴드가 벨크로라 땀에 약할 수 있음 · 패스: 손목 보호대 일체형을 원하면",
+      "link": "https://link.coupang.com/a/jLafT1n08G",
+      "img": "img/gloves-adidas-velcro.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-adidas-velcro.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헬스장갑",
+        "아디다스",
+        "벨크로"
+      ],
+      "band": "low",
+      "search": "아디다스피트니스 에센셜 벨크로 헬스장갑 화이트",
+      "meta": "리뷰 7,429개 · 화이트 · 벨크로 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아디다스 에센셜 벨크로 헬스장갑",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLafT1n08G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8508622987",
+      "itemId": "19082023274"
+    },
+    {
+      "id": "yogamat-arif-nbr",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "아리프 NBR 요가매트, 오션틸, 1개",
+      "brand": "아리프",
+      "price": 13540,
+      "priceText": "13,540원",
+      "unitPrice": "NBR · 오션틸 · 1개",
+      "reviews": 6892,
+      "fit": "홈트·필라테스 바닥을 쿠션으로 받쳐 주는 아리프 NBR 요가매트예요.",
+      "con": "단점: NBR 소재라 TPE보다 무르고 초기에 냄새가 날 수 있음 · 패스: 얇고 단단한 TPE 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLagFnnKEL",
+      "img": "img/yogamat-arif-nbr.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogamat-arif-nbr.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "요가매트",
+        "NBR",
+        "홈트"
+      ],
+      "band": "low",
+      "search": "아리프 NBR 요가매트 오션틸",
+      "meta": "리뷰 6,892개 · NBR · 오션틸 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아리프 NBR 요가매트 오션틸",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLagFnnKEL",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "275970916",
+      "itemId": "11926087644"
+    },
+    {
+      "id": "golfball-volvik-v12-12",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "볼빅 골프공 하이퍼 소닉 V12 소프트 트랙 360도 고반발 3피스, 옐로우(레드라인), 12개입, 1개",
+      "brand": "볼빅",
+      "price": 29080,
+      "priceText": "29,080원",
+      "unitPrice": "12개입 · 옐로우 (1구당 2,423원)",
+      "reviews": 6765,
+      "fit": "비거리·직진성을 챙긴 볼빅 하이퍼 소닉 V12 3피스 골프공 12개입 한 박스예요.",
+      "con": "단점: 1박스(12구)라 라운딩 자주 하면 금방 소진 · 패스: 3~4박스 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLahx4sSsK",
+      "img": "img/golfball-volvik-v12-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/golfball-volvik-v12-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "골프공",
+        "V12",
+        "12개입"
+      ],
+      "band": "mid",
+      "search": "볼빅 하이퍼 소닉 V12 소프트 3피스 골프공 12개입",
+      "meta": "리뷰 6,765개 · 12개입 · 옐로우 (1구당 2,423원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "볼빅 하이퍼 소닉 V12 골프공 12개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLahx4sSsK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "8886103970",
+      "itemId": "27736321968"
+    },
+    {
+      "id": "sunglasses-oklanz-q320",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "오클랜즈 스포츠 선글라스 Q320, 블랙프레임 + 블루밀러편광, 1개",
+      "brand": "오클랜즈",
+      "price": 22800,
+      "priceText": "22,800원",
+      "unitPrice": "Q320 · 블랙 + 블루밀러 편광",
+      "reviews": 6643,
+      "fit": "러닝·자전거·운전할 때 눈부심을 줄이는 오클랜즈 Q320 스포츠 편광 선글라스예요.",
+      "con": "단점: 편광 렌즈라 시계·LCD 화면이 어둡게 보일 수 있음 · 패스: 무편광 클리어 렌즈를 원하면",
+      "link": "https://link.coupang.com/a/jLainAEZaK",
+      "img": "img/sunglasses-oklanz-q320.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunglasses-oklanz-q320.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스포츠 선글라스",
+        "편광",
+        "Q320"
+      ],
+      "band": "mid",
+      "search": "오클랜즈 스포츠 선글라스 Q320 편광",
+      "meta": "리뷰 6,643개 · Q320 · 블랙 + 블루밀러 편광 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오클랜즈 Q320 스포츠 선글라스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLainAEZaK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "62321887",
+      "itemId": "212811162"
+    },
+    {
+      "id": "yogablock-daehan-eva-8",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "대한 아이부터 함께쓰는 EVA 요가블럭 필라테스 스트레칭 폼블럭, 퍼플, 8개",
+      "brand": "대한",
+      "price": 24100,
+      "priceText": "24,100원",
+      "unitPrice": "퍼플 · 8개 (1개당 3,013원)",
+      "reviews": 6368,
+      "fit": "요가·필라테스 자세를 받쳐 주는 EVA 폼블럭 8개 묶음이에요.",
+      "con": "단점: 8개 대량이라 1~2개만 필요하면 남음 · 패스: 2개 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLajbd20gC",
+      "img": "img/yogablock-daehan-eva-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogablock-daehan-eva-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "요가블럭",
+        "EVA",
+        "8개"
+      ],
+      "band": "mid",
+      "search": "대한 EVA 요가블럭 필라테스 폼블럭 퍼플 8개",
+      "meta": "리뷰 6,368개 · 퍼플 · 8개 (1개당 3,013원) · 로켓배송 · 12/25 기준",
+      "imgAlt": "대한 EVA 요가블럭 8개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLajbd20gC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8128780805",
+      "itemId": "29196568007"
+    },
+    {
+      "id": "dumbbell-arif-octagon-18",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "아리프 다이나믹 옥타곤 아령, 18kg, 1개",
+      "brand": "아리프",
+      "price": 28640,
+      "priceText": "28,640원",
+      "unitPrice": "18kg · 1개",
+      "reviews": 5080,
+      "fit": "스쿼트·런지에 무게를 더하는 아리프 옥타곤 아령 18kg이에요.",
+      "con": "단점: 1개만 오고 18kg이라 배송·보관 부담이 큼 · 패스: 5kg 이하 가벼운 아령을 원하면",
+      "link": "https://link.coupang.com/a/jLaj1TuqCO",
+      "img": "img/dumbbell-arif-octagon-18.jpg",
+      "imgUrl": "https://harupick.github.io/img/dumbbell-arif-octagon-18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아령",
+        "18kg",
+        "옥타곤"
+      ],
+      "band": "mid",
+      "search": "아리프 다이나믹 옥타곤 아령 18kg",
+      "meta": "리뷰 5,080개 · 18kg · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아리프 옥타곤 아령 18kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaj1TuqCO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "177200988",
+      "itemId": "3801341242"
+    }
+  ]
+}

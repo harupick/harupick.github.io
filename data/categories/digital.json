@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 24
+    "count": 40
   },
-  "count": 24,
+  "count": 40,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -41,7 +41,23 @@
     "webcam-homeplanet-hcam01q",
     "headset-qcy-h2-pro",
     "keyboard-pleigo-kb10",
-    "laptopstand-reto-lcs-s01"
+    "laptopstand-reto-lcs-s01",
+    "film-sinji-privacy-9h-2p",
+    "adapter-apple-20w-usbc",
+    "microsd-samsung-evoplus-256",
+    "keyboard-cox-ck420-mech",
+    "keyboard-logitech-k120",
+    "lancable-codeway-cat8-3m",
+    "keyboardset-qsen-mk210",
+    "powerstrip-swethome-4out-1m",
+    "cable-homeplanet-usbc-2m-5",
+    "lenswipe-carlzeiss-600",
+    "earbuds-galaxy-buds4pro-black",
+    "pcstand-sujicnl-basic-gray",
+    "joycon-hssw506-orange-lime",
+    "hub-iptime-h8005",
+    "dock-nextu-852dcu3",
+    "speaker-ashton-at1000k"
   ],
   "items": [
     {
@@ -1375,6 +1391,910 @@
       ],
       "productId": "1323490",
       "itemId": "5731287"
+    },
+    {
+      "id": "film-sinji-privacy-9h-2p",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "신지모루 사생활 보호 9H 고경도 강화유리 신지글래스 풀커버 프라이버시 휴대폰 액정보호필름 2p, 1세트",
+      "brand": "신지모루",
+      "price": 11340,
+      "priceText": "11,340원",
+      "unitPrice": "2p · 1세트",
+      "reviews": 96868,
+      "fit": "옆 사람 시선이 신경 쓰이는 카페·지하철에서 화면을 가려 주는 사생활 보호 강화유리 필름이에요.",
+      "con": "단점: 사생활 보호 필름이라 화면 밝기·측면 시야가 줄어듦 · 패스: 밝고 선명한 일반 유리 필름을 원하면",
+      "link": "https://link.coupang.com/a/jK82WonBFA",
+      "img": "img/film-sinji-privacy-9h-2p.jpg",
+      "imgUrl": "https://harupick.github.io/img/film-sinji-privacy-9h-2p.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "사생활 보호",
+        "강화유리",
+        "2p"
+      ],
+      "band": "low",
+      "search": "신지모루 사생활 보호 9H 강화유리 프라이버시 액정보호필름 2p",
+      "meta": "리뷰 96,868개 · 2p · 1세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "신지모루 사생활 보호 강화유리 필름 2p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK82WonBFA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6495672127",
+      "itemId": "26197450549"
+    },
+    {
+      "id": "adapter-apple-20w-usbc",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "Apple 정품 전원 어댑터 20W USB C, 화이트, 1개",
+      "brand": "Apple",
+      "price": 20990,
+      "priceText": "20,990원",
+      "unitPrice": "20W · USB-C · 1개",
+      "reviews": 88898,
+      "fit": "아이폰·아이패드 충전 속도를 정품 규격 그대로 쓰고 싶을 때 고르는 20W USB-C 어댑터예요.",
+      "con": "단점: 케이블이 빠져 있고 1구 출력이라 여러 기기를 동시에 못 충전함 · 패스: 포트 여러 개·고출력 충전기를 원하면",
+      "link": "https://link.coupang.com/a/jK84zAN1Xg",
+      "img": "img/adapter-apple-20w-usbc.jpg",
+      "imgUrl": "https://harupick.github.io/img/adapter-apple-20w-usbc.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "20W",
+        "USB-C",
+        "Apple 정품"
+      ],
+      "band": "mid",
+      "search": "Apple 정품 전원 어댑터 20W USB-C 화이트",
+      "meta": "리뷰 88,898개 · 20W · USB-C · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "Apple 20W USB-C 전원 어댑터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK84zAN1Xg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8554238867",
+      "itemId": "3892998437"
+    },
+    {
+      "id": "microsd-samsung-evoplus-256",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 공식인증 정품 마이크로SD카드 EVO PLUS MB-MC256SA/KR, 256GB, 1개",
+      "brand": "삼성전자",
+      "price": 31900,
+      "priceText": "31,900원",
+      "unitPrice": "256GB · 1개",
+      "reviews": 34864,
+      "fit": "스위치·태블릿·블랙박스·휴대폰 저장 공간을 256GB로 넓히는 삼성 공식인증 마이크로SD예요.",
+      "con": "단점: 256GB 한 장이라 작은 용량만 필요하면 가격 부담 · 패스: 64~128GB 저용량이면 충분하면",
+      "link": "https://link.coupang.com/a/jK856LxnUq",
+      "img": "img/microsd-samsung-evoplus-256.jpg",
+      "imgUrl": "https://harupick.github.io/img/microsd-samsung-evoplus-256.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "256GB",
+        "EVO PLUS",
+        "마이크로SD"
+      ],
+      "band": "mid",
+      "search": "삼성전자 공식인증 마이크로SD EVO PLUS 256GB MB-MC256SA",
+      "meta": "리뷰 34,864개 · 256GB · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼성 EVO PLUS 마이크로SD 256GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK856LxnUq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk",
+        "camping"
+      ],
+      "productId": "6681577125",
+      "itemId": "22397565222"
+    },
+    {
+      "id": "keyboard-cox-ck420-mech",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "COX 축교환식 레인보우 LED 기계식 게이밍 유선 일반형 키보드, 블랙, CK420, 청축",
+      "brand": "COX",
+      "price": 31580,
+      "priceText": "31,580원",
+      "unitPrice": "CK420 · 청축 · 풀배열",
+      "reviews": 18159,
+      "fit": "타건감과 LED를 챙기면서 3만원대에 쓰는 COX 축교환 기계식 키보드(청축)예요.",
+      "con": "단점: 청축이라 소리가 크고 LED는 레인보우 단색 고정 · 패스: 조용한 저소음 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jK862tDOr6",
+      "img": "img/keyboard-cox-ck420-mech.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-cox-ck420-mech.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "기계식",
+        "청축",
+        "LED"
+      ],
+      "band": "mid",
+      "search": "COX CK420 기계식 키보드 청축 레인보우 LED",
+      "meta": "리뷰 18,159개 · CK420 · 청축 · 풀배열 · 로켓배송 · 12/25 기준",
+      "imgAlt": "COX CK420 기계식 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK862tDOr6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "4527316191",
+      "itemId": "5465013962"
+    },
+    {
+      "id": "keyboard-logitech-k120",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "로지텍 USB 유선 일반형 키보드, K120, 제조사축",
+      "brand": "로지텍",
+      "price": 12900,
+      "priceText": "12,900원",
+      "unitPrice": "K120 · 유선 · 풀배열",
+      "reviews": 16861,
+      "fit": "PC방에서 익숙한 로지텍 K120 유선 키보드로, 잔고장 적은 기본기 사무용 키보드예요.",
+      "con": "단점: 유선이고 LED·무선 기능이 없음 · 패스: 무선·저소음 키보드를 찾으면",
+      "link": "https://link.coupang.com/a/jK88dHmnca",
+      "img": "img/keyboard-logitech-k120.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-logitech-k120.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "유선",
+        "K120",
+        "사무용"
+      ],
+      "band": "low",
+      "search": "로지텍 USB 유선 키보드 K120",
+      "meta": "리뷰 16,861개 · K120 · 유선 · 풀배열 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로지텍 K120 유선 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK88dHmnca",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "132687601",
+      "itemId": "390196810"
+    },
+    {
+      "id": "lancable-codeway-cat8-3m",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "코드웨이 CAT.8 인터넷 랜 케이블 1m, 1개, 3m",
+      "brand": "코드웨이",
+      "price": 9630,
+      "priceText": "9,630원",
+      "unitPrice": "CAT.8 · 3m · 1개",
+      "reviews": 19072,
+      "fit": "기가비트 인터넷을 40Gbps CAT.8 규격 케이블로 연결하는 3m 랜선이에요.",
+      "con": "단점: 3m라 장거리 배선엔 짧고 CAT.8은 일반 가정엔 과잉 사양 · 패스: 가성비 CAT.6 5m 이상을 원하면",
+      "link": "https://link.coupang.com/a/jK888dBBBY",
+      "img": "img/lancable-codeway-cat8-3m.jpg",
+      "imgUrl": "https://harupick.github.io/img/lancable-codeway-cat8-3m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "CAT.8",
+        "3m",
+        "랜케이블"
+      ],
+      "band": "low",
+      "search": "코드웨이 CAT.8 인터넷 랜케이블 3m",
+      "meta": "리뷰 19,072개 · CAT.8 · 3m · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코드웨이 CAT.8 랜케이블 3m",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK888dBBBY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7246392402",
+      "itemId": "20461952347"
+    },
+    {
+      "id": "keyboardset-qsen-mk210",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "큐센 무선 키보드 마우스 세트 + 키스킨, MK210, 화이트, 일반형",
+      "brand": "큐센",
+      "price": 15010,
+      "priceText": "15,010원",
+      "unitPrice": "MK210 · 풀배열 세트",
+      "reviews": 4679,
+      "fit": "키보드·마우스·키스킨을 1.5만원대에 한 번에 맞추는 큐센 무선 세트 MK210이에요.",
+      "con": "단점: 2.4GHz 동글 방식이고 게이밍급 반응속도는 아님 · 패스: 블루투스 멀티페어링을 원하면",
+      "link": "https://link.coupang.com/a/jK9dsrBzwq",
+      "img": "img/keyboardset-qsen-mk210.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboardset-qsen-mk210.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선 세트",
+        "키보드+마우스",
+        "MK210"
+      ],
+      "band": "low",
+      "search": "큐센 무선 키보드 마우스 세트 MK210 화이트",
+      "meta": "리뷰 4,679개 · MK210 · 풀배열 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "큐센 MK210 무선 키보드 마우스 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9dsrBzwq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6211176621",
+      "itemId": "12381453020"
+    },
+    {
+      "id": "powerstrip-swethome-4out-1m",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "스윗홈 국내생산 고용량 과부하차단 컬러 슬림 납작멀티탭 콘센트 4구+안전커버, 1m, 옐로우(멀티탭), 1개",
+      "brand": "스윗홈",
+      "price": 9450,
+      "priceText": "9,450원",
+      "unitPrice": "4구 · 1m · 안전커버 포함",
+      "reviews": 2765,
+      "fit": "문어발 배선을 줄이는 4구 납작 멀티탭으로, 과부하 차단과 안전커버까지 들어 있는 국내생산 제품이에요.",
+      "con": "단점: 1m 짧은 선과 4구 한정 · 패스: 6구 이상·3m 이상을 원하면",
+      "link": "https://link.coupang.com/a/jK9fDFy01k",
+      "img": "img/powerstrip-swethome-4out-1m.jpg",
+      "imgUrl": "https://harupick.github.io/img/powerstrip-swethome-4out-1m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "4구",
+        "과부하차단",
+        "1m"
+      ],
+      "band": "low",
+      "search": "스윗홈 고용량 과부하차단 슬림 멀티탭 4구 1m",
+      "meta": "리뷰 2,765개 · 4구 · 1m · 안전커버 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스윗홈 4구 슬림 멀티탭",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK9fDFy01k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6566404868",
+      "itemId": "28689096878"
+    },
+    {
+      "id": "cable-homeplanet-usbc-2m-5",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "홈플래닛 패브릭 고속충전케이블 C타입, 2m, 혼합색상, 5개",
+      "brand": "홈플래닛",
+      "price": 7990,
+      "priceText": "7,990원",
+      "unitPrice": "1개당 약 1,598원",
+      "reviews": 117636,
+      "fit": "2m C타입 패브릭 케이블 5개묶음 1개당 약 1,598원이라, 침대·책상·차량에 하나씩 두기 좋아요.",
+      "con": "단점: 5개 모두 2m로 길어서 선 정리가 필요함 · 패스: 짧은 0.5~1m 케이블만 필요하면",
+      "link": "https://link.coupang.com/a/jLaDnYGn6a",
+      "img": "img/cable-homeplanet-usbc-2m-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/cable-homeplanet-usbc-2m-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "C타입",
+        "2m×5"
+      ],
+      "band": "low",
+      "search": "홈플래닛 패브릭 고속충전케이블 C타입 2m 5개",
+      "meta": "리뷰 117,636개 · 1개당 약 1,598원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 패브릭 고속충전케이블 C타입, 2m, 혼합색상, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaDnYGn6a",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1628632801",
+      "itemId": "2778295728"
+    },
+    {
+      "id": "lenswipe-carlzeiss-600",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "칼자이스 렌즈 와이프 클리너, 600개",
+      "brand": "칼자이스",
+      "price": 38730,
+      "priceText": "38,730원",
+      "unitPrice": "1개당 약 65원",
+      "reviews": 26371,
+      "fit": "안경·렌즈 닦는 일회용 와이프 600개로 1개당 약 65원이라, 하루 하나씩 오래 쓰기 좋아요.",
+      "con": "단점: 600개 대용량이라 보관 자리를 차지하고 알코올 성분이라 코팅 확인이 필요함 · 패스: 소량만 필요하면",
+      "link": "https://link.coupang.com/a/jLaEcVsq2m",
+      "img": "img/lenswipe-carlzeiss-600.jpg",
+      "imgUrl": "https://harupick.github.io/img/lenswipe-carlzeiss-600.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "렌즈 와이프",
+        "600개"
+      ],
+      "band": "mid",
+      "search": "칼자이스 렌즈 와이프 클리너 600개",
+      "meta": "리뷰 26,371개 · 1개당 약 65원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "칼자이스 렌즈 와이프 클리너, 600개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaEcVsq2m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "120358812",
+      "itemId": "29527928876"
+    },
+    {
+      "id": "earbuds-galaxy-buds4pro-black",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 갤럭시 버즈4 프로, SM-R640, 블랙",
+      "brand": "삼성전자",
+      "price": 319390,
+      "priceText": "319,390원",
+      "unitPrice": "",
+      "reviews": 8636,
+      "fit": "갤럭시 버즈4 프로 무선 이어폰으로, 갤럭시폰·워치와 이어 노이즈캔슬링 음악·통화를 즐기기 좋아요.",
+      "con": "단점: 30만원대 고가이고 갤럭시 기기에서 기능이 더 잘 열림 · 패스: 가성비 이어폰을 찾으면",
+      "link": "https://link.coupang.com/a/jLaE6ek0Ps",
+      "img": "img/earbuds-galaxy-buds4pro-black.jpg",
+      "imgUrl": "https://harupick.github.io/img/earbuds-galaxy-buds4pro-black.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "갤럭시 버즈4 프로",
+        "노이즈캔슬링"
+      ],
+      "band": "high",
+      "search": "삼성전자 갤럭시 버즈4 프로 SM-R640 블랙",
+      "meta": "리뷰 8,636개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼성전자 갤럭시 버즈4 프로, SM-R640, 블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaE6ek0Ps",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9309807812",
+      "itemId": "27585107820"
+    },
+    {
+      "id": "pcstand-sujicnl-basic-gray",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "수지씨앤엘 PC 본체받침대 일반형, 그레이, 1개",
+      "brand": "수지씨앤엘",
+      "price": 9250,
+      "priceText": "9,250원",
+      "unitPrice": "",
+      "reviews": 6186,
+      "fit": "PC 본체를 바닥 먼지·습기에서 띄워 주는 받침대로, 책상 밑 본체 청소와 바람 통하기 좋아요.",
+      "con": "단점: 높이가 낮아 대형 케이스는 무게 지지 확인이 필요함 · 패스: 바퀴 달린 받침대를 원하면",
+      "link": "https://link.coupang.com/a/jLaGGL2V0m",
+      "img": "img/pcstand-sujicnl-basic-gray.jpg",
+      "imgUrl": "https://harupick.github.io/img/pcstand-sujicnl-basic-gray.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "PC 본체받침대",
+        "그레이"
+      ],
+      "band": "low",
+      "search": "수지씨앤엘 PC 본체받침대 일반형 그레이",
+      "meta": "리뷰 6,186개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "수지씨앤엘 PC 본체받침대 일반형, 그레이, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaGGL2V0m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "72989678",
+      "itemId": "243294887"
+    },
+    {
+      "id": "joycon-hssw506-orange-lime",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "닌텐도스위치 및 OLED 호환 조이콘, 오렌지+라임, 1세트, HS-SW506",
+      "brand": "HS",
+      "price": 24900,
+      "priceText": "24,900원",
+      "unitPrice": "",
+      "reviews": 4898,
+      "fit": "닌텐도 스위치·OLED에 꽂아 쓰는 호환 조이콘 세트로, 기존 조이콘이 고장 났을 때 교체용으로 좋아요.",
+      "con": "단점: 정품이 아닌 호환품이라 진동·기능 차이가 있을 수 있음 · 패스: 정품 조이콘만 원하면",
+      "link": "https://link.coupang.com/a/jLaHuEhfwW",
+      "img": "img/joycon-hssw506-orange-lime.jpg",
+      "imgUrl": "https://harupick.github.io/img/joycon-hssw506-orange-lime.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스위치 호환",
+        "1세트"
+      ],
+      "band": "mid",
+      "search": "닌텐도스위치 OLED 호환 조이콘 HS-SW506 오렌지 라임",
+      "meta": "리뷰 4,898개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "닌텐도스위치 및 OLED 호환 조이콘, 오렌지+라임, 1세트, HS-SW506",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaHuEhfwW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8879949207",
+      "itemId": "24949781706"
+    },
+    {
+      "id": "hub-iptime-h8005",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "ipTIME 5포트 스위칭 허브, H8005, 1개",
+      "brand": "ipTIME",
+      "price": 12560,
+      "priceText": "12,560원",
+      "unitPrice": "",
+      "reviews": 3521,
+      "fit": "ipTIME 5포트 스위칭 허브로, 유선 포트가 부족한 공유기에 물려 여러 기기를 연결할 때 좋아요.",
+      "con": "단점: 공유기 기능은 없고 전원 어댑터가 따로 필요함 · 패스: 무선 확장이 필요하면",
+      "link": "https://link.coupang.com/a/jLaIgEfCHA",
+      "img": "img/hub-iptime-h8005.jpg",
+      "imgUrl": "https://harupick.github.io/img/hub-iptime-h8005.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "5포트",
+        "스위칭 허브"
+      ],
+      "band": "low",
+      "search": "ipTIME 5포트 스위칭 허브 H8005",
+      "meta": "리뷰 3,521개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "ipTIME 5포트 스위칭 허브, H8005, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaIgEfCHA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8527100141",
+      "itemId": "24285486193"
+    },
+    {
+      "id": "dock-nextu-852dcu3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "넥스트유 852DCU3 USB3.0 도킹스테이션 하드 미포함, NEXT-852DCU3, 1세트",
+      "brand": "넥스트유",
+      "price": 25300,
+      "priceText": "25,300원",
+      "unitPrice": "",
+      "reviews": 2683,
+      "fit": "2.5인치 하드·SSD를 USB로 꽂아 쓰는 도킹스테이션으로, 남는 디스크를 백업용 외장처럼 써요.",
+      "con": "단점: 하드디스크는 별도 구매이고 3.5인치 지원 여부 확인이 필요함 · 패스: 외장하드 통째로가 필요하면",
+      "link": "https://link.coupang.com/a/jLaI4FQHwi",
+      "img": "img/dock-nextu-852dcu3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dock-nextu-852dcu3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "USB3.0",
+        "도킹스테이션"
+      ],
+      "band": "mid",
+      "search": "넥스트유 852DCU3 USB3.0 도킹스테이션",
+      "meta": "리뷰 2,683개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "넥스트유 852DCU3 USB3.0 도킹스테이션 하드 미포함, NEXT-852DCU3, 1세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaI4FQHwi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "3790589",
+      "itemId": "18651194"
+    },
+    {
+      "id": "speaker-ashton-at1000k",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "애쉬톤 북쉘프 앰프내장형 스피커, AT-1000K, Black",
+      "brand": "애쉬톤",
+      "price": 65500,
+      "priceText": "65,500원",
+      "unitPrice": "",
+      "reviews": 1606,
+      "fit": "앰프가 내장된 북쉘프 스피커라, 별도 앰프 없이 PC·TV에 연결해 방 사운드를 채우기 좋아요.",
+      "con": "단점: 유선 스피커라 블루투스가 없고 책상 폭을 제법 차지함 · 패스: 무선 블루투스 스피커를 원하면",
+      "link": "https://link.coupang.com/a/jLaJOoEAKW",
+      "img": "img/speaker-ashton-at1000k.jpg",
+      "imgUrl": "https://harupick.github.io/img/speaker-ashton-at1000k.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "북쉘프",
+        "앰프내장"
+      ],
+      "band": "mid",
+      "search": "애쉬톤 북쉘프 앰프내장형 스피커 AT-1000K",
+      "meta": "리뷰 1,606개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "애쉬톤 북쉘프 앰프내장형 스피커, AT-1000K, Black",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLaJOoEAKW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6441624878",
+      "itemId": "58203863"
     }
   ]
 }
