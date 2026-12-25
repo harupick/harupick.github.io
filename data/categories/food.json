@@ -14,9 +14,9 @@
       "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
       "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
     ],
-    "count": 75
+    "count": 92
   },
-  "count": 75,
+  "count": 92,
   "order": [
     "water-suksu",
     "rice-hetbahn",
@@ -92,7 +92,24 @@
     "sauce-yondu-830-5",
     "milk-mlekovita-uht-1l-48",
     "tea-tgen-kombucha-peach-50-4",
-    "tea-dongsuh-brownrice-180-15"
+    "tea-dongsuh-brownrice-180-15",
+    "snack-mongshel-cacao-2",
+    "sugar-beksul-white-5kg-5",
+    "cupramen-ottogi-jinmild-75",
+    "oystersauce-chungjungone-500x20",
+    "ramen-ottogi-snack-200",
+    "soysauce-sempio-jinf3-20",
+    "chilisauce-heyfong-sriracha-15",
+    "snack-mongshel-original-64",
+    "milk-mamiseoul-lowfat-900x4",
+    "pineapple-delmonte-800x6",
+    "snack-lotte-buttercoconut-6",
+    "capsule-nespresso-starbucks-house-15",
+    "salmon-dongwon-smoked-140",
+    "peanutbutter-supernuts-crunch-5",
+    "almond-baf-corn-15",
+    "noodle-pulmuone-jjolmyeon-5",
+    "vinegar-ottogi-brewed-5"
   ],
   "items": [
     {
@@ -4459,6 +4476,1021 @@
       ],
       "productId": "6971832262",
       "itemId": "29194421430"
+    },
+    {
+      "id": "snack-mongshel-cacao-2",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "몽쉘 생크림케이크 카카오, 204g, 2개",
+      "brand": "몽쉘",
+      "price": 3600,
+      "priceText": "3,600원",
+      "unitPrice": "204g×2 · 10g당 88원",
+      "reviews": 47719,
+      "fit": "달콤한 카카오 초코 케이크에 부드러운 생크림을 채운 몽쉘 카카오 204g 두 박스예요.",
+      "con": "단점: 카카오맛 한 가지라 오리지널을 원하면 · 패스: 생크림 오리지널을 원하면",
+      "link": "https://link.coupang.com/a/jLfqbbXfmC",
+      "img": "img/snack-mongshel-cacao-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-mongshel-cacao-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "몽쉘",
+        "카카오",
+        "204g×2"
+      ],
+      "band": "low",
+      "search": "몽쉘 생크림케이크 카카오 204g 2개",
+      "meta": "리뷰 47,719개 · 204g×2 · 10g당 88원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몽쉘 생크림케이크 카카오 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfqbbXfmC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8290454136",
+      "itemId": "21358613515"
+    },
+    {
+      "id": "sugar-beksul-white-5kg-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "백설 하얀설탕, 5kg, 5개",
+      "brand": "백설",
+      "price": 38770,
+      "priceText": "38,770원",
+      "unitPrice": "5kg×5 · 100g당 155원",
+      "reviews": 218737,
+      "fit": "커피와 요리, 청에 두루 쓰는 백설 하얀설탕을 5kg 다섯 봉으로 쟁여 두는 구성이에요.",
+      "con": "단점: 25kg 대용량이라 보관 공간이 넉넉해야 함 · 패스: 1봉만 필요하면",
+      "link": "https://link.coupang.com/a/jLfqTz3gzI",
+      "img": "img/sugar-beksul-white-5kg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/sugar-beksul-white-5kg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "설탕",
+        "백설",
+        "5kg×5"
+      ],
+      "band": "mid",
+      "search": "백설 하얀설탕 5kg 5개",
+      "meta": "리뷰 218,737개 · 5kg×5 · 100g당 155원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "백설 하얀설탕 5kg 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfqTz3gzI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7143767691",
+      "itemId": "19421821740"
+    },
+    {
+      "id": "cupramen-ottogi-jinmild-75",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 진라면 순한맛 컵 65g, 75개",
+      "brand": "오뚜기",
+      "price": 45270,
+      "priceText": "45,270원",
+      "unitPrice": "65g×75 · 100g당 929원",
+      "reviews": 126744,
+      "fit": "물만 부으면 되는 오뚜기 진라면 순한맛 미니 컵 65g을 75개로 담아 둔 구성이에요.",
+      "con": "단점: 75개 대용량이라 보관 공간이 필요 · 패스: 20~30개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLfrxrHh5U",
+      "img": "img/cupramen-ottogi-jinmild-75.jpg",
+      "imgUrl": "https://harupick.github.io/img/cupramen-ottogi-jinmild-75.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컵라면",
+        "진라면",
+        "75개"
+      ],
+      "band": "mid",
+      "search": "오뚜기 진라면 순한맛 컵 65g 75개",
+      "meta": "리뷰 126,744개 · 65g×75 · 100g당 929원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 진라면 순한맛 컵 75개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfrxrHh5U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "2258070",
+      "itemId": "24002050274"
+    },
+    {
+      "id": "oystersauce-chungjungone-500x20",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "청정원 프리미엄 굴소스, 500g, 20개",
+      "brand": "청정원",
+      "price": 71290,
+      "priceText": "71,290원",
+      "unitPrice": "500g×20 · 100g당 713원",
+      "reviews": 145945,
+      "fit": "볶음밥과 야채볶음에 감칠맛을 더하는 청정원 프리미엄 굴소스 500g을 20개로 쟁여 두는 구성이에요.",
+      "con": "단점: 20개라 1인 가구엔 오래 걸림 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfsmlqUgK",
+      "img": "img/oystersauce-chungjungone-500x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/oystersauce-chungjungone-500x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "굴소스",
+        "청정원",
+        "500g×20"
+      ],
+      "band": "high",
+      "search": "청정원 프리미엄 굴소스 500g 20개",
+      "meta": "리뷰 145,945개 · 500g×20 · 100g당 713원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "청정원 프리미엄 굴소스 500g 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfsmlqUgK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7778963710",
+      "itemId": "29191887397"
+    },
+    {
+      "id": "ramen-ottogi-snack-200",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 스낵면 108g, 200개",
+      "brand": "오뚜기",
+      "price": 104000,
+      "priceText": "104,000원",
+      "unitPrice": "108g×200 · 100g당 481원",
+      "reviews": 128473,
+      "fit": "가볍게 끓여 먹는 오뚜기 스낵면 108g을 200개 한 상자로 사 두는 대용량 구성이에요.",
+      "con": "단점: 200개 대용량이라 보관 상자가 필요 · 패스: 20~40개 묶음을 원하면",
+      "link": "https://link.coupang.com/a/jLfsWYowPk",
+      "img": "img/ramen-ottogi-snack-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-ottogi-snack-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "라면",
+        "스낵면",
+        "200개"
+      ],
+      "band": "high",
+      "search": "오뚜기 스낵면 108g 200개",
+      "meta": "리뷰 128,473개 · 108g×200 · 100g당 481원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 스낵면 108g 200개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfsWYowPk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7774762479",
+      "itemId": "21342976451"
+    },
+    {
+      "id": "soysauce-sempio-jinf3-20",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "샘표 진간장 금F3, 500ml, 20개",
+      "brand": "샘표",
+      "price": 44300,
+      "priceText": "44,300원",
+      "unitPrice": "500ml×20 · 100ml당 443원",
+      "reviews": 122359,
+      "fit": "국과 무침, 조림 간을 고루 맞추는 샘표 진간장 금F3 500ml를 20개 묶음으로 쟁여 둬요.",
+      "con": "단점: 20병이라 보관 공간이 큼 · 패스: 1병 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLftB37mnY",
+      "img": "img/soysauce-sempio-jinf3-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/soysauce-sempio-jinf3-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "간장",
+        "샘표",
+        "500ml×20"
+      ],
+      "band": "mid",
+      "search": "샘표 진간장 금F3 500ml 20개",
+      "meta": "리뷰 122,359개 · 500ml×20 · 100ml당 443원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "샘표 진간장 금F3 500ml 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLftB37mnY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7235302196",
+      "itemId": "29193962219"
+    },
+    {
+      "id": "chilisauce-heyfong-sriracha-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "허이펑 스리라차 핫 칠리 시즈닝, 481g, 15개",
+      "brand": "허이펑",
+      "price": 120780,
+      "priceText": "120,780원",
+      "unitPrice": "481g×15 · 100g당 1,674원",
+      "reviews": 107276,
+      "fit": "매콤한 칠리 소스로 계란과 튀김, 볶음밥에 곁들이는 허이펑 스리라차 481g 15개 구성이에요.",
+      "con": "단점: 15병 대용량이라 매운맛이 부담되면 남음 · 패스: 1병만 맛보려면",
+      "link": "https://link.coupang.com/a/jLfuyBsxuS",
+      "img": "img/chilisauce-heyfong-sriracha-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/chilisauce-heyfong-sriracha-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스리라차",
+        "허이펑",
+        "481g×15"
+      ],
+      "band": "high",
+      "search": "허이펑 스리라차 핫 칠리 시즈닝 481g 15개",
+      "meta": "리뷰 107,276개 · 481g×15 · 100g당 1,674원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "허이펑 스리라차 481g 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfuyBsxuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7140861339",
+      "itemId": "29194791656"
+    },
+    {
+      "id": "snack-mongshel-original-64",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "몽쉘 오리지널 생크림 케이크 6p, 204g, 64개",
+      "brand": "몽쉘",
+      "price": 130210,
+      "priceText": "130,210원",
+      "unitPrice": "204g×64 · 10g당 100원",
+      "reviews": 77544,
+      "fit": "부드러운 생크림을 초코 케이크로 감싼 몽쉘 오리지널 6개입을 64박스로 쟁여 두는 대용량이에요.",
+      "con": "단점: 64박스라 가족이나 사무실이 아니면 남음 · 패스: 2~4박스만 필요하면",
+      "link": "https://link.coupang.com/a/jLfvcCtkjc",
+      "img": "img/snack-mongshel-original-64.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-mongshel-original-64.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "몽쉘",
+        "생크림",
+        "64개"
+      ],
+      "band": "high",
+      "search": "몽쉘 오리지널 생크림 케이크 204g 64개",
+      "meta": "리뷰 77,544개 · 204g×64 · 10g당 100원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몽쉘 오리지널 생크림 케이크 64개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfvcCtkjc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6408953895",
+      "itemId": "29198660348"
+    },
+    {
+      "id": "milk-mamiseoul-lowfat-900x4",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "맛있는우유GT 고소한 저지방우유, 900ml, 4개",
+      "brand": "맛있는우유GT",
+      "price": 8480,
+      "priceText": "8,480원",
+      "unitPrice": "900ml×4 · 100ml당 236원",
+      "reviews": 75783,
+      "fit": "부담 없이 마시는 맛있는우유GT 고소한 저지방 우유를 900ml 네 개로 담은 구성이에요.",
+      "con": "단점: 냉장 보관이라 유통기한 안에 마셔야 함 · 패스: 멸균우유를 원하면",
+      "link": "https://link.coupang.com/a/jLfvR6wvn2",
+      "img": "img/milk-mamiseoul-lowfat-900x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-mamiseoul-lowfat-900x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "우유",
+        "저지방",
+        "900ml×4"
+      ],
+      "band": "low",
+      "search": "맛있는우유GT 고소한 저지방우유 900ml 4개",
+      "meta": "리뷰 75,783개 · 900ml×4 · 100ml당 236원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "맛있는우유GT 저지방우유 900ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfvR6wvn2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1395024485",
+      "itemId": "19225636040"
+    },
+    {
+      "id": "pineapple-delmonte-800x6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "델몬트 파인애플, 800g, 6개",
+      "brand": "델몬트",
+      "price": 58680,
+      "priceText": "58,680원",
+      "unitPrice": "800g×6 · 100g당 1,223원",
+      "reviews": 68923,
+      "fit": "껍질을 벗겨 간식과 주스로 먹는 델몬트 파인애플 800g을 6개 묶음으로 담았어요.",
+      "con": "단점: 6개라 후숙과 보관을 챙겨야 함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfwPntf9o",
+      "img": "img/pineapple-delmonte-800x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/pineapple-delmonte-800x6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "파인애플",
+        "델몬트",
+        "800g×6"
+      ],
+      "band": "mid",
+      "search": "델몬트 파인애플 800g 6개",
+      "meta": "리뷰 68,923개 · 800g×6 · 100g당 1,223원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "델몬트 파인애플 800g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfwPntf9o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4321975731",
+      "itemId": "29609111613"
+    },
+    {
+      "id": "snack-lotte-buttercoconut-6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "롯데웰푸드 빠다코코낫, 100g, 6개",
+      "brand": "롯데웰푸드",
+      "price": 5300,
+      "priceText": "5,300원",
+      "unitPrice": "100g×6 · 10g당 88원",
+      "reviews": 48203,
+      "fit": "버터와 코코넛 향이 고소한 롯데웰푸드 빠다코코낫 비스킷을 100g 6개로 담은 구성이에요.",
+      "con": "단점: 6봉이라 간식으로 금방 떨어짐 · 패스: 20봉 이상 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLfxxUBkES",
+      "img": "img/snack-lotte-buttercoconut-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-lotte-buttercoconut-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "비스킷",
+        "빠다코코낫",
+        "6개"
+      ],
+      "band": "low",
+      "search": "롯데웰푸드 빠다코코낫 100g 6개",
+      "meta": "리뷰 48,203개 · 100g×6 · 10g당 88원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롯데웰푸드 빠다코코낫 100g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfxxUBkES",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "88361",
+      "itemId": "18042716368"
+    },
+    {
+      "id": "capsule-nespresso-starbucks-house-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "스타벅스 네스프레소 하우스블렌드 커피, 5.2g, 10개입, 15개",
+      "brand": "스타벅스",
+      "price": 89950,
+      "priceText": "89,950원",
+      "unitPrice": "10개입×15 · 10g당 1,153원",
+      "reviews": 60764,
+      "fit": "네스프레소 머신에 넣어 진한 에스프레소를 뽑는 스타벅스 하우스블렌드 캡슐 10개입 15박스예요.",
+      "con": "단점: 150캡슐 대량이라 유통기한을 확인해야 함 · 패스: 1~2박스를 원하면",
+      "link": "https://link.coupang.com/a/jLfyc3Ocgu",
+      "img": "img/capsule-nespresso-starbucks-house-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-nespresso-starbucks-house-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "스타벅스",
+        "네스프레소"
+      ],
+      "band": "high",
+      "search": "스타벅스 네스프레소 하우스블렌드 캡슐 10개입 15개",
+      "meta": "리뷰 60,764개 · 10개입×15 · 10g당 1,153원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스타벅스 네스프레소 하우스블렌드 캡슐 15박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfyc3Ocgu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "5387625549",
+      "itemId": "28694113560"
+    },
+    {
+      "id": "salmon-dongwon-smoked-140",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "동원 훈제연어 슬라이스 (냉동), 140g, 1개",
+      "brand": "동원",
+      "price": 9400,
+      "priceText": "9,400원",
+      "unitPrice": "140g · 1개 · 100g당 6,714원",
+      "reviews": 27050,
+      "fit": "샐러드와 덮밥에 바로 올려 먹는 동원 훈제연어 슬라이스 140g 냉동팩이에요.",
+      "con": "단점: 140g 한 팩이라 한 끼에 쓰면 금방 떨어짐 · 패스: 5팩 이상 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLfyTCQH2y",
+      "img": "img/salmon-dongwon-smoked-140.jpg",
+      "imgUrl": "https://harupick.github.io/img/salmon-dongwon-smoked-140.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "연어",
+        "훈제연어",
+        "140g"
+      ],
+      "band": "low",
+      "search": "동원 훈제연어 슬라이스 140g",
+      "meta": "리뷰 27,050개 · 140g · 1개 · 100g당 6,714원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "동원 훈제연어 슬라이스 140g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfyTCQH2y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1656825434",
+      "itemId": "24799286465"
+    },
+    {
+      "id": "peanutbutter-supernuts-crunch-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "슈퍼너츠 100% 땅콩버터 크런치, 460g, 5개",
+      "brand": "슈퍼너츠",
+      "price": 62000,
+      "priceText": "62,000원",
+      "unitPrice": "460g×5 · 100g당 2,696원",
+      "reviews": 40546,
+      "fit": "땅콩 100%로 만든 슈퍼너츠 크런치 땅콩버터를 460g 다섯 통으로 쟁여 두는 구성이에요.",
+      "con": "단점: 5통 2.3kg이라 유통기한 안에 다 먹어야 함 · 패스: 1통만 필요하면",
+      "link": "https://link.coupang.com/a/jLfA7m7YxE",
+      "img": "img/peanutbutter-supernuts-crunch-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/peanutbutter-supernuts-crunch-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "땅콩버터",
+        "슈퍼너츠",
+        "460g×5"
+      ],
+      "band": "mid",
+      "search": "슈퍼너츠 100% 땅콩버터 크런치 460g 5개",
+      "meta": "리뷰 40,546개 · 460g×5 · 100g당 2,696원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "슈퍼너츠 땅콩버터 크런치 460g 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfA7m7YxE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6775809414",
+      "itemId": "29191865330"
+    },
+    {
+      "id": "almond-baf-corn-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "바프 군옥수수맛 아몬드, 190g, 15개",
+      "brand": "바프",
+      "price": 55800,
+      "priceText": "55,800원",
+      "unitPrice": "190g×15 · 100g당 1,958원",
+      "reviews": 13516,
+      "fit": "고소한 군옥수수맛을 입힌 아몬드를 190g 15봉으로 나눠 둔 바프 견과 간식이에요.",
+      "con": "단점: 가공 견과라 당과 열량이 높은 편 · 패스: 무염 생아몬드를 원하면",
+      "link": "https://link.coupang.com/a/jLfBOZ9nQy",
+      "img": "img/almond-baf-corn-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/almond-baf-corn-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아몬드",
+        "바프",
+        "15봉"
+      ],
+      "band": "mid",
+      "search": "바프 군옥수수맛 아몬드 190g 15개",
+      "meta": "리뷰 13,516개 · 190g×15 · 100g당 1,958원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바프 군옥수수맛 아몬드 15봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfBOZ9nQy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6875502272",
+      "itemId": "29193401677"
+    },
+    {
+      "id": "noodle-pulmuone-jjolmyeon-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "풀무원 새콤달콤 생쫄면 4인, 920g, 5개",
+      "brand": "풀무원",
+      "price": 38700,
+      "priceText": "38,700원",
+      "unitPrice": "920g×5 · 100g당 841원",
+      "reviews": 28800,
+      "fit": "삶아서 양념에 비벼 먹는 풀무원 새콤달콤 생쫄면 4인분을 5봉으로 담은 구성이에요.",
+      "con": "단점: 20인분 대용량이라 냉장 보관이 필요 · 패스: 1~2봉만 필요하면",
+      "link": "https://link.coupang.com/a/jLfEbPLOmW",
+      "img": "img/noodle-pulmuone-jjolmyeon-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/noodle-pulmuone-jjolmyeon-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쫄면",
+        "풀무원",
+        "920g×5"
+      ],
+      "band": "mid",
+      "search": "풀무원 새콤달콤 생쫄면 4인 920g 5개",
+      "meta": "리뷰 28,800개 · 920g×5 · 100g당 841원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "풀무원 새콤달콤 생쫄면 4인 5봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfEbPLOmW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "276993612",
+      "itemId": "19224752460"
+    },
+    {
+      "id": "vinegar-ottogi-brewed-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 양조 식초, 1.5L, 5개",
+      "brand": "오뚜기",
+      "price": 9580,
+      "priceText": "9,580원",
+      "unitPrice": "1.5L×5 · 10ml당 13원",
+      "reviews": 36654,
+      "fit": "초무침과 김밥밥, 청소까지 두루 쓰는 오뚜기 양조 식초 1.5L를 5병으로 담았어요.",
+      "con": "단점: 7.5L 대용량이라 1인 가구엔 오래 걸림 · 패스: 1병만 필요하면",
+      "link": "https://link.coupang.com/a/jLfEXbibUO",
+      "img": "img/vinegar-ottogi-brewed-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/vinegar-ottogi-brewed-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "식초",
+        "오뚜기",
+        "1.5L×5"
+      ],
+      "band": "low",
+      "search": "오뚜기 양조 식초 1.5L 5개",
+      "meta": "리뷰 36,654개 · 1.5L×5 · 10ml당 13원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 양조 식초 1.5L 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfEXbibUO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8739447038",
+      "itemId": "16960447"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "id": "cleaning",
     "label": "청소·세탁",
     "num": "01",
-    "sub": "청소기·스팀다리미·제습기·로봇청소기·무선청소기 실속 비교",
+    "sub": "청소기·스팀다리미·로봇청소기·빨래건조대·청소포 실속 비교",
     "rel": {
       "target": "info-standby",
       "label": "전기세 아끼는 대기전력 차단과 가전 습관 →"
@@ -15,16 +15,15 @@
     "guide": [
       "먼저 흡입력(Pa)과 무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
       "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
-      "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인."
+      "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 스팀다리미는 물통 비움과 무게를 확인."
     ],
-    "count": 41
+    "count": 28
   },
-  "count": 41,
+  "count": 28,
   "order": [
     "mc607b",
     "wl05",
     "steam-mw801",
-    "dehumidifier-duplex",
     "robot-teendow",
     "vacuum-mihol-m22",
     "dryrack-comet",
@@ -36,21 +35,10 @@
     "tapecleaner-scotch-refill-2",
     "recyclebin-dailylike-tarpaulin",
     "glasstissue-scart-30x20",
-    "dishsoap-trio-antibac-10",
-    "dishsoap-soonsaem-grapefruit-3",
     "drain-pigeon-drillpung-4",
-    "dishsoap-soonsaem-lime-4",
     "bleach-beat-o2-3kg-6",
     "draincleaner-homestar-maegicpungpung-3",
-    "dishwasher-frosch-lemon-2",
-    "dishsoap-pril-greenherb-6",
-    "dishsoap-jayeonpong-orange-2",
-    "cleaner-yuhanrox-kitchen-500-6",
-    "dishwasher-livinglab-allinone-12",
     "oxygenbleach-rainbow-basic-2kg-5",
-    "cleaner-drbeckmann-induction-3",
-    "degreaser-seesco-power-5",
-    "dishsoap-pril-wildberry-5",
     "mopcloth-basic-12",
     "mopcloth-scotch-doubleaction-20-4",
     "mopcloth-monstergel-refill-24-2",
@@ -60,8 +48,7 @@
     "dryingrack-itemtalk-blanket",
     "moldremover-baekhwa-brush-300",
     "vacuum-catchwell-cxpron",
-    "vacuum-chaison-platinum9",
-    "scrubber-comet-bubble-24"
+    "vacuum-chaison-platinum9"
   ],
   "items": [
     {
@@ -262,69 +249,6 @@
       },
       "passTags": [],
       "situations": []
-    },
-    {
-      "id": "dehumidifier-duplex",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "듀플렉스 제습기 11L, D11",
-      "brand": "듀플렉스",
-      "price": 118000,
-      "priceText": "118,000원",
-      "unitPrice": null,
-      "reviews": 2204,
-      "fit": "장마철·실내 빨래 건조가 고민인 원룸의 메인 제습기로 무난해요.",
-      "con": "단점: 물통 비움 필요·컴프레서 소음 · 패스: 침실 무소음 선호 시",
-      "link": "https://link.coupang.com/a/jGtx3fSdJQ",
-      "img": "img/dehumidifier.jpg",
-      "imgUrl": "https://harupick.github.io/img/dehumidifier.jpg",
-      "updatedAt": "2026-12-22",
-      "tags": [
-        "로켓배송",
-        "11L 대용량",
-        "빨래건조"
-      ],
-      "band": "high",
-      "search": "듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송",
-      "meta": "리뷰 2,204개 · 11L 대용량 · 로켓배송 · 12/22 기준",
-      "imgAlt": "듀플렉스 제습기 11L D11",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jGtx3fSdJQ",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "toss": {
-        "url": "https://toss.shopping/_m/LXylAcDb",
-        "price": null,
-        "delivery": "12월 30일 도착 예정",
-        "checkedDate": "2026-12-24",
-        "label": "토스 대체 상품",
-        "name": "퓨어코치 제습기 3L DH2200"
-      },
-      "passTags": [
-        "noise",
-        "clean"
-      ],
-      "situations": [
-        "studio"
-      ]
     },
     {
       "id": "robot-teendow",
@@ -962,119 +886,6 @@
       "itemId": "29197113196"
     },
     {
-      "id": "dishsoap-trio-antibac-10",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "트리오 항균 주방세제, 1kg, 10개",
-      "brand": "트리오",
-      "price": 22200,
-      "priceText": "22,200원",
-      "unitPrice": "100g당 약 222원",
-      "reviews": 124154,
-      "fit": "항균 주방세제 1kg 10개 대용량이라, 설거지를 자주 하는 집·매장에서 오래 쓰기 좋아요.",
-      "con": "단점: 10kg라 보관 공간과 무게 부담이 큼 · 패스: 소용량·리필을 찾으면",
-      "link": "https://link.coupang.com/a/jK7TgnRZls",
-      "img": "img/dishsoap-trio-antibac-10.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishsoap-trio-antibac-10.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "항균 주방세제",
-        "1kg×10개"
-      ],
-      "band": "mid",
-      "search": "트리오 항균 주방세제 1kg 10개",
-      "meta": "리뷰 124,154개 · 100g당 약 222원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "트리오 항균 주방세제, 1kg, 10개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK7TgnRZls",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "space"
-      ],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "productId": "6499690442",
-      "itemId": "14827176165"
-    },
-    {
-      "id": "dishsoap-soonsaem-grapefruit-3",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
-      "brand": "순샘",
-      "price": 10040,
-      "priceText": "10,040원",
-      "unitPrice": "100ml당 약 209원",
-      "reviews": 94613,
-      "fit": "구연산이 든 자몽 향 주방세제 리필 1.6L 3개로, 기름때를 저렴하게 씻어 내기 좋아요.",
-      "con": "단점: 리필용이라 펌프 용기가 따로 있어야 함 · 패스: 용기 포함 본품이 필요하면",
-      "link": "https://link.coupang.com/a/jK7UqAtKVg",
-      "img": "img/dishsoap-soonsaem-grapefruit-3.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishsoap-soonsaem-grapefruit-3.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "구연산 자몽",
-        "1.6L×3개"
-      ],
-      "band": "low",
-      "search": "순샘 구연산 자몽 주방세제 리필 1.6L 3개",
-      "meta": "리뷰 94,613개 · 100ml당 약 209원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK7UqAtKVg",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "8120995148",
-      "itemId": "23035510554"
-    },
-    {
       "id": "drain-pigeon-drillpung-4",
       "cat": "cleaning",
       "catLabel": "청소·세탁",
@@ -1129,63 +940,6 @@
       ],
       "productId": "8560881515",
       "itemId": "3189663785"
-    },
-    {
-      "id": "dishsoap-soonsaem-lime-4",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "순샘 프레시 라임 주방세제, 3L, 4개",
-      "brand": "순샘",
-      "price": 17760,
-      "priceText": "17,760원",
-      "unitPrice": "100ml당 약 148원",
-      "reviews": 36929,
-      "fit": "라임 향 주방세제 3L 4개 대용량으로, 100ml당 약 148원이라 설거지 양이 많은 집에 좋아요.",
-      "con": "단점: 3L×4개로 12L라 보관 공간이 크고 라임 향 호불호가 있음 · 패스: 소용량을 원하면",
-      "link": "https://link.coupang.com/a/jK7Wh8VhXE",
-      "img": "img/dishsoap-soonsaem-lime-4.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishsoap-soonsaem-lime-4.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "프레시 라임",
-        "3L×4개"
-      ],
-      "band": "low",
-      "search": "순샘 프레시 라임 주방세제 3L 4개",
-      "meta": "리뷰 36,929개 · 100ml당 약 148원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "순샘 프레시 라임 주방세제, 3L, 4개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK7Wh8VhXE",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "space"
-      ],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "productId": "7110549937",
-      "itemId": "17774090077"
     },
     {
       "id": "bleach-beat-o2-3kg-6",
@@ -1299,286 +1053,6 @@
       "itemId": "26933602094"
     },
     {
-      "id": "dishwasher-frosch-lemon-2",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "프로쉬 그린레몬 식기세척기 세제 미니, 450g, 2개",
-      "brand": "프로쉬",
-      "price": 26200,
-      "priceText": "26,200원",
-      "unitPrice": "100g당 약 2,911원",
-      "reviews": 15782,
-      "fit": "레몬 향 식기세척기 세제 450g 2개로, 식세기 전용 세제를 환경 부담 적은 쪽으로 바꿀 때 좋아요.",
-      "con": "단점: 식기세척기 전용이라 손설거지엔 못 쓰고 100g당 약 2,911원으로 단가가 높음 · 패스: 가성비 세제를 찾으면",
-      "link": "https://link.coupang.com/a/jK70QXosKG",
-      "img": "img/dishwasher-frosch-lemon-2.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishwasher-frosch-lemon-2.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "식기세척기 세제",
-        "450g×2개"
-      ],
-      "band": "mid",
-      "search": "프로쉬 그린레몬 식기세척기 세제 미니 450g 2개",
-      "meta": "리뷰 15,782개 · 100g당 약 2,911원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "프로쉬 그린레몬 식기세척기 세제 미니, 450g, 2개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK70QXosKG",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "8591416884",
-      "itemId": "24180491536"
-    },
-    {
-      "id": "dishsoap-pril-greenherb-6",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필, 1L, 6개",
-      "brand": "프릴",
-      "price": 24680,
-      "priceText": "24,680원",
-      "unitPrice": "100ml당 약 411원",
-      "reviews": 15011,
-      "fit": "베이킹소다가 든 그린허브향 주방세제 리필 1L 6개 묶음이에요.",
-      "con": "단점: 리필용이라 용기가 필요하고 6L라 보관 공간이 있음 · 패스: 본품 용기를 찾으면",
-      "link": "https://link.coupang.com/a/jK71PqLU5c",
-      "img": "img/dishsoap-pril-greenherb-6.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishsoap-pril-greenherb-6.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "베이킹소다",
-        "1L×6개"
-      ],
-      "band": "mid",
-      "search": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필 1L 6개",
-      "meta": "리뷰 15,011개 · 100ml당 약 411원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필, 1L, 6개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK71PqLU5c",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "8414440556",
-      "itemId": "17396933717"
-    },
-    {
-      "id": "dishsoap-jayeonpong-orange-2",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필, 3.04L, 2개",
-      "brand": "자연퐁",
-      "price": 12800,
-      "priceText": "12,800원",
-      "unitPrice": "3.04L×2개 · 용기형 리필",
-      "reviews": 10405,
-      "fit": "생선·고기 비린내를 잡는 오렌지 향 주방세제 3.04L 2개로, 용기형 리필이라 그대로 쓰기 좋아요.",
-      "con": "단점: 3.04L×2개라 무거워 붓기 불편할 수 있음 · 패스: 작은 펌프형을 찾으면",
-      "link": "https://link.coupang.com/a/jK73c8uN2W",
-      "img": "img/dishsoap-jayeonpong-orange-2.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishsoap-jayeonpong-orange-2.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "비린내 제거",
-        "3.04L×2개"
-      ],
-      "band": "low",
-      "search": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필 3.04L 2개",
-      "meta": "리뷰 10,405개 · 3.04L×2개 · 용기형 리필 · 로켓배송 · 12/25 기준",
-      "imgAlt": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필, 3.04L, 2개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK73c8uN2W",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "7383433105",
-      "itemId": "21202663369"
-    },
-    {
-      "id": "cleaner-yuhanrox-kitchen-500-6",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 6개",
-      "brand": "유한락스",
-      "price": 17840,
-      "priceText": "17,840원",
-      "unitPrice": "100ml당 약 595원",
-      "reviews": 6972,
-      "fit": "주방 기름때·행주 냄새를 지우는 유한락스 주방용 500ml 6개 묶음이에요.",
-      "con": "단점: 6개라 보관 공간이 필요하고 락스 성분이라 환기·장갑이 필요함 · 패스: 순한 주방세제를 찾으면",
-      "link": "https://link.coupang.com/a/jK74qRvZJY",
-      "img": "img/cleaner-yuhanrox-kitchen-500-6.jpg",
-      "imgUrl": "https://harupick.github.io/img/cleaner-yuhanrox-kitchen-500-6.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "주방 세정",
-        "500ml×6개"
-      ],
-      "band": "low",
-      "search": "유한락스 삶은듯 깨끗한 주방 500ml 6개",
-      "meta": "리뷰 6,972개 · 100ml당 약 595원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "유한락스 삶은듯 깨끗한 주방, 500ml, 6개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK74qRvZJY",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "9376084927",
-      "itemId": "29383251169"
-    },
-    {
-      "id": "dishwasher-livinglab-allinone-12",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "생활공작소 올인원 식기세척기용세제, 1L, 12개",
-      "brand": "생활공작소",
-      "price": 69400,
-      "priceText": "69,400원",
-      "unitPrice": "100ml당 약 578원",
-      "reviews": 6171,
-      "fit": "식기세척기용 올인원 액상세제 1L 12개 대용량으로, 린스·소금 없이 한 통으로 쓰기 좋아요.",
-      "con": "단점: 12L 대용량이라 보관 공간이 크고 100ml당 약 578원으로 단가가 낮진 않음 · 패스: 소용량을 찾으면",
-      "link": "https://link.coupang.com/a/jK76zuwSui",
-      "img": "img/dishwasher-livinglab-allinone-12.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishwasher-livinglab-allinone-12.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "식기세척기 세제",
-        "1L×12개"
-      ],
-      "band": "mid",
-      "search": "생활공작소 올인원 식기세척기용세제 1L 12개",
-      "meta": "리뷰 6,171개 · 100ml당 약 578원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "생활공작소 올인원 식기세척기용세제, 1L, 12개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK76zuwSui",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "space"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "4783708345",
-      "itemId": "29237666188"
-    },
-    {
       "id": "oxygenbleach-rainbow-basic-2kg-5",
       "cat": "cleaning",
       "catLabel": "청소·세탁",
@@ -1634,174 +1108,6 @@
       ],
       "productId": "6333551452",
       "itemId": "18039828297"
-    },
-    {
-      "id": "cleaner-drbeckmann-induction-3",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "닥터베크만 인덕션 클리너 + 스크래퍼 세트, 250ml, 3세트",
-      "brand": "닥터베크만",
-      "price": 21600,
-      "priceText": "21,600원",
-      "unitPrice": "100ml당 약 2,880원",
-      "reviews": 3254,
-      "fit": "인덕션 상판의 눌은 자국을 닦는 클리너와 스크래퍼 세트 3개라, 인덕션을 쓰는 집에 좋아요.",
-      "con": "단점: 인덕션 전용 세정제라 다른 조리대엔 맞지 않고 3세트라 남음 · 패스: 범용 조리대 세정제를 찾으면",
-      "link": "https://link.coupang.com/a/jK79kpKdtk",
-      "img": "img/cleaner-drbeckmann-induction-3.jpg",
-      "imgUrl": "https://harupick.github.io/img/cleaner-drbeckmann-induction-3.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "인덕션 클리너",
-        "3세트"
-      ],
-      "band": "mid",
-      "search": "닥터베크만 인덕션 클리너 스크래퍼 세트 250ml 3세트",
-      "meta": "리뷰 3,254개 · 100ml당 약 2,880원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "닥터베크만 인덕션 클리너 + 스크래퍼 세트, 250ml, 3세트",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK79kpKdtk",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "7330162461",
-      "itemId": "18817405135"
-    },
-    {
-      "id": "degreaser-seesco-power-5",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "세스코마이랩 기름때세정제 파워, 500ml, 5개",
-      "brand": "세스코마이랩",
-      "price": 23760,
-      "priceText": "23,760원",
-      "unitPrice": "100ml당 약 950원",
-      "reviews": 2758,
-      "fit": "주방 후드·가스레인지 기름때를 녹여 닦는 세스코 기름때 세정제 500ml 5개 묶음이에요.",
-      "con": "단점: 500ml×5개라 보관 공간이 있고 강한 성분이라 장갑·환기가 필요함 · 패스: 순한 세제를 원하면",
-      "link": "https://link.coupang.com/a/jK8au5AFrM",
-      "img": "img/degreaser-seesco-power-5.jpg",
-      "imgUrl": "https://harupick.github.io/img/degreaser-seesco-power-5.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "기름때 세정제",
-        "500ml×5개"
-      ],
-      "band": "mid",
-      "search": "세스코마이랩 기름때세정제 파워 500ml 5개",
-      "meta": "리뷰 2,758개 · 100ml당 약 950원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "세스코마이랩 기름때세정제 파워, 500ml, 5개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK8au5AFrM",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "7608434663",
-      "itemId": "20535768078"
-    },
-    {
-      "id": "dishsoap-pril-wildberry-5",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필, 1L, 5개",
-      "brand": "프릴",
-      "price": 23500,
-      "priceText": "23,500원",
-      "unitPrice": "100ml당 약 470원",
-      "reviews": 13475,
-      "fit": "베이킹소다 플러스 주방세제 와일드베리향 리필 1L 5개로, 향이 있는 세제를 대량으로 쓰기 좋아요.",
-      "con": "단점: 리필용이라 용기가 필요하고 와일드베리 향 호불호가 있음 · 패스: 무향·순한 세제를 찾으면",
-      "link": "https://link.coupang.com/a/jK8bHWiC0y",
-      "img": "img/dishsoap-pril-wildberry-5.jpg",
-      "imgUrl": "https://harupick.github.io/img/dishsoap-pril-wildberry-5.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "베이킹소다 플러스",
-        "1L×5개"
-      ],
-      "band": "mid",
-      "search": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필 1L 5개",
-      "meta": "리뷰 13,475개 · 100ml당 약 470원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필, 1L, 5개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jK8bHWiC0y",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio"
-      ],
-      "productId": "225949708",
-      "itemId": "29061933140"
     },
     {
       "id": "mopcloth-basic-12",
@@ -2205,7 +1511,7 @@
       "priceText": "11,900원",
       "unitPrice": "300g · 1개",
       "reviews": 7363,
-      "fit": "붓으로 발라 창틀·실리콘 곰팡이에 바르게 되는 젤 타입 곰팡이제거제예요.",
+      "fit": "붓으로 발라 창틀·실리콘 곰팡이에 바르는 젤 타입 곰팡이제거제예요.",
       "con": "단점: 바른 뒤 방치·헹굼 시간이 필요하고 냄새·환기가 필요함 · 패스: 뿌리는 타입을 찾으면",
       "link": "https://link.coupang.com/a/jK8lmBgAKG",
       "img": "img/moldremover-baekhwa-brush-300.jpg",
@@ -2365,65 +1671,6 @@
       ],
       "productId": "7959752386",
       "itemId": "22004400986"
-    },
-    {
-      "id": "scrubber-comet-bubble-24",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
-      "kind": "ad",
-      "name": "코멧 매일쓰는 무지개 버블 수세미, 24개, 1개입",
-      "brand": "코멧",
-      "price": 14050,
-      "priceText": "14,050원",
-      "unitPrice": "24개 · 1개입당 585원",
-      "reviews": 2337,
-      "fit": "설거지와 주방 청소에 매일 쓰는 무지개 버블 수세미를 24개로 담은 코멧 구성이에요.",
-      "con": "단점: 24개 대량이라 수세미 거치 공간이 필요 · 패스: 5~10개 소량을 원하면",
-      "link": "https://link.coupang.com/a/jLdqYcNvNs",
-      "img": "img/scrubber-comet-bubble-24.jpg",
-      "imgUrl": "https://harupick.github.io/img/scrubber-comet-bubble-24.jpg",
-      "updatedAt": "2026-12-25",
-      "tags": [
-        "로켓배송",
-        "수세미",
-        "주방용품",
-        "24개"
-      ],
-      "band": "low",
-      "search": "코멧 매일쓰는 무지개 버블 수세미 24개",
-      "meta": "리뷰 2,337개 · 24개 · 1개입당 585원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "코멧 무지개 버블 수세미 24개",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 구매하기",
-          "url": "https://link.coupang.com/a/jLdqYcNvNs",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "productId": "8391342393",
-      "itemId": "24636751416"
     }
   ]
 }

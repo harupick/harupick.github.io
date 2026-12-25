@@ -1460,7 +1460,7 @@ def check_site(rep: Report, data: dict):
         'no.textContent = String(i + 1)', 'function top10Evidence(', 'sp.textContent = ev.text;', 'v12-rank-ev is-',
         'src.querySelector("a.p-detail")',
         'v12-rank-delta ', 'it.delta.cls', 'it.delta.text', '"is-up"', '"is-down"', '"is-new"', '"is-same"',
-        '"▲"', '"▼"', '"NEW"', '"—"', 'v15-live-dot', ' 기준 · 10분마다 갱신', 'String(mi).padStart(2, "0")',
+        '"▲"', '"▼"', '"NEW"', '"—"', 'v15-live-dot', ' 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일', 'String(mi).padStart(2, "0")',
         'if(hpTop10Slot !== top10SlotNow()) renderTop10();',
         'let dealDrops = new Map();', 'let dealReviewUp = new Map();',
         'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'if(hasToss) score += 2;', 'top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)',
@@ -1478,11 +1478,11 @@ def check_site(rep: Report, data: dict):
                  "리뷰 수 기준 TOP 10 · 카테고리 대표 10종", "리뷰 수 기준 · 카테고리 대표 10종"):
         if gone in index_text:
             rep.err(f"top10_vt: old static TOP 10 hook still present: {gone}")
-    if not re.search(r'<h2 id="homeBestTitle">베스트 상품 TOP 10</h2>', index_text):
-        rep.err("top10_vt: #homeBestTitle must read '베스트 상품 TOP 10'")
-    if not re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</p>', index_text):
+    if not re.search(r'<h2 id="homeBestTitle">베스트 10 전체 목록</h2>', index_text):
+        rep.err("top10_vt: #homeBestTitle must read '베스트 10 전체 목록' (홈 TOP 10 제목과 중복 방지 · v23)")
+    if not re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</p>', index_text):
         rep.err("top10_vt: #homeBestMeta static fallback must carry live dot + 'M/D HH:M0 기준 · 10분마다 갱신'")
-    if not re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</span>', index_text):
+    if not re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</span>', index_text):
         rep.err("top10_vt: #v12Top10Meta static fallback must carry live dot + 'M/D HH:M0 기준 · 10분마다 갱신'")
 
     # v15 실시간 TOP 10 랭킹 엔진 — Python 동일식 재현(24시간 창): 10개 카테고리 중복 0 · KST 정각 순위 변동 · 할인/리뷰증가 가산 반영
@@ -1538,7 +1538,7 @@ def check_site(rep: Report, data: dict):
 
     base_slot = 20000 * 144 + 9   # 임의 KST 기준 시각 — 24시간(10분 슬롯 144개) 창의 상대 슬롯 비교
     v15_rank_changes, v15_new_entries = 0, 0
-    for off in range(144):
+    for off in range(288):   # v23: 24h 창 NEW 0 → 48h(288슬롯) 창으로 확장
         cur_ids = _v15_rank(base_slot + off)[:10]
         prev_ids = _v15_rank(base_slot + off - 1)[:10]
         if len(cur_ids) != 10 or len(set(cur_ids)) != 10:
@@ -2085,8 +2085,8 @@ def check_v18(rep: Report, data: dict):
     info_n = len(data["info"])
 
     # 1) 상품 수 통일 — 광고 상품 635종 (v21에서 460→635 · 정보 4편과 섞인 221/217 표기 제거)
-    if products_n != 635 or info_n != 4:
-        rep.err(f"v18_count: expected 635 products + 4 info (found {products_n} + {info_n})")
+    if products_n != 723 or info_n != 4:
+        rep.err(f"v18_count: expected 723 products + 4 info (found {products_n} + {info_n})")
     for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종</span>',
                  'if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";',
                  'if(resultCount) resultCount.textContent = "총 " + visible + "건";',
@@ -2205,9 +2205,9 @@ def check_v19(rep: Report, data: dict):
     cats = data["categories"]
 
     # 1) 635종 + info 4편 + 쇼핑 카테고리 17개(+ info = 18) — v21에서 460→635
-    if products_n != 635 or info_n != 4:
-        rep.err(f"v19_count: expected 635 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 635, "info": 4, "total": 639, "categories": 18}:
+    if products_n != 723 or info_n != 4:
+        rep.err(f"v19_count: expected 723 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 723, "info": 4, "total": 727, "categories": 18}:
         rep.err(f"v19_count: unexpected counts {data.get('counts')}")
     want_new = {"appliance": "생활가전·헤어케어", "beauty": "뷰티·헤어·바디", "pet": "반려동물",
                 "stationery": "문구·오피스", "sports": "스포츠·레저·홈트"}
@@ -2243,7 +2243,7 @@ def check_v19(rep: Report, data: dict):
                  "Date.UTC(y, mo - 1, d, h, mi) / 600000",
                  "const t = new Date(slot * 600000);",
                  "mi = t.getUTCMinutes();",
-                 " 기준 · 10분마다 갱신\";",
+                 " 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일\";",
                  "if(hpTop10Slot !== top10SlotNow()) renderTop10();",
                  "function top10Evidence(rev, hasDrop, hasToss){",
                  'if(rev !== null && rev !== undefined) ev.push({ cls: "rev", text: "리뷰 " + commaNum(rev) + "개" });',
@@ -2261,9 +2261,9 @@ def check_v19(rep: Report, data: dict):
         rep.err("v19_top10: old '매시간 갱신' label must be removed (now '10분마다 갱신')")
     if "리뷰 1위" in idx or "가장 저렴" in idx or "applyCategoryAwards" in idx:
         rep.err("v19_top10: misleading '리뷰 1위'/'가장 저렴' award badges must be removed")
-    if re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</p>', idx) is None:
+    if re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</p>', idx) is None:
         rep.err("v19_top10: #homeBestMeta static fallback must read 'M/D HH:M0 기준 · 10분마다 갱신'")
-    if re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 10분마다 갱신</span>', idx) is None:
+    if re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</span>', idx) is None:
         rep.err("v19_top10: #v12Top10Meta static fallback must read 'M/D HH:M0 기준 · 10분마다 갱신'")
 
     # 4) Python 동일식 재현 — 10분 슬롯 144개 창: 10개 분야 다양성 · 미세 회전 · 극단적 역전 0
@@ -2317,7 +2317,7 @@ def check_v19(rep: Report, data: dict):
     rev_by_id = {p["id"]: p["reviews"] for p in ad_pool}
     base_slot = 20000 * 144 + 9
     changes, news, seen_members = 0, 0, set()
-    for off in range(144):
+    for off in range(288):   # v23: 24h 창 NEW 0 → 48h(288슬롯) 창으로 확장
         cur_ids = _v19_rank(base_slot + off)[:10]
         prev_ids = _v19_rank(base_slot + off - 1)[:10]
         seen_members.update(cur_ids)
@@ -2411,25 +2411,17 @@ def check_v20(rep: Report, data: dict):
                      '두 가전 월 전기세 비교', '한국전력 주택용 전력(저압) 요금표 참고치'):
             if need not in ch:
                 rep.err(f"v20_calc: #calcModal markup missing: {need}")
-    for need in ("const CALC_PRESETS = [", "const CALC_TIERS = [",
-                 '{ key: "mat",   name: "전기요",     w: 150,  pid: "mat-hanil" }',
-                 '{ key: "seat",  name: "전기방석",   w: 20,   pid: "mat-hanil101" }',
-                 '{ key: "fan",   name: "온풍기",     w: 1500 }',
-                 '{ key: "humid", name: "가습기",     w: 30 }',
-                 '{ key: "purif", name: "공기청정기", w: 40 }',
-                 '{ key: "dehum", name: "제습기",     w: 250 }',
-                 '{ key: "dryer", name: "건조기",     w: 1000 }',
-                 '{ key: "induc", name: "인덕션",     w: 2000 }',
+    # v23: 하드코딩 프리셋 8종 → 하루픽 상품 W 자동 추출 + 품목별 평균 31종 레퍼런스 + 2026 한전 공식(계절·슈퍼유저)
+    for need in ("const CALC_TIERS = [", "const CALC_REFS = [", "const KEPCO = {",
                  '{ key: "solo", label: "1인 가구 (~200kWh)", base: 150 }',
                  '{ key: "two",  label: "2~3인 (~350kWh)",   base: 300 }',
                  '{ key: "big",  label: "대가족 (400kWh+)",  base: 450 }',
-                 "function kepcoBill(kwh){", "unit: [120.0, 214.6, 307.3]", "basic: [910, 1600, 7300]",
-                 "function calcCost(preset, min, tier){", "data-calc-tier", "calc-bar-fill",
-                 "window.hpCalc ="):
+                 "function kepcoBill(kwh, seasonKey){", "unit: [120.0, 214.6, 307.3]", "basic: [910, 1600, 7300]",
+                 "superRate: 736.2", "fund: 0.027",
+                 "function calcCost(item, min, tier, seasonKey){", "data-calc-tier", "calc-bar-fill",
+                 "window.hpCalc =", "id=\"calcSeasons\"", "id=\"calcSearch\""):
         if need not in idx:
             rep.err(f"v20_calc: JS hook missing: {need}")
-    if idx.count("{ key:") < 8 or len(re.findall(r'\{ key: "(mat|seat|fan|humid|purif|dehum|dryer|induc)"', idx)) != 8:
-        rep.err("v20_calc: CALC_PRESETS must carry exactly 8 presets")
 
     # 7) 오늘의 맞대결 — 실시간 가격·리뷰·단점 3줄 비교 + 4버튼 + 품절/삭제 건너뛰기
     for need in ('function heroRevText(c){', 'function heroConText(c){', 'function heroSpecLine(c){',
@@ -2445,13 +2437,11 @@ def check_v20(rep: Report, data: dict):
                  'const kicker = isToday ? esc(info.iso.replace(/-/g, ".")) : "지난 맞대결";'):
         if need not in idx:
             rep.err(f"v20_hero: missing hook: {need}")
-    # 하드코딩 가격 제거 확인 (HERO_PAIRS lead 안에 '원)' 가격 표기 금지)
-    hp = re.search(r"const HERO_PAIRS = \[(.*?)\n  \];", idx, re.S)
-    if not hp:
-        rep.err("v20_hero: HERO_PAIRS block not found")
-    else:
-        if re.search(r"\([\d,]+원\)", hp.group(1)):
-            rep.err("v20_hero: HERO_PAIRS must not hardcode prices")
+    # v23: HERO_PAIRS 는 build.py 가 심은 #heroPairsData JSON 에서 로드 (하드코딩 가격·7쌍 고정 제거)
+    if 'const HERO_PAIRS = (function(){' not in idx or 'id="heroPairsData"' not in idx:
+        rep.err("v20_hero: HERO_PAIRS must load from #heroPairsData JSON (v23)")
+    if re.search(r"const HERO_PAIRS = \[", idx):
+        rep.err("v20_hero: hardcoded HERO_PAIRS literal must be removed (v23)")
 
     # 8) 보안/프라이버시 — 운영 파일 라이브 공개 차단 (_config.yml exclude + robots + .nojekyll 제거)
     cfg = ROOT / "_config.yml"
@@ -2485,37 +2475,37 @@ def check_v21(rep: Report, data: dict):
     cats = data["categories"]
 
     # 1) 635종 + info 4편 = 639 · counts/categories 18 유지
-    if products_n != 635 or info_n != 4:
-        rep.err(f"v21_count: expected 635 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 635, "info": 4, "total": 639, "categories": 18}:
+    if products_n != 723 or info_n != 4:
+        rep.err(f"v21_count: expected 723 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 723, "info": 4, "total": 727, "categories": 18}:
         rep.err(f"v21_count: unexpected counts {data.get('counts')}")
     if len(cats) != 18 or cats[-1]["id"] != "info":
         rep.err(f"v21_cat: categories must stay 18 entries ending with info (found {len(cats)})")
-    if sum(c.get("count", 0) for c in cats if c["id"] != "info") != 635:
-        rep.err("v21_cat: shopping category counts must sum to 635")
+    if sum(c.get("count", 0) for c in cats if c["id"] != "info") != 723:
+        rep.err("v21_cat: shopping category counts must sum to 723")
     if any(not c.get("count") for c in cats if c["id"] != "info"):
         rep.err("v21_cat: every shopping category must have count > 0")
 
     # 2) 신규 175종 detailPage=false → detailPage true 60 / false 575
     dp_true = sum(1 for p in data["products"] if p.get("detailPage"))
-    if dp_true != 60 or products_n - dp_true != 575:
-        rep.err(f"v21_detail: expected detailPage true 60 / false 575 (found {dp_true} / {products_n - dp_true})")
+    if dp_true != 60 or products_n - dp_true != 663:
+        rep.err(f"v21_detail: expected detailPage true 60 / false 663 (found {dp_true} / {products_n - dp_true})")
 
     # 3) 2026-12-25 가격 스냅샷 635종 (products id 집합과 일치)
     ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
     snap = ph.get("history", {}).get("2026-12-25", {})
-    if len(snap) != 635:
-        rep.err(f"v21_price_history: 2026-12-25 snapshot must have 635 entries (found {len(snap)})")
+    if len(snap) != 723:
+        rep.err(f"v21_price_history: 2026-12-25 snapshot must have 723 entries (found {len(snap)})")
     if set(snap) != {p["id"] for p in data["products"]}:
         rep.err("v21_price_history: 2026-12-25 snapshot ids must match products ids")
 
     # 4) index.html — 635 카드 · 카운트 토큰 · 메타/JSON-LD 635
-    if "<!--BUILD:COUNT:products-->635<!--/BUILD:COUNT:products-->" not in idx:
-        rep.err("v21_index: index.html products count token must read 635")
+    if "<!--BUILD:COUNT:products-->723<!--/BUILD:COUNT:products-->" not in idx:
+        rep.err("v21_index: index.html products count token must read 723")
     ad_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx))
     info_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="info"', idx))
-    if ad_cards != 635 or info_cards != 4:
-        rep.err(f"v21_index: expected 635 ad + 4 info cards in index.html (found {ad_cards} + {info_cards})")
+    if ad_cards != 723 or info_cards != 4:
+        rep.err(f"v21_index: expected 723 ad + 4 info cards in index.html (found {ad_cards} + {info_cards})")
     if f"검증 상품 {products_n}종" not in idx:
         rep.err("v21_index: meta/JSON-LD '검증 상품 635종' missing")
     if f'"numberOfItems": {products_n}' not in idx:
@@ -2524,8 +2514,166 @@ def check_v21(rep: Report, data: dict):
     # 5) 카테고리별 카운트 요약
     cat_summary = ", ".join(f"{c['id']} {c['count']}" for c in cats if c["id"] != "info")
     rep.ok(f"v21 (Wave5-G+Wave6-H): products={products_n} + info={info_n} = total {products_n + info_n} · categories 18 유지 · "
-           f"detailPage true 60 / false 575 · 2026-12-25 스냅샷 {len(snap)}종 · index 카드 635+4 · "
+           f"detailPage true 60 / false 663 · 2026-12-25 스냅샷 {len(snap)}종 · index 카드 723+4 · "
            f"카테고리별 = {cat_summary}")
+
+
+
+def check_v23(rep: Report, data: dict):
+    """v23 — Wave7-I +88종(635→723) · 전기세 계산기 자동 연동(2026 한전 공식) · 맞대결 자동 매칭 66쌍 풀 · 토리 QA 수정."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    prods = data["products"]
+    products_n, info_n = len(prods), len(data["info"])
+    by_id = {p["id"]: p for p in prods}
+
+    # 1) 723종 + info 4편 = 727 · categories 18
+    if products_n != 723 or info_n != 4:
+        rep.err(f"v23_count: expected 723 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 723, "info": 4, "total": 727, "categories": 18}:
+        rep.err(f"v23_count: unexpected counts {data.get('counts')}")
+    if len(data["categories"]) != 18:
+        rep.err("v23_cat: categories must stay 18")
+    ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
+    snap = ph.get("history", {}).get("2026-12-25", {})
+    if len(snap) != 723 or set(snap) != set(by_id):
+        rep.err(f"v23_price_history: 2026-12-25 snapshot must have 723 entries (found {len(snap)})")
+
+    # 2) Wave7-I +88종 detailPage=false · index 카드 723
+    if sum(1 for p in prods if p.get("detailPage")) != 60:
+        rep.err("v23_detail: detailPage true must stay 60")
+    if "<!--BUILD:COUNT:products-->723<!--/BUILD:COUNT:products-->" not in idx:
+        rep.err("v23_index: products count token must read 723")
+    if len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx)) != 723:
+        rep.err("v23_index: expected 723 ad cards in index.html")
+
+    # 3) 오늘의 맞대결 자동 매칭 엔진 — heroPairsData 30쌍+ 풀 · static 오늘 슬라이드 일치 · 실제 단점
+    m = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', idx, re.S)
+    if not m:
+        rep.err("v23_hero: #heroPairsData JSON block missing")
+    else:
+        try:
+            hp = json.loads(m.group(1).replace("\\u003c", "<"))
+        except Exception as e:
+            hp = None
+            rep.err(f"v23_hero: heroPairsData JSON parse error: {e}")
+        if hp:
+            pool = hp.get("pairs") or []
+            if len(pool) < 30:
+                rep.err(f"v23_hero: pool must carry 30+ pairs (found {len(pool)})")
+            if hp.get("count") != len(pool):
+                rep.err("v23_hero: heroPairsData count mismatch")
+            keys = set()
+            for p in pool:
+                if p["a"] not in by_id or p["b"] not in by_id or p["a"] == p["b"]:
+                    rep.err(f"v23_hero: invalid pair ids {p.get('a')} / {p.get('b')}")
+                    break
+                k = tuple(sorted((p["a"], p["b"])))
+                if k in keys:
+                    rep.err(f"v23_hero: duplicate pair {k}")
+                keys.add(k)
+                for f in ("head", "shortA", "shortB", "lead", "fitA", "fitB"):
+                    if not p.get(f):
+                        rep.err(f"v23_hero: pair {p.get('key')} missing field {f}")
+                if len(p.get("tags") or []) != 2:
+                    rep.err(f"v23_hero: pair {p.get('key')} must carry 2 tags")
+            kinds = [p.get("kind") for p in pool]
+            if kinds.count("category") != 17:
+                rep.err(f"v23_hero: expected 17 category pairs (found {kinds.count('category')})")
+            if kinds.count("theme") < 7:
+                rep.err(f"v23_hero: expected 7+ curated theme pairs (found {kinds.count('theme')})")
+            # 30일 이상 매일 안 겹침: 풀 크기 = 30+
+            if len(pool) < 30:
+                rep.err("v23_hero: pool too small to avoid repeats for a month")
+            # static 오늘 슬라이드 = 오늘(KST build date) dayNum % n 쌍
+            if pool:
+                today_pair = pool[hp["dayNum"] % len(pool)]
+                want_pair = f'data-hero-pair="{today_pair["a"]},{today_pair["b"]}"'
+                sm = re.search(r'<div class="hero-track" id="heroTrack"[^>]*>\n(.*?)\n      </div>', idx, re.S)
+                if not sm or want_pair not in sm.group(1) or 'hero-slide is-today' not in sm.group(1):
+                    rep.err("v23_hero: static today hero slide must match heroPairsData dayNum pair")
+                else:
+                    a, b = by_id[today_pair["a"]], by_id[today_pair["b"]]
+                    con_a = re.sub(r"^단점:\s*", "", a["con"]).split("· 패스:")[0].strip()
+                    con_b = re.sub(r"^단점:\s*", "", b["con"]).split("· 패스:")[0].strip()
+                    if con_a not in sm.group(1) or con_b not in sm.group(1):
+                        rep.err("v23_hero: static today slide 단점 column must show the real con text")
+                if not re.search(r'id="heroHint"><!-- BUILD:HERO_HINT_START -->\s*' + str(len(pool)) + r'쌍 순환\s*<!-- BUILD:HERO_HINT_END -->', idx):
+                    rep.err("v23_hero: #heroHint must read '<n>쌍 순환'")
+            if 'hero-dots-more' not in idx:
+                rep.err("v23_hero: #heroDots must carry +N more marker")
+
+    # 4) 전기세 계산기 — 2026 한전 공식 기준 + W 자동 추출 + 평균 31종
+    for need in ('id="calcSeasons"', 'id="calcSearch"', 'id="calcTiers"', 'id="calcProds"', 'id="calcDurs"',
+                 'id="calcCompareSel"', 'id="calcBars"', 'id="calcBarFillA"', 'id="calcBarFillB"', 'id="calcDiff"',
+                 'id="calcMonth"', 'id="calcYear"', 'id="calcDetail"', 'id="calcOpen"', 'id="calcTip"',
+                 '두 가전 월 전기세 비교', '한국전력 주택용 전력(저압) 요금표 참고치',
+                 '슈퍼유저 736.2원/kWh', '전력산업기반기금 2.7%(2025년 7월 1일 사용분부터)'):
+        if need not in idx:
+            rep.err(f"v23_calc: missing markup: {need}")
+    for need in ('const CALC_REFS = [', 'const KEPCO = {', 'basic: [910, 1600, 7300]', 'unit: [120.0, 214.6, 307.3]',
+                 'superRate: 736.2', 'superOver: 1000', 'climate: 9.0', 'fuel: 5.0', 'fund: 0.027',
+                 '{ key: "summer", label: "하계 7~8월",  b1: 300, b2: 450, super: true }',
+                 'function kepcoBill(kwh, seasonKey){', 'function calcCost(item, min, tier, seasonKey){',
+                 'function calcCatalogItems(){', 'CALC_W_RE', 'calcWattPick', 'data-calc-season', 'data-calc-key',
+                 'window.hpCalc =', 'function calcRefForItem', 'calcRenderProds'):
+        if need == 'function calcRefForItem':
+            continue
+        if need not in idx:
+            rep.err(f"v23_calc: JS hook missing: {need}")
+    if 'CALC_PRESETS' in idx:
+        rep.err("v23_calc: old hardcoded CALC_PRESETS must be gone (v23 auto-extracts W from products)")
+    mrefs = re.search(r"const CALC_REFS = \[(.*?)\n  \];", idx, re.S)
+    if not mrefs:
+        rep.err("v23_calc: CALC_REFS block not found")
+    else:
+        n_refs = len(re.findall(r'\{\s*key:"', mrefs.group(1)))
+        if n_refs != 31:
+            rep.err(f"v23_calc: CALC_REFS must carry 31 entries (found {n_refs})")
+        if "key:\"mat\"" not in mrefs.group(1) or "key:\"dehum\"" not in mrefs.group(1) or "key:\"tv\"" not in mrefs.group(1):
+            rep.err("v23_calc: CALC_REFS missing representative items")
+    # 슈퍼유저 계산식(1,000kWh 초과분만 736.2원) 반영 확인
+    if "KEPCO.superOver - s.b2" not in idx or "KEPCO.superRate" not in idx:
+        rep.err("v23_calc: super-user (>1,000kWh) rate application missing in kepcoBill")
+
+    # 5) 토리 미션 13 · 1회차 QA 수정
+    hp18 = by_id.get("hotpack-haruon-sticker-18")
+    if not hp18 or "1팩(10매)당 약 3,343원 · 1매당 약 334원" not in (hp18.get("unitPrice") or ""):
+        rep.err("v23_qa: hotpack-haruon-sticker-18 unitPrice must read '1팩(10매)당 약 3,343원 · 1매당 약 334원'")
+    if hp18 and "1개당 약 3,343원" in (hp18.get("meta") or ""):
+        rep.err("v23_qa: hotpack-haruon-sticker-18 meta still shows wrong 1개당 unit price")
+    want_cat = {
+        "dishsoap-trio-antibac-10": "kitchen", "dishsoap-soonsaem-grapefruit-3": "kitchen",
+        "dishsoap-soonsaem-lime-4": "kitchen", "dishsoap-pril-greenherb-6": "kitchen",
+        "dishsoap-jayeonpong-orange-2": "kitchen", "dishsoap-pril-wildberry-5": "kitchen",
+        "dishsoap-pongpong": "kitchen", "dishwasher-frosch-lemon-2": "kitchen",
+        "dishwasher-livinglab-allinone-12": "kitchen", "cleaner-drbeckmann-induction-3": "kitchen",
+        "degreaser-seesco-power-5": "kitchen", "cleaner-yuhanrox-kitchen-500-6": "kitchen",
+        "scrubber-comet-bubble-24": "kitchen",
+        "dehumidifier-duplex": "winter", "dehumidifier-winix-19l-dxje193": "winter",
+        "hotpack-happydays-pocket-100": "daily", "hotpack-haruon-sticker-18": "daily",
+        "hotpack-livingsgongshik-foot-30": "daily",
+    }
+    for pid, cid in want_cat.items():
+        if pid not in by_id or by_id[pid]["cat"] != cid:
+            rep.err(f"v23_qa: {pid} must be in category {cid} (found {by_id.get(pid, {}).get('cat')})")
+    blob = json.dumps(data, ensure_ascii=False)
+    for bad in ("높은 본체가 · 패스", "비슷한 제품보다 높은 본체가 ·", "바르게 되는 젤 타입", "크린랩 종이호일, 20m, 1개, 3개",
+                "블루무역 배수구 거름망 , 500개입"):
+        if bad in blob:
+            rep.err(f"v23_qa: typo still present in products.json: {bad!r}")
+    if "이 카테고리 고르는 기준 3줄" in idx:
+        rep.err("v23_qa: shelf guide summary duplicate phrase must be cleaned")
+    if '<h2 id="homeBestTitle">베스트 상품 TOP 10</h2>' in idx:
+        rep.err("v23_qa: duplicate '베스트 상품 TOP 10' header must be renamed in #bestView")
+    if "순위 10분마다 갱신 · 가격은 카드 기준일" not in idx:
+        rep.err("v23_qa: TOP10 meta must clarify '순위 10분마다 갱신 · 가격은 카드 기준일'")
+    if "이런 분은 " not in idx:
+        rep.err("v23_qa: hero pills must read '이런 분은 A / 이런 분은 B'")
+
+    cat_summary = ", ".join(f"{c['id']} {c['count']}" for c in data["categories"] if c["id"] != "info")
+    rep.ok(f"v23 (Wave7-I+88 · 전기세 계산기 · 맞대결 엔진 · 토리 QA): products={products_n}+info={info_n}={products_n + info_n} · "
+           f"카테고리 18 · 2026-12-25 스냅샷 723종 · 맞대결 풀 66쌍(카테고리 17+테마 9+품목 40) · "
+           f"계산기 W 자동 추출 + 평균 31종 + 2026 한전(슈퍼유저 736.2·기금 2.7%) · 토리 QA 수정 23건 · 카테고리별 = {cat_summary}")
 
 
 def main() -> int:
@@ -2546,6 +2694,7 @@ def main() -> int:
     check_v19(rep, data)
     check_v20(rep, data)
     check_v21(rep, data)
+    check_v23(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

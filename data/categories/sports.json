@@ -14,9 +14,9 @@
       "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
       "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
     ],
-    "count": 21
+    "count": 26
   },
-  "count": 21,
+  "count": 26,
   "order": [
     "facemask-blackyak-cool-3",
     "socks-puma-cushion-10sets",
@@ -38,7 +38,12 @@
     "skateboard-perak-manchester",
     "elbowpad-zerotohero-camo",
     "belt-zerotohero-leather-pink",
-    "kneepad-zamst-jk2-2"
+    "kneepad-zamst-jk2-2",
+    "foldingchair-jonglobal-backpack-16",
+    "yogamat-evafit-tpe-6mm",
+    "ironcover-koma-km01",
+    "fishingline-godforce-8braid-500x2",
+    "sunglasses-oklens-xg300"
   ],
   "items": [
     {
@@ -1272,6 +1277,301 @@
       ],
       "productId": "6225024090",
       "itemId": "28393160942"
+    },
+    {
+      "id": "foldingchair-jonglobal-backpack-16",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "존글로벌 접이식 폴딩의자 + 백팩, 레몬무지개, 16개",
+      "brand": "존글로벌",
+      "price": 86310,
+      "priceText": "86,310원",
+      "unitPrice": "16개 · 1개당 5,394원",
+      "reviews": 3639,
+      "fit": "낚시와 캠핑에 들고 가는 존글로벌 접이식 폴딩의자에 백팩을 더한 세트를 16개 묶음으로 담았어요.",
+      "con": "단점: 16개 대량이라 동호회·단체가 아니면 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLgyTEXw5I",
+      "img": "img/foldingchair-jonglobal-backpack-16.jpg",
+      "imgUrl": "https://harupick.github.io/img/foldingchair-jonglobal-backpack-16.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "폴딩의자",
+        "존글로벌",
+        "16개"
+      ],
+      "band": "high",
+      "search": "존글로벌 접이식 폴딩의자 백팩 레몬무지개 16개",
+      "meta": "리뷰 3,639개 · 16개 · 1개당 5,394원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "존글로벌 접이식 폴딩의자 백팩 세트 16개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgyTEXw5I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "7950214456",
+      "itemId": "29237588309"
+    },
+    {
+      "id": "yogamat-evafit-tpe-6mm",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "에바핏 TPE 파스텔 6mm 매트, 퍼플, 1개",
+      "brand": "에바핏",
+      "price": 13320,
+      "priceText": "13,320원",
+      "unitPrice": "6mm · 퍼플 · 1개",
+      "reviews": 2213,
+      "fit": "홈트 스트레칭에서 바닥을 부드럽게 받쳐 주는 에바핏 TPE 파스텔 요가매트 6mm 퍼플이에요.",
+      "con": "단점: 6mm TPE라 두꺼운 NBR보다 쿠션이 단단함 · 패스: 10mm 두꺼운 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLgzBiBV80",
+      "img": "img/yogamat-evafit-tpe-6mm.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogamat-evafit-tpe-6mm.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "요가매트",
+        "에바핏",
+        "6mm"
+      ],
+      "band": "low",
+      "search": "에바핏 TPE 파스텔 요가매트 6mm 퍼플",
+      "meta": "리뷰 2,213개 · 6mm · 퍼플 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에바핏 TPE 파스텔 요가매트 6mm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgzBiBV80",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4848459479",
+      "itemId": "6273885084"
+    },
+    {
+      "id": "ironcover-koma-km01",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "코마 아이언홀더 KM01, 혼합색상, 1개",
+      "brand": "코마",
+      "price": 17200,
+      "priceText": "17,200원",
+      "unitPrice": "혼합색상 · 1개",
+      "reviews": 2184,
+      "fit": "골프 클럽을 정리해 꽂아 두는 코마 아이언홀더 KM01이에요.",
+      "con": "단점: 아이언 정리용이라 우드·드라이버를 함께 꽂기엔 부족 · 패스: 풀 클럽 가방을 원하면",
+      "link": "https://link.coupang.com/a/jLgAySy3JQ",
+      "img": "img/ironcover-koma-km01.jpg",
+      "imgUrl": "https://harupick.github.io/img/ironcover-koma-km01.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "골프",
+        "아이언홀더",
+        "KM01"
+      ],
+      "band": "low",
+      "search": "코마 아이언홀더 KM01",
+      "meta": "리뷰 2,184개 · 혼합색상 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코마 아이언홀더 KM01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgAySy3JQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "191119804",
+      "itemId": "287721585"
+    },
+    {
+      "id": "fishingline-godforce-8braid-500x2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m, 혼합색상, 2개",
+      "brand": "갓포스",
+      "price": 44800,
+      "priceText": "44,800원",
+      "unitPrice": "500m×2 · 1개당 22,400원",
+      "reviews": 2055,
+      "fit": "민물과 바다에서 두루 쓰는 갓포스 다이니마 PE 8합사 낚싯줄 500m를 2개로 담았어요.",
+      "con": "단점: 500m 두 릴이라 한두 개 릴엔 남음 · 패스: 150m 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLgBj9LEQu",
+      "img": "img/fishingline-godforce-8braid-500x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/fishingline-godforce-8braid-500x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "낚싯줄",
+        "갓포스",
+        "8합사"
+      ],
+      "band": "mid",
+      "search": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m 2개",
+      "meta": "리뷰 2,055개 · 500m×2 · 1개당 22,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "갓포스 다이니마 PE 8합사 낚싯줄 500m 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgBj9LEQu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "7378413697",
+      "itemId": "29201780829"
+    },
+    {
+      "id": "sunglasses-oklens-xg300",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "오클랜즈 교체형 스포츠 선글라스 프레임 + 렌즈 5p 세트 XG300, 프레임(블랙 + 레드), 1개",
+      "brand": "오클랜즈",
+      "price": 27360,
+      "priceText": "27,360원",
+      "unitPrice": "XG300 · 프레임+렌즈 5p · 1개",
+      "reviews": 2437,
+      "fit": "러닝과 자전거, 낚시에서 빛을 줄이는 오클랜즈 교체형 스포츠 선글라스 XG300이에요.",
+      "con": "단점: 렌즈 5p를 직접 갈아 끼워야 해서 관리가 번거로움 · 패스: 일반 선글라스를 원하면",
+      "link": "https://link.coupang.com/a/jLgB5ysJGK",
+      "img": "img/sunglasses-oklens-xg300.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunglasses-oklens-xg300.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스포츠선글라스",
+        "오클랜즈",
+        "XG300"
+      ],
+      "band": "mid",
+      "search": "오클랜즈 교체형 스포츠 선글라스 프레임 렌즈 5p XG300",
+      "meta": "리뷰 2,437개 · XG300 · 프레임+렌즈 5p · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오클랜즈 교체형 스포츠 선글라스 XG300",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgB5ysJGK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "62321919",
+      "itemId": "212811231"
     }
   ]
 }

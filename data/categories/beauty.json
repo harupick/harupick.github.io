@@ -14,9 +14,9 @@
       "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
       "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
     ],
-    "count": 42
+    "count": 56
   },
-  "count": 42,
+  "count": 56,
   "order": [
     "hairdye-miseenscene-hellobubble-4",
     "shampoo-kerasys-perfume-980x15",
@@ -59,7 +59,21 @@
     "sunserum-nivea-perfect-90-3",
     "sunstick-nutseline-cica-20-2",
     "lotion-purederm-aqua-500-5",
-    "lipbalm-grafen-triplip"
+    "lipbalm-grafen-triplip",
+    "eyeliner-lilybyred-star-2",
+    "eyeliner-lilybyred-survival-3",
+    "peelinggel-paulmedison-pantella-3",
+    "suncream-ahc-masters-patch-4p",
+    "menlotion-ahc-onlyformen-2",
+    "eyeliner-bbia-lastauto-4",
+    "concealer-luna-longstay-5",
+    "eyeshadow-romand-betterdan-3",
+    "haircolor-rien-heukmo-2",
+    "peelinggel-innisfree-greenbarley-4",
+    "bodylotion-offon-keepcalm-2",
+    "suncream-izanox-uvpro365-4",
+    "haircolor-loreal-excellence-10",
+    "suncream-thefaceshop-power-6"
   ],
   "items": [
     {
@@ -2542,6 +2556,832 @@
       ],
       "productId": "7403222365",
       "itemId": "23530863266"
+    },
+    {
+      "id": "eyeliner-lilybyred-star-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "릴리바이레드 스태리아이즈 나인투나인 젤아이라이너 0.5g, 06 매트블랙, 2개",
+      "brand": "릴리바이레드",
+      "price": 9200,
+      "priceText": "9,200원",
+      "unitPrice": "0.5g×2 · 1개당 4,600원",
+      "reviews": 12850,
+      "fit": "눈매를 또렷하게 그려 주는 릴리바이레드 스태리아이즈 나인투나인 젤 아이라이너 06 매트블랙 2개예요.",
+      "con": "단점: 매트블랙 한 색상 2개라 다른 컬러는 못 고름 · 패스: 여러 색을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfG2dCBwW",
+      "img": "img/eyeliner-lilybyred-star-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-lilybyred-star-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이라이너",
+        "릴리바이레드",
+        "매트블랙"
+      ],
+      "band": "low",
+      "search": "릴리바이레드 스태리아이즈 나인투나인 젤아이라이너 06매트블랙 2개",
+      "meta": "리뷰 12,850개 · 0.5g×2 · 1개당 4,600원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "릴리바이레드 스태리아이즈 젤아이라이너 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfG2dCBwW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "19960013",
+      "itemId": "19176166153"
+    },
+    {
+      "id": "eyeliner-lilybyred-survival-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "릴리바이레드 나인투나인 서바이벌 펜라이너 0.6g, 02매트브라운, 3개",
+      "brand": "릴리바이레드",
+      "price": 17910,
+      "priceText": "17,910원",
+      "unitPrice": "0.6g×3 · 1개당 5,970원",
+      "reviews": 13083,
+      "fit": "땀과 눈물에 번짐이 적은 릴리바이레드 나인투나인 서바이벌 펜라이너 02 매트브라운 3개예요.",
+      "con": "단점: 02 매트브라운 한 색 3개라 다른 색은 못 고름 · 패스: 색상을 골라 사고 싶으면",
+      "link": "https://link.coupang.com/a/jLfJzolGp2",
+      "img": "img/eyeliner-lilybyred-survival-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-lilybyred-survival-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "펜라이너",
+        "릴리바이레드",
+        "매트브라운"
+      ],
+      "band": "low",
+      "search": "릴리바이레드 나인투나인 서바이벌 펜라이너 02매트브라운 3개",
+      "meta": "리뷰 13,083개 · 0.6g×3 · 1개당 5,970원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "릴리바이레드 나인투나인 서바이벌 펜라이너 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfJzolGp2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8502550545",
+      "itemId": "19167044585"
+    },
+    {
+      "id": "peelinggel-paulmedison-pantella-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "폴메디슨 판텔라 필링 젤, 155ml, 3개",
+      "brand": "폴메디슨",
+      "price": 15600,
+      "priceText": "15,600원",
+      "unitPrice": "155ml×3 · 10ml당 335원",
+      "reviews": 16637,
+      "fit": "각질을 부드럽게 밀어 내는 폴메디슨 판텔라 필링 젤 155ml를 3개로 담은 구성이에요.",
+      "con": "단점: 3개라 자주 쓰지 않으면 오래 걸림 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfKldWQ8a",
+      "img": "img/peelinggel-paulmedison-pantella-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/peelinggel-paulmedison-pantella-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "필링젤",
+        "폴메디슨",
+        "155ml×3"
+      ],
+      "band": "low",
+      "search": "폴메디슨 판텔라 필링 젤 155ml 3개",
+      "meta": "리뷰 16,637개 · 155ml×3 · 10ml당 335원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "폴메디슨 판텔라 필링 젤 155ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfKldWQ8a",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6443981414",
+      "itemId": "6446010513"
+    },
+    {
+      "id": "suncream-ahc-masters-patch-4p",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "AHC 마스터즈 프로 패치 + 아쿠아 리치 선크림 SPF50+ PA++++ 4p, 8g, 1개",
+      "brand": "AHC",
+      "price": 11370,
+      "priceText": "11,370원",
+      "unitPrice": "8g×4p · 10g당 14,213원",
+      "reviews": 8803,
+      "fit": "눈가에 붙이는 AHC 마스터즈 프로 패치와 아쿠아 리치 선크림 SPF50+를 8g 4개입으로 함께 담은 세트예요.",
+      "con": "단점: 8g 4개 소용량이라 오래 쓰기엔 적음 · 패스: 정품 선크림을 원하면",
+      "link": "https://link.coupang.com/a/jLfK1PRo0y",
+      "img": "img/suncream-ahc-masters-patch-4p.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-ahc-masters-patch-4p.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "AHC",
+        "패치"
+      ],
+      "band": "low",
+      "search": "AHC 마스터즈 프로 패치 아쿠아 리치 선크림 4p",
+      "meta": "리뷰 8,803개 · 8g×4p · 10g당 14,213원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "AHC 마스터즈 프로 패치 선크림 4p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfK1PRo0y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7260513907",
+      "itemId": "18492116529"
+    },
+    {
+      "id": "menlotion-ahc-onlyformen-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "AHC 온리포맨 로션, 150ml, 2개",
+      "brand": "AHC",
+      "price": 19370,
+      "priceText": "19,370원",
+      "unitPrice": "150ml×2 · 100ml당 6,457원",
+      "reviews": 5933,
+      "fit": "남성 피부에 간편하게 바르는 AHC 온리포맨 로션 150ml를 두 병으로 담은 구성이에요.",
+      "con": "단점: 토너 없이 로션만이라 건성 피부엔 보습이 부족할 수 있음 · 패스: 2종 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLfLV0fwpo",
+      "img": "img/menlotion-ahc-onlyformen-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/menlotion-ahc-onlyformen-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "남성로션",
+        "AHC",
+        "150ml×2"
+      ],
+      "band": "low",
+      "search": "AHC 온리포맨 로션 150ml 2개",
+      "meta": "리뷰 5,933개 · 150ml×2 · 100ml당 6,457원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "AHC 온리포맨 로션 150ml 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfLV0fwpo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7057956000",
+      "itemId": "19166818133"
+    },
+    {
+      "id": "eyeliner-bbia-lastauto-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "삐아 라스트 오토 젤 아이라이너 0.3g, 03로즈브라운, 4개",
+      "brand": "삐아",
+      "price": 20160,
+      "priceText": "20,160원",
+      "unitPrice": "0.3g×4 · 1개당 5,040원",
+      "reviews": 30771,
+      "fit": "부드러운 발림으로 눈매를 마무리하는 삐아 라스트 오토 젤 아이라이너 03 로즈브라운 4개예요.",
+      "con": "단점: 로즈브라운 한 색 4개라 다른 컬러는 못 고름 · 패스: 블랙·브라운을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfMEn7qNw",
+      "img": "img/eyeliner-bbia-lastauto-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-bbia-lastauto-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이라이너",
+        "삐아",
+        "로즈브라운"
+      ],
+      "band": "mid",
+      "search": "삐아 라스트 오토 젤 아이라이너 03로즈브라운 4개",
+      "meta": "리뷰 30,771개 · 0.3g×4 · 1개당 5,040원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삐아 라스트 오토 젤 아이라이너 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfMEn7qNw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7243674728",
+      "itemId": "19176495026"
+    },
+    {
+      "id": "concealer-luna-longstay-5",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "루나 롱래스팅 팁 컨실러 커버핏 EX 6.5g, 5개, 브라이트너",
+      "brand": "루나",
+      "price": 46650,
+      "priceText": "46,650원",
+      "unitPrice": "6.5g×5 · 10g당 14,354원",
+      "reviews": 46922,
+      "fit": "잡티와 다크서클을 커버하는 루나 롱래스팅 팁 컨실러 커버핏 EX 브라이트너를 5개로 담았어요.",
+      "con": "단점: 브라이트너 한 색 5개라 피부톤이 어두우면 맞지 않음 · 패스: 호수를 골라 사고 싶으면",
+      "link": "https://link.coupang.com/a/jLfNo25k0O",
+      "img": "img/concealer-luna-longstay-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/concealer-luna-longstay-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컨실러",
+        "루나",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "루나 롱래스팅 팁 컨실러 커버핏 EX 6.5g 5개 브라이트너",
+      "meta": "리뷰 46,922개 · 6.5g×5 · 10g당 14,354원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "루나 롱래스팅 팁 컨실러 커버핏 EX 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfNo25k0O",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8582751743",
+      "itemId": "20315228738"
+    },
+    {
+      "id": "eyeshadow-romand-betterdan-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "롬앤 베러 댄 아이즈 아이팔레트, M01말린애플블라썸, 3개",
+      "brand": "롬앤",
+      "price": 33420,
+      "priceText": "33,420원",
+      "unitPrice": "1개당 11,140원 · 3개",
+      "reviews": 19139,
+      "fit": "데일리 음영으로 눈가를 물들이는 롬앤 베러 댄 아이즈 아이팔레트 M01 말린애플블라썸 3개예요.",
+      "con": "단점: M01 한 컬러 3개라 쿨톤·웜톤 취향이 갈림 · 패스: 다른 컬러를 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfOaayJc4",
+      "img": "img/eyeshadow-romand-betterdan-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeshadow-romand-betterdan-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이팔레트",
+        "롬앤",
+        "M01"
+      ],
+      "band": "mid",
+      "search": "롬앤 베러 댄 아이즈 아이팔레트 M01 3개",
+      "meta": "리뷰 19,139개 · 1개당 11,140원 · 3개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롬앤 베러 댄 아이즈 아이팔레트 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfOaayJc4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "241376670",
+      "itemId": "19176681401"
+    },
+    {
+      "id": "haircolor-rien-heukmo-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "리엔 흑모비책 프로폴리스 담은 크림 염색제 새치용 12회분, 자연갈색, 2개",
+      "brand": "리엔",
+      "price": 31720,
+      "priceText": "31,720원",
+      "unitPrice": "12회분×2 · 10g당 330원",
+      "reviews": 20107,
+      "fit": "새치를 자연스럽게 덮는 리엔 흑모비책 프로폴리스 크림 염색제 자연갈색 12회분을 2개로 담았어요.",
+      "con": "단점: 자연갈색 한 색 2세트라 색 선택이 제한됨 · 패스: 여러 색을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfPh0Vhjo",
+      "img": "img/haircolor-rien-heukmo-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-rien-heukmo-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "새치염색",
+        "리엔",
+        "자연갈색"
+      ],
+      "band": "mid",
+      "search": "리엔 흑모비책 프로폴리스 크림 염색제 자연갈색 2개",
+      "meta": "리뷰 20,107개 · 12회분×2 · 10g당 330원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "리엔 흑모비책 프로폴리스 크림 염색제 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfPh0Vhjo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8421083648",
+      "itemId": "23715174415"
+    },
+    {
+      "id": "peelinggel-innisfree-greenbarley-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "이니스프리 청보리 마일드 필링젤, 120ml, 4개",
+      "brand": "이니스프리",
+      "price": 26520,
+      "priceText": "26,520원",
+      "unitPrice": "120ml×4 · 10ml당 553원",
+      "reviews": 13027,
+      "fit": "각질을 순하게 정돈하는 이니스프리 청보리 마일드 필링젤 120ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개 대용량이라 오래 쓰게 됨 · 패스: 1개만 써 보고 싶으면",
+      "link": "https://link.coupang.com/a/jLfP8Zhec8",
+      "img": "img/peelinggel-innisfree-greenbarley-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/peelinggel-innisfree-greenbarley-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "필링젤",
+        "이니스프리",
+        "120ml×4"
+      ],
+      "band": "mid",
+      "search": "이니스프리 청보리 마일드 필링젤 120ml 4개",
+      "meta": "리뷰 13,027개 · 120ml×4 · 10ml당 553원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이니스프리 청보리 마일드 필링젤 120ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfP8Zhec8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6579131396",
+      "itemId": "23007311030"
+    },
+    {
+      "id": "bodylotion-offon-keepcalm-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "오프온 킴 캄 앤드 모이스처 바디로션 플로럴 머스크향, 500ml, 2개",
+      "brand": "오프온",
+      "price": 44190,
+      "priceText": "44,190원",
+      "unitPrice": "500ml×2 · 100ml당 4,419원",
+      "reviews": 6125,
+      "fit": "샤워 후 은은한 플로럴 머스크 향을 남기는 오프온 킴 캄 앤드 모이스처 바디로션 500ml 2개예요.",
+      "con": "단점: 향이 은은하게 남아 향 민감자는 부담 · 패스: 무향 로션을 원하면",
+      "link": "https://link.coupang.com/a/jLfQVNQ21s",
+      "img": "img/bodylotion-offon-keepcalm-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bodylotion-offon-keepcalm-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바디로션",
+        "오프온",
+        "500ml×2"
+      ],
+      "band": "mid",
+      "search": "오프온 킴 캄 앤드 모이스처 바디로션 500ml 2개",
+      "meta": "리뷰 6,125개 · 500ml×2 · 100ml당 4,419원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오프온 킴 캄 앤드 모이스처 바디로션 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfQVNQ21s",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8300028291",
+      "itemId": "21762342777"
+    },
+    {
+      "id": "suncream-izanox-uvpro365-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "이자녹스 UV 선 프로 365 데일리 커버 SPF50+ PA+++, 70ml, 4개",
+      "brand": "이자녹스",
+      "price": 54920,
+      "priceText": "54,920원",
+      "unitPrice": "70ml×4 · 10ml당 1,961원",
+      "reviews": 8550,
+      "fit": "자외선을 막으며 피부톤을 가볍게 정돈하는 이자녹스 UV 선 프로 365 데일리 커버 70ml 4개예요.",
+      "con": "단점: 4개 대용량이라 유통기한을 확인해야 함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfRHfcmke",
+      "img": "img/suncream-izanox-uvpro365-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-izanox-uvpro365-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "이자녹스",
+        "70ml×4"
+      ],
+      "band": "mid",
+      "search": "이자녹스 UV 선 프로 365 데일리 커버 70ml 4개",
+      "meta": "리뷰 8,550개 · 70ml×4 · 10ml당 1,961원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이자녹스 UV 선 프로 365 데일리 커버 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfRHfcmke",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8217044805",
+      "itemId": "23951399626"
+    },
+    {
+      "id": "haircolor-loreal-excellence-10",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "로레알파리 엑셀랑스 크림 염색약 빗캡형, 5호 라이트 브라운, 10개",
+      "brand": "로레알파리",
+      "price": 100910,
+      "priceText": "100,910원",
+      "unitPrice": "10개 · 10ml당 841원",
+      "reviews": 76830,
+      "fit": "빗으로 빗어 바르는 로레알파리 엑셀랑스 빗캡형 염색약 5호 라이트 브라운을 10개로 담았어요.",
+      "con": "단점: 5호 한 색 10개라 다른 색은 못 고름 · 패스: 2~3개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfSIojNVQ",
+      "img": "img/haircolor-loreal-excellence-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-loreal-excellence-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "염색약",
+        "로레알파리",
+        "5호"
+      ],
+      "band": "high",
+      "search": "로레알파리 엑셀랑스 크림 염색약 빗캡형 5호 10개",
+      "meta": "리뷰 76,830개 · 10개 · 10ml당 841원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로레알파리 엑셀랑스 빗캡형 염색약 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfSIojNVQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9860856123",
+      "itemId": "27240244670"
+    },
+    {
+      "id": "suncream-thefaceshop-power-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "더페이스샵 파워 롱래스팅 선크림 SPF50+ PA+++, 80ml, 6개",
+      "brand": "더페이스샵",
+      "price": 88320,
+      "priceText": "88,320원",
+      "unitPrice": "80ml×6 · 10ml당 1,840원",
+      "reviews": 17005,
+      "fit": "오래 지속되는 자외선 차단을 노린 더페이스샵 파워 롱래스팅 선크림 80ml를 6개로 담았어요.",
+      "con": "단점: 6개 대용량이라 1인 가구엔 오래 걸림 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfTqbvYey",
+      "img": "img/suncream-thefaceshop-power-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-thefaceshop-power-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "더페이스샵",
+        "80ml×6"
+      ],
+      "band": "high",
+      "search": "더페이스샵 파워 롱래스팅 선크림 80ml 6개",
+      "meta": "리뷰 17,005개 · 80ml×6 · 10ml당 1,840원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더페이스샵 파워 롱래스팅 선크림 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfTqbvYey",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9304102905",
+      "itemId": "23951355350"
     }
   ]
 }

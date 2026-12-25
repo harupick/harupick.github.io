@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 52
+    "count": 60
   },
-  "count": 52,
+  "count": 60,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -69,7 +69,15 @@
     "usb-samsung-typec-256",
     "earbuds-akro-probuds-silver",
     "monitorarm-camelmount-fmav2",
-    "charger-boltik-50w-cc"
+    "charger-boltik-50w-cc",
+    "hdd-seagate-expansion-1tb",
+    "budscase-nuat-galaxy-3",
+    "usb-muvist-wavering-32x3",
+    "watchstrap-kantam-classic-metal",
+    "keyboard-qsen-mk450-set",
+    "keyboard-cox-ck01-red",
+    "lanadapter-iptime-u1g",
+    "speaker-jbl-flip7-purple"
   ],
   "items": [
     {
@@ -3007,6 +3015,477 @@
       ],
       "productId": "9285126968",
       "itemId": "27494113833"
+    },
+    {
+      "id": "hdd-seagate-expansion-1tb",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치, 블랙",
+      "brand": "씨게이트",
+      "price": 147870,
+      "priceText": "147,870원",
+      "unitPrice": "1TB · 블랙 · 파우치 포함",
+      "reviews": 9999,
+      "fit": "노트북과 PC에 연결해 사진과 문서를 1TB로 담아 두는 씨게이트 Expansion 외장하드예요.",
+      "con": "단점: 1TB라 대용량 영상 백업엔 2TB 이상이 나음 · 패스: 2TB 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLgqQbKYFg",
+      "img": "img/hdd-seagate-expansion-1tb.jpg",
+      "imgUrl": "https://harupick.github.io/img/hdd-seagate-expansion-1tb.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "외장하드",
+        "씨게이트",
+        "1TB"
+      ],
+      "band": "high",
+      "search": "씨게이트 외장하드 Expansion 1TB STKM1000400",
+      "meta": "리뷰 9,999개 · 1TB · 블랙 · 파우치 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "씨게이트 Expansion 1TB 외장하드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgqQbKYFg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6120297837",
+      "itemId": "11597010608"
+    },
+    {
+      "id": "budscase-nuat-galaxy-3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "누아트 갤럭시 프레임 락 범퍼 케이스, 갤럭시 버즈4 / 버즈4 프로 / 버즈 온, 네이비, 3개",
+      "brand": "누아트",
+      "price": 24960,
+      "priceText": "24,960원",
+      "unitPrice": "3개 · 1개당 8,320원",
+      "reviews": 7758,
+      "fit": "갤럭시 버즈4와 버즈4 프로, 버즈 온에 끼우는 누아트 프레임 락 범퍼 케이스를 3개로 담았어요.",
+      "con": "단점: 버즈4 시리즈 전용이라 다른 이어폰엔 안 맞음 · 패스: 실리콘 케이스를 원하면",
+      "link": "https://link.coupang.com/a/jLgrywmEEe",
+      "img": "img/budscase-nuat-galaxy-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/budscase-nuat-galaxy-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "버즈케이스",
+        "누아트",
+        "3개"
+      ],
+      "band": "mid",
+      "search": "누아트 갤럭시 버즈4 프레임 락 범퍼 케이스 3개",
+      "meta": "리뷰 7,758개 · 3개 · 1개당 8,320원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "누아트 갤럭시 버즈4 범퍼 케이스 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgrywmEEe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9066466424",
+      "itemId": "29201689664"
+    },
+    {
+      "id": "usb-muvist-wavering-32x3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "뮤스트 웨이브링 USB메모리 WAVERING USB 로즈골드, 32GB, 3개",
+      "brand": "뮤스트",
+      "price": 32280,
+      "priceText": "32,280원",
+      "unitPrice": "32GB×3 · 1개당 10,760원",
+      "reviews": 6462,
+      "fit": "열쇠고리에 걸어 다니는 뮤스트 웨이브링 USB 메모리 32GB를 3개로 담은 구성이에요.",
+      "con": "단점: 32GB 3개라 영상 보관엔 용량이 부족 · 패스: 128GB 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLgsiqgWK4",
+      "img": "img/usb-muvist-wavering-32x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/usb-muvist-wavering-32x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "USB메모리",
+        "뮤스트",
+        "32GB"
+      ],
+      "band": "mid",
+      "search": "뮤스트 웨이브링 USB메모리 32GB 3개",
+      "meta": "리뷰 6,462개 · 32GB×3 · 1개당 10,760원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "뮤스트 웨이브링 USB 32GB 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgsiqgWK4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "324639828",
+      "itemId": "29202228001"
+    },
+    {
+      "id": "watchstrap-kantam-classic-metal",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "칸탐 갤럭시워치 클래식 메탈 스트랩, 티타늄, 1개",
+      "brand": "칸탐",
+      "price": 17010,
+      "priceText": "17,010원",
+      "unitPrice": "티타늄 · 1개",
+      "reviews": 4156,
+      "fit": "갤럭시워치 클래식에 끼워 스마트워치를 메탈 느낌으로 바꾸는 칸탐 티타늄 스트랩이에요.",
+      "con": "단점: 갤럭시워치 클래식 전용이라 다른 모델엔 안 맞음 · 패스: 실리콘 스트랩을 원하면",
+      "link": "https://link.coupang.com/a/jLgthOxnzx",
+      "img": "img/watchstrap-kantam-classic-metal.jpg",
+      "imgUrl": "https://harupick.github.io/img/watchstrap-kantam-classic-metal.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "워치스트랩",
+        "칸탐",
+        "티타늄"
+      ],
+      "band": "low",
+      "search": "칸탐 갤럭시워치 클래식 메탈 스트랩 티타늄",
+      "meta": "리뷰 4,156개 · 티타늄 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "칸탐 갤럭시워치 클래식 메탈 스트랩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgthOxnzx",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8847585334",
+      "itemId": "29019746563"
+    },
+    {
+      "id": "keyboard-qsen-mk450-set",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "큐센 무선 키보드 + 마우스 + 키스킨 세트, MK450, 화이트, 일반형",
+      "brand": "큐센",
+      "price": 18360,
+      "priceText": "18,360원",
+      "unitPrice": "MK450 · 화이트 · 세트",
+      "reviews": 3084,
+      "fit": "책상 정리를 줄이는 큐센 무선 키보드와 마우스, 키스킨을 한 세트로 담은 MK450 화이트예요.",
+      "con": "단점: 일반형이라 텐키리스보다 자리를 차지 · 패스: 슬림 텐키리스 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jLgt2Ja1qC",
+      "img": "img/keyboard-qsen-mk450-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-qsen-mk450-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선키보드",
+        "큐센",
+        "MK450"
+      ],
+      "band": "low",
+      "search": "큐센 무선 키보드 마우스 세트 MK450 화이트",
+      "meta": "리뷰 3,084개 · MK450 · 화이트 · 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "큐센 MK450 무선 키보드 마우스 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgt2Ja1qC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6713579162",
+      "itemId": "15594381321"
+    },
+    {
+      "id": "keyboard-cox-ck01-red",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드, 네이비, CK01NV(적축), 적축",
+      "brand": "COX",
+      "price": 22600,
+      "priceText": "22,600원",
+      "unitPrice": "CK01NV · 적축 · 네이비",
+      "reviews": 2454,
+      "fit": "조용한 적축과 사이드 RGB를 챙기는 COX CK01 기계식 게이밍 키보드 네이비예요.",
+      "con": "단점: 유선 전용이고 풀배열이라 책상 폭을 넓게 차지 · 패스: 무선 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jLguOlFxh6",
+      "img": "img/keyboard-cox-ck01-red.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-cox-ck01-red.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "기계식키보드",
+        "COX",
+        "적축"
+      ],
+      "band": "mid",
+      "search": "COX CK01 게이밍 기계식 키보드 적축 네이비",
+      "meta": "리뷰 2,454개 · CK01NV · 적축 · 네이비 · 로켓배송 · 12/25 기준",
+      "imgAlt": "COX CK01 기계식 키보드 적축",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLguOlFxh6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "5065431750",
+      "itemId": "6846271607"
+    },
+    {
+      "id": "lanadapter-iptime-u1g",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "ipTIME 노트북용 유선랜카드, U1G, 1개",
+      "brand": "ipTIME",
+      "price": 14420,
+      "priceText": "14,420원",
+      "unitPrice": "U1G · 유선 · 1개",
+      "reviews": 2741,
+      "fit": "Wi-Fi가 불안한 노트북에 유선 랜을 꽂아 주는 ipTIME U1G 랜카드예요.",
+      "con": "단점: 1Gbps까지라 2.5G 이상을 원하면 부족 · 패스: 무선 Wi-Fi를 원하면",
+      "link": "https://link.coupang.com/a/jLgvyuoLEy",
+      "img": "img/lanadapter-iptime-u1g.jpg",
+      "imgUrl": "https://harupick.github.io/img/lanadapter-iptime-u1g.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "랜카드",
+        "ipTIME",
+        "U1G"
+      ],
+      "band": "low",
+      "search": "ipTIME 노트북용 유선랜카드 U1G",
+      "meta": "리뷰 2,741개 · U1G · 유선 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "ipTIME U1G 유선랜카드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgvyuoLEy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1316144485",
+      "itemId": "2335001804"
+    },
+    {
+      "id": "speaker-jbl-flip7-purple",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "제이비엘 휴대용 캠핑 무선 블루투스 스피커, 퍼플, FLIP7",
+      "brand": "JBL",
+      "price": 119410,
+      "priceText": "119,410원",
+      "unitPrice": "FLIP7 · 퍼플 · 1개",
+      "reviews": 1049,
+      "fit": "캠핑과 물가에서 들고 다니는 JBL FLIP7 휴대용 블루투스 스피커 퍼플이에요.",
+      "con": "단점: 119,410원으로 가격대가 높고 소형 스피커보다 부피가 큼 · 패스: 5만원대를 원하면",
+      "link": "https://link.coupang.com/a/jLgwFyoUs8",
+      "img": "img/speaker-jbl-flip7-purple.jpg",
+      "imgUrl": "https://harupick.github.io/img/speaker-jbl-flip7-purple.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "블루투스스피커",
+        "JBL",
+        "FLIP7"
+      ],
+      "band": "high",
+      "search": "JBL FLIP7 휴대용 캠핑 무선 블루투스 스피커 퍼플",
+      "meta": "리뷰 1,049개 · FLIP7 · 퍼플 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "JBL FLIP7 블루투스 스피커 퍼플",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgwFyoUs8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8790132833",
+      "itemId": "25583561985"
     }
   ]
 }

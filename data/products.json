@@ -4,12 +4,12 @@
   "language": "ko",
   "site": "https://harupick.github.io",
   "source": "data/products.json",
-  "generatedAt": "2026-12-25T13:03:13+09:00",
+  "generatedAt": "2026-12-25T13:24:21+09:00",
   "updatedAt": "2026-12-25",
   "counts": {
-    "products": 635,
+    "products": 723,
     "info": 4,
-    "total": 639,
+    "total": 727,
     "categories": 18
   },
   "copy": {
@@ -21,7 +21,7 @@
       "id": "cleaning",
       "label": "청소·세탁",
       "num": "01",
-      "sub": "청소기·스팀다리미·제습기·로봇청소기·무선청소기 실속 비교",
+      "sub": "청소기·스팀다리미·로봇청소기·빨래건조대·청소포 실속 비교",
       "rel": {
         "target": "info-standby",
         "label": "전기세 아끼는 대기전력 차단과 가전 습관 →"
@@ -29,15 +29,15 @@
       "guide": [
         "먼저 흡입력(Pa)과 무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
         "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
-        "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인."
+        "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 스팀다리미는 물통 비움과 무게를 확인."
       ],
-      "count": 41
+      "count": 28
     },
     {
       "id": "winter",
       "label": "난방·계절가전",
       "num": "02",
-      "sub": "보일러 부담 덜어 주는 난방·가습·공기청정 보조템",
+      "sub": "보일러 부담 덜어 주는 난방·가습·공기청정·제습 계절가전",
       "rel": {
         "target": "info-heating",
         "label": "겨울 난방비 줄이는 보일러 설정법 →"
@@ -45,9 +45,9 @@
       "guide": [
         "소비전력(W)과 덥히는 범위 — 800W 석영관 히터는 보조 난방, 150W 전기요·20W 전기방석은 국소 난방.",
         "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
-        "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요."
+        "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기·제습기는 물통 비움과 주기 세척이 필요해요."
       ],
-      "count": 22
+      "count": 20
     },
     {
       "id": "kitchen",
@@ -60,7 +60,7 @@
         "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
         "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
       ],
-      "count": 68
+      "count": 93
     },
     {
       "id": "digital",
@@ -73,7 +73,7 @@
         "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
         "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
       ],
-      "count": 52
+      "count": 60
     },
     {
       "id": "desk",
@@ -125,7 +125,7 @@
         "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
         "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
       ],
-      "count": 37
+      "count": 41
     },
     {
       "id": "fashion",
@@ -144,14 +144,14 @@
       "id": "daily",
       "label": "생필품·세제·화장지",
       "num": "10",
-      "sub": "대용량 세제·주방세제·화장지·물티슈 재구매템",
+      "sub": "대용량 세제·섬유유연제·화장지·물티슈 재구매템",
       "rel": null,
       "guide": [
         "단위가격 우선 — 물티슈 1매 약 25원, 세제 1L당 약 1,786원, 화장지 1롤당 약 466원.",
         "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
         "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
       ],
-      "count": 35
+      "count": 41
     },
     {
       "id": "food",
@@ -164,7 +164,7 @@
         "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
         "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
       ],
-      "count": 75
+      "count": 92
     },
     {
       "id": "health",
@@ -190,7 +190,7 @@
         "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
         "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
       ],
-      "count": 23
+      "count": 27
     },
     {
       "id": "beauty",
@@ -203,7 +203,7 @@
         "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
         "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
       ],
-      "count": 42
+      "count": 56
     },
     {
       "id": "pet",
@@ -216,7 +216,7 @@
         "중량·단위가격 — 사료 1.2~5kg, 껌 60g×10개·1kg, 배변패드 50매×2의 1g·1매당 가격을 비교.",
         "기능·보관 — 뼈/관절·장건강 기능성 사료는 성분을, 간식 120개·24캔은 보관 공간을 확인."
       ],
-      "count": 33
+      "count": 44
     },
     {
       "id": "stationery",
@@ -229,7 +229,7 @@
         "용도·심 굵기 — 볼펜 0.7mm·0.38mm, 샤프 0.5mm, 연필깎이 5단 조절 등 필기 용도에 맞는지 확인.",
         "소모·보관 — 3색 볼펜은 전용 리필, 플래너 100DAYS·노트 15개는 쓸 기간과 보관 부피를 확인."
       ],
-      "count": 19
+      "count": 28
     },
     {
       "id": "sports",
@@ -242,7 +242,7 @@
         "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
         "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
       ],
-      "count": 21
+      "count": 26
     },
     {
       "id": "info",
@@ -456,8 +456,8 @@
     },
     {
       "id": "dehumidifier-duplex",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
       "kind": "ad",
       "name": "듀플렉스 제습기 11L, D11",
       "brand": "듀플렉스",
@@ -1145,7 +1145,7 @@
       "unitPrice": "1,000W · 하루 4시간×30일 = 월 120kWh (누진 구간에 따라 실제 요금 차이)",
       "reviews": 479,
       "fit": "1,000W로 전기 부담을 낮춘 책상·침대 옆 개인 난방용 미니 온풍기.",
-      "con": "단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 · 패스: 방 전체 난방 원할 시",
+      "con": "단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 부담 · 패스: 방 전체 난방 원할 시",
       "link": "https://link.coupang.com/a/jGFK1v5uYS",
       "img": "img/heater-hanil-hef1000ue.jpg",
       "imgUrl": "https://harupick.github.io/img/heater-hanil-hef1000ue.jpg",
@@ -5249,8 +5249,8 @@
     },
     {
       "id": "dishsoap-pongpong",
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개",
       "brand": "퐁퐁",
@@ -14818,8 +14818,8 @@
     },
     {
       "id": "dishsoap-trio-antibac-10",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "트리오 항균 주방세제, 1kg, 10개",
       "brand": "트리오",
@@ -14875,8 +14875,8 @@
     },
     {
       "id": "dishsoap-soonsaem-grapefruit-3",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
       "brand": "순샘",
@@ -14987,8 +14987,8 @@
     },
     {
       "id": "dishsoap-soonsaem-lime-4",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "순샘 프레시 라임 주방세제, 3L, 4개",
       "brand": "순샘",
@@ -15155,8 +15155,8 @@
     },
     {
       "id": "dishwasher-frosch-lemon-2",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "프로쉬 그린레몬 식기세척기 세제 미니, 450g, 2개",
       "brand": "프로쉬",
@@ -15211,8 +15211,8 @@
     },
     {
       "id": "dishsoap-pril-greenherb-6",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필, 1L, 6개",
       "brand": "프릴",
@@ -15267,8 +15267,8 @@
     },
     {
       "id": "dishsoap-jayeonpong-orange-2",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필, 3.04L, 2개",
       "brand": "자연퐁",
@@ -15323,8 +15323,8 @@
     },
     {
       "id": "cleaner-yuhanrox-kitchen-500-6",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 6개",
       "brand": "유한락스",
@@ -15379,8 +15379,8 @@
     },
     {
       "id": "dishwasher-livinglab-allinone-12",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "생활공작소 올인원 식기세척기용세제, 1L, 12개",
       "brand": "생활공작소",
@@ -15492,8 +15492,8 @@
     },
     {
       "id": "cleaner-drbeckmann-induction-3",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "닥터베크만 인덕션 클리너 + 스크래퍼 세트, 250ml, 3세트",
       "brand": "닥터베크만",
@@ -15548,8 +15548,8 @@
     },
     {
       "id": "degreaser-seesco-power-5",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "세스코마이랩 기름때세정제 파워, 500ml, 5개",
       "brand": "세스코마이랩",
@@ -15604,8 +15604,8 @@
     },
     {
       "id": "dishsoap-pril-wildberry-5",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필, 1L, 5개",
       "brand": "프릴",
@@ -16060,7 +16060,7 @@
       "priceText": "11,900원",
       "unitPrice": "300g · 1개",
       "reviews": 7363,
-      "fit": "붓으로 발라 창틀·실리콘 곰팡이에 바르게 되는 젤 타입 곰팡이제거제예요.",
+      "fit": "붓으로 발라 창틀·실리콘 곰팡이에 바르는 젤 타입 곰팡이제거제예요.",
       "con": "단점: 바른 뒤 방치·헹굼 시간이 필요하고 냄새·환기가 필요함 · 패스: 뿌리는 타입을 찾으면",
       "link": "https://link.coupang.com/a/jK8lmBgAKG",
       "img": "img/moldremover-baekhwa-brush-300.jpg",
@@ -17065,8 +17065,8 @@
     },
     {
       "id": "hotpack-happydays-pocket-100",
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
       "kind": "ad",
       "name": "해피데이 포켓형 핫팩 100g, 100개",
       "brand": "해피데이",
@@ -17121,14 +17121,14 @@
     },
     {
       "id": "hotpack-haruon-sticker-18",
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
       "kind": "ad",
       "name": "하루온 붙이는 핫팩 50g 10개입, 18개",
       "brand": "하루온",
       "price": 60180,
       "priceText": "60,180원",
-      "unitPrice": "1개당 약 3,343원",
+      "unitPrice": "1팩(10매)당 약 3,343원 · 1매당 약 334원",
       "reviews": 54336,
       "fit": "하루온 붙이는 핫팩 50g 10개입 18묶음(총 180개)으로, 옷 안쪽에 붙여 오래 쓰기 좋아요.",
       "con": "단점: 180개 대용량이라 보관 공간이 크고 붙이는 타입이라 옷감 손상에 주의해야 함 · 패스: 포켓형 핫팩을 찾으면",
@@ -17143,7 +17143,7 @@
       ],
       "band": "mid",
       "search": "하루온 붙이는 핫팩 50g 10개입 18개",
-      "meta": "리뷰 54,336개 · 1개당 약 3,343원 · 로켓배송 · 12/25 기준",
+      "meta": "리뷰 54,336개 · 1팩(10매)당 약 3,343원 · 1매당 약 334원 · 로켓배송 · 12/25 기준",
       "imgAlt": "하루온 붙이는 핫팩 50g 10개입, 18개",
       "badges": [
         {
@@ -17178,8 +17178,8 @@
     },
     {
       "id": "hotpack-livingsgongshik-foot-30",
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
       "kind": "ad",
       "name": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
       "brand": "리빙공식",
@@ -18705,7 +18705,7 @@
       "cat": "kitchen",
       "catLabel": "주방·식기",
       "kind": "ad",
-      "name": "블루무역 배수구 거름망 , 500개입, 1세트",
+      "name": "블루무역 배수구 거름망, 500개입, 1세트",
       "brand": "블루무역",
       "price": 5000,
       "priceText": "5,000원",
@@ -22521,7 +22521,7 @@
       "cat": "kitchen",
       "catLabel": "주방·식기",
       "kind": "ad",
-      "name": "크린랩 종이호일, 20m, 1개, 3개",
+      "name": "크린랩 종이호일, 20m, 3개",
       "brand": "크린랩",
       "price": 6850,
       "priceText": "6,850원",
@@ -22541,7 +22541,7 @@
       "band": "low",
       "search": "크린랩 종이호일 20m 3개",
       "meta": "리뷰 14,785개 · 1m당 약 114원 · 로켓배송 · 12/25 기준",
-      "imgAlt": "크린랩 종이호일, 20m, 1개, 3개",
+      "imgAlt": "크린랩 종이호일, 20m, 3개",
       "badges": [
         {
           "class": "ad-tag",
@@ -30524,8 +30524,8 @@
     },
     {
       "id": "scrubber-comet-bubble-24",
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
       "kind": "ad",
       "name": "코멧 매일쓰는 무지개 버블 수세미, 24개, 1개입",
       "brand": "코멧",
@@ -36649,6 +36649,5222 @@
       ],
       "productId": "9039885537",
       "itemId": "28303160776"
+    },
+    {
+      "id": "snack-mongshel-cacao-2",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "몽쉘 생크림케이크 카카오, 204g, 2개",
+      "brand": "몽쉘",
+      "price": 3600,
+      "priceText": "3,600원",
+      "unitPrice": "204g×2 · 10g당 88원",
+      "reviews": 47719,
+      "fit": "달콤한 카카오 초코 케이크에 부드러운 생크림을 채운 몽쉘 카카오 204g 두 박스예요.",
+      "con": "단점: 카카오맛 한 가지라 오리지널을 원하면 · 패스: 생크림 오리지널을 원하면",
+      "link": "https://link.coupang.com/a/jLfqbbXfmC",
+      "img": "img/snack-mongshel-cacao-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-mongshel-cacao-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "몽쉘",
+        "카카오",
+        "204g×2"
+      ],
+      "band": "low",
+      "search": "몽쉘 생크림케이크 카카오 204g 2개",
+      "meta": "리뷰 47,719개 · 204g×2 · 10g당 88원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몽쉘 생크림케이크 카카오 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfqbbXfmC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8290454136",
+      "itemId": "21358613515"
+    },
+    {
+      "id": "sugar-beksul-white-5kg-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "백설 하얀설탕, 5kg, 5개",
+      "brand": "백설",
+      "price": 38770,
+      "priceText": "38,770원",
+      "unitPrice": "5kg×5 · 100g당 155원",
+      "reviews": 218737,
+      "fit": "커피와 요리, 청에 두루 쓰는 백설 하얀설탕을 5kg 다섯 봉으로 쟁여 두는 구성이에요.",
+      "con": "단점: 25kg 대용량이라 보관 공간이 넉넉해야 함 · 패스: 1봉만 필요하면",
+      "link": "https://link.coupang.com/a/jLfqTz3gzI",
+      "img": "img/sugar-beksul-white-5kg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/sugar-beksul-white-5kg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "설탕",
+        "백설",
+        "5kg×5"
+      ],
+      "band": "mid",
+      "search": "백설 하얀설탕 5kg 5개",
+      "meta": "리뷰 218,737개 · 5kg×5 · 100g당 155원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "백설 하얀설탕 5kg 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfqTz3gzI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7143767691",
+      "itemId": "19421821740"
+    },
+    {
+      "id": "cupramen-ottogi-jinmild-75",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 진라면 순한맛 컵 65g, 75개",
+      "brand": "오뚜기",
+      "price": 45270,
+      "priceText": "45,270원",
+      "unitPrice": "65g×75 · 100g당 929원",
+      "reviews": 126744,
+      "fit": "물만 부으면 되는 오뚜기 진라면 순한맛 미니 컵 65g을 75개로 담아 둔 구성이에요.",
+      "con": "단점: 75개 대용량이라 보관 공간이 필요 · 패스: 20~30개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLfrxrHh5U",
+      "img": "img/cupramen-ottogi-jinmild-75.jpg",
+      "imgUrl": "https://harupick.github.io/img/cupramen-ottogi-jinmild-75.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컵라면",
+        "진라면",
+        "75개"
+      ],
+      "band": "mid",
+      "search": "오뚜기 진라면 순한맛 컵 65g 75개",
+      "meta": "리뷰 126,744개 · 65g×75 · 100g당 929원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 진라면 순한맛 컵 75개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfrxrHh5U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "2258070",
+      "itemId": "24002050274"
+    },
+    {
+      "id": "oystersauce-chungjungone-500x20",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "청정원 프리미엄 굴소스, 500g, 20개",
+      "brand": "청정원",
+      "price": 71290,
+      "priceText": "71,290원",
+      "unitPrice": "500g×20 · 100g당 713원",
+      "reviews": 145945,
+      "fit": "볶음밥과 야채볶음에 감칠맛을 더하는 청정원 프리미엄 굴소스 500g을 20개로 쟁여 두는 구성이에요.",
+      "con": "단점: 20개라 1인 가구엔 오래 걸림 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfsmlqUgK",
+      "img": "img/oystersauce-chungjungone-500x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/oystersauce-chungjungone-500x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "굴소스",
+        "청정원",
+        "500g×20"
+      ],
+      "band": "high",
+      "search": "청정원 프리미엄 굴소스 500g 20개",
+      "meta": "리뷰 145,945개 · 500g×20 · 100g당 713원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "청정원 프리미엄 굴소스 500g 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfsmlqUgK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7778963710",
+      "itemId": "29191887397"
+    },
+    {
+      "id": "ramen-ottogi-snack-200",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 스낵면 108g, 200개",
+      "brand": "오뚜기",
+      "price": 104000,
+      "priceText": "104,000원",
+      "unitPrice": "108g×200 · 100g당 481원",
+      "reviews": 128473,
+      "fit": "가볍게 끓여 먹는 오뚜기 스낵면 108g을 200개 한 상자로 사 두는 대용량 구성이에요.",
+      "con": "단점: 200개 대용량이라 보관 상자가 필요 · 패스: 20~40개 묶음을 원하면",
+      "link": "https://link.coupang.com/a/jLfsWYowPk",
+      "img": "img/ramen-ottogi-snack-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-ottogi-snack-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "라면",
+        "스낵면",
+        "200개"
+      ],
+      "band": "high",
+      "search": "오뚜기 스낵면 108g 200개",
+      "meta": "리뷰 128,473개 · 108g×200 · 100g당 481원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 스낵면 108g 200개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfsWYowPk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7774762479",
+      "itemId": "21342976451"
+    },
+    {
+      "id": "soysauce-sempio-jinf3-20",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "샘표 진간장 금F3, 500ml, 20개",
+      "brand": "샘표",
+      "price": 44300,
+      "priceText": "44,300원",
+      "unitPrice": "500ml×20 · 100ml당 443원",
+      "reviews": 122359,
+      "fit": "국과 무침, 조림 간을 고루 맞추는 샘표 진간장 금F3 500ml를 20개 묶음으로 쟁여 둬요.",
+      "con": "단점: 20병이라 보관 공간이 큼 · 패스: 1병 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLftB37mnY",
+      "img": "img/soysauce-sempio-jinf3-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/soysauce-sempio-jinf3-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "간장",
+        "샘표",
+        "500ml×20"
+      ],
+      "band": "mid",
+      "search": "샘표 진간장 금F3 500ml 20개",
+      "meta": "리뷰 122,359개 · 500ml×20 · 100ml당 443원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "샘표 진간장 금F3 500ml 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLftB37mnY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7235302196",
+      "itemId": "29193962219"
+    },
+    {
+      "id": "chilisauce-heyfong-sriracha-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "허이펑 스리라차 핫 칠리 시즈닝, 481g, 15개",
+      "brand": "허이펑",
+      "price": 120780,
+      "priceText": "120,780원",
+      "unitPrice": "481g×15 · 100g당 1,674원",
+      "reviews": 107276,
+      "fit": "매콤한 칠리 소스로 계란과 튀김, 볶음밥에 곁들이는 허이펑 스리라차 481g 15개 구성이에요.",
+      "con": "단점: 15병 대용량이라 매운맛이 부담되면 남음 · 패스: 1병만 맛보려면",
+      "link": "https://link.coupang.com/a/jLfuyBsxuS",
+      "img": "img/chilisauce-heyfong-sriracha-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/chilisauce-heyfong-sriracha-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스리라차",
+        "허이펑",
+        "481g×15"
+      ],
+      "band": "high",
+      "search": "허이펑 스리라차 핫 칠리 시즈닝 481g 15개",
+      "meta": "리뷰 107,276개 · 481g×15 · 100g당 1,674원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "허이펑 스리라차 481g 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfuyBsxuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7140861339",
+      "itemId": "29194791656"
+    },
+    {
+      "id": "snack-mongshel-original-64",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "몽쉘 오리지널 생크림 케이크 6p, 204g, 64개",
+      "brand": "몽쉘",
+      "price": 130210,
+      "priceText": "130,210원",
+      "unitPrice": "204g×64 · 10g당 100원",
+      "reviews": 77544,
+      "fit": "부드러운 생크림을 초코 케이크로 감싼 몽쉘 오리지널 6개입을 64박스로 쟁여 두는 대용량이에요.",
+      "con": "단점: 64박스라 가족이나 사무실이 아니면 남음 · 패스: 2~4박스만 필요하면",
+      "link": "https://link.coupang.com/a/jLfvcCtkjc",
+      "img": "img/snack-mongshel-original-64.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-mongshel-original-64.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "몽쉘",
+        "생크림",
+        "64개"
+      ],
+      "band": "high",
+      "search": "몽쉘 오리지널 생크림 케이크 204g 64개",
+      "meta": "리뷰 77,544개 · 204g×64 · 10g당 100원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몽쉘 오리지널 생크림 케이크 64개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfvcCtkjc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6408953895",
+      "itemId": "29198660348"
+    },
+    {
+      "id": "milk-mamiseoul-lowfat-900x4",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "맛있는우유GT 고소한 저지방우유, 900ml, 4개",
+      "brand": "맛있는우유GT",
+      "price": 8480,
+      "priceText": "8,480원",
+      "unitPrice": "900ml×4 · 100ml당 236원",
+      "reviews": 75783,
+      "fit": "부담 없이 마시는 맛있는우유GT 고소한 저지방 우유를 900ml 네 개로 담은 구성이에요.",
+      "con": "단점: 냉장 보관이라 유통기한 안에 마셔야 함 · 패스: 멸균우유를 원하면",
+      "link": "https://link.coupang.com/a/jLfvR6wvn2",
+      "img": "img/milk-mamiseoul-lowfat-900x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-mamiseoul-lowfat-900x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "우유",
+        "저지방",
+        "900ml×4"
+      ],
+      "band": "low",
+      "search": "맛있는우유GT 고소한 저지방우유 900ml 4개",
+      "meta": "리뷰 75,783개 · 900ml×4 · 100ml당 236원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "맛있는우유GT 저지방우유 900ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfvR6wvn2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1395024485",
+      "itemId": "19225636040"
+    },
+    {
+      "id": "pineapple-delmonte-800x6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "델몬트 파인애플, 800g, 6개",
+      "brand": "델몬트",
+      "price": 58680,
+      "priceText": "58,680원",
+      "unitPrice": "800g×6 · 100g당 1,223원",
+      "reviews": 68923,
+      "fit": "껍질을 벗겨 간식과 주스로 먹는 델몬트 파인애플 800g을 6개 묶음으로 담았어요.",
+      "con": "단점: 6개라 후숙과 보관을 챙겨야 함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfwPntf9o",
+      "img": "img/pineapple-delmonte-800x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/pineapple-delmonte-800x6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "파인애플",
+        "델몬트",
+        "800g×6"
+      ],
+      "band": "mid",
+      "search": "델몬트 파인애플 800g 6개",
+      "meta": "리뷰 68,923개 · 800g×6 · 100g당 1,223원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "델몬트 파인애플 800g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfwPntf9o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4321975731",
+      "itemId": "29609111613"
+    },
+    {
+      "id": "snack-lotte-buttercoconut-6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "롯데웰푸드 빠다코코낫, 100g, 6개",
+      "brand": "롯데웰푸드",
+      "price": 5300,
+      "priceText": "5,300원",
+      "unitPrice": "100g×6 · 10g당 88원",
+      "reviews": 48203,
+      "fit": "버터와 코코넛 향이 고소한 롯데웰푸드 빠다코코낫 비스킷을 100g 6개로 담은 구성이에요.",
+      "con": "단점: 6봉이라 간식으로 금방 떨어짐 · 패스: 20봉 이상 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLfxxUBkES",
+      "img": "img/snack-lotte-buttercoconut-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-lotte-buttercoconut-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "비스킷",
+        "빠다코코낫",
+        "6개"
+      ],
+      "band": "low",
+      "search": "롯데웰푸드 빠다코코낫 100g 6개",
+      "meta": "리뷰 48,203개 · 100g×6 · 10g당 88원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롯데웰푸드 빠다코코낫 100g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfxxUBkES",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "88361",
+      "itemId": "18042716368"
+    },
+    {
+      "id": "capsule-nespresso-starbucks-house-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "스타벅스 네스프레소 하우스블렌드 커피, 5.2g, 10개입, 15개",
+      "brand": "스타벅스",
+      "price": 89950,
+      "priceText": "89,950원",
+      "unitPrice": "10개입×15 · 10g당 1,153원",
+      "reviews": 60764,
+      "fit": "네스프레소 머신에 넣어 진한 에스프레소를 뽑는 스타벅스 하우스블렌드 캡슐 10개입 15박스예요.",
+      "con": "단점: 150캡슐 대량이라 유통기한을 확인해야 함 · 패스: 1~2박스를 원하면",
+      "link": "https://link.coupang.com/a/jLfyc3Ocgu",
+      "img": "img/capsule-nespresso-starbucks-house-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-nespresso-starbucks-house-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "스타벅스",
+        "네스프레소"
+      ],
+      "band": "high",
+      "search": "스타벅스 네스프레소 하우스블렌드 캡슐 10개입 15개",
+      "meta": "리뷰 60,764개 · 10개입×15 · 10g당 1,153원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스타벅스 네스프레소 하우스블렌드 캡슐 15박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfyc3Ocgu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "5387625549",
+      "itemId": "28694113560"
+    },
+    {
+      "id": "salmon-dongwon-smoked-140",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "동원 훈제연어 슬라이스 (냉동), 140g, 1개",
+      "brand": "동원",
+      "price": 9400,
+      "priceText": "9,400원",
+      "unitPrice": "140g · 1개 · 100g당 6,714원",
+      "reviews": 27050,
+      "fit": "샐러드와 덮밥에 바로 올려 먹는 동원 훈제연어 슬라이스 140g 냉동팩이에요.",
+      "con": "단점: 140g 한 팩이라 한 끼에 쓰면 금방 떨어짐 · 패스: 5팩 이상 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLfyTCQH2y",
+      "img": "img/salmon-dongwon-smoked-140.jpg",
+      "imgUrl": "https://harupick.github.io/img/salmon-dongwon-smoked-140.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "연어",
+        "훈제연어",
+        "140g"
+      ],
+      "band": "low",
+      "search": "동원 훈제연어 슬라이스 140g",
+      "meta": "리뷰 27,050개 · 140g · 1개 · 100g당 6,714원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "동원 훈제연어 슬라이스 140g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfyTCQH2y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1656825434",
+      "itemId": "24799286465"
+    },
+    {
+      "id": "peanutbutter-supernuts-crunch-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "슈퍼너츠 100% 땅콩버터 크런치, 460g, 5개",
+      "brand": "슈퍼너츠",
+      "price": 62000,
+      "priceText": "62,000원",
+      "unitPrice": "460g×5 · 100g당 2,696원",
+      "reviews": 40546,
+      "fit": "땅콩 100%로 만든 슈퍼너츠 크런치 땅콩버터를 460g 다섯 통으로 쟁여 두는 구성이에요.",
+      "con": "단점: 5통 2.3kg이라 유통기한 안에 다 먹어야 함 · 패스: 1통만 필요하면",
+      "link": "https://link.coupang.com/a/jLfA7m7YxE",
+      "img": "img/peanutbutter-supernuts-crunch-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/peanutbutter-supernuts-crunch-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "땅콩버터",
+        "슈퍼너츠",
+        "460g×5"
+      ],
+      "band": "mid",
+      "search": "슈퍼너츠 100% 땅콩버터 크런치 460g 5개",
+      "meta": "리뷰 40,546개 · 460g×5 · 100g당 2,696원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "슈퍼너츠 땅콩버터 크런치 460g 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfA7m7YxE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6775809414",
+      "itemId": "29191865330"
+    },
+    {
+      "id": "almond-baf-corn-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "바프 군옥수수맛 아몬드, 190g, 15개",
+      "brand": "바프",
+      "price": 55800,
+      "priceText": "55,800원",
+      "unitPrice": "190g×15 · 100g당 1,958원",
+      "reviews": 13516,
+      "fit": "고소한 군옥수수맛을 입힌 아몬드를 190g 15봉으로 나눠 둔 바프 견과 간식이에요.",
+      "con": "단점: 가공 견과라 당과 열량이 높은 편 · 패스: 무염 생아몬드를 원하면",
+      "link": "https://link.coupang.com/a/jLfBOZ9nQy",
+      "img": "img/almond-baf-corn-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/almond-baf-corn-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아몬드",
+        "바프",
+        "15봉"
+      ],
+      "band": "mid",
+      "search": "바프 군옥수수맛 아몬드 190g 15개",
+      "meta": "리뷰 13,516개 · 190g×15 · 100g당 1,958원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바프 군옥수수맛 아몬드 15봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfBOZ9nQy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6875502272",
+      "itemId": "29193401677"
+    },
+    {
+      "id": "noodle-pulmuone-jjolmyeon-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "풀무원 새콤달콤 생쫄면 4인, 920g, 5개",
+      "brand": "풀무원",
+      "price": 38700,
+      "priceText": "38,700원",
+      "unitPrice": "920g×5 · 100g당 841원",
+      "reviews": 28800,
+      "fit": "삶아서 양념에 비벼 먹는 풀무원 새콤달콤 생쫄면 4인분을 5봉으로 담은 구성이에요.",
+      "con": "단점: 20인분 대용량이라 냉장 보관이 필요 · 패스: 1~2봉만 필요하면",
+      "link": "https://link.coupang.com/a/jLfEbPLOmW",
+      "img": "img/noodle-pulmuone-jjolmyeon-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/noodle-pulmuone-jjolmyeon-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쫄면",
+        "풀무원",
+        "920g×5"
+      ],
+      "band": "mid",
+      "search": "풀무원 새콤달콤 생쫄면 4인 920g 5개",
+      "meta": "리뷰 28,800개 · 920g×5 · 100g당 841원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "풀무원 새콤달콤 생쫄면 4인 5봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfEbPLOmW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "276993612",
+      "itemId": "19224752460"
+    },
+    {
+      "id": "vinegar-ottogi-brewed-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 양조 식초, 1.5L, 5개",
+      "brand": "오뚜기",
+      "price": 9580,
+      "priceText": "9,580원",
+      "unitPrice": "1.5L×5 · 10ml당 13원",
+      "reviews": 36654,
+      "fit": "초무침과 김밥밥, 청소까지 두루 쓰는 오뚜기 양조 식초 1.5L를 5병으로 담았어요.",
+      "con": "단점: 7.5L 대용량이라 1인 가구엔 오래 걸림 · 패스: 1병만 필요하면",
+      "link": "https://link.coupang.com/a/jLfEXbibUO",
+      "img": "img/vinegar-ottogi-brewed-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/vinegar-ottogi-brewed-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "식초",
+        "오뚜기",
+        "1.5L×5"
+      ],
+      "band": "low",
+      "search": "오뚜기 양조 식초 1.5L 5개",
+      "meta": "리뷰 36,654개 · 1.5L×5 · 10ml당 13원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 양조 식초 1.5L 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfEXbibUO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8739447038",
+      "itemId": "16960447"
+    },
+    {
+      "id": "eyeliner-lilybyred-star-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "릴리바이레드 스태리아이즈 나인투나인 젤아이라이너 0.5g, 06 매트블랙, 2개",
+      "brand": "릴리바이레드",
+      "price": 9200,
+      "priceText": "9,200원",
+      "unitPrice": "0.5g×2 · 1개당 4,600원",
+      "reviews": 12850,
+      "fit": "눈매를 또렷하게 그려 주는 릴리바이레드 스태리아이즈 나인투나인 젤 아이라이너 06 매트블랙 2개예요.",
+      "con": "단점: 매트블랙 한 색상 2개라 다른 컬러는 못 고름 · 패스: 여러 색을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfG2dCBwW",
+      "img": "img/eyeliner-lilybyred-star-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-lilybyred-star-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이라이너",
+        "릴리바이레드",
+        "매트블랙"
+      ],
+      "band": "low",
+      "search": "릴리바이레드 스태리아이즈 나인투나인 젤아이라이너 06매트블랙 2개",
+      "meta": "리뷰 12,850개 · 0.5g×2 · 1개당 4,600원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "릴리바이레드 스태리아이즈 젤아이라이너 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfG2dCBwW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "19960013",
+      "itemId": "19176166153"
+    },
+    {
+      "id": "eyeliner-lilybyred-survival-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "릴리바이레드 나인투나인 서바이벌 펜라이너 0.6g, 02매트브라운, 3개",
+      "brand": "릴리바이레드",
+      "price": 17910,
+      "priceText": "17,910원",
+      "unitPrice": "0.6g×3 · 1개당 5,970원",
+      "reviews": 13083,
+      "fit": "땀과 눈물에 번짐이 적은 릴리바이레드 나인투나인 서바이벌 펜라이너 02 매트브라운 3개예요.",
+      "con": "단점: 02 매트브라운 한 색 3개라 다른 색은 못 고름 · 패스: 색상을 골라 사고 싶으면",
+      "link": "https://link.coupang.com/a/jLfJzolGp2",
+      "img": "img/eyeliner-lilybyred-survival-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-lilybyred-survival-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "펜라이너",
+        "릴리바이레드",
+        "매트브라운"
+      ],
+      "band": "low",
+      "search": "릴리바이레드 나인투나인 서바이벌 펜라이너 02매트브라운 3개",
+      "meta": "리뷰 13,083개 · 0.6g×3 · 1개당 5,970원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "릴리바이레드 나인투나인 서바이벌 펜라이너 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfJzolGp2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8502550545",
+      "itemId": "19167044585"
+    },
+    {
+      "id": "peelinggel-paulmedison-pantella-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "폴메디슨 판텔라 필링 젤, 155ml, 3개",
+      "brand": "폴메디슨",
+      "price": 15600,
+      "priceText": "15,600원",
+      "unitPrice": "155ml×3 · 10ml당 335원",
+      "reviews": 16637,
+      "fit": "각질을 부드럽게 밀어 내는 폴메디슨 판텔라 필링 젤 155ml를 3개로 담은 구성이에요.",
+      "con": "단점: 3개라 자주 쓰지 않으면 오래 걸림 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfKldWQ8a",
+      "img": "img/peelinggel-paulmedison-pantella-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/peelinggel-paulmedison-pantella-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "필링젤",
+        "폴메디슨",
+        "155ml×3"
+      ],
+      "band": "low",
+      "search": "폴메디슨 판텔라 필링 젤 155ml 3개",
+      "meta": "리뷰 16,637개 · 155ml×3 · 10ml당 335원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "폴메디슨 판텔라 필링 젤 155ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfKldWQ8a",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6443981414",
+      "itemId": "6446010513"
+    },
+    {
+      "id": "suncream-ahc-masters-patch-4p",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "AHC 마스터즈 프로 패치 + 아쿠아 리치 선크림 SPF50+ PA++++ 4p, 8g, 1개",
+      "brand": "AHC",
+      "price": 11370,
+      "priceText": "11,370원",
+      "unitPrice": "8g×4p · 10g당 14,213원",
+      "reviews": 8803,
+      "fit": "눈가에 붙이는 AHC 마스터즈 프로 패치와 아쿠아 리치 선크림 SPF50+를 8g 4개입으로 함께 담은 세트예요.",
+      "con": "단점: 8g 4개 소용량이라 오래 쓰기엔 적음 · 패스: 정품 선크림을 원하면",
+      "link": "https://link.coupang.com/a/jLfK1PRo0y",
+      "img": "img/suncream-ahc-masters-patch-4p.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-ahc-masters-patch-4p.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "AHC",
+        "패치"
+      ],
+      "band": "low",
+      "search": "AHC 마스터즈 프로 패치 아쿠아 리치 선크림 4p",
+      "meta": "리뷰 8,803개 · 8g×4p · 10g당 14,213원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "AHC 마스터즈 프로 패치 선크림 4p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfK1PRo0y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7260513907",
+      "itemId": "18492116529"
+    },
+    {
+      "id": "menlotion-ahc-onlyformen-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "AHC 온리포맨 로션, 150ml, 2개",
+      "brand": "AHC",
+      "price": 19370,
+      "priceText": "19,370원",
+      "unitPrice": "150ml×2 · 100ml당 6,457원",
+      "reviews": 5933,
+      "fit": "남성 피부에 간편하게 바르는 AHC 온리포맨 로션 150ml를 두 병으로 담은 구성이에요.",
+      "con": "단점: 토너 없이 로션만이라 건성 피부엔 보습이 부족할 수 있음 · 패스: 2종 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLfLV0fwpo",
+      "img": "img/menlotion-ahc-onlyformen-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/menlotion-ahc-onlyformen-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "남성로션",
+        "AHC",
+        "150ml×2"
+      ],
+      "band": "low",
+      "search": "AHC 온리포맨 로션 150ml 2개",
+      "meta": "리뷰 5,933개 · 150ml×2 · 100ml당 6,457원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "AHC 온리포맨 로션 150ml 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfLV0fwpo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7057956000",
+      "itemId": "19166818133"
+    },
+    {
+      "id": "eyeliner-bbia-lastauto-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "삐아 라스트 오토 젤 아이라이너 0.3g, 03로즈브라운, 4개",
+      "brand": "삐아",
+      "price": 20160,
+      "priceText": "20,160원",
+      "unitPrice": "0.3g×4 · 1개당 5,040원",
+      "reviews": 30771,
+      "fit": "부드러운 발림으로 눈매를 마무리하는 삐아 라스트 오토 젤 아이라이너 03 로즈브라운 4개예요.",
+      "con": "단점: 로즈브라운 한 색 4개라 다른 컬러는 못 고름 · 패스: 블랙·브라운을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfMEn7qNw",
+      "img": "img/eyeliner-bbia-lastauto-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-bbia-lastauto-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이라이너",
+        "삐아",
+        "로즈브라운"
+      ],
+      "band": "mid",
+      "search": "삐아 라스트 오토 젤 아이라이너 03로즈브라운 4개",
+      "meta": "리뷰 30,771개 · 0.3g×4 · 1개당 5,040원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삐아 라스트 오토 젤 아이라이너 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfMEn7qNw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7243674728",
+      "itemId": "19176495026"
+    },
+    {
+      "id": "concealer-luna-longstay-5",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "루나 롱래스팅 팁 컨실러 커버핏 EX 6.5g, 5개, 브라이트너",
+      "brand": "루나",
+      "price": 46650,
+      "priceText": "46,650원",
+      "unitPrice": "6.5g×5 · 10g당 14,354원",
+      "reviews": 46922,
+      "fit": "잡티와 다크서클을 커버하는 루나 롱래스팅 팁 컨실러 커버핏 EX 브라이트너를 5개로 담았어요.",
+      "con": "단점: 브라이트너 한 색 5개라 피부톤이 어두우면 맞지 않음 · 패스: 호수를 골라 사고 싶으면",
+      "link": "https://link.coupang.com/a/jLfNo25k0O",
+      "img": "img/concealer-luna-longstay-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/concealer-luna-longstay-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컨실러",
+        "루나",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "루나 롱래스팅 팁 컨실러 커버핏 EX 6.5g 5개 브라이트너",
+      "meta": "리뷰 46,922개 · 6.5g×5 · 10g당 14,354원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "루나 롱래스팅 팁 컨실러 커버핏 EX 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfNo25k0O",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8582751743",
+      "itemId": "20315228738"
+    },
+    {
+      "id": "eyeshadow-romand-betterdan-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "롬앤 베러 댄 아이즈 아이팔레트, M01말린애플블라썸, 3개",
+      "brand": "롬앤",
+      "price": 33420,
+      "priceText": "33,420원",
+      "unitPrice": "1개당 11,140원 · 3개",
+      "reviews": 19139,
+      "fit": "데일리 음영으로 눈가를 물들이는 롬앤 베러 댄 아이즈 아이팔레트 M01 말린애플블라썸 3개예요.",
+      "con": "단점: M01 한 컬러 3개라 쿨톤·웜톤 취향이 갈림 · 패스: 다른 컬러를 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfOaayJc4",
+      "img": "img/eyeshadow-romand-betterdan-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeshadow-romand-betterdan-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이팔레트",
+        "롬앤",
+        "M01"
+      ],
+      "band": "mid",
+      "search": "롬앤 베러 댄 아이즈 아이팔레트 M01 3개",
+      "meta": "리뷰 19,139개 · 1개당 11,140원 · 3개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롬앤 베러 댄 아이즈 아이팔레트 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfOaayJc4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "241376670",
+      "itemId": "19176681401"
+    },
+    {
+      "id": "haircolor-rien-heukmo-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "리엔 흑모비책 프로폴리스 담은 크림 염색제 새치용 12회분, 자연갈색, 2개",
+      "brand": "리엔",
+      "price": 31720,
+      "priceText": "31,720원",
+      "unitPrice": "12회분×2 · 10g당 330원",
+      "reviews": 20107,
+      "fit": "새치를 자연스럽게 덮는 리엔 흑모비책 프로폴리스 크림 염색제 자연갈색 12회분을 2개로 담았어요.",
+      "con": "단점: 자연갈색 한 색 2세트라 색 선택이 제한됨 · 패스: 여러 색을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLfPh0Vhjo",
+      "img": "img/haircolor-rien-heukmo-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-rien-heukmo-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "새치염색",
+        "리엔",
+        "자연갈색"
+      ],
+      "band": "mid",
+      "search": "리엔 흑모비책 프로폴리스 크림 염색제 자연갈색 2개",
+      "meta": "리뷰 20,107개 · 12회분×2 · 10g당 330원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "리엔 흑모비책 프로폴리스 크림 염색제 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfPh0Vhjo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8421083648",
+      "itemId": "23715174415"
+    },
+    {
+      "id": "peelinggel-innisfree-greenbarley-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "이니스프리 청보리 마일드 필링젤, 120ml, 4개",
+      "brand": "이니스프리",
+      "price": 26520,
+      "priceText": "26,520원",
+      "unitPrice": "120ml×4 · 10ml당 553원",
+      "reviews": 13027,
+      "fit": "각질을 순하게 정돈하는 이니스프리 청보리 마일드 필링젤 120ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개 대용량이라 오래 쓰게 됨 · 패스: 1개만 써 보고 싶으면",
+      "link": "https://link.coupang.com/a/jLfP8Zhec8",
+      "img": "img/peelinggel-innisfree-greenbarley-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/peelinggel-innisfree-greenbarley-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "필링젤",
+        "이니스프리",
+        "120ml×4"
+      ],
+      "band": "mid",
+      "search": "이니스프리 청보리 마일드 필링젤 120ml 4개",
+      "meta": "리뷰 13,027개 · 120ml×4 · 10ml당 553원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이니스프리 청보리 마일드 필링젤 120ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfP8Zhec8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6579131396",
+      "itemId": "23007311030"
+    },
+    {
+      "id": "bodylotion-offon-keepcalm-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "오프온 킴 캄 앤드 모이스처 바디로션 플로럴 머스크향, 500ml, 2개",
+      "brand": "오프온",
+      "price": 44190,
+      "priceText": "44,190원",
+      "unitPrice": "500ml×2 · 100ml당 4,419원",
+      "reviews": 6125,
+      "fit": "샤워 후 은은한 플로럴 머스크 향을 남기는 오프온 킴 캄 앤드 모이스처 바디로션 500ml 2개예요.",
+      "con": "단점: 향이 은은하게 남아 향 민감자는 부담 · 패스: 무향 로션을 원하면",
+      "link": "https://link.coupang.com/a/jLfQVNQ21s",
+      "img": "img/bodylotion-offon-keepcalm-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bodylotion-offon-keepcalm-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바디로션",
+        "오프온",
+        "500ml×2"
+      ],
+      "band": "mid",
+      "search": "오프온 킴 캄 앤드 모이스처 바디로션 500ml 2개",
+      "meta": "리뷰 6,125개 · 500ml×2 · 100ml당 4,419원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오프온 킴 캄 앤드 모이스처 바디로션 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfQVNQ21s",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8300028291",
+      "itemId": "21762342777"
+    },
+    {
+      "id": "suncream-izanox-uvpro365-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "이자녹스 UV 선 프로 365 데일리 커버 SPF50+ PA+++, 70ml, 4개",
+      "brand": "이자녹스",
+      "price": 54920,
+      "priceText": "54,920원",
+      "unitPrice": "70ml×4 · 10ml당 1,961원",
+      "reviews": 8550,
+      "fit": "자외선을 막으며 피부톤을 가볍게 정돈하는 이자녹스 UV 선 프로 365 데일리 커버 70ml 4개예요.",
+      "con": "단점: 4개 대용량이라 유통기한을 확인해야 함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfRHfcmke",
+      "img": "img/suncream-izanox-uvpro365-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-izanox-uvpro365-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "이자녹스",
+        "70ml×4"
+      ],
+      "band": "mid",
+      "search": "이자녹스 UV 선 프로 365 데일리 커버 70ml 4개",
+      "meta": "리뷰 8,550개 · 70ml×4 · 10ml당 1,961원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이자녹스 UV 선 프로 365 데일리 커버 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfRHfcmke",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8217044805",
+      "itemId": "23951399626"
+    },
+    {
+      "id": "haircolor-loreal-excellence-10",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "로레알파리 엑셀랑스 크림 염색약 빗캡형, 5호 라이트 브라운, 10개",
+      "brand": "로레알파리",
+      "price": 100910,
+      "priceText": "100,910원",
+      "unitPrice": "10개 · 10ml당 841원",
+      "reviews": 76830,
+      "fit": "빗으로 빗어 바르는 로레알파리 엑셀랑스 빗캡형 염색약 5호 라이트 브라운을 10개로 담았어요.",
+      "con": "단점: 5호 한 색 10개라 다른 색은 못 고름 · 패스: 2~3개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfSIojNVQ",
+      "img": "img/haircolor-loreal-excellence-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-loreal-excellence-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "염색약",
+        "로레알파리",
+        "5호"
+      ],
+      "band": "high",
+      "search": "로레알파리 엑셀랑스 크림 염색약 빗캡형 5호 10개",
+      "meta": "리뷰 76,830개 · 10개 · 10ml당 841원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로레알파리 엑셀랑스 빗캡형 염색약 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfSIojNVQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9860856123",
+      "itemId": "27240244670"
+    },
+    {
+      "id": "suncream-thefaceshop-power-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "더페이스샵 파워 롱래스팅 선크림 SPF50+ PA+++, 80ml, 6개",
+      "brand": "더페이스샵",
+      "price": 88320,
+      "priceText": "88,320원",
+      "unitPrice": "80ml×6 · 10ml당 1,840원",
+      "reviews": 17005,
+      "fit": "오래 지속되는 자외선 차단을 노린 더페이스샵 파워 롱래스팅 선크림 80ml를 6개로 담았어요.",
+      "con": "단점: 6개 대용량이라 1인 가구엔 오래 걸림 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfTqbvYey",
+      "img": "img/suncream-thefaceshop-power-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-thefaceshop-power-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "더페이스샵",
+        "80ml×6"
+      ],
+      "band": "high",
+      "search": "더페이스샵 파워 롱래스팅 선크림 80ml 6개",
+      "meta": "리뷰 17,005개 · 80ml×6 · 10ml당 1,840원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더페이스샵 파워 롱래스팅 선크림 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfTqbvYey",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9304102905",
+      "itemId": "23951355350"
+    },
+    {
+      "id": "capsule-dolcegusto-starbucks-espresso-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "돌체구스토 스타벅스 에스프레소 로스트 캡슐커피, 5.5g, 12개입, 3개",
+      "brand": "돌체구스토",
+      "price": 24470,
+      "priceText": "24,470원",
+      "unitPrice": "12개입×3 · 10g당 1,236원",
+      "reviews": 24895,
+      "fit": "돌체구스토 머신에 넣어 진한 스타벅스 에스프레소를 뽑는 12개입 캡슐 3박스예요.",
+      "con": "단점: 돌체구스토 전용이라 다른 머신엔 안 맞음 · 패스: 네스프레소 호환을 원하면",
+      "link": "https://link.coupang.com/a/jLfWoQ6F1E",
+      "img": "img/capsule-dolcegusto-starbucks-espresso-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-dolcegusto-starbucks-espresso-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "돌체구스토",
+        "스타벅스"
+      ],
+      "band": "mid",
+      "search": "돌체구스토 스타벅스 에스프레소 로스트 캡슐 12개입 3개",
+      "meta": "리뷰 24,895개 · 12개입×3 · 10g당 1,236원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "돌체구스토 스타벅스 에스프레소 로스트 캡슐 3박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfWoQ6F1E",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "343892348",
+      "itemId": "23941724040"
+    },
+    {
+      "id": "capsule-illy-classico-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "일리 클래식 로스트 클라시코 캡슐커피, 6.7g, 21개입, 2개",
+      "brand": "일리",
+      "price": 25300,
+      "priceText": "25,300원",
+      "unitPrice": "21개입×2 · 10g당 899원",
+      "reviews": 23099,
+      "fit": "균형 잡힌 클래식한 맛으로 마시는 일리 클라시코 캡슐커피 21개입을 두 박스로 담은 구성이에요.",
+      "con": "단점: 캡슐 규격을 일리 호환 머신에 맞춰 확인해야 함 · 패스: 스틱 커피를 원하면",
+      "link": "https://link.coupang.com/a/jLfXneg0iq",
+      "img": "img/capsule-illy-classico-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-illy-classico-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "일리",
+        "클라시코"
+      ],
+      "band": "mid",
+      "search": "일리 클래식 로스트 클라시코 캡슐커피 21개입 2개",
+      "meta": "리뷰 23,099개 · 21개입×2 · 10g당 899원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "일리 클라시코 캡슐커피 2박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfXneg0iq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9128493548",
+      "itemId": "29069463434"
+    },
+    {
+      "id": "capsule-dolcegusto-iceamericano-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "돌체구스토 아이스 아메리카노 캡슐커피, 6.3g, 12개입, 2개",
+      "brand": "돌체구스토",
+      "price": 14230,
+      "priceText": "14,230원",
+      "unitPrice": "12개입×2 · 10g당 941원",
+      "reviews": 16106,
+      "fit": "얼음만 담으면 시원한 아이스 아메리카노가 되는 돌체구스토 캡슐 12개입 2박스예요.",
+      "con": "단점: 돌체구스토 전용 캡슐이라 다른 머신엔 안 맞음 · 패스: 핫 아메리카노를 원하면",
+      "link": "https://link.coupang.com/a/jLfX97Q0g8",
+      "img": "img/capsule-dolcegusto-iceamericano-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-dolcegusto-iceamericano-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "돌체구스토",
+        "아이스"
+      ],
+      "band": "low",
+      "search": "돌체구스토 아이스 아메리카노 캡슐커피 12개입 2개",
+      "meta": "리뷰 16,106개 · 12개입×2 · 10g당 941원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "돌체구스토 아이스 아메리카노 캡슐 2박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfX97Q0g8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8002969146",
+      "itemId": "25320188639"
+    },
+    {
+      "id": "capsule-kanu-bolddark-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "카누 볼드 다크 로스트 네스프레소 호환 캡슐 커피, 5.7g, 10개입, 2개",
+      "brand": "카누",
+      "price": 11250,
+      "priceText": "11,250원",
+      "unitPrice": "10개입×2 · 10g당 987원",
+      "reviews": 5034,
+      "fit": "네스프레소 머신에 넣어 진하고 묵직한 카누 볼드 다크 로스트 캡슐 10개입 2박스예요.",
+      "con": "단점: 네스프레소 오리지널 호환이라 버츄오엔 안 맞음 · 패스: 돌체구스토 캡슐을 원하면",
+      "link": "https://link.coupang.com/a/jLfYXUfk2S",
+      "img": "img/capsule-kanu-bolddark-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-kanu-bolddark-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "카누",
+        "네스프레소"
+      ],
+      "band": "low",
+      "search": "카누 볼드 다크 로스트 네스프레소 호환 캡슐 10개입 2개",
+      "meta": "리뷰 5,034개 · 10개입×2 · 10g당 987원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "카누 볼드 다크 로스트 캡슐 2박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfYXUfk2S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7224697049",
+      "itemId": "18624933559"
+    },
+    {
+      "id": "cuttingboard-komex-color-green",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "코멕스 업소용 컬러 위생도마, 녹색, 1개",
+      "brand": "코멕스",
+      "price": 22260,
+      "priceText": "22,260원",
+      "unitPrice": "녹색 · 1개",
+      "reviews": 8789,
+      "fit": "야채와 고기 도마를 색으로 나눠 쓰는 코멕스 업소용 컬러 위생도마 녹색이에요.",
+      "con": "단점: 1개라 다른 재료와 구분해 쓰려면 추가 구매 필요 · 패스: 세트 도마를 원하면",
+      "link": "https://link.coupang.com/a/jLfZHYyWGa",
+      "img": "img/cuttingboard-komex-color-green.jpg",
+      "imgUrl": "https://harupick.github.io/img/cuttingboard-komex-color-green.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "도마",
+        "코멕스",
+        "녹색"
+      ],
+      "band": "mid",
+      "search": "코멕스 업소용 컬러 위생도마 녹색",
+      "meta": "리뷰 8,789개 · 녹색 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멕스 업소용 컬러 위생도마 녹색",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfZHYyWGa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8816496194",
+      "itemId": "392386545"
+    },
+    {
+      "id": "cuttingboard-modori-clean-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "모도리 깔끔 도마, 쿨그레이, 2개",
+      "brand": "모도리",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": "쿨그레이 · 2개 · 1개당 9,950원",
+      "reviews": 5012,
+      "fit": "칼집이 잘 나지 않는 모도리 깔끔 도마를 쿨그레이 두 개로 담은 구성이에요.",
+      "con": "단점: 2개라 도마 자리가 부족하면 추가 구매 필요 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLf0LAlMzY",
+      "img": "img/cuttingboard-modori-clean-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/cuttingboard-modori-clean-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "도마",
+        "모도리",
+        "2개"
+      ],
+      "band": "low",
+      "search": "모도리 깔끔 도마 쿨그레이 2개",
+      "meta": "리뷰 5,012개 · 쿨그레이 · 2개 · 1개당 9,950원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모도리 깔끔 도마 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf0LAlMzY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6872309013",
+      "itemId": "29200606757"
+    },
+    {
+      "id": "banchan-praca-3section",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "프라카 폴란드풍 원형 3절 나눔 찬통, 피오니아, 1개",
+      "brand": "프라카",
+      "price": 8720,
+      "priceText": "8,720원",
+      "unitPrice": "피오니아 · 1개",
+      "reviews": 4179,
+      "fit": "반찬 세 가지를 한 그릇에 나눠 담는 프라카 폴란드풍 원형 3절 나눔 찬통 피오니아예요.",
+      "con": "단점: 1개라 반찬 종류가 많으면 부족함 · 패스: 2개 이상 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLf1ANUXSu",
+      "img": "img/banchan-praca-3section.jpg",
+      "imgUrl": "https://harupick.github.io/img/banchan-praca-3section.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "찬통",
+        "프라카",
+        "3절"
+      ],
+      "band": "low",
+      "search": "프라카 폴란드풍 원형 3절 나눔 찬통 피오니아",
+      "meta": "리뷰 4,179개 · 피오니아 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "프라카 3절 나눔 찬통 피오니아",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf1ANUXSu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8610712850",
+      "itemId": "24974430760"
+    },
+    {
+      "id": "cutlery-tealhouse-stainless-blue",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "틸하우스 무소음 스테인리스304 수저 세트, 블루, 숟가락 + 젓가락 + 수저케이스, 1세트",
+      "brand": "틸하우스",
+      "price": 4140,
+      "priceText": "4,140원",
+      "unitPrice": "블루 · 1세트 · 숟가락+젓가락+케이스",
+      "reviews": 3304,
+      "fit": "소리 없이 가방에 넣어 다니는 틸하우스 스테인리스304 수저 세트 블루예요.",
+      "con": "단점: 1세트라 집에서 쓰기엔 부족함 · 패스: 4인 수저세트를 원하면",
+      "link": "https://link.coupang.com/a/jLf2rQW8PI",
+      "img": "img/cutlery-tealhouse-stainless-blue.jpg",
+      "imgUrl": "https://harupick.github.io/img/cutlery-tealhouse-stainless-blue.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "수저세트",
+        "틸하우스",
+        "스테인리스"
+      ],
+      "band": "low",
+      "search": "틸하우스 무소음 스테인리스304 수저 세트 블루",
+      "meta": "리뷰 3,304개 · 블루 · 1세트 · 숟가락+젓가락+케이스 · 로켓배송 · 12/25 기준",
+      "imgAlt": "틸하우스 스테인리스 수저 세트 블루",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf2rQW8PI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "8941344512",
+      "itemId": "26147829040"
+    },
+    {
+      "id": "foodcontainer-locknlock-classic-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 클래식 직사각 밀폐찬통 HPL815D, 2개, 1.1L",
+      "brand": "락앤락",
+      "price": 5660,
+      "priceText": "5,660원",
+      "unitPrice": "1.1L · 2개 · 1세트당 2,830원",
+      "reviews": 2754,
+      "fit": "반찬과 식재료를 락앤락 클래식 직사각 밀폐찬통 1.1L 두 개에 담아 두는 구성이에요.",
+      "con": "단점: 2개라 반찬 종류가 많으면 추가 구매 필요 · 패스: 4개 이상 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLf3acYOs0",
+      "img": "img/foodcontainer-locknlock-classic-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/foodcontainer-locknlock-classic-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀폐용기",
+        "락앤락",
+        "1.1L"
+      ],
+      "band": "low",
+      "search": "락앤락 클래식 직사각 밀폐찬통 HPL815D 1.1L 2개",
+      "meta": "리뷰 2,754개 · 1.1L · 2개 · 1세트당 2,830원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 클래식 직사각 밀폐찬통 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf3acYOs0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7028006649",
+      "itemId": "17334235721"
+    },
+    {
+      "id": "pot-cookin-wood-ceramic-20",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
+      "brand": "쿠킨",
+      "price": 17370,
+      "priceText": "17,370원",
+      "unitPrice": "20cm · 그린 · 1개",
+      "reviews": 1996,
+      "fit": "라면과 두부찌개를 끓이기 좋은 쿠킨 인덕션 우드 세라믹 편수 냄비 20cm 그린이에요.",
+      "con": "단점: 20cm라 3~4인 국물 요리엔 작음 · 패스: 24cm 이상 양수냄비를 원하면",
+      "link": "https://link.coupang.com/a/jLf4gAYj12",
+      "img": "img/pot-cookin-wood-ceramic-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/pot-cookin-wood-ceramic-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "편수냄비",
+        "쿠킨",
+        "20cm"
+      ],
+      "band": "low",
+      "search": "쿠킨 인덕션 우드 세라믹 편수 냄비 20cm 그린",
+      "meta": "리뷰 1,996개 · 20cm · 그린 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쿠킨 인덕션 우드 세라믹 편수 냄비 20cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf4gAYj12",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6847585107",
+      "itemId": "16301541838"
+    },
+    {
+      "id": "fryingpan-chefwin-316-24",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "쉐프윈 인덕션 316 스테인레스 통5중 프라이팬, 24cm, 1개",
+      "brand": "쉐프윈",
+      "price": 86330,
+      "priceText": "86,330원",
+      "unitPrice": "24cm · 통5중 · 1개",
+      "reviews": 1478,
+      "fit": "인덕션과 가스 모두에서 쓰는 쉐프윈 316 스테인레스 통5중 프라이팬 24cm예요.",
+      "con": "단점: 86,330원으로 일반 프라이팬보다 가격대가 높음 · 패스: 저가 프라이팬을 원하면",
+      "link": "https://link.coupang.com/a/jLf42DghVI",
+      "img": "img/fryingpan-chefwin-316-24.jpg",
+      "imgUrl": "https://harupick.github.io/img/fryingpan-chefwin-316-24.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "프라이팬",
+        "쉐프윈",
+        "316"
+      ],
+      "band": "high",
+      "search": "쉐프윈 인덕션 316 스테인레스 통5중 프라이팬 24cm",
+      "meta": "리뷰 1,478개 · 24cm · 통5중 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쉐프윈 316 통5중 프라이팬 24cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf42DghVI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4647963116",
+      "itemId": "18773683887"
+    },
+    {
+      "id": "kimchicontainer-easyfree-hwangto-12",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "이지앤프리 황토누름독 스마트 김치통 + 누름이, 2.6L, 12개",
+      "brand": "이지앤프리",
+      "price": 66000,
+      "priceText": "66,000원",
+      "unitPrice": "2.6L×12 · 1개당 5,500원",
+      "reviews": 1458,
+      "fit": "김치를 황토 누름독으로 눌러 담는 이지앤프리 스마트 김치통 2.6L를 12개로 담았어요.",
+      "con": "단점: 12개 대용량이라 김치를 많이 담그는 집에 맞음 · 패스: 1~2개를 원하면",
+      "link": "https://link.coupang.com/a/jLf5RuF0cm",
+      "img": "img/kimchicontainer-easyfree-hwangto-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/kimchicontainer-easyfree-hwangto-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "김치통",
+        "이지앤프리",
+        "2.6L"
+      ],
+      "band": "high",
+      "search": "이지앤프리 황토누름독 스마트 김치통 2.6L 12개",
+      "meta": "리뷰 1,458개 · 2.6L×12 · 1개당 5,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이지앤프리 황토누름독 스마트 김치통 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf5RuF0cm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "6847694244",
+      "itemId": "29200854809"
+    },
+    {
+      "id": "catfood-cattizen-alllife-5x2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "캣티즌 전연령 고양이 올라이프 건식사료, 닭, 5kg, 2개",
+      "brand": "캣티즌",
+      "price": 23900,
+      "priceText": "23,900원",
+      "unitPrice": "5kg×2 · 100g당 239원",
+      "reviews": 9873,
+      "fit": "전연령 고양이에게 급여하는 캣티즌 올라이프 닭 건식사료를 5kg 두 봉으로 담았어요.",
+      "con": "단점: 10kg 대용량이라 한 마리 가구엔 보관이 오래 걸림 · 패스: 1~2kg 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLf6B7CFHw",
+      "img": "img/catfood-cattizen-alllife-5x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/catfood-cattizen-alllife-5x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이사료",
+        "캣티즌",
+        "5kg×2"
+      ],
+      "band": "mid",
+      "search": "캣티즌 전연령 고양이 올라이프 건식사료 닭 5kg 2개",
+      "meta": "리뷰 9,873개 · 5kg×2 · 100g당 239원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "캣티즌 올라이프 고양이 사료 5kg 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf6B7CFHw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "196397136",
+      "itemId": "19790203637"
+    },
+    {
+      "id": "catfood-naturalbalance-ultra-68",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
+      "brand": "내추럴발란스",
+      "price": 83930,
+      "priceText": "83,930원",
+      "unitPrice": "6.8kg · 1개 · 100g당 1,234원",
+      "reviews": 14066,
+      "fit": "닭과 연어로 단백질을 채운 내추럴발란스 고양이 오리지날 울트라 레시피 6.8kg이에요.",
+      "con": "단점: 6.8kg 대용량이라 1~2마리 가구엔 오래 걸림 · 패스: 2kg 이하를 원하면",
+      "link": "https://link.coupang.com/a/jLf7Cc7YzI",
+      "img": "img/catfood-naturalbalance-ultra-68.jpg",
+      "imgUrl": "https://harupick.github.io/img/catfood-naturalbalance-ultra-68.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이사료",
+        "내추럴발란스",
+        "6.8kg"
+      ],
+      "band": "high",
+      "search": "내추럴발란스 고양이 오리지날 울트라 레시피 6.8kg",
+      "meta": "리뷰 14,066개 · 6.8kg · 1개 · 100g당 1,234원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "내추럴발란스 고양이 오리지날 울트라 6.8kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf7Cc7YzI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7093246964",
+      "itemId": "19442981381"
+    },
+    {
+      "id": "catsnack-sheba-melty-4",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "쉬바 고양이 멜티 파우치 간식 20p, 혼합맛(가다랑어와연어/시푸드믹스), 240g, 4개",
+      "brand": "쉬바",
+      "price": 32300,
+      "priceText": "32,300원",
+      "unitPrice": "240g×4 · 10g당 336원",
+      "reviews": 21254,
+      "fit": "고양이에게 가다랑어와 연어 맛 파우치를 20포씩 4봉으로 담은 쉬바 멜티 간식이에요.",
+      "con": "단점: 80포 대용량이라 냉장 보관과 유통기한을 챙겨야 함 · 패스: 소포장을 원하면",
+      "link": "https://link.coupang.com/a/jLf8wvz9pI",
+      "img": "img/catsnack-sheba-melty-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/catsnack-sheba-melty-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이간식",
+        "쉬바",
+        "파우치"
+      ],
+      "band": "mid",
+      "search": "쉬바 고양이 멜티 파우치 간식 20p 240g 4개",
+      "meta": "리뷰 21,254개 · 240g×4 · 10g당 336원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쉬바 고양이 멜티 파우치 간식 4봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf8wvz9pI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "234414223",
+      "itemId": "19790308707"
+    },
+    {
+      "id": "catsnack-healthymeo-salmon-2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "헬씨미요 고양이 간식, 연어, 50g, 2개",
+      "brand": "헬씨미요",
+      "price": 6370,
+      "priceText": "6,370원",
+      "unitPrice": "50g×2 · 10g당 637원",
+      "reviews": 9473,
+      "fit": "간식으로 살짝 얹어 주는 헬씨미요 고양이 연어 간식 50g 두 봉이에요.",
+      "con": "단점: 100g 소용량이라 여러 마리 가구엔 금방 떨어짐 · 패스: 대용량 파우치를 원하면",
+      "link": "https://link.coupang.com/a/jLf9ivX44i",
+      "img": "img/catsnack-healthymeo-salmon-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/catsnack-healthymeo-salmon-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이간식",
+        "헬씨미요",
+        "연어"
+      ],
+      "band": "low",
+      "search": "헬씨미요 고양이 간식 연어 50g 2개",
+      "meta": "리뷰 9,473개 · 50g×2 · 10g당 637원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "헬씨미요 고양이 연어 간식 2봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLf9ivX44i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "191663742",
+      "itemId": "19492050546"
+    },
+    {
+      "id": "dogfood-anf-soft-salmon-2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "ANF 전연령용 독 소프트사료, 연어, 1.2kg, 2개",
+      "brand": "ANF",
+      "price": 22300,
+      "priceText": "22,300원",
+      "unitPrice": "1.2kg×2 · 100g당 929원",
+      "reviews": 8651,
+      "fit": "연어로 만든 부드러운 소프트 사료를 전연령 강아지에게 급여하는 ANF 독 소프트사료 1.2kg 두 봉이에요.",
+      "con": "단점: 소프트 사료라 개봉 후 빠르게 급여해야 함 · 패스: 건식 사료를 원하면",
+      "link": "https://link.coupang.com/a/jLgbQS2jlI",
+      "img": "img/dogfood-anf-soft-salmon-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-anf-soft-salmon-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지사료",
+        "ANF",
+        "소프트사료"
+      ],
+      "band": "mid",
+      "search": "ANF 전연령용 독 소프트사료 연어 1.2kg 2개",
+      "meta": "리뷰 8,651개 · 1.2kg×2 · 100g당 929원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "ANF 독 소프트사료 연어 1.2kg 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgbQS2jlI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1831882833",
+      "itemId": "19790403831"
+    },
+    {
+      "id": "dogfood-naturalcore-eco2-7",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "네츄럴코어 전연령 강아지 에코2 하이포알러제닉 작은입자, 오리, 7kg, 1개",
+      "brand": "네츄럴코어",
+      "price": 60000,
+      "priceText": "60,000원",
+      "unitPrice": "7kg · 1개 · 100g당 857원",
+      "reviews": 5084,
+      "fit": "오리 고기로 알레르기 부담을 줄인 네츄럴코어 에코2 하이포알러제닉 작은입자 7kg이에요.",
+      "con": "단점: 7kg 대용량이라 소형견엔 오래 걸림 · 패스: 2kg 이하를 원하면",
+      "link": "https://link.coupang.com/a/jLgcHZYMwu",
+      "img": "img/dogfood-naturalcore-eco2-7.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-naturalcore-eco2-7.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지사료",
+        "네츄럴코어",
+        "오리"
+      ],
+      "band": "mid",
+      "search": "네츄럴코어 전연령 강아지 에코2 하이포알러제닉 오리 7kg",
+      "meta": "리뷰 5,084개 · 7kg · 1개 · 100g당 857원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "네츄럴코어 에코2 오리 강아지 사료 7kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgcHZYMwu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7689821776",
+      "itemId": "20562654622"
+    },
+    {
+      "id": "dogsnack-bkr-duck-2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "바이케이알 많이드시개 국내산 대용량 수제간식, 오리안심, 300g, 2개",
+      "brand": "바이케이알",
+      "price": 57000,
+      "priceText": "57,000원",
+      "unitPrice": "300g×2 · 10g당 950원",
+      "reviews": 15654,
+      "fit": "국내산 오리안심으로 만든 바이케이알 많이드시개 수제 강아지 간식을 300g 두 봉으로 담았어요.",
+      "con": "단점: 600g 대용량이라 개봉 후 냉장 보관이 필요 · 패스: 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLgdCUR0oe",
+      "img": "img/dogsnack-bkr-duck-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogsnack-bkr-duck-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지간식",
+        "바이케이알",
+        "오리안심"
+      ],
+      "band": "mid",
+      "search": "바이케이알 많이드시개 국내산 수제간식 오리안심 300g 2개",
+      "meta": "리뷰 15,654개 · 300g×2 · 10g당 950원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바이케이알 많이드시개 오리안심 간식 2봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgdCUR0oe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6038830091",
+      "itemId": "25238823454"
+    },
+    {
+      "id": "dogsnack-escadorosi-hwangtae-2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "에스카도로시 강아지 수제간식, 황태순살, 45g, 2개",
+      "brand": "에스카도로시",
+      "price": 10620,
+      "priceText": "10,620원",
+      "unitPrice": "45g×2 · 10g당 1,180원",
+      "reviews": 10402,
+      "fit": "기름에 튀기지 않고 말린 에스카도로시 강아지 황태순살 수제간식 45g 두 봉이에요.",
+      "con": "단점: 90g 소용량이라 훈련 간식으로 금방 떨어짐 · 패스: 300g 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLgelXpH2W",
+      "img": "img/dogsnack-escadorosi-hwangtae-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogsnack-escadorosi-hwangtae-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지간식",
+        "에스카도로시",
+        "황태"
+      ],
+      "band": "low",
+      "search": "에스카도로시 강아지 수제간식 황태순살 45g 2개",
+      "meta": "리뷰 10,402개 · 45g×2 · 10g당 1,180원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에스카도로시 강아지 황태순살 간식 2봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgelXpH2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8595862720",
+      "itemId": "349746920"
+    },
+    {
+      "id": "doggum-ggotte-chika-6",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "꼬뜨 강아지껌 덴탈껌 치카껌 스틱, 락토, 100g, 6개",
+      "brand": "꼬뜨",
+      "price": 22910,
+      "priceText": "22,910원",
+      "unitPrice": "100g×6 · 10g당 382원",
+      "reviews": 7495,
+      "fit": "양치 대신 씹어 주는 꼬뜨 강아지 치카껌 스틱 덴탈껌 락토를 100g 6개로 담았어요.",
+      "con": "단점: 스틱형이라 아주 소형견엔 크게 느껴질 수 있음 · 패스: 미니 사이즈를 원하면",
+      "link": "https://link.coupang.com/a/jLgfoRAU5A",
+      "img": "img/doggum-ggotte-chika-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/doggum-ggotte-chika-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "덴탈껌",
+        "꼬뜨",
+        "치카껌"
+      ],
+      "band": "mid",
+      "search": "꼬뜨 강아지껌 덴탈껌 치카껌 스틱 락토 100g 6개",
+      "meta": "리뷰 7,495개 · 100g×6 · 10g당 382원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "꼬뜨 강아지 치카껌 스틱 100g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgfoRAU5A",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "318064414",
+      "itemId": "20260994089"
+    },
+    {
+      "id": "petsupp-cocobrown-deodorizer-12",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "코코브라운 베이킹소다 애견탈취제 네추럴 라벤더향, 550ml, 12개",
+      "brand": "코코브라운",
+      "price": 45980,
+      "priceText": "45,980원",
+      "unitPrice": "550ml×12 · 10ml당 70원",
+      "reviews": 5317,
+      "fit": "배변패드와 방바닥 냄새를 베이킹소다로 잡는 코코브라운 애견탈취제 라벤더향 550ml 12개예요.",
+      "con": "단점: 12개 대용량이라 분무기 공간이 필요 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLggcc6way",
+      "img": "img/petsupp-cocobrown-deodorizer-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/petsupp-cocobrown-deodorizer-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "애견탈취제",
+        "코코브라운",
+        "라벤더"
+      ],
+      "band": "mid",
+      "search": "코코브라운 베이킹소다 애견탈취제 네추럴 라벤더향 550ml 12개",
+      "meta": "리뷰 5,317개 · 550ml×12 · 10ml당 70원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코브라운 베이킹소다 애견탈취제 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLggcc6way",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "3259528",
+      "itemId": "29198700712"
+    },
+    {
+      "id": "dogpad-bluepet-bosomi-160x3",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "블루펫 보솜이 강아지 배변패드 50g, 3개, 160개입",
+      "brand": "블루펫",
+      "price": 73220,
+      "priceText": "73,220원",
+      "unitPrice": "160매×3 · 1매당 153원",
+      "reviews": 4002,
+      "fit": "두꺼운 50g 패드로 실내 배변을 받아 주는 블루펫 보솜이 강아지 배변패드를 160매 3팩으로 담았어요.",
+      "con": "단점: 480매 대용량이라 보관 공간이 큼 · 패스: 50~100매만 필요하면",
+      "link": "https://link.coupang.com/a/jLggVKR58m",
+      "img": "img/dogpad-bluepet-bosomi-160x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogpad-bluepet-bosomi-160x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배변패드",
+        "블루펫",
+        "160매×3"
+      ],
+      "band": "high",
+      "search": "블루펫 보솜이 강아지 배변패드 50g 160개입 3개",
+      "meta": "리뷰 4,002개 · 160매×3 · 1매당 153원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "블루펫 보솜이 강아지 배변패드 160매 3팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLggVKR58m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8309081978",
+      "itemId": "28806023560"
+    },
+    {
+      "id": "balloon-neotex-260n-5",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "네오텍스 260N 요술풍선 100p, 스탠다드혼합, 5개",
+      "brand": "네오텍스",
+      "price": 35000,
+      "priceText": "35,000원",
+      "unitPrice": "100p×5 · 1개당 7,000원",
+      "reviews": 6666,
+      "fit": "생일과 파티 장식을 만드는 네오텍스 260N 요술풍선 100개를 5봉으로 담은 구성이에요.",
+      "con": "단점: 500개 대량이라 한두 번 파티엔 남음 · 패스: 1봉만 필요하면",
+      "link": "https://link.coupang.com/a/jLgjoGedZ6",
+      "img": "img/balloon-neotex-260n-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/balloon-neotex-260n-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "요술풍선",
+        "네오텍스",
+        "100p×5"
+      ],
+      "band": "mid",
+      "search": "네오텍스 260N 요술풍선 100p 스탠다드혼합 5개",
+      "meta": "리뷰 6,666개 · 100p×5 · 1개당 7,000원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "네오텍스 260N 요술풍선 100p 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgjoGedZ6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "61195544",
+      "itemId": "20063740505"
+    },
+    {
+      "id": "mechpencil-zebra-drafix-10",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "제브라 드라픽스 샤프, 0.3mm, 10개",
+      "brand": "제브라",
+      "price": 23820,
+      "priceText": "23,820원",
+      "unitPrice": "0.3mm · 10개 · 1개당 2,382원",
+      "reviews": 2630,
+      "fit": "가는 선을 그리는 제브라 드라픽스 샤프 0.3mm를 10개로 담은 필기류 묶음이에요.",
+      "con": "단점: 0.3mm 가는 심이라 필압이 세면 잘 부러짐 · 패스: 0.5mm를 원하면",
+      "link": "https://link.coupang.com/a/jLgj7xAYpw",
+      "img": "img/mechpencil-zebra-drafix-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/mechpencil-zebra-drafix-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "샤프",
+        "제브라",
+        "0.3mm"
+      ],
+      "band": "mid",
+      "search": "제브라 드라픽스 샤프 0.3mm 10개",
+      "meta": "리뷰 2,630개 · 0.3mm · 10개 · 1개당 2,382원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "제브라 드라픽스 샤프 0.3mm 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgj7xAYpw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1586086",
+      "itemId": "29438888115"
+    },
+    {
+      "id": "notebook-popofancy-math-16",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "포포팬시 열공 룰루랄라 수학노트, 화이트 + 블루 + 민트 + 옐로우, 16개입",
+      "brand": "포포팬시",
+      "price": 22110,
+      "priceText": "22,110원",
+      "unitPrice": "16개입 · 1개당 1,382원",
+      "reviews": 2639,
+      "fit": "수학 문제 풀이와 오답 정리에 쓰는 포포팬시 열공 룰루랄라 수학노트를 16개로 담았어요.",
+      "con": "단점: 16개 대량이라 한 학기 안에 다 쓰기 어려움 · 패스: 4~5개만 필요하면",
+      "link": "https://link.coupang.com/a/jLgkSc0SpU",
+      "img": "img/notebook-popofancy-math-16.jpg",
+      "imgUrl": "https://harupick.github.io/img/notebook-popofancy-math-16.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "수학노트",
+        "포포팬시",
+        "16개"
+      ],
+      "band": "mid",
+      "search": "포포팬시 열공 룰루랄라 수학노트 16개",
+      "meta": "리뷰 2,639개 · 16개입 · 1개당 1,382원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "포포팬시 열공 수학노트 16개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgkSc0SpU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "66720043",
+      "itemId": "25073321048"
+    },
+    {
+      "id": "bindingcover-hyundai-a4-300",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "현대오피스페이퍼프랜드 제본표지 비닐커버, 사선흑색, A4, 300개",
+      "brand": "현대오피스",
+      "price": 29700,
+      "priceText": "29,700원",
+      "unitPrice": "A4 · 300개 · 1매당 99원",
+      "reviews": 3422,
+      "fit": "제본한 리포트와 자료에 끼우는 현대오피스 제본표지 비닐커버 A4를 300매로 담았어요.",
+      "con": "단점: 300매 대량이라 제본할 양이 많지 않으면 남음 · 패스: 50~100매를 원하면",
+      "link": "https://link.coupang.com/a/jLglDw5ON2",
+      "img": "img/bindingcover-hyundai-a4-300.jpg",
+      "imgUrl": "https://harupick.github.io/img/bindingcover-hyundai-a4-300.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "제본표지",
+        "현대오피스",
+        "A4"
+      ],
+      "band": "mid",
+      "search": "현대오피스 제본표지 비닐커버 A4 300개",
+      "meta": "리뷰 3,422개 · A4 · 300개 · 1매당 99원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "현대오피스 제본표지 비닐커버 A4 300매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLglDw5ON2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1973638773",
+      "itemId": "29219085797"
+    },
+    {
+      "id": "pen-iconix-kakao-3color",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "아이콘스 카카오프렌즈 3색 볼펜 0.7mm 6p 세트, 혼합 색상, 1세트",
+      "brand": "아이콘스",
+      "price": 13500,
+      "priceText": "13,500원",
+      "unitPrice": "0.7mm · 3색 · 6자루",
+      "reviews": 1414,
+      "fit": "카카오프렌즈 캐릭터가 붙은 3색 볼펜 0.7mm를 6자루로 담은 아이콘스 세트예요.",
+      "con": "단점: 3색 기능이라 필기가 길면 금방 닳음 · 패스: 고급 젤펜을 원하면",
+      "link": "https://link.coupang.com/a/jLgmIUKRye",
+      "img": "img/pen-iconix-kakao-3color.jpg",
+      "imgUrl": "https://harupick.github.io/img/pen-iconix-kakao-3color.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "볼펜",
+        "카카오프렌즈",
+        "6p"
+      ],
+      "band": "low",
+      "search": "아이콘스 카카오프렌즈 3색 볼펜 0.7mm 6p",
+      "meta": "리뷰 1,414개 · 0.7mm · 3색 · 6자루 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이콘스 카카오프렌즈 3색 볼펜 6p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgmIUKRye",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "198166198",
+      "itemId": "571838593"
+    },
+    {
+      "id": "craft-amos-glassdeco-10",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "아모스 글라스데코 미니썬데코 중장비 만들기 세트, 혼합색상, 10개",
+      "brand": "아모스",
+      "price": 40500,
+      "priceText": "40,500원",
+      "unitPrice": "10개 · 1개당 4,050원",
+      "reviews": 1327,
+      "fit": "유리나 창문에 색을 칠해 떼어 내는 아모스 글라스데코 중장비 만들기 세트를 10개로 담았어요.",
+      "con": "단점: 10개 세트라 한두 번 놀고 나면 남음 · 패스: 1개만 사려면",
+      "link": "https://link.coupang.com/a/jLgnxu7Xoq",
+      "img": "img/craft-amos-glassdeco-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/craft-amos-glassdeco-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "글라스데코",
+        "아모스",
+        "10개"
+      ],
+      "band": "mid",
+      "search": "아모스 글라스데코 미니썬데코 중장비 만들기 세트 10개",
+      "meta": "리뷰 1,327개 · 10개 · 1개당 4,050원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아모스 글라스데코 중장비 세트 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgnxu7Xoq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "1353334673",
+      "itemId": "29198222568"
+    },
+    {
+      "id": "glue-3m-scotch-multipack-10",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "스카치 순간접착제 멀티팩 액상타입 + 젤타입 세트, 10세트",
+      "brand": "스카치",
+      "price": 79800,
+      "priceText": "79,800원",
+      "unitPrice": "10세트 · 1세트당 7,980원",
+      "reviews": 2922,
+      "fit": "집과 사무실에서 부러진 물건을 붙이는 스카치 순간접착제 액상+젤 멀티팩을 10세트로 담았어요.",
+      "con": "단점: 10세트 대량이라 한 가정에선 오래 남음 · 패스: 1~2세트만 필요하면",
+      "link": "https://link.coupang.com/a/jLgokVHYPI",
+      "img": "img/glue-3m-scotch-multipack-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/glue-3m-scotch-multipack-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "순간접착제",
+        "스카치",
+        "10세트"
+      ],
+      "band": "high",
+      "search": "스카치 순간접착제 멀티팩 액상 젤 세트 10세트",
+      "meta": "리뷰 2,922개 · 10세트 · 1세트당 7,980원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치 순간접착제 멀티팩 10세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgokVHYPI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7878506062",
+      "itemId": "29197548759"
+    },
+    {
+      "id": "clay-iclay-kids-pink-50",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "아이클레이 KIDS, 분홍, 80g, 50세트",
+      "brand": "아이클레이",
+      "price": 106250,
+      "priceText": "106,250원",
+      "unitPrice": "80g×50 · 1개당 2,125원",
+      "reviews": 2477,
+      "fit": "아이 미술 놀이와 공예에 쓰는 아이클레이 KIDS 분홍 80g을 50개로 담은 구성이에요.",
+      "con": "단점: 분홍 한 색 50개라 색 구성이 필요하면 불리함 · 패스: 여러 색 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLgo5Xb2B2",
+      "img": "img/clay-iclay-kids-pink-50.jpg",
+      "imgUrl": "https://harupick.github.io/img/clay-iclay-kids-pink-50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "클레이",
+        "아이클레이",
+        "50세트"
+      ],
+      "band": "high",
+      "search": "아이클레이 KIDS 분홍 80g 50세트",
+      "meta": "리뷰 2,477개 · 80g×50 · 1개당 2,125원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이클레이 KIDS 분홍 50세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgo5Xb2B2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "6530095805",
+      "itemId": "29320738235"
+    },
+    {
+      "id": "holder-chungwoon-lholder-9",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "청운 칼라칩 L홀더 A4 20p, 연두, 9개",
+      "brand": "청운",
+      "price": 26010,
+      "priceText": "26,010원",
+      "unitPrice": "A4 · 20p×9 · 1개당 2,890원",
+      "reviews": 1070,
+      "fit": "서류를 끼워 보관하는 청운 칼라칩 L홀더 A4 20매를 연두색 9개로 담은 사무용 묶음이에요.",
+      "con": "단점: 연두색 한 색 9권이라 분류 색이 필요하면 부족 · 패스: 여러 색을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLgp2zVBca",
+      "img": "img/holder-chungwoon-lholder-9.jpg",
+      "imgUrl": "https://harupick.github.io/img/holder-chungwoon-lholder-9.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "L홀더",
+        "청운",
+        "A4"
+      ],
+      "band": "mid",
+      "search": "청운 칼라칩 L홀더 A4 20p 연두 9개",
+      "meta": "리뷰 1,070개 · A4 · 20p×9 · 1개당 2,890원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "청운 칼라칩 L홀더 A4 연두 9개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgp2zVBca",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "36954942",
+      "itemId": "23836679247"
+    },
+    {
+      "id": "hdd-seagate-expansion-1tb",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치, 블랙",
+      "brand": "씨게이트",
+      "price": 147870,
+      "priceText": "147,870원",
+      "unitPrice": "1TB · 블랙 · 파우치 포함",
+      "reviews": 9999,
+      "fit": "노트북과 PC에 연결해 사진과 문서를 1TB로 담아 두는 씨게이트 Expansion 외장하드예요.",
+      "con": "단점: 1TB라 대용량 영상 백업엔 2TB 이상이 나음 · 패스: 2TB 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLgqQbKYFg",
+      "img": "img/hdd-seagate-expansion-1tb.jpg",
+      "imgUrl": "https://harupick.github.io/img/hdd-seagate-expansion-1tb.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "외장하드",
+        "씨게이트",
+        "1TB"
+      ],
+      "band": "high",
+      "search": "씨게이트 외장하드 Expansion 1TB STKM1000400",
+      "meta": "리뷰 9,999개 · 1TB · 블랙 · 파우치 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "씨게이트 Expansion 1TB 외장하드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgqQbKYFg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6120297837",
+      "itemId": "11597010608"
+    },
+    {
+      "id": "budscase-nuat-galaxy-3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "누아트 갤럭시 프레임 락 범퍼 케이스, 갤럭시 버즈4 / 버즈4 프로 / 버즈 온, 네이비, 3개",
+      "brand": "누아트",
+      "price": 24960,
+      "priceText": "24,960원",
+      "unitPrice": "3개 · 1개당 8,320원",
+      "reviews": 7758,
+      "fit": "갤럭시 버즈4와 버즈4 프로, 버즈 온에 끼우는 누아트 프레임 락 범퍼 케이스를 3개로 담았어요.",
+      "con": "단점: 버즈4 시리즈 전용이라 다른 이어폰엔 안 맞음 · 패스: 실리콘 케이스를 원하면",
+      "link": "https://link.coupang.com/a/jLgrywmEEe",
+      "img": "img/budscase-nuat-galaxy-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/budscase-nuat-galaxy-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "버즈케이스",
+        "누아트",
+        "3개"
+      ],
+      "band": "mid",
+      "search": "누아트 갤럭시 버즈4 프레임 락 범퍼 케이스 3개",
+      "meta": "리뷰 7,758개 · 3개 · 1개당 8,320원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "누아트 갤럭시 버즈4 범퍼 케이스 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgrywmEEe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9066466424",
+      "itemId": "29201689664"
+    },
+    {
+      "id": "usb-muvist-wavering-32x3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "뮤스트 웨이브링 USB메모리 WAVERING USB 로즈골드, 32GB, 3개",
+      "brand": "뮤스트",
+      "price": 32280,
+      "priceText": "32,280원",
+      "unitPrice": "32GB×3 · 1개당 10,760원",
+      "reviews": 6462,
+      "fit": "열쇠고리에 걸어 다니는 뮤스트 웨이브링 USB 메모리 32GB를 3개로 담은 구성이에요.",
+      "con": "단점: 32GB 3개라 영상 보관엔 용량이 부족 · 패스: 128GB 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLgsiqgWK4",
+      "img": "img/usb-muvist-wavering-32x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/usb-muvist-wavering-32x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "USB메모리",
+        "뮤스트",
+        "32GB"
+      ],
+      "band": "mid",
+      "search": "뮤스트 웨이브링 USB메모리 32GB 3개",
+      "meta": "리뷰 6,462개 · 32GB×3 · 1개당 10,760원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "뮤스트 웨이브링 USB 32GB 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgsiqgWK4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "324639828",
+      "itemId": "29202228001"
+    },
+    {
+      "id": "watchstrap-kantam-classic-metal",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "칸탐 갤럭시워치 클래식 메탈 스트랩, 티타늄, 1개",
+      "brand": "칸탐",
+      "price": 17010,
+      "priceText": "17,010원",
+      "unitPrice": "티타늄 · 1개",
+      "reviews": 4156,
+      "fit": "갤럭시워치 클래식에 끼워 스마트워치를 메탈 느낌으로 바꾸는 칸탐 티타늄 스트랩이에요.",
+      "con": "단점: 갤럭시워치 클래식 전용이라 다른 모델엔 안 맞음 · 패스: 실리콘 스트랩을 원하면",
+      "link": "https://link.coupang.com/a/jLgthOxnzx",
+      "img": "img/watchstrap-kantam-classic-metal.jpg",
+      "imgUrl": "https://harupick.github.io/img/watchstrap-kantam-classic-metal.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "워치스트랩",
+        "칸탐",
+        "티타늄"
+      ],
+      "band": "low",
+      "search": "칸탐 갤럭시워치 클래식 메탈 스트랩 티타늄",
+      "meta": "리뷰 4,156개 · 티타늄 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "칸탐 갤럭시워치 클래식 메탈 스트랩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgthOxnzx",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8847585334",
+      "itemId": "29019746563"
+    },
+    {
+      "id": "keyboard-qsen-mk450-set",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "큐센 무선 키보드 + 마우스 + 키스킨 세트, MK450, 화이트, 일반형",
+      "brand": "큐센",
+      "price": 18360,
+      "priceText": "18,360원",
+      "unitPrice": "MK450 · 화이트 · 세트",
+      "reviews": 3084,
+      "fit": "책상 정리를 줄이는 큐센 무선 키보드와 마우스, 키스킨을 한 세트로 담은 MK450 화이트예요.",
+      "con": "단점: 일반형이라 텐키리스보다 자리를 차지 · 패스: 슬림 텐키리스 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jLgt2Ja1qC",
+      "img": "img/keyboard-qsen-mk450-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-qsen-mk450-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선키보드",
+        "큐센",
+        "MK450"
+      ],
+      "band": "low",
+      "search": "큐센 무선 키보드 마우스 세트 MK450 화이트",
+      "meta": "리뷰 3,084개 · MK450 · 화이트 · 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "큐센 MK450 무선 키보드 마우스 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgt2Ja1qC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6713579162",
+      "itemId": "15594381321"
+    },
+    {
+      "id": "keyboard-cox-ck01-red",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드, 네이비, CK01NV(적축), 적축",
+      "brand": "COX",
+      "price": 22600,
+      "priceText": "22,600원",
+      "unitPrice": "CK01NV · 적축 · 네이비",
+      "reviews": 2454,
+      "fit": "조용한 적축과 사이드 RGB를 챙기는 COX CK01 기계식 게이밍 키보드 네이비예요.",
+      "con": "단점: 유선 전용이고 풀배열이라 책상 폭을 넓게 차지 · 패스: 무선 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jLguOlFxh6",
+      "img": "img/keyboard-cox-ck01-red.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-cox-ck01-red.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "기계식키보드",
+        "COX",
+        "적축"
+      ],
+      "band": "mid",
+      "search": "COX CK01 게이밍 기계식 키보드 적축 네이비",
+      "meta": "리뷰 2,454개 · CK01NV · 적축 · 네이비 · 로켓배송 · 12/25 기준",
+      "imgAlt": "COX CK01 기계식 키보드 적축",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLguOlFxh6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "5065431750",
+      "itemId": "6846271607"
+    },
+    {
+      "id": "lanadapter-iptime-u1g",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "ipTIME 노트북용 유선랜카드, U1G, 1개",
+      "brand": "ipTIME",
+      "price": 14420,
+      "priceText": "14,420원",
+      "unitPrice": "U1G · 유선 · 1개",
+      "reviews": 2741,
+      "fit": "Wi-Fi가 불안한 노트북에 유선 랜을 꽂아 주는 ipTIME U1G 랜카드예요.",
+      "con": "단점: 1Gbps까지라 2.5G 이상을 원하면 부족 · 패스: 무선 Wi-Fi를 원하면",
+      "link": "https://link.coupang.com/a/jLgvyuoLEy",
+      "img": "img/lanadapter-iptime-u1g.jpg",
+      "imgUrl": "https://harupick.github.io/img/lanadapter-iptime-u1g.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "랜카드",
+        "ipTIME",
+        "U1G"
+      ],
+      "band": "low",
+      "search": "ipTIME 노트북용 유선랜카드 U1G",
+      "meta": "리뷰 2,741개 · U1G · 유선 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "ipTIME U1G 유선랜카드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgvyuoLEy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1316144485",
+      "itemId": "2335001804"
+    },
+    {
+      "id": "speaker-jbl-flip7-purple",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "제이비엘 휴대용 캠핑 무선 블루투스 스피커, 퍼플, FLIP7",
+      "brand": "JBL",
+      "price": 119410,
+      "priceText": "119,410원",
+      "unitPrice": "FLIP7 · 퍼플 · 1개",
+      "reviews": 1049,
+      "fit": "캠핑과 물가에서 들고 다니는 JBL FLIP7 휴대용 블루투스 스피커 퍼플이에요.",
+      "con": "단점: 119,410원으로 가격대가 높고 소형 스피커보다 부피가 큼 · 패스: 5만원대를 원하면",
+      "link": "https://link.coupang.com/a/jLgwFyoUs8",
+      "img": "img/speaker-jbl-flip7-purple.jpg",
+      "imgUrl": "https://harupick.github.io/img/speaker-jbl-flip7-purple.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "블루투스스피커",
+        "JBL",
+        "FLIP7"
+      ],
+      "band": "high",
+      "search": "JBL FLIP7 휴대용 캠핑 무선 블루투스 스피커 퍼플",
+      "meta": "리뷰 1,049개 · FLIP7 · 퍼플 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "JBL FLIP7 블루투스 스피커 퍼플",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgwFyoUs8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8790132833",
+      "itemId": "25583561985"
+    },
+    {
+      "id": "foldingchair-jonglobal-backpack-16",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "존글로벌 접이식 폴딩의자 + 백팩, 레몬무지개, 16개",
+      "brand": "존글로벌",
+      "price": 86310,
+      "priceText": "86,310원",
+      "unitPrice": "16개 · 1개당 5,394원",
+      "reviews": 3639,
+      "fit": "낚시와 캠핑에 들고 가는 존글로벌 접이식 폴딩의자에 백팩을 더한 세트를 16개 묶음으로 담았어요.",
+      "con": "단점: 16개 대량이라 동호회·단체가 아니면 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLgyTEXw5I",
+      "img": "img/foldingchair-jonglobal-backpack-16.jpg",
+      "imgUrl": "https://harupick.github.io/img/foldingchair-jonglobal-backpack-16.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "폴딩의자",
+        "존글로벌",
+        "16개"
+      ],
+      "band": "high",
+      "search": "존글로벌 접이식 폴딩의자 백팩 레몬무지개 16개",
+      "meta": "리뷰 3,639개 · 16개 · 1개당 5,394원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "존글로벌 접이식 폴딩의자 백팩 세트 16개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgyTEXw5I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "7950214456",
+      "itemId": "29237588309"
+    },
+    {
+      "id": "yogamat-evafit-tpe-6mm",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "에바핏 TPE 파스텔 6mm 매트, 퍼플, 1개",
+      "brand": "에바핏",
+      "price": 13320,
+      "priceText": "13,320원",
+      "unitPrice": "6mm · 퍼플 · 1개",
+      "reviews": 2213,
+      "fit": "홈트 스트레칭에서 바닥을 부드럽게 받쳐 주는 에바핏 TPE 파스텔 요가매트 6mm 퍼플이에요.",
+      "con": "단점: 6mm TPE라 두꺼운 NBR보다 쿠션이 단단함 · 패스: 10mm 두꺼운 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLgzBiBV80",
+      "img": "img/yogamat-evafit-tpe-6mm.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogamat-evafit-tpe-6mm.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "요가매트",
+        "에바핏",
+        "6mm"
+      ],
+      "band": "low",
+      "search": "에바핏 TPE 파스텔 요가매트 6mm 퍼플",
+      "meta": "리뷰 2,213개 · 6mm · 퍼플 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에바핏 TPE 파스텔 요가매트 6mm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgzBiBV80",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4848459479",
+      "itemId": "6273885084"
+    },
+    {
+      "id": "ironcover-koma-km01",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "코마 아이언홀더 KM01, 혼합색상, 1개",
+      "brand": "코마",
+      "price": 17200,
+      "priceText": "17,200원",
+      "unitPrice": "혼합색상 · 1개",
+      "reviews": 2184,
+      "fit": "골프 클럽을 정리해 꽂아 두는 코마 아이언홀더 KM01이에요.",
+      "con": "단점: 아이언 정리용이라 우드·드라이버를 함께 꽂기엔 부족 · 패스: 풀 클럽 가방을 원하면",
+      "link": "https://link.coupang.com/a/jLgAySy3JQ",
+      "img": "img/ironcover-koma-km01.jpg",
+      "imgUrl": "https://harupick.github.io/img/ironcover-koma-km01.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "골프",
+        "아이언홀더",
+        "KM01"
+      ],
+      "band": "low",
+      "search": "코마 아이언홀더 KM01",
+      "meta": "리뷰 2,184개 · 혼합색상 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코마 아이언홀더 KM01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgAySy3JQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "191119804",
+      "itemId": "287721585"
+    },
+    {
+      "id": "fishingline-godforce-8braid-500x2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m, 혼합색상, 2개",
+      "brand": "갓포스",
+      "price": 44800,
+      "priceText": "44,800원",
+      "unitPrice": "500m×2 · 1개당 22,400원",
+      "reviews": 2055,
+      "fit": "민물과 바다에서 두루 쓰는 갓포스 다이니마 PE 8합사 낚싯줄 500m를 2개로 담았어요.",
+      "con": "단점: 500m 두 릴이라 한두 개 릴엔 남음 · 패스: 150m 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLgBj9LEQu",
+      "img": "img/fishingline-godforce-8braid-500x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/fishingline-godforce-8braid-500x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "낚싯줄",
+        "갓포스",
+        "8합사"
+      ],
+      "band": "mid",
+      "search": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m 2개",
+      "meta": "리뷰 2,055개 · 500m×2 · 1개당 22,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "갓포스 다이니마 PE 8합사 낚싯줄 500m 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgBj9LEQu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "7378413697",
+      "itemId": "29201780829"
+    },
+    {
+      "id": "sunglasses-oklens-xg300",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "오클랜즈 교체형 스포츠 선글라스 프레임 + 렌즈 5p 세트 XG300, 프레임(블랙 + 레드), 1개",
+      "brand": "오클랜즈",
+      "price": 27360,
+      "priceText": "27,360원",
+      "unitPrice": "XG300 · 프레임+렌즈 5p · 1개",
+      "reviews": 2437,
+      "fit": "러닝과 자전거, 낚시에서 빛을 줄이는 오클랜즈 교체형 스포츠 선글라스 XG300이에요.",
+      "con": "단점: 렌즈 5p를 직접 갈아 끼워야 해서 관리가 번거로움 · 패스: 일반 선글라스를 원하면",
+      "link": "https://link.coupang.com/a/jLgB5ysJGK",
+      "img": "img/sunglasses-oklens-xg300.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunglasses-oklens-xg300.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스포츠선글라스",
+        "오클랜즈",
+        "XG300"
+      ],
+      "band": "mid",
+      "search": "오클랜즈 교체형 스포츠 선글라스 프레임 렌즈 5p XG300",
+      "meta": "리뷰 2,437개 · XG300 · 프레임+렌즈 5p · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오클랜즈 교체형 스포츠 선글라스 XG300",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgB5ysJGK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "62321919",
+      "itemId": "212811231"
+    },
+    {
+      "id": "goggles-oklens-q350",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "오클랜즈 프리미엄 편광 고글 Q350, 블랙프레임 + 레드밀러렌즈, 1개",
+      "brand": "오클랜즈",
+      "price": 22800,
+      "priceText": "22,800원",
+      "unitPrice": "Q350 · 1개",
+      "reviews": 1219,
+      "fit": "자전거와 러닝, 낚시에서 눈부심을 줄이는 오클랜즈 프리미엄 편광 고글 Q350이에요.",
+      "con": "단점: 밀러 렌즈라 야간 주행엔 적합하지 않음 · 패스: 클리어 렌즈를 원하면",
+      "link": "https://link.coupang.com/a/jLgFRhBKZE",
+      "img": "img/goggles-oklens-q350.jpg",
+      "imgUrl": "https://harupick.github.io/img/goggles-oklens-q350.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고글",
+        "오클랜즈",
+        "편광"
+      ],
+      "band": "mid",
+      "search": "오클랜즈 프리미엄 편광 고글 Q350",
+      "meta": "리뷰 1,219개 · Q350 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오클랜즈 프리미엄 편광 고글 Q350",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgFRhBKZE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "1770923540",
+      "itemId": "3015313906"
+    },
+    {
+      "id": "helmet-wheelus-wh90-mint",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "휠러스 스케이드보드 헬멧 WH-90, 민트, 1개",
+      "brand": "휠러스",
+      "price": 23000,
+      "priceText": "23,000원",
+      "unitPrice": "WH-90 · 민트 · 1개",
+      "reviews": 3026,
+      "fit": "스케이트보드와 인라인을 탈 때 머리를 지키는 휠러스 스케이드보드 헬멧 WH-90 민트예요.",
+      "con": "단점: 사이즈 조절이 간단해 머리가 아주 큰 성인엔 작을 수 있음 · 패스: 성인용 자전거 헬멧을 원하면",
+      "link": "https://link.coupang.com/a/jLgGxgaEXQ",
+      "img": "img/helmet-wheelus-wh90-mint.jpg",
+      "imgUrl": "https://harupick.github.io/img/helmet-wheelus-wh90-mint.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헬멧",
+        "휠러스",
+        "민트"
+      ],
+      "band": "mid",
+      "search": "휠러스 스케이드보드 헬멧 WH-90 민트",
+      "meta": "리뷰 3,026개 · WH-90 · 민트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "휠러스 스케이드보드 헬멧 WH-90 민트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgGxgaEXQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "106634661",
+      "itemId": "426127020"
+    },
+    {
+      "id": "headband-fila-white",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "휠라 헤어밴드, 화이트, 1개",
+      "brand": "휠라",
+      "price": 8460,
+      "priceText": "8,460원",
+      "unitPrice": "화이트 · 1개",
+      "reviews": 2773,
+      "fit": "러닝과 자전거에서 땀과 앞머리를 잡아 주는 휠라 헤어밴드 화이트예요.",
+      "con": "단점: 1개라 세탁할 때 번갈아 쓸 여분이 없음 · 패스: 2개 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLgIMDYtJ6",
+      "img": "img/headband-fila-white.jpg",
+      "imgUrl": "https://harupick.github.io/img/headband-fila-white.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헤어밴드",
+        "휠라",
+        "화이트"
+      ],
+      "band": "low",
+      "search": "휠라 헤어밴드 화이트",
+      "meta": "리뷰 2,773개 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "휠라 헤어밴드 화이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgIMDYtJ6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8099572824",
+      "itemId": "24332319469"
+    },
+    {
+      "id": "kickboard-21st-newpainting-black",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "21st 뉴 페인팅 접이식 아동용 킥보드, 블랙, 1개",
+      "brand": "21st",
+      "price": 46150,
+      "priceText": "46,150원",
+      "unitPrice": "블랙 · 1개",
+      "reviews": 1760,
+      "fit": "접어서 들고 다니는 21st 뉴 페인팅 접이식 아동용 킥보드 블랙이에요.",
+      "con": "단점: 아동용이라 성인 체중엔 부적합 · 패스: 성인용 킥보드를 원하면",
+      "link": "https://link.coupang.com/a/jLgJtptAyq",
+      "img": "img/kickboard-21st-newpainting-black.jpg",
+      "imgUrl": "https://harupick.github.io/img/kickboard-21st-newpainting-black.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "킥보드",
+        "21st",
+        "아동용"
+      ],
+      "band": "mid",
+      "search": "21st 뉴 페인팅 접이식 아동용 킥보드 블랙",
+      "meta": "리뷰 1,760개 · 블랙 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "21st 접이식 아동용 킥보드 블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgJtptAyq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "181204088",
+      "itemId": "518767941"
+    },
+    {
+      "id": "brushhead-philips-hx6014-8",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 C1 프로리절트 칫솔모 화이트, HX6014/14, 8개",
+      "brand": "필립스",
+      "price": 39930,
+      "priceText": "39,930원",
+      "unitPrice": "HX6014/14 · 8개 · 1개당 4,991원",
+      "reviews": 3191,
+      "fit": "필립스 음파 칫솔에 갈아 끼우는 C1 프로리절트 칫솔모 HX6014/14를 8개로 담았어요.",
+      "con": "단점: 호환 모델을 확인해야 하고 8개라 오래 보관하게 됨 · 패스: 2~4개만 필요하면",
+      "link": "https://link.coupang.com/a/jLgJ9Vb4q4",
+      "img": "img/brushhead-philips-hx6014-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/brushhead-philips-hx6014-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔모",
+        "필립스",
+        "HX6014"
+      ],
+      "band": "mid",
+      "search": "필립스 C1 프로리절트 칫솔모 HX6014/14 8개",
+      "meta": "리뷰 3,191개 · HX6014/14 · 8개 · 1개당 4,991원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 C1 프로리절트 칫솔모 8개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgJ9Vb4q4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "288731911",
+      "itemId": "29198562118"
+    },
+    {
+      "id": "fan-nunuhana-usb-mini",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기, 블루",
+      "brand": "NUNUHANA",
+      "price": 8540,
+      "priceText": "8,540원",
+      "unitPrice": "블루 · USB 충전 · 1개",
+      "reviews": 2407,
+      "fit": "USB로 충전해 목에 걸거나 책상에 두고 쓰는 NUNUHANA 미니 선풍기 블루예요.",
+      "con": "단점: 배터리 용량이 작아 하루 종일 쓰기엔 부족 · 패스: 대용량 배터리 선풍기를 원하면",
+      "link": "https://link.coupang.com/a/jLgKW9a8YK",
+      "img": "img/fan-nunuhana-usb-mini.jpg",
+      "imgUrl": "https://harupick.github.io/img/fan-nunuhana-usb-mini.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "휴대용선풍기",
+        "NUNUHANA",
+        "USB"
+      ],
+      "band": "low",
+      "search": "NUNUHANA USB충전팬 목걸이 핸디 선풍기 블루",
+      "meta": "리뷰 2,407개 · 블루 · USB 충전 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "NUNUHANA USB 충전 미니 선풍기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgKW9a8YK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7415491590",
+      "itemId": "19223531979"
+    },
+    {
+      "id": "toothbrushrefill-sistema-2p-20",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "시스테마 음파 진동칫솔 리필 2p 랜덤 발송, SSAB-1, 20세트",
+      "brand": "시스테마",
+      "price": 56320,
+      "priceText": "56,320원",
+      "unitPrice": "SSAB-1 · 2p×20 · 1개당 2,816원",
+      "reviews": 2401,
+      "fit": "시스테마 음파 진동칫솔에 갈아 끼우는 리필 칫솔모 2p를 20세트로 담았어요.",
+      "con": "단점: 랜덤 발송이라 색을 고를 수 없음 · 패스: 색 선택이 필요하면",
+      "link": "https://link.coupang.com/a/jLgLTRYSs0",
+      "img": "img/toothbrushrefill-sistema-2p-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrushrefill-sistema-2p-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔모",
+        "시스테마",
+        "리필"
+      ],
+      "band": "mid",
+      "search": "시스테마 음파 진동칫솔 리필 2p 20세트",
+      "meta": "리뷰 2,401개 · SSAB-1 · 2p×20 · 1개당 2,816원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "시스테마 음파 진동칫솔 리필 20세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgLTRYSs0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "192732",
+      "itemId": "29200812247"
+    },
+    {
+      "id": "airpurifier-alwanking-a89",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용, 화이트, A-89",
+      "brand": "Alwanking",
+      "price": 15330,
+      "priceText": "15,330원",
+      "unitPrice": "A-89 · 화이트 · 1개",
+      "reviews": 1366,
+      "fit": "책상 위에 올려 두고 음이온과 UV로 공기를 돌리는 Alwanking 미니 공기청정기 A-89예요.",
+      "con": "단점: 소형이라 넓은 방 전체 정화엔 부족 · 패스: 20평형 공기청정기를 원하면",
+      "link": "https://link.coupang.com/a/jLgN55UIBU",
+      "img": "img/airpurifier-alwanking-a89.jpg",
+      "imgUrl": "https://harupick.github.io/img/airpurifier-alwanking-a89.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "공기청정기",
+        "Alwanking",
+        "미니"
+      ],
+      "band": "low",
+      "search": "Alwanking 미니 공기청정기 A-89 화이트",
+      "meta": "리뷰 1,366개 · A-89 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "Alwanking 미니 공기청정기 A-89",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgN55UIBU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "9048051157",
+      "itemId": "26554635720"
+    },
+    {
+      "id": "kitchentowel-comet-140-24x5",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "코멧 키친 천연펄프 키친타올 롤형 140매 3겹, 24롤, 5개",
+      "brand": "코멧",
+      "price": 69420,
+      "priceText": "69,420원",
+      "unitPrice": "24롤×5 · 1m당 19원",
+      "reviews": 6026,
+      "fit": "기름을 닦고 싱크대 물기를 잡는 코멧 키친 천연펄프 3겹 키친타올을 24롤 5팩으로 쟁여 둬요.",
+      "con": "단점: 120롤 대용량이라 보관 공간이 큼 · 패스: 4~8롤만 필요하면",
+      "link": "https://link.coupang.com/a/jLgOJeotEa",
+      "img": "img/kitchentowel-comet-140-24x5.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-comet-140-24x5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타올",
+        "코멧",
+        "24롤×5"
+      ],
+      "band": "high",
+      "search": "코멧 키친 천연펄프 키친타올 140매 24롤 5개",
+      "meta": "리뷰 6,026개 · 24롤×5 · 1m당 19원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 키친 키친타올 24롤 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgOJeotEa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "188121234",
+      "itemId": "19013360097"
+    },
+    {
+      "id": "gloves-gibone-clean-5",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "기본에 울트라엠보 위생 크린장갑, 100개입, 5개",
+      "brand": "기본에",
+      "price": 11760,
+      "priceText": "11,760원",
+      "unitPrice": "100매×5 · 1매당 24원",
+      "reviews": 1620,
+      "fit": "설거지와 청소에 끼고 버리는 기본에 울트라엠보 위생 크린장갑을 100매 5개로 담았어요.",
+      "con": "단점: 일회용이라 자주 쓰면 금방 떨어짐 · 패스: 고무장갑 재사용을 원하면",
+      "link": "https://link.coupang.com/a/jLgPIAcmzY",
+      "img": "img/gloves-gibone-clean-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-gibone-clean-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "위생장갑",
+        "기본에",
+        "100매×5"
+      ],
+      "band": "low",
+      "search": "기본에 울트라엠보 위생 크린장갑 100개입 5개",
+      "meta": "리뷰 1,620개 · 100매×5 · 1매당 24원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "기본에 울트라엠보 위생 크린장갑 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgPIAcmzY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5385779802",
+      "itemId": "20459911127"
+    },
+    {
+      "id": "straw-slidestraw-reusable-6",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "슬라이드스트로우 재사용 빨대 롱버전 믹스, 4개, 6세트",
+      "brand": "슬라이드스트로우",
+      "price": 29430,
+      "priceText": "29,430원",
+      "unitPrice": "4개×6세트 · 1개입당 1,226원",
+      "reviews": 2752,
+      "fit": "텀블러에 넣어 다시 쓰는 슬라이드스트로우 롱버전 재사용 빨대를 6세트로 담았어요.",
+      "con": "단점: 세척 솔이 따로 없으면 관리가 번거로움 · 패스: 일회용 빨대를 원하면",
+      "link": "https://link.coupang.com/a/jLgQr8obEi",
+      "img": "img/straw-slidestraw-reusable-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/straw-slidestraw-reusable-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨대",
+        "슬라이드스트로우",
+        "재사용"
+      ],
+      "band": "mid",
+      "search": "슬라이드스트로우 재사용 빨대 롱버전 믹스 6세트",
+      "meta": "리뷰 2,752개 · 4개×6세트 · 1개입당 1,226원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "슬라이드스트로우 재사용 빨대 6세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgQr8obEi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7434940305",
+      "itemId": "29515423361"
+    },
+    {
+      "id": "kitchentowel-kleenex-master-5",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "크리넥스 더 마스터 키친타월, 3롤, 5개",
+      "brand": "크리넥스",
+      "price": 38500,
+      "priceText": "38,500원",
+      "unitPrice": "3롤×5 · 1m당 81원",
+      "reviews": 1971,
+      "fit": "주방에서 흡수력과 도톰함을 챙기는 크리넥스 더 마스터 키친타월 3롤을 5팩으로 담았어요.",
+      "con": "단점: 15롤 대용량이라 보관 공간이 필요 · 패스: 3롤만 필요하면",
+      "link": "https://link.coupang.com/a/jLgRcKIRcO",
+      "img": "img/kitchentowel-kleenex-master-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-kleenex-master-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타월",
+        "크리넥스",
+        "3롤×5"
+      ],
+      "band": "mid",
+      "search": "크리넥스 더 마스터 키친타월 3롤 5개",
+      "meta": "리뷰 1,971개 · 3롤×5 · 1m당 81원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크리넥스 더 마스터 키친타월 3롤 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgRcKIRcO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9349522627",
+      "itemId": "28018514463"
     }
   ],
   "info": [

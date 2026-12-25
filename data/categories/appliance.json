@@ -14,9 +14,9 @@
       "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
       "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
     ],
-    "count": 23
+    "count": 27
   },
-  "count": 23,
+  "count": 27,
   "order": [
     "lintremover-philips-gc026",
     "nosetrimmer-panasonic-ergn30",
@@ -40,7 +40,11 @@
     "brushhead-philips-c2-4p-2",
     "doorlock-evernet-en250n",
     "beautydevice-clo-medisonic",
-    "shaverclean-braun-ccr-6"
+    "shaverclean-braun-ccr-6",
+    "brushhead-philips-hx6014-8",
+    "fan-nunuhana-usb-mini",
+    "toothbrushrefill-sistema-2p-20",
+    "airpurifier-alwanking-a89"
   ],
   "items": [
     {
@@ -1396,6 +1400,243 @@
       ],
       "productId": "9711453016",
       "itemId": "21555795641"
+    },
+    {
+      "id": "brushhead-philips-hx6014-8",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 C1 프로리절트 칫솔모 화이트, HX6014/14, 8개",
+      "brand": "필립스",
+      "price": 39930,
+      "priceText": "39,930원",
+      "unitPrice": "HX6014/14 · 8개 · 1개당 4,991원",
+      "reviews": 3191,
+      "fit": "필립스 음파 칫솔에 갈아 끼우는 C1 프로리절트 칫솔모 HX6014/14를 8개로 담았어요.",
+      "con": "단점: 호환 모델을 확인해야 하고 8개라 오래 보관하게 됨 · 패스: 2~4개만 필요하면",
+      "link": "https://link.coupang.com/a/jLgJ9Vb4q4",
+      "img": "img/brushhead-philips-hx6014-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/brushhead-philips-hx6014-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔모",
+        "필립스",
+        "HX6014"
+      ],
+      "band": "mid",
+      "search": "필립스 C1 프로리절트 칫솔모 HX6014/14 8개",
+      "meta": "리뷰 3,191개 · HX6014/14 · 8개 · 1개당 4,991원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 C1 프로리절트 칫솔모 8개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgJ9Vb4q4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "288731911",
+      "itemId": "29198562118"
+    },
+    {
+      "id": "fan-nunuhana-usb-mini",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기, 블루",
+      "brand": "NUNUHANA",
+      "price": 8540,
+      "priceText": "8,540원",
+      "unitPrice": "블루 · USB 충전 · 1개",
+      "reviews": 2407,
+      "fit": "USB로 충전해 목에 걸거나 책상에 두고 쓰는 NUNUHANA 미니 선풍기 블루예요.",
+      "con": "단점: 배터리 용량이 작아 하루 종일 쓰기엔 부족 · 패스: 대용량 배터리 선풍기를 원하면",
+      "link": "https://link.coupang.com/a/jLgKW9a8YK",
+      "img": "img/fan-nunuhana-usb-mini.jpg",
+      "imgUrl": "https://harupick.github.io/img/fan-nunuhana-usb-mini.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "휴대용선풍기",
+        "NUNUHANA",
+        "USB"
+      ],
+      "band": "low",
+      "search": "NUNUHANA USB충전팬 목걸이 핸디 선풍기 블루",
+      "meta": "리뷰 2,407개 · 블루 · USB 충전 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "NUNUHANA USB 충전 미니 선풍기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgKW9a8YK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7415491590",
+      "itemId": "19223531979"
+    },
+    {
+      "id": "toothbrushrefill-sistema-2p-20",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "시스테마 음파 진동칫솔 리필 2p 랜덤 발송, SSAB-1, 20세트",
+      "brand": "시스테마",
+      "price": 56320,
+      "priceText": "56,320원",
+      "unitPrice": "SSAB-1 · 2p×20 · 1개당 2,816원",
+      "reviews": 2401,
+      "fit": "시스테마 음파 진동칫솔에 갈아 끼우는 리필 칫솔모 2p를 20세트로 담았어요.",
+      "con": "단점: 랜덤 발송이라 색을 고를 수 없음 · 패스: 색 선택이 필요하면",
+      "link": "https://link.coupang.com/a/jLgLTRYSs0",
+      "img": "img/toothbrushrefill-sistema-2p-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrushrefill-sistema-2p-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔모",
+        "시스테마",
+        "리필"
+      ],
+      "band": "mid",
+      "search": "시스테마 음파 진동칫솔 리필 2p 20세트",
+      "meta": "리뷰 2,401개 · SSAB-1 · 2p×20 · 1개당 2,816원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "시스테마 음파 진동칫솔 리필 20세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgLTRYSs0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "192732",
+      "itemId": "29200812247"
+    },
+    {
+      "id": "airpurifier-alwanking-a89",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용, 화이트, A-89",
+      "brand": "Alwanking",
+      "price": 15330,
+      "priceText": "15,330원",
+      "unitPrice": "A-89 · 화이트 · 1개",
+      "reviews": 1366,
+      "fit": "책상 위에 올려 두고 음이온과 UV로 공기를 돌리는 Alwanking 미니 공기청정기 A-89예요.",
+      "con": "단점: 소형이라 넓은 방 전체 정화엔 부족 · 패스: 20평형 공기청정기를 원하면",
+      "link": "https://link.coupang.com/a/jLgN55UIBU",
+      "img": "img/airpurifier-alwanking-a89.jpg",
+      "imgUrl": "https://harupick.github.io/img/airpurifier-alwanking-a89.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "공기청정기",
+        "Alwanking",
+        "미니"
+      ],
+      "band": "low",
+      "search": "Alwanking 미니 공기청정기 A-89 화이트",
+      "meta": "리뷰 1,366개 · A-89 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "Alwanking 미니 공기청정기 A-89",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgN55UIBU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "9048051157",
+      "itemId": "26554635720"
     }
   ]
 }

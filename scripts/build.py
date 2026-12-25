@@ -469,7 +469,7 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
     guide = cat.get("guide") or []
     if guide:
         lines.append('      <details class="shelf-guide">')
-        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>')
+        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-t">이 카테고리에서 꼭 볼 3가지</span></summary>')
         lines.append("        <ol>")
         for g in guide:
             lines.append(f"          <li>{esc_text(g)}</li>")
@@ -663,6 +663,383 @@ def render_meta(data: dict) -> tuple[str, str]:
     )
 
 
+# ---------------------------------------------------------------------------
+# v23: 오늘의 맞대결 자동 매칭 엔진 (products.json → 30쌍+ 풀 · KST 날짜 순환)
+#   카테고리 대표 쌍(카테고리별 상위 검증 2종) + 품목별 상위 2종 쌍 + 크로스 테마 쌍.
+#   풀 전체를 index.html <script id="heroPairsData"> JSON 으로 심고, JS 가 KST 날짜로
+#   오늘의 쌍을 골라 슬라이드 0(맨앞)으로 배치한다 — 풀이 30쌍 이상이라 한 달 넘게 안 겹침.
+# ---------------------------------------------------------------------------
+HERO_CAT_HEAD = {
+    "cleaning": "청소·세탁 대표,", "winter": "겨울 계절가전,", "kitchen": "주방·식기 대표,",
+    "digital": "디지털 주변기기,", "desk": "책상 위 아이템,", "living": "욕실·수납 대표,",
+    "interior": "방 분위기 아이템,", "outdoor": "차량·캠핑 장비,", "fashion": "방한·패션잡화,",
+    "daily": "생필품 대표,", "food": "식품 장보기,", "health": "건강·홈케어 대표,",
+    "appliance": "생활가전 대표,", "beauty": "뷰티·헤어 대표,", "pet": "반려동물 대표,",
+    "stationery": "문구·오피스 대표,", "sports": "스포츠·홈트 대표,",
+}
+HERO_NOUNS = sorted([
+    "전기요", "전기방석", "전기장판", "탄소매트", "온수매트", "석영관 히터", "컨벡션 히터", "온풍기",
+    "라디에이터", "히터", "가습기", "공기청정기", "제습기", "유선 청소기", "무선 청소기", "로봇청소기",
+    "핸디형 무선 청소기", "스팀다리미", "빨래건조대", "전자레인지", "에어프라이어", "전기포트",
+    "전기밥솥", "밥솥", "프라이팬", "냄비", "텀블러", "캡슐커피", "라면", "즉석밥", "생수", "우유",
+    "보조배터리", "세탁세제", "섬유유연제", "샴푸", "화장지", "물티슈", "키친타월", "핫팩", "양말",
+    "수건", "배변패드", "마우스", "키보드", "모니터암", "모니터 조명", "충전기", "볼펜", "도마",
+    "마스크", "멀티탭", "건전지", "마사지기", "디퓨저", "핸드솝", "오뚜기밥", "배수구세정제", "주방세제",
+    "식기세척기 세제", "호일", "청소포", "청소티슈", "강화유리 필름", "액정보호필름", "보호필름",
+    "충전 케이블", "고속충전케이블", "코팅필름", "바지걸이", "호텔수건", "장작", "차량용 디퓨저",
+    "패딩조끼", "발열내의", "머플러", "귀마개", "비타500", "비타민C", "보풀제거기", "면도기 세정액",
+    "코털정리기", "염색제", "연필깎이", "헤어밴드", "안면마스크", "캠핑 의자", "배드민턴 라켓",
+    "요가매트", "아령", "아이스크림", "도시락", "보온도시락", "계란찜기", "블렌더", "토스터",
+    "커피머신", "정수기", "진공포장기", "주방저울", "쌀통", "행주", "식기건조대", "김치통",
+    "수저", "식기세트", "그릇", "프라이팬", "궁중팬", "그리들", "압력솥", "캔들워머", "전구", "램프",
+], key=len, reverse=True)
+HERO_WATT_RE = re.compile(r"(?<![\dA-Za-z.,])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*W(?![A-Za-z0-9])")
+HERO_WATT_EXCL = re.compile("충전기|보조배터리|멀티탭|스마트 에너지|에너지 모니터링|케이블|어댑터|무선충전|거치대")
+HERO_TYPE_GROUPS = [
+    ("전기요", r"전기요|전기장판|전기매트|탄소매트|온돌마루", None),
+    ("히터·온풍기", r"온풍기|히터|전기난로|라디에이터", None),
+    ("제습기", r"제습기", None),
+    ("공기청정기", r"공기청정기", None),
+    ("청소기", r"청소기", None),
+    ("스팀다리미", r"스팀다리미", None),
+    ("에어프라이어", r"에어프라이어", None),
+    ("전기포트", r"전기포트", None),
+    ("전자레인지", r"전자레인지(?!.*밥솥)", None),
+    ("밥솥", r"밥솥", r"전자레인지"),
+    ("프라이팬", r"프라이팬|후라이팬", None),
+    ("냄비", r"냄비", None),
+    ("텀블러", r"텀블러", None),
+    ("캡슐커피", r"캡슐커피|캡슐 커피", None),
+    ("라면", r"라면", None),
+    ("즉석밥", r"오뚜기밥|햇반|즉석밥", None),
+    ("우유", r"우유", None),
+    ("세탁세제", r"세탁세제|액상세제", None),
+    ("섬유유연제", r"섬유유연제", None),
+    ("샴푸", r"샴푸", None),
+    ("화장지", r"화장지", None),
+    ("물티슈", r"물티슈", None),
+    ("키친타월", r"키친타월|키친타올", None),
+    ("핫팩", r"핫팩", None),
+    ("양말", r"양말", None),
+    ("수건", r"수건", None),
+    ("배변패드", r"배변패드", None),
+    ("고양이 간식", r"고양이.*(간식|스낵|캔|짜먹)", None),
+    ("마우스", r"마우스", None),
+    ("키보드", r"키보드", None),
+    ("모니터암·받침대", r"모니터암|모니터 받침대|모니터받침대", None),
+    ("충전기", r"충전기", None),
+    ("볼펜", r"볼펜", None),
+    ("도마", r"도마", None),
+    ("마스크", r"마스크", None),
+    ("멀티탭", r"멀티탭", None),
+    ("건전지", r"건전지", None),
+    ("마사지기", r"마사지기", None),
+    ("디퓨저", r"디퓨저", None),
+    ("핸드워시", r"핸드솝|핸드워시", None),
+    ("배수구세정제", r"배수구세정제|펑크린|드릴펑|매직펑펑", None),
+    ("주방세제", r"주방세제", None),
+    ("식기세척기세제", r"식기세척기", None),
+    ("호일", r"호일", None),
+]
+HERO_THEMES = [
+    dict(key="vac", head="원룸 청소기,", a=r"유선.*청소기|2IN1 유선", b=r"무선.*청소기|핸디형 무선",
+         tags=["유선 청소기", "무선 청소기"],
+         lead="메인 바닥 청소면 흡입력 높은 유선, 소파·책상 부스러기 보조면 가벼운 무선이 편해요."),
+    dict(key="warm", head="겨울 난방,", a=r"전기요|전기장판|전기매트", b=r"전기방석",
+         tags=["전기요", "전기방석"],
+         lead="침대 전체는 전기요, 의자·책상 앞 한 자리는 전기방석. 전기세 차이까지 함께 비교했어요."),
+    dict(key="cook", head="자취 주방,", a=r"에어프라이어", b=r"전자레인지(?!.*밥솥)",
+         tags=["에어프라이어", "전자레인지"],
+         lead="튀김·구이가 많으면 에어프라이어, 데우기 중심이면 전자레인지. 오늘 가격 차이부터 비교했어요."),
+    dict(key="charge", head="외출·책상 충전,", a=r"보조배터리", b=r"GaN|멀티.*충전기|초고속 충전기",
+         tags=["보조배터리", "고속 충전기"],
+         lead="밖에서 폰만 충전하면 보조배터리, 노트북·태블릿까지 챙기면 멀티포트 고속 충전기."),
+    dict(key="staple", head="생필품 장보기,", a=r"생수|먹는샘물", b=r"오뚜기밥|햇반|즉석밥",
+         tags=["생수", "즉석밥"],
+         lead="생수와 즉석밥, 매일 꺼내 먹는 기본템을 단위가격(100ml·1개당)으로 비교했어요."),
+    dict(key="desk", head="책상 장비,", a=r"마우스", b=r"모니터 ?조명|모니터라이트|스크린바",
+         tags=["마우스", "모니터 조명"],
+         lead="밤 작업 소음을 줄이려면 무소음 마우스, 눈 피로를 덜려면 모니터 조명."),
+    dict(key="air", head="겨울 실내,", a=r"가습기", b=r"공기청정기",
+         tags=["가습기", "공기청정기"],
+         lead="건조한 밤엔 가습기, 미세먼지가 걱정이면 공기청정기. 오늘 가격 차이부터 비교했어요."),
+    dict(key="scl", head="겨울 난방 보조,", a=r"온풍기|히터|전기난로", b=r"핫팩",
+         tags=["히터", "핫팩"],
+         lead="공간을 데우면 히터, 밖에서 몸을 녹이면 핫팩. 전기세와 사용 시간까지 함께 비교했어요."),
+    dict(key="clean", head="집안 청소,", a=r"물걸레 청소포|청소포", b=r"다목적 알코올 티슈|청소티슈",
+         tags=["청소포", "청소티슈"],
+         lead="바닥 물걸레는 청소포, 수시로 닦는 곳은 청소티슈. 단가와 사용량을 비교했어요."),
+]
+
+
+def _hero_has_batchim(word: str) -> bool:
+    if not word:
+        return False
+    ch = word[-1]
+    if "가" <= ch <= "힣":
+        return (ord(ch) - 0xAC00) % 28 != 0
+    return ch.isdigit()
+
+
+def hero_wa(w: str) -> str:
+    return w + ("과" if _hero_has_batchim(w) else "와")
+
+
+_HERO_SPEC_RE = re.compile(r"(\d+(?:\.\d+)?(?:ml|mL|L|cm|mm|kg|g|W|개|매|입|롤|켤레|세트|정|호|인용))")
+
+
+def _hero_spec_token(name: str, taken: str) -> str:
+    for m in _HERO_SPEC_RE.finditer(name or ""):
+        tok = m.group(1)
+        if tok not in taken:
+            return tok
+    return ""
+
+
+def _hero_score(p: dict) -> float:
+    import math
+    r = p.get("reviews") or 0
+    return math.log10(max(r, 1) + 1) * 10 + (2 if p.get("toss") else 0)
+
+
+def hero_watt(p: dict):
+    if HERO_WATT_EXCL.search(p.get("name") or ""):
+        return None
+    for f in ("unitPrice", "meta", "name"):
+        m = HERO_WATT_RE.search(p.get(f) or "")
+        if m:
+            try:
+                w = float(m.group(1).replace(",", ""))
+            except ValueError:
+                continue
+            if 0 < w <= 3500:
+                return int(w) if float(w).is_integer() else w
+    return None
+
+
+def hero_short_name(p: dict) -> str:
+    brand = (p.get("brand") or "").strip()
+    name = p.get("name") or ""
+    noun = None
+    for n in HERO_NOUNS:
+        if n in name:
+            noun = n
+            break
+    if noun == "오뚜기밥":
+        noun = "즉석밥"
+    if noun == "고속충전케이블":
+        noun = "충전 케이블"
+    if noun == "액정보호필름":
+        noun = "보호필름"
+    if noun:
+        s = (brand + " " + noun).strip() if brand and brand not in noun else (brand or noun)
+        if brand and (brand in name and name.startswith(brand + " ") is False):
+            pass
+        if brand and noun in brand:  # 예: 서울우유 + 우유
+            s = brand
+        if s.startswith(noun + " "):  # 예: 비타500 비타500
+            s = brand or noun
+        w = hero_watt(p)
+        if w:
+            s += f" {w}W"
+        return s[:24]
+    s = name.split(",")[0]
+    if brand and s.startswith(brand):
+        s = s[len(brand):].strip()
+    s = re.sub(r"\([^)]*\)", "", s)
+    s = re.sub(r"\b[A-Z]{1,5}-?[A-Z0-9]{2,}\b", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return ((brand + " " + s).strip() if brand else s)[:24] or name[:24]
+
+
+def hero_fit_phrase(fit: str) -> str:
+    """'이런 분은 A' 선택 기준 — 상품 fit 문장(첫 문장)을 그대로 짧게 쓴다."""
+    s = (fit or "").strip()
+    if not s:
+        return ""
+    s = re.split(r"(?<=[.!?])\s", s)[0].rstrip(".。!? ")
+    s = s.strip(" ,·")
+    if len(s) > 62:
+        s = s[:61].rstrip() + "…"
+    return s
+
+
+def hero_con_text(p: dict) -> str:
+    raw = p.get("con") or ""
+    con = re.sub(r"^단점:\s*", "", raw)
+    con = con.split("· 패스:")[0].strip()
+    return con or "단점 정보 없음"
+
+
+def hero_spec_text(p: dict) -> str:
+    u = (p.get("unitPrice") or "").strip()
+    if u:
+        return re.sub(r"\s*\([^)]*\)\s*$", "", u)
+    meta = p.get("meta") or ""
+    parts = [x.strip() for x in re.split(r"\s+·\s+", meta) if x.strip()]
+    parts = [x for x in parts if not re.match(r"^리뷰\s", x) and not re.match(r"^\d+/\d+\s*기준$", x)
+             and "가격 변동" not in x and "로켓배송" not in x]
+    return " · ".join(parts[:3]) or "—"
+
+
+def hero_pool(data: dict) -> list[dict]:
+    prods = [p for p in data.get("products", []) if p.get("kind") == "ad" and p.get("link")]
+    by_id = {p["id"]: p for p in prods}
+    cat_label = {c["id"]: c["label"] for c in data.get("categories", [])}
+    pool: list[dict] = []
+    seen: set = set()
+
+    def add(a, b, kind, head, tags, lead=None, key=None):
+        if a["id"] == b["id"]:
+            return False
+        k = tuple(sorted((a["id"], b["id"])))
+        if k in seen:
+            return False
+        seen.add(k)
+        sa, sb = hero_short_name(a), hero_short_name(b)
+        if sa == sb:  # 같은 브랜드·품목이면 스펙 토큰으로 구분 (예: 1.5L vs 0.6L)
+            ta = _hero_spec_token(a.get("name") or "", sa)
+            tb = _hero_spec_token(b.get("name") or "", sb + ta)
+            if ta:
+                sa = (sa + " " + ta)[:26]
+            if tb:
+                sb = (sb + " " + tb)[:26]
+        if lead is None:
+            if kind == "type":
+                lead = f"{head.rstrip(',')} 인기 2종, {sa}·{sb} 단점·가격·특징 3줄 비교."
+            else:
+                lead = f"{hero_wa(sa)} {sb}, 리뷰로 검증된 {cat_label.get(a['cat'], '')} 인기 2종을 단점·가격·특징 3줄로 비교했어요."
+        pool.append({
+            "kind": kind, "key": key or (kind + "-" + k[0]), "cat": a["cat"], "head": head,
+            "a": a["id"], "b": b["id"], "shortA": sa, "shortB": sb, "tags": tags,
+            "lead": lead, "fitA": hero_fit_phrase(a.get("fit") or ""),
+            "fitB": hero_fit_phrase(b.get("fit") or ""),
+        })
+        return True
+
+    # 1) 카테고리 대표 쌍 — 카테고리별 상위 검증 상품 2종
+    for c in data.get("categories", []):
+        cid = c["id"]
+        if cid == "info":
+            continue
+        items = sorted([p for p in prods if p.get("cat") == cid and (p.get("reviews") or 0) >= 300],
+                       key=lambda p: (-_hero_score(p), p["id"]))
+        if len(items) >= 2:
+            add(items[0], items[1], "category", HERO_CAT_HEAD.get(cid, c.get("label", "") + ","),
+                [hero_short_name(items[0]), hero_short_name(items[1])])
+
+    # 2) 크로스 테마 쌍 (큐레이션 문구 + 자동 선택)
+    for t in HERO_THEMES:
+        A = sorted([p for p in prods if re.search(t["a"], p.get("name") or "")],
+                   key=lambda p: (-_hero_score(p), p["id"]))
+        B = sorted([p for p in prods if re.search(t["b"], p.get("name") or "")],
+                   key=lambda p: (-_hero_score(p), p["id"]))
+        if A and B:
+            add(A[0], B[0], "theme", t["head"], t["tags"], t["lead"], key="theme-" + t["key"])
+
+    # 3) 품목별 상위 2종 쌍
+    for noun, rx, excl in HERO_TYPE_GROUPS:
+        items = sorted([p for p in prods if re.search(rx, p.get("name") or "")
+                        and not (excl and re.search(excl, p.get("name") or ""))
+                        and (p.get("reviews") or 0) >= 300],
+                       key=lambda p: (-_hero_score(p), p["id"]))
+        if len(items) >= 2:
+            add(items[0], items[1], "type", noun + ",", [noun, noun], None, key="type-" + noun)
+
+    # 풀 전체가 by_id 상품만 참조하도록 보정
+    return [x for x in pool if x["a"] in by_id and x["b"] in by_id]
+
+
+def kst_today() -> dict:
+    """KST 오늘 날짜/일련번호 — hero_pool JS(kstToday) 와 같은 계산."""
+    kst_now = time.gmtime(time.time() + 9 * 3600)
+    y, mo, d = kst_now.tm_year, kst_now.tm_mon, kst_now.tm_mday
+    import datetime
+    day_num = (datetime.date(y, mo, d) - datetime.date(1970, 1, 1)).days
+    return {"iso": f"{y:04d}-{mo:02d}-{d:02d}", "dayNum": day_num}
+
+
+_HERO_CHECK_SVG = ('<svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+                   'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>')
+_HERO_MINUS_SVG = ('<svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+                   'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>')
+
+
+def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
+    """오늘의 맞대결 static 슬라이드 1장 — JS heroSlideMarkup 과 같은 마크업."""
+    prods = {p["id"]: p for p in data.get("products", [])}
+    a, b = prods.get(pair["a"]), prods.get(pair["b"])
+    if not a or not b:
+        return ""
+    la, lb = esc_text(pair["shortA"]), esc_text(pair["shortB"])
+    t = pair["tags"] if len(pair.get("tags") or []) >= 2 else [pair["shortA"], pair["shortB"]]
+    cmp_val = f"{pair['a']},{pair['b']}"
+    rev_a = f"리뷰 {a['reviews']:,}개" if isinstance(a.get("reviews"), int) else ""
+    rev_b = f"리뷰 {b['reviews']:,}개" if isinstance(b.get("reviews"), int) else ""
+    alt = f"{esc_attr(a.get('imgAlt') or a['name'])} vs {esc_attr(b.get('imgAlt') or b['name'])} 비교"
+    kicker = esc_text(iso.replace("-", "."))
+    lines = [
+        f'        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="{esc_attr(cmp_val)}" aria-roledescription="slide" aria-label="오늘의 맞대결">',
+        '          <div class="hero-copy">',
+        f'            <span class="hero-kicker">{kicker}</span>',
+        f'            <h2>{esc_text(pair["head"])}<br><span class="hl">{la}</span> vs <span class="hl">{lb}</span></h2>',
+        f'            <p class="hero-lead">{esc_text(pair["lead"])}</p>',
+        '            <div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">',
+        f'              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · {esc_text(t[0])}</span><span class="hd-cell hd-b" role="columnheader">B · {esc_text(t[1])}</span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>{esc_text(a["priceText"])}</strong><small>{esc_text(rev_a)}</small></span><span class="hd-cell hd-b" role="cell"><strong>{esc_text(b["priceText"])}</strong><small>{esc_text(rev_b)}</small></span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">단점</span><span class="hd-cell hd-a" role="cell"><span class="hd-con">{esc_text(hero_con_text(a))}</span></span><span class="hd-cell hd-b" role="cell"><span class="hd-con">{esc_text(hero_con_text(b))}</span></span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">특징·유지비</span><span class="hd-cell hd-a" role="cell">{esc_text(hero_spec_text(a))}</span><span class="hd-cell hd-b" role="cell">{esc_text(hero_spec_text(b))}</span></div>',
+        '            </div>',
+        f'            <div class="hero-pills"><span class="hero-pill rec">{_HERO_CHECK_SVG} <span>이런 분은 {la} · {esc_text(pair["fitA"])}</span></span><span class="hero-pill pass">{_HERO_MINUS_SVG} <span>이런 분은 {lb} · {esc_text(pair["fitB"])}</span></span></div>',
+        '            <div class="btn-row hero-btns">',
+        f'              <button class="btn" type="button" data-open="{esc_attr(pair["a"])}">A 자세히 보기</button>',
+        f'              <button class="btn" type="button" data-open="{esc_attr(pair["b"])}">B 자세히 보기</button>',
+        f'              <button class="btn hero-save-all" type="button" data-hero-save="{esc_attr(cmp_val)}">둘 다 찜하기</button>',
+        f'              <button class="btn" type="button" data-hero-cmp="{esc_attr(cmp_val)}" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
+        '            </div>',
+        '          </div>',
+        '          <div class="hero-media">',
+        f'            <img src="{esc_attr(a["img"])}" alt="{alt}">',
+        '            <span class="hero-badge">오늘의 맞대결</span>',
+        '            <span class="ad-badge">광고 포함</span>',
+        '          </div>',
+        '        </article>',
+    ]
+    return "\n".join(lines)
+
+
+def hero_static_dots(n: int) -> str:
+    m = min(n, 7)
+    out = []
+    for i in range(m):
+        aria = "오늘의 맞대결 보기" if i == 0 else f"지난 맞대결 {i + 1} / {n} 보기"
+        cur = ' aria-current="true"' if i == 0 else ""
+        out.append(f'      <button class="c-dot{" active" if i == 0 else ""}" type="button" role="tab" data-hero-go="{i}" aria-label="{aria}"{cur}></button>')
+    if n > m:
+        out.append(f'      <span class="hero-dots-more" aria-hidden="true">+{n - m}</span>')
+    return "\n".join(out)
+
+
+def render_hero_blocks(html: str, data: dict) -> str:
+    pool = hero_pool(data)
+    info = kst_today()
+    n = len(pool)
+    payload = {"date": info["iso"], "dayNum": info["dayNum"], "count": n, "pairs": pool}
+    blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    if "<!-- BUILD:HERO_DATA_START -->" in html:
+        html = replace_block(html, "HERO_DATA", f'  <script type="application/json" id="heroPairsData">{blob}</script>')
+    if n:
+        today_idx = info["dayNum"] % n
+        today_pair = pool[today_idx]
+        if "<!-- BUILD:HERO_SLIDE_START -->" in html:
+            html = replace_block(html, "HERO_SLIDE", hero_static_slide(today_pair, data, info["iso"]))
+        if "<!-- BUILD:HERO_DOTS_START -->" in html:
+            html = replace_block(html, "HERO_DOTS", hero_static_dots(n))
+        if "<!-- BUILD:HERO_HINT_START -->" in html:
+            html = replace_block(html, "HERO_HINT", f'{n}쌍 순환')
+    return html
+
+
 def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = None, jsonld: str | None = None) -> str:
     counts = compute_counts(data)
     dcounts = category_counts(data)
@@ -695,6 +1072,7 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
 
     date = data.get("updatedAt") or ""
     html = re.sub(r"<!--BUILD:DATE-->.*?<!--/BUILD:DATE-->", lambda m: f"<!--BUILD:DATE-->{esc_text(date)}<!--/BUILD:DATE-->", html, flags=re.S)
+    html = render_hero_blocks(html, data)
     return html
 
 
