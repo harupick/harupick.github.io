@@ -2884,9 +2884,25 @@ def check_v24(rep: Report, data: dict):
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
     if "/assets/" not in sw:
         rep.err("v24: sw.js must cache hashed /assets/ app.<sha8>.css|js")
-    # fast_validate_v2 --changed-only 상태
+    # v24.1 해시 딥링크(/all/ detailPage=false → /#{id}) — 샤드 최우선 로드 후 카드로 스크롤·강조
+    js_src = (ROOT / js_srcs[0]).read_text(encoding="utf-8") if js_srcs else ""
+    for need in ("function goHash(", 'addEventListener("hashchange", goHash)', "IDCAT", "revealHashTarget",
+                 "focusCardFromHash", "hp-hash-target", 'scrollIntoView({ behavior: "smooth", block: "center" })'):
+        if need not in js_src:
+            rep.err(f"v24_hash: slim renderer missing deep-link hook: {need}")
+    _meta = slim_meta(html)
+    _idcat_ids = set()
+    for _ids in (_meta.get("idcat") or {}).values():
+        _idcat_ids.update(x for x in str(_ids).split(",") if x)
+    _all_ids = {p["id"] for p in data["products"] + data["info"]}
+    if _idcat_ids != _all_ids:
+        rep.err(f"v24_hash: #hpSlimMeta.idcat covers {len(_idcat_ids)} ids != products+info {len(_all_ids)}")
+    css_src = (ROOT / css_links[0]).read_text(encoding="utf-8") if css_links else ""
+    if css_links and ".p-card.hp-hash-target" not in css_src:
+        rep.err("v24_hash: app css missing .p-card.hp-hash-target highlight")
     rep.ok(f"v24 (2세대 속도 개선 엔진): index.html {len(raw):,} B (gzip {gz:,}) · 정적 TOP 10 + 샤드 {len(shards)}개/{total}종 · "
            f"자산 {', '.join(sorted(keep))} · 축약 JSON-LD 10종 · #hpSlimMeta · sw.js /assets/ 캐시 · "
+           f"해시 딥링크 goHash(#id → 샤드 최우선 → focusCardFromHash + 2.4s 강조) · idcat {len(_idcat_ids)}종 · "
            f"fast_validate_v2(keep-alive 16~24 · --changed-only) + lru_price_runner(--dry-run) + test_slim_render(727/727 바이트 동일)")
 
 

@@ -2570,4 +2570,6 @@
   .calc-warn { color: #B45309; font-weight: 700; }
   html[data-theme="dark"] .calc-warn { color: #FBBF24; }
   .calc-src { font-size: 10px; font-weight: 700; letter-spacing: .02em; color: var(--sub); border: 1px solid var(--line); border-radius: 999px; padding: 1px 6px; margin-left: 2px; }
-  @media (max-width: 520px) { .calc-prods { max-height: 112px; } .calc-prods .f-opt { height: 30px; font-size: 11px; } }
+  @media (max-width: 520px) { .calc-prods { max-height: 112px; } .calc-prods .f-opt { height: 30px; font-size: 11px; } }  /* v24.1: 해시 딥링크(#id)로 이동한 카드 — 2.4초 강조 테두리 */
+  .p-card.hp-hash-target { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(20,20,20,.30), 0 18px 40px rgba(20,20,20,.16); }
+  html[data-theme="dark"] .p-card.hp-hash-target { border-color: var(--accent-ink); box-shadow: 0 0 0 3px rgba(120,160,210,.40), 0 18px 40px rgba(0,0,0,.45); }

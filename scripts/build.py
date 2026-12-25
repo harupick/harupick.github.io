@@ -763,6 +763,13 @@ def slim_meta_obj(data: dict, root: Path, trends: dict, top10_ids: list[str]) ->
         for pid in (pair["a"], pair["b"]):
             if pid in by_id:
                 pcat[pid] = by_id[pid]["cat"]
+    # v24.1: 해시 딥링크(#{id}) — 카드가 아직 DOM 에 없을 때 id→카테고리 샤드를 찾기 위한 경량 맵
+    #        (카테고리별 id 를 콤마로 이은 문자열 → JSON 크기 최소)
+    idcat: dict[str, str] = {}
+    for it in data["products"] + data["info"]:
+        if it.get("cat") in cats:
+            idcat.setdefault(it["cat"], []).append(it["id"])
+    idcat = {k: ",".join(v) for k, v in idcat.items()}
     return {
         "counts": category_counts(data),
         "labels": cats,
@@ -770,6 +777,7 @@ def slim_meta_obj(data: dict, root: Path, trends: dict, top10_ids: list[str]) ->
         "detail": sorted(detail_ids(root, data)),
         "top10": top10_ids,
         "pcat": pcat,
+        "idcat": idcat,
     }
 
 

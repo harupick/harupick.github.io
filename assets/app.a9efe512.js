@@ -2975,6 +2975,60 @@
   var loaded = new Set();
   var loading = new Map();
 
+  /* ---------- v24.1: 해시 딥링크 (#{id}) — /all/ · 공유 링크에서 온 상품 카드로 확실히 이동 ----------
+     /all/ 의 detailPage=false 상품 링크는 /#{id} 로 온다. 슬림 홈은 그 카드가 샤드에서 나중에 그려지므로
+     id → 카테고리(#hpSlimMeta.idcat)를 찾아 해당 샤드를 최우선 로드 → 카드 생성 후 기존 focusCardFromHash 로
+     탭 전환·스무스 스크롤·강조 테두리(deep-target + 2.4s hp-hash-target)까지 마무리한다. */
+  var IDCAT = (function(){
+    var out = {};
+    var src = META.idcat || {};
+    for(var k in src){
+      String(src[k] || "").split(",").forEach(function(id){ if(id) out[id] = k; });
+    }
+    return out;
+  })();
+  function hashTargetId(){
+    var h = (location.hash || "").slice(1);
+    try { h = decodeURIComponent(h); } catch(e){}
+    if(!h) return null;
+    if(h.indexOf("p-") === 0 && !IDCAT[h]) h = h.slice(2);
+    if(!h) return null;
+    if(typeof cardById !== "undefined" && cardById.has(h)) return h;
+    if(IDCAT[h]) return h;
+    return null;
+  }
+  function revealHashTarget(id){
+    var tries = 0;
+    (function attempt(){
+      var c = (typeof cardById !== "undefined" ? cardById.get(id) : null)
+        || document.getElementById("p-" + id) || document.getElementById(id);
+      if(c && c.classList){
+        if(typeof focusCardFromHash === "function" && focusCardFromHash(id)){
+          /* focusCardFromHash: 탭 전환 + smooth scroll + .deep-target(3.2s) */
+        } else {
+          try { c.scrollIntoView({ behavior: "smooth", block: "center" }); } catch(e){ c.scrollIntoView(); }
+          c.classList.add("deep-target");
+          setTimeout(function(){ c.classList.remove("deep-target"); }, 3200);
+        }
+        c.classList.add("hp-hash-target");
+        setTimeout(function(){ c.classList.remove("hp-hash-target"); }, 2400);
+        return;
+      }
+      if(tries++ < 50) setTimeout(attempt, 70);
+    })();
+  }
+  function goHash(){
+    var id = hashTargetId();
+    if(!id) return false;
+    var cat = IDCAT[id] || (typeof cardById !== "undefined" && cardById.has(id) ? cardById.get(id).dataset.cat : null);
+    if(cat && !loaded.has(cat)){
+      ensureShelf(cat).then(function(){ revealHashTarget(id); });
+    } else {
+      revealHashTarget(id);
+    }
+    return true;
+  }
+
   function eT(v){ return String(v == null ? "" : v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
   function eA(v){ return eT(v).replace(/"/g,"&quot;"); }
   function fmtWon(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "원"; }
@@ -3203,6 +3257,7 @@
           tpl.innerHTML = html;
           var el = tpl.content.firstElementChild;
           if(el){
+            if(!el.id && el.dataset && el.dataset.id) el.id = "p-" + el.dataset.id;   // v24.1: #id 딥링크·document.getElementById 호환
             frag.appendChild(el);
             cards.push(el);
             cardById.set(el.dataset.id, el);
@@ -3248,6 +3303,8 @@
     next();
   }
   function start(){
+    goHash();   // v24.1: /#id 로 들어온 경우 해당 카테고리 샤드를 최우선으로 받는다
+    window.addEventListener("hashchange", goHash);
     if("IntersectionObserver" in window){
       var io = new IntersectionObserver(function(entries){
         entries.forEach(function(en){
@@ -3296,6 +3353,6 @@
   }
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
-  window.__hpSlim = { ensureShelf: ensureShelf, prefetchAll: prefetchAll, loaded: loaded, refresh: afterShelf };
+  window.__hpSlim = { ensureShelf: ensureShelf, prefetchAll: prefetchAll, loaded: loaded, refresh: afterShelf, goHash: goHash, reveal: revealHashTarget };
 })();
 })();
