@@ -639,13 +639,14 @@
       if(!b) return;
       heroExpand();
       heroScrollTo(Number(b.dataset.heroGo), true);
+      heroAutoKick();
     });
     const prev = $("#heroPrev"), next = $("#heroNext");
-    if(prev) prev.addEventListener("click", () => { heroExpand(); heroScrollTo(heroActiveIdx - 1, true); });
-    if(next) next.addEventListener("click", () => { heroExpand(); heroScrollTo(heroActiveIdx + 1, true); });
+    if(prev) prev.addEventListener("click", () => { heroExpand(); heroScrollTo(heroActiveIdx - 1, true); heroAutoKick(); });
+    if(next) next.addEventListener("click", () => { heroExpand(); heroScrollTo(heroActiveIdx + 1, true); heroAutoKick(); });
     track.addEventListener("keydown", e => {
-      if(e.key === "ArrowRight"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx + 1, true); }
-      else if(e.key === "ArrowLeft"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx - 1, true); }
+      if(e.key === "ArrowRight"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx + 1, true); heroAutoKick(); }
+      else if(e.key === "ArrowLeft"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx - 1, true); heroAutoKick(); }
     });
     /* 스와이프 시작 시 66장 확장(사용자 입력 직후 레이아웃 변화는 CLS 집계 제외) */
     track.addEventListener("pointerdown", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
@@ -660,16 +661,38 @@
       };
       window.addEventListener("scroll", heroOutCheck, { passive: true });
     }
-    let lastW = track.clientWidth;
-    const realign = () => {
-      const w = track.clientWidth;
-      if(w && w !== lastW){
-        lastW = w;
-        heroScrollTo(heroActiveIdx, false);
-      }
-    };
-    window.addEventListener("resize", realign);
-    if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
+
+    /* v25: 5초 자동 넘김 — 터치·호버·포커스·탭 비활성 시 일시정지, 모션 줄이기 설정이면 끔 */
+    const HERO_AUTO_MS = 5000;
+    const reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    let autoTimer = 0, autoHover = false, autoFocus = false, autoTouch = false;
+    function heroAutoStop(){ if(autoTimer){ clearTimeout(autoTimer); autoTimer = 0; } }
+    function heroAutoStart(){
+      heroAutoStop();
+      if(reduceMotion || document.hidden || autoHover || autoFocus || autoTouch) return;
+      autoTimer = setTimeout(() => {
+        autoTimer = 0;
+        if(reduceMotion || document.hidden || autoHover || autoFocus || autoTouch) return;
+        if(!heroExpanded) heroExpand();
+        const t = $("#heroTrack");
+        const n = t ? t.children.length : 0;
+        if(n > 1) heroScrollTo(heroActiveIdx + 1, true);
+        heroAutoStart();
+      }, HERO_AUTO_MS);
+    }
+    function heroAutoKick(){ if(!reduceMotion) heroAutoStart(); }
+    window.hpHeroAuto = { start: heroAutoStart, stop: heroAutoStop, ms: HERO_AUTO_MS, reduceMotion: reduceMotion };
+    if(!reduceMotion){
+      track.addEventListener("touchstart", () => { autoTouch = true; heroAutoStop(); }, { passive: true });
+      track.addEventListener("touchend", () => { autoTouch = false; heroAutoStart(); }, { passive: true });
+      track.addEventListener("touchcancel", () => { autoTouch = false; heroAutoStart(); }, { passive: true });
+      track.addEventListener("mouseenter", () => { autoHover = true; heroAutoStop(); });
+      track.addEventListener("mouseleave", () => { autoHover = false; heroAutoStart(); });
+      track.addEventListener("focusin", () => { autoFocus = true; heroAutoStop(); });
+      track.addEventListener("focusout", () => { autoFocus = false; heroAutoStart(); });
+      document.addEventListener("visibilitychange", () => { if(document.hidden) heroAutoStop(); else heroAutoStart(); });
+      heroAutoStart();
+    }
   })();
   window.hpHero = { pairs: HERO_PAIRS, available: () => HERO_PAIRS.filter(heroPairOk), render: renderHero, expand: heroExpand, expanded: () => heroExpanded, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
 
