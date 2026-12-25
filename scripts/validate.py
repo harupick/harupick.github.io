@@ -21,7 +21,7 @@
  11. 홈 v13 대기업 플래그십 보호 (중복 0 + 1,200px 2단 쇼케이스): 헤더 EN/中文 제거 + 푸터 EN/中文 링크 + #viewModeBtn(PC 버전으로 보기 · viewport 1280↔device-width · hp_view_mode),
      헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼, --container 1200px,
      #homeView = 히어로 밴드 단일 라운드 카드(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px · 풀블리드 트릭 0 · 46px/28px 타이포 · 2버튼 가로/세로)
-     = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 + 고정 신뢰선 '단점까지 공개한 120종 · 쿠팡·토스 한눈에'(할인 링크 0 · 하루픽만의 차별점)
+     = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 + 고정 신뢰선 '실패 줄이는 셀렉션 · 구매 전 3초 비교'(할인 링크 0 · 하루픽만의 차별점)
      + 인기 칩 3개만(전기세 아끼기 → /guide/winter-heating-cost.html · 원룸 필수템 → data-sit-chip="studio" 상황 필터 · 가성비 선물 → /guide/seollal-gifts-2027.html · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest())
      → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(1등 카드 '오늘 최대 할인' + 2~3등 카드 '오늘 확인된 할인' TOP 3 · 할인율 % 최대 · 리뷰 1,000+ 우선 · 실하락 1건=1장·2건=2장·3건+=3장 · 0건 hidden)
      / 우 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) — #v12DealCard hidden이면 #heroSection 이 grid-column: 1 / -1 전체 폭
@@ -622,12 +622,12 @@ def check_site(rep: Report, data: dict):
             rep.err("home_diet: #homeView must carry the 1-line identity headline '단점까지 따져 고르는 가성비 비교' (.v12-title)")
         if 'id="v12Today"' not in hv_html:
             rep.err("home_diet: #homeView must keep the date kicker #v12Today")
-        # ② 실시간 신뢰 1줄 고정 (v13.3 트렌디·차별점 문구 · 할인 링크 0 · '단점까지 공개한 120종 · 쿠팡·토스 한눈에')
-        trust_line = (f'<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 공개한 {products_n}종</span>'
-                      f'<span class="v11-trust-tail"> · 쿠팡·토스 한눈에</span></p>')
+        # ② 실시간 신뢰 1줄 고정 (v13.3 트렌디·차별점 문구 · 할인 링크 0 · '실패 줄이는 셀렉션 · 구매 전 3초 비교')
+        trust_line = (f'<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">실패 줄이는 셀렉션</span>'
+                      f'<span class="v11-trust-tail"> · 구매 전 3초 비교</span></p>')
         if trust_line not in hv_html:
-            rep.err(f"home_diet: #homeView trust line must be fixed '단점까지 공개한 {products_n}종 · 쿠팡·토스 한눈에' (v13.3)")
-        for old in ("120종 검증 · 쿠팡·토스 비교", "매일 갱신", "실패 줄이는 120종"):
+            rep.err("home_diet: #homeView trust line must be fixed '실패 줄이는 셀렉션 · 구매 전 3초 비교'")
+        for old in ("120종 검증 · 쿠팡·토스 비교", "매일 갱신", "실패 줄이는 120종", "단점까지 공개한"):
             if old in hv_html:
                 rep.err(f"home_diet: old trust-line wording '{old}' must be replaced (v13.3)")
         for gone in ("v11DealLink", "v11-deal-link", "v11TrustTail"):
@@ -905,7 +905,7 @@ def check_site(rep: Report, data: dict):
         if '.search-row { position: relative; }' not in index_text or '#searchSuggest {' not in index_text:
             rep.err("v11_search: #searchSuggest positioning CSS (.search-row relative + #searchSuggest absolute) missing")
         rep.ok(f"home_diet: v13 flagship home — hero band(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px 단일 카드 · 풀블리드 트릭 0 · 46px/28px) + date kicker #v12Today '<날짜> · 하루픽 셀렉션' "
-               f"+ fixed trust line '단점까지 공개한 {products_n}종 · 쿠팡·토스 한눈에' (deal link removed) + 3 popular chips only (전기세 아끼기 · 원룸 필수템→studio 필터 · 가성비 선물 · deal chip 0) + "
+               f"+ fixed trust line '실패 줄이는 셀렉션 · 구매 전 3초 비교' (deal link removed) + 3 popular chips only (전기세 아끼기 · 원룸 필수템→studio 필터 · 가성비 선물 · deal chip 0) + "
                "2 buttons (#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() #bestView · desktop row / mobile column) + "
                "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(1등 '오늘 최대 할인' + '검증 120종 중 할인 1위' + 2~3등 '오늘 확인된 할인' TOP 3 · hidden until real drops · 1건=1장) / right #heroSection "
                "(hidden deal 시 hero grid-column 1 / -1) + #v12Top10 2-col×5-row ranking board (header '전체 120종 보기 →' /all/) · 오늘의 픽 3종 없음 · --container 1200px")
