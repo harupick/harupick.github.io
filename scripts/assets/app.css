@@ -1976,33 +1976,33 @@
   .v12-home.v13-hero-band {
     display: block; position: relative;
     margin: 0;
-    padding: clamp(30px, 3.6vw, 52px) clamp(18px, 3.2vw, 44px) clamp(30px, 3vw, 44px);
+    padding: clamp(20px, 2.2vw, 30px) clamp(18px, 3.2vw, 44px) clamp(22px, 2.2vw, 30px);
     background: #F7F7F5;
     border: 1px solid #E6E6E2;
     border-radius: 16px;
   }
   .v13-hero-band .v13-hero { max-width: 1160px; margin: 0 auto; }
   .v13-hero-band .v12-kicker {
-    margin: 0 0 14px; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--sub);
+    margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--sub);
   }
   .v13-hero-band .v12-title {
     margin: 0; font-size: clamp(34px, 3.6vw, 46px); font-weight: 800; letter-spacing: -.022em;
     line-height: 1.14; color: var(--ink); word-break: keep-all; text-wrap: balance;
   }
   .v13-hero-band .v12-title .v12-title-br { display: none; }
-  .v13-hero-band .v12-trust { margin: 18px 0 0; font-size: 14px; font-weight: 500; gap: 0; }
-  .v13-hero-band .v12-chips { margin: 22px 0 0; gap: 8px; }
+  .v13-hero-band .v12-trust { margin: 12px 0 0; font-size: 14px; font-weight: 500; gap: 0; }
+  .v13-hero-band .v12-chips { margin: 14px 0 0; gap: 8px; }
   .v13-hero-band .v12-chip {
     height: 36px; padding: 0 16px; font-size: 13px; background: #fff; border-color: #E0E0DB;
   }
   .v13-hero-band .v12-actions {
     flex-direction: row; align-items: stretch; justify-content: center;
-    gap: 12px; max-width: 720px; margin: 30px auto 0;
+    gap: 12px; max-width: 720px; margin: 18px auto 0;
   }
-  .v13-hero-band .v12-actions .guide-start { flex: 1.35 1 0; width: auto; min-height: 70px; margin: 0; }
+  .v13-hero-band .v12-actions .guide-start { flex: 1.35 1 0; width: auto; min-height: 62px; margin: 0; }
   .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 18px; }
   .v13-hero-band .v12-actions .v12-all-btn {
-    flex: 1 1 0; width: auto; min-height: 70px; font-size: 14px; background: #fff;
+    flex: 1 1 0; width: auto; min-height: 62px; font-size: 14px; background: #fff;
   }
   .v13-hero-band .v12-actions .v12-all-btn:hover { border-color: var(--ink); background: #fff; }
 
@@ -2010,7 +2010,7 @@
   .v13-showcase {
     display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     align-items: stretch; gap: 24px;
-    width: 100%; max-width: 1160px; margin: 30px auto 0;
+    width: 100%; max-width: 1160px; margin: 14px auto 0;
   }
   .v13-showcase > #v12DealCard[hidden] + #heroSection { grid-column: 1 / -1; }
   /* v13.1 오늘 확인된 할인 TOP 3 — 1장이면 에디토리얼 카드 1장(컬럼 전체) · 2~3장이면 컴팩트 가로 카드 세로 스택 */
@@ -2069,7 +2069,7 @@
   #homeView .v13-showcase .hero-wrap {
     display: flex; flex-direction: column; width: 100%; max-width: none; margin: 0; min-width: 0;
   }
-  #homeView .v13-showcase .hero-head { padding: 0 2px 12px; }
+  #homeView .v13-showcase .hero-head { padding: 0 2px 8px; }
   #homeView .v13-showcase .hero-head-title { font-size: 17px; font-weight: 800; letter-spacing: -.045em; }
   #homeView .v13-showcase .hero { flex: 1 1 auto; display: flex; flex-direction: column; border-radius: 16px; }
   .v13-showcase .hero-track { flex: 1 1 auto; }
@@ -2811,7 +2811,7 @@
   .v13-hero-band .v12-title { min-height: 1.14em; }
   .v13-hero-band .v12-trust { min-height: 1.5em; }
   .v13-hero-band .v12-chips { min-height: 36px; align-content: flex-start; }
-  .v13-hero-band .v12-actions { min-height: 70px; }
+  .v13-hero-band .v12-actions { min-height: 62px; }
   @media (max-width: 768px) {
     .v13-hero-band .v12-title { min-height: 2.4em; }
     .v13-hero-band .v12-chips { min-height: 32px; }
@@ -3796,3 +3796,129 @@ html.font-lg .hd-win-tag { font-size: 10px; height: 19px; }
   html.font-lg #heroTrack { min-height: 970px; }
 }
 .hero-copy { justify-content: center; }
+
+/* ============================================================================
+   v25.1 — PC 풀와이드 맞대결 + 크리스마스 무드 + 여백·중복 정리 + 검색 위젯 1개
+   ============================================================================ */
+/* 1) #v12DealCard 가 숨겨졌을 때 쇼케이스 1열 풀와이드 (JS .is-solo + CSS :has 병행) */
+.v13-showcase:has(> #v12DealCard[hidden]),
+.v13-showcase.is-solo { grid-template-columns: minmax(0, 1fr); }
+.v13-showcase:has(> #v12DealCard[hidden]) > #heroSection,
+.v13-showcase.is-solo > #heroSection { grid-column: 1 / -1; }
+/* 비교표 가격·리뷰 숫자 줄바꿈 0 */
+.hero-diff .hd-cell strong { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hero-pros .hp-fit { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+@media (min-width: 960px) {
+  .v13-showcase.is-solo .hero-slide,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-slide { grid-template-columns: minmax(0, 55fr) minmax(0, 45fr); }
+  .v13-showcase.is-solo .hero-copy,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 24px 32px 22px; gap: 9px; }
+  .v13-showcase.is-solo .hero h2,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero h2 { font-size: 28px; line-height: 1.22; }
+  .v13-showcase.is-solo .hero-pros,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros { padding: 9px 12px 10px; gap: 5px; max-width: none; }
+  .v13-showcase.is-solo .hp-fit,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hp-fit { font-size: 13.5px; }
+  .v13-showcase.is-solo .hero-compare.hero-diff,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-compare.hero-diff { max-width: none; }
+  .v13-showcase.is-solo .hero-diff-row .hd-cell,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell { padding: 6px 10px; }
+  .v13-showcase.is-solo .hd-head .hd-cell,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hd-head .hd-cell { padding: 5px 10px; }
+  .v13-showcase.is-solo .hero-cons,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons { max-width: none; }
+  .v13-showcase.is-solo .hero .btn-row,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn-row { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
+  .v13-showcase.is-solo .hero .btn,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn { min-height: 38px; }
+  .v13-showcase.is-solo .hero-dots,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-dots { padding: 7px 0 0; }
+}
+
+/* 2) 크리스마스 에디션 — html[data-season="xmas"] 일 때만 (다른 시즌·테마 간섭 0) */
+html[data-season="xmas"] .v12-home.v13-hero-band {
+  background: linear-gradient(180deg, #FFFCF5 0%, #F7FAF3 55%, #EDF4EC 100%);
+  border-color: #D9E5D6;
+}
+html[data-season="xmas"] .v12-home.v13-hero-band::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px;
+  border-radius: 16px 16px 0 0; pointer-events: none;
+  background: linear-gradient(90deg, #14532D 0%, #14532D 58%, #B4232E 58%, #B4232E 100%);
+}
+.xmas-snow, .xmas-pill { display: none; }
+html[data-season="xmas"] .xmas-snow {
+  display: block; position: absolute; inset: 0; border-radius: 16px; overflow: hidden; pointer-events: none;
+  background-image:
+    radial-gradient(circle at 12% 22%, rgba(255,255,255,.9) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 78% 12%, rgba(20,83,45,.16) 0 2.4px, transparent 3px),
+    radial-gradient(circle at 46% 68%, rgba(180,35,46,.13) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 90% 74%, rgba(20,83,45,.11) 0 1.6px, transparent 2.2px);
+  background-size: 220px 180px, 260px 200px, 320px 160px, 240px 220px;
+  background-repeat: repeat;
+  animation: xmasSnow 18s linear infinite;
+}
+@keyframes xmasSnow {
+  from { background-position: 0 0, 0 0, 0 0, 0 0; }
+  to { background-position: 0 180px, 0 200px, 0 160px, 0 220px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-season="xmas"] .xmas-snow { animation: none; }
+}
+html[data-season="xmas"] .v13-hero-band .v13-hero { position: relative; z-index: 1; }
+html[data-season="xmas"] .xmas-pill {
+  display: inline-flex; align-items: center; gap: 6px; margin: 0 0 10px; height: 26px; padding: 0 12px;
+  border-radius: 999px; background: #14532D; color: #FFFFFF; font-size: 11px; font-weight: 800; letter-spacing: .09em;
+  box-shadow: 0 2px 8px rgba(20,83,45,.18);
+}
+html[data-season="xmas"] .xmas-pill svg { width: 12px; height: 12px; flex: 0 0 auto; }
+html[data-season="xmas"] .v13-hero-band .v12-kicker { color: #14532D; }
+html[data-season="xmas"] .v13-hero-band .v12-chip { border-color: #DCE7DA; background: #FFFFFF; }
+html[data-season="xmas"] .v13-hero-band .v12-chip:hover { border-color: #14532D; color: #14532D; }
+html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start { background: #14532D; border-color: #14532D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(20,83,45,.18); }
+html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start:hover { background: #0F3F22; border-color: #0F3F22; color: #FFFFFF; }
+html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start .gs-sub { color: rgba(255,255,255,.8); }
+html[data-season="xmas"] .v13-hero-band .v12-actions .v12-all-btn { border-color: #B4232E; color: #9E1E28; font-weight: 800; }
+html[data-season="xmas"] .v13-hero-band .v12-actions .v12-all-btn:hover { background: #FBECEC; border-color: #B4232E; color: #8E1A24; }
+html[data-season="xmas"] .season-badge { background: #B4232E; box-shadow: 0 2px 8px rgba(180,35,46,.24); }
+html[data-season="xmas"] .v13-showcase .hero,
+html[data-season="xmas"] .v13-showcase .v12-deal-card { border-color: #D9E5D6; }
+html[data-theme="dark"][data-season="xmas"] .v12-home.v13-hero-band { background: linear-gradient(180deg,#151915 0%,#111612 60%,#0F1411 100%); border-color: #26352B; }
+html[data-theme="dark"][data-season="xmas"] .xmas-snow { opacity: .55; }
+html[data-theme="dark"][data-season="xmas"] .xmas-pill { background: #1D6439; }
+html[data-theme="dark"][data-season="xmas"] .v13-hero-band .v12-kicker { color: #8FD3A5; }
+html[data-theme="dark"][data-season="xmas"] .v12-actions .guide-start { background: #1B5E36; border-color: #2C7A4C; color: #F4FBF5; }
+html[data-theme="dark"][data-season="xmas"] .v12-actions .guide-start:hover { background: #246E42; border-color: #3B8A5B; color: #FFFFFF; }
+html[data-theme="dark"][data-season="xmas"] .v12-actions .guide-start .gs-sub { color: rgba(244,251,245,.78); }
+html[data-theme="dark"][data-season="xmas"] .v13-hero-band .v12-actions .v12-all-btn { border-color: #8E2B33; color: #FFB3B3; background: #1A1416; }
+html[data-theme="dark"][data-season="xmas"] .v13-hero-band .v12-actions .v12-all-btn:hover { background: #2A181B; border-color: #B4232E; }
+
+/* 3) 여백 정리 — PC 첫 화면에서 히어로 + 오늘의 맞대결이 한눈에 */
+@media (min-width: 769px) { .wrap { padding-top: 10px; } }
+.top-disclosure { margin: 0 0 4px; }
+#homeView { gap: 16px; }
+#homeView > .v13-showcase { margin-top: 14px; }
+#homeView > .recent-strip { margin-top: 0; }
+#homeView > .v13-top10 { margin-top: 14px; }
+@media (max-width: 640px) {
+  #homeView { gap: 14px; }
+  #homeView > .v13-showcase { margin-top: 12px; }
+  #homeView > .v13-top10 { margin-top: 12px; }
+}
+@media (min-width: 561px) {
+  .recent-strip { padding: 9px 12px 10px; gap: 6px; }
+  .rs-clear { height: 25px; padding: 0 9px; font-size: 11px; }
+  .rs-chip { height: 38px; max-width: 196px; padding: 0 11px 0 4px; gap: 7px; }
+  .rs-chip img { width: 30px; height: 30px; border-radius: 90px; object-fit: cover; flex: 0 0 auto; }
+  .rs-note { font-size: 10.5px; }
+}
+@media (max-width: 560px) {
+  .recent-strip { padding: 9px 12px 10px; gap: 6px; }
+  .rs-chip { height: 46px; max-width: 220px; padding: 0 10px 0 5px; gap: 7px; }
+  .rs-chip img { width: 34px; height: 34px; border-radius: 8px; }
+  .rs-chip-txt { justify-content: center; }
+  .rs-note { font-size: 10px; }
+}
+
+/* 4) 고정 헤더 떨림 방지 (삼성 인터넷 backdrop-filter 합성 흔들림 차단) */
+.site-head { -webkit-backdrop-filter: none; backdrop-filter: none; transform: translateZ(0); will-change: transform; background: rgba(255,255,255,.97); }
+html[data-theme="dark"] .site-head { background: rgba(14,14,16,.97); }

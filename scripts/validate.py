@@ -2090,7 +2090,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v1", "addEventListener('install'", "addEventListener('activate'",
+        for need in ("harupick-pwa-v25.1", "addEventListener('install'", "addEventListener('activate'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2127,7 +2127,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v1) · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.1) · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 

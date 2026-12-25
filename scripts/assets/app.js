@@ -1753,6 +1753,10 @@
   async function initV11Deal(){
     const dealBox = $("#v12DealCard");
     if(!dealBox) return;
+    /* v25.1: 할인 카드가 없을 때(또는 숨겨졌을 때) 쇼케이스가 1열 풀와이드로 펼쳐지도록 .is-solo 동기화 */
+    const showcaseBox = $("#v13Showcase");
+    const syncShowcaseSolo = () => { if(showcaseBox) showcaseBox.classList.toggle("is-solo", !!dealBox.hidden); };
+    syncShowcaseSolo();
     const DEAL_TOP = 3;            /* 할인율 % 상위 최대 3장 (1건=1장 · 2건=2장 · 3건+=3장 · 가짜 할인 0) */
     const DEAL_TOTAL = cards.filter(c => c.dataset.kind === "ad").length; /* 검증 상품 수(DEAL_TOTAL 실시간) — 1등 카드 '검증 N종 중 할인 1위' */
     const data = await loadDealData();
@@ -1791,6 +1795,7 @@
     dealBox.innerHTML = picks.map(dealCardHtml).join("");
     dealBox.setAttribute("data-count", String(picks.length));
     dealBox.hidden = false;
+    syncShowcaseSolo();
   }
 
   /* ---------- v15: 실데이터 워밍 — price-history 할인·리뷰증가를 실시간 TOP 10 + 검색 시트에 공유 ---------- */
@@ -1929,6 +1934,9 @@
     box.hidden = total === 0;
     const emptyWidget = $("#qsEmptyWidget");
     if(emptyWidget) emptyWidget.hidden = total !== 0;
+    /* v25.1: 0건 안내 박스 안에 위젯이 보이면 시트 하단 위젯은 숨겨 항상 1개만 노출 */
+    const coupaSec = $("#qsCoupaSec");
+    if(coupaSec) coupaSec.hidden = total === 0;
     if(empty){
       empty.hidden = total !== 0;
       if(total === 0){
@@ -3646,10 +3654,10 @@
       const cur = numAttr(c.dataset.price);
       const changed = (it.p !== null && it.p !== undefined && cur !== null && cur !== it.p);
       const diff = changed ? (cur < it.p ? "가격 내림" : "가격 올림") : "";
-      return '<button class="rs-chip' + (changed ? " is-changed" : "") + '" type="button" data-open="' + esc(it.id) + '" title="' + esc(title) + ' · 다시 보기">'
+      return '<button class="rs-chip' + (changed ? " is-changed" : "") + '" type="button" data-open="' + esc(it.id) + '" title="' + esc(title) + ' · 다시 보기" aria-label="' + esc(title) + ' 다시 보기">'
         + '<img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy">'
         + '<span class="rs-chip-txt"><span class="rs-chip-name">' + esc(title) + '</span>'
-        + (diff ? '<span class="rs-diff">' + diff + '</span>' : '<span class="rs-again">다시 보기</span>')
+        + (diff ? '<span class="rs-diff">' + diff + '</span>' : '')
         + '</span></button>';
     }).join("");
   }
