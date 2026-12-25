@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://harupick.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-25T11:05:57+09:00",
+  "updatedAt": "2026-12-25T12:02:32+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -1763,6 +1763,342 @@
       "airfresh-cocodor-woodball-50x2": {
         "price": 12930,
         "reviews": 16391
+      },
+      "towel-terryfarmer-200g-white-20": {
+        "price": 54910,
+        "reviews": 18402
+      },
+      "towel-cottoncloud-220g-deepgray-5": {
+        "price": 23750,
+        "reviews": 4564
+      },
+      "towel-songwol-180g-40s-navy-10": {
+        "price": 40800,
+        "reviews": 4356
+      },
+      "towel-hotelcollection-hand-gray-12": {
+        "price": 26880,
+        "reviews": 3885
+      },
+      "towel-cottonharmony-200g-pink-5": {
+        "price": 20320,
+        "reviews": 4190
+      },
+      "towel-songwol-clean-150g-white-10": {
+        "price": 27200,
+        "reviews": 2988
+      },
+      "showerfilter-puresome-vita-3": {
+        "price": 28560,
+        "reviews": 5883
+      },
+      "showerhead-daelimbas-waterboost-5": {
+        "price": 49500,
+        "reviews": 3891
+      },
+      "hygrometer-novalliving-ml0758": {
+        "price": 15200,
+        "reviews": 5469
+      },
+      "bathmat-dailylike-otter": {
+        "price": 11120,
+        "reviews": 5294
+      },
+      "bathmat-pril-jacquard-beige": {
+        "price": 8820,
+        "reviews": 3849
+      },
+      "bathmat-compoliving-90x150-sky": {
+        "price": 23330,
+        "reviews": 1260
+      },
+      "toiletcover-mirinae-o-3": {
+        "price": 32920,
+        "reviews": 2673
+      },
+      "facetowel-vape-popup-6": {
+        "price": 26010,
+        "reviews": 13409
+      },
+      "clip-hanger-katz-black-120": {
+        "price": 31680,
+        "reviews": 14626
+      },
+      "hanger-sj-rotating-nonslip-20": {
+        "price": 8250,
+        "reviews": 2327
+      },
+      "foodbin-bisviva-2l-ivory-6": {
+        "price": 31400,
+        "reviews": 2326
+      },
+      "storage-hanui-blanket-goldbrown-8": {
+        "price": 56000,
+        "reviews": 2585
+      },
+      "tissueholder-spiderlock-shelf-2": {
+        "price": 29800,
+        "reviews": 1619
+      },
+      "movingbox-gwangdong-navy-10": {
+        "price": 40000,
+        "reviews": 3765
+      },
+      "diffuser-hestras-bookstore-20": {
+        "price": 153560,
+        "reviews": 104816
+      },
+      "diffuser-cocodor-refill-woodie-6": {
+        "price": 27450,
+        "reviews": 85070
+      },
+      "diffuser-kundal-hinoki-4": {
+        "price": 34000,
+        "reviews": 84281
+      },
+      "diffuser-veca-aqua-2": {
+        "price": 9920,
+        "reviews": 47058
+      },
+      "diffuser-cocodor-refill-soap-200-5": {
+        "price": 12340,
+        "reviews": 24766
+      },
+      "diffuser-cocodor-blackcherry-3": {
+        "price": 23060,
+        "reviews": 21422
+      },
+      "diffuser-ascent-greenairy-8": {
+        "price": 34760,
+        "reviews": 26413
+      },
+      "diffuser-herb-interior-pet-food-3": {
+        "price": 18750,
+        "reviews": 7478
+      },
+      "candle-cocodor-winterjasmine-6": {
+        "price": 35180,
+        "reviews": 7840
+      },
+      "candle-yankee-autumnamber-3": {
+        "price": 22410,
+        "reviews": 10192
+      },
+      "bulb-tapo-multicolor-6": {
+        "price": 53940,
+        "reviews": 7922
+      },
+      "bulb-blinglight-20w-daylight-50": {
+        "price": 85250,
+        "reviews": 5480
+      },
+      "bedpad-bordrae-quilted-snow": {
+        "price": 19360,
+        "reviews": 5754
+      },
+      "bedpad-matila-fixedband-ivory": {
+        "price": 23920,
+        "reviews": 3930
+      },
+      "pillow-ruave-zipper-charcoal-12": {
+        "price": 111040,
+        "reviews": 5444
+      },
+      "pillowcover-miloandgaebi-dino": {
+        "price": 35340,
+        "reviews": 2030
+      },
+      "mattress-sensemom-signature9": {
+        "price": 110670,
+        "reviews": 2940
+      },
+      "stool-katz-folding-xl-10": {
+        "price": 111200,
+        "reviews": 4430
+      },
+      "shelf-harukkom-open-2tier-white": {
+        "price": 55390,
+        "reviews": 1296
+      },
+      "paint-noroo-pantone-egret-4l": {
+        "price": 51090,
+        "reviews": 16143
+      },
+      "bedpad-dejari-snug-yellow": {
+        "price": 27900,
+        "reviews": 2224
+      },
+      "dishsoap-trio-antibac-10": {
+        "price": 22200,
+        "reviews": 124154
+      },
+      "dishsoap-soonsaem-grapefruit-3": {
+        "price": 10040,
+        "reviews": 94613
+      },
+      "drain-pigeon-drillpung-4": {
+        "price": 16530,
+        "reviews": 88623
+      },
+      "dishsoap-soonsaem-lime-4": {
+        "price": 17760,
+        "reviews": 36929
+      },
+      "bleach-beat-o2-3kg-6": {
+        "price": 42930,
+        "reviews": 32081
+      },
+      "draincleaner-homestar-maegicpungpung-3": {
+        "price": 11160,
+        "reviews": 25764
+      },
+      "dishwasher-frosch-lemon-2": {
+        "price": 26200,
+        "reviews": 15782
+      },
+      "dishsoap-pril-greenherb-6": {
+        "price": 24680,
+        "reviews": 15011
+      },
+      "dishsoap-jayeonpong-orange-2": {
+        "price": 12800,
+        "reviews": 10405
+      },
+      "cleaner-yuhanrox-kitchen-500-6": {
+        "price": 17840,
+        "reviews": 6972
+      },
+      "dishwasher-livinglab-allinone-12": {
+        "price": 69400,
+        "reviews": 6171
+      },
+      "oxygenbleach-rainbow-basic-2kg-5": {
+        "price": 28800,
+        "reviews": 119392
+      },
+      "cleaner-drbeckmann-induction-3": {
+        "price": 21600,
+        "reviews": 3254
+      },
+      "degreaser-seesco-power-5": {
+        "price": 23760,
+        "reviews": 2758
+      },
+      "dishsoap-pril-wildberry-5": {
+        "price": 23500,
+        "reviews": 13475
+      },
+      "mopcloth-basic-12": {
+        "price": 22700,
+        "reviews": 12188
+      },
+      "mopcloth-scotch-doubleaction-20-4": {
+        "price": 24930,
+        "reviews": 4780
+      },
+      "mopcloth-monstergel-refill-24-2": {
+        "price": 20780,
+        "reviews": 2193
+      },
+      "trashbag-aquadun-80l-200": {
+        "price": 15690,
+        "reviews": 4240
+      },
+      "trashbag-comet-100l-400": {
+        "price": 46800,
+        "reviews": 59584
+      },
+      "laundrynets-catchchum-12": {
+        "price": 11700,
+        "reviews": 1139
+      },
+      "dryingrack-itemtalk-blanket": {
+        "price": 25860,
+        "reviews": 2405
+      },
+      "moldremover-baekhwa-brush-300": {
+        "price": 11900,
+        "reviews": 7363
+      },
+      "tissue-comet-premium-280-36": {
+        "price": 48740,
+        "reviews": 153775
+      },
+      "softener-downy-white-tea-lily-1l-6": {
+        "price": 26900,
+        "reviews": 206736
+      },
+      "shampoo-headshoulders-cool-menthol-3": {
+        "price": 26080,
+        "reviews": 116093
+      },
+      "spotpatch-comet-hydrocolloid-5": {
+        "price": 36050,
+        "reviews": 55972
+      },
+      "handsoap-ikekkitae-lemon-18l-3": {
+        "price": 25320,
+        "reviews": 47412
+      },
+      "gloves-livinglab-latex-m-6": {
+        "price": 12150,
+        "reviews": 40421
+      },
+      "batteries-swissadvance-aaa-45": {
+        "price": 69000,
+        "reviews": 33658
+      },
+      "batteries-energizer-aa-16x4": {
+        "price": 32310,
+        "reviews": 49362
+      },
+      "toiletroll-codi-lavender-30-3": {
+        "price": 30800,
+        "reviews": 218467
+      },
+      "toiletroll-kleenex-ultraclean-27-3": {
+        "price": 53810,
+        "reviews": 105300
+      },
+      "tissue-monariza-300-12": {
+        "price": 16970,
+        "reviews": 49147
+      },
+      "wipes-kleenex-jumbo-70-4": {
+        "price": 7900,
+        "reviews": 19867
+      },
+      "dehumidifier-mulmeokneunhama-54": {
+        "price": 61900,
+        "reviews": 91610
+      },
+      "freshener-febreze-refresh-refill-6": {
+        "price": 22850,
+        "reviews": 48894
+      },
+      "freshener-wdressroom-97-3sets": {
+        "price": 33200,
+        "reviews": 27585
+      },
+      "dehumidifier-pigeon-smgzero-18": {
+        "price": 13900,
+        "reviews": 23507
+      },
+      "dehumidifier-scart-closet-30": {
+        "price": 158820,
+        "reviews": 12576
+      },
+      "hotpack-happydays-pocket-100": {
+        "price": 33860,
+        "reviews": 89391
+      },
+      "hotpack-haruon-sticker-18": {
+        "price": 60180,
+        "reviews": 54336
+      },
+      "hotpack-livingsgongshik-foot-30": {
+        "price": 9800,
+        "reviews": 20970
       }
     }
   }

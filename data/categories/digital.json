@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 23
+    "count": 24
   },
-  "count": 23,
+  "count": 24,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -30,6 +30,7 @@
     "cable-belkin-usbc-2m",
     "powerbank-xiaomi-20000",
     "usb-samsung-fitplus-128",
+    "multitap-sseazio",
     "speaker-pleigo-bs15",
     "watch-galaxy8-l330n",
     "mouse-homeplanet-hp01",
@@ -710,6 +711,65 @@
       "toss": null,
       "passTags": [],
       "situations": []
+    },
+    {
+      "id": "multitap-sseazio",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 1p",
+      "brand": "써지오",
+      "price": 11500,
+      "priceText": "11,500원",
+      "unitPrice": "",
+      "reviews": 94817,
+      "fit": "안 쓰는 가전만 골라 끌 수 있어 대기전력 관리가 쉬운 3구 개별 스위치 멀티탭. 원룸에서 충전기·조명을 한곳에 모은 분께.",
+      "con": "단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복",
+      "link": "https://link.coupang.com/a/jGIrBwfopo",
+      "img": "img/multitap-sseazio.jpg",
+      "imgUrl": "https://harupick.github.io/img/multitap-sseazio.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "개별 스위치",
+        "3구",
+        "안전커버 포함",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "써지오 개별 멀티탭 3구 DH-2039-RT 스위치 콘센트 안전커버 원룸 대기전력",
+      "meta": "리뷰 94,817개 · 3구 개별스위치 · 3m · 로켓배송 · 12/22 기준",
+      "imgAlt": "써지오 개별 멀티탭 3구",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 9만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIrBwfopo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
     },
     {
       "id": "speaker-pleigo-bs15",

@@ -22,7 +22,7 @@
      헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼, --container 1200px,
      #homeView = 히어로 밴드 단일 라운드 카드(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px · 풀블리드 트릭 0 · 46px/28px 타이포 · 2버튼 가로/세로)
      = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 'Less regret, Better pick.'(.v12-title · lang=en · 모바일 2줄 .v12-title-br) + 고정 신뢰선 '단점까지 고른 오늘의 셀렉션'(할인 링크 0 · 하루픽만의 차별점)
-     + 인기 칩 3개만(전기세 아끼기 → /guide/winter-heating-cost.html · 원룸 필수템 → data-sit-chip="studio" 상황 필터 · 가성비 선물 → /guide/seollal-gifts-2027.html · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest())
+     + 인기 칩 3개만(전기세 아끼기 → /guide/winter-heating-cost.html · 원룸 필수템 → data-sit-chip="studio" 상황 필터 · 가성비 선물 → /guide/seollal-gifts-2027.html · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '3초 맞춤 픽 →' #tryNowBtn → #finderTryModal)
      → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(1등 카드 '오늘 최대 할인' + 2~3등 카드 '오늘 확인된 할인' TOP 3 · 할인율 % 최대 · 리뷰 1,000+ 우선 · 실하락 1건=1장·2건=2장·3건+=3장 · 0건 hidden)
      / 우 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) — #v12DealCard hidden이면 #heroSection 이 grid-column: 1 / -1 전체 폭
      → 베스트 상품 TOP 10(#v12Top10 · v15 실시간 랭킹 엔진: 실데이터 price-history 할인/리뷰증가 가산 + KST 정각 순환 · ▲/▼/NEW/— 배지 · live dot 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 N종 보기 →'(BUILD:COUNT:products) /all/)
@@ -746,9 +746,9 @@ def check_site(rep: Report, data: dict):
         for gone in ("is-mini", "사용법 다시 보기", "syncGuideStart"):
             if gone in index_text:
                 rep.err(f"home_diet: permanent large dark CTA violated — '{gone}' must be removed completely")
-        # ④-2 서브 버튼 = '바로 사용해보기 →' (#tryNowBtn → #finderTryModal 3초 맞춤 픽 체험 모달 · v17)
-        if '<button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">바로 사용해보기 →</button>' not in hv_html:
-            rep.err("home_diet: #homeView sub button must be <button class=\"v12-all-btn\" id=\"tryNowBtn\" type=\"button\" aria-haspopup=\"dialog\" aria-controls=\"finderTryModal\">바로 사용해보기 →</button>")
+        # ④-2 서브 버튼 = '3초 맞춤 픽 →' (#tryNowBtn → #finderTryModal 3초 맞춤 픽 체험 모달 · v18)
+        if '<button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">3초 맞춤 픽 →</button>' not in hv_html:
+            rep.err("home_diet: #homeView sub button must be <button class=\"v12-all-btn\" id=\"tryNowBtn\" type=\"button\" aria-haspopup=\"dialog\" aria-controls=\"finderTryModal\">3초 맞춤 픽 →</button>")
         if f'제품 전체 보기 ({products_n}종)' in hv_html or 'class="v12-all-btn" href="/all/"' in hv_html:
             rep.err("home_diet: old #homeView sub button '제품 전체 보기 (N종) →' (/all/) must be removed (제품 전체 보기 lives in cat-nav only)")
         if 'else if(goto.hasAttribute("data-goto-best")){ goBest(); }' not in index_text:
@@ -924,7 +924,7 @@ def check_site(rep: Report, data: dict):
             rep.err("v11_search: #searchSuggest positioning CSS (.search-row relative + #searchSuggest absolute) missing")
         rep.ok(f"home_diet: v13 flagship home — hero band(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px 단일 카드 · 풀블리드 트릭 0 · 46px/28px) + date kicker #v12Today '<날짜> · 하루픽 셀렉션' "
                f"+ headline 'Less regret, Better pick.' + fixed trust line '단점까지 고른 오늘의 셀렉션' (deal link removed) + 3 popular chips only (전기세 아끼기 · 원룸 필수템→studio 필터 · 가성비 선물 · deal chip 0) + "
-               "2 buttons (#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() #bestView · desktop row / mobile column) + "
+               "2 buttons (#guideStartBtn 영구 대형 다크 + '3초 맞춤 픽 →' #tryNowBtn → #finderTryModal · desktop row / mobile column) + "
                "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(1등 '오늘 최대 할인' + '검증 120종 중 할인 1위' + 2~3등 '오늘 확인된 할인' TOP 3 · hidden until real drops · 1건=1장) / right #heroSection "
                "(hidden deal 시 hero grid-column 1 / -1) + #v12Top10 2-col×5-row ranking board (header '전체 120종 보기 →' /all/) · 오늘의 픽 3종 없음 · --container 1200px")
         rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/단점: 1줄), "
@@ -1043,27 +1043,29 @@ def check_site(rep: Report, data: dict):
         'id="onboardModal"', 'id="onboardCount"', 'id="onboardBar"', 'id="onboardProgress"',
         'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"',
         'data-ob-step="0"', 'data-ob-step="1"', 'data-ob-step="2"', 'data-ob-step="3"',
-        'data-ob-action="hero"', 'data-ob-action="filter"', 'data-ob-action="calc"',
-        # 초보자용 쉬운 말 4단계 (스펙·패스 조건·제외 필터·맞대결·카테고리 같은 어려운 말 0)
-        'aria-label="1단계 고민될 땐, 딱 2개만 비교해요"',
-        'aria-label="2단계 싫은 건 먼저 빼고 보세요"',
-        'aria-label="3단계 한눈에 보고 편한 곳에서 사세요"',
-        'aria-label="4단계 돈 아끼는 도구도 같이 써요"',
-        '<h2 class="ob-title">고민될 땐, 딱 2개만 비교해요</h2>',
-        '<p class="ob-desc">잘 팔리는 2개를 나란히 놓고, 좋은 점뿐 아니라 아쉬운 점까지 솔직하게 알려 줘요.</p>',
-        '<button class="ob-action" type="button" data-ob-action="hero">둘 중 뭐가 좋을지 보기</button>',
-        '<h2 class="ob-title">싫은 건 먼저 빼고 보세요</h2>',
-        '<p class="ob-desc">시끄러운 거, 자꾸 사야 하는 거처럼 안 맞는 조건을 끄면 마음에 드는 것만 남아요.</p>',
-        '<button class="ob-action" type="button" data-ob-action="filter">직접 빼 보기</button>',
-        '<h2 class="ob-title">한눈에 보고 편한 곳에서 사세요</h2>',
-        f'<p class="ob-desc"><!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->개 물건을 한 표에서 쭉 훑어보고, 쿠팡이랑 토스 중 더 편한 곳을 고르면 돼요.</p>',
-        f'<a class="ob-action" href="/all/"><!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->개 한눈에 보기</a>',
-        '<h2 class="ob-title">돈 아끼는 도구도 같이 써요</h2>',
-        '<p class="ob-desc">전기세가 얼마나 나올지 계산해 보고, 가격이 내려가면 텔레그램으로 조용히 알려 줘요.</p>',
-        '>전기세 계산</button>', '<a class="ob-chip" href="/guide/">꿀팁 노트</a>',
-        '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">할인 알림 받기</a>',
+        'data-ob-action="search"', 'data-ob-action="categories"', 'data-ob-action="filter"',
+        'data-ob-action="finder"', 'data-ob-action="theme"', 'data-ob-action="menu"',
+        # v18 최신 실제 기능 4단계 (어려운 말 0 · 3줄 안쪽 · 단계마다 바로 눌러보기 CTA)
+        'aria-label="1단계 하단 검색·카테고리로 바로 찾기"',
+        'aria-label="2단계 단점부터 보고, 싫은 건 빼고"',
+        'aria-label="3단계 3초 맞춤 픽으로 바로 추천받기"',
+        'aria-label="4단계 다크모드 · 공유 · 앱 설치까지"',
+        '<h2 class="ob-title">하단 검색·카테고리로 바로 찾기</h2>',
+        '<p class="ob-desc">화면 아래 검색은 이름으로, 카테고리는 분야별로 바로 찾아 줘요.</p>',
+        '<button class="ob-chip" type="button" data-ob-action="search">검색 열어 보기</button>',
+        '<button class="ob-chip" type="button" data-ob-action="categories">카테고리 열어 보기</button>',
+        '<h2 class="ob-title">단점부터 보고, 싫은 건 빼고</h2>',
+        '<p class="ob-desc">카드마다 솔직한 단점: 한 줄이 있어요. 싫은 조건은 조건 설정에서 빼면 돼요.</p>',
+        '<button class="ob-action" type="button" data-ob-action="filter">조건 설정 열어 보기</button>',
+        '<h2 class="ob-title">3초 맞춤 픽으로 바로 추천받기</h2>',
+        '<p class="ob-desc">세 가지만 고르면 지금 상황에 맞는 상품 3개를 바로 골라 드려요.</p>',
+        '<button class="ob-action" type="button" data-ob-action="finder">직접 해보기</button>',
+        '<h2 class="ob-title">다크모드 · 공유 · 앱 설치까지</h2>',
+        '<p class="ob-desc">오른쪽 위 달·해 아이콘으로 화면을 바꾸고, 전체 메뉴에서 앱으로 설치하기와 공유하기를 할 수 있어요.</p>',
+        '<button class="ob-chip" type="button" data-ob-action="theme">다크모드 켜 보기</button>',
+        '<button class="ob-chip" type="button" data-ob-action="menu">전체 메뉴 열기</button>',
         "건너뛰기", 'onboardIdx === ONBOARD_TOTAL - 1 ? "알겠어요, 시작하기" : "다음"',
-        "scrollToPassFilter", "openCalcModal", "scrollToHero",
+        "scrollToPassFilter", "openSearchSheet", "openCategoryDrawer", "openFinderTry", "toggleTheme", "openMenu",
         'aria-haspopup="dialog"', 'aria-controls="onboardModal"',
     ):
         if need not in index_text:
@@ -1074,13 +1076,16 @@ def check_site(rep: Report, data: dict):
         rep.err("onboard_tour: #onboardModal block not found")
     else:
         ob_html = ob_m.group(0)
-        for hard in ("스펙", "패스 조건", "제외 필터", "맞대결", "카테고리"):
+        for hard in ("스펙", "패스 조건", "제외 필터", "맞대결"):
             if hard in ob_html:
                 rep.err(f"onboard_tour: hard word must be removed from #onboardModal copy: {hard}")
-        for old in ("맞대결 보기", "필터 써 보기", "전체 상품 보기", "가격 할인 알림"):
+        for old in ("맞대결 보기", "필터 써 보기", "전체 상품 보기", "가격 할인 알림",
+                    "고민될 땐, 딱 2개만 비교해요", "싫은 건 먼저 빼고 보세요", "한눈에 보고 편한 곳에서 사세요",
+                    "돈 아끼는 도구도 같이 써요", "둘 중 뭐가 좋을지 보기", "직접 빼 보기"):
             if old in ob_html:
                 rep.err(f"onboard_tour: old tour wording still present in #onboardModal: {old}")
     for gone in ("<button class=\"ob-action\" type=\"button\" data-ob-action=\"hero\">맞대결 보기</button>",
+                 '<button class="ob-action" type="button" data-ob-action="hero">둘 중 뭐가 좋을지 보기</button>',
                  '<a class="ob-action" href="/all/">전체 상품 보기</a>',
                  '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>',
                  '? "시작하기" : "다음"'):
@@ -1096,16 +1101,18 @@ def check_site(rep: Report, data: dict):
         rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn + #menuModal '30초 안내 보기' (no auto popup)")
     if 'const mo = e.target.closest("[data-menu-onboard]");' not in index_text or 'if(mo){ e.preventDefault(); const mm = mo.closest(".modal"); if(mm) closeModal(mm); openOnboard(); return; }' not in index_text:
         rep.err("onboard_tour: #menuModal '30초 안내 보기' (data-menu-onboard) must close the menu and open the tour")
-    if 'if(act === "hero"){ closeModal(onboardModal); openHero(); }' not in index_text:
-        rep.err("onboard_tour: step 1 '둘 중 뭐가 좋을지 보기' must jump to the home hero (#heroSection)")
+    if 'if(act === "search"){ closeModal(onboardModal); openSearchSheet(); }' not in index_text:
+        rep.err("v18_onboard: step 1 '검색 열어 보기' must close the tour and open #searchSheet")
+    if 'if(act === "categories"){ closeModal(onboardModal); openCategoryDrawer(); }' not in index_text:
+        rep.err("v18_onboard: step 1 '카테고리 열어 보기' must close the tour and open #catSheet")
     if 'if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }' not in index_text:
-        rep.err("onboard_tour: step 2 '직접 빼 보기' must switch to #shelvesView + #filterBar")
-    if f'<a class="ob-action" href="/all/"><!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->개 한눈에 보기</a>' not in index_text:
-        rep.err(f"onboard_tour: step 3 deep action must read '{products_n}개 한눈에 보기' and link to /all/")
-    if '<a class="ob-chip" href="/guide/">꿀팁 노트</a>' not in index_text:
-        rep.err("onboard_tour: step 4 must link to /guide/")
-    if '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">할인 알림 받기</a>' not in index_text:
-        rep.err("onboard_tour: step 4 must link to telegram discount alerts with label '할인 알림 받기'")
+        rep.err("v18_onboard: step 2 '조건 설정 열어 보기' must switch to #shelvesView + #filterBar")
+    if 'if(act === "finder"){ closeModal(onboardModal); openFinderTry(); }' not in index_text:
+        rep.err("v18_onboard: step 3 '직접 해보기' must close the tour and open #finderTryModal")
+    if 'if(act === "theme"){ closeModal(onboardModal); toggleTheme(); }' not in index_text:
+        rep.err("v18_onboard: step 4 '다크모드 켜 보기' must close the tour and toggle the theme")
+    if 'if(act === "menu"){ closeModal(onboardModal); openMenu(); }' not in index_text:
+        rep.err("v18_onboard: step 4 '전체 메뉴 열기' must close the tour and open #menuModal")
     if 'id="onboardModal"' in index_text and re.search(r'setTimeout\([^)]*openOnboard', index_text):
         rep.err("onboard_tour: tour must never auto-open on a timer")
 
@@ -1424,9 +1431,10 @@ def check_site(rep: Report, data: dict):
         rep.err("v17_header: .cat-guide right-aligned CSS hook missing")
     rep.ok("onboard_tour: #guideStartBtn = permanent large dark CTA (하루픽이 처음이신가요? / 고민 줄이는 법, 30초면 충분해요 → · "
            "no .is-mini / no '사용법 다시 보기' · hp_onboard_done stored) + "
-           "#onboardModal 4 steps in plain beginner words (1/4 고민될 땐, 딱 2개만 비교해요 · 2/4 싫은 건 먼저 빼고 보세요 · "
-           "3/4 한눈에 보고 편한 곳에서 사세요 · 4/4 돈 아끼는 도구도 같이 써요 · no hard words) + progress bar + "
-           "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
+           "#onboardModal 4 steps in plain beginner words v18 (1/4 하단 검색·카테고리로 바로 찾기 → 검색 열어 보기/카테고리 열어 보기 · "
+           "2/4 단점부터 보고, 싫은 건 빼고 → 조건 설정 열어 보기 · 3/4 3초 맞춤 픽으로 바로 추천받기 → 직접 해보기 = #finderTryModal · "
+           "4/4 다크모드 · 공유 · 앱 설치까지 → 다크모드 켜 보기/전체 메뉴 열기 · no hard words) + progress bar + "
+           "search/categories/filter/finder/theme/menu actions → openSearchSheet/openCategoryDrawer/showPassFilter/openFinderTry/toggleTheme/openMenu, "
            "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
            "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
            "#mobileBottomNav 3칸 고정 바(v15: 검색·홈·카테고리 → 카테고리 #catSheet · 검색 시트 #searchSheet · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
@@ -2069,7 +2077,127 @@ def check_v17(rep: Report):
            "3초 맞춤 픽 체험 모달(#finderTryModal · 1/3 어디에 → 2/3 싫은 단점(data-pass 상위 5 자동 + 다 괜찮아요) → 3/3 예산 → TOP 3 실 cards 실시간 필터 + 추천 이유 + 단점 + 같은 조건 전체 N종 보기 → budgetSel 필터 뷰 직행 + 다시 고르기 · ESC/×/배경 닫힘)")
 
 
+def check_v18(rep: Report, data: dict):
+    """v18 — Wave2-D 301종 + 코코 소비자 점검 버그 5종(필터 정확도 · 사진 잘림 · 상품 수 통일 · 카테고리 오분류 · 버튼명/온보딩) + 순위 배지 대비."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    products_n = len(data["products"])
+    info_n = len(data["info"])
+
+    # 1) 상품 수 통일 — 광고 상품 301종 (정보 4편과 섞인 221/217 표기 제거)
+    if products_n != 301 or info_n != 4:
+        rep.err(f"v18_count: expected 301 products + 4 info (found {products_n} + {info_n})")
+    for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종</span>',
+                 'if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";',
+                 'if(resultCount) resultCount.textContent = "총 " + visible + "건";',
+                 'function adCards(){ return cards.filter(c => c.dataset.kind === "ad"); }',
+                 'count = cards.filter(c => c.dataset.kind === "ad" && (key === "all" || chipPriceOk(numAttr(c.dataset.price), key))).length;',
+                 'if(key === "info") count = cards.filter(c => c.dataset.cat === "info").length;'):
+        if need not in idx:
+            rep.err(f"v18_count: missing hook: {need}")
+    if 'count = cards.length;' in idx or 'cards.filter(c => c.dataset.band === key)' in idx:
+        rep.err("v18_count: chip counts must use ad products + actual data-price (old cards.length/data-band count still present)")
+    if 'resultCount.textContent = "조건 충족 ' in idx:
+        rep.err("v18_count: old resultCount wording must be removed")
+
+    # 2) 가격 필터 정확도 — data-price 숫자 비교 + 5~10만 원 구간
+    for need in ('<button class="chip" type="button" data-chip="midhigh">5~10만 원 실속템 <span class="chip-n" aria-hidden="true"></span></button>',
+                 'midhigh: "5~10만 원 실속템"',
+                 'function chipPriceOk(price, key){',
+                 'if(key === "low") return price <= 20000;',
+                 'if(key === "mid") return price > 20000 && price <= 50000;',
+                 'if(key === "midhigh") return price > 50000 && price <= 100000;',
+                 'if(key === "high") return price > 100000;',
+                 'else if(c.dataset.kind !== "ad" || !chipPriceOk(numAttr(c.dataset.price), activeChip)) return false;'):
+        if need not in idx:
+            rep.err(f"v18_filter: missing price-filter hook: {need}")
+    if 'const ok = activeChip === "info" ? c.dataset.cat === "info" : c.dataset.band === activeChip;' in idx:
+        rep.err("v18_filter: price chips must compare data-price numbers, not data-band")
+
+    # 3) 패스 조건 필터 정확도 — data-pass 토큰 + 단점: 텍스트 안전 매칭
+    for need in ('const PASS_TEXT_RULES = {',
+                 'function passWeakText(c){',
+                 'function passTextHit(c, key){',
+                 'function passCardHit(c, key){',
+                 'if(Array.from(passSel).some(k => passTextHit(c, k))) return false;',
+                 'if(Array.from(st.passes).some(k => passTextHit(c, k))) return false;',
+                 'if(passCardHit(c, t)) counts.set(t, (counts.get(t) || 0) + 1);',
+                 'noise: /소음|소리가|소리 ?나|시끄러/,'):
+        if need not in idx:
+            rep.err(f"v18_pass: missing pass text-match hook: {need}")
+    if 'return weak.replace(/저소음|무소음|식기세척기/g, "");' not in idx:
+        rep.err("v18_pass: passWeakText must ignore 저소음/무소음/식기세척기 (positive noise labels & appliance names)")
+
+    # 4) 상품 사진 잘림 수정 — object-fit: contain + 흰색/다크 패딩 배경
+    for need in ('.p-thumb { position: relative; aspect-ratio: 4 / 3; background: #FFFFFF; overflow: hidden; }',
+                 '.p-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 8px; display: block; transition: transform .35s ease; }',
+                 '  .p-thumb { background: #FFFFFF; }',
+                 '.fty-card-thumb { position: relative; display: block; width: 74px; height: 74px; border-radius: 9px; overflow: hidden; background: #FFFFFF; }',
+                 '.fty-card-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 4px; display: block; }',
+                 'html[data-theme="dark"] .fty-card-thumb {\n    background: #1A1A1E;'):
+        if need not in idx:
+            rep.err(f"v18_thumb: missing contain CSS hook: {need}")
+    if '  .p-thumb img { width: 100%; height: 100%; object-fit: cover;' in idx or '  .fty-card-thumb img { width: 100%; height: 100%; object-fit: cover;' in idx:
+        rep.err("v18_thumb: product card thumbnails must use object-fit: contain (old cover rule still present)")
+
+    # 5) 3초 맞춤 픽 순위 배지 대비 — 흰 글자 #FFFFFF on #141414 (다크 #141414 on #F5F5F7)
+    for need in ('background: #141414; color: #FFFFFF; font-size: 11px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }',
+                 "html[data-theme=\"dark\"] .fty-rank { background: #F5F5F7; color: #141414; }"):
+        if need not in idx:
+            rep.err(f"v18_rank: fty-rank contrast hook missing: {need}")
+    if 'background: var(--ink); color: #0E0E10; font-size: 11px' in idx:
+        rep.err("v18_rank: .fty-rank must not use var(--ink) background with dark text")
+
+    # 6) #tryNowBtn 버튼명 '3초 맞춤 픽 →' + 최신 온보딩 4단계
+    for need in ('<button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">3초 맞춤 픽 →</button>',
+                 '<h2 class="ob-title">하단 검색·카테고리로 바로 찾기</h2>',
+                 '<h2 class="ob-title">단점부터 보고, 싫은 건 빼고</h2>',
+                 '<h2 class="ob-title">3초 맞춤 픽으로 바로 추천받기</h2>',
+                 '<h2 class="ob-title">다크모드 · 공유 · 앱 설치까지</h2>',
+                 'data-ob-action="search">검색 열어 보기</button>',
+                 'data-ob-action="categories">카테고리 열어 보기</button>',
+                 'data-ob-action="filter">조건 설정 열어 보기</button>',
+                 'data-ob-action="finder">직접 해보기</button>',
+                 'data-ob-action="theme">다크모드 켜 보기</button>',
+                 'data-ob-action="menu">전체 메뉴 열기</button>'):
+        if need not in idx:
+            rep.err(f"v18_ui: missing hook: {need}")
+    if "바로 사용해보기" in idx:
+        rep.err("v18_ui: old #tryNowBtn label '바로 사용해보기' must be removed")
+    for old in ("고민될 땐, 딱 2개만 비교해요", "돈 아끼는 도구도 같이 써요", "한눈에 보고 편한 곳에서 사세요"):
+        if old in idx:
+            rep.err(f"v18_ui: old onboarding wording still present: {old}")
+
+    # 7) 카테고리 오분류 3종 이동 확인 (data)
+    by_id = {p["id"]: p for p in data["products"]}
+    label = {c["id"]: c["label"] for c in data["categories"]}
+    for pid, want in (("multitap-sseazio", "digital"), ("steamiron-tefal-dt2026", "cleaning"),
+                      ("yogamat-comet-nbr-10-3", "health")):
+        p = by_id.get(pid)
+        if not p:
+            rep.err(f"v18_cat: product missing: {pid}")
+        elif p.get("cat") != want or p.get("catLabel") != label.get(want):
+            rep.err(f"v18_cat: {pid} must be cat={want} (found {p.get('cat')!r} / {p.get('catLabel')!r})")
+
+    # 8) 2026-12-25 가격 스냅샷 301종
+    try:
+        ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
+        snap = ph.get("history", {}).get("2026-12-25", {})
+        if len(snap) != products_n:
+            rep.err(f"v18_price_history: 2026-12-25 snapshot must have {products_n} entries (found {len(snap)})")
+    except Exception as e:
+        rep.err(f"v18_price_history: cannot read price-history.json: {e}")
+
+    rep.ok(f"v18 (Wave2-D): products={products_n} + info={info_n} (counts 통일 · #resultCount '총 N건' 실시간 · 칩 카운트=광고 상품 실가격) + "
+           "가격 필터 data-price 숫자 비교(≤2만 / 2~5만 / 5~10만 / 10만+) · data-chip midhigh "
+           "+ 패스 필터 data-pass 토큰 + 단점: 텍스트 안전 매칭(소음 등 · 저소음/무소음 제외) "
+           "+ 사진 잘림 수정(.p-thumb/.fty-card-thumb object-fit: contain + #FFFFFF/#1A1A1E) "
+           "+ fty-rank 대비 #FFFFFF on #141414 (다크 #141414 on #F5F5F7) "
+           "+ #tryNowBtn '3초 맞춤 픽 →' + 온보딩 4단계 최신화(하단 검색·카테고리 / 단점·조건 설정 / 3초 맞춤 픽 직접 해보기 / 다크모드·공유·앱 설치) "
+           "+ 카테고리 오분류 3종 이동(멀티탭→digital · 스팀다리미→cleaning · 요가매트→health) + 2026-12-25 스냅샷 301종")
+
+
 def main() -> int:
+
     rep = Report()
     try:
         data = builder.load_data(ROOT)
@@ -2080,6 +2208,7 @@ def main() -> int:
     check_site(rep, data)
     check_pwa(rep)
     check_v17(rep)
+    check_v18(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

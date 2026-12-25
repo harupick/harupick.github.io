@@ -14,9 +14,9 @@
       "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
       "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
     ],
-    "count": 18
+    "count": 39
   },
-  "count": 18,
+  "count": 39,
   "order": [
     "candle-comet",
     "moodlight-hp",
@@ -35,7 +35,28 @@
     "drawer-shabas-400-3",
     "doormat-sunsu-coil-2",
     "diffuser-cocodor-frenchlavender",
-    "bedpad-amante-fleece"
+    "bedpad-amante-fleece",
+    "diffuser-hestras-bookstore-20",
+    "diffuser-cocodor-refill-woodie-6",
+    "diffuser-kundal-hinoki-4",
+    "diffuser-veca-aqua-2",
+    "diffuser-cocodor-refill-soap-200-5",
+    "diffuser-cocodor-blackcherry-3",
+    "diffuser-ascent-greenairy-8",
+    "diffuser-herb-interior-pet-food-3",
+    "candle-cocodor-winterjasmine-6",
+    "candle-yankee-autumnamber-3",
+    "bulb-tapo-multicolor-6",
+    "bulb-blinglight-20w-daylight-50",
+    "bedpad-bordrae-quilted-snow",
+    "bedpad-matila-fixedband-ivory",
+    "pillow-ruave-zipper-charcoal-12",
+    "pillowcover-miloandgaebi-dino",
+    "mattress-sensemom-signature9",
+    "stool-katz-folding-xl-10",
+    "shelf-harukkom-open-2tier-white",
+    "paint-noroo-pantone-egret-4l",
+    "bedpad-dejari-snug-yellow"
   ],
   "items": [
     {
@@ -1062,6 +1083,1173 @@
       ],
       "productId": "6764152921",
       "itemId": "24495319814"
+    },
+    {
+      "id": "diffuser-hestras-bookstore-20",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "헤트라스 대용량 디퓨저, 북스토어, 20개",
+      "brand": "헤트라스",
+      "price": 153560,
+      "priceText": "153,560원",
+      "unitPrice": "1세트당 약 7,678원",
+      "reviews": 104816,
+      "fit": "북스토어 향의 디퓨저 20개 대용량이라, 카페·매장·큰 집에서 향을 오래 유지하기 좋아요.",
+      "con": "단점: 20개라 개인 집에선 너무 많고 15만 원대 결제 부담이 있음 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK7uKVmgjQ",
+      "img": "img/diffuser-hestras-bookstore-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-hestras-bookstore-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "대용량 20개",
+        "북스토어"
+      ],
+      "band": "high",
+      "search": "헤트라스 대용량 디퓨저 북스토어 20개",
+      "meta": "리뷰 104,816개 · 1세트당 약 7,678원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "헤트라스 대용량 디퓨저, 북스토어, 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7uKVmgjQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6991217590",
+      "itemId": "29197691296"
+    },
+    {
+      "id": "diffuser-cocodor-refill-woodie-6",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코코도르 디퓨저 리필, 우디호텔, 500ml, 6개",
+      "brand": "코코도르",
+      "price": 27450,
+      "priceText": "27,450원",
+      "unitPrice": "10ml당 약 92원",
+      "reviews": 85070,
+      "fit": "우디호텔 향 디퓨저 리필액 500ml 6개로, 이미 쓰던 코코도르 디퓨저를 오래 리필해 쓰기 좋아요.",
+      "con": "단점: 리필액만 오므로 디퓨저 용기·막대가 따로 있어야 함 · 패스: 용기 포함 디퓨저를 처음 산다면",
+      "link": "https://link.coupang.com/a/jK7vRmocEe",
+      "img": "img/diffuser-cocodor-refill-woodie-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-cocodor-refill-woodie-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "500ml×6개",
+        "우디호텔"
+      ],
+      "band": "mid",
+      "search": "코코도르 디퓨저 리필 우디호텔 500ml 6개",
+      "meta": "리뷰 85,070개 · 10ml당 약 92원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코도르 디퓨저 리필, 우디호텔, 500ml, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7vRmocEe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8895039",
+      "itemId": "27577328030"
+    },
+    {
+      "id": "diffuser-kundal-hinoki-4",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "쿤달 시그니처 퍼퓸 디퓨저 세트, 히노키, 500ml, 4개",
+      "brand": "쿤달",
+      "price": 34000,
+      "priceText": "34,000원",
+      "unitPrice": "1세트당 약 8,500원",
+      "reviews": 84281,
+      "fit": "히노키 향 퍼퓸 디퓨저 500ml 4개 세트로, 집 안 여러 곳에 같은 향을 깔아 주기 좋아요.",
+      "con": "단점: 4개라 향이 강하게 퍼질 수 있고 막대·오일을 다 쓰면 재구매가 필요함 · 패스: 무향·은은한 향을 원하면",
+      "link": "https://link.coupang.com/a/jK7wLjDCoK",
+      "img": "img/diffuser-kundal-hinoki-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-kundal-hinoki-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "500ml×4개",
+        "히노키"
+      ],
+      "band": "mid",
+      "search": "쿤달 시그니처 퍼퓸 디퓨저 세트 히노키 500ml 4개",
+      "meta": "리뷰 84,281개 · 1세트당 약 8,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쿤달 시그니처 퍼퓸 디퓨저 세트, 히노키, 500ml, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7wLjDCoK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8730651093",
+      "itemId": "25192753106"
+    },
+    {
+      "id": "diffuser-veca-aqua-2",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 아쿠아키스, 260ml, 2개",
+      "brand": "뷰카",
+      "price": 9920,
+      "priceText": "9,920원",
+      "unitPrice": "1세트당 약 4,960원",
+      "reviews": 47058,
+      "fit": "아쿠아키스 향 디퓨저 260ml 2개 선물세트로, 1만 원 아래에서 방향 아이템을 들이기 좋아요.",
+      "con": "단점: 260ml 2개라 큰 방은 향이 금방 옅어지고 향 호불호가 갈릴 수 있음 · 패스: 대용량 리필을 찾으면",
+      "link": "https://link.coupang.com/a/jK7xE9GsIS",
+      "img": "img/diffuser-veca-aqua-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-veca-aqua-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "260ml×2개",
+        "아쿠아키스"
+      ],
+      "band": "low",
+      "search": "뷰카 센트 클래식 대용량 디퓨저 선물세트 아쿠아키스 260ml 2개",
+      "meta": "리뷰 47,058개 · 1세트당 약 4,960원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 아쿠아키스, 260ml, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7xE9GsIS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7308098821",
+      "itemId": "20198481882"
+    },
+    {
+      "id": "diffuser-cocodor-refill-soap-200-5",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코코도르 디퓨저 리필액, 너의 비누향, 200ml, 5개",
+      "brand": "코코도르",
+      "price": 12340,
+      "priceText": "12,340원",
+      "unitPrice": "10ml당 약 123원",
+      "reviews": 24766,
+      "fit": "너의 비누향 디퓨저 리필액 200ml 5개로, 화장실·현관 디퓨저를 저렴하게 리필하기 좋아요.",
+      "con": "단점: 리필액만 오므로 용기·막대가 있어야 하고 200ml라 자주 갈아야 함 · 패스: 지속력 긴 대용량을 찾으면",
+      "link": "https://link.coupang.com/a/jK7yBJuSk0",
+      "img": "img/diffuser-cocodor-refill-soap-200-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-cocodor-refill-soap-200-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "200ml×5개",
+        "비누향"
+      ],
+      "band": "low",
+      "search": "코코도르 디퓨저 리필액 너의 비누향 200ml 5개",
+      "meta": "리뷰 24,766개 · 10ml당 약 123원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코도르 디퓨저 리필액, 너의 비누향, 200ml, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7yBJuSk0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7476433337",
+      "itemId": "29201888727"
+    },
+    {
+      "id": "diffuser-cocodor-blackcherry-3",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코코도르 블랙에디션 디퓨저, 블랙체리, 500ml, 3개",
+      "brand": "코코도르",
+      "price": 23060,
+      "priceText": "23,060원",
+      "unitPrice": "10ml당 약 154원",
+      "reviews": 21422,
+      "fit": "블랙체리 향 블랙에디션 디퓨저 500ml 3개로, 어두운 인테리어에 어울리는 디퓨저를 두기 좋아요.",
+      "con": "단점: 3개라 한 방엔 남고 블랙체리 향이 달콤한 편이라 호불호가 있음 · 패스: 시트러스·우디 계열을 찾으면",
+      "link": "https://link.coupang.com/a/jK7zBpySGa",
+      "img": "img/diffuser-cocodor-blackcherry-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-cocodor-blackcherry-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "500ml×3개",
+        "블랙체리"
+      ],
+      "band": "mid",
+      "search": "코코도르 블랙에디션 디퓨저 블랙체리 500ml 3개",
+      "meta": "리뷰 21,422개 · 10ml당 약 154원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코도르 블랙에디션 디퓨저, 블랙체리, 500ml, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7zBpySGa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7677082952",
+      "itemId": "27809641466"
+    },
+    {
+      "id": "diffuser-ascent-greenairy-8",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "에이센트 퍼퓸드 디퓨저, 그린에어리, 200ml, 8개",
+      "brand": "에이센트",
+      "price": 34760,
+      "priceText": "34,760원",
+      "unitPrice": "10ml당 약 217원",
+      "reviews": 26413,
+      "fit": "그린에어리 향 디퓨저 200ml 8개로, 방·화장실·현관에 하나씩 나눠 두기 좋아요.",
+      "con": "단점: 8개라 한 집에선 남고 200ml라 리필을 자주 해야 함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK7AVR2aqa",
+      "img": "img/diffuser-ascent-greenairy-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-ascent-greenairy-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "200ml×8개",
+        "그린에어리"
+      ],
+      "band": "mid",
+      "search": "에이센트 퍼퓸드 디퓨저 그린에어리 200ml 8개",
+      "meta": "리뷰 26,413개 · 10ml당 약 217원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에이센트 퍼퓸드 디퓨저, 그린에어리, 200ml, 8개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7AVR2aqa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8284045219",
+      "itemId": "27774464587"
+    },
+    {
+      "id": "diffuser-herb-interior-pet-food-3",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "더허브샵 홈닥터 디퓨져, 애완동물&음식냄새, 100ml, 3개",
+      "brand": "더허브샵",
+      "price": 18750,
+      "priceText": "18,750원",
+      "unitPrice": "10ml당 약 625원",
+      "reviews": 7478,
+      "fit": "반려동물·음식 냄새 전용 디퓨저 100ml 3개로, 주방·거실 냄새를 향으로 덮기보다 잡는 데 초점을 맞췄어요.",
+      "con": "단점: 100ml라 작아서 향 지속이 짧고 냄새 제거는 환기와 병행이 필요함 · 패스: 무향 탈취제를 원하면",
+      "link": "https://link.coupang.com/a/jK7BQcg5HU",
+      "img": "img/diffuser-herb-interior-pet-food-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-herb-interior-pet-food-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "반려동물·음식냄새",
+        "100ml×3개"
+      ],
+      "band": "low",
+      "search": "더허브샵 홈닥터 디퓨져 애완동물 음식냄새 100ml 3개",
+      "meta": "리뷰 7,478개 · 10ml당 약 625원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더허브샵 홈닥터 디퓨져, 애완동물&음식냄새, 100ml, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7BQcg5HU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8491565182",
+      "itemId": "23089253788"
+    },
+    {
+      "id": "candle-cocodor-winterjasmine-6",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코코도르 자 캔들 M, 윈터쟈스민, 340g, 6개",
+      "brand": "코코도르",
+      "price": 35180,
+      "priceText": "35,180원",
+      "unitPrice": "10g당 약 172원",
+      "reviews": 7840,
+      "fit": "윈터쟈스민 향 자 캔들 340g 6개로, 겨울철 방 분위기와 향을 함께 잡기 좋아요.",
+      "con": "단점: 캔들은 불을 붙여야 해서 안전·환기가 필요하고 6개라 오래 쌓아 둘 공간이 든 · 패스: 불 없는 디퓨저를 찾으면",
+      "link": "https://link.coupang.com/a/jK7CNEBQtw",
+      "img": "img/candle-cocodor-winterjasmine-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/candle-cocodor-winterjasmine-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "자 캔들",
+        "340g×6개"
+      ],
+      "band": "mid",
+      "search": "코코도르 자 캔들 M 윈터쟈스민 340g 6개",
+      "meta": "리뷰 7,840개 · 10g당 약 172원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코도르 자 캔들 M, 윈터쟈스민, 340g, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7CNEBQtw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6868209201",
+      "itemId": "29202174964"
+    },
+    {
+      "id": "candle-yankee-autumnamber-3",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "양키캔들 스몰자 캔들, 어텀앰버, 104g, 3개",
+      "brand": "양키캔들",
+      "price": 22410,
+      "priceText": "22,410원",
+      "unitPrice": "10g당 약 718원",
+      "reviews": 10192,
+      "fit": "양키캔들 어텀앰버 스몰자 캔들 3개로, 가을·겨울 향을 선물하거나 여러 방에 나눠 놓기 좋아요.",
+      "con": "단점: 104g 스몰자라 작아서 연소 시간이 짧고 3개라 금방 줄어듦 · 패스: 큰 사이즈 캔들을 찾으면",
+      "link": "https://link.coupang.com/a/jK7DQqCuey",
+      "img": "img/candle-yankee-autumnamber-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/candle-yankee-autumnamber-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스몰자 캔들",
+        "104g×3개"
+      ],
+      "band": "mid",
+      "search": "양키캔들 스몰자 캔들 어텀앰버 104g 3개",
+      "meta": "리뷰 10,192개 · 10g당 약 718원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "양키캔들 스몰자 캔들, 어텀앰버, 104g, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7DQqCuey",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7759434917",
+      "itemId": "29202696854"
+    },
+    {
+      "id": "bulb-tapo-multicolor-6",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "타포 스마트 Wi-Fi 멀티 컬러 전구 8.7W L530E, 기타색, 6개",
+      "brand": "타포",
+      "price": 53940,
+      "priceText": "53,940원",
+      "unitPrice": "1개당 약 8,990원",
+      "reviews": 7922,
+      "fit": "Wi-Fi로 앱에서 밝기·색을 바꾸는 스마트 전구 6개로, 방·거실 조명을 스마트하게 꾸미기 좋아요.",
+      "con": "단점: Wi-Fi·앱 설정이 필요하고 6개라 필요한 집엔 남음 · 패스: 앱 없이 쓰는 일반 전구가 편하면",
+      "link": "https://link.coupang.com/a/jK7E5vQHgO",
+      "img": "img/bulb-tapo-multicolor-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/bulb-tapo-multicolor-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스마트 전구",
+        "8.7W×6개"
+      ],
+      "band": "mid",
+      "search": "타포 스마트 Wi-Fi 멀티 컬러 전구 8.7W L530E 6개",
+      "meta": "리뷰 7,922개 · 1개당 약 8,990원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "타포 스마트 Wi-Fi 멀티 컬러 전구 8.7W L530E, 기타색, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7E5vQHgO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "5997913177",
+      "itemId": "22278333019"
+    },
+    {
+      "id": "bulb-blinglight-20w-daylight-50",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "블링라이트 JS 삼파장 전구 20W, 주광색, 50개",
+      "brand": "블링라이트",
+      "price": 85250,
+      "priceText": "85,250원",
+      "unitPrice": "1개당 약 1,705원",
+      "reviews": 5480,
+      "fit": "주광색 삼파장 전구 20W 50개 묶음이라, 사무실·매장·집 전체 조명을 한 번에 갈아 끼울 때 좋아요.",
+      "con": "단점: 50개라 개인 집엔 과하고 E26 소켓·기구 규격을 확인해야 함 · 패스: 몇 개만 바꿀 때",
+      "link": "https://link.coupang.com/a/jK7GJ1xfe8",
+      "img": "img/bulb-blinglight-20w-daylight-50.jpg",
+      "imgUrl": "https://harupick.github.io/img/bulb-blinglight-20w-daylight-50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "삼파장 20W",
+        "50개"
+      ],
+      "band": "mid",
+      "search": "블링라이트 JS 삼파장 전구 20W 주광색 50개",
+      "meta": "리뷰 5,480개 · 1개당 약 1,705원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "블링라이트 JS 삼파장 전구 20W, 주광색, 50개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7GJ1xfe8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9083988287",
+      "itemId": "29328862474"
+    },
+    {
+      "id": "bedpad-bordrae-quilted-snow",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "보드래 순면 누빔패드, 스노우",
+      "brand": "보드래",
+      "price": 19360,
+      "priceText": "19,360원",
+      "unitPrice": "스노우 · 1개",
+      "reviews": 5754,
+      "fit": "순면 누빔 침대패드라, 땀이 많은 여름·사계절 침대에 통기성 좋게 깔기 좋아요.",
+      "con": "단점: 침대 사이즈(SS/Q/K)를 확인해야 하고 고정밴드가 아닌 제품이면 밤에 밀릴 수 있음 · 패스: 고정밴드형을 찾으면",
+      "link": "https://link.coupang.com/a/jK7HPcmQPk",
+      "img": "img/bedpad-bordrae-quilted-snow.jpg",
+      "imgUrl": "https://harupick.github.io/img/bedpad-bordrae-quilted-snow.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "순면 누빔패드",
+        "스노우"
+      ],
+      "band": "low",
+      "search": "보드래 순면 누빔패드 스노우",
+      "meta": "리뷰 5,754개 · 스노우 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "보드래 순면 누빔패드, 스노우",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7HPcmQPk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6944396",
+      "itemId": "30774953"
+    },
+    {
+      "id": "bedpad-matila-fixedband-ivory",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "마틸라 스테이 고정밴드 침대패드, 아이보리",
+      "brand": "마틸라",
+      "price": 23920,
+      "priceText": "23,920원",
+      "unitPrice": "아이보리 · 1개",
+      "reviews": 3930,
+      "fit": "고정밴드로 밤새 밀리지 않는 침대패드라, 침대 위에 한 장 깔아 쓰기 좋아요.",
+      "con": "단점: 침대 사이즈를 맞춰 골라야 하고 아이보리 색이라 오염에 신경 써야 함 · 패스: 어두운 색·방수 패드를 찾으면",
+      "link": "https://link.coupang.com/a/jK7IUHG35g",
+      "img": "img/bedpad-matila-fixedband-ivory.jpg",
+      "imgUrl": "https://harupick.github.io/img/bedpad-matila-fixedband-ivory.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고정밴드",
+        "아이보리"
+      ],
+      "band": "mid",
+      "search": "마틸라 스테이 고정밴드 침대패드 아이보리",
+      "meta": "리뷰 3,930개 · 아이보리 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "마틸라 스테이 고정밴드 침대패드, 아이보리",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7IUHG35g",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7905028276",
+      "itemId": "21675674311"
+    },
+    {
+      "id": "pillow-ruave-zipper-charcoal-12",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "루아베 빨아쓰는 베개 지퍼형, 차콜그레이, 12개",
+      "brand": "루아베",
+      "price": 111040,
+      "priceText": "111,040원",
+      "unitPrice": "1개당 약 9,253원",
+      "reviews": 5444,
+      "fit": "지퍼로 속을 빼고 통째로 빨 수 있는 베개 12개 묶음이라, 자취방·게스트룸·숙소용으로 좋아요.",
+      "con": "단점: 12개 대용량이라 개인 집엔 너무 많고 1개당 약 9,253원 결제 부담이 있음 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK7J3ip4F3",
+      "img": "img/pillow-ruave-zipper-charcoal-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/pillow-ruave-zipper-charcoal-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨아쓰는 베개",
+        "12개"
+      ],
+      "band": "high",
+      "search": "루아베 빨아쓰는 베개 지퍼형 차콜그레이 12개",
+      "meta": "리뷰 5,444개 · 1개당 약 9,253원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "루아베 빨아쓰는 베개 지퍼형, 차콜그레이, 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7J3ip4F3",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7733208665",
+      "itemId": "29199161558"
+    },
+    {
+      "id": "pillowcover-miloandgaebi-dino",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "밀로앤개비 애착 동물베개 커버 + 마이크로 베개솜 세트, 딜런(공룡)",
+      "brand": "밀로앤개비",
+      "price": 35340,
+      "priceText": "35,340원",
+      "unitPrice": "딜런(공룡) · 커버+솜 세트",
+      "reviews": 2030,
+      "fit": "공룡 캐릭터 커버와 마이크로 베개솜이 함께 오는 아동용 애착 베개 세트예요.",
+      "con": "단점: 유아·아동용 캐릭터 제품이라 어른 베개로는 작고 2,000건대 리뷰로 표본이 적음 · 패스: 무지 성인 베개를 찾으면",
+      "link": "https://link.coupang.com/a/jK7K9sVtYq",
+      "img": "img/pillowcover-miloandgaebi-dino.jpg",
+      "imgUrl": "https://harupick.github.io/img/pillowcover-miloandgaebi-dino.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "동물베개",
+        "커버+솜 세트"
+      ],
+      "band": "mid",
+      "search": "밀로앤개비 애착 동물베개 커버 마이크로 베개솜 딜런 공룡",
+      "meta": "리뷰 2,030개 · 딜런(공룡) · 커버+솜 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "밀로앤개비 애착 동물베개 커버 + 마이크로 베개솜 세트, 딜런(공룡)",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7K9sVtYq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ],
+      "productId": "4896786122",
+      "itemId": "8891403"
+    },
+    {
+      "id": "mattress-sensemom-signature9",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
+      "brand": "센스맘",
+      "price": 110670,
+      "priceText": "110,670원",
+      "unitPrice": "뉴 시그니처9",
+      "reviews": 2940,
+      "fit": "라돈 불검출을 표방하는 매트리스로, 침대 프레임 위에 올려 쓰는 매트리스를 바꾸고 싶을 때 좋아요.",
+      "con": "단점: 사이즈·두께를 침대에 맞춰 확인해야 하고 11만 원대 결제 부담이 있음 · 패스: 얇은 토퍼만 필요하면",
+      "link": "https://link.coupang.com/a/jK7MfZHcom",
+      "img": "img/mattress-sensemom-signature9.jpg",
+      "imgUrl": "https://harupick.github.io/img/mattress-sensemom-signature9.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "매트리스",
+        "라돈불검출"
+      ],
+      "band": "high",
+      "search": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
+      "meta": "리뷰 2,940개 · 뉴 시그니처9 · 로켓배송 · 12/25 기준",
+      "imgAlt": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7MfZHcom",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7090790171",
+      "itemId": "19593756476"
+    },
+    {
+      "id": "stool-katz-folding-xl-10",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "가쯔 다용도 콤팩트 스툴 접이식 의자 XL 2p, 라이트 그레이, 10개",
+      "brand": "가쯔",
+      "price": 111200,
+      "priceText": "111,200원",
+      "unitPrice": "1개당 약 11,120원",
+      "reviews": 4430,
+      "fit": "접이식 스툴 XL 2p가 5묶음(총 10개)으로 오는 대용량이라, 행사·매장·여분 의자로 좋아요.",
+      "con": "단점: 10개 대용량이라 일반 가정엔 남고 접이식이라 하중·흔들림은 고정 의자보다 약함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jK7Nhl088y",
+      "img": "img/stool-katz-folding-xl-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/stool-katz-folding-xl-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "접이식 스툴",
+        "10개"
+      ],
+      "band": "high",
+      "search": "가쯔 다용도 콤팩트 스툴 접이식 의자 XL 2p 라이트 그레이 10개",
+      "meta": "리뷰 4,430개 · 1개당 약 11,120원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "가쯔 다용도 콤팩트 스툴 접이식 의자 XL 2p, 라이트 그레이, 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7Nhl088y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6613277932",
+      "itemId": "29304147277"
+    },
+    {
+      "id": "shelf-harukkom-open-2tier-white",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장, 2단, 화이트",
+      "brand": "하루꿈",
+      "price": 55390,
+      "priceText": "55,390원",
+      "unitPrice": "2단 · 화이트",
+      "reviews": 1296,
+      "fit": "2단 격자 오픈 책장이라, 책·바구니·화분을 낮게 수납하고 싶은 자취방 벽면에 두기 좋아요.",
+      "con": "단점: 조립식 DIY라 조립 시간·공구가 필요하고 1,200건대 리뷰로 표본이 적음 · 패스: 완제품 책장을 찾으면",
+      "link": "https://link.coupang.com/a/jK7OrvDYf6",
+      "img": "img/shelf-harukkom-open-2tier-white.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf-harukkom-open-2tier-white.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2단 오픈책장",
+        "화이트"
+      ],
+      "band": "mid",
+      "search": "하루꿈 격자 오픈책장 2단 화이트 조립식 책꽂이",
+      "meta": "리뷰 1,296개 · 2단 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장, 2단, 화이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7OrvDYf6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8909448516",
+      "itemId": "26024400419"
+    },
+    {
+      "id": "paint-noroo-pantone-egret-4l",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
+      "brand": "노루페인트",
+      "price": 51090,
+      "priceText": "51,090원",
+      "unitPrice": "100ml당 약 1,277원",
+      "reviews": 16143,
+      "fit": "팬톤 Egret 색상의 4L 실내용 페인트로, 원룸 벽면을 셀프로 새로 칠할 때 좋아요.",
+      "con": "단점: 4L 한 통이라 넓은 벽엔 부족할 수 있고 붓·롤러·마스킹은 따로 준비해야 함 · 패스: 시공업체 맡김을 원하면",
+      "link": "https://link.coupang.com/a/jK7PIwgHSK",
+      "img": "img/paint-noroo-pantone-egret-4l.jpg",
+      "imgUrl": "https://harupick.github.io/img/paint-noroo-pantone-egret-4l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "팬톤 Egret",
+        "4L"
+      ],
+      "band": "mid",
+      "search": "노루페인트 팬톤 멀티 에그쉘광 페인트 Egret 4L",
+      "meta": "리뷰 16,143개 · 100ml당 약 1,277원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7PIwgHSK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "2369405",
+      "itemId": "106595332"
+    },
+    {
+      "id": "bedpad-dejari-snug-yellow",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형, 엘리아옐로우",
+      "brand": "더자리",
+      "price": 27900,
+      "priceText": "27,900원",
+      "unitPrice": "엘리아옐로우 · 1개",
+      "reviews": 2224,
+      "fit": "고정밴드로 밀리지 않는 누빔 침대패드라, 가족 침대에 포근하게 깔기 좋아요.",
+      "con": "단점: 밝은 엘리아옐로우 색이라 오염이 눈에 띄고 침대 사이즈를 확인해야 함 · 패스: 어두운 색·방수 패드를 찾으면",
+      "link": "https://link.coupang.com/a/jK7QL7AWHc",
+      "img": "img/bedpad-dejari-snug-yellow.jpg",
+      "imgUrl": "https://harupick.github.io/img/bedpad-dejari-snug-yellow.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "누빔 침대패드",
+        "고정밴드"
+      ],
+      "band": "mid",
+      "search": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형 엘리아옐로우",
+      "meta": "리뷰 2,224개 · 엘리아옐로우 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형, 엘리아옐로우",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7QL7AWHc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6372462774",
+      "itemId": "14902512014"
     }
   ]
 }

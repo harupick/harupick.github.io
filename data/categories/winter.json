@@ -17,9 +17,9 @@
       "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
       "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요."
     ],
-    "count": 17
+    "count": 20
   },
-  "count": 17,
+  "count": 20,
   "order": [
     "heater-seh",
     "mat-hanil",
@@ -37,7 +37,10 @@
     "dehumidifier-winix-19l-dxje193",
     "heater-lumena-warmerpot-pro",
     "mat-hanilplus-hip3000-large",
-    "mat-hanilmedical-ondol-lancho-mini"
+    "mat-hanilmedical-ondol-lancho-mini",
+    "hotpack-happydays-pocket-100",
+    "hotpack-haruon-sticker-18",
+    "hotpack-livingsgongshik-foot-30"
   ],
   "items": [
     {
@@ -1039,6 +1042,174 @@
       ],
       "productId": "7075593686",
       "itemId": "24485075896"
+    },
+    {
+      "id": "hotpack-happydays-pocket-100",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "해피데이 포켓형 핫팩 100g, 100개",
+      "brand": "해피데이",
+      "price": 33860,
+      "priceText": "33,860원",
+      "unitPrice": "1개당 약 339원",
+      "reviews": 89391,
+      "fit": "100g 포켓형 핫팩 100개 대용량으로, 겨울 출근·야외활동에 주머니에 하나씩 넣기 좋아요.",
+      "con": "단점: 100개 대용량이라 보관 공간이 있고 한 번 개봉하면 계속 발열함 · 패스: 소량·붙이는 핫팩을 찾으면",
+      "link": "https://link.coupang.com/a/jK8ObnqnkW",
+      "img": "img/hotpack-happydays-pocket-100.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-happydays-pocket-100.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "포켓형 핫팩",
+        "100g×100개"
+      ],
+      "band": "mid",
+      "search": "해피데이 포켓형 핫팩 100g 100개",
+      "meta": "리뷰 89,391개 · 1개당 약 339원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "해피데이 포켓형 핫팩 100g, 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8ObnqnkW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9032104227",
+      "itemId": "22585756709"
+    },
+    {
+      "id": "hotpack-haruon-sticker-18",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "하루온 붙이는 핫팩 50g 10개입, 18개",
+      "brand": "하루온",
+      "price": 60180,
+      "priceText": "60,180원",
+      "unitPrice": "1개당 약 3,343원",
+      "reviews": 54336,
+      "fit": "하루온 붙이는 핫팩 50g 10개입 18묶음(총 180개)으로, 옷 안쪽에 붙여 오래 쓰기 좋아요.",
+      "con": "단점: 180개 대용량이라 보관 공간이 크고 붙이는 타입이라 옷감 손상에 주의해야 함 · 패스: 포켓형 핫팩을 찾으면",
+      "link": "https://link.coupang.com/a/jK8OR2vjky",
+      "img": "img/hotpack-haruon-sticker-18.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-haruon-sticker-18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "붙이는 핫팩",
+        "10개입×18개"
+      ],
+      "band": "mid",
+      "search": "하루온 붙이는 핫팩 50g 10개입 18개",
+      "meta": "리뷰 54,336개 · 1개당 약 3,343원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "하루온 붙이는 핫팩 50g 10개입, 18개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8OR2vjky",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8391768862",
+      "itemId": "29305362660"
+    },
+    {
+      "id": "hotpack-livingsgongshik-foot-30",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
+      "brand": "리빙공식",
+      "price": 9800,
+      "priceText": "9,800원",
+      "unitPrice": "1개당 약 163원",
+      "reviews": 20970,
+      "fit": "신발 안에 붙이는 발난로 핫팩 2p 30세트로, 발이 시린 겨울 야외활동에 좋아요.",
+      "con": "단점: 2p×30세트라 많고 신발 안쪽에 붙이는 방식이라 착용감·크기를 확인해야 함 · 패스: 손난로 핫팩을 찾으면",
+      "link": "https://link.coupang.com/a/jK8PAhWpt6",
+      "img": "img/hotpack-livingsgongshik-foot-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-livingsgongshik-foot-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "발난로 핫팩",
+        "2p×30개"
+      ],
+      "band": "low",
+      "search": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p 30개",
+      "meta": "리뷰 20,970개 · 1개당 약 163원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8PAhWpt6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7072250210",
+      "itemId": "13509053500"
     }
   ]
 }

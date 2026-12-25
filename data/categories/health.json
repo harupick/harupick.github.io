@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 14
+    "count": 15
   },
-  "count": 14,
+  "count": 15,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -31,7 +31,8 @@
     "vitac-vita500-plus-100x50",
     "lutein-iwon-60x5",
     "kneebrace-zamst-jkband-2",
-    "handmassager-medinis-mvp7780"
+    "handmassager-medinis-mvp7780",
+    "yogamat-comet-nbr-10-3"
   ],
   "items": [
     {
@@ -830,6 +831,60 @@
       ],
       "productId": "179028185",
       "itemId": "512787144"
+    },
+    {
+      "id": "yogamat-comet-nbr-10-3",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "코멧 스포츠 NBR 요가매트 10mm, 차콜 그레이, 3개",
+      "brand": "코멧",
+      "price": 20870,
+      "priceText": "20,870원",
+      "unitPrice": "1개당 약 6,957원",
+      "reviews": 18729,
+      "fit": "NBR 요가매트 10mm 3개로, 1개당 6,957원이라 홈트·필라테스용 매트를 넉넉히 쓰기 좋아요.",
+      "con": "단점: 10mm 두께라 자세 균형 잡기가 어려울 수 있음 · 패스: 5mm 이하 얇은 매트를 찾으면",
+      "link": "https://link.coupang.com/a/jK5ZMc1fie",
+      "img": "img/yogamat-comet-nbr-10-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogamat-comet-nbr-10-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "10mm",
+        "3개 묶음"
+      ],
+      "band": "mid",
+      "search": "코멧 스포츠 NBR 요가매트 10mm 차콜 그레이 3개 코멧",
+      "meta": "리뷰 18,729개 · 1개당 약 6,957원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 스포츠 NBR 요가매트 10mm 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5ZMc1fie",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "4888844473",
+      "itemId": "27904301255"
     }
   ]
 }
