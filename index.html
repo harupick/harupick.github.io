@@ -13236,6 +13236,48 @@
   html[data-theme="dark"] .theme-seg-btn.active { color: #0E0E10; }
   .theme-seg-btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
   html[data-theme="dark"] .theme-seg-btn[aria-pressed="true"] { color: #0E0E10; }
+
+  /* ============ v20: 오늘의 맞대결 — 핵심 차이 3줄 비교 · 실시간 데이터 · 4버튼 ============ */
+  .hero-compare.hero-diff { display: block; width: 100%; max-width: 470px; margin-top: 2px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+  .hero-diff-row { display: grid; grid-template-columns: 66px minmax(0, 1fr) minmax(0, 1fr); border-top: 1px solid var(--line); }
+  .hero-diff-row:first-child { border-top: 0; }
+  .hd-k { display: flex; align-items: center; padding: 8px 8px; font-size: 10.5px; font-weight: 700; color: var(--sub); background: var(--canvas); letter-spacing: -.01em; word-break: keep-all; }
+  .hd-cell { padding: 8px 10px; font-size: 12px; line-height: 1.5; color: var(--ink-2); min-width: 0; overflow-wrap: anywhere; }
+  .hd-cell + .hd-cell { border-left: 1px solid var(--line); }
+  .hd-head .hd-cell { font-size: 11px; font-weight: 700; color: var(--sub); background: var(--canvas); padding: 7px 10px; }
+  .hd-cell strong { display: block; font-size: 14px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .hd-cell small { display: block; font-size: 10.5px; color: var(--sub); font-weight: 500; }
+  .hd-cell .hd-con { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  #heroSection .hero-btns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #heroSection .hero-btns .btn { min-height: 40px; font-size: 12px; padding: 0 8px; }
+  #heroSection .hero-btns .btn.hero-save-all { background: var(--ink); color: #FFFFFF; border-color: var(--ink); font-weight: 700; }
+  html[data-theme="dark"] #heroSection .hero-btns .btn.hero-save-all { background: var(--ink); color: #0E0E10; }
+  @media (max-width: 759px) {
+    .hero-diff-row { grid-template-columns: 46px minmax(0, 1fr) minmax(0, 1fr); }
+    .hd-cell { padding: 7px 8px; font-size: 11px; }
+    .hd-cell strong { font-size: 13px; }
+    .hd-k { padding: 7px 5px; font-size: 10px; }
+  }
+
+  /* ============ v20: 전기세 계산기 — 프리셋 8종 · 누진 3구간 · 막대 비교 ============ */
+  .calc-cmp-pick { display: flex; align-items: center; gap: 8px; width: 100%; }
+  .calc-sel-label { font-size: 11.5px; font-weight: 600; color: var(--sub); white-space: nowrap; }
+  .calc-sel { flex: 1 1 auto; min-width: 0; height: 38px; padding: 0 30px 0 11px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 600; }
+  .calc-bars { margin-top: 2px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); display: flex; flex-direction: column; gap: 9px; }
+  .calc-bars-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .calc-bars-title { font-size: 12.5px; font-weight: 700; color: var(--ink); letter-spacing: -.02em; }
+  .calc-bars-sub { font-size: 10.5px; color: var(--muted); }
+  .calc-bar-row { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .calc-bar-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 11.5px; }
+  .cbr-name { font-weight: 600; color: var(--ink-2); min-width: 0; }
+  .cbr-val { font-weight: 800; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .calc-bar-track { width: 100%; height: 12px; border-radius: 999px; background: var(--canvas); border: 1px solid var(--line); overflow: hidden; }
+  .calc-bar-fill { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--accent); transition: width .25s ease; }
+  .calc-bar-fill.b { background: #9A9A94; }
+  html[data-theme="dark"] .calc-bar-fill.b { background: #6B6B76; }
+  .calc-diff { margin: 2px 0 0; font-size: 11.5px; line-height: 1.55; color: var(--sub); }
+  .calc-diff b { color: var(--ink); font-weight: 700; }
+  @media (max-width: 520px) { .calc-bars { padding: 10px 11px; } }
 </style>
 </head>
 <body class="home-mode">
@@ -13383,25 +13425,27 @@
     <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><div class="hero-head-tools"><span class="hero-head-hint">7일 순환</span><button class="hero-close" id="heroClose" type="button" hidden>홈으로</button></div></div>
     <div class="hero" id="heroCard">
       <div class="hero-track" id="heroTrack" role="group" aria-label="오늘의 맞대결 — 좌우로 넘겨 보세요" tabindex="0">
-        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="humidifier-rd210,airpurifier-samsung" aria-roledescription="slide" aria-label="오늘의 맞대결">
+        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="mat-hanil,mat-hanil101" aria-roledescription="slide" aria-label="오늘의 맞대결">
           <div class="hero-copy">
-            <span class="hero-kicker">2026.12.23</span>
-            <h2>겨울 실내,<br><span class="hl">가습기 4L</span> vs <span class="hl">공기청정기</span></h2>
-            <p class="hero-lead">건조한 밤엔 <strong>4L 가습기(23,690원)</strong>, 미세먼지가 걱정이면 <strong>33.1㎡ 공기청정기(190,000원)</strong>. 예산 차이부터 비교했어요.</p>
-            <div class="hero-compare">
-              <div class="hc-item"><span class="hc-tag">A · 가습기</span><strong>23,690원</strong><small>4L 대용량 · 최대 16시간</small></div>
-              <span class="hc-vs">VS</span>
-              <div class="hc-item"><span class="hc-tag">B · 공기청정기</span><strong>190,000원</strong><small>33.1㎡ · 그레이지+어스브라운</small></div>
+            <span class="hero-kicker">2026.12.25</span>
+            <h2>겨울 난방,<br><span class="hl">전기요 150W</span> vs <span class="hl">전기방석 20W</span></h2>
+            <p class="hero-lead">침대 전체는 150W 전기요, 의자·책상 앞 한 자리는 20W 전기방석. 전기세 차이까지 함께 비교했어요.</p>
+            <div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">
+              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · 전기요</span><span class="hd-cell hd-b" role="columnheader">B · 전기방석</span></div>
+              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>27,900원</strong><small>리뷰 81,551개</small></span><span class="hd-cell hd-b" role="cell"><strong>14,850원</strong><small>리뷰 8,033개</small></span></div>
+              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">단점</span><span class="hd-cell hd-a" role="cell"><span class="hd-con">150W·1인용(M) 사이즈 기준</span></span><span class="hd-cell hd-b" role="cell"><span class="hd-con">45×45cm 1인용·의자 전용 크기</span></span></div>
+              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">특징·유지비</span><span class="hd-cell hd-a" role="cell">탄소열선 · 150W · 1인용(M)</span><span class="hd-cell hd-b" role="cell">20W · 황토 · 의자·좌식용</span></div>
             </div>
-            <div class="hero-pills"><span class="hero-pill rec"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span>추천 · 건조한 원룸 침실엔 가습기</span></span><span class="hero-pill pass"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg> <span>패스 · 가열식·통세척 선호면 다른 가습기</span></span></div>
+            <div class="hero-pills"><span class="hero-pill rec"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span>추천 · 침대 전체 난방엔 전기요</span></span><span class="hero-pill pass"><svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg> <span>패스 · 한 자리만 20W로 아끼려면 전기방석</span></span></div>
             <div class="btn-row hero-btns">
-              <a class="btn primary" href="https://link.coupang.com/a/jBCZPsyiKP" target="_blank" rel="sponsored noopener noreferrer">A 가격 확인</a>
-              <a class="btn primary" href="https://link.coupang.com/a/jGttS5TRwy" target="_blank" rel="sponsored noopener noreferrer">B 가격 확인</a>
-              <a class="btn" href="?cmp=humidifier-rd210,airpurifier-samsung" data-hero-cmp="humidifier-rd210,airpurifier-samsung">비교표</a>
+              <button class="btn" type="button" data-open="mat-hanil">A 자세히 보기</button>
+              <button class="btn" type="button" data-open="mat-hanil101">B 자세히 보기</button>
+              <button class="btn hero-save-all" type="button" data-hero-save="mat-hanil,mat-hanil101">둘 다 찜하기</button>
+              <button class="btn" type="button" data-hero-cmp="mat-hanil,mat-hanil101" aria-label="오늘의 맞대결 비교표 열기">비교표</button>
             </div>
           </div>
           <div class="hero-media">
-            <img src="img/humidifier.jpg" alt="겨울 실내 가습기 vs 공기청정기">
+            <img src="img/mat.jpg" alt="한일의료기 전기요 vs 한일의료기 탄소열선 전기방석 비교">
             <span class="hero-badge">오늘의 맞대결</span>
             <span class="ad-badge">광고 포함</span>
           </div>
@@ -13412,12 +13456,12 @@
     </div>
     <div class="c-dots hero-dots" id="heroDots" role="tablist" aria-label="맞대결 슬라이드 선택">
       <button class="c-dot active" type="button" role="tab" data-hero-go="0" aria-label="오늘의 맞대결 보기" aria-current="true"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="맞대결 2 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="2" aria-label="맞대결 3 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="맞대결 4 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="맞대결 5 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="맞대결 6 / 7 보기"></button>
-      <button class="c-dot" type="button" role="tab" data-hero-go="6" aria-label="맞대결 7 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="1" aria-label="지난 맞대결 2 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="2" aria-label="지난 맞대결 3 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="3" aria-label="지난 맞대결 4 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="4" aria-label="지난 맞대결 5 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="5" aria-label="지난 맞대결 6 / 7 보기"></button>
+      <button class="c-dot" type="button" role="tab" data-hero-go="6" aria-label="지난 맞대결 7 / 7 보기"></button>
     </div>
   </section>
     </div>
@@ -23334,7 +23378,7 @@
 <!-- Back to top -->
 <button class="to-top" id="toTop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 
-<!-- v15.1: 전체 메뉴 (#menuModal) — 도구 · 안내 · 소식 허브 (카테고리 목록 없음 · 분야별 상품은 하단 바 '카테고리' #catSheet 전담) -->
+<!-- v15.1: 전체 메뉴 (#menuModal) — 도구 · 안내 · 소식 허브 (카테고리 목록 없음 · v20: 빠른 도구 '카테고리별 보기' → #catSheet 바로 열기) -->
 <div class="modal" id="menuModal" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet menu-sheet" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
@@ -23346,8 +23390,13 @@
     </div>
     <div class="menu-body" id="menuBody">
       <section class="menu-group" aria-labelledby="menuToolsT">
-        <div class="menu-ghead"><h3 id="menuToolsT">빠른 도구</h3><span>4가지 바로가기</span></div>
+        <div class="menu-ghead"><h3 id="menuToolsT">빠른 도구</h3><span>5가지 바로가기</span></div>
         <div class="menu-tool-grid">
+          <button class="menu-tool" type="button" data-menu-cat>
+            <span class="mt-head"><span class="mt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></svg></span><span class="mt-arrow" aria-hidden="true">→</span></span>
+            <span class="mt-name">카테고리별 보기</span>
+            <span class="mt-sub"><!--BUILD:COUNT:categories-->18<!--/BUILD:COUNT:categories-->개 분야 한눈에</span>
+          </button>
           <a class="menu-tool" href="/all/">
             <span class="mt-head"><span class="mt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></svg></span><span class="mt-arrow" aria-hidden="true">→</span></span>
             <span class="mt-name">제품 전체 보기</span>
@@ -23547,7 +23596,7 @@
   </div>
 </div>
 
-<!-- Electricity calculator modal (opened from the tool dock) -->
+<!-- Electricity calculator modal (v20: 가전 프리셋 8종 · 가정용 누진 3구간 · 두 가전 막대 비교) -->
 <div class="modal" id="calcModal" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet calc-sheet" role="dialog" aria-modal="true" aria-labelledby="calcTitle">
@@ -23555,36 +23604,61 @@
       <div>
         <span class="calc-kicker">하루픽 시그니처</span>
         <h2 id="calcTitle">전기세 계산기</h2>
-        <p>카드에 소비전력(W)이 적힌 상품만 골라 한 달 전기세를 계산합니다.</p>
+        <p>가전 프리셋 8종으로 한 달 전기세와 두 가전의 차이를 한눈에 비교합니다. 한전 주택용 누진 요금 기준 참고치예요.</p>
       </div>
       <button class="modal-close" type="button" data-close aria-label="닫기" style="position:absolute;top:12px;right:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
     <div class="finder-pane" id="finderCalc">
       <div class="f-row">
-        <span class="f-q">제품</span>
-        <div class="f-opts" id="calcProds" role="group" aria-label="소비전력이 표기된 상품"></div>
+        <span class="f-q">가구</span>
+        <div class="f-opts" id="calcTiers" role="group" aria-label="가구별 평소 월 사용량 (누진 구간)"></div>
+      </div>
+      <div class="f-row">
+        <span class="f-q">가전</span>
+        <div class="f-opts" id="calcProds" role="group" aria-label="가전 프리셋 8종"></div>
       </div>
       <div class="f-row">
         <span class="f-q">하루 사용</span>
         <div class="f-opts" id="calcDurs" role="group" aria-label="하루 사용 시간">
-          <button class="f-opt active" type="button" data-min="10" aria-pressed="true">10분</button>
+          <button class="f-opt" type="button" data-min="10" aria-pressed="false">10분</button>
           <button class="f-opt" type="button" data-min="30" aria-pressed="false">30분</button>
-          <button class="f-opt" type="button" data-min="60" aria-pressed="false">1시간</button>
+          <button class="f-opt active" type="button" data-min="60" aria-pressed="true">1시간</button>
           <button class="f-opt" type="button" data-min="180" aria-pressed="false">3시간</button>
+          <button class="f-opt" type="button" data-min="360" aria-pressed="false">6시간</button>
+          <button class="f-opt" type="button" data-min="480" aria-pressed="false">8시간</button>
+        </div>
+      </div>
+      <div class="f-row">
+        <span class="f-q">비교</span>
+        <div class="calc-cmp-pick">
+          <label class="calc-sel-label" for="calcCompareSel">비교할 가전</label>
+          <select id="calcCompareSel" class="calc-sel" aria-label="비교할 가전 선택"></select>
         </div>
       </div>
       <div class="calc-out" aria-live="polite">
         <div class="calc-main">
           <span class="calc-k">월 예상 전기세</span>
-          <strong id="calcMonth">약 600원</strong>
+          <strong id="calcMonth">약 0원</strong>
         </div>
         <div class="calc-side">
-          <span>연 예상 <b id="calcYear">약 7,200원</b></span>
-          <span id="calcDetail">600W × 하루 10분 × 30일 = 월 3kWh</span>
+          <span>연 예상 <b id="calcYear">약 0원</b></span>
+          <span id="calcDetail">—</span>
         </div>
         <button class="calc-go" id="calcOpen" type="button">이 상품 보기 →</button>
       </div>
-      <p class="calc-note">1kWh당 약 200원 기준이며 누진 구간과 사용 환경에 따라 달라질 수 있어요. 카드에 소비전력(W)이 적힌 상품만 계산합니다.</p>
+      <div class="calc-bars" id="calcBars" aria-live="polite">
+        <div class="calc-bars-head"><span class="calc-bars-title">두 가전 월 전기세 비교</span><span class="calc-bars-sub">같은 하루 사용 시간 기준</span></div>
+        <div class="calc-bar-row">
+          <div class="calc-bar-top"><span class="cbr-name" id="calcBarNameA">—</span><span class="cbr-val" id="calcBarValA">—</span></div>
+          <div class="calc-bar-track"><span class="calc-bar-fill" id="calcBarFillA"></span></div>
+        </div>
+        <div class="calc-bar-row is-b">
+          <div class="calc-bar-top"><span class="cbr-name" id="calcBarNameB">—</span><span class="cbr-val" id="calcBarValB">—</span></div>
+          <div class="calc-bar-track"><span class="calc-bar-fill b" id="calcBarFillB"></span></div>
+        </div>
+        <p class="calc-diff" id="calcDiff"></p>
+      </div>
+      <p class="calc-note" id="calcNote">한국전력 주택용 전력(저압) 요금표 참고치 — 기본요금 910 / 1,600 / 7,300원(200·400kWh 구간), 전력량요금 120.0 / 214.6 / 307.3원/kWh. 기후환경요금 9원·연료비조정 +5원/kWh 가정, 부가가치세 10%·전력산업기반기금 2.7% 반영. 7~8월은 누진 구간이 300·450kWh로 완화돼요. 복지할인·실제 검침·계절 요금에 따라 청구서와 달라질 수 있어요.</p>
     </div>
   </div>
 </div>
@@ -23867,6 +23941,7 @@
   let currentDetailId = null;
   let compareOpen = false;
   let sharedCompareIds = null;
+  let compareHeroMode = false;   // v20: 맞대결 비교표(일반 비교 모드 · ?cmp= URL/공유 배지 없음)
   let currentCompareIds = [];
   let lastFocus = null;
 
@@ -24171,25 +24246,25 @@
   /* ---------- 메인 히어로: KST 날짜 시드 일일 A vs B 비교 ---------- */
   const HERO_PAIRS = [
     { a: "mc607b", b: "wl05", head: "원룸 청소기,", shortA: "유선 MC607B", shortB: "무선 WL05", tags: ["유선", "무선"],
-      lead: "메인 바닥 청소면 <strong>유선(13,000Pa)</strong>, 소파·책상 부스러기 보조면 <strong>무선(0.65kg)</strong>. 스펙·전기세까지 계산해 비교했어요.",
+      lead: "메인 바닥 청소면 흡입력 높은 유선, 소파·책상 부스러기 보조면 가벼운 무선이 편해요.",
       rec: "원룸 메인 바닥 청소엔 유선", pass: "넓은 집·간편 청소엔 무선" },
     { a: "mat-hanil", b: "mat-hanil101", head: "겨울 난방,", shortA: "전기요 150W", shortB: "전기방석 20W", tags: ["전기요", "전기방석"],
-      lead: "침대 전체는 <strong>150W 전기요</strong>, 의자·책상 앞 한 자리는 <strong>20W 전기방석</strong>. 전기세 차이까지 함께 비교했어요.",
+      lead: "침대 전체는 150W 전기요, 의자·책상 앞 한 자리는 20W 전기방석. 전기세 차이까지 함께 비교했어요.",
       rec: "침대 전체 난방엔 전기요", pass: "한 자리만 20W로 아끼려면 전기방석" },
     { a: "airfryer-oyeah", b: "microwave-cuckoo", head: "자취 주방,", shortA: "에어프라이어 5L", shortB: "전자레인지 20L", tags: ["에어프라이어", "전자레인지"],
-      lead: "튀김·구이가 많으면 <strong>5L 에어프라이어(49,800원)</strong>, 데우기 중심이면 <strong>20L 전자레인지(54,560원)</strong>.",
+      lead: "튀김·구이가 많으면 5L 에어프라이어, 데우기 중심이면 20L 전자레인지. 오늘 가격 차이부터 비교했어요.",
       rec: "튀김·구이 자주 하면 에어프라이어", pass: "데우기 위주면 전자레인지" },
     { a: "powerbank-spidy-10000", b: "charger-gan65-goodvalue", head: "외출·책상 충전,", shortA: "보조배터리 10,000mAh", shortB: "GaN 65W 충전기", tags: ["보조배터리", "충전기"],
-      lead: "밖에서 폰만 충전하면 <strong>10,000mAh 보조배터리(12,990원)</strong>, 노트북·태블릿까지 챙기면 <strong>65W GaN 충전기(16,900원)</strong>.",
+      lead: "밖에서 폰만 충전하면 10,000mAh 보조배터리, 노트북·태블릿까지 챙기면 65W GaN 충전기.",
       rec: "가볍게 들고 다니면 보조배터리", pass: "노트북까지 충전하면 65W 충전기" },
     { a: "water-suksu", b: "rice-hetbahn", head: "생필품 장보기,", shortA: "생수 2L×24", shortB: "햇반 210g×24", tags: ["생수", "햇반"],
-      lead: "생수는 2L 24병 <strong>13,520원(100ml당 약 28원)</strong>, 한 끼는 210g 24개 <strong>26,770원(1개당 약 1,115원)</strong>. 단위가격으로 비교했어요.",
+      lead: "생수는 2L 24병, 한 끼는 210g 24개. 단위가격(100ml·1개당)으로 비교했어요.",
       rec: "물·한 끼 단가를 낮추려면", pass: "휴대용 소용량만 필요하면 소포장" },
     { a: "mouse-logitech-m331", b: "monitorlight-homeplanet", head: "책상 장비,", shortA: "무소음 마우스", shortB: "모니터 조명", tags: ["마우스", "모니터 조명"],
-      lead: "밤 작업 소음을 줄이려면 <strong>무소음 무선 마우스(24,870원)</strong>, 눈 피로를 덜려면 <strong>모니터 조명(16,730원)</strong>.",
+      lead: "밤 작업 소음을 줄이려면 무소음 무선 마우스, 눈 피로를 덜려면 모니터 조명.",
       rec: "밤 작업 소음·눈 피로엔", pass: "게임용 고성능 마우스가 필요하면 패스" },
     { a: "humidifier-rd210", b: "airpurifier-samsung", head: "겨울 실내,", shortA: "가습기 4L", shortB: "공기청정기", tags: ["가습기", "공기청정기"],
-      lead: "건조한 밤엔 <strong>4L 가습기(23,690원)</strong>, 미세먼지가 걱정이면 <strong>33.1㎡ 공기청정기(190,000원)</strong>. 예산 차이부터 비교했어요.",
+      lead: "건조한 밤엔 4L 가습기, 미세먼지가 걱정이면 33.1㎡ 공기청정기. 오늘 가격 차이부터 비교했어요.",
       rec: "건조한 원룸 침실엔 가습기", pass: "가열식·통세척 선호면 다른 가습기" }
   ];
   let heroIso = null;
@@ -24201,14 +24276,37 @@
     if(/^\d[\d,]*$/.test(t)) t += "원";
     return t;
   }
-  function heroSpec(c){
+  function heroRevText(c){
+    const r = numAttr(c.dataset.reviews);
+    return r !== null ? ("리뷰 " + commaNum(r) + "개") : "";
+  }
+  function heroConText(c){
+    const raw = c.dataset.con || (c.querySelector(".p-con") ? c.querySelector(".p-con").textContent : "");
+    const con = String(raw).replace(/^단점:\s*/, "").split(/\s*·\s*패스:/)[0].trim();
+    return con || "단점 정보 없음";
+  }
+  /* 특징·유지비: 단위가격/월 전기세(p-unit) 우선, 없으면 카드 meta 에서 리뷰·기준일을 뺀 스펙 3개 (DOM 실시간) */
+  function heroSpecLine(c){
     const u = c.querySelector(".p-unit");
-    if(u && u.textContent.trim()) return u.textContent.trim();
+    if(u && u.textContent.trim()) return u.textContent.trim().replace(/\s*\([^)]*\)\s*$/, "");
     const meta = c.querySelector(".p-meta");
-    if(!meta) return "";
+    if(!meta) return "—";
     const parts = meta.textContent.split("·").map(s => s.trim()).filter(Boolean)
       .filter(s => !/^리뷰\s/.test(s) && !/^\d+\/\d+\s*기준$/.test(s) && s.indexOf("가격 변동") === -1 && s.indexOf("로켓배송") === -1);
-    return parts.slice(0, 3).join(" · ");
+    return parts.slice(0, 3).join(" · ") || "—";
+  }
+  /* 품절·삭제·판매종료 상품은 맞대결에서 자동 건너뛰기 (DOM 카드 실시간 확인) */
+  function heroCardOk(c){
+    if(!c) return false;
+    if(c.dataset.soldout === "1" || c.classList.contains("soldout")) return false;
+    const b = c.querySelector(".p-badges");
+    if(b && /품절|판매\s*종료|삭제/.test(b.textContent)) return false;
+    if(!c.querySelector(".p-price")) return false;
+    return true;
+  }
+  function heroPairOk(pair){ return heroCardOk(cardById.get(pair.a)) && heroCardOk(cardById.get(pair.b)); }
+  function heroSpec(c){
+    return heroSpecLine(c);
   }
   function heroSpecHtml(c){
     const s = heroSpec(c);
@@ -24219,38 +24317,44 @@
   function heroCmpVal(pair){ return pair.a + "," + pair.b; }
   function heroSlideMarkup(pair, idx, todayIdx, info){
     const a = cardById.get(pair.a), b = cardById.get(pair.b);
-    if(!a || !b) return "";
+    if(!heroCardOk(a) || !heroCardOk(b)) return "";
     const n = HERO_PAIRS.length;
     const isToday = idx === todayIdx;
-    const la = cardLinks(a).filter(l => l.primary)[0] || cardLinks(a)[0];
-    const lb = cardLinks(b).filter(l => l.primary)[0] || cardLinks(b)[0];
     const cmpVal = heroCmpVal(pair);
     const ia = a.querySelector(".p-thumb img"), ib = b.querySelector(".p-thumb img");
     const alt = (ia ? ia.alt : "") + " vs " + (ib ? ib.alt : "") + " 비교";
-    return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '맞대결 ' + (idx + 1) + ' / ' + n) + '">'
+    const kicker = isToday ? esc(info.iso.replace(/-/g, ".")) : "지난 맞대결";
+    const pills = isToday
+      ? '<div class="hero-pills"><span class="hero-pill rec">' + ICON.check + ' <span>추천 · ' + esc(pair.rec) + '</span></span><span class="hero-pill pass">' + ICON.minus + ' <span>패스 · ' + esc(pair.pass) + '</span></span></div>'
+      : '';
+    return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '지난 맞대결 ' + (idx + 1) + ' / ' + n) + '">'
       + '<div class="hero-copy">'
-      + '<span class="hero-kicker">' + (isToday ? esc(info.iso.replace(/-/g, ".")) : '맞대결 ' + (idx + 1) + ' / ' + n) + '</span>'
+      + '<span class="hero-kicker">' + kicker + '</span>'
       + '<h2>' + esc(pair.head) + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
       + '<p class="hero-lead">' + pair.lead + '</p>'
-      + '<div class="hero-compare">'
-      + '<div class="hc-item"><span class="hc-tag">A · ' + esc(pair.tags[0]) + '</span><strong>' + esc(heroPriceText(a)) + '</strong><small>' + heroSpecHtml(a) + '</small></div>'
-      + '<span class="hc-vs">VS</span>'
-      + '<div class="hc-item"><span class="hc-tag">B · ' + esc(pair.tags[1]) + '</span><strong>' + esc(heroPriceText(b)) + '</strong><small>' + heroSpecHtml(b) + '</small></div>'
+      + '<div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">'
+      + '<div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · ' + esc(pair.tags[0]) + '</span><span class="hd-cell hd-b" role="columnheader">B · ' + esc(pair.tags[1]) + '</span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>' + esc(heroPriceText(a)) + '</strong><small>' + esc(heroRevText(a)) + '</small></span><span class="hd-cell hd-b" role="cell"><strong>' + esc(heroPriceText(b)) + '</strong><small>' + esc(heroRevText(b)) + '</small></span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">단점</span><span class="hd-cell hd-a" role="cell"><span class="hd-con">' + esc(heroConText(a)) + '</span></span><span class="hd-cell hd-b" role="cell"><span class="hd-con">' + esc(heroConText(b)) + '</span></span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">특징·유지비</span><span class="hd-cell hd-a" role="cell">' + esc(heroSpecLine(a)) + '</span><span class="hd-cell hd-b" role="cell">' + esc(heroSpecLine(b)) + '</span></div>'
       + '</div>'
-      + '<div class="hero-pills"><span class="hero-pill rec">' + ICON.check + ' <span>추천 · ' + esc(pair.rec) + '</span></span><span class="hero-pill pass">' + ICON.minus + ' <span>패스 · ' + esc(pair.pass) + '</span></span></div>'
+      + pills
       + '<div class="btn-row hero-btns">'
-      + '<a class="btn primary" href="' + esc(la ? la.href : "#") + '" target="_blank" rel="sponsored noopener noreferrer">A 가격 확인</a>'
-      + '<a class="btn primary" href="' + esc(lb ? lb.href : "#") + '" target="_blank" rel="sponsored noopener noreferrer">B 가격 확인</a>'
-      + '<a class="btn" href="?cmp=' + esc(cmpVal) + '" data-hero-cmp="' + esc(cmpVal) + '">비교표</a>'
+      + '<button class="btn" type="button" data-open="' + esc(pair.a) + '">A 자세히 보기</button>'
+      + '<button class="btn" type="button" data-open="' + esc(pair.b) + '">B 자세히 보기</button>'
+      + '<button class="btn hero-save-all" type="button" data-hero-save="' + esc(cmpVal) + '">둘 다 찜하기</button>'
+      + '<button class="btn" type="button" data-hero-cmp="' + esc(cmpVal) + '" aria-label="오늘의 맞대결 비교표 열기">비교표</button>'
       + '</div></div>'
       + '<div class="hero-media">'
       + '<img src="' + esc(ia ? ia.getAttribute("src") : "") + '" alt="' + esc(alt) + '"' + (isToday ? '' : ' loading="lazy"') + '>'
-      + '<span class="hero-badge">' + (isToday ? '오늘의 맞대결' : '지난 맞대결') + '</span>'
+      + (isToday ? '<span class="hero-badge">오늘의 맞대결</span>' : '')
       + '<span class="ad-badge">광고 포함</span>'
       + '</div></article>';
   }
   function setHeroActive(i){
-    const idx = Math.max(0, Math.min(HERO_PAIRS.length - 1, i));
+    const track0 = $("#heroTrack");
+    const heroN = (track0 && track0.children.length) ? track0.children.length : HERO_PAIRS.length;
+    const idx = Math.max(0, Math.min(Math.max(0, heroN - 1), i));
     heroActiveIdx = idx;
     const dots = $("#heroDots");
     if(dots){
@@ -24273,7 +24377,7 @@
   function heroScrollTo(i, smooth){
     const track = $("#heroTrack");
     if(!track) return;
-    const n = HERO_PAIRS.length;
+    const n = track.children.length || HERO_PAIRS.length;
     if(!n) return;
     const idx = ((i % n) + n) % n;
     const slide = track.children[idx];
@@ -24285,7 +24389,7 @@
   function heroUpdateFromScroll(){
     const track = $("#heroTrack");
     if(!track || !track.clientWidth) return;
-    const idx = Math.max(0, Math.min(HERO_PAIRS.length - 1, Math.round(track.scrollLeft / track.clientWidth)));
+    const idx = Math.max(0, Math.min(Math.max(0, track.children.length - 1), Math.round(track.scrollLeft / track.clientWidth)));
     if(idx !== heroActiveIdx) setHeroActive(idx);
   }
   function renderHero(){
@@ -24297,8 +24401,8 @@
     if(kicker) kicker.textContent = info.label + " · 하루픽 셀렉션";
     const n = HERO_PAIRS.length;
     const todayIdx = ((info.dayNum % n) + n) % n;
-    /* 오늘의 맞대결이 항상 슬라이드 0(맨앞) — 오늘 → 어제 → 그제 → … 순으로 회전 정렬 */
-    const order = HERO_PAIRS.map((p, i) => HERO_PAIRS[(todayIdx - i + n) % n]);
+    /* 오늘의 맞대결이 항상 슬라이드 0(맨앞) — 오늘 → 어제 → 그제 → … 순, 품절/삭제 상품 쌍은 자동 건너뛰기 */
+    const order = HERO_PAIRS.map((p, i) => HERO_PAIRS[(todayIdx - i + n) % n]).filter(heroPairOk);
     heroTodayIdx = 0;
     const track = $("#heroTrack");
     if(track){
@@ -24307,9 +24411,14 @@
     }
     const dots = $("#heroDots");
     if(dots){
-      dots.innerHTML = order.map((p, i) => '<button class="c-dot' + (i === 0 ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '맞대결 ' + (i + 1) + ' / ' + n + ' 보기') + '"' + (i === 0 ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
+      dots.innerHTML = order.map((p, i) => '<button class="c-dot' + (i === 0 ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '지난 맞대결 ' + (i + 1) + ' / ' + order.length + ' 보기') + '"' + (i === 0 ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("");
     }
-    const pair = HERO_PAIRS[todayIdx];
+    const pair = order[0] || null;
+    if(!pair){
+      heroEl.classList.add("hidden");
+      return null;
+    }
+    heroEl.classList.remove("hidden");
     heroEl.setAttribute("data-hero-pair", heroCmpVal(pair));
     heroEl.setAttribute("data-hero-date", info.iso);
     heroActiveIdx = 0;
@@ -24348,7 +24457,7 @@
     window.addEventListener("resize", realign);
     if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
   })();
-  window.hpHero = { pairs: HERO_PAIRS, render: renderHero, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
+  window.hpHero = { pairs: HERO_PAIRS, available: () => HERO_PAIRS.filter(heroPairOk), render: renderHero, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
 
   /* ---------- v15.1: 카테고리 시트(#catSheet) — 상황 4칩 + 분야별 2열 타일 (실카운트 = DOM data-cat/data-sit 실시간 계산) ---------- */
   function countBySit(key){
@@ -24888,7 +24997,7 @@
   function closeModalNow(m){
     m.classList.remove("open");
     m.setAttribute("aria-hidden", "true");
-    if(m === compareModal){ compareOpen = false; clearCmpParam(); }
+    if(m === compareModal){ compareOpen = false; compareHeroMode = false; clearCmpParam(); }
     if(m === detailModal){ const wasId = currentDetailId; currentDetailId = null; clearProductHash(wasId); }
     if(m === searchSheet || m === menuModal || m === catSheet) updateBottomNav();
     if(!document.querySelector(".modal.open")) document.body.classList.remove("modal-open");
@@ -24904,9 +25013,11 @@
     if(sheet) sheet.scrollTop = 0;
     updateBottomNav();
   }
-  function openCompareModal(sharedIds){
+  function openCompareModal(sharedIds, opts){
+    const heroMode = !!(opts && opts.source === "hero");   // v20: 맞대결 → 일반 비교표 모드
+    compareHeroMode = heroMode;
     sharedCompareIds = (Array.isArray(sharedIds) && sharedIds.length) ? sharedIds.slice(0, 4) : null;
-    if(sharedCompareIds){
+    if(sharedCompareIds && !heroMode){
       try {
         const u = new URL(location.href);
         u.searchParams.set("cmp", sharedCompareIds.join(","));
@@ -24943,6 +25054,9 @@
     if(onboardProgress) onboardProgress.setAttribute("aria-valuenow", String(onboardIdx + 1));
     if(onboardPrev) onboardPrev.hidden = onboardIdx === 0;
     if(onboardNext) onboardNext.textContent = onboardIdx === ONBOARD_TOTAL - 1 ? "알겠어요, 시작하기" : "다음";
+    // v20: 이미 다크모드면 버튼 문구를 '라이트모드로 보기' 로 맞춤(누르면 라이트로 전환)
+    const obThemeBtn = onboardModal ? onboardModal.querySelector('[data-ob-action="theme"]') : null;
+    if(obThemeBtn) obThemeBtn.textContent = currentTheme() === "dark" ? "라이트모드로 보기" : "다크모드 켜 보기";
   }
   function openOnboard(){
     if(!onboardModal) return;
@@ -25102,12 +25216,13 @@
   }
   function renderCompare(){
     const saved = cards.filter(c => isSaved(c.dataset.id));
-    const sharedMode = !!(sharedCompareIds && sharedCompareIds.length);
+    const heroMode = !!(compareHeroMode && sharedCompareIds && sharedCompareIds.length);
+    const sharedMode = !heroMode && !!(sharedCompareIds && sharedCompareIds.length);
     let preview = false;
     let list;
     let exampleSet = new Set();
-    if(sharedMode){
-      // 공유받은 비교표: 사용자의 찜(localStorage)은 건드리지 않고 전달받은 상품만 나란히 표시
+    if(sharedMode || heroMode){
+      // 공유받은 비교표 / 맞대결 비교표: 사용자의 찜(localStorage)은 건드리지 않고 전달받은 상품만 나란히 표시
       list = sharedCompareIds.map(id => cardById.get(id)).filter(Boolean).slice(0, 4);
     } else {
       preview = saved.length < 2;
@@ -25127,7 +25242,7 @@
     const nPrices = prices.filter(v => v !== null), nRevs = revs.filter(v => v !== null);
     const minPrice = nPrices.length > 1 ? Math.min.apply(null, nPrices) : null;
     const maxRev = nRevs.length > 1 ? Math.max.apply(null, nRevs) : null;
-    if(cmpTitle) cmpTitle.textContent = sharedMode ? "공유받은 비교표" : "찜한 상품 나란히 비교";
+    if(cmpTitle) cmpTitle.textContent = sharedMode ? "공유받은 비교표" : (heroMode ? "오늘의 맞대결 비교" : "찜한 상품 나란히 비교");
 
     let html = '<thead><tr><th class="cmp-rowhead">상품</th>';
     list.forEach(c => {
@@ -25138,13 +25253,13 @@
       const kindBadge = isInfo ? '<span class="cmp-badge">순수 정보</span>' : '<span class="cmp-badge ad">광고</span>';
       const badge = sharedMode
         ? '<span class="cmp-badge shared">공유받은 비교표</span>' + kindBadge
-        : (isExample ? '<span class="cmp-badge example">예시 비교</span>' : kindBadge);
+        : (heroMode ? kindBadge : (isExample ? '<span class="cmp-badge example">예시 비교</span>' : kindBadge));
       let actions;
       if(isSavedItem){
         actions = '<button type="button" class="cmp-remove" data-unsave="' + esc(c.dataset.id) + '">' + ICON.minus + ' 빼기</button>';
       } else {
         actions = '<div class="cmp-prev-actions"><button type="button" class="cmp-add" data-save="' + esc(c.dataset.id) + '">' + ICON.heart + ' 찜해서 담기</button>'
-          + ((sharedMode || isExample) ? '<button type="button" class="cmp-open" data-cmp-open="' + esc(c.dataset.id) + '">상품 보기 →</button>' : '')
+          + ((sharedMode || heroMode || isExample) ? '<button type="button" class="cmp-open" data-cmp-open="' + esc(c.dataset.id) + '">상품 보기 →</button>' : '')
           + '</div>';
       }
       html += '<th><div class="cmp-prod"><img src="' + esc(img.getAttribute("src")) + '" alt="' + esc(img.alt) + '">'
@@ -25193,7 +25308,9 @@
 
     html += '<tr><th class="cmp-rowhead">추천 한 줄</th>' + list.map(c => {
       const f = c.querySelector(".p-fit");
-      const txt = f ? f.textContent : c.querySelector(".p-meta").textContent;
+      const metaEl = c.querySelector(".p-meta");
+      // v20: 정보카드(info-heating·info-standby)에는 .p-fit/.p-meta 가 없어 TypeError → null 가드
+      const txt = f ? f.textContent : (metaEl ? metaEl.textContent : (c.dataset.kind === "info" ? "순수 정보 글" : ""));
       return '<td><div class="cmp-fit">' + esc(txt) + '</div></td>';
     }).join("") + '</tr>';
 
@@ -25217,19 +25334,21 @@
     html += '</tbody>';
     compareTable.innerHTML = html;
     if(cmpPreview){
-      cmpPreview.hidden = !preview && !sharedMode;
+      cmpPreview.hidden = !preview && !sharedMode && !heroMode;
       cmpPreview.textContent = sharedMode
         ? "공유받은 비교표예요. 내 찜 목록은 그대로 유지돼요 — ‘찜해서 담기’를 누르면 내 비교표에 추가할 수 있어요."
-        : (preview
+        : (heroMode
+            ? "오늘의 맞대결 두 상품을 나란히 비교했어요. ‘찜해서 담기’를 누르면 내 비교표에 추가할 수 있어요."
+            : (preview
             ? (saved.length === 0
                 ? "아직 찜한 상품이 없어요. 아래 예시 비교로 비교표를 미리 보여드려요 — ‘찜해서 담기’를 누르면 내 상품끼리 나란히 비교할 수 있어요."
                 : "찜한 상품 1개에 예시 1개를 더해 비교표를 보여드려요. 예시 상품을 찜하면 내 상품끼리 비교할 수 있어요.")
-            : "");
+            : ""));
     }
     if(cmpTotal){
       let totalHtml = "";
-      if(sharedMode){
-        totalHtml = totalMarkup("비교표", list);
+      if(sharedMode || heroMode){
+        totalHtml = totalMarkup(heroMode ? "맞대결" : "비교표", list);
         if(saved.length){
           const st = computeTotal(saved);
           totalHtml += '<div class="cmp-total-sub">내 찜 목록 ' + saved.length + '개 예상 총액' + (st.priced ? " 약 " + st.sum.toLocaleString("ko-KR") + "원" : " — 가격 정보 없음") + '</div>';
@@ -25240,8 +25359,8 @@
       cmpTotal.innerHTML = totalHtml;
       cmpTotal.hidden = !totalHtml;
     }
-    cmpMore.hidden = sharedMode || preview || saved.length <= 4;
-    cmpMore.textContent = (!sharedMode && !preview && saved.length > 4) ? ("찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.") : "";
+    cmpMore.hidden = sharedMode || heroMode || preview || saved.length <= 4;
+    cmpMore.textContent = (!sharedMode && !heroMode && !preview && saved.length > 4) ? ("찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.") : "";
   }
 
   /* ---------- v11: 0.1초 즉시 검색 드롭다운 (#q → #searchSuggest, 최대 6개) ---------- */
@@ -25569,6 +25688,7 @@
   }
   function openSearchSheet(prefill){
     if(!searchSheet) return;
+    qsFilter = "all";   // v20: 시트를 열 때마다 이전 필터 잔존 초기화
     renderQsRecent();
     renderQsKeywords();
     if(typeof prefill === "string" && qsInput) qsInput.value = prefill;
@@ -25734,6 +25854,8 @@
     if(mp){ e.preventDefault(); const mm = mp.closest(".modal"); if(mm) closeModal(mm); showPassFilter(); return; }
     const mh = e.target.closest("[data-menu-hero]");
     if(mh){ e.preventDefault(); const mm = mh.closest(".modal"); if(mm) closeModal(mm); openHero(); return; }
+    const mcat = e.target.closest("[data-menu-cat]");
+    if(mcat){ e.preventDefault(); const mm = mcat.closest(".modal"); if(mm) closeModal(mm); openCategoryDrawer(); return; }
     const mc = e.target.closest("[data-menu-calc]");
     if(mc){ e.preventDefault(); const mm = mc.closest(".modal"); if(mm) closeModal(mm); openCalcModal(); return; }
     const mcmp = e.target.closest("[data-menu-compare]");
@@ -25744,11 +25866,25 @@
     if(mv){ e.preventDefault(); const mm = mv.closest(".modal"); if(mm) closeModal(mm); toggleViewMode(); return; }
     const closer = e.target.closest("[data-close]");
     if(closer){ const m = closer.closest(".modal"); if(m) closeModal(m); return; }
+    const heroSaveAll = e.target.closest("[data-hero-save]");
+    if(heroSaveAll){
+      e.preventDefault();
+      const ids = heroSaveAll.dataset.heroSave.split(",").map(s => s.trim()).filter(id => cardById.has(id));
+      const add = ids.filter(id => !isSaved(id));
+      if(add.length){
+        add.forEach(id => store.set("save:" + id, "1"));
+        updateSavedUI();
+        showToast("둘 다 찜했어요 — 비교표에서 나란히 볼 수 있어요");
+      } else {
+        showToast("이미 둘 다 찜했어요");
+      }
+      return;
+    }
     const heroCmp = e.target.closest("[data-hero-cmp]");
     if(heroCmp){
       e.preventDefault();
       const ids = heroCmp.dataset.heroCmp.split(",").map(s => s.trim()).filter(id => cardById.has(id)).slice(0, 4);
-      if(ids.length) openCompareModal(ids);
+      if(ids.length) openCompareModal(ids, { source: "hero" });
       return;
     }
     const pf = e.target.closest("[data-pass-filter]");
@@ -25911,6 +26047,7 @@
   }
   function clearCmpParam(){
     sharedCompareIds = null;
+    compareHeroMode = false;
     try {
       const u = new URL(location.href);
       if(u.searchParams.has("cmp")){
@@ -25948,53 +26085,117 @@
     }).join("");
   }
 
-  /* ---------- electricity mini calculator: ONLY cards that state W on the card ---------- */
-  const POWER_ITEMS = [
-    { id: "mc607b", w: 600, label: "유선 청소기 600W", note: "600W" },
-    { id: "wl05", w: 5, label: "무선 핸디 5W 충전", note: "충전 5W" },
-    { id: "heater-seh", w: 800, label: "석영관 히터 800W", note: "800W" },
-    { id: "mat-hanil", w: 150, label: "전기요 150W", note: "150W" },
-    { id: "mat-hanil101", w: 20, label: "전기방석 20W", note: "20W" },
-    { id: "heater-ab992ph", w: 165, label: "파티션 히터 165W", note: "165W" },
-    { id: "candle-comet", w: 35, label: "캔들워머 35W", note: "할로겐 전구 35W 1개" },
-    { id: "heater-nico-nkh1001s", w: 2000, label: "컨벡션 히터 2,000W", note: "2,000W" },
-    { id: "heater-hanil-hef1000ue", w: 1000, label: "PTC 미니 온풍기 1,000W", note: "1,000W" }
+  /* ---------- v20: 전기세 계산기 — 가전 프리셋 8종 · 한전 주택용 누진 3구간 · 두 가전 막대 비교 ---------- */
+  const CALC_PRESETS = [
+    { key: "mat",   name: "전기요",     w: 150,  pid: "mat-hanil" },
+    { key: "seat",  name: "전기방석",   w: 20,   pid: "mat-hanil101" },
+    { key: "fan",   name: "온풍기",     w: 1500 },
+    { key: "humid", name: "가습기",     w: 30 },
+    { key: "purif", name: "공기청정기", w: 40 },
+    { key: "dehum", name: "제습기",     w: 250 },
+    { key: "dryer", name: "건조기",     w: 1000 },
+    { key: "induc", name: "인덕션",     w: 2000 }
   ];
-  const KWH_WON = 200, CALC_DAYS = 30;
-  let calcId = "mc607b", calcMin = 10;
-
-  function renderCalcProds(){
-    const box = $("#calcProds"); if(!box) return;
-    box.innerHTML = POWER_ITEMS.map(p => '<button class="f-opt" type="button" data-calc-id="' + esc(p.id) + '" aria-pressed="false">' + esc(p.label) + '</button>').join("");
+  const CALC_TIERS = [
+    { key: "solo", label: "1인 가구 (~200kWh)", base: 150 },
+    { key: "two",  label: "2~3인 (~350kWh)",   base: 300 },
+    { key: "big",  label: "대가족 (400kWh+)",  base: 450 }
+  ];
+  const CALC_DAYS = 30;
+  /* 한국전력 주택용 전력(저압) 요금표 — 기타계절(200/400kWh) 기준 참고치 */
+  const KEPCO = { b1: 200, b2: 400, basic: [910, 1600, 7300], unit: [120.0, 214.6, 307.3], climate: 9.0, fuel: 5.0, vat: 0.10, fund: 0.027 };
+  function kepcoBill(kwh){
+    const k = Math.max(0, Number(kwh) || 0);
+    let left = k, energy = 0;
+    const t1 = Math.min(left, KEPCO.b1); energy += t1 * KEPCO.unit[0]; left -= t1;
+    const t2 = Math.min(Math.max(left, 0), KEPCO.b2 - KEPCO.b1); energy += t2 * KEPCO.unit[1]; left -= t2;
+    if(left > 0) energy += left * KEPCO.unit[2];
+    const basic = k <= KEPCO.b1 ? KEPCO.basic[0] : (k <= KEPCO.b2 ? KEPCO.basic[1] : KEPCO.basic[2]);
+    const subtotal = basic + energy + k * KEPCO.climate + k * KEPCO.fuel;
+    const vat = Math.round((subtotal * KEPCO.vat) / 10) * 10;
+    const fund = Math.floor((subtotal * KEPCO.fund) / 10) * 10;
+    return Math.floor((subtotal + vat + fund) / 10) * 10;
+  }
+  function calcKwh(w, min){ return (w / 1000) * (min / 60) * CALC_DAYS; }
+  function calcTierOf(kwh){ return kwh <= KEPCO.b1 ? 1 : (kwh <= KEPCO.b2 ? 2 : 3); }
+  /* 평소 사용량(base) 대비 가전 추가분 월 요금 = bill(base + 가전 kWh) - bill(base) */
+  function calcCost(preset, min, tier){
+    const kwh = calcKwh(preset.w, min);
+    const before = kepcoBill(tier.base), after = kepcoBill(tier.base + kwh);
+    const cost = after - before;
+    return { kwh: kwh, cost: cost, before: before, after: after, unit: kwh > 0 ? cost / kwh : 0, tier: calcTierOf(tier.base + kwh) };
+  }
+  let calcKey = "mat", calcCmpKey = "fan", calcMin = 60, calcTierKey = "two";
+  function calcPreset(key){ return CALC_PRESETS.find(x => x.key === key) || CALC_PRESETS[0]; }
+  function calcTier(key){ return CALC_TIERS.find(x => x.key === key) || CALC_TIERS[1]; }
+  function renderCalcOpts(){
+    const tBox = $("#calcTiers");
+    if(tBox) tBox.innerHTML = CALC_TIERS.map(t => '<button class="f-opt" type="button" data-calc-tier="' + esc(t.key) + '" aria-pressed="false" title="평소 월 ' + t.base + 'kWh 사용 기준">' + esc(t.label) + '</button>').join("");
+    const box = $("#calcProds");
+    if(box) box.innerHTML = CALC_PRESETS.map(x => '<button class="f-opt" type="button" data-calc-id="' + esc(x.key) + '" aria-pressed="false">' + esc(x.name) + ' ' + x.w + 'W</button>').join("");
+    const sel = $("#calcCompareSel");
+    if(sel) sel.innerHTML = CALC_PRESETS.map(x => '<option value="' + esc(x.key) + '">' + esc(x.name) + ' (' + x.w + 'W)</option>').join("");
   }
   function updateCalc(){
-    const p = POWER_ITEMS.find(x => x.id === calcId) || POWER_ITEMS[0];
-    const kwh = (p.w / 1000) * (calcMin / 60) * CALC_DAYS;
-    const month = kwh * KWH_WON;
-    const year = month * 12;
+    const p = calcPreset(calcKey), cmp = calcPreset(calcCmpKey), tier = calcTier(calcTierKey);
+    const res = calcCost(p, calcMin, tier);
+    const resB = calcCost(cmp, calcMin, tier);
     const won = n => "약 " + Math.round(n).toLocaleString("ko-KR") + "원";
-    const kwhTxt = String(Math.round(kwh * 100) / 100);
+    const kwhTxt = String(Math.round(res.kwh * 100) / 100);
     const durTxt = calcMin < 60 ? (calcMin + "분") : ((calcMin / 60) + "시간");
-    const mEl = $("#calcMonth"), yEl = $("#calcYear"), dEl = $("#calcDetail");
-    if(mEl) mEl.textContent = won(month);
-    if(yEl) yEl.textContent = won(year);
-    if(dEl) dEl.textContent = p.note + " × 하루 " + durTxt + " × 30일 = 월 " + kwhTxt + "kWh";
-    $$("#calcProds [data-calc-id]").forEach(b => { const on = b.dataset.calcId === p.id; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    const mEl = $("#calcMonth"), yEl = $("#calcYear"), dEl = $("#calcDetail"), goBtn = $("#calcOpen");
+    if(mEl) mEl.textContent = won(res.cost);
+    if(yEl) yEl.textContent = won(res.cost * 12);
+    if(dEl) dEl.textContent = p.w + "W × 하루 " + durTxt + " × 30일 = 월 " + kwhTxt + "kWh · 누진 " + res.tier + "구간 · 평소 " + tier.base + "kWh " + res.before.toLocaleString("ko-KR") + "원 → " + (tier.base + res.kwh).toFixed(1).replace(/\.0$/, "") + "kWh " + res.after.toLocaleString("ko-KR") + "원";
+    if(goBtn) goBtn.hidden = !p.pid;
+    $$("#calcTiers [data-calc-tier]").forEach(b => { const on = b.dataset.calcTier === tier.key; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("#calcProds [data-calc-id]").forEach(b => { const on = b.dataset.calcId === p.key; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
     $$("#calcDurs [data-min]").forEach(b => { const on = Number(b.dataset.min) === calcMin; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    const sel = $("#calcCompareSel");
+    if(sel && sel.value !== cmp.key) sel.value = cmp.key;
+    /* 두 가전 막대 비교 */
+    const maxCost = Math.max(res.cost, resB.cost, 1);
+    const pct = c => (c <= 0 ? 0 : Math.max(3, Math.round((c / maxCost) * 100))) + "%";
+    const setBar = (suffix, preset, r) => {
+      const nEl = $("#calcBarName" + suffix), vEl = $("#calcBarVal" + suffix), fEl = $("#calcBarFill" + suffix);
+      if(nEl) nEl.textContent = preset.name + " " + preset.w + "W";
+      if(vEl) vEl.textContent = won(r.cost);
+      if(fEl) fEl.style.width = pct(r.cost);
+    };
+    setBar("A", p, res);
+    setBar("B", cmp, resB);
+    const diffEl = $("#calcDiff");
+    if(diffEl){
+      if(p.key === cmp.key){
+        diffEl.textContent = "같은 가전을 선택했어요 — 비교할 가전을 바꿔 보세요.";
+      } else {
+        const diff = Math.abs(res.cost - resB.cost);
+        const hi = res.cost >= resB.cost ? p : cmp, lo = res.cost >= resB.cost ? cmp : p;
+        diffEl.innerHTML = diff < 1
+          ? "두 가전의 월 전기세 차이가 거의 없어요."
+          : "<b>" + esc(hi.name) + " " + hi.w + "W</b>가 <b>" + esc(lo.name) + " " + lo.w + "W</b>보다 월 <b>" + won(diff) + "</b> 더 나와요 · 연 약 " + Math.round(diff * 12).toLocaleString("ko-KR") + "원 차이";
+      }
+    }
   }
   function initCalc(){
     const pane = $("#finderCalc");
     if(!pane) return;
-    renderCalcProds();
+    renderCalcOpts();
     pane.addEventListener("click", e => {
+      const tb = e.target.closest("[data-calc-tier]");
+      if(tb){ calcTierKey = tb.dataset.calcTier || "two"; updateCalc(); return; }
       const pb = e.target.closest("[data-calc-id]");
-      if(pb){ calcId = pb.dataset.calcId; updateCalc(); return; }
+      if(pb){ calcKey = pb.dataset.calcId; if(calcCmpKey === calcKey) calcCmpKey = (calcKey === "fan" ? "mat" : "fan"); updateCalc(); return; }
       const db = e.target.closest("[data-min]");
-      if(db){ calcMin = Number(db.dataset.min) || 10; updateCalc(); return; }
-      if(e.target.closest("#calcOpen")){ closeModal(calcModal); openDetail(calcId); }
+      if(db){ calcMin = Number(db.dataset.min) || 60; updateCalc(); return; }
+      if(e.target.closest("#calcOpen")){ const p = calcPreset(calcKey); if(p.pid){ closeModal(calcModal); openDetail(p.pid); } }
+    });
+    pane.addEventListener("change", e => {
+      if(e.target && e.target.id === "calcCompareSel"){ calcCmpKey = e.target.value || "fan"; updateCalc(); }
     });
     updateCalc();
   }
+  window.hpCalc = { bill: kepcoBill, cost: calcCost, presets: CALC_PRESETS, tiers: CALC_TIERS, state: () => ({ key: calcKey, cmp: calcCmpKey, min: calcMin, tier: calcTierKey }) };
 
   /* ---------- v15.1: mobile bottom fixed nav (검색 · 홈 · 카테고리 → #catSheet 전용 카테고리 시트) ---------- */
   function updateBottomNav(){

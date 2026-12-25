@@ -87,7 +87,7 @@ PROTECTED_FILES = [
     "google1e5d11ba7a3a1269.html",
     "naver154840d21e8ed106ba0238bd2286e79d.html",
     "robots.txt",
-    ".nojekyll",
+    "_config.yml",
     "img/og-cover.png",
     "en/index.html",
     "zh/index.html",
@@ -1330,9 +1330,12 @@ def check_site(rep: Report, data: dict):
             if need not in mm_html:
                 rep.err(f"v15_1_menu: #menuModal markup missing: {need}")
         # 카테고리 목록 중복 0 — 카테고리 타일·상황 칩·분류 그리드가 전체 메뉴에 없어야 함
+        # v20: '카테고리별 보기' 빠른 도구(data-menu-cat) 1개만 허용 — 나머지 카테고리 목록 중복은 금지
+        if mm_html.count('data-menu-cat') > 1 or 'data-menu-cat' not in mm_html:
+            rep.err("v15_1_menu: #menuModal must carry exactly one '카테고리별 보기' shortcut (data-menu-cat)")
         for dup in ('data-goto-cat', 'data-sit-chip', 'cat-item', 'cat-sit', 'cat-list', 'cat-sit-grid',
                     'id="catListGrid"', 'id="catSitGrid"', 'id="catSheet"', 'menu-tile', 'menu-grid',
-                    'buildMenuBoard', '상황별 빠른 선택', '카테고리별 보기', '전체 카테고리 메뉴판',
+                    'buildMenuBoard', '상황별 빠른 선택', '전체 카테고리 메뉴판',
                     'class="menu-links"', 'data-goto-tab'):
             if dup in mm_html:
                 rep.err(f"v15_1_menu: category list must be removed from #menuModal (found: {dup})")
@@ -2341,6 +2344,139 @@ def check_v19(rep: Report, data: dict):
            "'리뷰 1위'/'가장 저렴' 배지 제거 + 실제 근거 한 줄(리뷰 N개 · 할인 확인 · 쿠팡+토스)" % (changes, news, len(seen_members)))
 
 
+def check_v20(rep: Report, data: dict):
+    """v20 — P0/P1/보안 수정 + 전기세 계산기·오늘의 맞대결 업그레이드 + 하위 페이지 다크모드."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+
+    # 1) P0-1 데스크톱 카테고리 진입 — #menuModal '카테고리별 보기' → openCategoryDrawer()
+    for need in ('data-menu-cat>', '>카테고리별 보기</span>', '>5가지 바로가기</span>',
+                 'const mcat = e.target.closest("[data-menu-cat]");',
+                 'if(mcat){ e.preventDefault(); const mm = mcat.closest(".modal"); if(mm) closeModal(mm); openCategoryDrawer(); return; }'):
+        if need not in idx:
+            rep.err(f"v20_p0_menu_cat: missing hook: {need}")
+    mm = re.search(r'<div class="modal" id="menuModal".*?(?=<!-- v15\.1: 카테고리 시트)', idx, re.S)
+    if not mm or mm.group(0).count('data-menu-cat') != 1:
+        rep.err("v20_p0_menu_cat: #menuModal must carry exactly one data-menu-cat shortcut")
+
+    # 2) P0-2 찜 비교표 크래시 — info-heating/info-standby(.p-fit/.p-meta 없음) null 가드
+    for need in ('const metaEl = c.querySelector(".p-meta");',
+                 'const txt = f ? f.textContent : (metaEl ? metaEl.textContent : (c.dataset.kind === "info" ? "순수 정보 글" : ""));'):
+        if need not in idx:
+            rep.err(f"v20_p0_compare: missing null guard hook: {need}")
+    if 'c.querySelector(".p-meta").textContent;' in idx and 'metaEl ? metaEl.textContent' not in idx:
+        rep.err("v20_p0_compare: unguarded .p-meta textContent still present")
+
+    # 3) P1-4 맞대결 비교표 = 일반 비교표 모드 (공유 배지·?cmp= URL 강제 제거)
+    for need in ('compareHeroMode', 'openCompareModal(ids, { source: "hero" });',
+                 '"오늘의 맞대결 비교"', 'totalMarkup(heroMode ? "맞대결" : "비교표", list)',
+                 'if(sharedCompareIds && !heroMode){'):
+        if need not in idx:
+            rep.err(f"v20_p1_hero_cmp: missing hook: {need}")
+
+    # 4) P1-5 다크모드 — /all/ · /p/(index+60) · /guide/(index+6) 공통 head 부트스트랩 + 다크 변수
+    targets = [ROOT / "all" / "index.html", ROOT / "p" / "index.html", ROOT / "guide" / "index.html"]
+    targets += sorted(f for f in (ROOT / "p").glob("*.html") if f.name != "index.html")
+    targets += sorted(f for f in (ROOT / "guide").glob("*.html") if f.name != "index.html")
+    for f in targets:
+        txt = f.read_text(encoding="utf-8")
+        rel = f.relative_to(ROOT)
+        head = txt[: txt.find("</head>")] if "</head>" in txt else txt[:4000]
+        varset = (('--bg:#0E0E10', '--card:#161618') if rel.parts[0] == "guide"
+                  else ('--canvas:#0E0E10', '--surface:#161618'))
+        for need in ('localStorage.getItem("hp_theme")==="dark"', 'data-theme","dark"',
+                     'html[data-theme="dark"]', varset[0], varset[1],
+                     '--ink:#F5F5F7', '--sub:#A1A1AA', '--line:#2A2A30'):
+            if need not in head:
+                rep.err(f"v20_dark_subpage: {rel} <head> missing: {need}")
+                break
+    sub_n = sum(1 for f in targets if 'v20-dark:start' in f.read_text(encoding="utf-8"))
+    if sub_n != len(targets):
+        rep.err(f"v20_dark_subpage: expected {len(targets)} pages with dark bootstrap, found {sub_n}")
+
+    # 5) P2 검색 시트 필터 초기화 · 온보딩 4단계 다크 버튼 라벨 동기화
+    for need in ('qsFilter = "all";   // v20: 시트를 열 때마다 이전 필터 잔존 초기화',
+                 'if(obThemeBtn) obThemeBtn.textContent = currentTheme() === "dark" ? "라이트모드로 보기" : "다크모드 켜 보기";'):
+        if need not in idx:
+            rep.err(f"v20_p2: missing hook: {need}")
+
+    # 6) 전기세 계산기 — 프리셋 8종 · 누진 3구간 · 막대 비교
+    calc_m = re.search(r'<div class="modal" id="calcModal".*?(?=<!-- v17: 3초 맞춤 픽)', idx, re.S)
+    if not calc_m:
+        rep.err("v20_calc: #calcModal block not found")
+    else:
+        ch = calc_m.group(0)
+        for need in ('id="calcTiers"', 'id="calcProds"', 'id="calcDurs"', 'id="calcCompareSel"',
+                     'id="calcBars"', 'id="calcBarFillA"', 'id="calcBarFillB"', 'id="calcDiff"',
+                     'id="calcMonth"', 'id="calcYear"', 'id="calcDetail"', 'id="calcOpen"',
+                     '두 가전 월 전기세 비교', '한국전력 주택용 전력(저압) 요금표 참고치'):
+            if need not in ch:
+                rep.err(f"v20_calc: #calcModal markup missing: {need}")
+    for need in ("const CALC_PRESETS = [", "const CALC_TIERS = [",
+                 '{ key: "mat",   name: "전기요",     w: 150,  pid: "mat-hanil" }',
+                 '{ key: "seat",  name: "전기방석",   w: 20,   pid: "mat-hanil101" }',
+                 '{ key: "fan",   name: "온풍기",     w: 1500 }',
+                 '{ key: "humid", name: "가습기",     w: 30 }',
+                 '{ key: "purif", name: "공기청정기", w: 40 }',
+                 '{ key: "dehum", name: "제습기",     w: 250 }',
+                 '{ key: "dryer", name: "건조기",     w: 1000 }',
+                 '{ key: "induc", name: "인덕션",     w: 2000 }',
+                 '{ key: "solo", label: "1인 가구 (~200kWh)", base: 150 }',
+                 '{ key: "two",  label: "2~3인 (~350kWh)",   base: 300 }',
+                 '{ key: "big",  label: "대가족 (400kWh+)",  base: 450 }',
+                 "function kepcoBill(kwh){", "unit: [120.0, 214.6, 307.3]", "basic: [910, 1600, 7300]",
+                 "function calcCost(preset, min, tier){", "data-calc-tier", "calc-bar-fill",
+                 "window.hpCalc ="):
+        if need not in idx:
+            rep.err(f"v20_calc: JS hook missing: {need}")
+    if idx.count("{ key:") < 8 or len(re.findall(r'\{ key: "(mat|seat|fan|humid|purif|dehum|dryer|induc)"', idx)) != 8:
+        rep.err("v20_calc: CALC_PRESETS must carry exactly 8 presets")
+
+    # 7) 오늘의 맞대결 — 실시간 가격·리뷰·단점 3줄 비교 + 4버튼 + 품절/삭제 건너뛰기
+    for need in ('function heroRevText(c){', 'function heroConText(c){', 'function heroSpecLine(c){',
+                 'function heroCardOk(c){', 'function heroPairOk(pair){',
+                 'hero-diff-row hd-head', 'role="rowheader">가격</span>', 'role="rowheader">단점</span>',
+                 'role="rowheader">특징·유지비</span>', 'hd-con',
+                 'data-open="\' + esc(pair.a) + \'">A 자세히 보기</button>',
+                 'data-open="\' + esc(pair.b) + \'">B 자세히 보기</button>',
+                 'data-hero-save="\' + esc(cmpVal) + \'">둘 다 찜하기</button>',
+                 'data-hero-cmp="\' + esc(cmpVal) + \'" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
+                 'const heroSaveAll = e.target.closest("[data-hero-save]");',
+                 'const order = HERO_PAIRS.map((p, i) => HERO_PAIRS[(todayIdx - i + n) % n]).filter(heroPairOk);',
+                 'const kicker = isToday ? esc(info.iso.replace(/-/g, ".")) : "지난 맞대결";'):
+        if need not in idx:
+            rep.err(f"v20_hero: missing hook: {need}")
+    # 하드코딩 가격 제거 확인 (HERO_PAIRS lead 안에 '원)' 가격 표기 금지)
+    hp = re.search(r"const HERO_PAIRS = \[(.*?)\n  \];", idx, re.S)
+    if not hp:
+        rep.err("v20_hero: HERO_PAIRS block not found")
+    else:
+        if re.search(r"\([\d,]+원\)", hp.group(1)):
+            rep.err("v20_hero: HERO_PAIRS must not hardcode prices")
+
+    # 8) 보안/프라이버시 — 운영 파일 라이브 공개 차단 (_config.yml exclude + robots + .nojekyll 제거)
+    cfg = ROOT / "_config.yml"
+    if not cfg.is_file():
+        rep.err("v20_security: _config.yml missing")
+    else:
+        ct = cfg.read_text(encoding="utf-8")
+        for need in ("exclude:", "CONTRIBUTING.md", "scripts/", "README.md"):
+            if need not in ct:
+                rep.err(f"v20_security: _config.yml missing exclude entry: {need}")
+    if (ROOT / ".nojekyll").exists():
+        rep.err("v20_security: .nojekyll must be absent so GitHub Pages Jekyll exclude takes effect")
+    robots = (ROOT / "robots.txt").read_text(encoding="utf-8") if (ROOT / "robots.txt").exists() else ""
+    for need in ("Disallow: /scripts/", "Disallow: /CONTRIBUTING.md", "Sitemap: https://harupick.github.io/sitemap.xml"):
+        if need not in robots:
+            rep.err(f"v20_security: robots.txt missing: {need}")
+
+    rep.ok("v20: P0-1 #menuModal '카테고리별 보기'(data-menu-cat → openCategoryDrawer) · P0-2 renderCompare .p-meta null 가드 · "
+           "P1-4 맞대결 비교표 = '오늘의 맞대결 비교' 일반 비교 모드(compareHeroMode · ?cmp= 공유 배지 제거) · "
+           "P1-5 /all/·/p/(61)·/guide/(7) 다크모드 부트스트랩+다크 변수(69장) · P2 qsFilter 초기화·온보딩 다크 버튼 라벨 동기화 · "
+           "전기세 계산기(프리셋 8종 · 누진 3구간 150/300/450kWh · 한전 주택용 저압 910/1600/7300 · 120/214.6/307.3 · 막대 비교) · "
+           "오늘의 맞대결(실시간 가격·리뷰·단점 3줄 + A/B 자세히 보기·둘 다 찜하기·비교표 · 품절/삭제 건너뛰기 · 지난 맞대결 정리) · "
+           "보안(_config.yml exclude CONTRIBUTING.md·scripts/·README.md · robots Disallow · .nojekyll 제거)")
+
+
 def main() -> int:
 
 
@@ -2356,6 +2492,7 @@ def main() -> int:
     check_v17(rep)
     check_v18(rep, data)
     check_v19(rep, data)
+    check_v20(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

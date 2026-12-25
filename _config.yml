@@ -1,0 +1,8 @@
+# v20: GitHub Pages(레거시 Jekyll 빌드) 공개 제외 목록
+# 내부 운영 문서·스크립트는 사이트로 서빙하지 않는다.
+# 주의: 이 exclude 가 적용되려면 저장소에 .nojekyll 파일이 없어야 한다(Jekyll 빌드 활성화).
+exclude:
+  - CONTRIBUTING.md
+  - README.md
+  - scripts/
+  - .gitignore
