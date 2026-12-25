@@ -1,0 +1,26 @@
+{
+  "note": "v25.2: 해시 자산 보존 이력. build.py 가 현재 해시를 맨 뒤에 추가하고 형식당 최근 12개만 남긴다 — 구 index.html 캐시의 assets/app.<old>.css|js 404 방지.",
+  "css": [
+    "app.67b65478.css",
+    "app.64c1fe40.css",
+    "app.ae665c29.css",
+    "app.186caff4.css",
+    "app.0b2337e9.css",
+    "app.ef71b2a1.css",
+    "app.3f16579d.css",
+    "app.94ba1bb6.css",
+    "app.9873358d.css",
+    "app.36c23b9c.css"
+  ],
+  "js": [
+    "app.6d7693c6.js",
+    "app.a9efe512.js",
+    "app.963500a1.js",
+    "app.bbd983e9.js",
+    "app.c8ecd694.js",
+    "app.f1171ba0.js",
+    "app.d50df34e.js",
+    "app.2ac590ab.js",
+    "app.d4be632b.js"
+  ]
+}

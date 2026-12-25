@@ -441,16 +441,68 @@
     const con = String(raw).replace(/^단점:\s*/, "").split(/\s*·\s*패스:/)[0].trim();
     return con || "단점 정보 없음";
   }
-  /* 특징·유지비: 단위가격/월 전기세(p-unit) 우선, 없으면 카드 meta 에서 리뷰·기준일을 뺀 스펙 3개 (DOM 실시간) */
+  /* v25.2 핵심 강점: 모델코드(ZL-23AF·K560)·색상·개수만 있는 토큰 제거 + 단가/태그로 보충 — build.py hero_spec_text 와 동일 규칙 */
+  const HERO_SPEC_COLOR_RE = /^(?:블랙|화이트|블루|네이비|그린|민트|핑크|레드|그레이|진그레이|쿨그레이|세이지그린|해링본그레이|딥블랙|아이보리|옐로우|베이지|트로피칼 레드|오션틸|화이트\+블루|샌드베이지|멜론민트|펄핑크|혼합색상)$/;
+  const HERO_SPEC_UNIT_OK_RE = /^\d+(?:\.\d+)?(?:L|ml|g|kg|W|cm|mm|m|V|인치)$/;
+  const HERO_SPEC_MODEL_RE = /^[A-Za-z0-9][A-Za-z0-9\-/+]*$/;
+  function heroSpecTokenOk(tok){
+    if(!tok) return false;
+    if(tok.indexOf("당") !== -1) return false;
+    if(/^리뷰\s/.test(tok) || /^\d+\/\d+\s*기준$/.test(tok)) return false;
+    if(tok.indexOf("가격 변동") !== -1 || tok.indexOf("로켓배송") !== -1) return false;
+    if(/^\d+(?:\.\d+)?\s*(?:개|세트|개입|입|켤레|롤|매|회분|팩|묶음)$/.test(tok)) return false;
+    if(tok.length === 1 && tok >= "가" && tok <= "힣") return false;
+    if(HERO_SPEC_COLOR_RE.test(tok)) return false;
+    if(HERO_SPEC_MODEL_RE.test(tok) && /[A-Za-z]/.test(tok) && /\d/.test(tok) && !HERO_SPEC_UNIT_OK_RE.test(tok) && tok !== "A4") return false;
+    return true;
+  }
+  function heroSpecNorm(tok){ return tok.replace(/[^0-9A-Za-z가-힣]/g, "").toLowerCase(); }
   function heroSpecLine(c){
+    const specs = [], units = [];
+    const push = (tok) => {
+      const nt = heroSpecNorm(tok);
+      if(!nt) return;
+      for(const e of specs){
+        const ne = heroSpecNorm(e);
+        if(nt === ne || nt.indexOf(ne) === 0 || ne.indexOf(nt) === 0) return;
+      }
+      specs.push(tok);
+    };
+    const srcs = [];
     const u = c.querySelector(".p-unit");
-    if(u && u.textContent.trim()) return u.textContent.trim().replace(/\s*\([^)]*\)\s*$/, "");
     const meta = c.querySelector(".p-meta");
-    if(!meta) return "—";
-    /* 구분자는 앞뒤 공백이 있는 " · " 만 — "의자·좌식용"·"33.1㎡(원룸·작은 거실)" 같은 토큰 내부 가운뎃점은 보존 */
-    const parts = meta.textContent.split(/\s+·\s+/).map(s => s.trim()).filter(Boolean)
-      .filter(s => !/^리뷰\s/.test(s) && !/^\d+\/\d+\s*기준$/.test(s) && s.indexOf("가격 변동") === -1 && s.indexOf("로켓배송") === -1);
-    return parts.slice(0, 3).join(" · ") || "—";
+    if(u) srcs.push(u.textContent.trim());
+    if(meta) srcs.push(meta.textContent.trim());
+    srcs.forEach(src => {
+      src.split(/\s+·\s+/).forEach(raw => {
+        let x = raw.trim();
+        if(!x) return;
+        if(x.indexOf("당") !== -1 && x.indexOf("원") !== -1){
+          x = x.replace(/\s*\([^)]*\)\s*$/, "").trim();
+          if(units.indexOf(x) === -1) units.push(x);
+          return;
+        }
+        x = x.replace(/\s*\(([^)]*)\)\s*$/, " $1").trim();
+        if(heroSpecTokenOk(x)) push(x);
+      });
+    });
+    const titleEl = c.querySelector(".p-title");
+    const title = titleEl ? titleEl.textContent.trim() : "";
+    if(specs.length < 3){
+      const tagEls = c.querySelectorAll(".p-tags span");
+      for(let i = 0; i < tagEls.length && specs.length < 3; i++){
+        let t = tagEls[i].textContent.trim();
+        if(!t || t.indexOf("로켓배송") !== -1) continue;
+        if(title && title.indexOf(t) === 0) continue;
+        t = t.replace(/\s*\(([^)]*)\)\s*$/, " $1").trim();
+        if(!heroSpecTokenOk(t)) continue;
+        push(t);
+      }
+    }
+    for(let i = 0; i < units.length && specs.length < 3; i++){
+      if(specs.indexOf(units[i]) === -1) specs.push(units[i]);
+    }
+    return specs.slice(0, 3).join(" · ") || "—";
   }
   /* 품절·삭제·판매종료 상품은 맞대결에서 자동 건너뛰기 (DOM 카드 실시간 확인) */
   function heroCardOk(c){
@@ -487,7 +539,6 @@
     const isToday = idx === todayIdx;
     const cmpVal = heroCmpVal(pair);
     const ia = a.querySelector(".p-thumb img"), ib = b.querySelector(".p-thumb img");
-    const alt = (ia ? ia.alt : "") + " vs " + (ib ? ib.alt : "") + " 비교";
     const kicker = isToday ? esc(info.iso.replace(/-/g, ".")) : "지난 맞대결";
     const pa = heroPriceVal(a), pb = heroPriceVal(b), ra = heroRevVal(a), rb = heroRevVal(b);
     const wpA = pa !== null && pb !== null && pa < pb, wpB = pa !== null && pb !== null && pb < pa;
@@ -496,15 +547,16 @@
     const revB = rb !== null ? commaNum(rb) + "개" : "—";
     const wt = '<span class="hd-win-tag">우세</span>';
     const conA = heroConText(a), conB = heroConText(b);
-    const t0 = (pair.tags && pair.tags[0]) || pair.shortA, t1 = (pair.tags && pair.tags[1]) || pair.shortB;
+    const t0 = pair.brandA || (pair.tags && pair.tags[0]) || pair.shortA, t1 = pair.brandB || (pair.tags && pair.tags[1]) || pair.shortB;
     return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '지난 맞대결 ' + (idx + 1) + ' / ' + n) + '">'
       + '<div class="hero-copy">'
       + '<span class="hero-kicker">' + kicker + '</span>'
       + '<h2>' + esc(pair.head) + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
+      + '<p class="hero-verdict"><span class="hv-k">한줄 결론</span> <span class="hv-t">' + esc(pair.verdict || "") + '</span></p>'
       + '<div class="hero-pros" role="group" aria-label="이런 분께 딱!">'
       + '<span class="hero-pros-badge">이런 분께 딱!</span>'
-      + '<div class="hero-pros-row"><span class="hp-who">A · ' + esc(pair.shortA) + '</span><span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
-      + '<div class="hero-pros-row"><span class="hp-who">B · ' + esc(pair.shortB) + '</span><span class="hp-fit">' + esc(pair.fitB || '') + '</span></div>'
+      + '<div class="hero-pros-row"><span class="hp-side" aria-label="A · ' + esc(pair.shortA) + '">A</span><span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
+      + '<div class="hero-pros-row"><span class="hp-side" aria-label="B · ' + esc(pair.shortB) + '">B</span><span class="hp-fit">' + esc(pair.fitB || '') + '</span></div>'
       + '</div>'
       + '<div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">'
       + '<div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · ' + esc(t0) + '</span><span class="hd-cell hd-b" role="columnheader">B · ' + esc(t1) + '</span></div>'
@@ -512,15 +564,29 @@
       + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a' + (wrA ? ' hd-win' : '') + '" role="cell"><strong>' + revA + (wrA ? wt : '') + '</strong></span><span class="hd-cell hd-b' + (wrB ? ' hd-win' : '') + '" role="cell"><strong>' + revB + (wrB ? wt : '') + '</strong></span></div>'
       + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">' + esc(heroSpecLine(a)) + '</span><span class="hd-cell hd-b" role="cell">' + esc(heroSpecLine(b)) + '</span></div>'
       + '</div>'
-      + '<p class="hero-cons" role="note" aria-label="아쉬운 점" title="A · ' + esc(conA) + ' / B · ' + esc(conB) + '"><span class="hc-k">아쉬운 점</span> <span class="hd-con">A · ' + esc(conA) + '</span> <span class="hd-con">B · ' + esc(conB) + '</span></p>'
+      + '<div class="hero-cons" role="note" aria-label="아쉬운 점">'
+      + '<span class="hc-k">아쉬운 점</span>'
+      + '<span class="hero-cons-rows">'
+      + '<span class="hd-con"><span class="hc-side">A</span>' + esc(conA) + '</span>'
+      + '<span class="hd-con"><span class="hc-side">B</span>' + esc(conB) + '</span>'
+      + '</span>'
+      + '</div>'
       + '<div class="btn-row hero-btns">'
       + '<button class="btn" type="button" data-open="' + esc(pair.a) + '">A 자세히 보기</button>'
       + '<button class="btn" type="button" data-open="' + esc(pair.b) + '">B 자세히 보기</button>'
       + '<button class="btn hero-save-all" type="button" data-hero-save="' + esc(cmpVal) + '">둘 다 찜하기</button>'
       + '<button class="btn" type="button" data-hero-cmp="' + esc(cmpVal) + '" aria-label="오늘의 맞대결 비교표 열기">비교표</button>'
       + '</div></div>'
-      + '<div class="hero-media">'
-      + '<img src="' + esc(ia ? ia.getAttribute("src") : "") + '" alt="' + esc(alt) + '"' + (isToday ? '' : ' loading="lazy"') + '>'
+      + '<div class="hero-media hero-vs" role="group" aria-label="A와 B 상품 사진 나란히 비교">'
+      + '<div class="hero-vs-pane hero-vs-a">'
+      + '<div class="hero-vs-img"><img src="' + esc(ia ? ia.getAttribute("src") : "") + '" alt="' + esc(ia ? ia.alt : "") + '"' + (isToday ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') + '></div>'
+      + '<span class="hero-vs-cap"><span class="vs-side">A</span><span class="vs-name">' + esc(pair.shortA) + '</span></span>'
+      + '</div>'
+      + '<span class="hero-vs-badge" aria-hidden="true">VS</span>'
+      + '<div class="hero-vs-pane hero-vs-b">'
+      + '<div class="hero-vs-img"><img src="' + esc(ib ? ib.getAttribute("src") : "") + '" alt="' + esc(ib ? ib.alt : "") + '"' + (isToday ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') + '></div>'
+      + '<span class="hero-vs-cap"><span class="vs-side">B</span><span class="vs-name">' + esc(pair.shortB) + '</span></span>'
+      + '</div>'
       + (isToday ? '<span class="hero-badge">오늘의 맞대결</span>' : '')
       + '<span class="ad-badge">광고 포함</span>'
       + '</div></article>';
@@ -662,36 +728,94 @@
       window.addEventListener("scroll", heroOutCheck, { passive: true });
     }
 
-    /* v25: 5초 자동 넘김 — 터치·호버·포커스·탭 비활성 시 일시정지, 모션 줄이기 설정이면 끔 */
-    const HERO_AUTO_MS = 5000;
+    /* v25.2: 15초 자동 넘김 — 2px 진행 바(scaleX CSS 애니메이션) + 일시정지/재생 일시정지 버튼
+       터치·호버·포커스·탭 비활성 시 일시정지, 모션 줄이기 설정이면 끔. 세션 토글(저장 안 함). */
+    const HERO_AUTO_MS = 15000;
     const reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-    let autoTimer = 0, autoHover = false, autoFocus = false, autoTouch = false;
+    const progressEl = $("#heroProgress");
+    const progressFill = $("#heroProgressFill");
+    const pauseBtn = $("#heroPause");
+    let autoTimer = 0, autoDeadline = 0, autoRemain = HERO_AUTO_MS;
+    let autoHover = false, autoFocus = false, autoTouch = false, autoUserPaused = false;
+    function heroBarRunning(){
+      if(!progressFill) return;
+      progressFill.style.animationDuration = HERO_AUTO_MS + "ms";
+      progressFill.classList.remove("is-run");
+      void progressFill.offsetWidth;
+      progressFill.classList.add("is-run");
+    }
+    function heroBarPause(paused){ if(progressEl) progressEl.classList.toggle("is-paused", !!paused); }
+    function heroPauseBlocked(){ return reduceMotion || document.hidden || autoHover || autoFocus || autoTouch || autoUserPaused; }
+    const HPAUSE_SVG = '<svg class="hpause-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>';
+    const HPLAY_SVG = '<svg class="hpause-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>';
+    function syncPauseBtn(){
+      if(!pauseBtn) return;
+      pauseBtn.innerHTML = autoUserPaused ? HPLAY_SVG : HPAUSE_SVG;
+      pauseBtn.setAttribute("aria-label", autoUserPaused ? "자동 넘김 다시 시작" : "자동 넘김 일시정지");
+      pauseBtn.setAttribute("aria-pressed", autoUserPaused ? "true" : "false");
+      pauseBtn.classList.toggle("is-paused", autoUserPaused);
+    }
     function heroAutoStop(){ if(autoTimer){ clearTimeout(autoTimer); autoTimer = 0; } }
-    function heroAutoStart(){
+    function heroAutoArm(){
       heroAutoStop();
-      if(reduceMotion || document.hidden || autoHover || autoFocus || autoTouch) return;
+      if(heroPauseBlocked()) return;
+      autoDeadline = performance.now() + autoRemain;
       autoTimer = setTimeout(() => {
         autoTimer = 0;
-        if(reduceMotion || document.hidden || autoHover || autoFocus || autoTouch) return;
+        if(heroPauseBlocked()) return;
         if(!heroExpanded) heroExpand();
         const t = $("#heroTrack");
         const n = t ? t.children.length : 0;
         if(n > 1) heroScrollTo(heroActiveIdx + 1, true);
-        heroAutoStart();
-      }, HERO_AUTO_MS);
+        heroAutoReset();
+      }, autoRemain);
     }
-    function heroAutoKick(){ if(!reduceMotion) heroAutoStart(); }
-    window.hpHeroAuto = { start: heroAutoStart, stop: heroAutoStop, ms: HERO_AUTO_MS, reduceMotion: reduceMotion };
+    function heroAutoReset(){
+      autoRemain = HERO_AUTO_MS;
+      heroAutoStop();
+      if(heroPauseBlocked()){ heroBarPause(true); return; }
+      heroBarRunning();
+      heroBarPause(false);
+      heroAutoArm();
+    }
+    function heroAutoPause(){
+      if(autoTimer){
+        autoRemain = Math.max(0, autoDeadline - performance.now());
+        heroAutoStop();
+      }
+      heroBarPause(true);
+    }
+    function heroAutoResume(){
+      if(heroPauseBlocked()){ heroBarPause(true); return; }
+      heroBarPause(false);
+      if(!autoTimer) heroAutoArm();
+    }
+    function heroAutoKick(){ if(!reduceMotion) heroAutoReset(); }
+    if(pauseBtn){
+      syncPauseBtn();
+      pauseBtn.addEventListener("click", () => {
+        autoUserPaused = !autoUserPaused;
+        syncPauseBtn();
+        if(autoUserPaused) heroAutoPause();
+        else heroAutoReset();
+      });
+    }
+    window.hpHeroAuto = { start: heroAutoReset, stop: heroAutoPause, resume: heroAutoResume, ms: HERO_AUTO_MS,
+      reduceMotion: reduceMotion, paused: () => autoUserPaused, remain: () => autoRemain,
+      running: () => !!autoTimer, progress: progressEl };
     if(!reduceMotion){
-      track.addEventListener("touchstart", () => { autoTouch = true; heroAutoStop(); }, { passive: true });
-      track.addEventListener("touchend", () => { autoTouch = false; heroAutoStart(); }, { passive: true });
-      track.addEventListener("touchcancel", () => { autoTouch = false; heroAutoStart(); }, { passive: true });
-      track.addEventListener("mouseenter", () => { autoHover = true; heroAutoStop(); });
-      track.addEventListener("mouseleave", () => { autoHover = false; heroAutoStart(); });
-      track.addEventListener("focusin", () => { autoFocus = true; heroAutoStop(); });
-      track.addEventListener("focusout", () => { autoFocus = false; heroAutoStart(); });
-      document.addEventListener("visibilitychange", () => { if(document.hidden) heroAutoStop(); else heroAutoStart(); });
-      heroAutoStart();
+      track.addEventListener("touchstart", () => { autoTouch = true; heroAutoPause(); }, { passive: true });
+      track.addEventListener("touchend", () => { autoTouch = false; heroAutoResume(); }, { passive: true });
+      track.addEventListener("touchcancel", () => { autoTouch = false; heroAutoResume(); }, { passive: true });
+      track.addEventListener("mouseenter", () => { autoHover = true; heroAutoPause(); });
+      track.addEventListener("mouseleave", () => { autoHover = false; heroAutoResume(); });
+      track.addEventListener("focusin", () => { autoFocus = true; heroAutoPause(); });
+      track.addEventListener("focusout", () => { autoFocus = false; heroAutoResume(); });
+      document.addEventListener("visibilitychange", () => { if(document.hidden) heroAutoPause(); else heroAutoResume(); });
+      heroAutoReset();
+    } else {
+      if(pauseBtn) pauseBtn.hidden = true;
+      heroBarPause(true);
     }
   })();
   window.hpHero = { pairs: HERO_PAIRS, available: () => HERO_PAIRS.filter(heroPairOk), render: renderHero, expand: heroExpand, expanded: () => heroExpanded, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
@@ -872,17 +996,6 @@
     if(fastReset) fastReset.hidden = isHomeMode();
   }
   function syncQClear(){ if(qClear) qClear.hidden = !q.value.trim(); }
-  /* 필터/카테고리 전환 시 미세한 opacity fade (0.18s · 레이아웃·스크롤 영향 0) */
-  const hpFadeTimers = new WeakMap();
-  function hpFadeIn(el){
-    if(!el || !el.classList || el.classList.contains("hidden") || vtReducedMotion()) return;
-    el.classList.remove("hp-fade-in");
-    void el.offsetWidth;
-    el.classList.add("hp-fade-in");
-    const prev = hpFadeTimers.get(el);
-    if(prev) clearTimeout(prev);
-    hpFadeTimers.set(el, setTimeout(() => el.classList.remove("hp-fade-in"), 230));
-  }
   function applyFilter(){
     syncQClear();
     syncFchips();
@@ -901,7 +1014,6 @@
       emptyBox.classList.add("hidden");
       if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";
       if(activeSummary) activeSummary.textContent = "홈 큐레이션";
-      hpFadeIn(homeView);
       return;
     }
     const locText = locationText() || "전체 상품";
@@ -932,7 +1044,6 @@
     if(sortSel.value !== "recommended") parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
     if(resultCount) resultCount.textContent = "총 " + visible + "건";
     if(activeSummary) activeSummary.textContent = parts.length ? parts.join(" · ") : "전체 상품";
-    hpFadeIn(shelvesView);
   }
   function setNav(){
     const menuActive = !["home", "all", "saved", "info"].includes(activeTab) && !activeGroup && !bestMode;
@@ -2072,7 +2183,13 @@
   const onboardSkip = $("#onboardSkip");
   if(onboardSkip) onboardSkip.addEventListener("click", finishOnboard);
   toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-  window.addEventListener("scroll", () => { toTop.classList.toggle("show", window.scrollY > 600); }, { passive: true });
+  /* v25.2: 맨 위로 버튼은 히어로(맞대결 카드·A/B 버튼)를 완전히 지나갔을 때만 노출 → 버튼 오터치 0 */
+  const syncToTop = () => {
+    const heroGone = !hero || hero.classList.contains("hidden") || hero.getBoundingClientRect().bottom <= 0;
+    toTop.classList.toggle("show", window.scrollY > 700 && heroGone);
+  };
+  window.addEventListener("scroll", syncToTop, { passive: true });
+  syncToTop();
 
   document.addEventListener("click", e => {
     if(searchSuggest && !searchSuggest.hidden && !e.target.closest(".search-row")) closeSuggest();

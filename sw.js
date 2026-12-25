@@ -1,11 +1,12 @@
-/* 하루픽 셀렉트샵 Service Worker — v25.1 (0원 · 외부 라이브러리 0)
- * 전략: Network-First — HTML(document)와 /data/*.json · /manifest.json 은 항상 네트워크 최신본을 먼저 받고,
+/* 하루픽 셀렉트샵 Service Worker — v25.2 (0원 · 외부 라이브러리 0)
+ * 전략: Network-First — HTML(document·/ 네비게이션)와 /data/*.json · /manifest.json 은 항상
+ *       cache:'no-cache' 로 네트워크 최신본을 먼저 받고(브라우저 HTTP 캐시의 구 index.html 차단),
  *       성공한 응답만 캐시에 복사해 둔다. 네트워크가 끊겼을 때만 캐시 → 오프라인 안내 순으로 폴백한다.
  *       (구버전 캐시가 최신 페이지·상품 데이터를 가리는 일 0)
- * 캐시 키: harupick-pwa-v25.1 — 버전을 올리면 activate 단계에서 구버전 harupick-pwa-* 캐시 자동 삭제.
+ * 캐시 키: harupick-pwa-v25.2 — 버전을 올리면 activate 단계에서 구버전 harupick-pwa-* 캐시 자동 삭제.
  * 그 밖의 요청(이미지 · CDN 폰트 · 외부 도메인 등)은 가로채지 않고 브라우저 기본 처리에 맡긴다.
  */
-const CACHE_NAME = 'harupick-pwa-v25.1';
+const CACHE_NAME = 'harupick-pwa-v25.2';
 const PRECACHE_URLS = ['/', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -60,7 +61,8 @@ self.addEventListener('fetch', (event) => {
   const isDocument = req.mode === 'navigate' || req.destination === 'document';
   const isData = url.pathname.indexOf('/data/') === 0 || url.pathname === '/manifest.json';
   const isAsset = url.pathname.indexOf('/assets/') === 0;
-  // v24: 해시 자산 assets/app.<sha8>.css|js — 파일명이 내용 해시라 영구 캐시(캐시 우선 → 없으면 네트워크 후 캐시)
+  // v24: 해시 자산 assets/app.<sha8>.css|js — 파일명이 내용 해시라 캐시 우선(없으면 네트워크 후 캐시)
+  // v25.2: 구 index.html 이 참조하는 구 해시 자산도 assets/.asset-history.json 보존 정책으로 계속 200 OK
   if (isAsset && !isDocument) {
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) => cache.match(req)).then((hit) => {
@@ -78,8 +80,14 @@ self.addEventListener('fetch', (event) => {
   }
   if (!isDocument && !isData) return;
 
+  // v25.2 P0: HTML(document·/ 네비게이션)은 무조건 network-first + cache:'no-cache'
+  //   (브라우저 HTTP 캐시의 구 index.html → 구 해시 자산 404 붕괴를 영구 차단). 오프라인일 때만 캐시 폴백.
+  //   navigate 요청은 new Request(req, {...}) 생성이 불가하므로 URL 로 직접 요청한다.
+  const netPromise = isDocument
+    ? fetch(req.url, { cache: 'no-cache', credentials: 'same-origin', redirect: 'follow' })
+    : fetch(req, { cache: 'no-cache' });
   event.respondWith(
-    fetch(req)
+    netPromise
       .then((res) => {
         if (res && res.ok && res.type === 'basic') {
           const copy = res.clone();
@@ -87,7 +95,7 @@ self.addEventListener('fetch', (event) => {
         }
         return res;
       })
-      .catch(() => caches.match(req).then((hit) => {
+      .catch(() => (isDocument ? caches.match(req, { ignoreSearch: true }) : caches.match(req)).then((hit) => {
         if (hit) return hit;
         if (isDocument) return caches.match('/').then((root) => root || offlinePage());
         return new Response('{"offline":true}', {

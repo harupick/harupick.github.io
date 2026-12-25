@@ -842,16 +842,63 @@ def apply_asset_links(html: str, bundle: dict) -> str:
     return html
 
 
+ASSET_HISTORY_FILE = ".asset-history.json"
+ASSET_KEEP_MAX = 12  # v25.2: 형식당 최근 12개(현재 + 직전 11개) 보존 — 구 index.html 캐시의 해시 자산 404 영구 차단
+
+
+def _load_asset_history(root: Path) -> dict:
+    f = root / ASSET_DIRNAME / ASSET_HISTORY_FILE
+    try:
+        obj = json.loads(f.read_text(encoding="utf-8"))
+        return {"css": [str(x) for x in (obj.get("css") or [])],
+                "js": [str(x) for x in (obj.get("js") or [])]}
+    except Exception:
+        return {"css": [], "js": []}
+
+
 def compute_asset_updates(root: Path, bundle: dict) -> tuple[dict[Path, bytes], list[Path]]:
-    """새 해시 자산 파일(내용이 다를 때만) + 지워야 할 구버전 assets/app.* 파일."""
+    """새 해시 자산 파일(내용이 다를 때만) + 보존 정책을 넘긴 구버전 assets/app.* 파일.
+
+    v25.2 P0 fix: 해시 자산을 즉시 삭제하지 않는다. GitHub Pages·브라우저·SW 가 직전 index.html 을
+    잠시 캐시한 동안 그 index 가 참조하는 assets/app.<old>.css|js 가 404 로 사라지면 페이지가
+    무스타일 HTML 로 붕괴한다. assets/.asset-history.json 에 이력을 남기고 형식별 최근 ASSET_KEEP_MAX
+    개(현재 + 직전 11개)를 보존한다.
+    """
     adir = root / ASSET_DIRNAME
     updates: dict[Path, bytes] = {}
     for name, b in ((bundle["css_name"], bundle["css_bytes"]), (bundle["js_name"], bundle["js_bytes"])):
         f = adir / name
         if not f.is_file() or f.read_bytes() != b:
             updates[f] = b
-    keep = {bundle["css_name"], bundle["js_name"]}
+    hist = _load_asset_history(root)
+    for name in (bundle["css_name"], bundle["js_name"]):
+        kind = "css" if name.endswith(".css") else "js"
+        lst = hist.setdefault(kind, [])
+        if name in lst:
+            lst.remove(name)
+        lst.append(name)
+    # 이력 파일이 없는 첫 적용: 디스크에 남은 기존 해시 자산을 이력 앞쪽에 보충(보존)
+    if adir.is_dir():
+        for kind in ("css", "js"):
+            for f in sorted(adir.glob(f"app.*.{kind}")):
+                if f.name not in hist[kind]:
+                    hist[kind].insert(0, f.name)
+    keep: set[str] = set()
+    for kind in ("css", "js"):
+        lst = hist[kind]
+        if len(lst) > ASSET_KEEP_MAX:
+            hist[kind] = lst[-ASSET_KEEP_MAX:]
+        keep.update(hist[kind])
     stale = sorted(f for f in adir.glob("app.*.*") if f.name not in keep) if adir.is_dir() else []
+    hist_obj = {
+        "note": "v25.2: 해시 자산 보존 이력. build.py 가 현재 해시를 맨 뒤에 추가하고 형식당 최근 "
+                f"{ASSET_KEEP_MAX}개만 남긴다 — 구 index.html 캐시의 assets/app.<old>.css|js 404 방지.",
+        "css": hist["css"], "js": hist["js"],
+    }
+    hb = (json.dumps(hist_obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    hf = adir / ASSET_HISTORY_FILE if adir.is_dir() else None
+    if hf is not None and (not hf.is_file() or hf.read_bytes() != hb):
+        updates[hf] = hb
     return updates, stale
 
 
@@ -1187,15 +1234,86 @@ def hero_con_text(p: dict) -> str:
     return con or "단점 정보 없음"
 
 
+HERO_SPEC_COLOR_RE = re.compile(r"^(?:블랙|화이트|블루|네이비|그린|민트|핀크|레드|그레이|진그레이|쿨그레이|세이지그린|해링본그레이|딥블랙|아이보리|옐로우|베이지|트로피칼 레드|오션틸|화이트\+블루|샌드베이지|멜론민트|펄핀크|혼합색상)$")
+HERO_SPEC_UNIT_OK_RE = re.compile(r"^\d+(?:\.\d+)?(?:L|ml|g|kg|W|cm|mm|m|V|인지)$")
+HERO_SPEC_MODEL_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9\-/+]*$")
+
+
+def hero_spec_token_ok(tok: str) -> bool:
+    """v25.2: 핵심 강점에는 단가·모델코드(ZL-23AF·K560)·색상·개수만 있는 토큰을 뺀다."""
+    if not tok:
+        return False
+    if "당" in tok:  # 100ml당 127원 같은 단가
+        return False
+    if re.match(r"^리뷰\s", tok) or re.match(r"^\d+/\d+\s*기준$", tok):
+        return False
+    if "가격 변동" in tok or "로켓배송" in tok:
+        return False
+    if re.fullmatch(r"\d+(?:\.\d+)?\s*(?:개|세트|개입|입|켤렌|롤|매|회분|팩|묶음)", tok):
+        return False
+    if len(tok) == 1 and "가" <= tok <= "힣":
+        return False
+    if HERO_SPEC_COLOR_RE.match(tok):
+        return False
+    if (HERO_SPEC_MODEL_RE.match(tok) and re.search(r"[A-Za-z]", tok) and re.search(r"\d", tok)
+            and not HERO_SPEC_UNIT_OK_RE.match(tok) and tok != "A4"):
+        return False
+    return True
+
+
 def hero_spec_text(p: dict) -> str:
-    u = (p.get("unitPrice") or "").strip()
-    if u:
-        return re.sub(r"\s*\([^)]*\)\s*$", "", u)
-    meta = p.get("meta") or ""
-    parts = [x.strip() for x in re.split(r"\s+·\s+", meta) if x.strip()]
-    parts = [x for x in parts if not re.match(r"^리뷰\s", x) and not re.match(r"^\d+/\d+\s*기준$", x)
-             and "가격 변동" not in x and "로켓배송" not in x]
-    return " · ".join(parts[:3]) or "—"
+    """v25.2: unitPrice + meta + tags 를 합쳐 중복·모델코드·색상·단가를 거르고 최대 3개 스펙.
+    스펙이 적으면 카드 태그 → 단가(예: 10m당 약 201원) 순으로 보충한다."""
+    specs: list[str] = []
+
+    def norm(tok: str) -> str:
+        return re.sub(r"[^0-9A-Za-z가-힣]", "", tok).lower()
+
+    def push(tok: str):
+        nt = norm(tok)
+        if not nt:
+            return
+        for e in specs:
+            ne = norm(e)
+            if nt == ne or nt.startswith(ne) or ne.startswith(nt):
+                return
+        specs.append(tok)
+
+    units: list[str] = []
+    for src in (p.get("unitPrice") or "", p.get("meta") or ""):
+        for raw in re.split(r"\s+·\s+", src):
+            x = raw.strip()
+            if not x:
+                continue
+            if "당" in x and "원" in x:
+                ux = re.sub(r"\s*\([^)]*\)\s*$", "", x).strip()
+                if ux not in units:
+                    units.append(ux)
+                continue
+            x = re.sub(r"\s*\(([^)]*)\)\s*$", r" \1", x).strip()
+            if hero_spec_token_ok(x):
+                push(x)
+    name = p.get("name") or ""
+    if len(specs) < 3:
+        for t in (p.get("tags") or []):
+            t0 = str(t).strip()
+            if not t0 or "로켓배송" in t0:
+                continue
+            # JS heroSpecLine 과 동일 규칙: 상품명 첫머리(브랜드)인 태그는 제외
+            if name.startswith(t0):
+                continue
+            t = re.sub(r"\s*\(([^)]*)\)\s*$", r" \1", t0).strip()
+            if not hero_spec_token_ok(t):
+                continue
+            push(t)
+            if len(specs) >= 3:
+                break
+    for u in units:
+        if len(specs) >= 3:
+            break
+        if u not in specs:
+            specs.append(u)
+    return " · ".join(specs[:3]) or "—"
 
 
 HERO_SYN = [
@@ -1249,6 +1367,352 @@ def _hero_type_group(p: dict):
             return noun
     return None
 
+
+# ---------------------------------------------------------------------------
+# v25.2: 한줄 결론(verdict) — 리뷰·가성비·가격·특징·수치 승자를 한 줄로
+# ---------------------------------------------------------------------------
+_HV_KEYWORDS = [
+    (r"무소음", "무소음"), (r"저소음", "저소음"),
+    (r"멀티커넥트|멀티페어링", "멀티페어링"), (r"블루투스", "블루투스"),
+    (r"유무선", "유무선"), (r"무선", "무선"), (r"유선", "유선"),
+    (r"가스스프링", "가스스프링"), (r"개별", "개별스위치"), (r"과부하차단|4구", "4구"),
+    (r"청축", "청축"), (r"적축", "적축"),
+    (r"거품형|헬로 ?버블", "거품형"), (r"새치", "새치"),
+    (r"휴대용", "휴대용"), (r"접이식", "접이식"), (r"3단", "3단"), (r"스텐", "스텐"),
+    (r"탄소열선|탄소매트|카본", "탄소열선"), (r"양면", "양면"),
+    (r"거실용|온돌마루", "거실용"), (r"싱글|1인용", "싱글"),
+    (r"오븐", "오븐형"), (r"시각화", "시각화"), (r"리모컨", "리모컨"), (r"타워", "타워형"),
+    (r"항균", "항균"), (r"다이얼", "다이얼"), (r"버튼", "버튼"),
+    (r"저지방", "저지방"), (r"잡곡", "잡곡밥"),
+    (r"3색", "3색"), (r"0\.38mm", "0.38mm"), (r"0\.7mm", "0.7mm"), (r"0\.5mm", "0.5mm"),
+    (r"장패드|데스크 ?매트", "장패드"), (r"짱구", "짱구"), (r"가죽", "가죽"),
+    (r"키보드 ?\+ ?마우스|마우스 세트|무선키보드", "세트"),
+    (r"폼솝", "폼"), (r"삼각", "삼각 그립"), (r"케이블", "케이블"),
+    (r"디카페인", "디카페인"), (r"손잡이|빨대", "손잡이"), (r"밀폐", "밀폐"),
+    (r"골지", "골지"), (r"발목", "발목"), (r"더블액션", "더블액션"),
+    (r"(?<!클라)(?<!그린)우드", "우드"), (r"인덕션", "인덕션"),
+    (r"무지", "무지"), (r"컬러", "컬러"),
+]
+
+
+def _hv_text(p: dict) -> str:
+    return " ".join(x for x in (p.get("name"), p.get("unitPrice"), p.get("meta")) if x)
+
+
+def _hv_features(p: dict) -> list[str]:
+    t = _hv_text(p)
+    out: list[str] = []
+    for rx, label in _HV_KEYWORDS:
+        if re.search(rx, t) and label not in out:
+            out.append(label)
+    return out
+
+
+def _hv_piece(p: dict) -> dict:
+    """단품 기준 용량(ml)/무게(g)/개수(n, unit, mul) — 상품명 우선."""
+    t = p.get("name") or ""
+    out: dict = {}
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(ml|L)(?!\s*당)", t)
+    if m:
+        out["ml"] = float(m.group(1)) * (1000 if m.group(2) == "L" else 1)
+        mm = re.search(r"(?:ml|L)\s*[,×x]?\s*(\d+)\s*(?:개(?!입)|팩|묶음|세트|박스)", t[m.start():])
+        out["ml_mul"] = int(mm.group(1)) if mm else 1
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(kg|g)(?!\s*당)", t)
+    if m:
+        out["g"] = float(m.group(1)) * (1000 if m.group(2) == "kg" else 1)
+        mm = re.search(r"(?:kg|g)\s*[,×x]?\s*(\d+)\s*(?:개(?!입)|팩|묶음|세트|박스)", t[m.start():])
+        out["g_mul"] = int(mm.group(1)) if mm else 1
+    mc = re.search(r"(\d+)\s*(개입|캡슐|롤|켤레|회분|매|장|개|입|p)(?![가-힣])", t)
+    if mc:
+        out["n"] = int(mc.group(1))
+        out["n_unit"] = mc.group(2)
+        mm = re.search(r"(?:개입|캡슐|롤|켤레|회분|매|장|개|입|p)\s*[,×x]?\s*(\d+)\s*(?:개(?!입)|팩|묶음|세트|박스)", t[mc.start():])
+        out["n_mul"] = int(mm.group(1)) if mm else 1
+    return out
+
+
+def _hv_unit(p: dict):
+    u = p.get("unitPrice") or ""
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(ml|L|g|kg|m|매|개|켤레|세트|캡슐|장|p)\s*당[^\d]*([\d,]+(?:\.\d+)?)\s*원", u)
+    if not m:
+        return None
+    qty = float(m.group(1))
+    unit = m.group(2)
+    norm_unit, mul = {"L": ("ml", 1000), "kg": ("g", 1000), "p": ("매", 1)}.get(unit, (unit, 1))
+    qty *= mul
+    price = float(m.group(3).replace(",", ""))
+    return (norm_unit, price / qty)
+
+
+def _hv_josa(word: str, with_b: str, without_b: str) -> str:
+    w = (word or "").strip()
+    if not w:
+        return without_b
+    ch = w[-1]
+    if "가" <= ch <= "힣":
+        return with_b if (ord(ch) - 0xAC00) % 28 != 0 else without_b
+    low = w.lower()
+    if (low.endswith("kg") or low.endswith("g") or (low.endswith("l") and not low.endswith("ml"))):
+        return with_b
+    if low.endswith("ml") or low.endswith("mm") or low.endswith("cm") or low.endswith("w") or low.endswith("p"):
+        return without_b
+    if ch.isdigit() or "a" <= ch <= "z":
+        return with_b if (ord(ch) % 2 == 0) else without_b
+    return without_b
+
+
+def hero_verdict(a: dict, b: dict) -> str:
+    """한줄 결론 — 예: '리뷰·가성비는 A, 90롤·가격은 B' (모든 쌍 공통 자동 생성)."""
+    ta, tb = _hv_text(a), _hv_text(b)
+    pa_piece, pb_piece = _hv_piece(a), _hv_piece(b)
+    fa, fb = _hv_features(a), _hv_features(b)
+    feat_a = [x for x in fa if x not in fb]
+    feat_b = [x for x in fb if x not in fa]
+    cand: list[tuple] = []  # (카테고리 우선순위, 비율, side, label)
+
+    def wnum(t):
+        m = re.search(r"(\d+(?:\.\d+)?)\s*W(?!\s*케이블)", t)
+        return float(m.group(1)) if m else None
+    wa, wb = wnum(ta), wnum(tb)
+    if wa and wb:
+        r = max(wa, wb) / max(min(wa, wb), 1)
+        if r >= 1.15:
+            cand.append((1, r, "a" if wa > wb else "b", f"{(wa if wa > wb else wb):g}W"))
+    elif wa and not wb and wa >= 300:
+        cand.append((1, 1.0, "a", f"{wa:g}W"))
+    elif wb and not wa and wb >= 300:
+        cand.append((1, 1.0, "b", f"{wb:g}W"))
+
+    va, vb = pa_piece.get("ml"), pb_piece.get("ml")
+    ga, gb = pa_piece.get("g"), pb_piece.get("g")
+    ca, cb = pa_piece.get("n"), pb_piece.get("n")
+    na, nb = pa_piece.get("n_unit"), pb_piece.get("n_unit")
+    norm = {"p": "매"}
+    na_n, nb_n = norm.get(na, na), norm.get(nb, nb)
+    if va and vb:
+        xa, xb = va * pa_piece.get("ml_mul", 1), vb * pb_piece.get("ml_mul", 1)
+        r = max(xa, xb) / max(min(xa, xb), 1)
+        if r >= 1.2:
+            if ca == cb and ca:
+                big = va if va > vb else vb
+            else:
+                big = max(xa, xb)
+            label = f"{big / 1000:g}L" if big >= 1000 else f"{big:g}ml"
+            cand.append((2, r, "a" if xa > xb else "b", label))
+    if ga and gb:
+        r = max(ga, gb) / max(min(ga, gb), 1)
+        if r >= 1.25:
+            big = max(ga, gb)
+            label = f"{big / 1000:g}kg" if big >= 1000 else f"{big:g}g"
+            cand.append((3, r, "a" if ga > gb else "b", label))
+        elif ca == cb or not ca or not cb:
+            xa, xb = ga * pa_piece.get("g_mul", 1), gb * pb_piece.get("g_mul", 1)
+            r2 = max(xa, xb) / max(min(xa, xb), 1)
+            if r2 >= 1.25:
+                big = max(xa, xb)
+                label = f"{big / 1000:g}kg" if big >= 1000 else f"{big:g}g"
+                cand.append((3, r2, "a" if xa > xb else "b", label))
+    if ca and cb and na_n == nb_n:
+        xa, xb = ca * pa_piece.get("n_mul", 1), cb * pb_piece.get("n_mul", 1)
+        r = max(xa, xb) / max(min(xa, xb), 1)
+        if r >= 1.15:
+            cand.append((4, r, "a" if xa > xb else "b", f"{(xa if xa > xb else xb)}{na_n}"))
+
+    sa = re.search(r"(\d+(?:\.\d+)?)\s*(cm|mm)", ta)
+    sb = re.search(r"(\d+(?:\.\d+)?)\s*(cm|mm)", tb)
+    if sa and sb:
+        xa = float(sa.group(1)) / (10 if sa.group(2) == "mm" else 1)
+        xb = float(sb.group(1)) / (10 if sb.group(2) == "mm" else 1)
+        r = max(xa, xb) / max(min(xa, xb), 1)
+        if r >= 1.1:
+            cand.append((5, r, "a" if xa > xb else "b", f"{(xa if xa > xb else xb):g}cm"))
+    ia = re.search(r"(\d+)\s*인치", ta)
+    ib = re.search(r"(\d+)\s*인치", tb)
+    if ia and ib:
+        xa, xb = int(ia.group(1)), int(ib.group(1))
+        r = max(xa, xb) / max(min(xa, xb), 1)
+        if r >= 1.1:
+            cand.append((5, r, "a" if xa > xb else "b", f"{(xa if xa > xb else xb)}인치"))
+    elif ia and not ib:
+        cand.append((5, 1.0, "a", f"{ia.group(1)}인치"))
+    elif ib and not ia:
+        cand.append((5, 1.0, "b", f"{ib.group(1)}인치"))
+
+    num_a: list[str] = []
+    num_b: list[str] = []
+    for _prio, _r, side, label in sorted(cand, key=lambda x: (x[0], -x[1])):
+        lst = num_a if side == "a" else num_b
+        if not lst:
+            lst.append(label)
+
+    feats_a = num_a + [x for x in feat_a if x not in num_a]
+    feats_b = num_b + [x for x in feat_b if x not in num_b]
+
+    ra, rb = a.get("reviews") or 0, b.get("reviews") or 0
+    pa, pb = a.get("price") or 0, b.get("price") or 0
+    ua, ub = _hv_unit(a), _hv_unit(b)
+    traits_a: list[str] = []
+    traits_b: list[str] = []
+    if feats_a:
+        traits_a.append(feats_a[0])
+    if feats_b:
+        traits_b.append(feats_b[0])
+    if ra and rb and max(ra, rb) / max(min(ra, rb), 1) >= 1.05:
+        (traits_a if ra > rb else traits_b).append("리뷰")
+    if ua and ub and ua[0] == ub[0]:
+        lo, hi = sorted((ua[1], ub[1]))
+        if hi / max(lo, 1e-9) >= 1.12:
+            (traits_a if ua[1] < ub[1] else traits_b).append("가성비")
+    if pa and pb and abs(pa - pb) / max(pa, pb) >= 0.03:
+        (traits_a if pa < pb else traits_b).append("가격")
+
+    def clean(xs):
+        out: list[str] = []
+        for x in xs:
+            if x not in out:
+                out.append(x)
+        return out
+    traits_a, traits_b = clean(traits_a), clean(traits_b)
+
+    def phrase(traits, side):
+        t2 = traits[:2]
+        return "·".join(t2) + _hv_josa(t2[-1], "은", "는") + " " + side
+
+    if traits_a and traits_b:
+        return phrase(traits_a, "A") + ", " + phrase(traits_b, "B")
+    if traits_a:
+        return "·".join(traits_a[:3]) + " 모두 A 우세"
+    if traits_b:
+        return "·".join(traits_b[:3]) + " 모두 B 우세"
+    return "가격은 " + ("A" if pa < pb else "B") + ", 리뷰는 " + ("A" if ra >= rb else "B")
+
+
+# >>> v25.2 HERO_FIT_SHORT
+HERO_FIT_SHORT = {
+    "dryrack-comet": "대형 2단 · 실내 빨래 넓게 펴기",  # A · 코멧 빨래건조대
+    "dryrack-panmulsan-stainless-foldable": "스텐 접이식 · 좁은 자리엔 접어서",  # B · 팬물산 빨래건조대
+    "massager-hyuplus-c11": "무선 커브건 · 목·어깨 집에서 풀기",  # A · 휴플러스 마사지기
+    "massager-omron-hvf022-2": "저주파 2개 세트 · 온 가족 함께",  # B · 오므론 마사지기
+    "microwave-cuckoo": "다이얼만 돌리면 끝 · 20L 자취용",  # A · 쿠쿠 전자레인지 700W
+    "microwave-magicchef-memgw20u": "다이얼+버튼 · 시간 설정까지 세밀하게",  # B · 매직쉐프 전자레인지
+    "mat-hanil": "가벼운 2만 원대 · 1인 침대 150W",  # A · 한일의료기 전기요 150W
+    "mat-hanilplus-hip3000-large": "대형 양면 · 2인 침대까지 덮는 사이즈",  # B · 한일플러스 전기요
+    "keyboard-pleigo-kb10": "9천 원대 슬림 · 태블릿에 붙이기",  # A · PLEIGO 키보드
+    "keyboard-logitech-k120": "유선 풀배열 · 오래 쓰는 사무용",  # B · 로지텍 키보드
+    "keyboard-cox-ck01-red": "조용한 적축 · 게임·타건 재미",  # A · COX 키보드
+    "keyboard-inote-bluetooth-k608rb": "멀티페어링 · 기기 3대 번갈아 쓰기",  # B · 아이노트 키보드
+    "iron-shinil-sei-gy58a": "유무선 3만 원대 · 코드 없이 다리기",  # A · 신일 스팀다리미
+    "iron-tefal-fv2839k0": "스팀 중심 · 셔츠 주름 빠르게 펴기",  # B · 테팔 스팀다리미
+    "yogamat-arif-nbr": "1만 원대 NBR · 바닥 쿠션 가볍게",  # A · 아리프 요가매트
+    "yogamat-melkin-tpe-8mm-3": "TPE 8mm 3개 · 두께감 있는 홈트",  # B · 멜킨스포츠 요가매트
+    "charger-gan65-goodvalue": "65W 3포트 · 노트북까지 한 대로",  # A · 굿밸류 충전기
+    "charger-boltik-50w-cc": "50W+케이블 세트 · 가볍게 1만 원대",  # B · 볼틱 충전기
+    "monitorstand-hp": "3단 높이조절 · 시선 올리고 수납까지",  # A · 홈플래닛 3단 높이조절 모니터 받침대
+    "monitorstand-imhome-simplec": "9천 원대 심플 · 모니터 아래 공간 살리기",  # B · 아임홈리빙 심플C 모니터 받침대
+    "heater-homeplanet-ptc-tower-dq2133r": "리모컨 타워형 · 침실 보조 난방",  # A · 홈플래닛 온풍기
+    "heater-haanheeh-p5000m": "4만 원대 타워형 · 책상 옆 집중 난방",  # B · 한경희생활과학 온풍기
+    "tissue-kleenex-deco": "48롤 3겹 · 인기 브랜드 대용량",  # A · 크리넥스 화장지
+    "toiletroll-codi-lavender-30-3": "90롤 대용량 · 오래 사지 않기",  # B · 코디 화장지
+    "rice-hetbahn": "1,100원대 잡곡밥 · 쟁여 두는 비상식량",  # A · 햇반 현미·흑미·보리 잡곡밥 210g × 2
+    "rice-ottogi-white-210x36": "흰밥 36개 · 밥 짓기 귀찮은 날",  # B · 오뚜기 즉석밥
+    "softener-pigeon-pinkrose-refill": "12.6L 리필 · 빨래 잦은 집에 넉넉",  # A · 피죤 섬유유연제
+    "softener-snuggle-huggablecotton-4l": "허거블 코튼향 4L · 향 좋아하는 집",  # B · 스너글 섬유유연제
+    "milk-lacfree-mini-125-144": "락토프리 125ml · 우유가 부담될 때",  # A · 소화가잘되는우유
+    "milk-mtgt-lowfat-190-144": "저지방 190ml · 매일 한 팩씩 가볍게",  # B · 맛있는우유GT
+    "hairdye-miseenscene-hellobubble-4": "거품형 4개 · 혼자서도 간편하게",  # A · 미쟝센 염색제
+    "haircolor-rien-heukmo-2": "새치 커버 24회분 · 자연스럽게 덮기",  # B · 리엔 염색제
+    "diffuser-kundal-hinoki-4": "500ml 4개 · 집 전체 같은 향으로",  # A · 쿤달 디퓨저
+    "diffuser-ascent-greenairy-8": "200ml 8개 · 방·화장실 나눠 두기",  # B · 에이센트 디퓨저
+    "capsule-dolcegusto-starbucks-12x4": "48캡슐 · 스타벅스 하우스 블렌드",  # A · 스타벅스 캡슐커피
+    "capsule-dolcegusto-lungo-30-2": "60캡슐 · 두고두고 뽑아 마시기",  # B · 돌체구스토 캡슐커피
+    "milk-namyang-gt-900x4": "9천 원 안쪽 · 900ml 4개 매일 우유",  # A · 남양유업 우유
+    "milk-mamiseoul-lowfat-900x4": "저지방 900ml 4개 · 8천 원대 실속",  # B · 맛있는우유GT
+    "dishsoap-trio-antibac-10": "1kg 10개 · 설거지 많은 집·매장용",  # A · 트리오 주방세제
+    "dishsoap-pril-wildberry-5": "베이킹소다 5개 · 향 있는 세제 찾을 때",  # B · 프릴 주방세제
+    "catpuree-goodbalance-12x120": "짜먹는 120개 · 기호 좋은 냥이용",  # A · 굿밸런스 고양이 짜먹는 간식 플러스
+    "catsnack-dongwon-moist-60": "80g 60개 습식 · 밥에 섞어 주기",  # B · 동원뉴트리플랜 고양이 모이스트루 습식 간식
+    "dishsoap-soonsaem-baking-soda-14l-2": "6천 원대 2개 · 가볍게 바꿔 쓰기",  # A · 순샘 주방세제
+    "dishsoap-chamgreen-pomegranate-860x2": "석류식초 2개 · 냄새 잡는 설거지",  # B · 참그린 주방세제
+    "socks-basealpha-mid-10": "무지 10켤레 · 기본 양말 한 번에",  # A · 베이스알파에센셜 양말
+    "socks-roji-color-mid-10": "컬러 10종 · 매일 색 바꿔 신기",  # B · ROJI 양말
+    "capsule-starbucks-veranda-6": "72캡슐 · 스타벅스 베란다 블렌드",  # A · 스타벅스 캡슐커피
+    "capsule-dolcegusto-lungo-decaf-5": "디카페인 80캡슐 · 카페인 부담 적게",  # B · 돌체구스토 캡슐커피
+    "detergent-acts-indoor-3": "실내건조 8.1L · 실내 빨래 냄새 줄이기",  # A · 액츠 퍼펙트 실내건조 액상세제 일반용
+    "detergent-atosafe-dustmite-25l-4": "10L 대용량 · 침구 세탁 자주 할 때",  # B · 아토세이프 집먼지 진드기 세탁 액상세제 본품
+    "capsule-dolcegusto-starbucks-espresso-3": "36캡슐 · 진한 에스프레소 한 잔",  # A · 돌체구스토 캡슐커피
+    "capsule-illy-classico-2": "42캡슐 · 부드러운 클래식 맛",  # B · 일리 캡슐커피
+    "diffuser-veca-aqua-2": "2개 선물세트 · 1만 원 아래 방향",  # A · 뷰카 디퓨저
+    "diffuser-cocodor-refill-soap-200-5": "200ml 5개 · 화장실·현관 저렴 리필",  # B · 코코도르 디퓨저
+    "catcan-sajo-loveit-160x24": "160g 24캔 · 사료 위에 토핑으로",  # A · 사조 러브잇 고양이 레드라벨 간식캔
+    "cattreat-partymix-original-170-4": "한 알씩 4봉지 · 간식 던져 주기",  # B · 파티믹스 고양이 간식
+    "softener-downy-white-tea-lily-1l-6": "1L 6개 · 향 오래 남기기",  # A · 다우니 섬유유연제
+    "softener-pigeon-regular-yellowmimosa-refill-4": "9.2L 리필 · 1만 원대 대용량",  # B · 피죤 섬유유연제
+    "dishsoap-pongpong": "6천 원 안쪽 · 기름기 많은 설거지",  # A · 퐁퐁 주방세제
+    "dishsoap-soonsaem-grapefruit-3": "1.6L 3개 · 기름때 저렴하게",  # B · 순샘 주방세제
+    "hotpack-happyday-pocket-150g-100": "150g 100개 · 한 겨울 넉넉히",  # A · 해피데이 핫팩
+    "hotpack-bulgomhousa-patch-50g-200": "붙이는 200개 · 옷 안쪽에 오래",  # B · 불곰하사 핫팩
+    "mopcloth-cakecleanup-30x10": "30매 10팩 · 원룸 바닥 자주 닦기",  # A · 케이크린업 청소포
+    "dustcloth-scotch-pet60x3": "정전기 60매 · 머리카락 한 번에",  # B · 스카치브라이트 청소포
+    "softener-downy-indoor-freshclean-5": "실내건조 5L · 2만 원대 향",  # A · 다우니 섬유유연제
+    "softener-pigeon-indoor-mysticrain-refill-2": "실내건조 4.6L · 1만 원대 실속",  # B · 피죤 섬유유연제
+    "kitchentowel-comet-150": "48롤 대용량 · 오래 쓰는 주방",  # A · 코멧 키친타월
+    "kitchentowel-kleenex-master-5": "3롤 5팩 · 도톰한 흡수력",  # B · 크리넥스 키친타월
+    "kitchentowel-kodi-ukp-6x20": "6롤 20팩 · 기름 흡수 좋은 타월",  # A · 코디 기름먹는 천연펄프 키친타올
+    "kitchentowel-monariza-natureblanc-96": "150매 96개 · 한 박스 대용량",  # B · 모나리자 네이처블랑 에어볼 키친타올
+    "tumbler-stanley-quencher-887": "887ml 대용량 · 책상·차에서 오래",  # A · 스탠리 텀블러
+    "tumbler-locknlock-metro-mint-475-2": "475ml 2개 · 밀폐 머그로 출근",  # B · 락앤락 텀블러
+    "catsnack-temptations-mixup-75x5": "3가지 맛 5봉 · 좋아하는 맛 골라",  # A · 템테이션 고양이 믹스업 스낵
+    "cattreat-pororo-snack-40-36": "40g 36봉 · 작게 자주 간식",  # B · 에이비에스엘 뽀로로 맛있는 고양이 스낵
+    "multitap-sseazio": "개별 스위치 3구 · 대기전력 차단",  # A · 써지오 멀티탭
+    "powerstrip-swethome-4out-1m": "4구 납작 · 책상 위 문어발 정리",  # B · 스윗홈 멀티탭
+    "dishsoap-soonsaem-lime-4": "12L 대용량 · 설거지 많은 집에",  # A · 순샘 주방세제
+    "dishsoap-pril-greenherb-6": "1L 6개 · 베이킹소다 그린허브",  # B · 프릴 주방세제
+    "cuttingboard-doble-antibac": "항균 도마 1개 · 위생적으로 손질",  # A · 도블레 도마
+    "cuttingboard-modori-clean-2": "도마 2개 세트 · 채소·고기 분리",  # B · 모도리 도마
+    "monitorarm-nb-f80": "가스스프링 · 32인치까지 단단하게",  # A · 노스바유 모니터암
+    "monitorarm-camel-ca1": "2만 원대 싱글암 · 좁은 책상용",  # B · 카멜 모니터암
+    "handwash-ikekkut-portable-5": "50ml 5개 · 가방에 넣고 다니기",  # A · 아이깨끗해 휴대용 핸드워시 레몬향
+    "handwash-kleenex-foam-lilac-4l-2": "4L 2개 · 욕실 대용량 리필",  # B · 크리넥스 폼솝 핸드워시 로즈라일락향
+    "towel-softtouch-hotel": "180g 10장 · 손님용·여유분 채우기",  # A · 소프트터치 호텔수건
+    "towel-cottoncloud-200g-5": "200g 40수 · 도톰한 감촉 5장",  # B · 코튼클라우드 호텔수건
+    "facemask-blackyak-cool-3": "쿨 안면 3개 · 자전거·등산 햇빛",  # A · 블랙야크 마스크
+    "facemask-9fx-cool": "썸머 페이스가드 · 러닝 얼굴 시원",  # B · 나인에프엑스 마스크
+    "mat-gompyohanil-msc100gy-single": "싱글 카본매트 · 침대 속만 따뜻",  # A · 곰표한일 전기장판
+    "mat-hanilmedical-ondol-lancho-mini": "거실 온돌매트 · 소파 앞 발밑",  # B · 한일의료기 거실용 온돌마루 전기매트 난초
+    "tumbler-oslo-outback-350": "350ml 슬림 · 가방에 쏙 출근길",  # A · 오슬로 텀블러
+    "tumbler-locknlock-pop-2": "350ml 2개 · 카페서 원터치로",  # B · 락앤락 텀블러
+    "mop-comet-set-2": "막대걸레 세트 · 바닥 청소 시작용",  # A · 코멧 청소포
+    "mopcloth-monstergel-refill-24-2": "도톰 리필 2팩 · 물걸레 교체용",  # B · 몬스터겔 청소포
+    "towel-terryfarmer-200g-white-20": "200g 20장 · 자취 수건 한 번에",  # A · 테리파머 수건
+    "towel-songwol-180g-40s-navy-10": "국산 40수 10장 · 넉넉히 갖추기",  # B · 송월타월 수건
+    "pot-cookin-greenwood-24": "24cm 양수냄비 · 라면·찌개 한 냄비",  # A · 쿠킨 냄비
+    "pot-sisaem-jeongol-24-2": "24cm 2개 · 전골·찌개 넉넉히",  # B · 시샘 냄비
+    "pen-pilot-frixion-ball-3c": "지워지는 3색 · 회의·필기용",  # A · 프릭션 볼펜
+    "pen-monami-tripis-36": "36개 묶음 · 필기 입문 데일리",  # B · 모나미 볼펜
+    "laminatingfilm-loadmail-a4-400": "A4 400매 · 자격증·자료 코팅",  # A · 로드메일코리아 코팅필름
+    "laminatingfilm-hyundai-a4-250": "A4 250매 · 2만 원대 코팅",  # B · 현대오피스 코팅필름
+    "towel-cottoncloud-220g-deepgray-5": "220g 40수 · 도톰·흡수 좋은 수건",  # A · 코튼클라우드 호텔수건
+    "towel-cottonharmony-200g-pink-5": "200g 40수 · 캔디핑크 포인트",  # B · 코튼하모니 호텔수건
+    "socks-basealpha-halfgolji-10": "하프 골지 10켤레 · 데일리 무지",  # A · 베이스알파 양말
+    "socks-dubalro-sneaker-ankle-10": "발목 10켤레 · 스니커즈에 딱",  # B · 두발로 양말
+    "lintremover-philips-gc026": "1만 원대 · 겨울 니트 보풀 정리",  # A · 필립스 보풀제거기
+    "lintremover-deluce-sflt303": "9천 원대 · 코트 보풀 빠르게",  # B · 델루체 보풀제거기
+    "deskmat-leto": "짱구 장패드 2개 · 책상 꾸미기",  # A · 레토 마우스
+    "deskmat-yast-leather-wide": "가죽 와이드 · 깔끔한 책상 매트",  # B · 야스트 마우스
+    "pen-jetstream-sxn150-40": "0.7mm 40개 · 번짐 없이 부드럽게",  # A · 제트스트림 볼펜
+    "pen-pilot-juiceup-05-20": "0.5mm 20개 · 슬림 그립 필기",  # B · 파이롯트 볼펜
+    "saucepan-tamsa-ceramic-18": "18cm 편수 · 1인분 라면·찌개",  # A · 탐사 냄비
+    "pot-cookin-wood-ceramic-20": "20cm 편수 · 두부찌개까지",  # B · 쿠킨 냄비
+    "airfryer-oyeah": "부담 없는 4만 원대 · 속 보이는 5L 실속형",  # A · OYEAH 에어프라이어
+    "airfryer-zilec-oven-18l": "3~4인 넉넉하게 · 부피 큰 요리 한 번에",  # B · 자일렉 에어프라이어
+    "mopcloth-basic-12": "12팩 묶음 · 바닥 청소 오래",  # A · 기본에 청소포
+    "mopcloth-3m-doubleaction-20p-5": "더블액션 5팩 · 물걸레 교체 자주",  # B · 스카치브라이트 청소포
+    "keyboard-cox-ck420-mech": "청축 기계식 · 경쾌한 타건감",  # A · COX 키보드
+    "keyboard-abko-k560-red": "적축 기계식 · 조용한 타건 원할 때",  # B · 앱코 키보드
+    "keyboardset-logitech-mk235": "무선 세트 · 데스크 한 번에 정리",  # A · 로지텍 마우스
+    "mouse-redbean-dual-receiver-a37r": "무소음 충전식 · 도서관·사무실용",  # B · 레드빈 마우스
+}
+# <<< v25.2 HERO_FIT_SHORT
 
 def hero_pool(data: dict) -> list[dict]:
     """v25: HERO_PAIRS 전면 재선별 — 같은 카테고리 · 같은 품목 · 비슷한 가격대(2.2배 이내)
@@ -1314,6 +1778,14 @@ def hero_pool(data: dict) -> list[dict]:
     for _sc, cat, g, a, b in selected:
         noun = g.replace("·", " ").strip()
         shortA, shortB = hero_short_name(a), hero_short_name(b)
+        # v25.2 비교표 열 헤더 — 같은 카테고리명 금지, 브랜드(고유 짧은 이름)로 구분 (61쌍 전부 상이)
+        brandA = (a.get("brand") or "").strip()
+        brandB = (b.get("brand") or "").strip()
+        if not brandA or brandA == brandB:
+            brandA = shortA.split(" ")[0]
+        if not brandB or brandB == brandA:
+            brandB = shortB.split(" ")[0]
+        brandA, brandB = brandA[:12], brandB[:12]
         lead = (f"{hero_wa(shortA)} {shortB}, 같은 {cat_label.get(cat, '')} 안 "
                 f"비슷한 가격대 {noun} 2종을 가격·리뷰·핵심 강점 3줄로 비교했어요.")
         if len(lead) > 82:
@@ -1325,10 +1797,12 @@ def hero_pool(data: dict) -> list[dict]:
             "head": f"{noun},",
             "a": a["id"], "b": b["id"],
             "shortA": shortA, "shortB": shortB,
+            "brandA": brandA, "brandB": brandB,
             "tags": [noun, noun],
             "lead": lead,
-            "fitA": hero_fit_phrase(a.get("fit") or ""),
-            "fitB": hero_fit_phrase(b.get("fit") or ""),
+            "fitA": HERO_FIT_SHORT.get(a["id"]) or hero_fit_phrase(a.get("fit") or ""),
+            "fitB": HERO_FIT_SHORT.get(b["id"]) or hero_fit_phrase(b.get("fit") or ""),
+            "verdict": hero_verdict(a, b),
         })
     if pool:
         idx = kst_today()["dayNum"] % len(pool)
@@ -1371,25 +1845,34 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
     wr_a_tag = '<span class="hd-win-tag">우세</span>' if ra_n > rb_n else ""
     wr_b_tag = '<span class="hd-win-tag">우세</span>' if rb_n > ra_n else ""
     con_a, con_b = esc_text(hero_con_text(a)), esc_text(hero_con_text(b))
-    alt = f"{esc_attr(a.get('imgAlt') or a['name'])} vs {esc_attr(b.get('imgAlt') or b['name'])} 비교"
+    alt_a = esc_attr(a.get('imgAlt') or a['name'])
+    alt_b = esc_attr(b.get('imgAlt') or b['name'])
+    verdict = esc_text(pair.get("verdict") or "")
     kicker = esc_text(iso.replace("-", "."))
     lines = [
         f'        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="{esc_attr(cmp_val)}" aria-roledescription="slide" aria-label="오늘의 맞대결">',
         '          <div class="hero-copy">',
         f'            <span class="hero-kicker">{kicker}</span>',
         f'            <h2>{esc_text(pair["head"])}<br><span class="hl">{la}</span> vs <span class="hl">{lb}</span></h2>',
+        f'            <p class="hero-verdict"><span class="hv-k">한줄 결론</span> <span class="hv-t">{verdict}</span></p>',
         '            <div class="hero-pros" role="group" aria-label="이런 분께 딱!">',
         '              <span class="hero-pros-badge">이런 분께 딱!</span>',
-        f'              <div class="hero-pros-row"><span class="hp-who">A · {la}</span><span class="hp-fit">{esc_text(pair["fitA"])}</span></div>',
-        f'              <div class="hero-pros-row"><span class="hp-who">B · {lb}</span><span class="hp-fit">{esc_text(pair["fitB"])}</span></div>',
+        f'              <div class="hero-pros-row"><span class="hp-side" aria-label="A · {la}">A</span><span class="hp-fit">{esc_text(pair["fitA"])}</span></div>',
+        f'              <div class="hero-pros-row"><span class="hp-side" aria-label="B · {lb}">B</span><span class="hp-fit">{esc_text(pair["fitB"])}</span></div>',
         '            </div>',
         '            <div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">',
-        f'              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · {esc_text(t[0])}</span><span class="hd-cell hd-b" role="columnheader">B · {esc_text(t[1])}</span></div>',
+        f'              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · {esc_text(pair.get("brandA") or t[0])}</span><span class="hd-cell hd-b" role="columnheader">B · {esc_text(pair.get("brandB") or t[1])}</span></div>',
         f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a{wp_a}" role="cell"><strong>{esc_text(a["priceText"])}{wp_a_tag}</strong></span><span class="hd-cell hd-b{wp_b}" role="cell"><strong>{esc_text(b["priceText"])}{wp_b_tag}</strong></span></div>',
         f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a{wr_a}" role="cell"><strong>{rev_a}{wr_a_tag}</strong></span><span class="hd-cell hd-b{wr_b}" role="cell"><strong>{rev_b}{wr_b_tag}</strong></span></div>',
         f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">{esc_text(hero_spec_text(a))}</span><span class="hd-cell hd-b" role="cell">{esc_text(hero_spec_text(b))}</span></div>',
         '            </div>',
-        f'            <p class="hero-cons" role="note" aria-label="아쉬운 점" title="A · {con_a} / B · {con_b}"><span class="hc-k">아쉬운 점</span> <span class="hd-con">A · {con_a}</span> <span class="hd-con">B · {con_b}</span></p>',
+        '            <div class="hero-cons" role="note" aria-label="아쉬운 점">',
+        '              <span class="hc-k">아쉬운 점</span>',
+        '              <span class="hero-cons-rows">',
+        f'                <span class="hd-con"><span class="hc-side">A</span>{con_a}</span>',
+        f'                <span class="hd-con"><span class="hc-side">B</span>{con_b}</span>',
+        '              </span>',
+        '            </div>',
         '            <div class="btn-row hero-btns">',
         f'              <button class="btn" type="button" data-open="{esc_attr(pair["a"])}">A 자세히 보기</button>',
         f'              <button class="btn" type="button" data-open="{esc_attr(pair["b"])}">B 자세히 보기</button>',
@@ -1397,8 +1880,16 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         f'              <button class="btn" type="button" data-hero-cmp="{esc_attr(cmp_val)}" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
         '            </div>',
         '          </div>',
-        '          <div class="hero-media">',
-        f'            <img src="{esc_attr(a["img"])}" alt="{alt}">',
+        '          <div class="hero-media hero-vs" role="group" aria-label="A와 B 상품 사진 나란히 비교">',
+        '            <div class="hero-vs-pane hero-vs-a">',
+        f'              <div class="hero-vs-img"><img src="{esc_attr(a["img"])}" alt="{alt_a}" loading="eager" fetchpriority="high"></div>',
+        f'              <span class="hero-vs-cap"><span class="vs-side">A</span><span class="vs-name">{la}</span></span>',
+        '            </div>',
+        '            <span class="hero-vs-badge" aria-hidden="true">VS</span>',
+        '            <div class="hero-vs-pane hero-vs-b">',
+        f'              <div class="hero-vs-img"><img src="{esc_attr(b["img"])}" alt="{alt_b}" loading="eager" fetchpriority="high"></div>',
+        f'              <span class="hero-vs-cap"><span class="vs-side">B</span><span class="vs-name">{lb}</span></span>',
+        '            </div>',
         '            <span class="hero-badge">오늘의 맞대결</span>',
         '            <span class="ad-badge">광고 포함</span>',
         '          </div>',

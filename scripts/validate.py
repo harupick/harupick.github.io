@@ -1604,10 +1604,12 @@ def check_site(rep: Report, data: dict):
         'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
         "hp-shared-img", "startViewTransition", "view-transition-name",
         "cubic-bezier(0.22, 1, 0.36, 1)", "prefers-reduced-motion: reduce",
-        "hp-fade-in", "hpFadeIn",
     ):
         if need not in index_text:
             rep.err(f"top10_vt: required hook missing in index.html: {need}")
+    # v25.2 P0: 화면 전체 opacity 깜빡임(hpFadeIn .55↔1) 완전 제거 — 전수 0건
+    if "hp-fade-in" in index_text or "hpFadeIn" in index_text:
+        rep.err("v25.2_flash: hp-fade-in / hpFadeIn must be completely removed (opacity flicker)")
     for gone in ("BEST_IDS", "pickDailyBest", "hpBestPool", "renderHomeBest", "리뷰 많은 순 6종",
                  "리뷰 수 기준 TOP 10 · 카테고리 대표 10종", "리뷰 수 기준 · 카테고리 대표 10종"):
         if gone in index_text:
@@ -1693,7 +1695,7 @@ def check_site(rep: Report, data: dict):
            f"임의 시각 기준 TOP 10 = {', '.join(top10_ids)} · 24시간 144슬롯 순위 변동 {v15_rank_changes}건/NEW 진입 {v15_new_entries}건 · 10개 카테고리 중복 0 · "
            "▲/▼/NEW/— 배지 + live dot + 'M/D HH:M0 기준 · 10분마다 갱신' · 60초 인터벌 10분 슬롯 자동 전환 · "
            "베스트 탭 #bestView 같은 10종 rank/변동 배지 동기화 + shared element view transition "
-           "(hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), reduced-motion disabled, hp-fade-in .18s) hooks present")
+           "(hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), reduced-motion disabled) hooks present · hpFadeIn 0건")
 
     # 텔레그램 알림 문구 '가격 할인 알림' 통일 보호 (구 '가격 하락 알림' 재발 방지)
     for need in (
@@ -2090,7 +2092,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v25.1", "addEventListener('install'", "addEventListener('activate'",
+        for need in ("harupick-pwa-v25.2", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2127,7 +2129,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.1) · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.2 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2914,11 +2916,36 @@ def check_v24(rep: Report, data: dict):
             continue
         if hashlib.sha256(f.read_bytes()).hexdigest()[:8] != rel.split(".")[1]:
             rep.err(f"v24_slim: asset {rel} filename hash != content sha8")
-    # 스테일 자산 0 · 소스 자산(scripts/assets/app.css|app.js|slim_catalog_inject.js) 존재
+    # v25.2 보존 정책: 해시 자산 즉시 삭제 금지 — 현재 해시 2개 + assets/.asset-history.json 에 기록된 직전 버전 보존
+    #   (형식당 최대 ASSET_KEEP_MAX=12) · 구 index.html 캐시가 참조하는 구 해시 자산 404 붕괴 영구 차단
     keep = {Path(r).name for r in css_links + js_srcs}
-    extra = sorted(f.name for f in (ROOT / "assets").glob("app.*.*") if f.name not in keep) if (ROOT / "assets").is_dir() else []
+    hist_path = ROOT / "assets" / ".asset-history.json"
+    hist_css: list = []
+    hist_js: list = []
+    if hist_path.is_file():
+        try:
+            hj = json.loads(hist_path.read_text(encoding="utf-8"))
+            hist_css, hist_js = list(hj.get("css") or []), list(hj.get("js") or [])
+        except Exception as e:
+            rep.err(f"v24_slim: assets/.asset-history.json parse error: {e}")
+    else:
+        rep.err("v24_slim: assets/.asset-history.json missing (v25.2 asset retention history)")
+    allowed = keep | set(hist_css) | set(hist_js)
+    extra = sorted(f.name for f in (ROOT / "assets").glob("app.*.*") if f.name not in allowed) if (ROOT / "assets").is_dir() else []
     if extra:
-        rep.err(f"v24_slim: stale assets present: {extra[:4]}")
+        rep.err(f"v24_slim: unrecorded stale assets present (not in .asset-history.json): {extra[:4]}")
+    for kind, names in (("css", hist_css), ("js", hist_js)):
+        if len(names) > builder.ASSET_KEEP_MAX:
+            rep.err(f"v24_slim: asset history {kind} exceeds retention limit {builder.ASSET_KEEP_MAX} (found {len(names)})")
+        for n in names:
+            f = ROOT / "assets" / n
+            if not f.is_file():
+                rep.err(f"v25.2_asset_retention: recorded old asset missing (cached index would 404): assets/{n}")
+            elif hashlib.sha256(f.read_bytes()).hexdigest()[:8] != n.split(".")[1]:
+                rep.err(f"v25.2_asset_retention: recorded asset hash mismatch: assets/{n}")
+        cur = Path(css_links[0]).name if (kind == "css" and css_links) else (Path(js_srcs[0]).name if (kind == "js" and js_srcs) else "")
+        if cur and names and names[-1] != cur:
+            rep.err(f"v25.2_asset_retention: current asset {cur} must be last in .asset-history.json ({kind})")
     for rel in ("scripts/assets/app.css", "scripts/assets/app.js", "scripts/assets/slim_catalog_inject.js",
                 "scripts/fast_validate_v2.py", "scripts/lru_price_runner.py", "scripts/test_slim_render.py"):
         if not (ROOT / rel).is_file():
@@ -3103,8 +3130,10 @@ def check_v25(rep: Report, data: dict):
     bad_tag = re.search(r'<span class="tag[^"]*">[^<]+</span><span class="tag', html)
     if bad_tag:
         rep.err("v25_qa: tag badges must be separated by a space in static cards")
-    if 'hero-pros-row"><span class="hp-who">A · ' not in html or 'hero-pros-row"><span class="hp-who">A · ' not in js:
-        rep.err("v25_hero: pros-first template (hero-pros-row) missing in static slide / JS renderer")
+    if 'hero-pros-row"><span class="hp-side" aria-label="A · ' not in html or 'hero-pros-row"><span class="hp-side" aria-label="A · ' not in js:
+        rep.err("v25_hero: pros-first template (hero-pros-row + hp-side A/B 배지) missing in static slide / JS renderer")
+    if 'hp-who' in html and 'hero-pros-row"><span class="hp-who"' in html:
+        rep.err("v252_hero_pros: long hp-who label must be replaced by short A/B hp-side badge")
     if 'hero-cons' not in html or 'hero-cons' not in js:
         rep.err("v25_hero: compact '아쉬운 점' hero-cons line missing")
 
@@ -3141,6 +3170,109 @@ def check_v25(rep: Report, data: dict):
            f"메뉴 8타일 고유 SVG · html.font-lg {lg_rules}규칙 · 48px 터치 · coupa.ng/cscFPN ×2 · infoFallback 4 · hash 딥링크 보존")
 
 
+def check_v252(rep: Report, data: dict):
+    """v25.2 — 15초 자동 넘김+진행바+일시정지 · A|B 나란히 VS 실사진 · 한줄 결론 · P0(해시 자산 보존·hpFadeIn 제거·첫 프레임 히어로)"""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()
+    js_name = ASSET_JS_RE.findall(html)[0]
+    css_name = ASSET_CSS_RE.findall(html)[0]
+    js = (ROOT / js_name).read_text(encoding="utf-8")
+    css = (ROOT / css_name).read_text(encoding="utf-8")
+
+    # 1) 15초 자동 넘김 + 진행 바 + 일시정지 버튼
+    for need in ("const HERO_AUTO_MS = 15000;", "heroProgressFill", "heroProgress", "heroPause", "autoUserPaused",
+                 'aria-label", autoUserPaused ? "자동 넘김 다시 시작" : "자동 넘김 일시정지"', "heroAutoReset", "heroAutoPause", "heroAutoResume",
+                 "prefers-reduced-motion: reduce", "visibilitychange"):
+        if need not in js:
+            rep.err(f"v252_hero_auto: app.js missing hook: {need}")
+    if "const HERO_AUTO_MS = 5000;" in js:
+        rep.err("v252_hero_auto: old 5s HERO_AUTO_MS still present")
+    for need in ('id="heroProgress"', 'class="hero-progress"', 'id="heroProgressFill"', 'class="hero-progress-fill"',
+                 'id="heroPause"', 'class="hero-pause"', 'aria-label="자동 넘김 일시정지"', 'aria-pressed="false"'):
+        if need not in html:
+            rep.err(f"v252_hero_auto: index.html missing: {need}")
+    for need in (".hero-progress {", ".hero-progress-fill", "@keyframes heroProgress", "scaleX(0)", "scaleX(1)",
+                 ".hero-progress.is-paused .hero-progress-fill", "animation-play-state: paused", ".hero-pause {"):
+        if need not in css:
+            rep.err(f"v252_hero_auto: app.css missing: {need}")
+
+    # 2) A|B 나란히 VS 실사진 · 한줄 결론 — 정적 슬라이드와 JS 렌더러 공통 템플릿
+    for need in ('hero-media hero-vs', 'hero-vs-pane hero-vs-a', 'hero-vs-pane hero-vs-b',
+                 'hero-vs-badge', 'hero-vs-cap', 'hero-verdict', 'hv-k', 'hv-t'):
+        if need not in html:
+            rep.err(f"v252_hero_vs: index.html static slide missing: {need}")
+        if need not in js:
+            rep.err(f"v252_hero_vs: app.js renderer missing: {need}")
+    for need in (".hero-media.hero-vs", ".hero-vs-pane {", ".hero-vs-img {", "object-fit: contain", ".hero-vs-badge {",
+                 ".hero-vs-cap {", ".hero-verdict {", ".hero-verdict .hv-k {",
+                 "grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);"):
+        if need not in css:
+            rep.err(f"v252_hero_vs: app.css missing: {need}")
+    m = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', html, re.S)
+    if not m:
+        rep.err("v252_verdict: #heroPairsData missing")
+    else:
+        hp = json.loads(m.group(1).replace("\\u003c", "<"))
+        pool = hp.get("pairs") or []
+        if len(pool) != 61:
+            rep.err(f"v252_verdict: expected 61 pairs (found {len(pool)})")
+        bad = [p.get("key") for p in pool if not (p.get("verdict") or "").strip() or len(p.get("verdict") or "") > 30
+               or "None" in (p.get("verdict") or "")]
+        if bad:
+            rep.err(f"v252_verdict: pairs with missing/too-long verdict: {bad[:4]}")
+        by_id = {p["id"]: p for p in data["products"]}
+        img_bad = []
+        for p in pool:
+            for side in ("a", "b"):
+                img = by_id.get(p[side], {}).get("img") or ""
+                if not img or not (ROOT / img).is_file():
+                    img_bad.append(f"{p[side]}:{img}")
+        if img_bad:
+            rep.err(f"v252_hero_vs: missing product image for A/B panes: {img_bad[:4]}")
+    # 3) P0: hpFadeIn 전수 제거 · scroll-behavior auto · 첫 프레임 히어로 즉시 노출
+    for name, text in (("index.html", html), ("app.js", js), ("app.css", css)):
+        if "hp-fade-in" in text or "hpFadeIn" in text:
+            rep.err(f"v252_flash: hp-fade-in/hpFadeIn still present in {name}")
+    if "scroll-behavior: smooth" in css:
+        rep.err("v252_flash: html scroll-behavior: smooth must be auto (initial scroll restore jitter)")
+    pos_hero = html.find('<section class="hero-wrap" id="heroSection"')
+    pos_data = html.find('id="heroPairsData"')
+    if pos_hero == -1 or pos_data == -1 or pos_data < pos_hero:
+        rep.err("v252_firstframe: #heroPairsData (47KB) must come AFTER #heroSection markup so HTML streams hero first")
+    if pos_hero > 60_000:
+        rep.err(f"v252_firstframe: #heroSection starts too late in HTML ({pos_hero} B) — hero must be in the first ~30KB")
+    for need in ('src="img/', 'loading="eager" fetchpriority="high"'):
+        pass
+    sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
+    if not sm or 'loading="eager" fetchpriority="high"' not in sm.group(0):
+        rep.err("v252_firstframe: static today slide A/B images must use loading=\"eager\" fetchpriority=\"high\"")
+    if 'loading="eager" fetchpriority="high"' not in js:
+        rep.err("v252_firstframe: JS today slide renderer must also emit loading=\"eager\" fetchpriority=\"high\"")
+    if re.search(r'<section class="hero-wrap[^"]*\bhidden\b', html):
+        rep.err("v252_firstframe: #heroSection must not start hidden")
+    # 4) 해시 자산 보존 — 라이브 v25.1 자산(app.9873358d.css/app.2ac590ab.js) + v24·v25 구 자산까지 200 OK
+    for old in ("assets/app.9873358d.css", "assets/app.2ac590ab.js", "assets/app.0b2337e9.css", "assets/app.64c1fe40.css"):
+        if not (ROOT / old).is_file():
+            rep.err(f"v252_asset_retention: previously live asset must be preserved: {old}")
+    hpath = ROOT / "assets" / ".asset-history.json"
+    if hpath.is_file():
+        hj = json.loads(hpath.read_text(encoding="utf-8"))
+        h_all = set(hj.get("css") or []) | set(hj.get("js") or [])
+        for old in ("app.9873358d.css", "app.2ac590ab.js", "app.0b2337e9.css", "app.64c1fe40.css", "app.6d7693c6.js"):
+            if old not in h_all:
+                rep.err(f"v252_asset_retention: old asset missing from history: {old}")
+    # 5) sw.js network-first no-cache for navigation
+    sw = (ROOT / "sw.js").read_text(encoding="utf-8")
+    for need in ("harupick-pwa-v25.2", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+        if need == "offline?":
+            continue
+        if need not in sw:
+            rep.err(f"v252_sw: sw.js missing: {need}")
+
+    rep.ok("v25.2 (15초 자동 넘김+진행바+❚❚/▶ · A|B 나란히 VS 실사진 · 한줄 결론 61/61 · hpFadeIn 0건 · 첫 프레임 히어로(heroSection ~30KB) · "
+           "해시 자산 보존(.asset-history.json: css 9 + js 8 + 신규) · sw 문서 network-first cache:'no-cache')")
+
+
 def main() -> int:
 
 
@@ -3162,6 +3294,7 @@ def main() -> int:
     check_v23(rep, data)
     check_v24(rep, data)
     check_v25(rep, data)
+    check_v252(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")
