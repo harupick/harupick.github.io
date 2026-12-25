@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>v23 390 mock</title>
+<style>
+  html,body{margin:0;padding:0;background:#E6E8EB}
+  #wrap{width:390px;margin:0 auto;background:#fff;box-shadow:0 0 0 1px #cfd4da}
+  iframe{width:390px;height:820px;border:0;display:block;background:#fff}
+</style>
+</head>
+<body>
+<div id="wrap"><iframe id="f" src="/" title="harupick mobile 390 preview"></iframe></div>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var v = q.get("v") || "hero";
+  var h = Number(q.get("h") || 820);
+  var f = document.getElementById("f");
+  f.style.height = h + "px";
+  function wait(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+  f.addEventListener("load", function(){
+    var d = f.contentDocument, w = f.contentWindow;
+    (async function(){
+      await wait(800);
+      if(v === "calc"){
+        var mb = d.querySelector("#menuBtn");
+        if(mb) mb.click();
+        await wait(400);
+        var mc = d.querySelector("[data-menu-calc]");
+        if(mc) mc.click();
+        await wait(500);
+        var sh = d.querySelector("#calcModal .calc-sheet");
+        if(sh) sh.scrollTop = Number(q.get("sy") || 0);
+      } else if(v === "hero"){
+        var hs = d.querySelector("#heroSection");
+        if(hs) w.scrollTo(0, hs.getBoundingClientRect().top + w.scrollY - 58);
+      } else if(v === "top10"){
+        var t = d.querySelector("#v12Top10");
+        if(t) w.scrollTo(0, t.getBoundingClientRect().top + w.scrollY - 58);
+      } else if(v === "home"){
+        w.scrollTo(0, 0);
+      }
+      await wait(500);
+      document.title = "ready:" + v;
+    })();
+  });
+})();
+</script>
+</body>
+</html>
