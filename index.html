@@ -15549,7 +15549,13 @@
     }));
   }
 
-  /* ============ v17: 하루픽 공유하기 (#menuShareBtn · navigator.share → 미지원/PC는 링크 복사 + 토스트) ============ */
+  /* ============ v17: 하루픽 공유하기 (#menuShareBtn · 모바일 navigator.share → 미지원/PC는 링크 복사 + 토스트) ============ */
+  function isMobileShare(){
+    try {
+      if(navigator.maxTouchPoints > 0 && window.matchMedia && window.matchMedia("(pointer: coarse)").matches) return true;
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
+    } catch(e){ return false; }
+  }
   function shareHarupick(){
     const url = "https://harupick.github.io/";
     const payload = { title: "하루픽 셀렉트샵", text: "후회는 덜고, 선택은 또렷하게. 단점까지 고른 오늘의 셀렉션", url: url };
@@ -15561,7 +15567,7 @@
       }
       done(fallbackCopy(url));
     };
-    if(navigator.share){
+    if(navigator.share && isMobileShare()){
       navigator.share(payload).then(() => {}, err => {
         if(err && err.name === "AbortError") return;
         copyFallback();

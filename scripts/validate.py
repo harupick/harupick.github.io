@@ -1989,7 +1989,7 @@ def check_v17(rep: Report):
     # 3) 하루픽 공유하기 (#menuModal · navigator.share → 미지원/PC 링크 복사 + 토스트)
     for need in ('id="menuShareLi"', 'id="menuShareBtn"', 'data-menu-share', '>하루픽 공유하기</span>',
                  '>링크 복사 · 카톡·SNS</span>',
-                 'function shareHarupick(){', 'if(navigator.share){', 'navigator.share(payload)',
+                 'function isMobileShare(){', 'function shareHarupick(){', 'if(navigator.share && isMobileShare()){', 'navigator.share(payload)',
                  'title: "하루픽 셀렉트샵"',
                  'text: "후회는 덜고, 선택은 또렷하게. 단점까지 고른 오늘의 셀렉션"',
                  'const url = "https://harupick.github.io/";', 'url: url',
@@ -2065,7 +2065,7 @@ def check_v17(rep: Report):
            "라이트/다크 네이티브 테마(localStorage.hp_theme · head 즉시 적용 FOUC 0 · html[data-theme=dark] 딥 차콜 #0E0E10/#161618/#1E1E22/#2A2A30/#F5F5F7/#A1A1AA/#7AA2F7/#93C5FD · "
            "#headerThemeBtn 달/해 원탭 ↔ #menuModal 2칸 라이트|다크 실시간 동기화 · meta theme-color #0E0E10↔#141414) + "
            "헤더 우측 #headerThemeBtn(찜 왼쪽) + cat-nav 우측 꿀팁 노트(#catGuideBtn → /guide/ · 추천순 바로 아래 줄) + "
-           "하루픽 공유하기(#menuShareBtn · navigator.share title/text/url → 미지원·PC는 링크 복사 + '링크를 복사했어요!' 토스트) + "
+           "하루픽 공유하기(#menuShareBtn · 모바일 isMobileShare()+navigator.share title/text/url → 미지원/PC는 링크 복사 + '링크를 복사했어요!' 토스트) + "
            "3초 맞춤 픽 체험 모달(#finderTryModal · 1/3 어디에 → 2/3 싫은 단점(data-pass 상위 5 자동 + 다 괜찮아요) → 3/3 예산 → TOP 3 실 cards 실시간 필터 + 추천 이유 + 단점 + 같은 조건 전체 N종 보기 → budgetSel 필터 뷰 직행 + 다시 고르기 · ESC/×/배경 닫힘)")
 
 
