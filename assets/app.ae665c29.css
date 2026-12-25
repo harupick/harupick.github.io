@@ -2573,3 +2573,1078 @@
   @media (max-width: 520px) { .calc-prods { max-height: 112px; } .calc-prods .f-opt { height: 30px; font-size: 11px; } }  /* v24.1: 해시 딥링크(#id)로 이동한 카드 — 2.4초 강조 테두리 */
   .p-card.hp-hash-target { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(20,20,20,.30), 0 18px 40px rgba(20,20,20,.16); }
   html[data-theme="dark"] .p-card.hp-hash-target { border-color: var(--accent-ink); box-shadow: 0 0 0 3px rgba(120,160,210,.40), 0 18px 40px rgba(0,0,0,.45); }
+
+/* v25-manual:start */
+  /* ============================================================================
+     v25 플래그십 — 2×4 전체 메뉴 · 전 연령 접근성(글자 크게 · 48px 터치 · WCAG 대비)
+     · 신규 도구 4종(1개 값 계산기 · 방금 살펴본 상품 · 바꿀 날 알림 .ics · 가격 흐름 SVG)
+     · 쿠팡 공식 검색 위젯 · 18 절약·경제 정보 정적 폴백
+     ============================================================================ */
+  /* WCAG AA 4.5:1 이상: 보조 회색을 한 단계 진하게 */
+  :root { --muted: #6B7075; }
+  html[data-theme="dark"] { --muted: #9B9BA6; }
+
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent-ink);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  /* ---------- 헤더 글자 크게 토글 ---------- */
+  .head-font {
+    display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+    height: 36px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--line-strong);
+    background: var(--surface); color: var(--ink-2); font-family: inherit;
+    font-size: 12px; font-weight: 800; white-space: nowrap; transition: .15s; flex: 0 0 auto;
+  }
+  .head-font:hover { border-color: var(--ink); color: var(--ink); }
+  .head-font .hf-a { font-size: 14px; font-weight: 900; line-height: 1; letter-spacing: -.02em; }
+  .head-font[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #fff; }
+  html[data-theme="dark"] .head-font[aria-pressed="true"] { color: #0E0E10; }
+  @media (max-width: 560px) {
+    .head-font { height: 30px; padding: 0 8px; font-size: 11px; gap: 3px; }
+    .head-font .hf-a { font-size: 13px; }
+  }
+  @media (max-width: 380px) {
+    .head-font { padding: 0 6px; font-size: 10.5px; }
+  }
+
+  /* ---------- 전체 메뉴: 2×4 대칭 8타일 + 화면 설정 ---------- */
+  .menu-sheet { padding-bottom: 0; }
+  .menu-tool-grid { gap: 10px; }
+  .menu-tool { min-height: 86px; padding: 11px 12px 12px; border-radius: 10px; justify-content: flex-start; }
+  .menu-tool .mt-ico { width: 38px; height: 38px; border-radius: 10px; }
+  .menu-tool .mt-ico svg { width: 20px; height: 20px; }
+  .menu-tool .mt-name { font-size: 14px; line-height: 1.3; }
+  .menu-tool .mt-sub { font-size: 11.5px; line-height: 1.42; word-break: keep-all; }
+  .menu-tile-wrap { display: contents; }
+  .menu-subhead { margin: 12px 2px 6px; font-size: 11.5px; font-weight: 800; color: var(--sub); letter-spacing: -.01em; }
+  .menu-foot { padding: 8px 16px 12px; }
+  .menu-row { min-height: 50px; font-size: 13px; }
+  .menu-row .mr-desc { font-size: 11.5px; }
+  .menu-theme-row { min-height: 60px; flex-wrap: wrap; row-gap: 4px; }
+  .theme-seg-btn { height: 40px; min-width: 62px; padding: 0 12px; font-size: 12.5px; }
+  .menu-body { padding-bottom: 6px; }
+  .menu-note { padding-bottom: 2px; }
+
+  /* ---------- 공통: 모달 하단 닫기 · 터치 48px+ ---------- */
+  .modal-foot { padding: 10px 0 4px; }
+  .sheet-close-btn {
+    display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px;
+    border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface);
+    color: var(--ink); font-family: inherit; font-size: 14px; font-weight: 800; letter-spacing: -.01em;
+  }
+  .sheet-close-btn:hover { border-color: var(--ink); background: var(--canvas); }
+  .modal-close { width: 48px; height: 48px; min-width: 48px; min-height: 48px; }
+  .modal-close svg { width: 18px; height: 18px; }
+
+  .btn { min-height: 48px; }
+  .nav-tab { display: inline-flex; align-items: center; min-height: 48px; padding-top: 10px; padding-bottom: 10px; }
+  .more-btn { display: inline-flex; align-items: center; min-height: 48px; }
+  .chip { height: auto; min-height: 44px; padding-top: 6px; padding-bottom: 6px; }
+  .fchip { height: auto; min-height: 44px; padding-top: 6px; padding-bottom: 6px; }
+  .f-opt { height: auto; min-height: 44px; padding-top: 6px; padding-bottom: 6px; }
+  .qs-fchip { min-height: 44px; }
+  .f-opts { gap: 8px; }
+  .chips { gap: 8px; }
+  .fchips { gap: 8px; }
+  .btn-row { gap: 10px; }
+  .to-top { width: 48px; height: 48px; }
+
+  /* ---------- v25: 최근 본 상품 & 복귀 트레이 ---------- */
+  .recent-strip { gap: 8px; }
+  .rs-clear { min-height: 40px; padding: 0 12px; font-size: 12px; }
+  .rs-track { gap: 8px; }
+  .rs-chip { height: 54px; max-width: 240px; padding: 0 12px 0 6px; gap: 8px; border-radius: 12px; }
+  .rs-chip img { width: 40px; height: 40px; border-radius: 8px; }
+  .rs-chip-txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; text-align: left; }
+  .rs-chip-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; font-weight: 700; }
+  .rs-again { font-size: 10.5px; font-weight: 700; color: var(--sub); }
+  .rs-diff { font-size: 10.5px; font-weight: 800; color: var(--rose); }
+  .rs-chip.is-changed { border-color: var(--rose); background: var(--rose-soft); }
+  .rs-note { margin: 0; font-size: 11px; color: var(--sub); line-height: 1.5; }
+
+  /* ---------- v25: 상세 모달 도구 · 미니 스파크라인 ---------- */
+  .dm-tools { display: flex; gap: 8px; flex-wrap: wrap; }
+  .dm-tool-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 48px; padding: 0 14px; flex: 1 1 128px;
+    border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface);
+    color: var(--ink-2); font-family: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: -.01em;
+  }
+  .dm-tool-btn:hover { border-color: var(--ink); color: var(--ink); background: var(--canvas); }
+  .dm-tool-btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+  .dm-spark { padding: 10px 12px 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); }
+  .dm-spark-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .dm-spark-label { font-size: 12px; font-weight: 800; color: var(--ink); }
+  .dm-spark-sub { font-size: 11.5px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; }
+  .dm-spark-note { margin: 4px 0 4px; font-size: 11.5px; color: var(--sub); line-height: 1.5; }
+  .dm-spark .pc-svg { display: block; margin-top: 2px; }
+
+
+  /* ---------- v25: 신규 모달 공통 (1개 값 계산 · 바꿀 날 알림 · 가격 흐름) ---------- */
+  .uc-sheet, .ics-sheet, .pc-sheet {
+    max-width: 560px; padding: 0; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden;
+  }
+  .uc-head, .ics-head, .pc-head {
+    position: relative; padding: 18px 20px 12px; border-bottom: 1px solid var(--line); background: var(--surface);
+  }
+  .uc-kicker, .ics-kicker, .pc-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: var(--sub); }
+  .uc-head h2, .ics-head h2, .pc-head h2 { margin: 4px 0 0; font-size: 20px; font-weight: 800; letter-spacing: -.035em; line-height: 1.35; color: var(--ink); padding-right: 48px; }
+  .uc-head p, .ics-head p, .pc-head p { margin: 6px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--sub); padding-right: 40px; }
+  .uc-body, .ics-body, .pc-body { padding: 14px 20px 10px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .uc-sheet .modal-foot, .ics-sheet .modal-foot, .pc-sheet .modal-foot { padding: 10px 20px 14px; border-top: 1px solid var(--line); }
+  .uc-label { display: block; margin: 0 0 6px; font-size: 12.5px; font-weight: 800; color: var(--ink); }
+  .uc-prod-pick { display: grid; gap: 8px; }
+  .uc-search, .uc-sel, .uc-input {
+    width: 100%; min-height: 48px; border: 1px solid var(--line-strong); border-radius: 10px;
+    background: var(--surface); padding: 0 12px; font-family: inherit; font-size: 14px; color: var(--ink);
+  }
+  .uc-search::placeholder, .uc-input::placeholder { color: var(--muted); }
+  .uc-search:focus, .uc-sel:focus, .uc-input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(20,20,20,.12); }
+  .uc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .uc-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .uc-fl { font-size: 12px; font-weight: 700; color: var(--ink-2); }
+  .uc-hint { margin: 10px 0 0; font-size: 12px; color: var(--sub); line-height: 1.55; }
+  .uc-actions { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  .uc-actions .btn { flex: 1 1 140px; min-height: 48px; }
+  .uc-result { margin-top: 14px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-soft); }
+  .uc-per { display: block; font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.02em; color: var(--ink); line-height: 1.4; }
+  .uc-sub { margin: 6px 0 0; font-size: 13px; color: var(--ink-2); line-height: 1.55; font-variant-numeric: tabular-nums; }
+  .uc-parsed { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line-strong); font-size: 12px; color: var(--sub); line-height: 1.6; font-variant-numeric: tabular-nums; }
+
+  /* 바꿀 날 알림 (.ics) */
+  .ics-row { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+  .ics-cycles { display: flex; flex-wrap: wrap; gap: 8px; }
+  .ics-cycles .f-opt { flex: 1 1 80px; min-height: 48px; justify-content: center; }
+  .ics-when { margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); color: var(--ink); font-size: 14px; font-weight: 800; line-height: 1.5; font-variant-numeric: tabular-nums; }
+  .ics-actions { margin-top: 12px; }
+  .ics-actions .btn { width: 100%; min-height: 48px; }
+  .ics-note, .pc-note { margin: 10px 0 4px; font-size: 11.5px; color: var(--sub); line-height: 1.55; }
+
+  /* 가격 흐름 SVG 차트 */
+  .pc-range { display: flex; gap: 8px; margin: 12px 0 4px; }
+  .pc-range .f-opt { flex: 1 1 0; justify-content: center; min-height: 44px; }
+  .pc-chart { margin-top: 10px; padding: 8px 6px 2px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-soft); min-height: 120px; }
+  .pc-svg { display: block; width: 100%; color: var(--ink); overflow: visible; }
+  .pc-svg.is-small { height: 62px; }
+  .pc-grid { stroke: var(--line-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+  .pc-line { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+  .pc-dot { fill: var(--surface); stroke: currentColor; stroke-width: 2; }
+  .pc-dot.is-last { fill: currentColor; }
+  .pc-lbl { font-family: Pretendard, sans-serif; font-size: 9.5px; fill: var(--sub); font-weight: 600; }
+  .pc-empty { margin: 14px 8px 12px; font-size: 12.5px; color: var(--sub); text-align: center; line-height: 1.55; }
+  .pc-one { margin: -4px 0 10px; text-align: center; font-size: 12.5px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .pc-summary { margin: 10px 2px 0; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; font-variant-numeric: tabular-nums; }
+
+  /* ---------- v25: 쿠팡 파트너스 공식 검색 위젯 (라이트 배경 래퍼 · 다크모드에서도 깨짐 0) ---------- */
+  .coupa-wrap { background: #FFFFFF; border: 1px solid var(--line); border-radius: 8px; padding: 6px; overflow: hidden; }
+  .coupa-wrap iframe { display: block; width: 100%; border: 0; height: 36px; }
+  .coupa-note { margin: 6px 0 0; font-size: 10.5px; color: var(--sub); line-height: 1.5; }
+  .qs-coupa-sec { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; }
+  .qs-empty-widget {
+    margin-top: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  }
+  .qs-empty-lead { margin: 0 0 8px; font-size: 12.5px; font-weight: 800; color: var(--ink); line-height: 1.5; }
+
+  /* ---------- v25: 18 절약·경제 정보 정적 폴백 ---------- */
+  .info-fallback { display: grid; grid-template-columns: 1fr; gap: 10px; grid-column: 1 / -1; }
+  @media (min-width: 760px) { .info-fallback { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .info-fb-item {
+    display: flex; flex-direction: column; gap: 4px; padding: 14px; min-height: 48px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+    color: var(--ink); text-decoration: none;
+  }
+  .info-fb-item:hover { border-color: var(--ink); background: var(--canvas); }
+  .info-fb-item strong { font-size: 13.5px; font-weight: 800; line-height: 1.45; letter-spacing: -.02em; }
+  .info-fb-meta { font-size: 11.5px; color: var(--sub); line-height: 1.5; }
+  .info-fb-go { font-size: 12px; font-weight: 800; color: var(--accent-ink); }
+
+  /* ---------- 18 절약·경제 정보: 샤드 렌더 후 실제 카드 그리드 ---------- */
+  .p-grid.doc { grid-template-columns: 1fr; }
+  @media (min-width: 760px) { .p-grid.doc { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+  /* ---------- 모바일: 하단 바와 찜 비교 바 겹침 완전 해소 ---------- */
+  @media (max-width: 768px) {
+    .compare-bar { bottom: calc(var(--mbn-total) + 16px); }
+    body.has-compare { padding-bottom: calc(166px + env(safe-area-inset-bottom)); }
+    body.has-compare .wrap { padding-bottom: calc(176px + env(safe-area-inset-bottom)); }
+    body.has-compare .to-top { bottom: calc(166px + env(safe-area-inset-bottom)); }
+    .toast { bottom: calc(var(--mbn-total) + 20px); }
+  }
+  @media (max-width: 520px) {
+    .uc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .uc-head, .ics-head, .pc-head { padding: 16px 16px 12px; }
+    .uc-body, .ics-body, .pc-body { padding: 12px 16px 8px; }
+    .uc-sheet .modal-foot, .ics-sheet .modal-foot, .pc-sheet .modal-foot { padding: 10px 16px 12px; }
+    .menu-foot { padding: 8px 12px 12px; }
+  }
+
+  /* ---------- 다크모드 보정 ---------- */
+  html[data-theme="dark"] .coupa-wrap { background: #FFFFFF; border-color: #FFFFFF; }
+  html[data-theme="dark"] .uc-search, html[data-theme="dark"] .uc-sel, html[data-theme="dark"] .uc-input { background: var(--surface); color: var(--ink); }
+  html[data-theme="dark"] .dm-tool-btn, html[data-theme="dark"] .sheet-close-btn { background: var(--surface); color: var(--ink); }
+  html[data-theme="dark"] .rs-chip.is-changed { border-color: #7A3B3B; background: var(--rose-soft); }
+  html[data-theme="dark"] .dm-spark, html[data-theme="dark"] .pc-chart { background: var(--surface-soft); }
+  html[data-theme="dark"] .info-fb-item { background: var(--surface); }
+
+  /* ---------- 글자 크게: 기본 대비 손수 보정 ---------- */
+  html.font-lg body { line-height: 1.6; }
+  html.font-lg .p-title { line-height: 1.42; }
+  html.font-lg .btn, html.font-lg .f-opt, html.font-lg .chip, html.font-lg .fchip { min-height: 50px; }
+  html.font-lg .modal-close { width: 52px; height: 52px; }
+  html.font-lg .card, html.font-lg .p-card .p-info { padding-left: 16px; padding-right: 16px; }
+  html.font-lg .menu-tool { min-height: 96px; padding: 13px 14px 14px; }
+  html.font-lg .uc-head h2, html.font-lg .ics-head h2, html.font-lg .pc-head h2 { font-size: 23px; }
+
+/* v25-manual:end */
+
+
+  /* ============================================================================
+     v25 긴급 추가 — 첫 진입 CLS(화면 떨림) 방지 + 상단 제휴 고지 초슬림 1줄
+     ============================================================================ */
+  html { overflow-anchor: none; }
+  @media (min-width: 769px) { html { scrollbar-gutter: stable; } }
+  /* 히어로 밴드: 웹폰트·시간대 칩 교체에도 높이 고정 */
+  .v13-hero-band { contain: layout style; }
+  .v13-hero-band .v12-kicker { min-height: 1.4em; }
+  .v13-hero-band .v12-title { min-height: 1.14em; }
+  .v13-hero-band .v12-trust { min-height: 1.5em; }
+  .v13-hero-band .v12-chips { min-height: 36px; align-content: flex-start; }
+  .v13-hero-band .v12-actions { min-height: 70px; }
+  @media (max-width: 768px) {
+    .v13-hero-band .v12-title { min-height: 2.4em; }
+    .v13-hero-band .v12-chips { min-height: 32px; }
+    .v13-hero-band .v12-actions { min-height: 119px; }
+  }
+  /* 홈 TOP 10 보드 정적 선렌더로 높이 예약 (JS 교체 시 동일 10장) */
+  #v12Top10Grid { min-height: 1px; }
+  /* 슬림 샤드가 아래쪽 선반을 채울 때 레이아웃 격리 */
+  #shelvesView, #shelvesView .shelf { contain: layout style; }
+  #shelvesView .shelf .p-grid { min-height: 1px; }
+
+  /* 상단 제휴 고지: 박스(배경·테두리·패딩) 제거 → 중립 그레이 초슬림 1줄 (공정위 고지 유지) */
+  .top-disclosure {
+    margin: 2px 0 6px; padding: 0; border: 0; border-radius: 0; background: transparent;
+    font-size: 10.5px; line-height: 1.35; font-weight: 500; color: #6E7278;
+    text-align: center; letter-spacing: -0.01em; word-break: keep-all; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .top-disclosure b { color: #5B5F66; font-weight: 700; }
+  html[data-theme="dark"] .top-disclosure { background: transparent; color: #8B9098; }
+  html[data-theme="dark"] .top-disclosure b { color: #A6ABB4; }
+  @media (min-width: 769px) { .top-disclosure { font-size: 11px; } }
+  @media (max-width: 340px) { .top-disclosure { white-space: normal; font-size: 10px; } }
+  html.font-lg .top-disclosure { font-size: 12px; white-space: normal; }
+
+/* v25-font-lg:auto:start */
+  /* html.font-lg(글자 크게) 모드 — 위 px 글자 크기 규칙을 1.1~1.18배로 자동 확대 */
+html.font-lg body { font-size: 17.5px; }
+html.font-lg .brand-name { font-size: 22px; }
+html.font-lg .brand-en { font-size: 11px; }
+html.font-lg .head-link { font-size: 14px; }
+html.font-lg .lang-switch { font-size: 13.5px; }
+html.font-lg .lang-sep { font-size: 13px; }
+html.font-lg .saved-pill { font-size: 15px; }
+  @media (max-width: 560px) {
+    html.font-lg .brand-name { font-size: 19px; }
+  }
+  @media (max-width: 560px) {
+    html.font-lg .lang-switch { font-size: 13px; }
+  }
+  @media (max-width: 560px) {
+    html.font-lg .saved-pill { font-size: 13px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .brand-name { font-size: 17.5px; }
+  }
+html.font-lg .search-input { font-size: 16.5px; }
+html.font-lg .sort-sel { font-size: 15.5px; }
+html.font-lg .nav-tab { font-size: 16.5px; }
+html.font-lg .live-stats { font-size: 15px; }
+html.font-lg .hero-kicker { font-size: 13.5px; }
+html.font-lg .hero-lead { font-size: 17px; }
+html.font-lg .hc-tag { font-size: 12.5px; }
+html.font-lg .hc-item strong { font-size: 19px; }
+html.font-lg .hc-item small { font-size: 13px; }
+html.font-lg .hc-vs { font-size: 12px; }
+  @media (max-width: 380px) {
+    html.font-lg .hero .btn-row .btn { font-size: 14px; }
+  }
+html.font-lg .hero-arrow { font-size: 24px; }
+html.font-lg .hero-dots-more { font-size: 12.5px; }
+html.font-lg .hero-badge { font-size: 13px; }
+html.font-lg .ad-badge { font-size: 12px; }
+html.font-lg .hero-pill { font-size: 13.5px; }
+html.font-lg .btn { font-size: 15.5px; }
+html.font-lg .chip { font-size: 15.5px; }
+html.font-lg .chip-n { font-size: 13px; }
+html.font-lg .toolbar-meta { font-size: 15px; }
+html.font-lg .promo::after { font-size: 79px; }
+html.font-lg .promo-kicker { font-size: 12.5px; }
+html.font-lg .promo-title { font-size: 22px; }
+html.font-lg .promo-desc { font-size: 15px; }
+html.font-lg .promo-cta { font-size: 15px; }
+html.font-lg .sec-kicker { font-size: 12.5px; }
+html.font-lg .sec-head h2 { font-size: 24px; }
+html.font-lg .sec-sub { font-size: 15.5px; }
+html.font-lg .ct-name { font-size: 16px; }
+html.font-lg .ct-count { font-size: 13.5px; }
+html.font-lg .ct-arrow { font-size: 16.5px; }
+html.font-lg .see-all { font-size: 15.5px; }
+html.font-lg .shelf-num { font-size: 14px; }
+html.font-lg .shelf-head h2 { font-size: 23px; }
+html.font-lg .shelf-sub { font-size: 15.5px; }
+html.font-lg .more-btn { font-size: 15.5px; }
+  @media (min-width: 980px) {
+    html.font-lg .p-grid.picks .p-title, html.font-lg .p-grid.doc .p-title { font-size: 17.5px; }
+  }
+  @media (min-width: 980px) {
+    html.font-lg .p-grid.picks .p-price { font-size: 20.5px; }
+  }
+  @media (min-width: 980px) {
+    html.font-lg .p-grid.picks .p-fit, html.font-lg .p-grid.doc .p-fit { font-size: 14px; }
+  }
+html.font-lg .p-pill { font-size: 12.5px; }
+html.font-lg .p-award { font-size: 13px; }
+html.font-lg .ad-tag { font-size: 12px; }
+html.font-lg .heart { font-size: 19px; }
+html.font-lg .rank-badge { font-size: 17.5px; }
+html.font-lg .p-cat { font-size: 13.5px; }
+html.font-lg .quick-view { font-size: 13.5px; }
+html.font-lg .p-title { font-size: 19px; }
+html.font-lg .p-price { font-size: 23px; }
+html.font-lg .p-price.var { font-size: 16.5px; }
+html.font-lg .p-price.info-txt { font-size: 16px; }
+html.font-lg .p-meta { font-size: 15px; }
+html.font-lg .tag { font-size: 13px; }
+html.font-lg .p-fit { font-size: 15px; }
+html.font-lg .empty strong { font-size: 17.5px; }
+html.font-lg .empty button { font-size: 15px; }
+html.font-lg .channels h3 { font-size: 20.5px; }
+html.font-lg .channels p { font-size: 15.5px; }
+html.font-lg .foot-about { font-size: 15.5px; }
+html.font-lg .disclosure { font-size: 15px; }
+html.font-lg .disclosure-title { font-size: 13px; }
+html.font-lg .foot-bottom { font-size: 14px; }
+html.font-lg .cb-thumbs img, html.font-lg .cb-more { font-size: 12px; }
+html.font-lg .cb-text strong { font-size: 15.5px; }
+html.font-lg .cb-text .cb-hint { font-size: 13px; }
+html.font-lg .cb-clear { font-size: 14px; }
+html.font-lg .cb-go { font-size: 15.5px; }
+html.font-lg .to-top { font-size: 20.5px; }
+html.font-lg .modal-close { font-size: 17.5px; }
+html.font-lg .dm-body h2 { font-size: 25.5px; }
+html.font-lg .dm-price { font-size: 28.5px; }
+html.font-lg .dm-price.var { font-size: 19px; }
+html.font-lg .dm-price.info-txt { font-size: 17.5px; }
+html.font-lg .dm-meta { font-size: 15.5px; }
+html.font-lg .dm-fit { font-size: 16px; }
+html.font-lg .dm-links .btn { font-size: 16.5px; }
+html.font-lg .dm-links a[target="_blank"]::after { font-size: 14px; }
+html.font-lg .dm-save { font-size: 15.5px; }
+html.font-lg .dm-note { font-size: 13.5px; }
+html.font-lg .cmp-kicker { font-size: 13px; }
+html.font-lg .cmp-head h2 { font-size: 23px; }
+html.font-lg .cmp-table th, html.font-lg .cmp-table td { font-size: 16px; }
+html.font-lg .cmp-table th.cmp-rowhead { font-size: 14px; }
+html.font-lg .cmp-prod strong { font-size: 16px; }
+html.font-lg .cmp-badge { font-size: 12px; }
+html.font-lg .cmp-remove { font-size: 13.5px; }
+html.font-lg .cmp-price { font-size: 19px; }
+html.font-lg .cmp-price.cmp-free { font-size: 15.5px; }
+html.font-lg .cmp-var { font-size: 15px; }
+html.font-lg .cmp-rev { font-size: 17.5px; }
+html.font-lg .cmp-best { font-size: 12px; }
+html.font-lg .cmp-fit { font-size: 15px; }
+html.font-lg .cmp-link { font-size: 15px; }
+html.font-lg .cmp-note { font-size: 13.5px; }
+html.font-lg .cmp-preview { font-size: 14px; }
+html.font-lg .cmp-total-main { font-size: 15.5px; }
+html.font-lg .cmp-total-main b { font-size: 19.5px; }
+html.font-lg .cmp-total-sub { font-size: 13px; }
+html.font-lg .cmp-copy { font-size: 15.5px; }
+html.font-lg .cmp-add, html.font-lg .cmp-open { font-size: 13.5px; }
+  @media (max-width: 520px) {
+    html.font-lg .cmp-table th, html.font-lg .cmp-table td { font-size: 15px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .cmp-table th.cmp-rowhead { font-size: 13px; }
+  }
+html.font-lg .p-unit { font-size: 13.5px; }
+html.font-lg .dm-body .p-unit { font-size: 14px; }
+html.font-lg .loc-chip { font-size: 14px; }
+html.font-lg .nav-tab.menu-tab .menu-ico { font-size: 15.5px; }
+  @media (max-width: 520px) {
+    html.font-lg .nav-tab { font-size: 16px; }
+  }
+html.font-lg .cat-tile .ct-name { font-size: 15.5px; }
+html.font-lg .intro-stats { font-size: 15px; }
+html.font-lg .intro-notice { font-size: 13.5px; }
+html.font-lg .top-disclosure { font-size: 13.5px; }
+html.font-lg .intro-btn { font-size: 14px; }
+  @media (max-width: 380px) {
+    html.font-lg .intro-btn { font-size: 13px; }
+  }
+html.font-lg .p-con { font-size: 14px; }
+  @media (max-width: 520px) {
+    html.font-lg .p-con { font-size: 13.5px; }
+  }
+html.font-lg .dm-con { font-size: 16px; }
+html.font-lg .dm-pill { font-size: 13px; }
+html.font-lg .dm-rel { font-size: 15px; }
+html.font-lg .dm-rel .rel-link { font-size: 15px; }
+html.font-lg .p-rel { font-size: 14px; }
+html.font-lg .shelf-rel { font-size: 14px; }
+html.font-lg .rel-line { font-size: 15px; }
+html.font-lg .rel-chip { font-size: 14px; }
+html.font-lg .cmp-con { font-size: 15px; }
+  @media (max-width: 520px) {
+    html.font-lg .cmp-con { font-size: 13.5px; }
+  }
+html.font-lg .finder-tab { font-size: 16px; }
+html.font-lg .sig-badge { font-size: 11px; }
+html.font-lg .f-q { font-size: 14px; }
+html.font-lg .f-opt { font-size: 15px; }
+html.font-lg .fr-count { font-size: 14px; }
+html.font-lg .fr-reset { font-size: 13.5px; }
+html.font-lg .fr-title { font-size: 14px; }
+html.font-lg .fr-price { font-size: 15px; }
+html.font-lg .fr-fit { font-size: 13px; }
+html.font-lg .fr-con { font-size: 12.5px; }
+html.font-lg .fr-empty { font-size: 15px; }
+html.font-lg .fr-note { font-size: 12.5px; }
+html.font-lg .calc-k { font-size: 12.5px; }
+html.font-lg .calc-main strong { font-size: 27.5px; }
+html.font-lg .calc-side { font-size: 13.5px; }
+html.font-lg .calc-go { font-size: 14px; }
+html.font-lg .calc-note { font-size: 12.5px; }
+  @media (max-width: 520px) {
+    html.font-lg .calc-main strong { font-size: 24px; }
+  }
+html.font-lg .rs-title { font-size: 15px; }
+html.font-lg .rs-clear { font-size: 13.5px; }
+html.font-lg .rs-chip { font-size: 13.5px; }
+html.font-lg .shelf-guide summary { font-size: 15px; }
+html.font-lg .shelf-guide summary::after { font-size: 19px; }
+html.font-lg .sg-k { font-size: 11px; }
+html.font-lg .shelf-guide li { font-size: 15px; }
+html.font-lg .shelf-guide li::marker { font-size: 13.5px; }
+html.font-lg .dm-share { font-size: 15.5px; }
+html.font-lg .toast { font-size: 15px; }
+  @media (max-width: 768px) {
+    html.font-lg .mbn-item { font-size: 13px; }
+  }
+html.font-lg .qs-title { font-size: 13.5px; }
+html.font-lg .qs-input { font-size: 17.5px; }
+html.font-lg .qs-cancel { font-size: 16px; }
+html.font-lg .qs-sec-head h3 { font-size: 15.5px; }
+html.font-lg .qs-sec-note { font-size: 12.5px; }
+html.font-lg .qs-recent-all { font-size: 13px; }
+html.font-lg .qs-recent-kw { font-size: 15px; }
+html.font-lg .qs-recent-del { font-size: 17.5px; }
+html.font-lg .qs-kw { font-size: 15px; }
+html.font-lg .qs-fchip { font-size: 14px; }
+html.font-lg .qs-count { font-size: 13.5px; }
+html.font-lg .qs-item-name { font-size: 15.5px; }
+html.font-lg .qs-item-meta { font-size: 13px; }
+html.font-lg .qs-price { font-size: 16px; }
+html.font-lg .qs-rev { font-size: 12.5px; }
+html.font-lg .qs-badge { font-size: 12px; }
+html.font-lg .qs-item-con { font-size: 13px; }
+html.font-lg .qs-empty { font-size: 15px; }
+html.font-lg .v12-rank-delta { font-size: 13px; }
+html.font-lg .menu-kicker { font-size: 12.5px; }
+html.font-lg .menu-head h2 { font-size: 23px; }
+html.font-lg .menu-head p { font-size: 14px; }
+html.font-lg .menu-ghead h3 { font-size: 16px; }
+html.font-lg .menu-ghead span { font-size: 13px; }
+html.font-lg .menu-tool .mt-arrow { font-size: 14px; }
+html.font-lg .menu-tool .mt-name { font-size: 15.5px; }
+html.font-lg .menu-tool .mt-sub { font-size: 13px; }
+html.font-lg .menu-row { font-size: 15px; }
+html.font-lg .menu-row .mr-desc { font-size: 12.5px; }
+html.font-lg .menu-row .mr-arrow { font-size: 14px; }
+html.font-lg .menu-note { font-size: 13px; }
+html.font-lg .cat-kicker { font-size: 12.5px; }
+html.font-lg .cat-head h2 { font-size: 23px; }
+html.font-lg .cat-head p { font-size: 14px; }
+html.font-lg .cat-sechead h3 { font-size: 15.5px; }
+html.font-lg .cat-secnote { font-size: 12.5px; }
+html.font-lg .cat-sit .cs-name { font-size: 15px; }
+html.font-lg .cat-sit .cs-count { font-size: 12.5px; }
+html.font-lg .cat-sit .cs-arrow { font-size: 13px; }
+html.font-lg .cat-item .ci-name { font-size: 15px; }
+html.font-lg .cat-item .ci-count { font-size: 13px; }
+html.font-lg .cat-item .ci-arrow { font-size: 13px; }
+html.font-lg .cat-all { font-size: 15.5px; }
+  @media (max-width: 380px) {
+    html.font-lg .cat-sit .cs-name { font-size: 14px; }
+  }
+html.font-lg .top-disclosure { font-size: 13px; }
+html.font-lg .intro-stats { font-size: 13.5px; }
+html.font-lg .dock-label { font-size: 13.5px; }
+html.font-lg .dock-hint { font-size: 12.5px; }
+html.font-lg .dock-ico { font-size: 17.5px; }
+html.font-lg .dock-name { font-size: 13.5px; }
+  @media (max-width: 380px) {
+    html.font-lg .dock-ico { font-size: 16.5px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .dock-name { font-size: 12.5px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .dock-hint { font-size: 12px; }
+  }
+html.font-lg .hero-head-title { font-size: 20.5px; }
+html.font-lg .hero-head-hint { font-size: 13px; }
+  @media (max-width: 759px) {
+    html.font-lg .hero h2 { font-size: 26.5px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hero-lead { font-size: 15.5px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hc-item strong { font-size: 17px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hc-item small { font-size: 12.5px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hero-pill { font-size: 12.5px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hero-head-title { font-size: 19px; }
+  }
+html.font-lg .chip { font-size: 15px; }
+html.font-lg .chip-n { font-size: 12.5px; }
+html.font-lg .finder-toggle { font-size: 14px; }
+html.font-lg .ft-ico { font-size: 15.5px; }
+html.font-lg .ft-title { font-size: 12.5px; }
+html.font-lg .ft-sub { font-size: 14px; }
+html.font-lg .ft-state { font-size: 13.5px; }
+html.font-lg .finder-tab { font-size: 15.5px; }
+  @media (max-width: 380px) {
+    html.font-lg .ft-sub { font-size: 13px; }
+  }
+html.font-lg .home-view .sec-head h2 { font-size: 21.5px; }
+html.font-lg .home-view .sec-sub { font-size: 14px; }
+html.font-lg .home-view .more-btn { font-size: 14px; }
+html.font-lg .see-all { font-size: 15px; }
+html.font-lg .cat-tile .ct-name { font-size: 14px; }
+html.font-lg .cat-tile .ct-count { font-size: 12.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-title { font-size: 16px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-price { font-size: 19.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-price.var { font-size: 15px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-price.info-txt { font-size: 14px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-unit { font-size: 12.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-meta { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-fit { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-con { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-rel { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-rel .rel-link { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .btn { font-size: 14px; }
+html.font-lg .home-view .p-card[data-clone="1"] .heart { font-size: 16.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .rank-badge { font-size: 15.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-pill, html.font-lg .home-view .p-card[data-clone="1"] .ad-tag { font-size: 11px; }
+html.font-lg .promo-title { font-size: 19.5px; }
+html.font-lg .promo-desc { font-size: 14px; }
+html.font-lg .promo::after { font-size: 64px; }
+html.font-lg body { font-size: 17.5px; }
+html.font-lg .brand-name { font-size: 20.5px; }
+html.font-lg .brand-en { font-size: 10.5px; }
+html.font-lg .head-link { font-size: 13.5px; }
+html.font-lg .lang-switch { font-size: 13px; }
+html.font-lg .saved-pill { font-size: 13.5px; }
+html.font-lg .search-input { font-size: 16.5px; }
+html.font-lg .sort-sel { font-size: 15px; }
+html.font-lg .nav-tab { font-size: 16.5px; }
+html.font-lg .top-disclosure { font-size: 13px; }
+html.font-lg .intro-stats { font-size: 13.5px; }
+html.font-lg .dock-name { font-size: 14px; }
+html.font-lg .hero-head-title { font-size: 22px; }
+html.font-lg .hero-head-hint { font-size: 13px; }
+html.font-lg .hero-kicker { font-size: 13px; }
+html.font-lg .hero-lead { font-size: 16.5px; }
+html.font-lg .hc-vs { font-size: 12px; }
+html.font-lg .hc-tag { font-size: 12.5px; }
+html.font-lg .hc-item strong { font-size: 19px; }
+html.font-lg .hero-pill { font-size: 14px; }
+html.font-lg .hero .btn-row .btn { font-size: 15px; }
+html.font-lg .hero-badge { font-size: 12.5px; }
+html.font-lg .ad-badge { font-size: 11px; }
+html.font-lg .chip { font-size: 14px; }
+html.font-lg .chip-n { font-size: 13px; }
+html.font-lg .toolbar-meta { font-size: 13.5px; }
+html.font-lg .fgroup-label { font-size: 13px; }
+html.font-lg .fgroup-label small { font-size: 12.5px; }
+html.font-lg .fchip { font-size: 13.5px; }
+  @media (max-width: 600px) {
+    html.font-lg .fchip { font-size: 14px; }
+  }
+html.font-lg .home-view .sec-head h2 { font-size: 22px; }
+html.font-lg .home-view .sec-sub { font-size: 14px; }
+html.font-lg .home-view .more-btn { font-size: 14px; }
+html.font-lg .cat-tile .ct-name { font-size: 15px; }
+html.font-lg .cat-tile .ct-count { font-size: 13px; }
+html.font-lg .see-all { font-size: 15px; }
+html.font-lg .p-pill { font-size: 12px; }
+html.font-lg .ad-tag { font-size: 11px; }
+html.font-lg .p-award { font-size: 12.5px; }
+html.font-lg .rank-badge { font-size: 15.5px; }
+html.font-lg .p-cat { font-size: 13px; }
+html.font-lg .quick-view { font-size: 13px; }
+html.font-lg .p-title { font-size: 17.5px; }
+html.font-lg .p-price { font-size: 20.5px; }
+html.font-lg .p-meta { font-size: 13.5px; }
+html.font-lg .tag { font-size: 12.5px; }
+html.font-lg .p-unit { font-size: 12.5px; }
+html.font-lg .p-fit { font-size: 14px; }
+html.font-lg .p-con { font-size: 13px; }
+html.font-lg .btn { font-size: 15px; }
+html.font-lg .store-name { font-size: 12.5px; }
+html.font-lg .store-price { font-size: 15.5px; }
+html.font-lg .store-delivery { font-size: 12px; }
+html.font-lg .store-label { font-size: 11px; }
+html.font-lg .store-badge { font-size: 11px; }
+html.font-lg .p-trend { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .store-price { font-size: 13.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .store-badge { font-size: 10.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-unit { font-size: 12.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-con { font-size: 12.5px; }
+html.font-lg .home-view .p-card[data-clone="1"] .p-fit { font-size: 13px; }
+html.font-lg .home-view .p-card[data-clone="1"] .rank-badge { font-size: 14px; }
+html.font-lg .finder-toggle { font-size: 15px; }
+html.font-lg .ft-title { font-size: 15px; }
+html.font-lg .ft-sub { font-size: 14px; }
+html.font-lg .ft-state { font-size: 13.5px; }
+html.font-lg .finder-tab { font-size: 15px; }
+html.font-lg .sig-badge { font-size: 10.5px; }
+html.font-lg .f-q { font-size: 13.5px; }
+html.font-lg .f-opt { font-size: 14px; }
+html.font-lg .fr-count { font-size: 13.5px; }
+html.font-lg .fr-reset { font-size: 13px; }
+html.font-lg .fr-note, html.font-lg .calc-note { font-size: 12.5px; }
+html.font-lg .calc-main strong { font-size: 27.5px; }
+html.font-lg .rel-line { font-size: 13.5px; }
+html.font-lg .rel-chip { font-size: 13.5px; }
+html.font-lg .promo-title { font-size: 19.5px; }
+html.font-lg .promo-desc { font-size: 14px; }
+html.font-lg .promo-cta { font-size: 14px; }
+html.font-lg .channels h3 { font-size: 19.5px; }
+html.font-lg .channels p { font-size: 15px; }
+html.font-lg .foot-about { font-size: 14px; }
+html.font-lg .ft-title { font-size: 16px; }
+html.font-lg .ft-desc { font-size: 13.5px; }
+html.font-lg .ft-arrow { font-size: 17.5px; }
+html.font-lg .foot-note { font-size: 13px; }
+html.font-lg .disclosure { font-size: 13px; }
+html.font-lg .disclosure-title { font-size: 13px; }
+html.font-lg .foot-bottom { font-size: 13px; }
+html.font-lg .foot-links { font-size: 13.5px; }
+html.font-lg .foot-viewmode { font-size: 13px; }
+  @media (max-width: 640px) {
+    html.font-lg .ft-title { font-size: 15.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .ft-desc { font-size: 13px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .ft-arrow { font-size: 16.5px; }
+  }
+html.font-lg .toast { font-size: 14px; }
+html.font-lg .dm-body h2 { font-size: 24px; }
+html.font-lg .dm-price { font-size: 28.5px; }
+html.font-lg .dm-meta { font-size: 14px; }
+html.font-lg .dm-fit { font-size: 15.5px; }
+html.font-lg .dm-con { font-size: 15px; }
+html.font-lg .dm-pill { font-size: 13px; }
+html.font-lg .dm-links .btn { font-size: 16px; }
+html.font-lg .dm-note { font-size: 13px; }
+html.font-lg .calc-kicker { font-size: 12.5px; }
+html.font-lg .calc-head h2 { font-size: 22px; }
+html.font-lg .calc-head p { font-size: 14px; }
+html.font-lg .cmp-kicker { font-size: 12.5px; }
+html.font-lg .cmp-head h2 { font-size: 22px; }
+html.font-lg .cmp-table th.cmp-rowhead { font-size: 13px; }
+html.font-lg .cmp-note { font-size: 13px; }
+  @media (max-width: 759px) {
+    html.font-lg .hero h2 { font-size: 26.5px; }
+  }
+  @media (max-width: 560px) {
+    html.font-lg .dock-name { font-size: 14px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .btn { font-size: 15.5px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .dock-name { font-size: 13.5px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .hero-pill { font-size: 13.5px; }
+  }
+html.font-lg .ob-count { font-size: 13.5px; }
+html.font-lg .ob-title { font-size: 22px; }
+html.font-lg .ob-desc { font-size: 15.5px; }
+html.font-lg .ob-action { font-size: 15px; }
+html.font-lg .ob-action::after { font-size: 14px; }
+html.font-lg .ob-chip { font-size: 14px; }
+html.font-lg .ob-skip { font-size: 14px; }
+html.font-lg .ob-prev, html.font-lg .ob-next { font-size: 15px; }
+html.font-lg .ss-name { font-size: 15.5px; }
+html.font-lg .ss-meta { font-size: 13.5px; }
+html.font-lg .ss-con { font-size: 13px; }
+html.font-lg .ss-empty { font-size: 14px; }
+html.font-lg .v12-kicker { font-size: 13.5px; }
+html.font-lg .v12-trust { font-size: 15.5px; }
+html.font-lg .v12-chip { font-size: 15px; }
+html.font-lg .v12-actions .guide-start .gs-main { font-size: 19.5px; }
+html.font-lg .v12-actions .guide-start .gs-sub { font-size: 15px; }
+html.font-lg .v12-all-btn { font-size: 16px; }
+html.font-lg .v12-deal-tag { font-size: 13px; }
+html.font-lg .v12-deal-cat { font-size: 13.5px; }
+html.font-lg .v12-deal-rank { font-size: 13.5px; }
+html.font-lg .v12-deal-name { font-size: 19px; }
+html.font-lg .v12-deal-was { font-size: 15px; }
+html.font-lg .v12-deal-now { font-size: 25.5px; }
+html.font-lg .v12-deal-badge { font-size: 13px; }
+html.font-lg .v12-deal-con { font-size: 14px; }
+html.font-lg .v12-deal-more { font-size: 14px; }
+html.font-lg #homeView .hero-head-title { font-size: 19.5px; }
+html.font-lg #homeView .hero-head-hint { font-size: 13.5px; }
+html.font-lg .v12-sec-head h2 { font-size: 19.5px; }
+html.font-lg .v12-sec-meta { font-size: 13.5px; }
+html.font-lg .v12-top10-more { font-size: 13.5px; }
+html.font-lg .v12-rank-no { font-size: 22px; }
+html.font-lg .v12-rank-name { font-size: 15px; }
+html.font-lg .v12-rank-meta { font-size: 13px; }
+html.font-lg .v12-rank-price { font-size: 16px; }
+html.font-lg .v12-rank-rev { font-size: 12.5px; }
+html.font-lg .p-ev { font-size: 12.5px; }
+  @media (max-width: 520px) {
+    html.font-lg .v12-kicker { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-title { font-size: 23px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-trust { font-size: 13.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-chip { font-size: 13.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-actions .guide-start .gs-main { font-size: 19px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-actions .guide-start .gs-sub { font-size: 14px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-all-btn { font-size: 15px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-tag { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-cat { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-rank { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-name { font-size: 16px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-was { font-size: 13.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-now { font-size: 20.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-badge { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-con { font-size: 13px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-deal-more { font-size: 13.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg #homeView .hero-head-title { font-size: 17.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg #homeView .hero-head-hint { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-sec-head h2 { font-size: 17.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-sec-meta { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-top10-more { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-rank-no { font-size: 19.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-rank-name { font-size: 14px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-rank-price { font-size: 15.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .v12-rank-rev { font-size: 12.5px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .ss-name { font-size: 15px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .ss-meta { font-size: 13px; }
+  }
+  @media (max-width: 520px) {
+    html.font-lg .ss-con { font-size: 12.5px; }
+  }
+html.font-lg #bestView .sec-head h2 { font-size: 22px; }
+html.font-lg #bestView .sec-sub { font-size: 14px; }
+html.font-lg #bestView .more-btn { font-size: 14px; }
+html.font-lg .hero-close { font-size: 13.5px; }
+html.font-lg .v13-hero-band .v12-kicker { font-size: 14px; }
+html.font-lg .v13-hero-band .v12-trust { font-size: 16.5px; }
+html.font-lg .v13-hero-band .v12-chip { font-size: 15.5px; }
+html.font-lg .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 20.5px; }
+html.font-lg .v13-hero-band .v12-actions .v12-all-btn { font-size: 16.5px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-tag, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-tag { font-size: 12.5px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-name, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-name { font-size: 16px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-was, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-was { font-size: 13.5px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-now, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-now { font-size: 20.5px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-badge, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-badge { font-size: 12.5px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-con, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-con { font-size: 13px; }
+html.font-lg .v13-deal-list[data-count="2"] .v12-deal-more, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-more { font-size: 13.5px; }
+html.font-lg .v13-showcase .v12-deal-name { font-size: 23px; }
+html.font-lg .v13-showcase .v12-deal-was { font-size: 16px; }
+html.font-lg .v13-showcase .v12-deal-now { font-size: 31px; }
+html.font-lg .v13-showcase .v12-deal-badge { font-size: 13.5px; }
+html.font-lg .v13-showcase .v12-deal-con { font-size: 15px; }
+html.font-lg .v13-showcase .v12-deal-more { font-size: 15px; }
+html.font-lg #homeView .v13-showcase .hero-head-title { font-size: 19.5px; }
+html.font-lg .v13-top10 .v12-sec-head h2 { font-size: 25.5px; }
+html.font-lg .v13-top10 .v12-sec-meta { font-size: 14px; }
+html.font-lg .v13-top10 .v12-top10-more { font-size: 14px; }
+html.font-lg .v13-top10 .v12-rank-no { font-size: 25.5px; }
+html.font-lg .v13-top10 .v12-rank-name { font-size: 15.5px; }
+html.font-lg .v13-top10 .v12-rank-price { font-size: 17px; }
+  @media (min-width: 960px) {
+    html.font-lg .v13-showcase .hero h2 { font-size: 27.5px; }
+  }
+  @media (min-width: 960px) {
+    html.font-lg .v13-showcase .hero-lead { font-size: 15.5px; }
+  }
+  @media (min-width: 960px) {
+    html.font-lg .v13-showcase .hc-item strong { font-size: 17px; }
+  }
+  @media (min-width: 960px) {
+    html.font-lg .v13-showcase .hc-item small { font-size: 12.5px; }
+  }
+  @media (min-width: 960px) {
+    html.font-lg .v13-showcase .hero-pill { font-size: 13px; }
+  }
+  @media (min-width: 960px) {
+    html.font-lg .v13-showcase .hero .btn { font-size: 14px; }
+  }
+  @media (max-width: 959px) {
+    html.font-lg .v13-top10 .v12-rank-no { font-size: 20.5px; }
+  }
+  @media (max-width: 959px) {
+    html.font-lg .v13-top10 .v12-rank-name { font-size: 15px; }
+  }
+  @media (max-width: 959px) {
+    html.font-lg .v13-top10 .v12-rank-price { font-size: 16px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-kicker { font-size: 13px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-title { font-size: 33px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-trust { font-size: 14px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-chip { font-size: 14px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 19px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-actions .guide-start .gs-sub { font-size: 14px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-actions .v12-all-btn { font-size: 15px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-tag { font-size: 12.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-cat { font-size: 12.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-rank { font-size: 12.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-name { font-size: 16px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-was { font-size: 13.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-now { font-size: 20.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-badge { font-size: 12.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-con { font-size: 13px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-showcase .v12-deal-more { font-size: 13.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg #homeView .v13-showcase .hero-head-title { font-size: 17.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg #homeView .v13-showcase .hero-head-hint { font-size: 12.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-sec-head h2 { font-size: 19.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-sec-meta { font-size: 13px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-top10-more { font-size: 13px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-rank-no { font-size: 19.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-rank-name { font-size: 14px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-rank-price { font-size: 15.5px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-top10 .v12-rank-rev { font-size: 12px; }
+  }
+html.font-lg .cat-guide { font-size: 13.5px; }
+  @media (max-width: 560px) {
+    html.font-lg .cat-guide { font-size: 13.5px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .cat-guide { font-size: 13px; }
+  }
+  @media (max-width: 640px) {
+    html.font-lg .v13-hero-band .v12-title { font-size: 32px; }
+  }
+html.font-lg .fty-kicker { font-size: 12.5px; }
+html.font-lg .fty-title { font-size: 24px; }
+html.font-lg .fty-sub { font-size: 14px; }
+html.font-lg .fty-q { font-size: 19px; }
+html.font-lg .fty-q .fty-num { font-size: 13px; }
+html.font-lg .fty-q small { font-size: 13.5px; }
+html.font-lg .fty-opt-name { font-size: 16px; }
+html.font-lg .fty-opt-sub { font-size: 13px; }
+html.font-lg .fty-back { font-size: 15px; }
+html.font-lg .fty-next { font-size: 15px; }
+html.font-lg .fty-result-note { font-size: 14px; }
+html.font-lg .fty-rank { font-size: 13px; }
+html.font-lg .fty-card-name { font-size: 16px; }
+html.font-lg .fty-card-price b { font-size: 19px; }
+html.font-lg .fty-card-rev { font-size: 13px; }
+html.font-lg .fty-card-flag { font-size: 12px; }
+html.font-lg .fty-card-line { font-size: 13.5px; }
+html.font-lg .fty-card-line b { font-size: 12px; }
+html.font-lg .fty-all-link { font-size: 15.5px; }
+html.font-lg .fty-retry { font-size: 15px; }
+  @media (max-width: 380px) {
+    html.font-lg .fty-opt-name { font-size: 15.5px; }
+  }
+html.font-lg .theme-seg-btn { font-size: 13.5px; }
+html.font-lg .hd-k { font-size: 12.5px; }
+html.font-lg .hd-cell { font-size: 14px; }
+html.font-lg .hd-head .hd-cell { font-size: 13px; }
+html.font-lg .hd-cell strong { font-size: 16.5px; }
+html.font-lg .hd-cell small { font-size: 12.5px; }
+html.font-lg #heroSection .hero-btns .btn { font-size: 14px; }
+  @media (max-width: 759px) {
+    html.font-lg .hd-cell { font-size: 13px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hd-cell strong { font-size: 15.5px; }
+  }
+  @media (max-width: 759px) {
+    html.font-lg .hd-k { font-size: 12px; }
+  }
+html.font-lg .calc-sel-label { font-size: 13.5px; }
+html.font-lg .calc-sel { font-size: 15px; }
+html.font-lg .calc-bars-title { font-size: 15px; }
+html.font-lg .calc-bars-sub { font-size: 12.5px; }
+html.font-lg .calc-bar-top { font-size: 13.5px; }
+html.font-lg .calc-diff { font-size: 13.5px; }
+html.font-lg .calc-search { font-size: 15px; }
+html.font-lg .calc-prods .f-opt { font-size: 13.5px; }
+html.font-lg .calc-pick-note { font-size: 12.5px; }
+html.font-lg .calc-tip { font-size: 14px; }
+html.font-lg .calc-src { font-size: 12px; }
+  @media (max-width: 520px) {
+    html.font-lg .calc-prods .f-opt { font-size: 13px; }
+  }
+html.font-lg .head-font { font-size: 14px; }
+html.font-lg .head-font .hf-a { font-size: 16.5px; }
+  @media (max-width: 560px) {
+    html.font-lg .head-font { font-size: 13px; }
+  }
+  @media (max-width: 560px) {
+    html.font-lg .head-font .hf-a { font-size: 15.5px; }
+  }
+  @media (max-width: 380px) {
+    html.font-lg .head-font { font-size: 12.5px; }
+  }
+html.font-lg .menu-tool .mt-name { font-size: 16.5px; }
+html.font-lg .menu-tool .mt-sub { font-size: 13.5px; }
+html.font-lg .menu-subhead { font-size: 13.5px; }
+html.font-lg .menu-row { font-size: 15.5px; }
+html.font-lg .menu-row .mr-desc { font-size: 13.5px; }
+html.font-lg .theme-seg-btn { font-size: 15px; }
+html.font-lg .sheet-close-btn { font-size: 16.5px; }
+html.font-lg .rs-clear { font-size: 14px; }
+html.font-lg .rs-chip-name { font-size: 15px; }
+html.font-lg .rs-again { font-size: 12.5px; }
+html.font-lg .rs-diff { font-size: 12.5px; }
+html.font-lg .rs-note { font-size: 13px; }
+html.font-lg .dm-tool-btn { font-size: 15px; }
+html.font-lg .dm-spark-label { font-size: 14px; }
+html.font-lg .dm-spark-sub { font-size: 13.5px; }
+html.font-lg .dm-spark-note { font-size: 13.5px; }
+html.font-lg .uc-kicker, html.font-lg .ics-kicker, html.font-lg .pc-kicker { font-size: 12.5px; }
+html.font-lg .uc-head h2, html.font-lg .ics-head h2, html.font-lg .pc-head h2 { font-size: 23px; }
+html.font-lg .uc-head p, html.font-lg .ics-head p, html.font-lg .pc-head p { font-size: 15px; }
+html.font-lg .uc-label { font-size: 15px; }
+html.font-lg .uc-search, html.font-lg .uc-sel, html.font-lg .uc-input { font-size: 16.5px; }
+html.font-lg .uc-fl { font-size: 14px; }
+html.font-lg .uc-hint { font-size: 14px; }
+html.font-lg .uc-per { font-size: 20.5px; }
+html.font-lg .uc-sub { font-size: 15.5px; }
+html.font-lg .uc-parsed { font-size: 14px; }
+html.font-lg .ics-when { font-size: 16.5px; }
+html.font-lg .ics-note, html.font-lg .pc-note { font-size: 13.5px; }
+html.font-lg .pc-lbl { font-size: 11px; }
+html.font-lg .pc-empty { font-size: 15px; }
+html.font-lg .pc-one { font-size: 15px; }
+html.font-lg .pc-summary { font-size: 15px; }
+html.font-lg .coupa-note { font-size: 12.5px; }
+html.font-lg .qs-empty-lead { font-size: 15px; }
+html.font-lg .info-fb-item strong { font-size: 16px; }
+html.font-lg .info-fb-meta { font-size: 13.5px; }
+html.font-lg .info-fb-go { font-size: 14px; }
+/* v25-font-lg:auto:end */

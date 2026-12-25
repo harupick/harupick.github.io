@@ -14,9 +14,9 @@
       "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
       "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
     ],
-    "count": 43
+    "count": 53
   },
-  "count": 43,
+  "count": 53,
   "order": [
     "candle-comet",
     "moodlight-hp",
@@ -60,7 +60,17 @@
     "tablemat-alljun-pvc-60x60",
     "tablemat-clean-thermal-70x130",
     "candle-cocodor-tealight-50",
-    "balloon-lifegraphy-stick-200"
+    "balloon-lifegraphy-stick-200",
+    "mattresscover-benebedding-soft-waterproof",
+    "pillow-nemoline-zipper-cloud",
+    "bedpad-amante-newdays-beige",
+    "pillow-marcellin-allershield-white",
+    "curtain-homenest-blackout-3layer-1plus1",
+    "curtain-shezhome-trudy-blackout",
+    "topper-lapomme-nordic-fleece-gray",
+    "duvetcover-lapomme-nordic-hotel-beige",
+    "bodypillow-jouni-momodog-long-blue",
+    "ceilinglight-laiton-led-50w"
   ],
   "items": [
     {
@@ -2490,6 +2500,597 @@
       ],
       "productId": "7440305311",
       "itemId": "20065429717"
+    },
+    {
+      "id": "mattresscover-benebedding-soft-waterproof",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "베네베딩 소프트 방수 매트리스 커버 밴드형",
+      "brand": "베네베딩",
+      "price": 6350,
+      "priceText": "6,350원",
+      "unitPrice": "밴드형 · 방수 커버",
+      "reviews": 25110,
+      "fit": "매트리스에 밴드로 고정해 오염을 막는 베네베딩 소프트 방수 매트리스 커버예요.",
+      "con": "단점: 매트리스 두께에 맞는지 확인 필요 · 패스: 누빔 패드를 원하면",
+      "link": "https://link.coupang.com/a/jLjDfpkmXY",
+      "img": "img/mattresscover-benebedding-soft-waterproof.jpg",
+      "imgUrl": "https://harupick.github.io/img/mattresscover-benebedding-soft-waterproof.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "매트리스커버",
+        "베네베딩",
+        "방수"
+      ],
+      "band": "low",
+      "search": "베네베딩 소프트 방수 매트리스 커버 밴드형",
+      "meta": "리뷰 25,110개 · 밴드형 · 방수 커버 · 로켓배송 · 12/25 기준",
+      "imgAlt": "베네베딩 소프트 방수 매트리스 커버",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjDfpkmXY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4605032130",
+      "itemId": "5684580580"
+    },
+    {
+      "id": "pillow-nemoline-zipper-cloud",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "네모라인 국내생산 지퍼형 구름베개솜, 1개",
+      "brand": "네모라인",
+      "price": 8420,
+      "priceText": "8,420원",
+      "unitPrice": "지퍼형 · 1개",
+      "reviews": 14538,
+      "fit": "지퍼로 솜을 넣고 빼기 편한 네모라인 국내생산 구름베개솜 한 개예요.",
+      "con": "단점: 1개라 베개 짝을 맞추려면 두 개를 사야 함 · 패스: 2개 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLjD0cXceO",
+      "img": "img/pillow-nemoline-zipper-cloud.jpg",
+      "imgUrl": "https://harupick.github.io/img/pillow-nemoline-zipper-cloud.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "베개솜",
+        "네모라인",
+        "지퍼형"
+      ],
+      "band": "low",
+      "search": "네모라인 국내생산 지퍼형 구름베개솜",
+      "meta": "리뷰 14,538개 · 지퍼형 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "네모라인 지퍼형 구름베개솜",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjD0cXceO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "15254580",
+      "itemId": "18866415570"
+    },
+    {
+      "id": "bedpad-amante-newdays-beige",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 베이지",
+      "brand": "아망떼",
+      "price": 27450,
+      "priceText": "27,450원",
+      "unitPrice": "베이지 · 침대패드",
+      "reviews": 6199,
+      "fit": "먼지가 덜 나고 소리가 적다는 아망떼 뉴데이즈 침대패드 베이지 색상이에요.",
+      "con": "단점: 침대 사이즈에 맞게 골라야 함 · 패스: 고정밴드형을 원하면",
+      "link": "https://link.coupang.com/a/jLjEPSZ6PI",
+      "img": "img/bedpad-amante-newdays-beige.jpg",
+      "imgUrl": "https://harupick.github.io/img/bedpad-amante-newdays-beige.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "침대패드",
+        "아망떼",
+        "베이지"
+      ],
+      "band": "mid",
+      "search": "아망떼 뉴데이즈 먼지없는 무소음 침대패드 베이지",
+      "meta": "리뷰 6,199개 · 베이지 · 침대패드 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아망떼 뉴데이즈 무소음 침대패드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjEPSZ6PI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7077720988",
+      "itemId": "15933985755"
+    },
+    {
+      "id": "pillow-marcellin-allershield-white",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "마르셀린 알러쉴드 베이직 베개솜, 화이트, 1개",
+      "brand": "마르셀린",
+      "price": 14260,
+      "priceText": "14,260원",
+      "unitPrice": "화이트 · 1개",
+      "reviews": 4184,
+      "fit": "알러지 차단을 내세운 마르셀린 알러쉴드 베이직 베개솜 화이트 한 개예요.",
+      "con": "단점: 1개라 여분으로 쓰려면 두 개가 필요 · 패스: 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLjFGfEc7o",
+      "img": "img/pillow-marcellin-allershield-white.jpg",
+      "imgUrl": "https://harupick.github.io/img/pillow-marcellin-allershield-white.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "베개솜",
+        "마르셀린",
+        "화이트"
+      ],
+      "band": "low",
+      "search": "마르셀린 알러쉴드 베이직 베개솜 화이트",
+      "meta": "리뷰 4,184개 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "마르셀린 알러쉴드 베이직 베개솜",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjFGfEc7o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8490557174",
+      "itemId": "3613182349"
+    },
+    {
+      "id": "curtain-homenest-blackout-3layer-1plus1",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "1+1 HOMEY NEST 완벽 빛차단 3중직 단열 방풍 암막커튼 거실 커텐 아일렛형",
+      "brand": "HOMEY NEST",
+      "price": 20270,
+      "priceText": "20,270원",
+      "unitPrice": "3중직 · 1+1 아일렛형",
+      "reviews": 10538,
+      "fit": "빛을 차단하고 바람도 막아 주는 HOMEY NEST 3중직 암막커튼을 1+1로 주는 아일렛형이에요.",
+      "con": "단점: 아일렛형이라 커튼봉이 있어야 함 · 패스: 도넛형 커튼을 원하면",
+      "link": "https://link.coupang.com/a/jLjGvz37wi",
+      "img": "img/curtain-homenest-blackout-3layer-1plus1.jpg",
+      "imgUrl": "https://harupick.github.io/img/curtain-homenest-blackout-3layer-1plus1.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "암막커튼",
+        "HOMEY NEST",
+        "1+1"
+      ],
+      "band": "mid",
+      "search": "HOMEY NEST 3중직 단열 방풍 암막커튼 1+1 아일렛형",
+      "meta": "리뷰 10,538개 · 3중직 · 1+1 아일렛형 · 로켓배송 · 12/25 기준",
+      "imgAlt": "HOMEY NEST 3중직 암막커튼 1+1",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjGvz37wi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8729454920",
+      "itemId": "25363114689"
+    },
+    {
+      "id": "curtain-shezhome-trudy-blackout",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "쉬즈홈 트루디 아일렛 암막 커튼 1p",
+      "brand": "쉬즈홈",
+      "price": 12510,
+      "priceText": "12,510원",
+      "unitPrice": "아일렛형 · 1p",
+      "reviews": 6305,
+      "fit": "한 장씩 사서 창문에 다는 쉬즈홈 트루디 아일렛 암막커튼 1p예요.",
+      "con": "단점: 한 장만 들었으니 창문 폭에 맞게 두 장 이상 필요 · 패스: 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLjHd5Bcqa",
+      "img": "img/curtain-shezhome-trudy-blackout.jpg",
+      "imgUrl": "https://harupick.github.io/img/curtain-shezhome-trudy-blackout.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "암막커튼",
+        "쉬즈홈",
+        "1p"
+      ],
+      "band": "low",
+      "search": "쉬즈홈 트루디 아일렛 암막 커튼 1p",
+      "meta": "리뷰 6,305개 · 아일렛형 · 1p · 로켓배송 · 12/25 기준",
+      "imgAlt": "쉬즈홈 트루디 아일렛 암막 커튼",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjHd5Bcqa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "33352487",
+      "itemId": "161424297"
+    },
+    {
+      "id": "topper-lapomme-nordic-fleece-gray",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "라뽐므 노르빅 극세사 겨울 토퍼, 애쉬 그레이",
+      "brand": "라뽐므",
+      "price": 33800,
+      "priceText": "33,800원",
+      "unitPrice": "극세사 · 애쉬 그레이",
+      "reviews": 5390,
+      "fit": "겨울에 침대 위에 깔아 보온을 더하는 라뽐므 노르빅 극세사 토퍼 애쉬 그레이예요.",
+      "con": "단점: 겨울용이라 여름엔 덥고 두께감이 있음 · 패스: 사계절용을 원하면",
+      "link": "https://link.coupang.com/a/jLjH3zKjJs",
+      "img": "img/topper-lapomme-nordic-fleece-gray.jpg",
+      "imgUrl": "https://harupick.github.io/img/topper-lapomme-nordic-fleece-gray.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "토퍼",
+        "라뽐므",
+        "극세사"
+      ],
+      "band": "mid",
+      "search": "라뽐므 노르빅 극세사 겨울 토퍼 애쉬 그레이",
+      "meta": "리뷰 5,390개 · 극세사 · 애쉬 그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "라뽐므 노르빅 극세사 겨울 토퍼",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjH3zKjJs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1421464898",
+      "itemId": "13252489327"
+    },
+    {
+      "id": "duvetcover-lapomme-nordic-hotel-beige",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "라뽐므 노르빅 호텔식 이불커버, 카멜베이지",
+      "brand": "라뽐므",
+      "price": 20550,
+      "priceText": "20,550원",
+      "unitPrice": "카멜베이지 · 이불커버",
+      "reviews": 5444,
+      "fit": "호텔 침구처럼 차분한 카멜베이지 색으로 나온 라뽐므 노르빅 이불커버예요.",
+      "con": "단점: 이불솜은 따로 있어야 함 · 패스: 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLjINmZbSm",
+      "img": "img/duvetcover-lapomme-nordic-hotel-beige.jpg",
+      "imgUrl": "https://harupick.github.io/img/duvetcover-lapomme-nordic-hotel-beige.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "이불커버",
+        "라뽐므",
+        "카멜베이지"
+      ],
+      "band": "mid",
+      "search": "라뽐므 노르빅 호텔식 이불커버 카멜베이지",
+      "meta": "리뷰 5,444개 · 카멜베이지 · 이불커버 · 로켓배송 · 12/25 기준",
+      "imgAlt": "라뽐므 노르빅 호텔식 이불커버",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjINmZbSm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7677596980",
+      "itemId": "22085773615"
+    },
+    {
+      "id": "bodypillow-jouni-momodog-long-blue",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "조우니 모모독 롱 바디필로우, 블루",
+      "brand": "조우니",
+      "price": 21740,
+      "priceText": "21,740원",
+      "unitPrice": "롱 · 블루",
+      "reviews": 1672,
+      "fit": "길게 안고 자는 조우니 모모독 롱 바디필로우 블루 색상이에요.",
+      "con": "단점: 길어서 침대 폭을 많이 차지함 · 패스: 작은 쿠션을 원하면",
+      "link": "https://link.coupang.com/a/jLjJxMSZ08",
+      "img": "img/bodypillow-jouni-momodog-long-blue.jpg",
+      "imgUrl": "https://harupick.github.io/img/bodypillow-jouni-momodog-long-blue.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바디필로우",
+        "조우니",
+        "블루"
+      ],
+      "band": "mid",
+      "search": "조우니 모모독 롱 바디필로우 블루",
+      "meta": "리뷰 1,672개 · 롱 · 블루 · 로켓배송 · 12/25 기준",
+      "imgAlt": "조우니 모모독 롱 바디필로우",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjJxMSZ08",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1414547072",
+      "itemId": "2451153934"
+    },
+    {
+      "id": "ceilinglight-laiton-led-50w",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "라이톤 LED 일자 천장등 등기구 50W, 주광색",
+      "brand": "라이톤",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "50W · 주광색",
+      "reviews": 3523,
+      "fit": "방 천장에 바로 다는 라이톤 LED 일자 천장등 등기구 50W 주광색이에요.",
+      "con": "단점: 전선 연결이 필요해 설치가 번거로움 · 패스: 스탠드 조명을 원하면",
+      "link": "https://link.coupang.com/a/jLjKjzXPmm",
+      "img": "img/ceilinglight-laiton-led-50w.jpg",
+      "imgUrl": "https://harupick.github.io/img/ceilinglight-laiton-led-50w.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "천장등",
+        "라이톤",
+        "50W"
+      ],
+      "band": "low",
+      "search": "라이톤 LED 일자 천장등 등기구 50W 주광색",
+      "meta": "리뷰 3,523개 · 50W · 주광색 · 로켓배송 · 12/25 기준",
+      "imgAlt": "라이톤 LED 일자 천장등 50W",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjKjzXPmm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6658614353",
+      "itemId": "15279226351"
     }
   ]
 }

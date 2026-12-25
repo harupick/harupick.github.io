@@ -14,9 +14,9 @@
       "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
       "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
     ],
-    "count": 41
+    "count": 53
   },
-  "count": 41,
+  "count": 53,
   "order": [
     "lantern-kometh",
     "charger-sinjimoru",
@@ -58,7 +58,19 @@
     "goggles-oklens-q350",
     "helmet-wheelus-wh90-mint",
     "headband-fila-white",
-    "kickboard-21st-newpainting-black"
+    "kickboard-21st-newpainting-black",
+    "sinker-monkcross-drop-egg-5",
+    "golfball-asics-hexagon2-park-5",
+    "golfcover-circledesign-iron-10-2",
+    "bikebell-sans-helmet-duck-a91-3",
+    "airmat-intex-durabim-basic",
+    "tarp-davrec-waterproof-sheet",
+    "coolerbag-estebanhof-waterproof-27l",
+    "runningbelt-smallishop-waterproof",
+    "wiper-daboni-hybrid-2p",
+    "glasscoating-glossbro-rainshield-4",
+    "antifreeze-bullsone-ready-1l-15",
+    "carfilter-filterforyou-blue-cfub005"
   ],
   "items": [
     {
@@ -2357,6 +2369,719 @@
       ],
       "productId": "181204088",
       "itemId": "518767941"
+    },
+    {
+      "id": "sinker-monkcross-drop-egg-5",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "몽크로스 딤플 에기프리 A타입 물방울 야광 봉돌 쭈꾸미 갑오징어, 1개입, 5개",
+      "brand": "몽크로스",
+      "price": 8500,
+      "priceText": "8,500원",
+      "unitPrice": "1개입 × 5개 · 1개입당 1,700원",
+      "reviews": 1709,
+      "fit": "쭈꾸미·갑오징어 낚시에 쓰는 몽크로스 물방울형 야광 봉돌 에기프리 5개 묶음이에요.",
+      "con": "단점: 5개라 자주 잃어버리면 금방 없어짐 · 패스: 10개입 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLip8kODO8",
+      "img": "img/sinker-monkcross-drop-egg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/sinker-monkcross-drop-egg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "봉돌",
+        "낚시",
+        "야광",
+        "몽크로스"
+      ],
+      "band": "low",
+      "search": "몽크로스 딤플 에기프리 물방울 야광 봉돌 5개",
+      "meta": "리뷰 1,709개 · 1개입 × 5개 · 1개입당 1,700원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몽크로스 야광 봉돌",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLip8kODO8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping"
+      ],
+      "productId": "6746275698",
+      "itemId": "20562212719"
+    },
+    {
+      "id": "golfball-asics-hexagon2-park-5",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "아식스 헥사곤2 하이파워 파크 골프공 4피스 X-LABO, 5개, 1개입, 핑크",
+      "brand": "아식스",
+      "price": 106250,
+      "priceText": "106,250원",
+      "unitPrice": "5개 · 1구당 21,250원",
+      "reviews": 1539,
+      "fit": "파크골프에서 비거리를 챙기는 아식스 헥사곤2 하이파워 4피스 골프공 X-LABO 5개 묶음이에요.",
+      "con": "단점: 4피스 공이라 일반 파크골프공보다 가격대가 높음 · 패스: 저렴한 2피스 공을 원하면",
+      "link": "https://link.coupang.com/a/jLiqZwXJC0",
+      "img": "img/golfball-asics-hexagon2-park-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/golfball-asics-hexagon2-park-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "파크골프",
+        "골프공",
+        "아식스",
+        "핑크"
+      ],
+      "band": "high",
+      "search": "아식스 헥사곤2 하이파워 파크 골프공 4피스 X-LABO 5개 핑크",
+      "meta": "리뷰 1,539개 · 5개 · 1구당 21,250원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아식스 파크 골프공",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiqZwXJC0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping"
+      ],
+      "productId": "7972400779",
+      "itemId": "29211702685"
+    },
+    {
+      "id": "golfcover-circledesign-iron-10-2",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "써클디자인골프 아이언 헤드 커버 10종 세트, 화이트, 2세트",
+      "brand": "써클디자인골프",
+      "price": 46280,
+      "priceText": "46,280원",
+      "unitPrice": "10종 세트 × 2세트 · 1세트당 23,140원",
+      "reviews": 1946,
+      "fit": "아이언 헤드를 깔끔하게 가려 주는 써클디자인골프 아이언 헤드 커버 10종 세트 화이트 2세트예요.",
+      "con": "단점: 2세트라 클럽이 10개 이하면 남음 · 패스: 1세트만 필요하면",
+      "link": "https://link.coupang.com/a/jLirPBAsKa",
+      "img": "img/golfcover-circledesign-iron-10-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/golfcover-circledesign-iron-10-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "골프",
+        "헤드커버",
+        "아이언",
+        "10종"
+      ],
+      "band": "mid",
+      "search": "써클디자인골프 아이언 헤드 커버 10종 세트 화이트 2세트",
+      "meta": "리뷰 1,946개 · 10종 세트 × 2세트 · 1세트당 23,140원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "써클디자인골프 아이언 헤드 커버",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLirPBAsKa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping"
+      ],
+      "productId": "1324005994",
+      "itemId": "29199825988"
+    },
+    {
+      "id": "bikebell-sans-helmet-duck-a91-3",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "삼에스 자전거용 헬멧 러버덕 라이트 벨 A91, 강아지, 3개",
+      "brand": "삼에스",
+      "price": 9010,
+      "priceText": "9,010원",
+      "unitPrice": "3개 · 1개당 3,003원",
+      "reviews": 1163,
+      "fit": "자전거 핸들에 달아 귀엽게 울리는 삼에스 헬멧 러버덕 라이트 벨 A91 강아지 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 자전거가 한 대면 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLisHqLflk",
+      "img": "img/bikebell-sans-helmet-duck-a91-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/bikebell-sans-helmet-duck-a91-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "자전거벨",
+        "삼에스",
+        "러버덕",
+        "3개"
+      ],
+      "band": "low",
+      "search": "삼에스 자전거용 헬멧 러버덕 라이트 벨 A91 강아지 3개",
+      "meta": "리뷰 1,163개 · 3개 · 1개당 3,003원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼에스 자전거 벨",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLisHqLflk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping"
+      ],
+      "productId": "8508594714",
+      "itemId": "29219401738"
+    },
+    {
+      "id": "airmat-intex-durabim-basic",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "인텍스 듀라빔 베이직 에어매트",
+      "brand": "인텍스",
+      "price": 22880,
+      "priceText": "22,880원",
+      "unitPrice": "듀라빔 베이직",
+      "reviews": 1647,
+      "fit": "캠핑이나 집에서 바닥에 깔아 쓰는 인텍스 듀라빔 베이직 에어매트예요.",
+      "con": "단점: 공기를 넣고 빼는 펌프가 따로 있어야 함 · 패스: 자충식 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLkaL7uSCy",
+      "img": "img/airmat-intex-durabim-basic.jpg",
+      "imgUrl": "https://harupick.github.io/img/airmat-intex-durabim-basic.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "에어매트",
+        "인텍스",
+        "캠핑"
+      ],
+      "band": "mid",
+      "search": "인텍스 듀라빔 베이직 에어매트",
+      "meta": "리뷰 1,647개 · 듀라빔 베이직 · 로켓배송 · 12/25 기준",
+      "imgAlt": "인텍스 듀라빔 베이직 에어매트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkaL7uSCy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8582731638",
+      "itemId": "2838242926"
+    },
+    {
+      "id": "tarp-davrec-waterproof-sheet",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "데이브렉 다용도 방수 타프시트",
+      "brand": "데이브렉",
+      "price": 16910,
+      "priceText": "16,910원",
+      "unitPrice": "방수 타프시트",
+      "reviews": 1598,
+      "fit": "캠핑에서 바닥이나 그늘을 만들 때 까는 데이브렉 다용도 방수 타프시트예요.",
+      "con": "단점: 고정용 팩·로프는 함께 챙겨야 함 · 패스: 사이즈가 큰 타프를 원하면",
+      "link": "https://link.coupang.com/a/jLkb3BwHiS",
+      "img": "img/tarp-davrec-waterproof-sheet.jpg",
+      "imgUrl": "https://harupick.github.io/img/tarp-davrec-waterproof-sheet.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "타프",
+        "데이브렉",
+        "방수"
+      ],
+      "band": "low",
+      "search": "데이브렉 다용도 방수 타프시트",
+      "meta": "리뷰 1,598개 · 방수 타프시트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "데이브렉 다용도 방수 타프시트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkb3BwHiS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "4961924516",
+      "itemId": "6574019534"
+    },
+    {
+      "id": "coolerbag-estebanhof-waterproof-27l",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "에스테반호프 방수 아이스 멀티포켓 쿨러백, 혼합색상, 27L",
+      "brand": "에스테반호프",
+      "price": 28350,
+      "priceText": "28,350원",
+      "unitPrice": "27L · 멀티포켓",
+      "reviews": 1312,
+      "fit": "음료와 식재료를 차갑게 담아 다니는 에스테반호프 방수 아이스 쿨러백 27L예요.",
+      "con": "단점: 27L라 들고 다니기엔 부피가 있음 · 패스: 소형 쿨러백을 원하면",
+      "link": "https://link.coupang.com/a/jLkc1gHcpE",
+      "img": "img/coolerbag-estebanhof-waterproof-27l.jpg",
+      "imgUrl": "https://harupick.github.io/img/coolerbag-estebanhof-waterproof-27l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿨러백",
+        "에스테반호프",
+        "27L"
+      ],
+      "band": "mid",
+      "search": "에스테반호프 방수 아이스 멀티포켓 쿨러백 27L",
+      "meta": "리뷰 1,312개 · 27L · 멀티포켓 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에스테반호프 방수 아이스 쿨러백 27L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkc1gHcpE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8035204035",
+      "itemId": "22479290566"
+    },
+    {
+      "id": "runningbelt-smallishop-waterproof",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "스몰리샵 방수 런닝가방 등산 스포츠 물병 힙색 러닝벨트",
+      "brand": "스몰리샵",
+      "price": 11500,
+      "priceText": "11,500원",
+      "unitPrice": "방수 힙색",
+      "reviews": 1582,
+      "fit": "물병과 소지품을 넣어 뛰는 스몰리샵 방수 러닝가방 힙색 러닝벨트예요.",
+      "con": "단점: 큰 물병은 들어가지 않을 수 있음 · 패스: 백팩형을 원하면",
+      "link": "https://link.coupang.com/a/jLkdSrD6c0",
+      "img": "img/runningbelt-smallishop-waterproof.jpg",
+      "imgUrl": "https://harupick.github.io/img/runningbelt-smallishop-waterproof.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "러닝벨트",
+        "스몰리샵",
+        "등산"
+      ],
+      "band": "low",
+      "search": "스몰리샵 방수 런닝가방 등산 스포츠 물병 힙색",
+      "meta": "리뷰 1,582개 · 방수 힙색 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스몰리샵 방수 러닝가방 힙색",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkdSrD6c0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8264879039",
+      "itemId": "23813443838"
+    },
+    {
+      "id": "wiper-daboni-hybrid-2p",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "다보니 하이브리드 와이퍼 2p, 컨텐츠 참조",
+      "brand": "다보니",
+      "price": 11520,
+      "priceText": "11,520원",
+      "unitPrice": "하이브리드 · 2p",
+      "reviews": 50007,
+      "fit": "비 오는 날 시야를 잡아 주는 다보니 하이브리드 와이퍼 2개 세트예요.",
+      "con": "단점: 차종별 사이즈를 주문 전에 확인해야 함 · 패스: 순정 와이퍼를 원하면",
+      "link": "https://link.coupang.com/a/jLkeD3vVvg",
+      "img": "img/wiper-daboni-hybrid-2p.jpg",
+      "imgUrl": "https://harupick.github.io/img/wiper-daboni-hybrid-2p.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "와이퍼",
+        "다보니",
+        "2p"
+      ],
+      "band": "low",
+      "search": "다보니 하이브리드 와이퍼 2p",
+      "meta": "리뷰 50,007개 · 하이브리드 · 2p · 로켓배송 · 12/25 기준",
+      "imgAlt": "다보니 하이브리드 와이퍼 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkeD3vVvg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "5828827791",
+      "itemId": "10080399617"
+    },
+    {
+      "id": "glasscoating-glossbro-rainshield-4",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "글로스브로 레인쉴드 유리발수코팅제, 500ml, 4개",
+      "brand": "글로스브로",
+      "price": 25920,
+      "priceText": "25,920원",
+      "unitPrice": "500ml×4 · 100ml당 1,296원",
+      "reviews": 9032,
+      "fit": "비가 와도 앞유리 물을 튕겨내는 글로스브로 레인쉴드 유리발수코팅제 500ml를 4개로 담은 구성이에요.",
+      "con": "단점: 바르는 작업이 번거롭고 4개라 남을 수 있음 · 패스: 한 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jLkfOVv1cO",
+      "img": "img/glasscoating-glossbro-rainshield-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/glasscoating-glossbro-rainshield-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "유리발수코팅",
+        "글로스브로",
+        "500ml×4"
+      ],
+      "band": "mid",
+      "search": "글로스브로 레인쉴드 유리발수코팅제 500ml 4개",
+      "meta": "리뷰 9,032개 · 500ml×4 · 100ml당 1,296원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "글로스브로 레인쉴드 유리발수코팅제 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkfOVv1cO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "71593819",
+      "itemId": "29197538199"
+    },
+    {
+      "id": "antifreeze-bullsone-ready-1l-15",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "불스원 사계절 물없이 바로쓰는 부동액 보충용, 15개, 1L",
+      "brand": "불스원",
+      "price": 95550,
+      "priceText": "95,550원",
+      "unitPrice": "1L×15 · 100ml당 637원",
+      "reviews": 14532,
+      "fit": "물 없이 바로 넣는 불스원 사계절 부동액 보충용을 1L 15개로 담은 구성이에요.",
+      "con": "단점: 15개 대용량이라 차고에 둘 공간이 필요 · 패스: 한 개만 필요하면",
+      "link": "https://link.coupang.com/a/jLkgXB8N2G",
+      "img": "img/antifreeze-bullsone-ready-1l-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/antifreeze-bullsone-ready-1l-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "부동액",
+        "불스원",
+        "1L×15"
+      ],
+      "band": "high",
+      "search": "불스원 사계절 물없이 바로쓰는 부동액 보충용 1L 15개",
+      "meta": "리뷰 14,532개 · 1L×15 · 100ml당 637원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불스원 사계절 부동액 보충용 1L 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkgXB8N2G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "7276600397",
+      "itemId": "29197618978"
+    },
+    {
+      "id": "carfilter-filterforyou-blue-cfub005",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "필터포유 블루 자동차 에어컨 필터, CFUB005, 1개",
+      "brand": "필터포유",
+      "price": 5500,
+      "priceText": "5,500원",
+      "unitPrice": "CFUB005 · 1개",
+      "reviews": 9588,
+      "fit": "차량 에어컨에서 들어오는 먼지를 거르는 필터포유 블루 자동차 에어컨 필터 CFUB005예요.",
+      "con": "단점: 차종·연식에 맞는 규격을 확인해야 함 · 패스: 활성탄 필터를 원하면",
+      "link": "https://link.coupang.com/a/jLkhRimhZk",
+      "img": "img/carfilter-filterforyou-blue-cfub005.jpg",
+      "imgUrl": "https://harupick.github.io/img/carfilter-filterforyou-blue-cfub005.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "자동차에어컨필터",
+        "필터포유",
+        "CFUB005"
+      ],
+      "band": "low",
+      "search": "필터포유 블루 자동차 에어컨 필터 CFUB005",
+      "meta": "리뷰 9,588개 · CFUB005 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필터포유 블루 자동차 에어컨 필터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLkhRimhZk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "8350706623",
+      "itemId": "21495503154"
     }
   ]
 }

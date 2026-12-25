@@ -14,9 +14,9 @@
       "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
       "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
     ],
-    "count": 41
+    "count": 51
   },
-  "count": 41,
+  "count": 51,
   "order": [
     "wipes-magicbright",
     "detergent-touch",
@@ -58,7 +58,17 @@
     "kitchentowel-comet-140-24x5",
     "gloves-gibone-clean-5",
     "straw-slidestraw-reusable-6",
-    "kitchentowel-kleenex-master-5"
+    "kitchentowel-kleenex-master-5",
+    "wrap-glad-magic-43m-24",
+    "kitchentowel-monariza-natureblanc-96",
+    "foil-sama-ecook-30m-30",
+    "plate-lottecharm-eco-18-100-10",
+    "softener-downy-indoor-freshclean-5",
+    "softener-pigeon-indoor-mysticrain-refill-2",
+    "woolwash-woolshampoo-original-3l-2",
+    "softener-pigeon-regular-yellowmimosa-refill-4",
+    "detergent-atosafe-dustmite-25l-4",
+    "softener-snuggle-huggablecotton-4l"
   ],
   "items": [
     {
@@ -2416,6 +2426,612 @@
       ],
       "productId": "9349522627",
       "itemId": "28018514463"
+    },
+    {
+      "id": "wrap-glad-magic-43m-24",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "글래드 매직랩, 43.4m, 24개",
+      "brand": "글래드",
+      "price": 184170,
+      "priceText": "184,170원",
+      "unitPrice": "43.4m × 24개 · 1m당 177원",
+      "reviews": 39633,
+      "fit": "주방에서 매일 쓰는 글래드 매직랩 43.4m 24개 한 박스예요.",
+      "con": "단점: 24개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLizKxo7Ai",
+      "img": "img/wrap-glad-magic-43m-24.jpg",
+      "imgUrl": "https://harupick.github.io/img/wrap-glad-magic-43m-24.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "랩",
+        "글래드",
+        "매직랩",
+        "24개"
+      ],
+      "band": "high",
+      "search": "글래드 매직랩 43.4m 24개",
+      "meta": "리뷰 39,633개 · 43.4m × 24개 · 1m당 177원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "글래드 매직랩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLizKxo7Ai",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7281521260",
+      "itemId": "29395599045"
+    },
+    {
+      "id": "kitchentowel-monariza-natureblanc-96",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "모나리자 네이처블랑 에어볼 키친타올, 150매, 96개",
+      "brand": "모나리자",
+      "price": 76320,
+      "priceText": "76,320원",
+      "unitPrice": "150매 × 96개 · 10매당 53원",
+      "reviews": 11871,
+      "fit": "흡수력 좋은 에어볼 키친타올을 대용량으로 챙기는 모나리자 네이처블랑 150매 96개 한 박스예요.",
+      "con": "단점: 96개 대량이라 보관 공간이 꽤 필요함 · 패스: 10~20개만 필요하면",
+      "link": "https://link.coupang.com/a/jLiAwQfFjE",
+      "img": "img/kitchentowel-monariza-natureblanc-96.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-monariza-natureblanc-96.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타올",
+        "모나리자",
+        "네이처블랑",
+        "96개"
+      ],
+      "band": "high",
+      "search": "모나리자 네이처블랑 에어볼 키친타올 150매 96개",
+      "meta": "리뷰 11,871개 · 150매 × 96개 · 10매당 53원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모나리자 네이처블랑 키친타올",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiAwQfFjE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5057820147",
+      "itemId": "29305192891"
+    },
+    {
+      "id": "foil-sama-ecook-30m-30",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "삼아삭스호일 e 쿠킹호일, 30m, 30개",
+      "brand": "삼아삭스호일",
+      "price": 125050,
+      "priceText": "125,050원",
+      "unitPrice": "30m × 30개 · 1m당 139원",
+      "reviews": 9697,
+      "fit": "에어프라이어·오븐 요리에 두루 쓰는 삼아삭스호일 e 쿠킹호일 30m 30개 묶음이에요.",
+      "con": "단점: 30개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLiBhSl2dM",
+      "img": "img/foil-sama-ecook-30m-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/foil-sama-ecook-30m-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿠킹호일",
+        "삼아",
+        "30m×30"
+      ],
+      "band": "high",
+      "search": "삼아삭스호일 e 쿠킹호일 30m 30개",
+      "meta": "리뷰 9,697개 · 30m × 30개 · 1m당 139원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼아삭스호일 쿠킹호일",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiBhSl2dM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7463423701",
+      "itemId": "25385479743"
+    },
+    {
+      "id": "plate-lottecharm-eco-18-100-10",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm, 100개, 10개입",
+      "brand": "롯데이라이프",
+      "price": 59850,
+      "priceText": "59,850원",
+      "unitPrice": "18cm × 100개 × 10개입 · 1개입당 60원",
+      "reviews": 5135,
+      "fit": "손님·파티 음식을 한 번에 담는 롯데이라이프 착한 위생접시 18cm 100개 10개입이에요.",
+      "con": "단점: 1,000매 대량이라 보관 공간이 필요함 · 패스: 100매만 필요하면",
+      "link": "https://link.coupang.com/a/jLiB4qIFOK",
+      "img": "img/plate-lottecharm-eco-18-100-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/plate-lottecharm-eco-18-100-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "위생접시",
+        "롯데이라이프",
+        "18cm",
+        "1000매"
+      ],
+      "band": "mid",
+      "search": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm 100개 10개입",
+      "meta": "리뷰 5,135개 · 18cm × 100개 × 10개입 · 1개입당 60원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롯데이라이프 위생접시",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiB4qIFOK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8462767323",
+      "itemId": "29304626204"
+    },
+    {
+      "id": "softener-downy-indoor-freshclean-5",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1L, 5개",
+      "brand": "다우니",
+      "price": 28370,
+      "priceText": "28,370원",
+      "unitPrice": "1L×5 · 100ml당 567원",
+      "reviews": 259377,
+      "fit": "실내에서 말려도 냄새가 덜 나게 돕는 다우니 실내건조 초고농축 섬유유연제 프레시 클린 1L 5개 구성이에요.",
+      "con": "단점: 5통 대용량이라 보관 공간이 필요 · 패스: 한 통만 사려면",
+      "link": "https://link.coupang.com/a/jLjyAwRTiu",
+      "img": "img/softener-downy-indoor-freshclean-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy-indoor-freshclean-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "다우니",
+        "1L×5"
+      ],
+      "band": "mid",
+      "search": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 1L 5개",
+      "meta": "리뷰 259,377개 · 1L×5 · 100ml당 567원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "다우니 실내건조 섬유유연제 1L 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjyAwRTiu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8938973449",
+      "itemId": "15502979975"
+    },
+    {
+      "id": "softener-pigeon-indoor-mysticrain-refill-2",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필, 2.3L, 2개",
+      "brand": "피죤",
+      "price": 15300,
+      "priceText": "15,300원",
+      "unitPrice": "2.3L×2 · 100ml당 333원",
+      "reviews": 31561,
+      "fit": "실내에서 말려도 냄새를 잡아 주는 피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필 2.3L 두 개 구성이에요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jLjzoDJ87o",
+      "img": "img/softener-pigeon-indoor-mysticrain-refill-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-indoor-mysticrain-refill-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "피죤",
+        "2.3L×2"
+      ],
+      "band": "low",
+      "search": "피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필 2.3L 2개",
+      "meta": "리뷰 31,561개 · 2.3L×2 · 100ml당 333원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 실내건조 시그니처 섬유유연제 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjzoDJ87o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7614328459",
+      "itemId": "23009438848"
+    },
+    {
+      "id": "woolwash-woolshampoo-original-3l-2",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "울샴푸 오리지널 본품, 3L, 2개",
+      "brand": "울샴푸",
+      "price": 16210,
+      "priceText": "16,210원",
+      "unitPrice": "3L×2 · 100ml당 270원",
+      "reviews": 114969,
+      "fit": "울·니트처럼 물빨래가 조심스러운 옷을 위한 울샴푸 오리지널 본품 3L를 2개로 담은 구성이에요.",
+      "con": "단점: 2통이라 보관 공간이 필요 · 패스: 한 통만 필요하면",
+      "link": "https://link.coupang.com/a/jLjz7HZryu",
+      "img": "img/woolwash-woolshampoo-original-3l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/woolwash-woolshampoo-original-3l-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "울샴푸",
+        "세탁세제",
+        "3L×2"
+      ],
+      "band": "low",
+      "search": "울샴푸 오리지널 본품 3L 2개",
+      "meta": "리뷰 114,969개 · 3L×2 · 100ml당 270원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "울샴푸 오리지널 본품 3L 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjz7HZryu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7199000913",
+      "itemId": "8735591855"
+    },
+    {
+      "id": "softener-pigeon-regular-yellowmimosa-refill-4",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "피죤 레귤러 섬유유연제 옐로미모사 리필, 2.3L, 4개",
+      "brand": "피죤",
+      "price": 13020,
+      "priceText": "13,020원",
+      "unitPrice": "2.3L×4 · 100ml당 142원",
+      "reviews": 95178,
+      "fit": "옐로미모사 향의 피죤 레귤러 섬유유연제를 2.3L 리필 네 개로 담아 오래 쓰는 구성이에요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jLjATi6jKu",
+      "img": "img/softener-pigeon-regular-yellowmimosa-refill-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-regular-yellowmimosa-refill-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "피죤",
+        "2.3L×4"
+      ],
+      "band": "low",
+      "search": "피죤 레귤러 섬유유연제 옐로미모사 리필 2.3L 4개",
+      "meta": "리뷰 95,178개 · 2.3L×4 · 100ml당 142원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 레귤러 섬유유연제 옐로미모사 리필 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjATi6jKu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4770948776",
+      "itemId": "18039152370"
+    },
+    {
+      "id": "detergent-atosafe-dustmite-25l-4",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
+      "brand": "아토세이프",
+      "price": 17910,
+      "priceText": "17,910원",
+      "unitPrice": "2.5L×4 · 100ml당 179원",
+      "reviews": 72018,
+      "fit": "집먼지 진드기 제거를 내세운 아토세이프 세탁 액상세제 본품 2.5L를 4개로 담은 구성이에요.",
+      "con": "단점: 4통 대용량이라 보관 공간이 필요 · 패스: 한 통만 사려면",
+      "link": "https://link.coupang.com/a/jLjBEGND2W",
+      "img": "img/detergent-atosafe-dustmite-25l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-atosafe-dustmite-25l-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "세탁세제",
+        "아토세이프",
+        "2.5L×4"
+      ],
+      "band": "low",
+      "search": "아토세이프 집먼지 진드기 세탁 액상세제 2.5L 4개",
+      "meta": "리뷰 72,018개 · 2.5L×4 · 100ml당 179원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아토세이프 집먼지 진드기 세탁세제 4통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjBEGND2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7150103173",
+      "itemId": "26533059491"
+    },
+    {
+      "id": "softener-snuggle-huggablecotton-4l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
+      "brand": "스너글",
+      "price": 16450,
+      "priceText": "16,450원",
+      "unitPrice": "4L · 100ml당 411원",
+      "reviews": 51791,
+      "fit": "허거블 코튼 향으로 널리 알려진 스너글 초고농축 섬유유연제 본품 4L 한 통이에요.",
+      "con": "단점: 4L 통이라 부피가 큼 · 패스: 리필·소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLjCsPR8xg",
+      "img": "img/softener-snuggle-huggablecotton-4l.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-snuggle-huggablecotton-4l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "스너글",
+        "4L"
+      ],
+      "band": "low",
+      "search": "스너글 초고농축 섬유유연제 허거블 코튼 4L",
+      "meta": "리뷰 51,791개 · 4L · 100ml당 411원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스너글 초고농축 섬유유연제 허거블 코튼 4L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjCsPR8xg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1703093047",
+      "itemId": "2898314993"
     }
   ]
 }

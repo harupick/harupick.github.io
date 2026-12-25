@@ -14,9 +14,9 @@
       "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
       "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
     ],
-    "count": 56
+    "count": 71
   },
-  "count": 56,
+  "count": 71,
   "order": [
     "hairdye-miseenscene-hellobubble-4",
     "shampoo-kerasys-perfume-980x15",
@@ -73,7 +73,22 @@
     "bodylotion-offon-keepcalm-2",
     "suncream-izanox-uvpro365-4",
     "haircolor-loreal-excellence-10",
-    "suncream-thefaceshop-power-6"
+    "suncream-thefaceshop-power-6",
+    "haircolor-syoss-oleo-3a-10",
+    "handsoap-ikekkut-refill-grape-6",
+    "handwash-kleenex-foam-lilac-4l-2",
+    "handsoap-ikekkut-grape-490-4",
+    "eyeliner-merge-slim-burgundy-10",
+    "shading-toocool-birodang-6",
+    "mascara-etude-curlfix-20",
+    "lashserum-etude-mylash-30",
+    "eyecream-ahc-premier-tightening-10",
+    "cleansingbalm-banila-cleanit-25-40",
+    "liner-toocool-smudging-5",
+    "gel-nail-yuki-color-2",
+    "suncream-cellfusion-toning-50",
+    "sunstick-kimjm-aloe-uv-20",
+    "mask-drg-red-blemish-10-2"
   ],
   "items": [
     {
@@ -3382,6 +3397,911 @@
       ],
       "productId": "9304102905",
       "itemId": "23951355350"
+    },
+    {
+      "id": "haircolor-syoss-oleo-3a-10",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "사이오스 올레오 크림 헤어 컬러 염모제, 3A노블애쉬, 10개",
+      "brand": "사이오스",
+      "price": 66500,
+      "priceText": "66,500원",
+      "unitPrice": "10개 · 1개당 6,650원",
+      "reviews": 64301,
+      "fit": "집에서 새치와 톤을 새로 정리하는 사이오스 올레오 크림 헤어 컬러 염모제 3A 노블애쉬 10개 묶음이에요.",
+      "con": "단점: 10개 묶음이라 다 쓰기 전에 남고 애쉬톤은 탈색 없이 잘 안 나올 수 있음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhnyH6xcO",
+      "img": "img/haircolor-syoss-oleo-3a-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-syoss-oleo-3a-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "염모제",
+        "사이오스",
+        "3A노블애쉬",
+        "10개"
+      ],
+      "band": "high",
+      "search": "사이오스 올레오 크림 헤어 컬러 염모제 3A노블애쉬 10개",
+      "meta": "리뷰 64,301개 · 10개 · 1개당 6,650원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "사이오스 올레오 염모제",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhnyH6xcO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "5079579477",
+      "itemId": "24152705015"
+    },
+    {
+      "id": "handsoap-ikekkut-refill-grape-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "아이깨끗해 항균 폼 핸드솝 리필형 청포도, 450ml, 6개",
+      "brand": "아이깨끗해",
+      "price": 14790,
+      "priceText": "14,790원",
+      "unitPrice": "450ml × 6개 · 100ml당 548원",
+      "reviews": 28306,
+      "fit": "주방·욕실 핸드솝을 리필해 채우는 아이깨끗해 항균 폼 핸드솝 리필형 청포도향 450ml 6개예요.",
+      "con": "단점: 6개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhs7CYjPE",
+      "img": "img/handsoap-ikekkut-refill-grape-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/handsoap-ikekkut-refill-grape-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핸드솝",
+        "리필",
+        "청포도",
+        "450ml×6"
+      ],
+      "band": "low",
+      "search": "아이깨끗해 항균 폼 핸드솝 리필형 청포도 450ml 6개",
+      "meta": "리뷰 28,306개 · 450ml × 6개 · 100ml당 548원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이깨끗해 핸드솝 리필 청포도",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhs7CYjPE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7156124521",
+      "itemId": "19143928068"
+    },
+    {
+      "id": "handwash-kleenex-foam-lilac-4l-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "크리넥스 폼솝 핸드워시 로즈라일락향, 4L, 2개",
+      "brand": "크리넥스",
+      "price": 23800,
+      "priceText": "23,800원",
+      "unitPrice": "4L × 2개 · 100ml당 298원",
+      "reviews": 15047,
+      "fit": "욕실·세면대에 대용량을 걸어 두고 쓰는 크리넥스 폼솝 핸드워시 로즈라일락향 4L 2개예요.",
+      "con": "단점: 8L 대량이라 리필 통에 나눠 담아야 함 · 패스: 500ml 소형을 원하면",
+      "link": "https://link.coupang.com/a/jLhtXEoiQK",
+      "img": "img/handwash-kleenex-foam-lilac-4l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/handwash-kleenex-foam-lilac-4l-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핸드워시",
+        "크리넥스",
+        "4L×2"
+      ],
+      "band": "mid",
+      "search": "크리넥스 폼솝 핸드워시 로즈라일락향 4L 2개",
+      "meta": "리뷰 15,047개 · 4L × 2개 · 100ml당 298원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크리넥스 폼솝 핸드워시",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhtXEoiQK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "78355715",
+      "itemId": "13738476193"
+    },
+    {
+      "id": "handsoap-ikekkut-grape-490-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "아이깨끗해 항균 폼 핸드솝 청포도향, 490ml, 4개",
+      "brand": "아이깨끗해",
+      "price": 16830,
+      "priceText": "16,830원",
+      "unitPrice": "490ml × 4개 · 100ml당 859원",
+      "reviews": 20837,
+      "fit": "펌프형으로 바로 쓰는 아이깨끗해 항균 폼 핸드솝 청포도향 490ml 4개 묶음이에요.",
+      "con": "단점: 4개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhuKUxzga",
+      "img": "img/handsoap-ikekkut-grape-490-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/handsoap-ikekkut-grape-490-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핸드솝",
+        "청포도",
+        "490ml×4"
+      ],
+      "band": "low",
+      "search": "아이깨끗해 항균 폼 핸드솝 청포도향 490ml 4개",
+      "meta": "리뷰 20,837개 · 490ml × 4개 · 100ml당 859원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이깨끗해 폼 핸드솝 청포도",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhuKUxzga",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6974245040",
+      "itemId": "21402561387"
+    },
+    {
+      "id": "eyeliner-merge-slim-burgundy-10",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "머지 더 퍼스트 슬림 젤 아이라이너 0.05g, GS5버건디베릴, 10개",
+      "brand": "머지",
+      "price": 42280,
+      "priceText": "42,280원",
+      "unitPrice": "10개 · 1개당 4,228원",
+      "reviews": 34375,
+      "fit": "가을·겨울 음영에 어울리는 머지 더 퍼스트 슬림 젤 아이라이너 GS5 버건디베릴 10개 묶음이에요.",
+      "con": "단점: 10개 묶음이라 다 쓰기 전에 남을 수 있고 버건디 컬러는 데일리로 호불호가 갈림 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhvEDr5lQ",
+      "img": "img/eyeliner-merge-slim-burgundy-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-merge-slim-burgundy-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이라이너",
+        "머지",
+        "버건디",
+        "10개"
+      ],
+      "band": "mid",
+      "search": "머지 더 퍼스트 슬림 젤 아이라이너 GS5버건디베릴 10개",
+      "meta": "리뷰 34,375개 · 10개 · 1개당 4,228원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "머지 슬림 젤 아이라이너",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhvEDr5lQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "175264149",
+      "itemId": "19178674932"
+    },
+    {
+      "id": "shading-toocool-birodang-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "투쿨포스쿨 아트클래스 바이로댕 쉐딩 엑스퍼트 9.5g + 듀얼 컨투어 브러쉬, 1.5호 뉴트럴, 6개",
+      "brand": "투쿨포스쿨",
+      "price": 62400,
+      "priceText": "62,400원",
+      "unitPrice": "9.5g + 브러쉬 × 6개 · 1개당 10,400원",
+      "reviews": 25663,
+      "fit": "코·턱선을 자연스럽게 잡아 주는 투쿨포스쿨 아트클래스 바이로댕 쉐딩 엑스퍼트 1.5호 뉴트럴 6개예요.",
+      "con": "단점: 6개 묶음이라 보관 공간이 필요하고 1.5호 뉴트럴은 밝은 피부에 맞음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhwA7ODbE",
+      "img": "img/shading-toocool-birodang-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/shading-toocool-birodang-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쉐딩",
+        "투쿨포스쿨",
+        "바이로댕",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "투쿨포스쿨 바이로댕 쉐딩 엑스퍼트 1.5호 뉴트럴 6개",
+      "meta": "리뷰 25,663개 · 9.5g + 브러쉬 × 6개 · 1개당 10,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "투쿨포스쿨 바이로댕 쉐딩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhwA7ODbE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8138138921",
+      "itemId": "19171335937"
+    },
+    {
+      "id": "mascara-etude-curlfix-20",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "에뛰드 컬 픽스 마스카라 8g, 그레이브라운, 20개",
+      "brand": "에뛰드",
+      "price": 161390,
+      "priceText": "161,390원",
+      "unitPrice": "8g × 20개 · 1개당 8,070원",
+      "reviews": 21827,
+      "fit": "뷰러 없이도 컬이 오래 가는 에뛰드 컬 픽스 마스카라 그레이브라운 20개 묶음이에요.",
+      "con": "단점: 20개 대량이라 유통기한 안에 다 쓰기 어려움 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhxo5DLEa",
+      "img": "img/mascara-etude-curlfix-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/mascara-etude-curlfix-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "마스카라",
+        "에뛰드",
+        "그레이브라운",
+        "20개"
+      ],
+      "band": "high",
+      "search": "에뛰드 컬 픽스 마스카라 그레이브라운 20개",
+      "meta": "리뷰 21,827개 · 8g × 20개 · 1개당 8,070원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에뛰드 컬 픽스 마스카라",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhxo5DLEa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8159208464",
+      "itemId": "29599771124"
+    },
+    {
+      "id": "lashserum-etude-mylash-30",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제, 9g, 30개",
+      "brand": "에뛰드",
+      "price": 117000,
+      "priceText": "117,000원",
+      "unitPrice": "9g × 30개 · 1g당 433원",
+      "reviews": 25698,
+      "fit": "속눈썹에 영양을 주는 에뛰드 NEW 마이 래쉬 세럼 9g 30개 묶음이에요.",
+      "con": "단점: 30개 대량이라 개봉 후 빨리 쓰기 어렵고 효과는 개인차가 큼 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhycTauWa",
+      "img": "img/lashserum-etude-mylash-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/lashserum-etude-mylash-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "속눈썹세럼",
+        "에뛰드",
+        "9g×30"
+      ],
+      "band": "high",
+      "search": "에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제 30개",
+      "meta": "리뷰 25,698개 · 9g × 30개 · 1g당 433원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에뛰드 마이 래쉬 세럼",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhycTauWa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8059892463",
+      "itemId": "29589982328"
+    },
+    {
+      "id": "eyecream-ahc-premier-tightening-10",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "AHC 프리미어 라인 타이트닝 앰플 인 아이크림, 60ml, 10개",
+      "brand": "AHC",
+      "price": 122100,
+      "priceText": "122,100원",
+      "unitPrice": "60ml × 10개 · 10ml당 2,035원",
+      "reviews": 16861,
+      "fit": "눈가 탄력을 챙기는 AHC 프리미어 라인 타이트닝 앰플 인 아이크림 60ml 10개 묶음이에요.",
+      "con": "단점: 600ml 대량이라 다 쓰기 전에 남기 쉬움 · 패스: 1개를 원하면",
+      "link": "https://link.coupang.com/a/jLhy2yFzr2",
+      "img": "img/eyecream-ahc-premier-tightening-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyecream-ahc-premier-tightening-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이크림",
+        "AHC",
+        "60ml×10"
+      ],
+      "band": "high",
+      "search": "AHC 프리미어 라인 타이트닝 앰플 인 아이크림 60ml 10개",
+      "meta": "리뷰 16,861개 · 60ml × 10개 · 10ml당 2,035원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "AHC 프리미어 아이크림",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhy2yFzr2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8656391267",
+      "itemId": "29193836787"
+    },
+    {
+      "id": "cleansingbalm-banila-cleanit-25-40",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "바닐라코 클린 잇 제로 포어 클래리파잉 클렌징 밤, 25ml, 40개",
+      "brand": "바닐라코",
+      "price": 171000,
+      "priceText": "171,000원",
+      "unitPrice": "25ml × 40개 · 10ml당 1,710원",
+      "reviews": 14518,
+      "fit": "메이크업을 부드럽게 녹여 내는 바닐라코 클린 잇 제로 포어 클래리파잉 클렌징 밤 25ml 40개예요.",
+      "con": "단점: 40개 대량이라 보관 공간이 필요하고 미니 사이즈라 금방 떨어짐 · 패스: 100ml 정품을 원하면",
+      "link": "https://link.coupang.com/a/jLhz1UrpAa",
+      "img": "img/cleansingbalm-banila-cleanit-25-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleansingbalm-banila-cleanit-25-40.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "클렌징밤",
+        "바닐라코",
+        "25ml×40"
+      ],
+      "band": "high",
+      "search": "바닐라코 클린 잇 제로 포어 클래리파잉 클렌징 밤 25ml 40개",
+      "meta": "리뷰 14,518개 · 25ml × 40개 · 10ml당 1,710원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바닐라코 클렌징 밤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhz1UrpAa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8785591427",
+      "itemId": "29199470908"
+    },
+    {
+      "id": "liner-toocool-smudging-5",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "투쿨포스쿨 아트클래스 스머징 트임 라이너 0.12g, 6호 더스크, 5개",
+      "brand": "투쿨포스쿨",
+      "price": 35950,
+      "priceText": "35,950원",
+      "unitPrice": "5개 · 1개당 7,190원",
+      "reviews": 13525,
+      "fit": "눈매를 또렷하게 잡아 주는 투쿨포스쿨 아트클래스 스머징 트임 라이너 6호 더스크 5개 묶음이에요.",
+      "con": "단점: 5개 묶음이라 보관 공간이 필요하고 6호 더스크는 어두운 톤이라 밝은 메이크업엔 무거움 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhAXaR6w8",
+      "img": "img/liner-toocool-smudging-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/liner-toocool-smudging-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "라이너",
+        "투쿨포스쿨",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "투쿨포스쿨 아트클래스 스머징 트임 라이너 6호 더스크 5개",
+      "meta": "리뷰 13,525개 · 5개 · 1개당 7,190원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "투쿨포스쿨 스머징 트임 라이너",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhAXaR6w8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8394537644",
+      "itemId": "23766093250"
+    },
+    {
+      "id": "gel-nail-yuki-color-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "유키 컬러젤, 178호 천사의속삭임, 2개",
+      "brand": "유키",
+      "price": 5940,
+      "priceText": "5,940원",
+      "unitPrice": "2개 · 1개당 2,970원",
+      "reviews": 12510,
+      "fit": "홈네일 초보도 바르기 쉬운 유키 컬러젤 178호 천사의속삭임 2개 묶음이에요.",
+      "con": "단점: 젤네일이라 UV 램프와 탑젤이 따로 필요함 · 패스: 일반 매니큐어를 원하면",
+      "link": "https://link.coupang.com/a/jLhBPLl3y8",
+      "img": "img/gel-nail-yuki-color-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/gel-nail-yuki-color-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "젤네일",
+        "유키",
+        "컬러젤",
+        "2개"
+      ],
+      "band": "low",
+      "search": "유키 컬러젤 178호 천사의속삭임 2개",
+      "meta": "리뷰 12,510개 · 2개 · 1개당 2,970원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "유키 컬러젤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhBPLl3y8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8213752859",
+      "itemId": "19530893104"
+    },
+    {
+      "id": "suncream-cellfusion-toning-50",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++, 50ml, 1개",
+      "brand": "셀퓨전씨",
+      "price": 12000,
+      "priceText": "12,000원",
+      "unitPrice": "50ml · 10ml당 2,400원",
+      "reviews": 7667,
+      "fit": "잡티와 칙칙한 톤을 함께 가려 주는 셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++ 50ml예요.",
+      "con": "단점: 톤업 성분이 있어 밤에는 세안을 꼼꼼히 해야 함 · 패스: 무색 선크림을 원하면",
+      "link": "https://link.coupang.com/a/jLhCHplSU0",
+      "img": "img/suncream-cellfusion-toning-50.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-cellfusion-toning-50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "셀퓨전씨",
+        "톤업",
+        "SPF50+"
+      ],
+      "band": "low",
+      "search": "셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++ 50ml",
+      "meta": "리뷰 7,667개 · 50ml · 10ml당 2,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "셀퓨전씨 잡티 토닝 썬스크린",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhCHplSU0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8609228498",
+      "itemId": "24968473009"
+    },
+    {
+      "id": "sunstick-kimjm-aloe-uv-20",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "김정문알로에 큐어 에어라이트 UV 쉴드 선스틱 SPF50+ PA++++, 20g, 1개",
+      "brand": "김정문알로에",
+      "price": 10150,
+      "priceText": "10,150원",
+      "unitPrice": "20g · 10g당 5,075원",
+      "reviews": 4910,
+      "fit": "손에 안 묻고 슬쩍 바르는 김정문알로에 큐어 에어라이트 UV 쉴드 선스틱 SPF50+ PA++++ 20g이에요.",
+      "con": "단점: 스틱형이라 얼굴 전체에 두껍게 바르기엔 양이 적음 · 패스: 대용량 선크림을 원하면",
+      "link": "https://link.coupang.com/a/jLhDxcNI4G",
+      "img": "img/sunstick-kimjm-aloe-uv-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunstick-kimjm-aloe-uv-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선스틱",
+        "김정문알로에",
+        "SPF50+"
+      ],
+      "band": "low",
+      "search": "김정문알로에 큐어 에어라이트 UV 쉴드 선스틱 20g",
+      "meta": "리뷰 4,910개 · 20g · 10g당 5,075원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "김정문알로에 선스틱",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhDxcNI4G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6595501571",
+      "itemId": "238075327"
+    },
+    {
+      "id": "mask-drg-red-blemish-10-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
+      "brand": "닥터지",
+      "price": 17640,
+      "priceText": "17,640원",
+      "unitPrice": "10개입 × 2개 · 1개당 882원",
+      "reviews": 5435,
+      "fit": "열감과 붉은기를 진정시키는 닥터지 레드 블레미쉬 쿨 수딩 마스크 10개입 2개 묶음이에요.",
+      "con": "단점: 20매라 보관 공간이 필요하고 쿨링감이 강해 민감한 피부는 테스트가 필요함 · 패스: 1개입을 원하면",
+      "link": "https://link.coupang.com/a/jLhEmNjCdU",
+      "img": "img/mask-drg-red-blemish-10-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/mask-drg-red-blemish-10-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "마스크팩",
+        "닥터지",
+        "진정",
+        "20매"
+      ],
+      "band": "low",
+      "search": "닥터지 레드 블레미쉬 쿨 수딩 마스크 10개입 2개",
+      "meta": "리뷰 5,435개 · 10개입 × 2개 · 1개당 882원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "닥터지 쿨 수딩 마스크",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhEmNjCdU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6842222561",
+      "itemId": "16523461251"
     }
   ]
 }

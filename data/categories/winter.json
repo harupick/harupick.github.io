@@ -17,9 +17,9 @@
       "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
       "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기·제습기는 물통 비움과 주기 세척이 필요해요."
     ],
-    "count": 20
+    "count": 30
   },
-  "count": 20,
+  "count": 30,
   "order": [
     "dehumidifier-duplex",
     "heater-seh",
@@ -40,7 +40,17 @@
     "mat-hanilplus-hip3000-large",
     "mat-hanilmedical-ondol-lancho-mini",
     "electricblanket-hanil-bear-single",
-    "carbonmat-caboni-largeking"
+    "carbonmat-caboni-largeking",
+    "hotpack-happyday-pocket-150g-100",
+    "hotpack-bulgomhousa-patch-50g-200",
+    "hotpack-bulgomhousa-insole-260-40",
+    "bubblewrap-tamsa-3layer-2",
+    "bubblewrap-scohov-nordic-55t",
+    "doorseal-baromunpungji-urethane-5",
+    "doorseal-saenghwaldohagi-5blade-6m",
+    "heatingtent-comet-onetouch",
+    "electricblanket-shinil-seb-h110cp",
+    "heater-haanheeh-p5000m"
   ],
   "items": [
     {
@@ -1223,6 +1233,600 @@
       ],
       "productId": "8280048108",
       "itemId": "23871089969"
+    },
+    {
+      "id": "hotpack-happyday-pocket-150g-100",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "해피데이 포켓용 대용량 핫팩 150g, 100개",
+      "brand": "해피데이",
+      "price": 43900,
+      "priceText": "43,900원",
+      "unitPrice": "150g×100 · 1개당 439원",
+      "reviews": 62910,
+      "fit": "한 겨울 내내 쓰기 좋게 해피데이 포켓용 핫팩 150g을 100개 대용량으로 담은 구성이에요.",
+      "con": "단점: 100개 대용량이라 보관 공간이 필요 · 패스: 몇 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jLi0UwpR6G",
+      "img": "img/hotpack-happyday-pocket-150g-100.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-happyday-pocket-150g-100.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핫팩",
+        "해피데이",
+        "150g×100"
+      ],
+      "band": "mid",
+      "search": "해피데이 포켓용 대용량 핫팩 150g 100개",
+      "meta": "리뷰 62,910개 · 150g×100 · 1개당 439원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "해피데이 포켓용 핫팩 150g 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi0UwpR6G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7746926863",
+      "itemId": "29198957259"
+    },
+    {
+      "id": "hotpack-bulgomhousa-patch-50g-200",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "불곰하사 파스형 쏘핫 붙이는 핫팩 50g, 200개",
+      "brand": "불곰하사",
+      "price": 33020,
+      "priceText": "33,020원",
+      "unitPrice": "50g×200 · 1개당 165원",
+      "reviews": 23926,
+      "fit": "옷 안쪽에 붙여 온기를 오래 유지하는 불곰하사 파스형 붙이는 핫팩 50g을 200개로 담은 구성이에요.",
+      "con": "단점: 200개 대용량이라 보관 공간이 큼 · 패스: 10~20개만 필요하면",
+      "link": "https://link.coupang.com/a/jLi1CVHL88",
+      "img": "img/hotpack-bulgomhousa-patch-50g-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-bulgomhousa-patch-50g-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "붙이는핫팩",
+        "불곰하사",
+        "50g×200"
+      ],
+      "band": "mid",
+      "search": "불곰하사 파스형 붙이는 핫팩 50g 200개",
+      "meta": "리뷰 23,926개 · 50g×200 · 1개당 165원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불곰하사 붙이는 핫팩 50g 200개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi1CVHL88",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9389565227",
+      "itemId": "22585553004"
+    },
+    {
+      "id": "hotpack-bulgomhousa-insole-260-40",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "불곰하사 깔창핫팩 260mm, 40개",
+      "brand": "불곰하사",
+      "price": 25320,
+      "priceText": "25,320원",
+      "unitPrice": "260mm×40 · 1개당 633원",
+      "reviews": 22869,
+      "fit": "신발 안에 깔아 발바닥을 데우는 불곰하사 깔창핫팩 260mm를 40개로 담은 구성이에요.",
+      "con": "단점: 260mm 한 사이즈라 발 크기에 맞는지 확인 필요 · 패스: 다른 사이즈를 원하면",
+      "link": "https://link.coupang.com/a/jLi3T8zMY0",
+      "img": "img/hotpack-bulgomhousa-insole-260-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-bulgomhousa-insole-260-40.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "깔창핫팩",
+        "불곰하사",
+        "260mm×40"
+      ],
+      "band": "mid",
+      "search": "불곰하사 깔창핫팩 260mm 40개",
+      "meta": "리뷰 22,869개 · 260mm×40 · 1개당 633원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불곰하사 깔창핫팩 260mm 40개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi3T8zMY0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9244208141",
+      "itemId": "22585558190"
+    },
+    {
+      "id": "bubblewrap-tamsa-3layer-2",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 2개",
+      "brand": "탐사",
+      "price": 18770,
+      "priceText": "18,770원",
+      "unitPrice": "3중 단열 · 2개",
+      "reviews": 26457,
+      "fit": "창문에 붙여 겨울 바깥 냉기를 막는 탐사 3중 단열 뽁뽁이 에어캡 무지 2개 구성이에요.",
+      "con": "단점: 붙일 창문 크기를 재서 재단해야 함 · 패스: 시트형 단열재를 원하면",
+      "link": "https://link.coupang.com/a/jLi4EueYlU",
+      "img": "img/bubblewrap-tamsa-3layer-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bubblewrap-tamsa-3layer-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "뽁뽁이",
+        "단열",
+        "2개"
+      ],
+      "band": "low",
+      "search": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지 2개",
+      "meta": "리뷰 26,457개 · 3중 단열 · 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "탐사 3중 단열 뽁뽁이 에어캡 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi4EueYlU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "320451654",
+      "itemId": "26842008009"
+    },
+    {
+      "id": "bubblewrap-scohov-nordic-55t",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "스코홈 북유럽 감성 뽁뽁이 5.5T, 슈퍼스타",
+      "brand": "스코홈",
+      "price": 18900,
+      "priceText": "18,900원",
+      "unitPrice": "2개 · 1개당 9,450원",
+      "reviews": 14154,
+      "fit": "북유럽 감성 패턴으로 창문을 꾸미며 단열하는 스코홈 뽁뽁이 5.5T 슈퍼스타 2개 구성이에요.",
+      "con": "단점: 2개라 넓은 창은 모자랄 수 있음 · 패스: 여러 개를 한 번에 원하면",
+      "link": "https://link.coupang.com/a/jLi5tqXdNQ",
+      "img": "img/bubblewrap-scohov-nordic-55t.jpg",
+      "imgUrl": "https://harupick.github.io/img/bubblewrap-scohov-nordic-55t.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "뽁뽁이",
+        "스코홈",
+        "5.5T"
+      ],
+      "band": "low",
+      "search": "스코홈 북유럽 감성 뽁뽁이 5.5T 슈퍼스타 2개",
+      "meta": "리뷰 14,154개 · 2개 · 1개당 9,450원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스코홈 북유럽 감성 뽁뽁이 5.5T",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi5tqXdNQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7778368",
+      "itemId": "34083182"
+    },
+    {
+      "id": "doorseal-baromunpungji-urethane-5",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "바로문풍지 사계절 우레탄 문풍지 9mm x 18mm x 3m, 5개",
+      "brand": "바로문풍지",
+      "price": 6080,
+      "priceText": "6,080원",
+      "unitPrice": "9mm×18mm×3m · 5개",
+      "reviews": 23899,
+      "fit": "문틈으로 드는 찬 바람을 막는 사계절 우레탄 문풍지를 3m 다섯 개로 담은 구성이에요.",
+      "con": "단점: 문틈 폭에 맞춰 재단해야 함 · 패스: 실리콘형 문풍지를 원하면",
+      "link": "https://link.coupang.com/a/jLi6kvNTTo",
+      "img": "img/doorseal-baromunpungji-urethane-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorseal-baromunpungji-urethane-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "문풍지",
+        "우레탄",
+        "5개"
+      ],
+      "band": "low",
+      "search": "바로문풍지 사계절 우레탄 문풍지 9mm 18mm 3m 5개",
+      "meta": "리뷰 23,899개 · 9mm×18mm×3m · 5개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바로문풍지 사계절 우레탄 문풍지 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi6kvNTTo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "24234528",
+      "itemId": "94383959"
+    },
+    {
+      "id": "doorseal-saenghwaldohagi-5blade-6m",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "생활더하기 5중날 투명 문풍지 6m 2P, 2세트",
+      "brand": "생활더하기",
+      "price": 8940,
+      "priceText": "8,940원",
+      "unitPrice": "6m×2P · 2세트",
+      "reviews": 22682,
+      "fit": "5중 구조 날개로 틈을 막는 생활더하기 투명 문풍지 6m 두 개입을 두 세트로 담은 구성이에요.",
+      "con": "단점: 접착면이 깨끗해야 잘 붙음 · 패스: 우레탄형을 원하면",
+      "link": "https://link.coupang.com/a/jLi7j8zjQy",
+      "img": "img/doorseal-saenghwaldohagi-5blade-6m.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorseal-saenghwaldohagi-5blade-6m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "문풍지",
+        "생활더하기",
+        "6m×2P"
+      ],
+      "band": "low",
+      "search": "생활더하기 5중날 투명 문풍지 6m 2P 2세트",
+      "meta": "리뷰 22,682개 · 6m×2P · 2세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "생활더하기 5중날 투명 문풍지 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi7j8zjQy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "3666590",
+      "itemId": "5536342406"
+    },
+    {
+      "id": "heatingtent-comet-onetouch",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "코멧 원터치 난방텐트 + 보관가방",
+      "brand": "코멧",
+      "price": 29990,
+      "priceText": "29,990원",
+      "unitPrice": "원터치 · 보관가방 포함",
+      "reviews": 9058,
+      "fit": "침대 위에 씌워 방 안 온기를 가두는 코멧 원터치 난방텐트와 보관가방 세트예요.",
+      "con": "단점: 침대 크기에 맞는지 확인해야 함 · 패스: 텐트형을 원치 않으면",
+      "link": "https://link.coupang.com/a/jLi8c4yeom",
+      "img": "img/heatingtent-comet-onetouch.jpg",
+      "imgUrl": "https://harupick.github.io/img/heatingtent-comet-onetouch.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "난방텐트",
+        "코멧",
+        "원터치"
+      ],
+      "band": "mid",
+      "search": "코멧 원터치 난방텐트 보관가방",
+      "meta": "리뷰 9,058개 · 원터치 · 보관가방 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 원터치 난방텐트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi8c4yeom",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2229091647",
+      "itemId": "3802998931"
+    },
+    {
+      "id": "electricblanket-shinil-seb-h110cp",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "신일 EMF 전기요 SEB-H110CP, 혼합색상, 싱글 (100 x 180 cm)",
+      "brand": "신일",
+      "price": 44900,
+      "priceText": "44,900원",
+      "unitPrice": "SEB-H110CP · 싱글 100×180cm",
+      "reviews": 3078,
+      "fit": "싱글 침대에 깔아 겨울밤을 데우는 신일 EMF 전기요 SEB-H110CP 100 x 180cm예요.",
+      "con": "단점: 싱글 사이즈라 큰 침대엔 작음 · 패스: 더블을 원하면",
+      "link": "https://link.coupang.com/a/jLi855BStE",
+      "img": "img/electricblanket-shinil-seb-h110cp.jpg",
+      "imgUrl": "https://harupick.github.io/img/electricblanket-shinil-seb-h110cp.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기요",
+        "신일",
+        "싱글"
+      ],
+      "band": "mid",
+      "search": "신일 EMF 전기요 SEB-H110CP 싱글",
+      "meta": "리뷰 3,078개 · SEB-H110CP · 싱글 100×180cm · 로켓배송 · 12/25 기준",
+      "imgAlt": "신일 EMF 전기요 SEB-H110CP",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi855BStE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2076600216",
+      "itemId": "3528286041"
+    },
+    {
+      "id": "heater-haanheeh-p5000m",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한경희생활과학 PTC 타워형 사무실 가정용 온풍기 전기히터, HAAN-P5000M, 화이트",
+      "brand": "한경희생활과학",
+      "price": 48900,
+      "priceText": "48,900원",
+      "unitPrice": "HAAN-P5000M · 화이트",
+      "reviews": 2116,
+      "fit": "타워형으로 책상 옆이나 방 한쪽을 데우는 한경희생활과학 PTC 온풍기 HAAN-P5000M 화이트예요.",
+      "con": "단점: 타워형이라 놓을 자리를 차지함 · 패스: 벽걸이·미니 히터를 원하면",
+      "link": "https://link.coupang.com/a/jLi9Uvf0RE",
+      "img": "img/heater-haanheeh-p5000m.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-haanheeh-p5000m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "온풍기",
+        "한경희",
+        "PTC"
+      ],
+      "band": "mid",
+      "search": "한경희생활과학 PTC 타워형 온풍기 HAAN-P5000M",
+      "meta": "리뷰 2,116개 · HAAN-P5000M · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한경희생활과학 PTC 타워형 온풍기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi9Uvf0RE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7645346287",
+      "itemId": "20327250097"
     }
   ]
 }

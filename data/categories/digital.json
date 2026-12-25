@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 60
+    "count": 68
   },
-  "count": 60,
+  "count": 68,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -77,7 +77,15 @@
     "keyboard-qsen-mk450-set",
     "keyboard-cox-ck01-red",
     "lanadapter-iptime-u1g",
-    "speaker-jbl-flip7-purple"
+    "speaker-jbl-flip7-purple",
+    "hdd-wd-mypassport-2tb-blue",
+    "game-nintendo-switch-minecraft",
+    "watchstrap-imol-galaxy-airfit-magnetic",
+    "lancable-venson-cat8-3m",
+    "earcase-skinplayer-ng-airpodspro3",
+    "cable-itslife-pd-ctype-short-2",
+    "keyboard-inote-bluetooth-k608rb",
+    "mouse-redbean-dual-receiver-a37r"
   ],
   "items": [
     {
@@ -3486,6 +3494,494 @@
       ],
       "productId": "8790132833",
       "itemId": "25583561985"
+    },
+    {
+      "id": "hdd-wd-mypassport-2tb-blue",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "WD My Passport 휴대용 외장하드 + 파우치, 2TB, 블루",
+      "brand": "WD",
+      "price": 159000,
+      "priceText": "159,000원",
+      "unitPrice": "2TB · 1개",
+      "reviews": 9081,
+      "fit": "사진·영상을 백업하는 WD My Passport 휴대용 외장하드 2TB 블루예요.",
+      "con": "단점: 2TB 용량이라 대용량 영상 작업엔 부족하고 파우치를 따로 챙겨야 함 · 패스: 4TB 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLhZxfXusS",
+      "img": "img/hdd-wd-mypassport-2tb-blue.jpg",
+      "imgUrl": "https://harupick.github.io/img/hdd-wd-mypassport-2tb-blue.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "외장하드",
+        "WD",
+        "2TB",
+        "My Passport"
+      ],
+      "band": "high",
+      "search": "WD My Passport 휴대용 외장하드 2TB 블루",
+      "meta": "리뷰 9,081개 · 2TB · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "WD My Passport 2TB 외장하드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhZxfXusS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "1238087073",
+      "itemId": "98239739"
+    },
+    {
+      "id": "game-nintendo-switch-minecraft",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "닌텐도 스위치 마인크래프트 한글판",
+      "brand": "닌텐도",
+      "price": 29970,
+      "priceText": "29,970원",
+      "unitPrice": "1개 · 닌텐도 스위치",
+      "reviews": 4274,
+      "fit": "닌텐도 스위치로 집에서 블록 세계를 즐기는 마인크래프트 한글판이에요.",
+      "con": "단점: 게임 카드만 포함이라 닌텐도 스위치 본체가 있어야 함 · 패스: 디지털 다운로드 버전을 원하면",
+      "link": "https://link.coupang.com/a/jLh0pnByHk",
+      "img": "img/game-nintendo-switch-minecraft.jpg",
+      "imgUrl": "https://harupick.github.io/img/game-nintendo-switch-minecraft.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "닌텐도스위치",
+        "마인크래프트",
+        "게임",
+        "한글판"
+      ],
+      "band": "mid",
+      "search": "닌텐도 스위치 마인크래프트 한글판",
+      "meta": "리뷰 4,274개 · 1개 · 닌텐도 스위치 · 로켓배송 · 12/25 기준",
+      "imgAlt": "닌텐도 스위치 마인크래프트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh0pnByHk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "app"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "5007636737",
+      "itemId": "6701315987"
+    },
+    {
+      "id": "watchstrap-imol-galaxy-airfit-magnetic",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩, 블랙차콜, 1개",
+      "brand": "아이몰",
+      "price": 17800,
+      "priceText": "17,800원",
+      "unitPrice": "1개 · 1개당 17,800원",
+      "reviews": 3442,
+      "fit": "갤럭시워치를 가볍게 바꿔 착용하는 아이몰 에어핏 실리콘 마그네틱 스트랩 블랙차콜이에요.",
+      "con": "단점: 갤럭시워치 호환 전용이라 다른 워치는 안 맞음 · 패스: 메탈 스트랩을 원하면",
+      "link": "https://link.coupang.com/a/jLh1fNMrwi",
+      "img": "img/watchstrap-imol-galaxy-airfit-magnetic.jpg",
+      "imgUrl": "https://harupick.github.io/img/watchstrap-imol-galaxy-airfit-magnetic.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "갤럭시워치",
+        "스트랩",
+        "마그네틱",
+        "실리콘"
+      ],
+      "band": "low",
+      "search": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩 블랙차콜",
+      "meta": "리뷰 3,442개 · 1개 · 1개당 17,800원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이몰 갤럭시워치 스트랩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh1fNMrwi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "8405025558",
+      "itemId": "24298409991"
+    },
+    {
+      "id": "lancable-venson-cat8-3m",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "벤션 40기가비트 CAT8 랜선 랜케이블 3m, 혼합색상, 1개",
+      "brand": "벤션",
+      "price": 8500,
+      "priceText": "8,500원",
+      "unitPrice": "3m · 1개당 8,500원",
+      "reviews": 2735,
+      "fit": "기가비트 인터넷을 40G 속도까지 받쳐 주는 벤션 CAT8 랜케이블 3m예요.",
+      "con": "단점: 3m라 길이가 짧고 40G는 공유기·랜카드가 함께 지원해야 발휘됨 · 패스: 5m 이상을 원하면",
+      "link": "https://link.coupang.com/a/jLh173WtEG",
+      "img": "img/lancable-venson-cat8-3m.jpg",
+      "imgUrl": "https://harupick.github.io/img/lancable-venson-cat8-3m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "랜케이블",
+        "CAT8",
+        "벤션",
+        "3m"
+      ],
+      "band": "low",
+      "search": "벤션 40기가비트 CAT8 랜선 랜케이블 3m",
+      "meta": "리뷰 2,735개 · 3m · 1개당 8,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "벤션 CAT8 랜케이블",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh173WtEG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "1060096037",
+      "itemId": "2004252706"
+    },
+    {
+      "id": "earcase-skinplayer-ng-airpodspro3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스, 에어팟프로3, 토프, 1개",
+      "brand": "스킨플레이어",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": "1개 · 1개당 19,900원",
+      "reviews": 2570,
+      "fit": "에어팟 프로 3를 충격에서 지켜 주는 스킨플레이어 내셔널지오그래픽 러기드 범퍼 케이스 토프예요.",
+      "con": "단점: 에어팟 프로 3 전용이라 다른 모델엔 안 맞고 케이스라 무선충전 위치를 확인해야 함 · 패스: 슬림 케이스를 원하면",
+      "link": "https://link.coupang.com/a/jLh20QW8om",
+      "img": "img/earcase-skinplayer-ng-airpodspro3.jpg",
+      "imgUrl": "https://harupick.github.io/img/earcase-skinplayer-ng-airpodspro3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "에어팟케이스",
+        "스킨플레이어",
+        "범퍼",
+        "토프"
+      ],
+      "band": "low",
+      "search": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 케이스 에어팟프로3 토프",
+      "meta": "리뷰 2,570개 · 1개 · 1개당 19,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스킨플레이어 에어팟 프로3 범퍼 케이스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh20QW8om",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7970107901",
+      "itemId": "26956281812"
+    },
+    {
+      "id": "cable-itslife-pd-ctype-short-2",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블, 블랙, 2개",
+      "brand": "이츠라이프",
+      "price": 4780,
+      "priceText": "4,780원",
+      "unitPrice": "2개 · 1개당 2,390원",
+      "reviews": 2474,
+      "fit": "보조배터리·차량 충전에 짧게 쓰는 이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블 2개예요.",
+      "con": "단점: 숏 케이블이라 충전기와 기기를 가깝게 둬야 함 · 패스: 1m 이상 긴 케이블을 원하면",
+      "link": "https://link.coupang.com/a/jLh3PMn2aq",
+      "img": "img/cable-itslife-pd-ctype-short-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/cable-itslife-pd-ctype-short-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "C타입",
+        "케이블",
+        "PD",
+        "숏"
+      ],
+      "band": "low",
+      "search": "이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블 2개",
+      "meta": "리뷰 2,474개 · 2개 · 1개당 2,390원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이츠라이프 PD C타입 숏 케이블",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh3PMn2aq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "2263220282",
+      "itemId": "3879062619"
+    },
+    {
+      "id": "keyboard-inote-bluetooth-k608rb",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "아이노트 멀티커넥트 무선 블루투스 5.0 일반형 키보드, 화이트, K608RB, 제조사축",
+      "brand": "아이노트",
+      "price": 24230,
+      "priceText": "24,230원",
+      "unitPrice": "1개 · K608RB",
+      "reviews": 1919,
+      "fit": "태블릿·노트북·PC를 오가며 멀티페어링으로 쓰는 아이노트 멀티커넥트 무선 블루투스 키보드 K608RB 화이트예요.",
+      "con": "단점: 일반형 제조사축이라 기계식 타건감을 기대하기 어려움 · 패스: 기계식 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jLh4JHCdcO",
+      "img": "img/keyboard-inote-bluetooth-k608rb.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-inote-bluetooth-k608rb.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선키보드",
+        "블루투스",
+        "아이노트",
+        "K608RB"
+      ],
+      "band": "mid",
+      "search": "아이노트 멀티커넥트 무선 블루투스 키보드 K608RB 화이트",
+      "meta": "리뷰 1,919개 · 1개 · K608RB · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이노트 무선 블루투스 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh4JHCdcO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "5728838280",
+      "itemId": "9605840056"
+    },
+    {
+      "id": "mouse-redbean-dual-receiver-a37r",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "레드빈 무소음 충전식 듀얼리시버 마우스, 매트블랙, A37R",
+      "brand": "레드빈",
+      "price": 23900,
+      "priceText": "23,900원",
+      "unitPrice": "1개 · A37R",
+      "reviews": 1700,
+      "fit": "도서관·사무실에서 클릭 소리를 줄이려는 레드빈 무소음 충전식 듀얼리시버 마우스 A37R 매트블랙이에요.",
+      "con": "단점: 충전식이라 USB-C 케이블을 챙겨야 하고 게이밍용 고감도는 아님 · 패스: 게이밍 마우스를 원하면",
+      "link": "https://link.coupang.com/a/jLh5wKfkxV",
+      "img": "img/mouse-redbean-dual-receiver-a37r.jpg",
+      "imgUrl": "https://harupick.github.io/img/mouse-redbean-dual-receiver-a37r.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선마우스",
+        "무소음",
+        "레드빈",
+        "A37R"
+      ],
+      "band": "mid",
+      "search": "레드빈 무소음 충전식 듀얼리시버 마우스 A37R 매트블랙",
+      "meta": "리뷰 1,700개 · 1개 · A37R · 로켓배송 · 12/25 기준",
+      "imgAlt": "레드빈 무소음 무선 마우스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLh5wKfkxV",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "196821795",
+      "itemId": "567076328"
     }
   ]
 }

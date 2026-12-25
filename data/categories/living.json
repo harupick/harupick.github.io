@@ -14,9 +14,9 @@
       "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
       "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
     ],
-    "count": 38
+    "count": 51
   },
-  "count": 38,
+  "count": 51,
   "order": [
     "shower-kometh",
     "shelf-janbio",
@@ -55,7 +55,20 @@
     "storage-hanui-blanket-goldbrown-8",
     "tissueholder-spiderlock-shelf-2",
     "movingbox-gwangdong-navy-10",
-    "shelf-spiderlock-smart-2"
+    "shelf-spiderlock-smart-2",
+    "bathmat-natureliving-memoryfoam-gray",
+    "bathbag-maisondaya-drain-gray",
+    "hanger-marketplan-suit-nonslip-30",
+    "bathmat-forestpeople-goldentree",
+    "towel-terryfarmer-stripe-hotel-5",
+    "towel-deochakhan-herringbone-200g-5",
+    "towel-songwol-business-76g-20",
+    "backscrub-hoainter-glove-2",
+    "hanger-homenhouse-coat-nonslip-200",
+    "livingbox-iris-oca-clear-20",
+    "shelf-comet-door-hanging-3tier-2",
+    "towelbar-spiderlock-steel-2",
+    "basket-isopum-damda-foldable-pink"
   ],
   "items": [
     {
@@ -2160,6 +2173,773 @@
       ],
       "productId": "6512233211",
       "itemId": "29197700007"
+    },
+    {
+      "id": "bathmat-natureliving-memoryfoam-gray",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "네이쳐리빙 모던데일 뽀송 메모리폼 욕실 발매트, 그레이",
+      "brand": "네이쳐리빙",
+      "price": 8400,
+      "priceText": "8,400원",
+      "unitPrice": "그레이 · 1개",
+      "reviews": 4947,
+      "fit": "욕실 바닥에 깔아 발을 포근하게 받쳐 주는 네이쳐리빙 뽀송 메모리폼 발매트 그레이예요.",
+      "con": "단점: 물기를 자주 말려야 오래 감 · 패스: 얇은 타월 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLjaHrsXn2",
+      "img": "img/bathmat-natureliving-memoryfoam-gray.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathmat-natureliving-memoryfoam-gray.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "욕실매트",
+        "네이쳐리빙",
+        "그레이"
+      ],
+      "band": "low",
+      "search": "네이쳐리빙 모던데일 뽀송 메모리폼 욕실 발매트 그레이",
+      "meta": "리뷰 4,947개 · 그레이 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "네이쳐리빙 메모리폼 욕실 발매트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjaHrsXn2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6238975613",
+      "itemId": "12582366144"
+    },
+    {
+      "id": "bathbag-maisondaya-drain-gray",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "메종드아야 심플 물빠짐 목욕가방, 매트그레이",
+      "brand": "메종드아야",
+      "price": 9110,
+      "priceText": "9,110원",
+      "unitPrice": "매트그레이 · 1개",
+      "reviews": 3136,
+      "fit": "목욕 용품을 담아 다니고 물이 잘 빠지게 만든 메종드아야 심플 물빠짐 목욕가방 매트그레이예요.",
+      "con": "단점: 한 가지 색상이라 취향 선택지가 좁음 · 패스: 대용량 목욕가방을 원하면",
+      "link": "https://link.coupang.com/a/jLjbKmMyWW",
+      "img": "img/bathbag-maisondaya-drain-gray.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathbag-maisondaya-drain-gray.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "목욕가방",
+        "메종드아야",
+        "매트그레이"
+      ],
+      "band": "low",
+      "search": "메종드아야 심플 물빠짐 목욕가방 매트그레이",
+      "meta": "리뷰 3,136개 · 매트그레이 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "메종드아야 심플 목욕가방",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjbKmMyWW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7972093411",
+      "itemId": "22085642714"
+    },
+    {
+      "id": "hanger-marketplan-suit-nonslip-30",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "마켓플랜 논슬립 정장 옷걸이, 그레이, 30개",
+      "brand": "마켓플랜",
+      "price": 28650,
+      "priceText": "28,650원",
+      "unitPrice": "30개 · 1개당 955원",
+      "reviews": 1604,
+      "fit": "정장·코트가 흘러내리지 않게 논슬립 처리를 한 마켓플랜 정장 옷걸이 그레이 30개 구성이에요.",
+      "con": "단점: 30개라 옷장 공간을 꽉 채우게 됨 · 패스: 10개만 필요하면",
+      "link": "https://link.coupang.com/a/jLjcBtzj5g",
+      "img": "img/hanger-marketplan-suit-nonslip-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/hanger-marketplan-suit-nonslip-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "옷걸이",
+        "마켓플랜",
+        "30개"
+      ],
+      "band": "mid",
+      "search": "마켓플랜 논슬립 정장 옷걸이 그레이 30개",
+      "meta": "리뷰 1,604개 · 30개 · 1개당 955원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "마켓플랜 논슬립 정장 옷걸이 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjcBtzj5g",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9768307916",
+      "itemId": "24778611986"
+    },
+    {
+      "id": "bathmat-forestpeople-goldentree",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "숲과사람들 1+1 빨아쓰는 깨지지 않는 금전수 황금 돈나무 발매트 60*40cm 80*50cm 120*40cm, 황금 금전수",
+      "brand": "숲과사람들",
+      "price": 17900,
+      "priceText": "17,900원",
+      "unitPrice": "황금 금전수 · 1+1",
+      "reviews": 2816,
+      "fit": "빨아쓰는 규조토 발매트에 금전수 황금 돈나무 디자인을 넣어 1+1로 주는 세트예요.",
+      "con": "단점: 디자인이 화려해 인테리어를 가림 · 패스: 무지 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLjdqh3cLk",
+      "img": "img/bathmat-forestpeople-goldentree.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathmat-forestpeople-goldentree.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "발매트",
+        "규조토",
+        "1+1"
+      ],
+      "band": "low",
+      "search": "숲과사람들 빨아쓰는 금전수 황금 돈나무 발매트 1+1",
+      "meta": "리뷰 2,816개 · 황금 금전수 · 1+1 · 로켓배송 · 12/25 기준",
+      "imgAlt": "숲과사람들 금전수 발매트 1+1",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjdqh3cLk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8252415779",
+      "itemId": "23760530731"
+    },
+    {
+      "id": "towel-terryfarmer-stripe-hotel-5",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "테리파머 스트라이프 디자인 선염 호텔 수건 180g 30수 면사, 베이비블루 + 베이비핑크, 5개",
+      "brand": "테리파머",
+      "price": 22070,
+      "priceText": "22,070원",
+      "unitPrice": "180g×5 · 1개당 4,414원",
+      "reviews": 2161,
+      "fit": "스트라이프 무늬로 호텔 감성을 낸 테리파머 선염 수건 180g을 블루·핑크 두 색 5개로 담은 구성이에요.",
+      "con": "단점: 두 색 혼합이라 한 색만 원하면 어긋남 · 패스: 무지 수건을 원하면",
+      "link": "https://link.coupang.com/a/jLjehi380q",
+      "img": "img/towel-terryfarmer-stripe-hotel-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-terryfarmer-stripe-hotel-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "호텔수건",
+        "테리파머",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "테리파머 스트라이프 호텔 수건 180g 5개",
+      "meta": "리뷰 2,161개 · 180g×5 · 1개당 4,414원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "테리파머 스트라이프 호텔 수건 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjehi380q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8266269738",
+      "itemId": "23818887921"
+    },
+    {
+      "id": "towel-deochakhan-herringbone-200g-5",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "더착한원이스토리 헤링본 호텔 수건 타올 200g 40수 코마사, 포레스트그린, 5개",
+      "brand": "더착한원이스토리",
+      "price": 17370,
+      "priceText": "17,370원",
+      "unitPrice": "200g×5 · 1개당 3,474원",
+      "reviews": 1325,
+      "fit": "헤링본 무늬에 200g 40수 코마사 원단을 쓴 더착한원이스토리 호텔 수건 5개 구성이에요.",
+      "con": "단점: 200g이라 두껍고 마르는 시간이 길 수 있음 · 패스: 얇은 수건을 원하면",
+      "link": "https://link.coupang.com/a/jLje3wd1vU",
+      "img": "img/towel-deochakhan-herringbone-200g-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-deochakhan-herringbone-200g-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "호텔수건",
+        "헤링본",
+        "200g×5"
+      ],
+      "band": "low",
+      "search": "더착한원이스토리 헤링본 호텔 수건 200g 5개",
+      "meta": "리뷰 1,325개 · 200g×5 · 1개당 3,474원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더착한원이스토리 헤링본 호텔 수건 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLje3wd1vU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7915397329",
+      "itemId": "29115514268"
+    },
+    {
+      "id": "towel-songwol-business-76g-20",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "송월타월 업소용 세면타올 76g 면사, 화이트, 20개",
+      "brand": "송월타월",
+      "price": 27100,
+      "priceText": "27,100원",
+      "unitPrice": "76g×20 · 1개당 1,355원",
+      "reviews": 1797,
+      "fit": "업소에서 많이 쓰는 얇고 빨리 마르는 송월타월 세면타올 76g을 흰색 20개로 담은 구성이에요.",
+      "con": "단점: 76g 얇은 타월이라 도톰함은 부족 · 패스: 두꺼운 수건을 원하면",
+      "link": "https://link.coupang.com/a/jLjfOCSE7E",
+      "img": "img/towel-songwol-business-76g-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-songwol-business-76g-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "세면타올",
+        "송월타월",
+        "20개"
+      ],
+      "band": "mid",
+      "search": "송월타월 업소용 세면타올 76g 화이트 20개",
+      "meta": "리뷰 1,797개 · 76g×20 · 1개당 1,355원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "송월타월 업소용 세면타올 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjfOCSE7E",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "1387664141",
+      "itemId": "2423234000"
+    },
+    {
+      "id": "backscrub-hoainter-glove-2",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "호아인터 등 때타올 때장갑 등 때밀이, 1세트, 2개입, 블랙",
+      "brand": "호아인터",
+      "price": 8990,
+      "priceText": "8,990원",
+      "unitPrice": "1세트 · 2개입",
+      "reviews": 1317,
+      "fit": "손에 끼워 등을 밀며 각질을 정리하는 호아인터 때타올 때장갑 2개입 세트예요.",
+      "con": "단점: 2개입이라 가족이 쓰기엔 적음 · 패스: 목욕용 장갑을 원치 않으면",
+      "link": "https://link.coupang.com/a/jLjgAU2INw",
+      "img": "img/backscrub-hoainter-glove-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/backscrub-hoainter-glove-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "때타올",
+        "때장갑",
+        "블랙"
+      ],
+      "band": "low",
+      "search": "호아인터 등 때타올 때장갑 2개입",
+      "meta": "리뷰 1,317개 · 1세트 · 2개입 · 로켓배송 · 12/25 기준",
+      "imgAlt": "호아인터 등 때타올 때장갑",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjgAU2INw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8610446004",
+      "itemId": "24973528800"
+    },
+    {
+      "id": "hanger-homenhouse-coat-nonslip-200",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "홈앤하우스 자국남지 않는 논슬립 코팅 바지걸이, 크림화이트, 200개",
+      "brand": "홈앤하우스",
+      "price": 92620,
+      "priceText": "92,620원",
+      "unitPrice": "200개 · 1개당 463원",
+      "reviews": 4295,
+      "fit": "코팅 처리로 미끄러지지 않고 자국도 덜 남는 홈앤하우스 논슬립 바지걸이 200개 구성이에요.",
+      "con": "단점: 200개 대용량이라 보관 공간이 필요 · 패스: 20~30개만 필요하면",
+      "link": "https://link.coupang.com/a/jLjhqctGKa",
+      "img": "img/hanger-homenhouse-coat-nonslip-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/hanger-homenhouse-coat-nonslip-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바지걸이",
+        "논슬립",
+        "200개"
+      ],
+      "band": "high",
+      "search": "홈앤하우스 논슬립 코팅 바지걸이 200개",
+      "meta": "리뷰 4,295개 · 200개 · 1개당 463원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈앤하우스 논슬립 바지걸이 200개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjhqctGKa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "3145581",
+      "itemId": "29237992267"
+    },
+    {
+      "id": "livingbox-iris-oca-clear-20",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "아이리스 국내 제조 다용도 심플 리빙박스 OCA, 투명, 20개",
+      "brand": "아이리스",
+      "price": 37100,
+      "priceText": "37,100원",
+      "unitPrice": "20개 · 1개당 1,855원",
+      "reviews": 4040,
+      "fit": "옷이나 잡동사니를 담아 쌓아 두는 아이리스 국내 제조 다용도 리빙박스 OCA를 투명 20개로 담은 구성이에요.",
+      "con": "단점: 20개라 쌓을 자리를 넉넉히 확보해야 함 · 패스: 몇 개만 필요하면",
+      "link": "https://link.coupang.com/a/jLjifYzkJM",
+      "img": "img/livingbox-iris-oca-clear-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/livingbox-iris-oca-clear-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "리빙박스",
+        "아이리스",
+        "20개"
+      ],
+      "band": "mid",
+      "search": "아이리스 다용도 심플 리빙박스 OCA 투명 20개",
+      "meta": "리뷰 4,040개 · 20개 · 1개당 1,855원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이리스 다용도 리빙박스 OCA 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjifYzkJM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8531490751",
+      "itemId": "23542500398"
+    },
+    {
+      "id": "shelf-comet-door-hanging-3tier-2",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "코멧 홈 3단 다용도 문걸이 수납선반 L 훅사이즈, 블랙, 2개",
+      "brand": "코멧 홈",
+      "price": 36310,
+      "priceText": "36,310원",
+      "unitPrice": "3단 · 블랙 · 2개",
+      "reviews": 3025,
+      "fit": "문 위에 걸어 3단으로 수납하는 코멧 홈 문걸이 수납선반 L 사이즈를 2개로 담은 구성이에요.",
+      "con": "단점: 문틈 두께에 맞는지 확인해야 함 · 패스: 벽 선반을 원하면",
+      "link": "https://link.coupang.com/a/jLjkG5wi5Y",
+      "img": "img/shelf-comet-door-hanging-3tier-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf-comet-door-hanging-3tier-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "문걸이선반",
+        "코멧",
+        "3단"
+      ],
+      "band": "mid",
+      "search": "코멧 홈 3단 다용도 문걸이 수납선반 L 블랙 2개",
+      "meta": "리뷰 3,025개 · 3단 · 블랙 · 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 홈 3단 문걸이 수납선반 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjkG5wi5Y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1879710342",
+      "itemId": "25036388107"
+    },
+    {
+      "id": "towelbar-spiderlock-steel-2",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "스파이더락 스텐 수건걸이10, 실버, 2개",
+      "brand": "스파이더락",
+      "price": 18600,
+      "priceText": "18,600원",
+      "unitPrice": "2개 · 1개당 9,300원",
+      "reviews": 2376,
+      "fit": "스테인리스 소재로 욕실 벽에 붙여 수건을 거는 스파이더락 스텐 수건걸이 2개 구성이에요.",
+      "con": "단점: 2개라 욕실·주방에 나눠 쓰기 지난함 · 패스: 긴 수건걸이를 원하면",
+      "link": "https://link.coupang.com/a/jLjltH2ks8",
+      "img": "img/towelbar-spiderlock-steel-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/towelbar-spiderlock-steel-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "수건걸이",
+        "스파이더락",
+        "실버"
+      ],
+      "band": "low",
+      "search": "스파이더락 스텐 수건걸이 2개 실버",
+      "meta": "리뷰 2,376개 · 2개 · 1개당 9,300원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스파이더락 스텐 수건걸이 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjltH2ks8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1835148",
+      "itemId": "29202121219"
+    },
+    {
+      "id": "basket-isopum-damda-foldable-pink",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "이소품 담다 접이식 바스켓, 핑크, 1개",
+      "brand": "이소품",
+      "price": 16300,
+      "priceText": "16,300원",
+      "unitPrice": "핑크 · 1개",
+      "reviews": 1713,
+      "fit": "안 쓸 때 접어 두는 이소품 담다 접이식 바스켓 핑크 한 개예요.",
+      "con": "단점: 핑크 한 색상이라 선택지가 좁음 · 패스: 접이식이 아니어도 되면",
+      "link": "https://link.coupang.com/a/jLjmjIpLfU",
+      "img": "img/basket-isopum-damda-foldable-pink.jpg",
+      "imgUrl": "https://harupick.github.io/img/basket-isopum-damda-foldable-pink.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바스켓",
+        "이소품",
+        "접이식"
+      ],
+      "band": "low",
+      "search": "이소품 담다 접이식 바스켓 핑크",
+      "meta": "리뷰 1,713개 · 핑크 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "이소품 담다 접이식 바스켓 핑크",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjmjIpLfU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1310053378",
+      "itemId": "2326622107"
     }
   ]
 }

@@ -17,9 +17,9 @@
       "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
       "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 스팀다리미는 물통 비움과 무게를 확인."
     ],
-    "count": 28
+    "count": 38
   },
-  "count": 28,
+  "count": 38,
   "order": [
     "mc607b",
     "wl05",
@@ -48,7 +48,17 @@
     "dryingrack-itemtalk-blanket",
     "moldremover-baekhwa-brush-300",
     "vacuum-catchwell-cxpron",
-    "vacuum-chaison-platinum9"
+    "vacuum-chaison-platinum9",
+    "dishsoap-pongpong-29l-4",
+    "dishsoap-soonsaem-baking-soda-14l-2",
+    "dishsoap-chamgreen-pomegranate-860x2",
+    "bleach-yuhanrox-original-15kg",
+    "toiletbrush-inathome-wall-gray-2",
+    "mopcloth-3m-doubleaction-20p-5",
+    "dryrack-hanssem-yangnalkae",
+    "cleantissue-yuhanclorox-fresh-75x4",
+    "dryrack-panmulsan-stainless-foldable",
+    "mop-rubbermaid-reveal-spray-set"
   ],
   "items": [
     {
@@ -1671,6 +1681,599 @@
       ],
       "productId": "7959752386",
       "itemId": "22004400986"
+    },
+    {
+      "id": "dishsoap-pongpong-29l-4",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "퐁퐁 주방세제, 2.9L, 4개",
+      "brand": "퐁퐁",
+      "price": 27970,
+      "priceText": "27,970원",
+      "unitPrice": "2.9L×4 · 100ml당 241원",
+      "reviews": 7338,
+      "fit": "설거지할 때 기름기를 씻어 내는 퐁퐁 주방세제 2.9L를 4개로 담은 대용량 구성이에요.",
+      "con": "단점: 4병 대용량이라 보관 공간을 차지함 · 패스: 한 병만 필요하면",
+      "link": "https://link.coupang.com/a/jLjp0mfeJE",
+      "img": "img/dishsoap-pongpong-29l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-pongpong-29l-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방세제",
+        "퐁퐁",
+        "2.9L×4"
+      ],
+      "band": "mid",
+      "search": "퐁퐁 주방세제 2.9L 4개",
+      "meta": "리뷰 7,338개 · 2.9L×4 · 100ml당 241원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "퐁퐁 주방세제 2.9L 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjp0mfeJE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5274657185",
+      "itemId": "1069410675"
+    },
+    {
+      "id": "dishsoap-soonsaem-baking-soda-14l-2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 2개",
+      "brand": "순샘",
+      "price": 6120,
+      "priceText": "6,120원",
+      "unitPrice": "1.4L×2 · 100ml당 219원",
+      "reviews": 36467,
+      "fit": "베이킹소다에 피톤치드향을 더한 순샘 주방세제 리필 1.4L를 2개로 담은 구성이에요.",
+      "con": "단점: 리필형이라 기존 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jLjqVdtqA8",
+      "img": "img/dishsoap-soonsaem-baking-soda-14l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-soonsaem-baking-soda-14l-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방세제",
+        "순샘",
+        "1.4L×2"
+      ],
+      "band": "low",
+      "search": "순샘 베이킹소다 피톤치드향 주방세제 리필 1.4L 2개",
+      "meta": "리뷰 36,467개 · 1.4L×2 · 100ml당 219원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "순샘 베이킹소다 주방세제 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjqVdtqA8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "59120556",
+      "itemId": "18039384093"
+    },
+    {
+      "id": "dishsoap-chamgreen-pomegranate-860x2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "참그린 석류식초 설거지 주방세제 리필, 860ml, 2개",
+      "brand": "참그린",
+      "price": 6110,
+      "priceText": "6,110원",
+      "unitPrice": "860ml×2 · 100ml당 355원",
+      "reviews": 19099,
+      "fit": "석류식초를 넣어 냄새를 잡는 참그린 설거지 주방세제 리필 860ml를 2개로 담은 구성이에요.",
+      "con": "단점: 860ml라 자주 리필해야 함 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLjrIU3WkS",
+      "img": "img/dishsoap-chamgreen-pomegranate-860x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-chamgreen-pomegranate-860x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방세제",
+        "참그린",
+        "860ml×2"
+      ],
+      "band": "low",
+      "search": "참그린 석류식초 설거지 주방세제 리필 860ml 2개",
+      "meta": "리뷰 19,099개 · 860ml×2 · 100ml당 355원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "참그린 석류식초 주방세제 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjrIU3WkS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8008625285",
+      "itemId": "6933768"
+    },
+    {
+      "id": "bleach-yuhanrox-original-15kg",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "유한락스 오리지날, 15kg, 1개",
+      "brand": "유한락스",
+      "price": 16830,
+      "priceText": "16,830원",
+      "unitPrice": "15kg · 1개",
+      "reviews": 10295,
+      "fit": "대용량 15kg 한 통으로 오래 쓰는 유한락스 오리지날이에요.",
+      "con": "단점: 15kg 통이라 옮기고 보관하기 부담 · 패스: 작은 용량을 원하면",
+      "link": "https://link.coupang.com/a/jLjsBqKKXs",
+      "img": "img/bleach-yuhanrox-original-15kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-yuhanrox-original-15kg.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "락스",
+        "유한락스",
+        "15kg"
+      ],
+      "band": "low",
+      "search": "유한락스 오리지날 15kg 1개",
+      "meta": "리뷰 10,295개 · 15kg · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "유한락스 오리지날 15kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjsBqKKXs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "14545700",
+      "itemId": "18341416308"
+    },
+    {
+      "id": "toiletbrush-inathome-wall-gray-2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "인앳홈 벽부착 변기 청소솔, 그레이, 2개",
+      "brand": "인앳홈",
+      "price": 8760,
+      "priceText": "8,760원",
+      "unitPrice": "그레이 · 2개",
+      "reviews": 10394,
+      "fit": "변기 옆 벽에 붙여 두고 쓰는 인앳홈 벽부착 변기 청소솔 그레이 2개 구성이에요.",
+      "con": "단점: 벽면이 매끈해야 잘 붙음 · 패스: 바닥형 청소솔을 원하면",
+      "link": "https://link.coupang.com/a/jLjtxOpwQu",
+      "img": "img/toiletbrush-inathome-wall-gray-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/toiletbrush-inathome-wall-gray-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "변기청소솔",
+        "인앳홈",
+        "2개"
+      ],
+      "band": "low",
+      "search": "인앳홈 벽부착 변기 청소솔 그레이 2개",
+      "meta": "리뷰 10,394개 · 그레이 · 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "인앳홈 벽부착 변기 청소솔 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjtxOpwQu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6939933269",
+      "itemId": "14675656887"
+    },
+    {
+      "id": "mopcloth-3m-doubleaction-20p-5",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 올뉴 더블액션 물걸레 청소포 표준형 20p, 5개",
+      "brand": "스카치브라이트",
+      "price": 36220,
+      "priceText": "36,220원",
+      "unitPrice": "20p×5 · 10매당 3,622원",
+      "reviews": 4818,
+      "fit": "물걸레 청소기에 끼워 쓰는 스카치브라이트 더블액션 물걸레 청소포 20p 표준형을 5개로 담은 구성이에요.",
+      "con": "단점: 20p 5팩이라 리필 주기가 짧음 · 패스: 극세사 패드를 원하면",
+      "link": "https://link.coupang.com/a/jLjuC9jJXo",
+      "img": "img/mopcloth-3m-doubleaction-20p-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-3m-doubleaction-20p-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물걸레청소포",
+        "스카치브라이트",
+        "20p×5"
+      ],
+      "band": "mid",
+      "search": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p 5개",
+      "meta": "리뷰 4,818개 · 20p×5 · 10매당 3,622원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 더블액션 물걸레 청소포 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjuC9jJXo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6073914969",
+      "itemId": "29200028918"
+    },
+    {
+      "id": "dryrack-hanssem-yangnalkae",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "한샘 양날개 프레쉬 건조대, 크림화이트 + 라이트그레이",
+      "brand": "한샘",
+      "price": 36360,
+      "priceText": "36,360원",
+      "unitPrice": "크림화이트 + 라이트그레이",
+      "reviews": 4524,
+      "fit": "양쪽 날개를 펼쳐 빨래를 널 수 있는 한샘 양날개 프레쉬 건조대예요.",
+      "con": "단점: 펼치면 자리를 꽤 차지함 · 패스: 접이식 소형 건조대를 원하면",
+      "link": "https://link.coupang.com/a/jLjvrdUrQW",
+      "img": "img/dryrack-hanssem-yangnalkae.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryrack-hanssem-yangnalkae.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨래건조대",
+        "한샘",
+        "양날개"
+      ],
+      "band": "mid",
+      "search": "한샘 양날개 프레쉬 건조대",
+      "meta": "리뷰 4,524개 · 크림화이트 + 라이트그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한샘 양날개 프레쉬 건조대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjvrdUrQW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7144288957",
+      "itemId": "17946999754"
+    },
+    {
+      "id": "cleantissue-yuhanclorox-fresh-75x4",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "유한클로락스 청소세정티슈 프레시 센트 75매, 4개",
+      "brand": "유한클로락스",
+      "price": 25270,
+      "priceText": "25,270원",
+      "unitPrice": "75매×4 · 10매당 842원",
+      "reviews": 2852,
+      "fit": "욕실과 주방을 닦아내는 유한클로락스 청소세정티슈 프레시 센트 75매를 4개로 담은 구성이에요.",
+      "con": "단점: 시트형이라 넓은 면적엔 여러 장이 필요 · 패스: 물걸레포를 원하면",
+      "link": "https://link.coupang.com/a/jLjweUby68",
+      "img": "img/cleantissue-yuhanclorox-fresh-75x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleantissue-yuhanclorox-fresh-75x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "청소티슈",
+        "유한클로락스",
+        "75매×4"
+      ],
+      "band": "mid",
+      "search": "유한클로락스 청소세정티슈 프레시 센트 75매 4개",
+      "meta": "리뷰 2,852개 · 75매×4 · 10매당 842원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "유한클로락스 청소세정티슈 4팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjweUby68",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6659189157",
+      "itemId": "28708662519"
+    },
+    {
+      "id": "dryrack-panmulsan-stainless-foldable",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "팬물산 스텐 접이식 빨래건조대, 화이트",
+      "brand": "팬물산",
+      "price": 12590,
+      "priceText": "12,590원",
+      "unitPrice": "스텐 · 화이트",
+      "reviews": 3304,
+      "fit": "안 쓸 때 접어 두는 스테인리스 접이식 빨래건조대 팬물산 화이트예요.",
+      "con": "단점: 접이식이라 펼칠 때 높이가 낮음 · 패스: 대형 건조대를 원하면",
+      "link": "https://link.coupang.com/a/jLjwZuhuqO",
+      "img": "img/dryrack-panmulsan-stainless-foldable.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryrack-panmulsan-stainless-foldable.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨래건조대",
+        "팬물산",
+        "접이식"
+      ],
+      "band": "low",
+      "search": "팬물산 스텐 접이식 빨래건조대 화이트",
+      "meta": "리뷰 3,304개 · 스텐 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "팬물산 스텐 접이식 빨래건조대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjwZuhuqO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7742165254",
+      "itemId": "20832569871"
+    },
+    {
+      "id": "mop-rubbermaid-reveal-spray-set",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "러버메이드 리빌 스프레이맙 밀대청소기 + 청소물통 + 극세사패드 3p, 3세트",
+      "brand": "러버메이드",
+      "price": 109440,
+      "priceText": "109,440원",
+      "unitPrice": "3세트 · 1개당 36,480원",
+      "reviews": 3436,
+      "fit": "물통에 물을 담아 뿌리며 닦는 러버메이드 리빌 스프레이맙 밀대청소기와 극세사패드 3p 3세트예요.",
+      "con": "단점: 3세트라 한 세트만 필요하면 남음 · 패스: 한 세트만 원하면",
+      "link": "https://link.coupang.com/a/jLjxPnKHN6",
+      "img": "img/mop-rubbermaid-reveal-spray-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/mop-rubbermaid-reveal-spray-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀대청소기",
+        "러버메이드",
+        "3세트"
+      ],
+      "band": "high",
+      "search": "러버메이드 리빌 스프레이맙 밀대청소기 세트",
+      "meta": "리뷰 3,436개 · 3세트 · 1개당 36,480원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "러버메이드 리빌 스프레이맙 밀대청소기 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjxPnKHN6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "21614346",
+      "itemId": "29194736557"
     }
   ]
 }

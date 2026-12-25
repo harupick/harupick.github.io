@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 22
+    "count": 28
   },
-  "count": 22,
+  "count": 28,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -39,7 +39,13 @@
     "toothbrushsterilizer-homeplanet-uvc",
     "massager-omron-hvf022-2",
     "toothbrush-bitvae-d2",
-    "toothbrushsterilizer-oa-purepro"
+    "toothbrushsterilizer-oa-purepro",
+    "resistanceband-theraband-green-2m",
+    "bandage-carelive-sterile-30x3",
+    "sleepband-withsleep-40-n01-5",
+    "dressing-medifoam-liquid-3",
+    "spotpatch-acnes-perfect-120x4",
+    "toothbrush-philips-sonicare-3100-hx4039"
   ],
   "items": [
     {
@@ -1284,6 +1290,362 @@
       ],
       "productId": "9320197885",
       "itemId": "27623621413"
+    },
+    {
+      "id": "resistanceband-theraband-green-2m",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "세라밴드 탄성저항 밴드 2M, 그린, 1개",
+      "brand": "세라밴드",
+      "price": 10600,
+      "priceText": "10,600원",
+      "unitPrice": "그린 · 2m · 1개",
+      "reviews": 35292,
+      "fit": "집에서 재활 동작이나 근력 운동을 할 때 쓰는 세라밴드 탄성저항 밴드 그린 2m 한 롤이에요.",
+      "con": "단점: 한 가지 색상·강도라 단계별 운동엔 부족 · 패스: 여러 강도를 함께 원하면",
+      "link": "https://link.coupang.com/a/jLiJyWHP8C",
+      "img": "img/resistanceband-theraband-green-2m.jpg",
+      "imgUrl": "https://harupick.github.io/img/resistanceband-theraband-green-2m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "세라밴드",
+        "탄성밴드",
+        "그린"
+      ],
+      "band": "low",
+      "search": "세라밴드 탄성저항 밴드 2M 그린",
+      "meta": "리뷰 35,292개 · 그린 · 2m · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "세라밴드 탄성저항 밴드 그린 2m",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiJyWHP8C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8508788760",
+      "itemId": "19931766145"
+    },
+    {
+      "id": "bandage-carelive-sterile-30x3",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "일동제약 케어리브 멸균반창고 기본형, 30개입, 3개",
+      "brand": "일동제약",
+      "price": 15000,
+      "priceText": "15,000원",
+      "unitPrice": "30개입×3 · 1개입당 167원",
+      "reviews": 45232,
+      "fit": "상처 부위를 덮어 주는 일동제약 케어리브 멸균반창고를 30개입 세 통으로 담은 구성이에요.",
+      "con": "단점: 기본형 한 사이즈라 큰 상처엔 작을 수 있음 · 패스: 다양한 크기를 원하면",
+      "link": "https://link.coupang.com/a/jLiRCczfr2",
+      "img": "img/bandage-carelive-sterile-30x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/bandage-carelive-sterile-30x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "반창고",
+        "케어리브",
+        "30개입×3"
+      ],
+      "band": "low",
+      "search": "일동제약 케어리브 멸균반창고 30개입 3개",
+      "meta": "리뷰 45,232개 · 30개입×3 · 1개입당 167원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "일동제약 케어리브 멸균반창고 3통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiRCczfr2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "162935602",
+      "itemId": "18798902011"
+    },
+    {
+      "id": "sleepband-withsleep-40-n01-5",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "위드슬립 숙면보조밴드 4.0 N01, 5개",
+      "brand": "위드슬립",
+      "price": 24810,
+      "priceText": "24,810원",
+      "unitPrice": "5개입 · 1개당 4,962원",
+      "reviews": 18911,
+      "fit": "잠잘 때 코 호흡을 편하게 돕는 숙면보조밴드 위드슬립 4.0 N01 5개입이에요.",
+      "con": "단점: 5개입 소량이라 금방 씀 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLiSoUQ5Iq",
+      "img": "img/sleepband-withsleep-40-n01-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/sleepband-withsleep-40-n01-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "위드슬립",
+        "숙면밴드",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "위드슬립 숙면보조밴드 4.0 N01 5개",
+      "meta": "리뷰 18,911개 · 5개입 · 1개당 4,962원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "위드슬립 숙면보조밴드 4.0",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiSoUQ5Iq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6515731724",
+      "itemId": "18764076781"
+    },
+    {
+      "id": "dressing-medifoam-liquid-3",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "메디폼 리퀴드 액상드레싱, 1개입, 3개",
+      "brand": "메디폼",
+      "price": 13170,
+      "priceText": "13,170원",
+      "unitPrice": "1개입×3 · 1개당 4,390원",
+      "reviews": 17856,
+      "fit": "상처에 바르면 막을 이뤄 보습과 보호를 돕는 메디폼 리퀴드 액상드레싱을 3개로 담은 구성이에요.",
+      "con": "단점: 액상이라 깊은 상처엔 단독 사용이 어려움 · 패스: 밴드형을 원하면",
+      "link": "https://link.coupang.com/a/jLiTbzx3Qa",
+      "img": "img/dressing-medifoam-liquid-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dressing-medifoam-liquid-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "메디폼",
+        "액상드레싱",
+        "3개"
+      ],
+      "band": "low",
+      "search": "메디폼 리퀴드 액상드레싱 3개",
+      "meta": "리뷰 17,856개 · 1개입×3 · 1개당 4,390원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "메디폼 리퀴드 액상드레싱 3개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiTbzx3Qa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "327278733",
+      "itemId": "18173995966"
+    },
+    {
+      "id": "spotpatch-acnes-perfect-120x4",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "아크네스 퍼펙트 솔루션 스팟 패치, 120개입, 4개",
+      "brand": "아크네스",
+      "price": 35850,
+      "priceText": "35,850원",
+      "unitPrice": "120개입×4 · 10개입당 747원",
+      "reviews": 16752,
+      "fit": "트러블 부위에 붙여 보호하는 아크네스 퍼펙트 솔루션 스팟 패치를 120개입 네 팩으로 담은 구성이에요.",
+      "con": "단점: 4팩 480개라 쓰기 전에 마르지 않게 보관해야 함 · 패스: 한 팩만 쓰려면",
+      "link": "https://link.coupang.com/a/jLiUglPc5c",
+      "img": "img/spotpatch-acnes-perfect-120x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/spotpatch-acnes-perfect-120x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아크네스",
+        "스팟패치",
+        "120개입×4"
+      ],
+      "band": "mid",
+      "search": "아크네스 퍼펙트 솔루션 스팟 패치 120개입 4개",
+      "meta": "리뷰 16,752개 · 120개입×4 · 10개입당 747원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아크네스 스팟 패치 120개입 4팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiUglPc5c",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6610846086",
+      "itemId": "19169595664"
+    },
+    {
+      "id": "toothbrush-philips-sonicare-3100-hx4039",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트, HX4039/23, 블랙, 화이트, 1세트",
+      "brand": "필립스",
+      "price": 94900,
+      "priceText": "94,900원",
+      "unitPrice": "HX4039/23 · 2종 세트",
+      "reviews": 3480,
+      "fit": "음파 진동으로 양치하는 필립스 소닉케어 3100 전동칫솔을 블랙·화이트 두 자루로 담은 세트예요.",
+      "con": "단점: 전용 칫솔모를 따로 사야 함 · 패스: 일반 칫솔로 충분하면",
+      "link": "https://link.coupang.com/a/jLiYwaV3OS",
+      "img": "img/toothbrush-philips-sonicare-3100-hx4039.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-philips-sonicare-3100-hx4039.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "필립스",
+        "전동칫솔",
+        "2종 세트"
+      ],
+      "band": "high",
+      "search": "필립스 소닉케어 3100 전동칫솔 HX4039/23",
+      "meta": "리뷰 3,480개 · HX4039/23 · 2종 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 소닉케어 3100 전동칫솔 2종 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiYwaV3OS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6136644207",
+      "itemId": "27677699655"
     }
   ]
 }

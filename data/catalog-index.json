@@ -4,7 +4,7 @@
   "site": "https://harupick.github.io",
   "updatedAt": "2026-12-25",
   "counts": {
-    "products": 723,
+    "products": 893,
     "info": 4,
     "categories": 18
   },
@@ -14,119 +14,119 @@
       "label": "청소·세탁",
       "num": "01",
       "sub": "청소기·스팀다리미·로봇청소기·빨래건조대·청소포 실속 비교",
-      "count": 28
+      "count": 38
     },
     {
       "id": "winter",
       "label": "난방·계절가전",
       "num": "02",
       "sub": "보일러 부담 덜어 주는 난방·가습·공기청정·제습 계절가전",
-      "count": 20
+      "count": 30
     },
     {
       "id": "kitchen",
       "label": "주방·식기",
       "num": "03",
       "sub": "작은 주방에서 빛나는 아이템",
-      "count": 93
+      "count": 105
     },
     {
       "id": "digital",
       "label": "디지털·PC·주변기기",
       "num": "04",
       "sub": "키보드·거치대·클립 이어폰·충전기·보조배터리 비교",
-      "count": 60
+      "count": 68
     },
     {
       "id": "desk",
       "label": "사무·공부·책상템",
       "num": "05",
       "sub": "모니터 받침대·조명·장패드·태블릿까지 책상 위 아이템",
-      "count": 37
+      "count": 44
     },
     {
       "id": "living",
       "label": "욕실·수납·정리",
       "num": "06",
       "sub": "욕실 매트·샤워기·수납 검증템",
-      "count": 38
+      "count": 51
     },
     {
       "id": "interior",
       "label": "침구·인테리어·조명",
       "num": "07",
       "sub": "무드등·이불·커튼·센서등·캔들워머까지 방 분위기",
-      "count": 43
+      "count": 53
     },
     {
       "id": "outdoor",
       "label": "차량·캠핑·아웃도어",
       "num": "08",
       "sub": "캠핑 랜턴·의자·차량 에어건·무선충전 거치대",
-      "count": 41
+      "count": 53
     },
     {
       "id": "fashion",
       "label": "방한·패션잡화",
       "num": "09",
       "sub": "겨울 양말·장갑·발열내의·머플러·패딩조끼 가성비",
-      "count": 27
+      "count": 30
     },
     {
       "id": "daily",
       "label": "생필품·세제·화장지",
       "num": "10",
       "sub": "대용량 세제·섬유유연제·화장지·물티슈 재구매템",
-      "count": 41
+      "count": 51
     },
     {
       "id": "food",
       "label": "식품·생수·간편식",
       "num": "11",
       "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
-      "count": 92
+      "count": 112
     },
     {
       "id": "health",
       "label": "건강·영양제·마사지",
       "num": "12",
       "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
-      "count": 22
+      "count": 28
     },
     {
       "id": "appliance",
       "label": "생활가전·헤어케어",
       "num": "13",
       "sub": "보풀제거기·전기이발기·구강세정기·미니블렌더·폴딩포트 실속 비교",
-      "count": 27
+      "count": 31
     },
     {
       "id": "beauty",
       "label": "뷰티·헤어·바디",
       "num": "14",
       "sub": "샴푸·염색·보습크림·선크림·바디로션 대용량 단위가격 비교",
-      "count": 56
+      "count": 71
     },
     {
       "id": "pet",
       "label": "반려동물",
       "num": "15",
       "sub": "배변패드·사료·고양이 간식·강아지 껌·탈취제 단위가격 비교",
-      "count": 44
+      "count": 56
     },
     {
       "id": "stationery",
       "label": "문구·오피스",
       "num": "16",
       "sub": "볼펜·샤프·노트·파일·플래너 묶음 단위가격 비교",
-      "count": 28
+      "count": 41
     },
     {
       "id": "sports",
       "label": "스포츠·레저·홈트",
       "num": "17",
       "sub": "요가매트·아령·헬스장갑·쿨마스크·골프공 실속 비교",
-      "count": 26
+      "count": 31
     },
     {
       "id": "info",
@@ -12820,6 +12820,3059 @@
       "coupangUrl": "https://link.coupang.com/a/jLgRcKIRcO",
       "tossUrl": null,
       "thumb": "https://harupick.github.io/img/kitchentowel-kleenex-master-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cupramen-nongshim-friedudon-111-96",
+      "title": "농심 튀김우동 큰사발면 111g, 96개",
+      "price": 73900,
+      "reviews": 47211,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 96개 대량이라 보관 공간이 필요하고 큰사발이라 양이 많음 · 패스: 일반 컵·소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLg5MbuTEy",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cupramen-nongshim-friedudon-111-96.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "chili-paste-chungjungone-cho-gochujang-6",
+      "title": "청정원 순창 초고추장, 2.05kg, 6개",
+      "price": 34890,
+      "reviews": 98877,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 12kg 대량이라 다 쓰기 전에 굳거나 보관 공간이 필요함 · 패스: 500g~1kg 소용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLg66h87bg",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/chili-paste-chungjungone-cho-gochujang-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "ssamjang-haechandle-meat-50",
+      "title": "해찬들 고기전용 쌈장, 200g, 50개",
+      "price": 79900,
+      "reviews": 96773,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents",
+        "camping"
+      ],
+      "con": "단점: 50개 대량이라 유통기한과 보관 공간을 확인해야 함 · 패스: 한두 통만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLg8dYrKns",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/ssamjang-haechandle-meat-50.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "sugar-beksul-brown-5kg-2",
+      "title": "백설 갈색설탕, 5kg, 2개",
+      "price": 21000,
+      "reviews": 95785,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 10kg 대량이라 습기와 굳음을 조심해 보관해야 함 · 패스: 1kg 소용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLg850Qoij",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/sugar-beksul-brown-5kg-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "noodle-ottogi-jinbibimmyun-96",
+      "title": "오뚜기 진비빔면 156g, 96개",
+      "price": 56440,
+      "reviews": 88715,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 96개 대량이라 보관 공간이 필요하고 비빔면은 개인 취향이 갈림 · 패스: 8~16개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhavw41Wm",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/noodle-ottogi-jinbibimmyun-96.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "stock-chungjungone-chicken-2kg-6",
+      "title": "청정원 쉐프의 치킨스톡, 2kg, 6개",
+      "price": 83360,
+      "reviews": 82846,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 12kg 대량이라 업소·대가족이 아니면 남기 쉬움 · 패스: 500g 소용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhbc0Pwe4",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/stock-chungjungone-chicken-2kg-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cupramen-saewootang-24",
+      "title": "새우탕 컵 67g, 24개",
+      "price": 20670,
+      "reviews": 84489,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 24개라 보관 공간이 필요하고 컵면 특유의 짠맛이 부담될 수 있음 · 패스: 6개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhbUNuw5k",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cupramen-saewootang-24.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "jjajang-ottogi-jjasyullaeng-160",
+      "title": "오뚜기 짜슐랭 145g, 160개",
+      "price": 86300,
+      "reviews": 67772,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 160개 대량이라 보관 공간이 필요함 · 패스: 16~32개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhcEQSbE4",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/jjajang-ottogi-jjasyullaeng-160.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cupramen-ottogi-sesame-110-20",
+      "title": "오뚜기 참깨라면 컵 110g, 20개",
+      "price": 20840,
+      "reviews": 70932,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 20개라 보관 공간이 필요하고 참깨향 호불호가 갈림 · 패스: 5개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhdtGW3WK",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cupramen-ottogi-sesame-110-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "snack-lotte-custard-138-72",
+      "title": "롯데카스타드 오리지널, 138g, 72개",
+      "price": 144830,
+      "reviews": 74435,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 72개 대량이라 유통기한 안에 먹기 빠듯하고 보관 공간이 필요함 · 패스: 6~12개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhecqLe1c",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/snack-lotte-custard-138-72.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "snack-orion-chocosongi-50-120",
+      "title": "오리온 초코송이, 50g, 120개",
+      "price": 83270,
+      "reviews": 70658,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 120개 대량이라 보관 공간이 필요하고 초코가 녹기 쉬움 · 패스: 6~12개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhe51RWCG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/snack-orion-chocosongi-50-120.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cupramen-shinramen-big-114-32",
+      "title": "신라면 큰사발면 114g, 32개",
+      "price": 34270,
+      "reviews": 58055,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 큰사발 32개라 보관 공간이 필요하고 나트륨이 높음 · 패스: 일반 컵·소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhfYfmn7s",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cupramen-shinramen-big-114-32.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "coffee-lucasnine-latte-50-4",
+      "title": "루카스나인 시그니처 오리지널 라떼 커피믹스, 14.9g, 50개입, 4개",
+      "price": 67560,
+      "reviews": 57426,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 200개입 대량이라 보관 공간이 필요하고 당류가 들어 있음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhg0hMOo8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/coffee-lucasnine-latte-50-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "snack-orion-freshberry-straw-10",
+      "title": "오리온 후레쉬베리 딸기 6개입, 168g, 10개",
+      "price": 21000,
+      "reviews": 55091,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 10개 묶음이라 보관 공간이 필요하고 부드러워 눌리기 쉬움 · 패스: 1~2개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhhQBLj3c",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/snack-orion-freshberry-straw-10.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "tea-tgen-kombucha-pineapple-30-6",
+      "title": "티젠 파인애플 콤부차, 5g, 30개입, 6개",
+      "price": 44620,
+      "reviews": 51559,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 180개입 대량이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhiFyEzsq",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tea-tgen-kombucha-pineapple-30-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "drink-narand-cider-zero-pine-90",
+      "title": "나랑드사이다 제로 파인애플, 245ml, 90개",
+      "price": 35550,
+      "reviews": 47283,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 90개 대량이라 보관 공간이 필요함 · 패스: 12~24개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhjxkHLCS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/drink-narand-cider-zero-pine-90.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "milk-mtgt-lowfat-190-144",
+      "title": "맛있는우유GT 고소한 저지방 멸균우유, 190ml, 144개",
+      "price": 85740,
+      "reviews": 44706,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 144개 대량이라 보관 공간이 필요하고 지방이 적어 담백함이 호불호가 갈림 · 패스: 24~48개를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhkmt8ars",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/milk-mtgt-lowfat-190-144.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "tea-gomgom-barley-1500-72",
+      "title": "곰곰 고소한 보리차 무라벨, 72개, 1.5L",
+      "price": 62890,
+      "reviews": 36469,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 72병 대량이라 보관 공간이 필요하고 1.5L라 들기 무거움 · 패스: 12~24병을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhk9VjJ7I",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tea-gomgom-barley-1500-72.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "tomato-sweetto-stevia-1kg-4",
+      "title": "스윗토 스테비아 완숙토마토, 1kg, 4개",
+      "price": 27160,
+      "reviews": 32339,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 4kg 대량이라 금방 물러질 수 있어 냉장 보관이 필요함 · 패스: 1봉 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhlW5fha8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tomato-sweetto-stevia-1kg-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "apple-ugly-hwasagwa-3kg-2",
+      "title": "당도선별 못난이 햇사과, 3kg(중과), 2개",
+      "price": 21960,
+      "reviews": 22206,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 6kg 대량이라 보관 공간이 필요하고 못난이 상품이라 모양·크기가 고르지 않음 · 패스: 1.5kg 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhmJlZlcG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/apple-ugly-hwasagwa-3kg-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "haircolor-syoss-oleo-3a-10",
+      "title": "사이오스 올레오 크림 헤어 컬러 염모제, 3A노블애쉬, 10개",
+      "price": 66500,
+      "reviews": 64301,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 10개 묶음이라 다 쓰기 전에 남고 애쉬톤은 탈색 없이 잘 안 나올 수 있음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhnyH6xcO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/haircolor-syoss-oleo-3a-10.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "handsoap-ikekkut-refill-grape-6",
+      "title": "아이깨끗해 항균 폼 핸드솝 리필형 청포도, 450ml, 6개",
+      "price": 14790,
+      "reviews": 28306,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 6개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhs7CYjPE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/handsoap-ikekkut-refill-grape-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "handwash-kleenex-foam-lilac-4l-2",
+      "title": "크리넥스 폼솝 핸드워시 로즈라일락향, 4L, 2개",
+      "price": 23800,
+      "reviews": 15047,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 8L 대량이라 리필 통에 나눠 담아야 함 · 패스: 500ml 소형을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhtXEoiQK",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/handwash-kleenex-foam-lilac-4l-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "handsoap-ikekkut-grape-490-4",
+      "title": "아이깨끗해 항균 폼 핸드솝 청포도향, 490ml, 4개",
+      "price": 16830,
+      "reviews": 20837,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 4개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhuKUxzga",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/handsoap-ikekkut-grape-490-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "eyeliner-merge-slim-burgundy-10",
+      "title": "머지 더 퍼스트 슬림 젤 아이라이너 0.05g, GS5버건디베릴, 10개",
+      "price": 42280,
+      "reviews": 34375,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 10개 묶음이라 다 쓰기 전에 남을 수 있고 버건디 컬러는 데일리로 호불호가 갈림 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhvEDr5lQ",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/eyeliner-merge-slim-burgundy-10.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "shading-toocool-birodang-6",
+      "title": "투쿨포스쿨 아트클래스 바이로댕 쉐딩 엑스퍼트 9.5g + 듀얼 컨투어 브러쉬, 1.5호 뉴트럴, 6개",
+      "price": 62400,
+      "reviews": 25663,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 6개 묶음이라 보관 공간이 필요하고 1.5호 뉴트럴은 밝은 피부에 맞음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhwA7ODbE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shading-toocool-birodang-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "mascara-etude-curlfix-20",
+      "title": "에뛰드 컬 픽스 마스카라 8g, 그레이브라운, 20개",
+      "price": 161390,
+      "reviews": 21827,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 20개 대량이라 유통기한 안에 다 쓰기 어려움 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhxo5DLEa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mascara-etude-curlfix-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "lashserum-etude-mylash-30",
+      "title": "에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제, 9g, 30개",
+      "price": 117000,
+      "reviews": 25698,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 30개 대량이라 개봉 후 빨리 쓰기 어렵고 효과는 개인차가 큼 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhycTauWa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/lashserum-etude-mylash-30.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "eyecream-ahc-premier-tightening-10",
+      "title": "AHC 프리미어 라인 타이트닝 앰플 인 아이크림, 60ml, 10개",
+      "price": 122100,
+      "reviews": 16861,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 600ml 대량이라 다 쓰기 전에 남기 쉬움 · 패스: 1개를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhy2yFzr2",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/eyecream-ahc-premier-tightening-10.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cleansingbalm-banila-cleanit-25-40",
+      "title": "바닐라코 클린 잇 제로 포어 클래리파잉 클렌징 밤, 25ml, 40개",
+      "price": 171000,
+      "reviews": 14518,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 40개 대량이라 보관 공간이 필요하고 미니 사이즈라 금방 떨어짐 · 패스: 100ml 정품을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhz1UrpAa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cleansingbalm-banila-cleanit-25-40.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "liner-toocool-smudging-5",
+      "title": "투쿨포스쿨 아트클래스 스머징 트임 라이너 0.12g, 6호 더스크, 5개",
+      "price": 35950,
+      "reviews": 13525,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 5개 묶음이라 보관 공간이 필요하고 6호 더스크는 어두운 톤이라 밝은 메이크업엔 무거움 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhAXaR6w8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/liner-toocool-smudging-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "gel-nail-yuki-color-2",
+      "title": "유키 컬러젤, 178호 천사의속삭임, 2개",
+      "price": 5940,
+      "reviews": 12510,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 젤네일이라 UV 램프와 탑젤이 따로 필요함 · 패스: 일반 매니큐어를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhBPLl3y8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/gel-nail-yuki-color-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "suncream-cellfusion-toning-50",
+      "title": "셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++, 50ml, 1개",
+      "price": 12000,
+      "reviews": 7667,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 톤업 성분이 있어 밤에는 세안을 꼼꼼히 해야 함 · 패스: 무색 선크림을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhCHplSU0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/suncream-cellfusion-toning-50.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "sunstick-kimjm-aloe-uv-20",
+      "title": "김정문알로에 큐어 에어라이트 UV 쉴드 선스틱 SPF50+ PA++++, 20g, 1개",
+      "price": 10150,
+      "reviews": 4910,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 스틱형이라 얼굴 전체에 두껍게 바르기엔 양이 적음 · 패스: 대용량 선크림을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhDxcNI4G",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/sunstick-kimjm-aloe-uv-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "mask-drg-red-blemish-10-2",
+      "title": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
+      "price": 17640,
+      "reviews": 5435,
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 20매라 보관 공간이 필요하고 쿨링감이 강해 민감한 피부는 테스트가 필요함 · 패스: 1개입을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhEmNjCdU",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mask-drg-red-blemish-10-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "catpouch-sheba-salmon-tuna-70-120",
+      "title": "쉬바 1세이상 고양이 주식 파우치, 연어+참치, 70g, 120개",
+      "price": 113800,
+      "reviews": 35999,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 120개 대량이라 보관 공간이 필요하고 습식이라 개봉 후 바로 급여해야 함 · 패스: 12~24개를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhFdkkelw",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/catpouch-sheba-salmon-tuna-70-120.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "catcan-anf-fish-shrimp-95-72",
+      "title": "ANF 고양이 캔 생선, 참치 + 새우 혼합맛, 95g, 72개",
+      "price": 83290,
+      "reviews": 14869,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 72캔 대량이라 보관 공간이 필요함 · 패스: 6~12캔을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhF2Mbcrc",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/catcan-anf-fish-shrimp-95-72.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dogtreat-seollego-beef-85-60",
+      "title": "설레개 강아지 간식, 소고기, 85g, 60개",
+      "price": 91200,
+      "reviews": 14308,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 60개 대량이라 보관 공간이 필요함 · 패스: 5~10개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhGSKYZNs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dogtreat-seollego-beef-85-60.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cattreat-kkot-catmille-chicken-12",
+      "title": "꼬뜨 캣밀 트릿 고양이 동결건조 간식, 치킨, 120g, 12개",
+      "price": 156600,
+      "reviews": 10957,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 12개 대량이라 보관 공간이 필요하고 동결건조라 습기에 약함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhHLlBTY4",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cattreat-kkot-catmille-chicken-12.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dogfood-moumajin-soft-salmon-1kg-5",
+      "title": "무마진 전연령 강아지 소프트사료, 연어+황태, 1kg, 5개",
+      "price": 47000,
+      "reviews": 9267,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 5kg 대량이라 보관 공간이 필요하고 소프트사료라 냄새가 있을 수 있음 · 패스: 1~2kg을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhIEhQmRg",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dogfood-moumajin-soft-salmon-1kg-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cattreat-pororo-snack-40-36",
+      "title": "에이비에스엘 뽀로로 맛있는 고양이 스낵, 혼합맛(참치/페퍼민트), 40g, 36개",
+      "price": 16650,
+      "reviews": 9213,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 36개 대량이라 보관 공간이 필요함 · 패스: 4~6개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhJuORFBs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cattreat-pororo-snack-40-36.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "catcare-hiponic-ears-120-5",
+      "title": "하이포닉 편백수 고양이 귀세정제, 120ml, 5개",
+      "price": 83030,
+      "reviews": 9066,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 5개 묶음이라 1마리 가구엔 많고 귀 상태에 따라 수의사 상담이 필요할 수 있음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhKiZNsUC",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/catcare-hiponic-ears-120-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dogfood-harim-senior-real-chicken-1600-2",
+      "title": "하림펫푸드 시니어 강아지 더리얼 그레인프리 크런치 건식사료, 닭, 1.6kg, 2개",
+      "price": 57440,
+      "reviews": 2936,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 시니어 전용이라 어린 강아지엔 맞지 않고 3.2kg이라 대형견은 금방 먹음 · 패스: 전연령용·대용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhLdE8x64",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dogfood-harim-senior-real-chicken-1600-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cattreat-dongwon-newtro-stick-3",
+      "title": "동원뉴트리플랜 고양이 뉴트리 스틱, 혼합맛(참치/닭가슴살), 14g, 3개",
+      "price": 11250,
+      "reviews": 8357,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 3개라 금방 먹어 없어짐 · 패스: 대용량 묶음을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhL2quQmq",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cattreat-dongwon-newtro-stick-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dogfood-bonapeti-eye-1kg",
+      "title": "본아페티 강아지 기능성 사료, 눈물개선/눈건강, 1kg, 1개",
+      "price": 19800,
+      "reviews": 8339,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 1kg이라 소형견 한 달 먹거리 정도이고 기능성 사료는 전환이 필요함 · 패스: 대용량 사료를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhMTa223M",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dogfood-bonapeti-eye-1kg.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dogtreat-thinkyourdoggy-dingo-s-15p",
+      "title": "띵크유어도그티 강아지 딩고껌 소형 15P, 치킨, 240g, 1개",
+      "price": 5550,
+      "reviews": 7279,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 소형 전용이라 중형견 이상엔 양이 적음 · 패스: 대형용을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhNFIO2Tc",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dogtreat-thinkyourdoggy-dingo-s-15p.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dogdiaper-bansehsang-male-s-50",
+      "title": "반려세상 강아지 고급형 기저귀 수컷용, 소형, 50개입, 1개",
+      "price": 15580,
+      "reviews": 7422,
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 소형·수컷 전용이라 다른 체형엔 안 맞음 · 패스: 암컷·중형용을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhOuXp1xc",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dogdiaper-bansehsang-male-s-50.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "capsule-dolcegusto-lungo-decaf-5",
+      "title": "돌체구스토 룽고 디카페인 캡슐커피, 7g, 16개입, 5개",
+      "price": 41550,
+      "reviews": 19172,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 돌체구스토 머신 전용이라 다른 캡슐 머신엔 안 맞음 · 패스: 원두커피를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhPlUKa5s",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/capsule-dolcegusto-lungo-decaf-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "capsule-illy-decaf-21-3",
+      "title": "일리 디카프 디카페인 캡슐커피, 6.7g, 21개입, 3개",
+      "price": 31280,
+      "reviews": 13807,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 일리 호환 머신 전용이라 일반 네스프레소 머신과 안 맞음 · 패스: 원두커피를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhQdyVLhs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/capsule-illy-decaf-21-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "capsule-illy-classico-30-2",
+      "title": "일리 미디움 클라시코 캡슐커피, 6.7g, 30개입, 2개",
+      "price": 33500,
+      "reviews": 13314,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 일리 호환 머신 전용이라 머신 종류를 확인해야 함 · 패스: 돌체구스토 머신을 쓰면",
+      "coupangUrl": "https://link.coupang.com/a/jLhQ5uqSpo",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/capsule-illy-classico-30-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "steamer-siliman-easyway-multi-1100-2",
+      "title": "실리만 국내생산 이지웨이 실리콘 찜기 멀티 1100ml 허니옐로우 1개, 2개",
+      "price": 43000,
+      "reviews": 3601,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 2개 묶음이라 보관 공간이 필요하고 실리콘 특유의 냄새가 처음에 날 수 있음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhRVygirs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/steamer-siliman-easyway-multi-1100-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bin-dalpaeng-fubel-5l-5",
+      "title": "달팽이리빙 푸벨드마망 음식물 쓰레기통 5L, 화이트, 5개",
+      "price": 29990,
+      "reviews": 5778,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 5개 묶음이라 1개만 쓰면 남고 뚜껑을 매번 열고 닫아야 함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhSLStBw4",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bin-dalpaeng-fubel-5l-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "shaker-glasslock-green-500-2",
+      "title": "글라스락 강화유리 쉐이커, 그린, 500ml, 2개",
+      "price": 13900,
+      "reviews": 2229,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 강화유리라도 무거워 휴대용으로 가기엔 부담 · 패스: 플라스틱 쉐이커를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhTzgoDC0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shaker-glasslock-green-500-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "container-miranekitchen-miracle-3200-2",
+      "title": "미라네주방 야채보관 밀폐 미라클통 3200ml, 2개, 단품",
+      "price": 26460,
+      "reviews": 3729,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 3.2L 통 2개라 냉장고 자리를 많이 차지함 · 패스: 소형 용기를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhUoJgIrA",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/container-miranekitchen-miracle-3200-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pot-sisaem-jeongol-24-2",
+      "title": "시샘 경질 복 전골 냄비, 24cm, 2개",
+      "price": 25050,
+      "reviews": 3414,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 24cm 2개라 주방 수납이 넉넉해야 함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhVdnfrjg",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pot-sisaem-jeongol-24-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cutlery-tramontina-wood-steak-8",
+      "title": "트라몬티나 트레딕셔널 우드핸들 커트러리 스테이크세트, 혼합색상, 테이블 스푼 + 테이블 포크 + 스테이크 나이프, 8세트",
+      "price": 32210,
+      "reviews": 4155,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 8세트 대량이라 1인 가구엔 많고 우드 핸들은 물에 오래 담그면 안 됨 · 패스: 1세트만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhV71yJae",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cutlery-tramontina-wood-steak-8.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "grinder-maristar-morino-150-2",
+      "title": "마리슈타이거 모리노 깨갈이 양념통 미디움, 150ml, 2개",
+      "price": 15100,
+      "reviews": 4739,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 150ml 2개라 자주 갈기에는 용량이 작음 · 패스: 전동 그라인더를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhWZcNd5E",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/grinder-maristar-morino-150-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "container-locknlock-interlock-1l-8",
+      "title": "락앤락 인터락 밀폐용기 1L, 1개입, 8개",
+      "price": 13500,
+      "reviews": 1570,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 1L 8개라 보관 공간이 필요함 · 패스: 소용량 용기를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhXOaVtbU",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/container-locknlock-interlock-1l-8.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "icetray-honsul-8hole-3",
+      "title": "혼술반려 8구 실리콘 사각 왕얼음틀 하이볼 온더락 얼음트레이, 3개, 블랙",
+      "price": 16900,
+      "reviews": 1260,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 3개 묶음이라 냉동실 자리를 많이 차지함 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhYGBEsCW",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/icetray-honsul-8hole-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "hdd-wd-mypassport-2tb-blue",
+      "title": "WD My Passport 휴대용 외장하드 + 파우치, 2TB, 블루",
+      "price": 159000,
+      "reviews": 9081,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 2TB 용량이라 대용량 영상 작업엔 부족하고 파우치를 따로 챙겨야 함 · 패스: 4TB 이상을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLhZxfXusS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hdd-wd-mypassport-2tb-blue.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "game-nintendo-switch-minecraft",
+      "title": "닌텐도 스위치 마인크래프트 한글판",
+      "price": 29970,
+      "reviews": 4274,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 게임 카드만 포함이라 닌텐도 스위치 본체가 있어야 함 · 패스: 디지털 다운로드 버전을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh0pnByHk",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/game-nintendo-switch-minecraft.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "watchstrap-imol-galaxy-airfit-magnetic",
+      "title": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩, 블랙차콜, 1개",
+      "price": 17800,
+      "reviews": 3442,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 갤럭시워치 호환 전용이라 다른 워치는 안 맞음 · 패스: 메탈 스트랩을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh1fNMrwi",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/watchstrap-imol-galaxy-airfit-magnetic.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "lancable-venson-cat8-3m",
+      "title": "벤션 40기가비트 CAT8 랜선 랜케이블 3m, 혼합색상, 1개",
+      "price": 8500,
+      "reviews": 2735,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 3m라 길이가 짧고 40G는 공유기·랜카드가 함께 지원해야 발휘됨 · 패스: 5m 이상을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh173WtEG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/lancable-venson-cat8-3m.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "earcase-skinplayer-ng-airpodspro3",
+      "title": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스, 에어팟프로3, 토프, 1개",
+      "price": 19900,
+      "reviews": 2570,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 에어팟 프로 3 전용이라 다른 모델엔 안 맞고 케이스라 무선충전 위치를 확인해야 함 · 패스: 슬림 케이스를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh20QW8om",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/earcase-skinplayer-ng-airpodspro3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cable-itslife-pd-ctype-short-2",
+      "title": "이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블, 블랙, 2개",
+      "price": 4780,
+      "reviews": 2474,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 숏 케이블이라 충전기와 기기를 가깝게 둬야 함 · 패스: 1m 이상 긴 케이블을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh3PMn2aq",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cable-itslife-pd-ctype-short-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "keyboard-inote-bluetooth-k608rb",
+      "title": "아이노트 멀티커넥트 무선 블루투스 5.0 일반형 키보드, 화이트, K608RB, 제조사축",
+      "price": 24230,
+      "reviews": 1919,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 일반형 제조사축이라 기계식 타건감을 기대하기 어려움 · 패스: 기계식 키보드를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh4JHCdcO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/keyboard-inote-bluetooth-k608rb.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "mouse-redbean-dual-receiver-a37r",
+      "title": "레드빈 무소음 충전식 듀얼리시버 마우스, 매트블랙, A37R",
+      "price": 23900,
+      "reviews": 1700,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 충전식이라 USB-C 케이블을 챙겨야 하고 게이밍용 고감도는 아님 · 패스: 게이밍 마우스를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh5wKfkxV",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mouse-redbean-dual-receiver-a37r.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "shuttlecock-sportaholic-led-4",
+      "title": "스포홀릭 LED 야광 셔틀콕, 랜덤 발송, 4개입, 1개",
+      "price": 6400,
+      "reviews": 4041,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 랜덤 색상 발송이라 원하는 색을 고를 수 없음 · 패스: 일반 셔틀콕을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh6lhi47g",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shuttlecock-sportaholic-led-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pouch-popofancy-space-3step-6",
+      "title": "포포팬시 스페이스 3단 펜파우치, 카키, 6개",
+      "price": 42420,
+      "reviews": 2569,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 6개 묶음이라 1인 사용엔 많음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh7dg4bca",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pouch-popofancy-space-3step-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pencilcase-loonloon-667-mellow-3",
+      "title": "룬룬 667 멜로우 스탠다드 필통, 포레스트그린, 3개",
+      "price": 41750,
+      "reviews": 2407,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 3개 묶음이라 1개만 쓸 거면 남음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh7Yc2E2e",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pencilcase-loonloon-667-mellow-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "brush-jigu-calligraphy-12color-12",
+      "title": "지구화학 불어펜, 12색, 12세트",
+      "price": 80480,
+      "reviews": 2306,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 12세트 대량이라 학급·학원용이 아니면 남음 · 패스: 1세트만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh8URnX6O",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/brush-jigu-calligraphy-12color-12.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "ink-monami-magic-black-12",
+      "title": "모나미 매직 잉크, 흑색, 12개",
+      "price": 9650,
+      "reviews": 2122,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 매직 리필 전용이라 다른 펜에는 안 들어감 · 패스: 매직 세트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLh97URSwu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/ink-monami-magic-black-12.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "highlighter-pilot-frixion-violet-20",
+      "title": "프릭션 라이트 형광펜, 소프트바이올렛, 20개",
+      "price": 15390,
+      "reviews": 1992,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 20개 대량이라 보관 공간이 필요하고 열에 약해 차 안에 두면 안 됨 · 패스: 1~3개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLia8aJn3s",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/highlighter-pilot-frixion-violet-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pen-pilot-juiceup-05-20",
+      "title": "파이롯트 쥬스업 볼펜 0.5mm, 20개, 블랙",
+      "price": 25250,
+      "reviews": 1775,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 20개 대량이라 다 쓰기 전에 남을 수 있음 · 패스: 1~3개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLibZfIH7s",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pen-pilot-juiceup-05-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "label-copyland-white-12up-300",
+      "title": "올바른라벨 레이저 잉크젯 공용 흰색 라벨지, 12칸, 300개",
+      "price": 28600,
+      "reviews": 1467,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 300매 대량이라 다 쓰기 전에 남기 쉬움 · 패스: 10~20매만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLicUoueyG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/label-copyland-white-12up-300.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pencil-tucoby-coma-2b-72",
+      "title": "투코비 코마 삼각그립 교정연필 2B, 혼합색상, 72개",
+      "price": 17800,
+      "reviews": 1292,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 72개 대량이라 학기가 지나도 남음 · 패스: 12개 소량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLidN4XgPI",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pencil-tucoby-coma-2b-72.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "clipboard-peanuts-snoopy-a4-2",
+      "title": "피너츠 스누피 클립보드 A4, 랜덤 발송, 2개",
+      "price": 6850,
+      "reviews": 1196,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 랜덤 발송이라 캐릭터 디자인을 고를 수 없음 · 패스: 특정 디자인을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLieLBMNZQ",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/clipboard-peanuts-snoopy-a4-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "glove-iwanner-training-light-6",
+      "title": "아이워너 트레이닝 라이트형 헬스장갑, 그레이, 6개",
+      "price": 36160,
+      "reviews": 3216,
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 6개 묶음이라 1인 사용엔 많음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLifIcFODY",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/glove-iwanner-training-light-6.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "yogamat-melkin-tpe-8mm-3",
+      "title": "멜킨스포츠 TPE 요가매트 스탠다드 8mm, 샌드베이지, 3개",
+      "price": 28280,
+      "reviews": 1305,
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 3개 묶음이라 보관 공간이 필요하고 8mm는 두꺼워 균형 동작엔 둔함 · 패스: 얇은 매트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLigB1KE6S",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/yogamat-melkin-tpe-8mm-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "elbowpad-zerotohero-type2-grey",
+      "title": "제로투히어로 헬스 팔꿈치보호대 세트 Type2, 1세트, GREY",
+      "price": 14940,
+      "reviews": 1538,
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 좌우 세트라 한쪽만 필요하면 남고 핏이 안 맞으면 압박이 강함 · 패스: 소프트 밴드를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLihlrhSiO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/elbowpad-zerotohero-type2-grey.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "glove-prospecs-power-warm-3",
+      "title": "프로스펙스 파워 웜 스포츠 장갑, 블랙, 3개",
+      "price": 35700,
+      "reviews": 1463,
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 3개 묶음이라 여분으로 남기 쉬움 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLikAcNCfY",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/glove-prospecs-power-warm-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "inlineskate-wheelus-ace2-combo",
+      "title": "휠러스 아동용 에이스2 인라인스케이트 + 가방 + 보호대 + 헬멧 콤보 세트, 블랙",
+      "price": 81780,
+      "reviews": 1598,
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 아동용 사이즈라 발 크기를 꼭 확인해야 함 · 패스: 성인용 인라인을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLinqWShen",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/inlineskate-wheelus-ace2-combo.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "sinker-monkcross-drop-egg-5",
+      "title": "몽크로스 딤플 에기프리 A타입 물방울 야광 봉돌 쭈꾸미 갑오징어, 1개입, 5개",
+      "price": 8500,
+      "reviews": 1709,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 5개라 자주 잃어버리면 금방 없어짐 · 패스: 10개입 대용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLip8kODO8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/sinker-monkcross-drop-egg-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "golfball-asics-hexagon2-park-5",
+      "title": "아식스 헥사곤2 하이파워 파크 골프공 4피스 X-LABO, 5개, 1개입, 핑크",
+      "price": 106250,
+      "reviews": 1539,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 4피스 공이라 일반 파크골프공보다 가격대가 높음 · 패스: 저렴한 2피스 공을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiqZwXJC0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/golfball-asics-hexagon2-park-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "golfcover-circledesign-iron-10-2",
+      "title": "써클디자인골프 아이언 헤드 커버 10종 세트, 화이트, 2세트",
+      "price": 46280,
+      "reviews": 1946,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 2세트라 클럽이 10개 이하면 남음 · 패스: 1세트만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLirPBAsKa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/golfcover-circledesign-iron-10-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bikebell-sans-helmet-duck-a91-3",
+      "title": "삼에스 자전거용 헬멧 러버덕 라이트 벨 A91, 강아지, 3개",
+      "price": 9010,
+      "reviews": 1163,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 3개 묶음이라 자전거가 한 대면 남음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLisHqLflk",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bikebell-sans-helmet-duck-a91-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "induction-cuchen-ih-black-3400-3",
+      "title": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 방문설치, CIR-PB330TOB2, 빌트인",
+      "price": 296000,
+      "reviews": 2215,
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 빌트인·방문설치라 타공과 전기 공사 확인이 필요하고 인덕션용 냄비가 필요함 · 패스: 스탠드형을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiuTeLKmq",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/induction-cuchen-ih-black-3400-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "oven-mydear-3in1-multicooker-23l",
+      "title": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L 고객직접설치, MTO2300WH",
+      "price": 134000,
+      "reviews": 1518,
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 23L라 대가족 베이킹엔 좁고 자가설치라 무게가 있음 · 패스: 대형 오븐을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLixtisLaC",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/oven-mydear-3in1-multicooker-23l.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "oven-mydear-conventional-35l",
+      "title": "마이디어 컨벤셔널 오븐 35L 고객직접설치, PT3540(LA)",
+      "price": 55900,
+      "reviews": 4304,
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 35L 대형이라 놓을 자리와 환기가 필요함 · 패스: 소형 오븐을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiyb7jU5Y",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/oven-mydear-conventional-35l.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "brushhead-oa-cleanisoft-micro-4",
+      "title": "오아 클린이소프트 시리즈 전용 리필 미세모 화이트, 4개, OET-076-OTOWH",
+      "price": 10230,
+      "reviews": 1217,
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 클린이소프트 시리즈 전용이라 다른 칫솔엔 안 맞음 · 패스: 호환 칫솔모를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiy4LrQ8i",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/brushhead-oa-cleanisoft-micro-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "wrap-glad-magic-43m-24",
+      "title": "글래드 매직랩, 43.4m, 24개",
+      "price": 184170,
+      "reviews": 39633,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 24개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLizKxo7Ai",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/wrap-glad-magic-43m-24.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "kitchentowel-monariza-natureblanc-96",
+      "title": "모나리자 네이처블랑 에어볼 키친타올, 150매, 96개",
+      "price": 76320,
+      "reviews": 11871,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 96개 대량이라 보관 공간이 꽤 필요함 · 패스: 10~20개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiAwQfFjE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/kitchentowel-monariza-natureblanc-96.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "foil-sama-ecook-30m-30",
+      "title": "삼아삭스호일 e 쿠킹호일, 30m, 30개",
+      "price": 125050,
+      "reviews": 9697,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 30개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiBhSl2dM",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/foil-sama-ecook-30m-30.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "plate-lottecharm-eco-18-100-10",
+      "title": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm, 100개, 10개입",
+      "price": 59850,
+      "reviews": 5135,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 1,000매 대량이라 보관 공간이 필요함 · 패스: 100매만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiB4qIFOK",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/plate-lottecharm-eco-18-100-10.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "resistanceband-theraband-green-2m",
+      "title": "세라밴드 탄성저항 밴드 2M, 그린, 1개",
+      "price": 10600,
+      "reviews": 35292,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 한 가지 색상·강도라 단계별 운동엔 부족 · 패스: 여러 강도를 함께 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiJyWHP8C",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/resistanceband-theraband-green-2m.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bandage-carelive-sterile-30x3",
+      "title": "일동제약 케어리브 멸균반창고 기본형, 30개입, 3개",
+      "price": 15000,
+      "reviews": 45232,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 기본형 한 사이즈라 큰 상처엔 작을 수 있음 · 패스: 다양한 크기를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiRCczfr2",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bandage-carelive-sterile-30x3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "sleepband-withsleep-40-n01-5",
+      "title": "위드슬립 숙면보조밴드 4.0 N01, 5개",
+      "price": 24810,
+      "reviews": 18911,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 5개입 소량이라 금방 씀 · 패스: 대용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiSoUQ5Iq",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/sleepband-withsleep-40-n01-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dressing-medifoam-liquid-3",
+      "title": "메디폼 리퀴드 액상드레싱, 1개입, 3개",
+      "price": 13170,
+      "reviews": 17856,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 액상이라 깊은 상처엔 단독 사용이 어려움 · 패스: 밴드형을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiTbzx3Qa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dressing-medifoam-liquid-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "spotpatch-acnes-perfect-120x4",
+      "title": "아크네스 퍼펙트 솔루션 스팟 패치, 120개입, 4개",
+      "price": 35850,
+      "reviews": 16752,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 4팩 480개라 쓰기 전에 마르지 않게 보관해야 함 · 패스: 한 팩만 쓰려면",
+      "coupangUrl": "https://link.coupang.com/a/jLiUglPc5c",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/spotpatch-acnes-perfect-120x4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "toothbrush-philips-sonicare-3100-hx4039",
+      "title": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트, HX4039/23, 블랙, 화이트, 1세트",
+      "price": 94900,
+      "reviews": 3480,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 전용 칫솔모를 따로 사야 함 · 패스: 일반 칫솔로 충분하면",
+      "coupangUrl": "https://link.coupang.com/a/jLiYwaV3OS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/toothbrush-philips-sonicare-3100-hx4039.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "hotpack-happyday-pocket-150g-100",
+      "title": "해피데이 포켓용 대용량 핫팩 150g, 100개",
+      "price": 43900,
+      "reviews": 62910,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 100개 대용량이라 보관 공간이 필요 · 패스: 몇 개만 써 보려면",
+      "coupangUrl": "https://link.coupang.com/a/jLi0UwpR6G",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hotpack-happyday-pocket-150g-100.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "hotpack-bulgomhousa-patch-50g-200",
+      "title": "불곰하사 파스형 쏘핫 붙이는 핫팩 50g, 200개",
+      "price": 33020,
+      "reviews": 23926,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 200개 대용량이라 보관 공간이 큼 · 패스: 10~20개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi1CVHL88",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hotpack-bulgomhousa-patch-50g-200.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "hotpack-bulgomhousa-insole-260-40",
+      "title": "불곰하사 깔창핫팩 260mm, 40개",
+      "price": 25320,
+      "reviews": 22869,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 260mm 한 사이즈라 발 크기에 맞는지 확인 필요 · 패스: 다른 사이즈를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi3T8zMY0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hotpack-bulgomhousa-insole-260-40.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bubblewrap-tamsa-3layer-2",
+      "title": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 2개",
+      "price": 18770,
+      "reviews": 26457,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 붙일 창문 크기를 재서 재단해야 함 · 패스: 시트형 단열재를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi4EueYlU",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bubblewrap-tamsa-3layer-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bubblewrap-scohov-nordic-55t",
+      "title": "스코홈 북유럽 감성 뽁뽁이 5.5T, 슈퍼스타",
+      "price": 18900,
+      "reviews": 14154,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 2개라 넓은 창은 모자랄 수 있음 · 패스: 여러 개를 한 번에 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi5tqXdNQ",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bubblewrap-scohov-nordic-55t.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "doorseal-baromunpungji-urethane-5",
+      "title": "바로문풍지 사계절 우레탄 문풍지 9mm x 18mm x 3m, 5개",
+      "price": 6080,
+      "reviews": 23899,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 문틈 폭에 맞춰 재단해야 함 · 패스: 실리콘형 문풍지를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi6kvNTTo",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/doorseal-baromunpungji-urethane-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "doorseal-saenghwaldohagi-5blade-6m",
+      "title": "생활더하기 5중날 투명 문풍지 6m 2P, 2세트",
+      "price": 8940,
+      "reviews": 22682,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 접착면이 깨끗해야 잘 붙음 · 패스: 우레탄형을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi7j8zjQy",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/doorseal-saenghwaldohagi-5blade-6m.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "heatingtent-comet-onetouch",
+      "title": "코멧 원터치 난방텐트 + 보관가방",
+      "price": 29990,
+      "reviews": 9058,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 침대 크기에 맞는지 확인해야 함 · 패스: 텐트형을 원치 않으면",
+      "coupangUrl": "https://link.coupang.com/a/jLi8c4yeom",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/heatingtent-comet-onetouch.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "electricblanket-shinil-seb-h110cp",
+      "title": "신일 EMF 전기요 SEB-H110CP, 혼합색상, 싱글 (100 x 180 cm)",
+      "price": 44900,
+      "reviews": 3078,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 싱글 사이즈라 큰 침대엔 작음 · 패스: 더블을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi855BStE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/electricblanket-shinil-seb-h110cp.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "heater-haanheeh-p5000m",
+      "title": "한경희생활과학 PTC 타워형 사무실 가정용 온풍기 전기히터, HAAN-P5000M, 화이트",
+      "price": 48900,
+      "reviews": 2116,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 타워형이라 놓을 자리를 차지함 · 패스: 벽걸이·미니 히터를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLi9Uvf0RE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/heater-haanheeh-p5000m.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bathmat-natureliving-memoryfoam-gray",
+      "title": "네이쳐리빙 모던데일 뽀송 메모리폼 욕실 발매트, 그레이",
+      "price": 8400,
+      "reviews": 4947,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 물기를 자주 말려야 오래 감 · 패스: 얇은 타월 매트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjaHrsXn2",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bathmat-natureliving-memoryfoam-gray.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bathbag-maisondaya-drain-gray",
+      "title": "메종드아야 심플 물빠짐 목욕가방, 매트그레이",
+      "price": 9110,
+      "reviews": 3136,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 한 가지 색상이라 취향 선택지가 좁음 · 패스: 대용량 목욕가방을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjbKmMyWW",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bathbag-maisondaya-drain-gray.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "hanger-marketplan-suit-nonslip-30",
+      "title": "마켓플랜 논슬립 정장 옷걸이, 그레이, 30개",
+      "price": 28650,
+      "reviews": 1604,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 30개라 옷장 공간을 꽉 채우게 됨 · 패스: 10개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjcBtzj5g",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hanger-marketplan-suit-nonslip-30.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bathmat-forestpeople-goldentree",
+      "title": "숲과사람들 1+1 빨아쓰는 깨지지 않는 금전수 황금 돈나무 발매트 60*40cm 80*50cm 120*40cm, 황금 금전수",
+      "price": 17900,
+      "reviews": 2816,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 디자인이 화려해 인테리어를 가림 · 패스: 무지 매트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjdqh3cLk",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bathmat-forestpeople-goldentree.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "towel-terryfarmer-stripe-hotel-5",
+      "title": "테리파머 스트라이프 디자인 선염 호텔 수건 180g 30수 면사, 베이비블루 + 베이비핑크, 5개",
+      "price": 22070,
+      "reviews": 2161,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 두 색 혼합이라 한 색만 원하면 어긋남 · 패스: 무지 수건을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjehi380q",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/towel-terryfarmer-stripe-hotel-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "towel-deochakhan-herringbone-200g-5",
+      "title": "더착한원이스토리 헤링본 호텔 수건 타올 200g 40수 코마사, 포레스트그린, 5개",
+      "price": 17370,
+      "reviews": 1325,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 200g이라 두껍고 마르는 시간이 길 수 있음 · 패스: 얇은 수건을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLje3wd1vU",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/towel-deochakhan-herringbone-200g-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "towel-songwol-business-76g-20",
+      "title": "송월타월 업소용 세면타올 76g 면사, 화이트, 20개",
+      "price": 27100,
+      "reviews": 1797,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 76g 얇은 타월이라 도톰함은 부족 · 패스: 두꺼운 수건을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjfOCSE7E",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/towel-songwol-business-76g-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "backscrub-hoainter-glove-2",
+      "title": "호아인터 등 때타올 때장갑 등 때밀이, 1세트, 2개입, 블랙",
+      "price": 8990,
+      "reviews": 1317,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 2개입이라 가족이 쓰기엔 적음 · 패스: 목욕용 장갑을 원치 않으면",
+      "coupangUrl": "https://link.coupang.com/a/jLjgAU2INw",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/backscrub-hoainter-glove-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "hanger-homenhouse-coat-nonslip-200",
+      "title": "홈앤하우스 자국남지 않는 논슬립 코팅 바지걸이, 크림화이트, 200개",
+      "price": 92620,
+      "reviews": 4295,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 200개 대용량이라 보관 공간이 필요 · 패스: 20~30개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjhqctGKa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hanger-homenhouse-coat-nonslip-200.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "livingbox-iris-oca-clear-20",
+      "title": "아이리스 국내 제조 다용도 심플 리빙박스 OCA, 투명, 20개",
+      "price": 37100,
+      "reviews": 4040,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 20개라 쌓을 자리를 넉넉히 확보해야 함 · 패스: 몇 개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjifYzkJM",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/livingbox-iris-oca-clear-20.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "shelf-comet-door-hanging-3tier-2",
+      "title": "코멧 홈 3단 다용도 문걸이 수납선반 L 훅사이즈, 블랙, 2개",
+      "price": 36310,
+      "reviews": 3025,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 문틈 두께에 맞는지 확인해야 함 · 패스: 벽 선반을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjkG5wi5Y",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shelf-comet-door-hanging-3tier-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "towelbar-spiderlock-steel-2",
+      "title": "스파이더락 스텐 수건걸이10, 실버, 2개",
+      "price": 18600,
+      "reviews": 2376,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 2개라 욕실·주방에 나눠 쓰기 지난함 · 패스: 긴 수건걸이를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjltH2ks8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/towelbar-spiderlock-steel-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "basket-isopum-damda-foldable-pink",
+      "title": "이소품 담다 접이식 바스켓, 핑크, 1개",
+      "price": 16300,
+      "reviews": 1713,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 핑크 한 색상이라 선택지가 좁음 · 패스: 접이식이 아니어도 되면",
+      "coupangUrl": "https://link.coupang.com/a/jLjmjIpLfU",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/basket-isopum-damda-foldable-pink.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dishsoap-pongpong-29l-4",
+      "title": "퐁퐁 주방세제, 2.9L, 4개",
+      "price": 27970,
+      "reviews": 7338,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 4병 대용량이라 보관 공간을 차지함 · 패스: 한 병만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjp0mfeJE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dishsoap-pongpong-29l-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dishsoap-soonsaem-baking-soda-14l-2",
+      "title": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 2개",
+      "price": 6120,
+      "reviews": 36467,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 리필형이라 기존 용기가 있어야 함 · 패스: 본품을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjqVdtqA8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dishsoap-soonsaem-baking-soda-14l-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dishsoap-chamgreen-pomegranate-860x2",
+      "title": "참그린 석류식초 설거지 주방세제 리필, 860ml, 2개",
+      "price": 6110,
+      "reviews": 19099,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 860ml라 자주 리필해야 함 · 패스: 대용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjrIU3WkS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dishsoap-chamgreen-pomegranate-860x2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bleach-yuhanrox-original-15kg",
+      "title": "유한락스 오리지날, 15kg, 1개",
+      "price": 16830,
+      "reviews": 10295,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 15kg 통이라 옮기고 보관하기 부담 · 패스: 작은 용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjsBqKKXs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bleach-yuhanrox-original-15kg.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "toiletbrush-inathome-wall-gray-2",
+      "title": "인앳홈 벽부착 변기 청소솔, 그레이, 2개",
+      "price": 8760,
+      "reviews": 10394,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 벽면이 매끈해야 잘 붙음 · 패스: 바닥형 청소솔을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjtxOpwQu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/toiletbrush-inathome-wall-gray-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "mopcloth-3m-doubleaction-20p-5",
+      "title": "스카치브라이트 올뉴 더블액션 물걸레 청소포 표준형 20p, 5개",
+      "price": 36220,
+      "reviews": 4818,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 20p 5팩이라 리필 주기가 짧음 · 패스: 극세사 패드를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjuC9jJXo",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mopcloth-3m-doubleaction-20p-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dryrack-hanssem-yangnalkae",
+      "title": "한샘 양날개 프레쉬 건조대, 크림화이트 + 라이트그레이",
+      "price": 36360,
+      "reviews": 4524,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 펼치면 자리를 꽤 차지함 · 패스: 접이식 소형 건조대를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjvrdUrQW",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dryrack-hanssem-yangnalkae.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "cleantissue-yuhanclorox-fresh-75x4",
+      "title": "유한클로락스 청소세정티슈 프레시 센트 75매, 4개",
+      "price": 25270,
+      "reviews": 2852,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 시트형이라 넓은 면적엔 여러 장이 필요 · 패스: 물걸레포를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjweUby68",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cleantissue-yuhanclorox-fresh-75x4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "dryrack-panmulsan-stainless-foldable",
+      "title": "팬물산 스텐 접이식 빨래건조대, 화이트",
+      "price": 12590,
+      "reviews": 3304,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 접이식이라 펼칠 때 높이가 낮음 · 패스: 대형 건조대를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjwZuhuqO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dryrack-panmulsan-stainless-foldable.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "mop-rubbermaid-reveal-spray-set",
+      "title": "러버메이드 리빌 스프레이맙 밀대청소기 + 청소물통 + 극세사패드 3p, 3세트",
+      "price": 109440,
+      "reviews": 3436,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 3세트라 한 세트만 필요하면 남음 · 패스: 한 세트만 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjxPnKHN6",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mop-rubbermaid-reveal-spray-set.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "softener-downy-indoor-freshclean-5",
+      "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1L, 5개",
+      "price": 28370,
+      "reviews": 259377,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 5통 대용량이라 보관 공간이 필요 · 패스: 한 통만 사려면",
+      "coupangUrl": "https://link.coupang.com/a/jLjyAwRTiu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/softener-downy-indoor-freshclean-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "softener-pigeon-indoor-mysticrain-refill-2",
+      "title": "피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필, 2.3L, 2개",
+      "price": 15300,
+      "reviews": 31561,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjzoDJ87o",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/softener-pigeon-indoor-mysticrain-refill-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "woolwash-woolshampoo-original-3l-2",
+      "title": "울샴푸 오리지널 본품, 3L, 2개",
+      "price": 16210,
+      "reviews": 114969,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 2통이라 보관 공간이 필요 · 패스: 한 통만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjz7HZryu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/woolwash-woolshampoo-original-3l-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "softener-pigeon-regular-yellowmimosa-refill-4",
+      "title": "피죤 레귤러 섬유유연제 옐로미모사 리필, 2.3L, 4개",
+      "price": 13020,
+      "reviews": 95178,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjATi6jKu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/softener-pigeon-regular-yellowmimosa-refill-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "detergent-atosafe-dustmite-25l-4",
+      "title": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
+      "price": 17910,
+      "reviews": 72018,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 4통 대용량이라 보관 공간이 필요 · 패스: 한 통만 사려면",
+      "coupangUrl": "https://link.coupang.com/a/jLjBEGND2W",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/detergent-atosafe-dustmite-25l-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "softener-snuggle-huggablecotton-4l",
+      "title": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
+      "price": 16450,
+      "reviews": 51791,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 4L 통이라 부피가 큼 · 패스: 리필·소용량을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjCsPR8xg",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/softener-snuggle-huggablecotton-4l.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "mattresscover-benebedding-soft-waterproof",
+      "title": "베네베딩 소프트 방수 매트리스 커버 밴드형",
+      "price": 6350,
+      "reviews": 25110,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 매트리스 두께에 맞는지 확인 필요 · 패스: 누빔 패드를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjDfpkmXY",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mattresscover-benebedding-soft-waterproof.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pillow-nemoline-zipper-cloud",
+      "title": "네모라인 국내생산 지퍼형 구름베개솜, 1개",
+      "price": 8420,
+      "reviews": 14538,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 1개라 베개 짝을 맞추려면 두 개를 사야 함 · 패스: 2개 세트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjD0cXceO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pillow-nemoline-zipper-cloud.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bedpad-amante-newdays-beige",
+      "title": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 베이지",
+      "price": 27450,
+      "reviews": 6199,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 침대 사이즈에 맞게 골라야 함 · 패스: 고정밴드형을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjEPSZ6PI",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bedpad-amante-newdays-beige.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "pillow-marcellin-allershield-white",
+      "title": "마르셀린 알러쉴드 베이직 베개솜, 화이트, 1개",
+      "price": 14260,
+      "reviews": 4184,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 1개라 여분으로 쓰려면 두 개가 필요 · 패스: 세트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjFGfEc7o",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pillow-marcellin-allershield-white.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "curtain-homenest-blackout-3layer-1plus1",
+      "title": "1+1 HOMEY NEST 완벽 빛차단 3중직 단열 방풍 암막커튼 거실 커텐 아일렛형",
+      "price": 20270,
+      "reviews": 10538,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 아일렛형이라 커튼봉이 있어야 함 · 패스: 도넛형 커튼을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjGvz37wi",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/curtain-homenest-blackout-3layer-1plus1.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "curtain-shezhome-trudy-blackout",
+      "title": "쉬즈홈 트루디 아일렛 암막 커튼 1p",
+      "price": 12510,
+      "reviews": 6305,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 한 장만 들었으니 창문 폭에 맞게 두 장 이상 필요 · 패스: 세트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjHd5Bcqa",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/curtain-shezhome-trudy-blackout.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "topper-lapomme-nordic-fleece-gray",
+      "title": "라뽐므 노르빅 극세사 겨울 토퍼, 애쉬 그레이",
+      "price": 33800,
+      "reviews": 5390,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 겨울용이라 여름엔 덥고 두께감이 있음 · 패스: 사계절용을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjH3zKjJs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/topper-lapomme-nordic-fleece-gray.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "duvetcover-lapomme-nordic-hotel-beige",
+      "title": "라뽐므 노르빅 호텔식 이불커버, 카멜베이지",
+      "price": 20550,
+      "reviews": 5444,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 이불솜은 따로 있어야 함 · 패스: 세트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjINmZbSm",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/duvetcover-lapomme-nordic-hotel-beige.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "bodypillow-jouni-momodog-long-blue",
+      "title": "조우니 모모독 롱 바디필로우, 블루",
+      "price": 21740,
+      "reviews": 1672,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 길어서 침대 폭을 많이 차지함 · 패스: 작은 쿠션을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjJxMSZ08",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bodypillow-jouni-momodog-long-blue.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "ceilinglight-laiton-led-50w",
+      "title": "라이톤 LED 일자 천장등 등기구 50W, 주광색",
+      "price": 9900,
+      "reviews": 3523,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 전선 연결이 필요해 설치가 번거로움 · 패스: 스탠드 조명을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjKjzXPmm",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/ceilinglight-laiton-led-50w.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "chair-tiyard-mesh-posture",
+      "title": "티야드 자세교정 공부 사무용 의자 허리받침 컴퓨터 메쉬 사무실의자, 화이트 + 그레이",
+      "price": 39900,
+      "reviews": 10735,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 조립이 필요하고 메쉬라 겨울엔 시릴 수 있음 · 패스: 방석형 의자를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjLhzlEbY",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/chair-tiyard-mesh-posture.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "box-houdifurniture-color-4tier",
+      "title": "하우디가구 칼라 박스, 엔틱옹이, 4단",
+      "price": 29350,
+      "reviews": 12171,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 4단이라 책상 위 자리를 차지함 · 패스: 낮은 수납함을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjL5wm57Y",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/box-houdifurniture-color-4tier.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "tape-3m-scotch-550-refill-60",
+      "title": "쓰리엠 스카치 다용도테이프 550 리필 12mm x 30m, 혼합색상, 60개",
+      "price": 60120,
+      "reviews": 2442,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 60개 대용량이라 낱개로 뜯어 써야 함 · 패스: 디스펜서 포함을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjMSWWmGr",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tape-3m-scotch-550-refill-60.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "paper-hivbright-a4-80g-5000",
+      "title": "하이브라이트 복사용지 A4용지 80g, 5000개, A4",
+      "price": 32900,
+      "reviews": 8154,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 5,000매 한 박스라 보관 공간이 큼 · 패스: 소량 묶음을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjNEV5iDY",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/paper-hivbright-a4-80g-5000.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "tapedispenser-jaljalrio-petit-skyblue-2",
+      "title": "잘잘리오 쁘띠 어린이 안전 테이프 디스펜서, 06 스카이 블루, 2개",
+      "price": 28920,
+      "reviews": 9975,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "parents"
+      ],
+      "con": "단점: 어린이용이라 성인 사무용으론 작음 · 패스: 일반 디스펜서를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjQhrIRH2",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tapedispenser-jaljalrio-petit-skyblue-2.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "stickerremover-vtech-marker-5",
+      "title": "Vtech 스티커 리무버 마카펜, 5개",
+      "price": 14660,
+      "reviews": 2619,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 냄새가 있을 수 있어 환기 필요 · 패스: 스티커를 그대로 두려면",
+      "coupangUrl": "https://link.coupang.com/a/jLjQ0n92tM",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/stickerremover-vtech-marker-5.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "correctiontape-deli-macaronblue-10",
+      "title": "델리 수정테이프 5mm x 6m, 마카롱블루, 10개",
+      "price": 11870,
+      "reviews": 7901,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 10개라 다 쓰기 전에 굳을 수 있음 · 패스: 두세 개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjR4i2ys0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/correctiontape-deli-macaronblue-10.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "piggybank-popofancy-happypig-mint-3",
+      "title": "포포팬시 해피 돼지 저금통, 민트, 3개",
+      "price": 17010,
+      "reviews": 3668,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 3개라 하나만 원하면 남음 · 패스: 1개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjUsuxikS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/piggybank-popofancy-happypig-mint-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "notepad-disney-reporter-40p-3",
+      "title": "디즈니 캐릭터 기자 수첩 40매, 혼합색상, 3개입",
+      "price": 3320,
+      "reviews": 1393,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "studio"
+      ],
+      "con": "단점: 40매라 메모량이 적음 · 패스: 두꺼운 노트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjVjQN6w8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/notepad-disney-reporter-40p-3.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "painting-kit-wongrid-lemon-splash",
+      "title": "원그리드 DIY 명화그리기 세트 캔버스 유화 그림그리기, 레몬 스플래시, 1개",
+      "price": 11330,
+      "reviews": 1371,
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 완성까지 시간이 꽤 걸림 · 패스: 바로 완성되는 그림을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLjWgEqglE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/painting-kit-wongrid-lemon-splash.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "insole-northbike-memoryfoam-2pair",
+      "title": "노스바이크 메모리폼 깔창 NCSI-001 2족",
+      "price": 8580,
+      "reviews": 13368,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 신발 앞코가 좁으면 깔창이 겹칠 수 있음 · 패스: 얇은 깔창을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLj3pSX1NI",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/insole-northbike-memoryfoam-2pair.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "slipper-dodopartner-signal-black",
+      "title": "도도파트너스 시그널 슬리퍼 블랙",
+      "price": 5600,
+      "reviews": 12526,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 한 가지 색상이라 선택지가 좁음 · 패스: 쿠션 슬리퍼를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLj5K1pU2C",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/slipper-dodopartner-signal-black.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "thermal-maronfive-heattouch-set",
+      "title": "마른파이브 여성용 히트터치 기모 내의 세트",
+      "price": 19800,
+      "reviews": 10977,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 기모라 도톰해 겉옷 안에 티가 날 수 있음 · 패스: 얇은 발열내의를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLj9Q3wuAK",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/thermal-maronfive-heattouch-set.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "airmat-intex-durabim-basic",
+      "title": "인텍스 듀라빔 베이직 에어매트",
+      "price": 22880,
+      "reviews": 1647,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 공기를 넣고 빼는 펌프가 따로 있어야 함 · 패스: 자충식 매트를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkaL7uSCy",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/airmat-intex-durabim-basic.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "tarp-davrec-waterproof-sheet",
+      "title": "데이브렉 다용도 방수 타프시트",
+      "price": 16910,
+      "reviews": 1598,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 고정용 팩·로프는 함께 챙겨야 함 · 패스: 사이즈가 큰 타프를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkb3BwHiS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tarp-davrec-waterproof-sheet.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "coolerbag-estebanhof-waterproof-27l",
+      "title": "에스테반호프 방수 아이스 멀티포켓 쿨러백, 혼합색상, 27L",
+      "price": 28350,
+      "reviews": 1312,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 27L라 들고 다니기엔 부피가 있음 · 패스: 소형 쿨러백을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkc1gHcpE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/coolerbag-estebanhof-waterproof-27l.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "runningbelt-smallishop-waterproof",
+      "title": "스몰리샵 방수 런닝가방 등산 스포츠 물병 힙색 러닝벨트",
+      "price": 11500,
+      "reviews": 1582,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 큰 물병은 들어가지 않을 수 있음 · 패스: 백팩형을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkdSrD6c0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/runningbelt-smallishop-waterproof.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "wiper-daboni-hybrid-2p",
+      "title": "다보니 하이브리드 와이퍼 2p, 컨텐츠 참조",
+      "price": 11520,
+      "reviews": 50007,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "parents"
+      ],
+      "con": "단점: 차종별 사이즈를 주문 전에 확인해야 함 · 패스: 순정 와이퍼를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkeD3vVvg",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/wiper-daboni-hybrid-2p.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "glasscoating-glossbro-rainshield-4",
+      "title": "글로스브로 레인쉴드 유리발수코팅제, 500ml, 4개",
+      "price": 25920,
+      "reviews": 9032,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 바르는 작업이 번거롭고 4개라 남을 수 있음 · 패스: 한 개만 써 보려면",
+      "coupangUrl": "https://link.coupang.com/a/jLkfOVv1cO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/glasscoating-glossbro-rainshield-4.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "antifreeze-bullsone-ready-1l-15",
+      "title": "불스원 사계절 물없이 바로쓰는 부동액 보충용, 15개, 1L",
+      "price": 95550,
+      "reviews": 14532,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "parents"
+      ],
+      "con": "단점: 15개 대용량이라 차고에 둘 공간이 필요 · 패스: 한 개만 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkgXB8N2G",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/antifreeze-bullsone-ready-1l-15.jpg",
+      "checkedDate": "2026-12-25"
+    },
+    {
+      "id": "carfilter-filterforyou-blue-cfub005",
+      "title": "필터포유 블루 자동차 에어컨 필터, CFUB005, 1개",
+      "price": 5500,
+      "reviews": 9588,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "parents"
+      ],
+      "con": "단점: 차종·연식에 맞는 규격을 확인해야 함 · 패스: 활성탄 필터를 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jLkhRimhZk",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/carfilter-filterforyou-blue-cfub005.jpg",
       "checkedDate": "2026-12-25"
     },
     {

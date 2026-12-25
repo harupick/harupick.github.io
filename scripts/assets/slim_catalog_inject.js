@@ -198,7 +198,7 @@
       out.push('        <div class="p-meta">' + eT(p.meta || "") + '</div>');
       var tags = p.tags || [], styles = p.tagStyles || [];
       if(tags.length){
-        var spans = tags.map(function(t, i){ return '<span class="' + eA(i < styles.length ? styles[i] : "tag") + '">' + eT(t) + '</span>'; }).join("");
+        var spans = tags.map(function(t, i){ return '<span class="' + eA(i < styles.length ? styles[i] : "tag") + '">' + eT(t) + '</span>'; }).join(" ");
         out.push('        <div class="p-tags">' + spans + '</div>');
       }
       if(p.fit) out.push('        <p class="p-fit">' + eT(p.fit) + '</p>');
@@ -260,6 +260,12 @@
         applyFilter();
         updateSavedUI();
         renderTop10();
+        // v25: 최근 본 상품 트레이 · 신규 도구 셀렉트(단가 계산·교체일 .ics·가격 흐름) 카탈로그 갱신
+        if(typeof renderRecent === "function") renderRecent();
+        if(typeof ucRefreshCatalog === "function") ucRefreshCatalog();
+        if(typeof icsRefreshCatalog === "function") icsRefreshCatalog();
+        if(typeof pcRefreshCatalog === "function") pcRefreshCatalog();
+        if(loaded.has("info")){ var fb = document.getElementById("infoFallback"); if(fb && fb.parentNode) fb.parentNode.removeChild(fb); }
         // 홈 픽·정보 카드가 이제 로드됐으면 채운다 (비어 있을 때만)
         var picks = $("#homePicks"), info = $("#homeInfo");
         if(picks && !picks.children.length && typeof PICK_IDS !== "undefined"){

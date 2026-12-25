@@ -14,9 +14,9 @@
       "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
       "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
     ],
-    "count": 27
+    "count": 30
   },
-  "count": 27,
+  "count": 30,
   "order": [
     "socks-duballo",
     "gloves-naesongpum",
@@ -44,7 +44,10 @@
     "socks-dubalro-sneaker-ankle-10",
     "socks-dubalro-golji-mid-10",
     "neckwarmer-tightend-hoodie",
-    "neckwarmer-abig-cotton-3"
+    "neckwarmer-abig-cotton-3",
+    "insole-northbike-memoryfoam-2pair",
+    "slipper-dodopartner-signal-black",
+    "thermal-maronfive-heattouch-set"
   ],
   "items": [
     {
@@ -1544,6 +1547,183 @@
       ],
       "productId": "7123722518",
       "itemId": "28302575311"
+    },
+    {
+      "id": "insole-northbike-memoryfoam-2pair",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "노스바이크 메모리폼 깔창 NCSI-001 2족",
+      "brand": "노스바이크",
+      "price": 8580,
+      "priceText": "8,580원",
+      "unitPrice": "NCSI-001 · 2족",
+      "reviews": 13368,
+      "fit": "메모리폼으로 발바닥을 받쳐 주는 노스바이크 깔창 NCSI-001 2족 세트예요.",
+      "con": "단점: 신발 앞코가 좁으면 깔창이 겹칠 수 있음 · 패스: 얇은 깔창을 원하면",
+      "link": "https://link.coupang.com/a/jLj3pSX1NI",
+      "img": "img/insole-northbike-memoryfoam-2pair.jpg",
+      "imgUrl": "https://harupick.github.io/img/insole-northbike-memoryfoam-2pair.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "깔창",
+        "노스바이크",
+        "2족"
+      ],
+      "band": "low",
+      "search": "노스바이크 메모리폼 깔창 NCSI-001 2족",
+      "meta": "리뷰 13,368개 · NCSI-001 · 2족 · 로켓배송 · 12/25 기준",
+      "imgAlt": "노스바이크 메모리폼 깔창 2족",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLj3pSX1NI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "335175250",
+      "itemId": "18216581932"
+    },
+    {
+      "id": "slipper-dodopartner-signal-black",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "도도파트너스 시그널 슬리퍼 블랙",
+      "brand": "도도파트너스",
+      "price": 5600,
+      "priceText": "5,600원",
+      "unitPrice": "시그널 · 블랙",
+      "reviews": 12526,
+      "fit": "가볍게 신는 도도파트너스 시그널 슬리퍼 블랙 한 켤레이에요.",
+      "con": "단점: 한 가지 색상이라 선택지가 좁음 · 패스: 쿠션 슬리퍼를 원하면",
+      "link": "https://link.coupang.com/a/jLj5K1pU2C",
+      "img": "img/slipper-dodopartner-signal-black.jpg",
+      "imgUrl": "https://harupick.github.io/img/slipper-dodopartner-signal-black.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "슬리퍼",
+        "도도파트너스",
+        "블랙"
+      ],
+      "band": "low",
+      "search": "도도파트너스 시그널 슬리퍼 블랙",
+      "meta": "리뷰 12,526개 · 시그널 · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "도도파트너스 시그널 슬리퍼 블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLj5K1pU2C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "97757472",
+      "itemId": "300150484"
+    },
+    {
+      "id": "thermal-maronfive-heattouch-set",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "마른파이브 여성용 히트터치 기모 내의 세트",
+      "brand": "마른파이브",
+      "price": 19800,
+      "priceText": "19,800원",
+      "unitPrice": "기모 내의 세트",
+      "reviews": 10977,
+      "fit": "기모를 넣어 보온을 챙기는 마른파이브 여성용 히트터치 내의 세트예요.",
+      "con": "단점: 기모라 도톰해 겉옷 안에 티가 날 수 있음 · 패스: 얇은 발열내의를 원하면",
+      "link": "https://link.coupang.com/a/jLj9Q3wuAK",
+      "img": "img/thermal-maronfive-heattouch-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/thermal-maronfive-heattouch-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "내의",
+        "마른파이브",
+        "기모"
+      ],
+      "band": "low",
+      "search": "마른파이브 여성용 히트터치 기모 내의 세트",
+      "meta": "리뷰 10,977개 · 기모 내의 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "마른파이브 히트터치 기모 내의 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLj9Q3wuAK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "318079991",
+      "itemId": "1015319529"
     }
   ]
 }

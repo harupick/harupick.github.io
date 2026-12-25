@@ -14,9 +14,9 @@
       "중량·단위가격 — 사료 1.2~5kg, 껌 60g×10개·1kg, 배변패드 50매×2의 1g·1매당 가격을 비교.",
       "기능·보관 — 뼈/관절·장건강 기능성 사료는 성분을, 간식 120개·24캔은 보관 공간을 확인."
     ],
-    "count": 44
+    "count": 56
   },
-  "count": 44,
+  "count": 56,
   "order": [
     "puppypad-tamsa-50x2",
     "catsnack-temptations-mixup-75x5",
@@ -61,7 +61,19 @@
     "dogsnack-escadorosi-hwangtae-2",
     "doggum-ggotte-chika-6",
     "petsupp-cocobrown-deodorizer-12",
-    "dogpad-bluepet-bosomi-160x3"
+    "dogpad-bluepet-bosomi-160x3",
+    "catpouch-sheba-salmon-tuna-70-120",
+    "catcan-anf-fish-shrimp-95-72",
+    "dogtreat-seollego-beef-85-60",
+    "cattreat-kkot-catmille-chicken-12",
+    "dogfood-moumajin-soft-salmon-1kg-5",
+    "cattreat-pororo-snack-40-36",
+    "catcare-hiponic-ears-120-5",
+    "dogfood-harim-senior-real-chicken-1600-2",
+    "cattreat-dongwon-newtro-stick-3",
+    "dogfood-bonapeti-eye-1kg",
+    "dogtreat-thinkyourdoggy-dingo-s-15p",
+    "dogdiaper-bansehsang-male-s-50"
   ],
   "items": [
     {
@@ -2673,6 +2685,743 @@
       ],
       "productId": "8309081978",
       "itemId": "28806023560"
+    },
+    {
+      "id": "catpouch-sheba-salmon-tuna-70-120",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "쉬바 1세이상 고양이 주식 파우치, 연어+참치, 70g, 120개",
+      "brand": "쉬바",
+      "price": 113800,
+      "priceText": "113,800원",
+      "unitPrice": "70g × 120개 · 100g당 1,355원",
+      "reviews": 35999,
+      "fit": "한 포씩 뜯어 주는 쉬바 1세 이상 고양이 주식 파우치 연어+참치 70g 120개 한 박스예요.",
+      "con": "단점: 120개 대량이라 보관 공간이 필요하고 습식이라 개봉 후 바로 급여해야 함 · 패스: 12~24개를 원하면",
+      "link": "https://link.coupang.com/a/jLhFdkkelw",
+      "img": "img/catpouch-sheba-salmon-tuna-70-120.jpg",
+      "imgUrl": "https://harupick.github.io/img/catpouch-sheba-salmon-tuna-70-120.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이파우치",
+        "쉬바",
+        "연어참치",
+        "120개"
+      ],
+      "band": "high",
+      "search": "쉬바 고양이 주식 파우치 연어 참치 70g 120개",
+      "meta": "리뷰 35,999개 · 70g × 120개 · 100g당 1,355원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쉬바 고양이 주식 파우치",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhFdkkelw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7251679199",
+      "itemId": "28075792568"
+    },
+    {
+      "id": "catcan-anf-fish-shrimp-95-72",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "ANF 고양이 캔 생선, 참치 + 새우 혼합맛, 95g, 72개",
+      "brand": "ANF",
+      "price": 83290,
+      "priceText": "83,290원",
+      "unitPrice": "95g × 72개 · 10g당 122원",
+      "reviews": 14869,
+      "fit": "참치와 새우 살이 듬뿍 든 ANF 고양이 캔 95g 72개 한 박스예요.",
+      "con": "단점: 72캔 대량이라 보관 공간이 필요함 · 패스: 6~12캔을 원하면",
+      "link": "https://link.coupang.com/a/jLhF2Mbcrc",
+      "img": "img/catcan-anf-fish-shrimp-95-72.jpg",
+      "imgUrl": "https://harupick.github.io/img/catcan-anf-fish-shrimp-95-72.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이캔",
+        "ANF",
+        "참치새우",
+        "72개"
+      ],
+      "band": "high",
+      "search": "ANF 고양이 캔 생선 참치 새우 95g 72개",
+      "meta": "리뷰 14,869개 · 95g × 72개 · 10g당 122원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "ANF 고양이 캔 참치 새우",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhF2Mbcrc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "12546733",
+      "itemId": "28076159396"
+    },
+    {
+      "id": "dogtreat-seollego-beef-85-60",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "설레개 강아지 간식, 소고기, 85g, 60개",
+      "brand": "설레개",
+      "price": 91200,
+      "priceText": "91,200원",
+      "unitPrice": "85g × 60개 · 10g당 179원",
+      "reviews": 14308,
+      "fit": "기호성이 좋은 소고기 간식을 한 봉씩 주는 설레개 강아지 간식 85g 60개 묶음이에요.",
+      "con": "단점: 60개 대량이라 보관 공간이 필요함 · 패스: 5~10개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLhGSKYZNs",
+      "img": "img/dogtreat-seollego-beef-85-60.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogtreat-seollego-beef-85-60.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지간식",
+        "설레개",
+        "소고기",
+        "60개"
+      ],
+      "band": "high",
+      "search": "설레개 강아지 간식 소고기 85g 60개",
+      "meta": "리뷰 14,308개 · 85g × 60개 · 10g당 179원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "설레개 강아지 간식",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhGSKYZNs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2033936932",
+      "itemId": "28331669714"
+    },
+    {
+      "id": "cattreat-kkot-catmille-chicken-12",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "꼬뜨 캣밀 트릿 고양이 동결건조 간식, 치킨, 120g, 12개",
+      "brand": "꼬뜨",
+      "price": 156600,
+      "priceText": "156,600원",
+      "unitPrice": "120g × 12개 · 10g당 1,088원",
+      "reviews": 10957,
+      "fit": "고양이 입맛을 사로잡는 동결건조 트릿 꼬뜨 캣밀 트릿 치킨 120g 12개 묶음이에요.",
+      "con": "단점: 12개 대량이라 보관 공간이 필요하고 동결건조라 습기에 약함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhHLlBTY4",
+      "img": "img/cattreat-kkot-catmille-chicken-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/cattreat-kkot-catmille-chicken-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "동결건조",
+        "고양이간식",
+        "꼬뜨",
+        "12개"
+      ],
+      "band": "high",
+      "search": "꼬뜨 캣밀 트릿 고양이 동결건조 간식 치킨 120g 12개",
+      "meta": "리뷰 10,957개 · 120g × 12개 · 10g당 1,088원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "꼬뜨 캣밀 트릿",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhHLlBTY4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1858924459",
+      "itemId": "29198428224"
+    },
+    {
+      "id": "dogfood-moumajin-soft-salmon-1kg-5",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "무마진 전연령 강아지 소프트사료, 연어+황태, 1kg, 5개",
+      "brand": "무마진",
+      "price": 47000,
+      "priceText": "47,000원",
+      "unitPrice": "1kg × 5개 · 100g당 940원",
+      "reviews": 9267,
+      "fit": "연어와 황태로 만든 부드러운 알갱이 무마진 전연령 강아지 소프트사료 1kg 5개 묶음이에요.",
+      "con": "단점: 5kg 대량이라 보관 공간이 필요하고 소프트사료라 냄새가 있을 수 있음 · 패스: 1~2kg을 원하면",
+      "link": "https://link.coupang.com/a/jLhIEhQmRg",
+      "img": "img/dogfood-moumajin-soft-salmon-1kg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-moumajin-soft-salmon-1kg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지사료",
+        "무마진",
+        "소프트사료",
+        "1kg×5"
+      ],
+      "band": "mid",
+      "search": "무마진 전연령 강아지 소프트사료 연어 황태 1kg 5개",
+      "meta": "리뷰 9,267개 · 1kg × 5개 · 100g당 940원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "무마진 강아지 소프트사료",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhIEhQmRg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6360022922",
+      "itemId": "28513425811"
+    },
+    {
+      "id": "cattreat-pororo-snack-40-36",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "에이비에스엘 뽀로로 맛있는 고양이 스낵, 혼합맛(참치/페퍼민트), 40g, 36개",
+      "brand": "에이비에스엘",
+      "price": 16650,
+      "priceText": "16,650원",
+      "unitPrice": "40g × 36개 · 10g당 116원",
+      "reviews": 9213,
+      "fit": "작은 봉지로 가볍게 주는 뽀로로 맛있는 고양이 스낵 참치/페퍼민트 40g 36개 묶음이에요.",
+      "con": "단점: 36개 대량이라 보관 공간이 필요함 · 패스: 4~6개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLhJuORFBs",
+      "img": "img/cattreat-pororo-snack-40-36.jpg",
+      "imgUrl": "https://harupick.github.io/img/cattreat-pororo-snack-40-36.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이간식",
+        "뽀로로",
+        "스낵",
+        "36개"
+      ],
+      "band": "low",
+      "search": "에이비에스엘 뽀로로 맛있는 고양이 스낵 40g 36개",
+      "meta": "리뷰 9,213개 · 40g × 36개 · 10g당 116원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "뽀로로 고양이 스낵",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhJuORFBs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6090056252",
+      "itemId": "19793357372"
+    },
+    {
+      "id": "catcare-hiponic-ears-120-5",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "하이포닉 편백수 고양이 귀세정제, 120ml, 5개",
+      "brand": "하이포닉",
+      "price": 83030,
+      "priceText": "83,030원",
+      "unitPrice": "120ml × 5개 · 1개당 16,606원",
+      "reviews": 9066,
+      "fit": "귀지를 순하게 닦아 주는 하이포닉 편백수 고양이 귀세정제 120ml 5개 묶음이에요.",
+      "con": "단점: 5개 묶음이라 1마리 가구엔 많고 귀 상태에 따라 수의사 상담이 필요할 수 있음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhKiZNsUC",
+      "img": "img/catcare-hiponic-ears-120-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/catcare-hiponic-ears-120-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "귀세정제",
+        "고양이",
+        "편백수",
+        "120ml×5"
+      ],
+      "band": "high",
+      "search": "하이포닉 편백수 고양이 귀세정제 120ml 5개",
+      "meta": "리뷰 9,066개 · 120ml × 5개 · 1개당 16,606원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "하이포닉 고양이 귀세정제",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhKiZNsUC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "22882898",
+      "itemId": "29198428288"
+    },
+    {
+      "id": "dogfood-harim-senior-real-chicken-1600-2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "하림펫푸드 시니어 강아지 더리얼 그레인프리 크런치 건식사료, 닭, 1.6kg, 2개",
+      "brand": "하림펫푸드",
+      "price": 57440,
+      "priceText": "57,440원",
+      "unitPrice": "1.6kg × 2개 · 100g당 1,795원",
+      "reviews": 2936,
+      "fit": "7세 이상 노령견의 소화를 생각한 하림펫푸드 시니어 더리얼 그레인프리 크런치 건식사료 닭 1.6kg 2개예요.",
+      "con": "단점: 시니어 전용이라 어린 강아지엔 맞지 않고 3.2kg이라 대형견은 금방 먹음 · 패스: 전연령용·대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLhLdE8x64",
+      "img": "img/dogfood-harim-senior-real-chicken-1600-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-harim-senior-real-chicken-1600-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지사료",
+        "하림펫푸드",
+        "시니어",
+        "그레인프리"
+      ],
+      "band": "mid",
+      "search": "하림펫푸드 시니어 강아지 더리얼 그레인프리 크런치 건식사료 닭 1.6kg 2개",
+      "meta": "리뷰 2,936개 · 1.6kg × 2개 · 100g당 1,795원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "하림펫푸드 시니어 더리얼 사료",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhLdE8x64",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8442619917",
+      "itemId": "28075863696"
+    },
+    {
+      "id": "cattreat-dongwon-newtro-stick-3",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "동원뉴트리플랜 고양이 뉴트리 스틱, 혼합맛(참치/닭가슴살), 14g, 3개",
+      "brand": "동원뉴트리플랜",
+      "price": 11250,
+      "priceText": "11,250원",
+      "unitPrice": "14g × 3개 · 10g당 2,679원",
+      "reviews": 8357,
+      "fit": "한입에 쏙 짜 주는 동원뉴트리플랜 고양이 뉴트리 스틱 참치/닭가슴살 14g 3개예요.",
+      "con": "단점: 3개라 금방 먹어 없어짐 · 패스: 대용량 묶음을 원하면",
+      "link": "https://link.coupang.com/a/jLhL2quQmq",
+      "img": "img/cattreat-dongwon-newtro-stick-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/cattreat-dongwon-newtro-stick-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고양이간식",
+        "뉴트리스틱",
+        "동원",
+        "3개"
+      ],
+      "band": "low",
+      "search": "동원뉴트리플랜 고양이 뉴트리 스틱 14g 3개",
+      "meta": "리뷰 8,357개 · 14g × 3개 · 10g당 2,679원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "동원 고양이 뉴트리 스틱",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhL2quQmq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6685417566",
+      "itemId": "15430915798"
+    },
+    {
+      "id": "dogfood-bonapeti-eye-1kg",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "본아페티 강아지 기능성 사료, 눈물개선/눈건강, 1kg, 1개",
+      "brand": "본아페티",
+      "price": 19800,
+      "priceText": "19,800원",
+      "unitPrice": "1kg × 1개 · 100g당 1,980원",
+      "reviews": 8339,
+      "fit": "눈물 자국과 눈 건강을 신경 쓴 본아페티 강아지 기능성 사료 1kg이에요.",
+      "con": "단점: 1kg이라 소형견 한 달 먹거리 정도이고 기능성 사료는 전환이 필요함 · 패스: 대용량 사료를 원하면",
+      "link": "https://link.coupang.com/a/jLhMTa223M",
+      "img": "img/dogfood-bonapeti-eye-1kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-bonapeti-eye-1kg.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지사료",
+        "본아페티",
+        "기능성",
+        "눈건강"
+      ],
+      "band": "low",
+      "search": "본아페티 강아지 기능성 사료 눈물개선 눈건강 1kg",
+      "meta": "리뷰 8,339개 · 1kg × 1개 · 100g당 1,980원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "본아페티 강아지 기능성 사료",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhMTa223M",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6927497653",
+      "itemId": "22699410090"
+    },
+    {
+      "id": "dogtreat-thinkyourdoggy-dingo-s-15p",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "띵크유어도그티 강아지 딩고껌 소형 15P, 치킨, 240g, 1개",
+      "brand": "띵크유어도그티",
+      "price": 5550,
+      "priceText": "5,550원",
+      "unitPrice": "240g × 1개 · 10g당 231원",
+      "reviews": 7279,
+      "fit": "치킨 맛으로 껌 대용으로 주는 띵크유어도그티 강아지 딩고껌 소형 15P 240g이에요.",
+      "con": "단점: 소형 전용이라 중형견 이상엔 양이 적음 · 패스: 대형용을 원하면",
+      "link": "https://link.coupang.com/a/jLhNFIO2Tc",
+      "img": "img/dogtreat-thinkyourdoggy-dingo-s-15p.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogtreat-thinkyourdoggy-dingo-s-15p.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지간식",
+        "딩고껌",
+        "치킨",
+        "소형"
+      ],
+      "band": "low",
+      "search": "띵크유어도그티 강아지 딩고껌 소형 15P 240g",
+      "meta": "리뷰 7,279개 · 240g × 1개 · 10g당 231원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "띵크유어도그티 딩고껌 소형",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhNFIO2Tc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "189728137",
+      "itemId": "19887560"
+    },
+    {
+      "id": "dogdiaper-bansehsang-male-s-50",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "반려세상 강아지 고급형 기저귀 수컷용, 소형, 50개입, 1개",
+      "brand": "반려세상",
+      "price": 15580,
+      "priceText": "15,580원",
+      "unitPrice": "50개입 × 1개 · 1매당 312원",
+      "reviews": 7422,
+      "fit": "수컷 소형견 마킹 대비로 쓰는 반려세상 강아지 고급형 기저귀 수컷용 소형 50개입이에요.",
+      "con": "단점: 소형·수컷 전용이라 다른 체형엔 안 맞음 · 패스: 암컷·중형용을 원하면",
+      "link": "https://link.coupang.com/a/jLhOuXp1xc",
+      "img": "img/dogdiaper-bansehsang-male-s-50.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogdiaper-bansehsang-male-s-50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강아지기저귀",
+        "반려세상",
+        "수컷",
+        "소형"
+      ],
+      "band": "low",
+      "search": "반려세상 강아지 고급형 기저귀 수컷용 소형 50개입",
+      "meta": "리뷰 7,422개 · 50개입 × 1개 · 1매당 312원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "반려세상 강아지 기저귀",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhOuXp1xc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9523779093",
+      "itemId": "21258155680"
     }
   ]
 }

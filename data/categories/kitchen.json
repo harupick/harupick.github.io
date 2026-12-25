@@ -14,9 +14,9 @@
       "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
       "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
     ],
-    "count": 93
+    "count": 105
   },
-  "count": 93,
+  "count": 105,
   "order": [
     "airfryer-oyeah",
     "ricecooker-cuckoo",
@@ -110,7 +110,19 @@
     "foodcontainer-locknlock-classic-2",
     "pot-cookin-wood-ceramic-20",
     "fryingpan-chefwin-316-24",
-    "kimchicontainer-easyfree-hwangto-12"
+    "kimchicontainer-easyfree-hwangto-12",
+    "capsule-dolcegusto-lungo-decaf-5",
+    "capsule-illy-decaf-21-3",
+    "capsule-illy-classico-30-2",
+    "steamer-siliman-easyway-multi-1100-2",
+    "bin-dalpaeng-fubel-5l-5",
+    "shaker-glasslock-green-500-2",
+    "container-miranekitchen-miracle-3200-2",
+    "pot-sisaem-jeongol-24-2",
+    "cutlery-tramontina-wood-steak-8",
+    "grinder-maristar-morino-150-2",
+    "container-locknlock-interlock-1l-8",
+    "icetray-honsul-8hole-3"
   ],
   "items": [
     {
@@ -5495,6 +5507,746 @@
       ],
       "productId": "6847694244",
       "itemId": "29200854809"
+    },
+    {
+      "id": "capsule-dolcegusto-lungo-decaf-5",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "돌체구스토 룽고 디카페인 캡슐커피, 7g, 16개입, 5개",
+      "brand": "돌체구스토",
+      "price": 41550,
+      "priceText": "41,550원",
+      "unitPrice": "7g × 16개입 × 5개 · 10g당 742원",
+      "reviews": 19172,
+      "fit": "카페인 부담 없이 마시는 돌체구스토 룽고 디카페인 캡슐커피 16개입 5개 묶음이에요.",
+      "con": "단점: 돌체구스토 머신 전용이라 다른 캡슐 머신엔 안 맞음 · 패스: 원두커피를 원하면",
+      "link": "https://link.coupang.com/a/jLhPlUKa5s",
+      "img": "img/capsule-dolcegusto-lungo-decaf-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-dolcegusto-lungo-decaf-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "돌체구스토",
+        "디카페인",
+        "16개입×5"
+      ],
+      "band": "mid",
+      "search": "돌체구스토 룽고 디카페인 캡슐커피 16개입 5개",
+      "meta": "리뷰 19,172개 · 7g × 16개입 × 5개 · 10g당 742원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "돌체구스토 룽고 디카페인 캡슐",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhPlUKa5s",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8402372002",
+      "itemId": "24663281952"
+    },
+    {
+      "id": "capsule-illy-decaf-21-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "일리 디카프 디카페인 캡슐커피, 6.7g, 21개입, 3개",
+      "brand": "일리",
+      "price": 31280,
+      "priceText": "31,280원",
+      "unitPrice": "6.7g × 21개입 × 3개 · 10g당 741원",
+      "reviews": 13807,
+      "fit": "디카페인으로도 진한 향을 챙기는 일리 디카프 디카페인 캡슐커피 21개입 3개 묶음이에요.",
+      "con": "단점: 일리 호환 머신 전용이라 일반 네스프레소 머신과 안 맞음 · 패스: 원두커피를 원하면",
+      "link": "https://link.coupang.com/a/jLhQdyVLhs",
+      "img": "img/capsule-illy-decaf-21-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-illy-decaf-21-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "일리",
+        "디카페인",
+        "21개입×3"
+      ],
+      "band": "mid",
+      "search": "일리 디카프 디카페인 캡슐커피 21개입 3개",
+      "meta": "리뷰 13,807개 · 6.7g × 21개입 × 3개 · 10g당 741원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "일리 디카프 디카페인 캡슐",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhQdyVLhs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "2528388",
+      "itemId": "6938258111"
+    },
+    {
+      "id": "capsule-illy-classico-30-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "일리 미디움 클라시코 캡슐커피, 6.7g, 30개입, 2개",
+      "brand": "일리",
+      "price": 33500,
+      "priceText": "33,500원",
+      "unitPrice": "6.7g × 30개입 × 2개 · 10g당 833원",
+      "reviews": 13314,
+      "fit": "일리의 대표 블렌드로 데일리 아침을 여는 일리 미디움 클라시코 캡슐커피 30개입 2개예요.",
+      "con": "단점: 일리 호환 머신 전용이라 머신 종류를 확인해야 함 · 패스: 돌체구스토 머신을 쓰면",
+      "link": "https://link.coupang.com/a/jLhQ5uqSpo",
+      "img": "img/capsule-illy-classico-30-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-illy-classico-30-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "캡슐커피",
+        "일리",
+        "클라시코",
+        "30개입×2"
+      ],
+      "band": "mid",
+      "search": "일리 미디움 클라시코 캡슐커피 30개입 2개",
+      "meta": "리뷰 13,314개 · 6.7g × 30개입 × 2개 · 10g당 833원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "일리 미디움 클라시코 캡슐",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhQ5uqSpo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9245944438",
+      "itemId": "26820348134"
+    },
+    {
+      "id": "steamer-siliman-easyway-multi-1100-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "실리만 국내생산 이지웨이 실리콘 찜기 멀티 1100ml 허니옐로우 1개, 2개",
+      "brand": "실리만",
+      "price": 43000,
+      "priceText": "43,000원",
+      "unitPrice": "1100ml × 2개 · 1개당 21,500원",
+      "reviews": 3601,
+      "fit": "전자레인지에 데워 간편하게 찌는 실리만 이지웨이 실리콘 찜기 멀티 1100ml 허니옐로우 2개예요.",
+      "con": "단점: 2개 묶음이라 보관 공간이 필요하고 실리콘 특유의 냄새가 처음에 날 수 있음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhRVygirs",
+      "img": "img/steamer-siliman-easyway-multi-1100-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/steamer-siliman-easyway-multi-1100-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "찜기",
+        "실리콘",
+        "실리만",
+        "1100ml×2"
+      ],
+      "band": "mid",
+      "search": "실리만 이지웨이 실리콘 찜기 멀티 1100ml 허니옐로우 2개",
+      "meta": "리뷰 3,601개 · 1100ml × 2개 · 1개당 21,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "실리만 실리콘 찜기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhRVygirs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "app",
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8615350526",
+      "itemId": "29469165182"
+    },
+    {
+      "id": "bin-dalpaeng-fubel-5l-5",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "달팽이리빙 푸벨드마망 음식물 쓰레기통 5L, 화이트, 5개",
+      "brand": "달팽이리빙",
+      "price": 29990,
+      "priceText": "29,990원",
+      "unitPrice": "5L × 5개 · 1개당 5,998원",
+      "reviews": 5778,
+      "fit": "냄새를 막고 싱크대 옆에 두는 달팽이리빙 푸벨드마망 음식물 쓰레기통 5L 5개 묶음이에요.",
+      "con": "단점: 5개 묶음이라 1개만 쓰면 남고 뚜껑을 매번 열고 닫아야 함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhSLStBw4",
+      "img": "img/bin-dalpaeng-fubel-5l-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/bin-dalpaeng-fubel-5l-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "음식물쓰레기통",
+        "달팽이리빙",
+        "5L",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "달팽이리빙 푸벨드마망 음식물 쓰레기통 5L 5개",
+      "meta": "리뷰 5,778개 · 5L × 5개 · 1개당 5,998원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "달팽이리빙 음식물 쓰레기통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhSLStBw4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1092613989",
+      "itemId": "19737868037"
+    },
+    {
+      "id": "shaker-glasslock-green-500-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "글라스락 강화유리 쉐이커, 그린, 500ml, 2개",
+      "brand": "글라스락",
+      "price": 13900,
+      "priceText": "13,900원",
+      "unitPrice": "500ml × 2개 · 1개당 6,950원",
+      "reviews": 2229,
+      "fit": "단백질 셰이크·과일주스를 흔들어 먹는 글라스락 강화유리 쉐이커 그린 500ml 2개 묶음이에요.",
+      "con": "단점: 강화유리라도 무거워 휴대용으로 가기엔 부담 · 패스: 플라스틱 쉐이커를 원하면",
+      "link": "https://link.coupang.com/a/jLhTzgoDC0",
+      "img": "img/shaker-glasslock-green-500-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/shaker-glasslock-green-500-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쉐이커",
+        "글라스락",
+        "강화유리",
+        "500ml×2"
+      ],
+      "band": "low",
+      "search": "글라스락 강화유리 쉐이커 그린 500ml 2개",
+      "meta": "리뷰 2,229개 · 500ml × 2개 · 1개당 6,950원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "글라스락 강화유리 쉐이커",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhTzgoDC0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "321751030",
+      "itemId": "20089509838"
+    },
+    {
+      "id": "container-miranekitchen-miracle-3200-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "미라네주방 야채보관 밀폐 미라클통 3200ml, 2개, 단품",
+      "brand": "미라네주방",
+      "price": 26460,
+      "priceText": "26,460원",
+      "unitPrice": "3200ml × 2개 · 1세트당 13,230원",
+      "reviews": 3729,
+      "fit": "야채를 씻어 물기를 빼고 밀폐 보관하는 미라네주방 야채보관 미라클통 3200ml 2개예요.",
+      "con": "단점: 3.2L 통 2개라 냉장고 자리를 많이 차지함 · 패스: 소형 용기를 원하면",
+      "link": "https://link.coupang.com/a/jLhUoJgIrA",
+      "img": "img/container-miranekitchen-miracle-3200-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/container-miranekitchen-miracle-3200-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀폐용기",
+        "야채보관",
+        "미라클통",
+        "3200ml×2"
+      ],
+      "band": "mid",
+      "search": "미라네주방 야채보관 밀폐 미라클통 3200ml 2개",
+      "meta": "리뷰 3,729개 · 3200ml × 2개 · 1세트당 13,230원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "미라네주방 야채보관 미라클통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhUoJgIrA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8275173031",
+      "itemId": "23948829540"
+    },
+    {
+      "id": "pot-sisaem-jeongol-24-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "시샘 경질 복 전골 냄비, 24cm, 2개",
+      "brand": "시샘",
+      "price": 25050,
+      "priceText": "25,050원",
+      "unitPrice": "24cm × 2개 · 1개당 12,525원",
+      "reviews": 3414,
+      "fit": "전골·찌개를 넉넉히 끓이는 시샘 경질 복 전골 냄비 24cm 2개 묶음이에요.",
+      "con": "단점: 24cm 2개라 주방 수납이 넉넉해야 함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhVdnfrjg",
+      "img": "img/pot-sisaem-jeongol-24-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/pot-sisaem-jeongol-24-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전골냄비",
+        "시샘",
+        "24cm",
+        "2개"
+      ],
+      "band": "mid",
+      "search": "시샘 경질 복 전골 냄비 24cm 2개",
+      "meta": "리뷰 3,414개 · 24cm × 2개 · 1개당 12,525원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "시샘 전골 냄비",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhVdnfrjg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1821043460",
+      "itemId": "29201846138"
+    },
+    {
+      "id": "cutlery-tramontina-wood-steak-8",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "트라몬티나 트레딕셔널 우드핸들 커트러리 스테이크세트, 혼합색상, 테이블 스푼 + 테이블 포크 + 스테이크 나이프, 8세트",
+      "brand": "트라몬티나",
+      "price": 32210,
+      "priceText": "32,210원",
+      "unitPrice": "8세트 · 1세트당 4,026원",
+      "reviews": 4155,
+      "fit": "우드 핸들 감성이 좋은 트라몬티나 트레딕셔널 커트러리 스테이크세트 8세트예요.",
+      "con": "단점: 8세트 대량이라 1인 가구엔 많고 우드 핸들은 물에 오래 담그면 안 됨 · 패스: 1세트만 필요하면",
+      "link": "https://link.coupang.com/a/jLhV71yJae",
+      "img": "img/cutlery-tramontina-wood-steak-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/cutlery-tramontina-wood-steak-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "커트러리",
+        "트라몬티나",
+        "스테이크세트",
+        "8세트"
+      ],
+      "band": "mid",
+      "search": "트라몬티나 우드핸들 커트러리 스테이크세트 8세트",
+      "meta": "리뷰 4,155개 · 8세트 · 1세트당 4,026원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "트라몬티나 커트러리 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhV71yJae",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7810444160",
+      "itemId": "29198613681"
+    },
+    {
+      "id": "grinder-maristar-morino-150-2",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "마리슈타이거 모리노 깨갈이 양념통 미디움, 150ml, 2개",
+      "brand": "마리슈타이거",
+      "price": 15100,
+      "priceText": "15,100원",
+      "unitPrice": "150ml × 2개 · 1개당 7,550원",
+      "reviews": 4739,
+      "fit": "참깨·후추를 갈아 바로 뿌리는 마리슈타이거 모리노 깨갈이 양념통 150ml 2개예요.",
+      "con": "단점: 150ml 2개라 자주 갈기에는 용량이 작음 · 패스: 전동 그라인더를 원하면",
+      "link": "https://link.coupang.com/a/jLhWZcNd5E",
+      "img": "img/grinder-maristar-morino-150-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/grinder-maristar-morino-150-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "양념통",
+        "깨갈이",
+        "마리슈타이거",
+        "2개"
+      ],
+      "band": "low",
+      "search": "마리슈타이거 모리노 깨갈이 양념통 150ml 2개",
+      "meta": "리뷰 4,739개 · 150ml × 2개 · 1개당 7,550원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "마리슈타이거 깨갈이 양념통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhWZcNd5E",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5109090633",
+      "itemId": "24754997984"
+    },
+    {
+      "id": "container-locknlock-interlock-1l-8",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 인터락 밀폐용기 1L, 1개입, 8개",
+      "brand": "락앤락",
+      "price": 13500,
+      "priceText": "13,500원",
+      "unitPrice": "1L × 8개 · 1세트당 1,688원",
+      "reviews": 1570,
+      "fit": "반찬·소분·냉동 보관에 두루 쓰는 락앤락 인터락 밀폐용기 1L 8개 묶음이에요.",
+      "con": "단점: 1L 8개라 보관 공간이 필요함 · 패스: 소용량 용기를 원하면",
+      "link": "https://link.coupang.com/a/jLhXOaVtbU",
+      "img": "img/container-locknlock-interlock-1l-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/container-locknlock-interlock-1l-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀폐용기",
+        "락앤락",
+        "인터락",
+        "1L×8"
+      ],
+      "band": "low",
+      "search": "락앤락 인터락 밀폐용기 1L 8개",
+      "meta": "리뷰 1,570개 · 1L × 8개 · 1세트당 1,688원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 인터락 밀폐용기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhXOaVtbU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5717458619",
+      "itemId": "9553042624"
+    },
+    {
+      "id": "icetray-honsul-8hole-3",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "혼술반려 8구 실리콘 사각 왕얼음틀 하이볼 온더락 얼음트레이, 3개, 블랙",
+      "brand": "혼술반려",
+      "price": 16900,
+      "priceText": "16,900원",
+      "unitPrice": "3개 · 1개당 5,633원",
+      "reviews": 1260,
+      "fit": "하이볼·온더락을 위해 큰 얼음을 만드는 혼술반려 8구 실리콘 왕얼음틀 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 냉동실 자리를 많이 차지함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLhYGBEsCW",
+      "img": "img/icetray-honsul-8hole-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/icetray-honsul-8hole-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "얼음틀",
+        "하이볼",
+        "실리콘",
+        "3개"
+      ],
+      "band": "low",
+      "search": "혼술반려 8구 실리콘 왕얼음틀 하이볼 온더락 3개",
+      "meta": "리뷰 1,260개 · 3개 · 1개당 5,633원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "혼술반려 왕얼음틀",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLhYGBEsCW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "app",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8395992494",
+      "itemId": "28969681417"
     }
   ]
 }

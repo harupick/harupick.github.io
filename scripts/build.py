@@ -417,7 +417,7 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
         tags = p.get("tags") or []
         styles = p.get("tagStyles") or []
         if tags:
-            spans = "".join(
+            spans = " ".join(
                 f'<span class="{esc_attr(styles[i] if i < len(styles) else "tag")}">{esc_text(t)}</span>'
                 for i, t in enumerate(tags)
             )
@@ -460,8 +460,28 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
     return "\n".join(out)
 
 
+def render_info_fallback(items: list[dict], cats: dict) -> str:
+    """v25: 18 절약·경제 정보 정적 폴백 — JS 샤드 렌더 전(no-JS · 정적 본문 QA)에도 정보 글 링크 4편을 보여 준다.
+    slim_catalog_inject.js 가 info 샤드를 그린 뒤 #infoFallback 을 제거한다."""
+    out = ['        <div class="info-fallback" id="infoFallback" aria-label="절약·경제 정보 글 목록">']
+    for p in items:
+        url = ""
+        for b in (p.get("buttons") or []):
+            if b.get("url"):
+                url = b["url"]
+                break
+        meta = p.get("meta") or "순수 정보 글"
+        out.append(
+            f'          <a class="info-fb-item" href="{esc_attr(url)}" target="_blank" rel="noopener">'
+            f'<strong>{esc_text(p["name"])}</strong><span class="info-fb-meta">{esc_text(meta)}</span>'
+            f'<span class="info-fb-go">글 보기 →</span></a>'
+        )
+    out.append('        </div>')
+    return "\n".join(out)
+
+
 def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcounts: dict,
-                         detail: set[str], trends: dict) -> str:
+                         detail: set[str], trends: dict, info_fallback: list[dict] | None = None) -> str:
     """카테고리 선반 1개 HTML (기존 render_shelves 루프 본문 그대로)."""
     cid = cat["id"]
     grid_cls = "p-grid doc" if cid == "info" else "p-grid shop"
@@ -488,7 +508,7 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
     guide = cat.get("guide") or []
     if guide:
         lines.append('      <details class="shelf-guide">')
-        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-t">이 카테고리에서 꼭 볼 3가지</span></summary>')
+        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-sep" aria-hidden="true"> · </span><span class="sg-t">이 카테고리에서 꼭 볼 3가지</span></summary>')
         lines.append("        <ol>")
         for g in guide:
             lines.append(f"          <li>{esc_text(g)}</li>")
@@ -496,6 +516,8 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
         lines.append("      </details>")
     lines.append("")
     lines.append(f'      <div class="{grid_cls}">')
+    if cid == "info" and not items and info_fallback:
+        lines.append(render_info_fallback(info_fallback, cats))
     for p in items:
         lines.append(render_card(p, cats, dcounts, detail, trends))
     lines.append("      </div>")
@@ -572,7 +594,8 @@ def render_slim_shelves(data: dict, root: Path, trends: dict, top10_ids: list[st
              '    <noscript><p class="slim-noscript">카테고리별 전체 목록은 <a href="/all/">전체 상품 목록</a>에서 볼 수 있어요.</p></noscript>']
     for i, cat in enumerate(data["categories"]):
         lines.append("")
-        lines.append(render_shelf_section(i, cat, by_cat[cat["id"]], cats, dcounts, detail, trends))
+        lines.append(render_shelf_section(i, cat, by_cat[cat["id"]], cats, dcounts, detail, trends,
+                                           info_fallback=(data.get("info") if cat["id"] == "info" else None)))
     lines.append("  </div>")
     return "\n".join(lines)
 
@@ -924,7 +947,7 @@ def render_disclosures(data: dict) -> tuple[str, str]:
     if toss_on:
         top = (
             '  <p class="top-disclosure" id="topDisclosure" role="note"><b>광고 포함</b> · '
-            "쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시 일정액의 수수료를 제공받습니다.</p>"
+            "쿠팡 파트너스·토스쇼핑 제휴 링크 구매 시 수수료 지급</p>"
         )
         partner = "쿠팡 파트너스·토스쇼핑 쉐어링크"
     else:
@@ -1279,7 +1302,7 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         f'            <p class="hero-lead">{esc_text(pair["lead"])}</p>',
         '            <div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">',
         f'              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · {esc_text(t[0])}</span><span class="hd-cell hd-b" role="columnheader">B · {esc_text(t[1])}</span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>{esc_text(a["priceText"])}</strong><small>{esc_text(rev_a)}</small></span><span class="hd-cell hd-b" role="cell"><strong>{esc_text(b["priceText"])}</strong><small>{esc_text(rev_b)}</small></span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>{esc_text(a["priceText"])}</strong> <small>{esc_text(rev_a)}</small></span><span class="hd-cell hd-b" role="cell"><strong>{esc_text(b["priceText"])}</strong> <small>{esc_text(rev_b)}</small></span></div>',
         f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">단점</span><span class="hd-cell hd-a" role="cell"><span class="hd-con">{esc_text(hero_con_text(a))}</span></span><span class="hd-cell hd-b" role="cell"><span class="hd-con">{esc_text(hero_con_text(b))}</span></span></div>',
         f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">특징·유지비</span><span class="hd-cell hd-a" role="cell">{esc_text(hero_spec_text(a))}</span><span class="hd-cell hd-b" role="cell">{esc_text(hero_spec_text(b))}</span></div>',
         '            </div>',
@@ -1313,6 +1336,39 @@ def hero_static_dots(n: int) -> str:
     return "\n".join(out)
 
 
+def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
+    """v25 CLS: 홈 베스트 TOP 10 보드 정적 선렌더(JS renderTop10 이 같은 10장으로 교체 → 높이 변동 0 · SEO 보강)."""
+    by_id = {p["id"]: p for p in data["products"]}
+    out = []
+    for i, pid in enumerate(top10_ids):
+        p = by_id.get(pid)
+        if not p:
+            continue
+        title = esc_text(p["name"])
+        price = esc_text(p.get("priceText") or "")
+        rev = p.get("reviews")
+        has_toss = bool(toss_active(p))
+        detail = f"/p/{pid}.html" if p.get("detailPage") else None
+        href = esc_attr(detail) if detail else "#"
+        open_attr = "" if detail else f' data-open="{esc_attr(pid)}" role="button"'
+        ev = []
+        if isinstance(rev, int):
+            ev.append(f'<span class="v12-rank-rev v12-rank-ev is-rev">리뷰 {rev:,}개</span>')
+        if has_toss:
+            ev.append('<span class="v12-rank-rev v12-rank-ev is-toss">쿠팡+토스</span>')
+        aria = f"베스트 {i + 1}위 {p['name']} · {p.get('priceText') or ''} · 직전 10분 대비 변동 없음"
+        out.append(
+            f'<a class="v12-rank{" is-top" if i < 3 else ""}" data-rank="{i + 1}" data-top-id="{esc_attr(pid)}" '
+            f'href="{href}"{open_attr} aria-label="{esc_attr(aria)}">'
+            f'<span class="v12-rank-no">{i + 1}</span>'
+            f'<span class="v12-rank-thumb"><img src="{esc_attr(p["img"])}" alt="{title}" width="720" height="450" loading="lazy"></span>'
+            f'<span class="v12-rank-body"><span class="v12-rank-top"><span class="v12-rank-name">{title}</span>'
+            f'<span class="v12-rank-delta is-same" aria-label="직전 10분 대비 변동 없음">—</span></span>'
+            f'<span class="v12-rank-meta"><strong class="v12-rank-price">{price}</strong>{"".join(ev)}</span></span></a>'
+        )
+    return "\n".join(out)
+
+
 def render_hero_blocks(html: str, data: dict) -> str:
     pool = hero_pool(data)
     info = kst_today()
@@ -1342,6 +1398,8 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
 
     html = replace_block(html, "JSONLD", render_slim_jsonld(data, top10_ids) if jsonld is None else jsonld)
     html = replace_block(html, "PRODUCTS", render_slim_shelves(data, root, trends, top10_ids))
+    if "<!-- BUILD:TOP10_START -->" in html:
+        html = replace_block(html, "TOP10", render_top10_board(data, top10_ids, trends))
     top, footer = render_disclosures(data)
     html = replace_block(html, "TOP_DISCLOSURE", top)
     html = replace_block(html, "FOOTER_DISCLOSURE", footer)

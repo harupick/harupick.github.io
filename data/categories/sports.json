@@ -14,9 +14,9 @@
       "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
       "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
     ],
-    "count": 26
+    "count": 31
   },
-  "count": 26,
+  "count": 31,
   "order": [
     "facemask-blackyak-cool-3",
     "socks-puma-cushion-10sets",
@@ -43,7 +43,12 @@
     "yogamat-evafit-tpe-6mm",
     "ironcover-koma-km01",
     "fishingline-godforce-8braid-500x2",
-    "sunglasses-oklens-xg300"
+    "sunglasses-oklens-xg300",
+    "glove-iwanner-training-light-6",
+    "yogamat-melkin-tpe-8mm-3",
+    "elbowpad-zerotohero-type2-grey",
+    "glove-prospecs-power-warm-3",
+    "inlineskate-wheelus-ace2-combo"
   ],
   "items": [
     {
@@ -1572,6 +1577,310 @@
       ],
       "productId": "62321919",
       "itemId": "212811231"
+    },
+    {
+      "id": "glove-iwanner-training-light-6",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "아이워너 트레이닝 라이트형 헬스장갑, 그레이, 6개",
+      "brand": "아이워너",
+      "price": 36160,
+      "priceText": "36,160원",
+      "unitPrice": "6개 · 1개당 6,027원",
+      "reviews": 3216,
+      "fit": "헬스장에서 미끄럼을 잡아 주는 아이워너 트레이닝 라이트형 헬스장갑 그레이 6개 묶음이에요.",
+      "con": "단점: 6개 묶음이라 1인 사용엔 많음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLifIcFODY",
+      "img": "img/glove-iwanner-training-light-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/glove-iwanner-training-light-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헬스장갑",
+        "아이워너",
+        "트레이닝",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "아이워너 트레이닝 라이트형 헬스장갑 그레이 6개",
+      "meta": "리뷰 3,216개 · 6개 · 1개당 6,027원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이워너 헬스장갑",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLifIcFODY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1955306720",
+      "itemId": "29202053822"
+    },
+    {
+      "id": "yogamat-melkin-tpe-8mm-3",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "멜킨스포츠 TPE 요가매트 스탠다드 8mm, 샌드베이지, 3개",
+      "brand": "멜킨스포츠",
+      "price": 28280,
+      "priceText": "28,280원",
+      "unitPrice": "3개 · 1개당 9,427원",
+      "reviews": 1305,
+      "fit": "홈트 시 무릎과 허리를 받쳐 주는 멜킨스포츠 TPE 요가매트 스탠다드 8mm 샌드베이지 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 보관 공간이 필요하고 8mm는 두꺼워 균형 동작엔 둔함 · 패스: 얇은 매트를 원하면",
+      "link": "https://link.coupang.com/a/jLigB1KE6S",
+      "img": "img/yogamat-melkin-tpe-8mm-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogamat-melkin-tpe-8mm-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "요가매트",
+        "홈트",
+        "멜킨스포츠",
+        "8mm"
+      ],
+      "band": "mid",
+      "search": "멜킨스포츠 TPE 요가매트 스탠다드 8mm 샌드베이지 3개",
+      "meta": "리뷰 1,305개 · 3개 · 1개당 9,427원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "멜킨스포츠 TPE 요가매트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLigB1KE6S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "2086972853",
+      "itemId": "29602323581"
+    },
+    {
+      "id": "elbowpad-zerotohero-type2-grey",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "제로투히어로 헬스 팔꿈치보호대 세트 Type2, 1세트, GREY",
+      "brand": "제로투히어로",
+      "price": 14940,
+      "priceText": "14,940원",
+      "unitPrice": "1세트 · GREY",
+      "reviews": 1538,
+      "fit": "웨이트·풀업 때 팔꿈치를 잡아 주는 제로투히어로 헬스 팔꿈치보호대 세트 Type2 그레이예요.",
+      "con": "단점: 좌우 세트라 한쪽만 필요하면 남고 핏이 안 맞으면 압박이 강함 · 패스: 소프트 밴드를 원하면",
+      "link": "https://link.coupang.com/a/jLihlrhSiO",
+      "img": "img/elbowpad-zerotohero-type2-grey.jpg",
+      "imgUrl": "https://harupick.github.io/img/elbowpad-zerotohero-type2-grey.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "팔꿈치보호대",
+        "제로투히어로",
+        "헬스",
+        "GREY"
+      ],
+      "band": "low",
+      "search": "제로투히어로 헬스 팔꿈치보호대 세트 Type2 GREY",
+      "meta": "리뷰 1,538개 · 1세트 · GREY · 로켓배송 · 12/25 기준",
+      "imgAlt": "제로투히어로 팔꿈치보호대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLihlrhSiO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "6731316736",
+      "itemId": "15685537674"
+    },
+    {
+      "id": "glove-prospecs-power-warm-3",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "프로스펙스 파워 웜 스포츠 장갑, 블랙, 3개",
+      "brand": "프로스펙스",
+      "price": 35700,
+      "priceText": "35,700원",
+      "unitPrice": "3개 · 1개당 11,900원",
+      "reviews": 1463,
+      "fit": "겨울 운동·등산 때 손을 따뜻하게 잡아 주는 프로스펙스 파워 웜 스포츠 장갑 블랙 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 여분으로 남기 쉬움 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLikAcNCfY",
+      "img": "img/glove-prospecs-power-warm-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/glove-prospecs-power-warm-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스포츠장갑",
+        "프로스펙스",
+        "방한",
+        "3개"
+      ],
+      "band": "mid",
+      "search": "프로스펙스 파워 웜 스포츠 장갑 블랙 3개",
+      "meta": "리뷰 1,463개 · 3개 · 1개당 11,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "프로스펙스 스포츠 장갑",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLikAcNCfY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "4846847151",
+      "itemId": "29215751818"
+    },
+    {
+      "id": "inlineskate-wheelus-ace2-combo",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "휠러스 아동용 에이스2 인라인스케이트 + 가방 + 보호대 + 헬멧 콤보 세트, 블랙",
+      "brand": "휠러스",
+      "price": 81780,
+      "priceText": "81,780원",
+      "unitPrice": "1세트 · 콤보",
+      "reviews": 1598,
+      "fit": "인라인·보호대·헬멧을 한 번에 챙기는 휠러스 아동용 에이스2 인라인스케이트 콤보 세트 블랙이에요.",
+      "con": "단점: 아동용 사이즈라 발 크기를 꼭 확인해야 함 · 패스: 성인용 인라인을 원하면",
+      "link": "https://link.coupang.com/a/jLinqWShen",
+      "img": "img/inlineskate-wheelus-ace2-combo.jpg",
+      "imgUrl": "https://harupick.github.io/img/inlineskate-wheelus-ace2-combo.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "인라인스케이트",
+        "휠러스",
+        "콤보세트",
+        "블랙"
+      ],
+      "band": "high",
+      "search": "휠러스 아동용 에이스2 인라인스케이트 콤보 세트 블랙",
+      "meta": "리뷰 1,598개 · 1세트 · 콤보 · 로켓배송 · 12/25 기준",
+      "imgAlt": "휠러스 에이스2 인라인스케이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLinqWShen",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "120383485",
+      "itemId": "358299559"
     }
   ]
 }

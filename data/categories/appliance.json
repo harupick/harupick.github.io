@@ -14,9 +14,9 @@
       "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
       "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
     ],
-    "count": 27
+    "count": 31
   },
-  "count": 27,
+  "count": 31,
   "order": [
     "lintremover-philips-gc026",
     "nosetrimmer-panasonic-ergn30",
@@ -44,7 +44,11 @@
     "brushhead-philips-hx6014-8",
     "fan-nunuhana-usb-mini",
     "toothbrushrefill-sistema-2p-20",
-    "airpurifier-alwanking-a89"
+    "airpurifier-alwanking-a89",
+    "induction-cuchen-ih-black-3400-3",
+    "oven-mydear-3in1-multicooker-23l",
+    "oven-mydear-conventional-35l",
+    "brushhead-oa-cleanisoft-micro-4"
   ],
   "items": [
     {
@@ -1637,6 +1641,249 @@
       ],
       "productId": "9048051157",
       "itemId": "26554635720"
+    },
+    {
+      "id": "induction-cuchen-ih-black-3400-3",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 방문설치, CIR-PB330TOB2, 빌트인",
+      "brand": "쿠첸",
+      "price": 296000,
+      "priceText": "296,000원",
+      "unitPrice": "1개 · CIR-PB330TOB2",
+      "reviews": 2215,
+      "fit": "화력 좋은 3구 인덕션으로 주방을 바꾸는 쿠첸 IH BLACK 3400 대화구 인덕션 빌트인 방문설치예요.",
+      "con": "단점: 빌트인·방문설치라 타공과 전기 공사 확인이 필요하고 인덕션용 냄비가 필요함 · 패스: 스탠드형을 원하면",
+      "link": "https://link.coupang.com/a/jLiuTeLKmq",
+      "img": "img/induction-cuchen-ih-black-3400-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/induction-cuchen-ih-black-3400-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "인덕션",
+        "쿠첸",
+        "3구",
+        "빌트인"
+      ],
+      "band": "high",
+      "search": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 빌트인 방문설치",
+      "meta": "리뷰 2,215개 · 1개 · CIR-PB330TOB2 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쿠첸 3구 인덕션",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiuTeLKmq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8487607453",
+      "itemId": "25746973643"
+    },
+    {
+      "id": "oven-mydear-3in1-multicooker-23l",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L 고객직접설치, MTO2300WH",
+      "brand": "마이디어",
+      "price": 134000,
+      "priceText": "134,000원",
+      "unitPrice": "1개 · MTO2300WH",
+      "reviews": 1518,
+      "fit": "에어프라이어·오븐·스팀 기능을 한 대로 쓰는 마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L예요.",
+      "con": "단점: 23L라 대가족 베이킹엔 좁고 자가설치라 무게가 있음 · 패스: 대형 오븐을 원하면",
+      "link": "https://link.coupang.com/a/jLixtisLaC",
+      "img": "img/oven-mydear-3in1-multicooker-23l.jpg",
+      "imgUrl": "https://harupick.github.io/img/oven-mydear-3in1-multicooker-23l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "광파오븐",
+        "멀티쿠커",
+        "마이디어",
+        "23L"
+      ],
+      "band": "high",
+      "search": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L",
+      "meta": "리뷰 1,518개 · 1개 · MTO2300WH · 로켓배송 · 12/25 기준",
+      "imgAlt": "마이디어 멀티쿠커 광파오븐",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLixtisLaC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7634815305",
+      "itemId": "28486288339"
+    },
+    {
+      "id": "oven-mydear-conventional-35l",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "마이디어 컨벤셔널 오븐 35L 고객직접설치, PT3540(LA)",
+      "brand": "마이디어",
+      "price": 55900,
+      "priceText": "55,900원",
+      "unitPrice": "1개 · PT3540(LA)",
+      "reviews": 4304,
+      "fit": "빵·구이를 넉넉하게 굽는 마이디어 컨벤셔널 오븐 35L 고객직접설치예요.",
+      "con": "단점: 35L 대형이라 놓을 자리와 환기가 필요함 · 패스: 소형 오븐을 원하면",
+      "link": "https://link.coupang.com/a/jLiyb7jU5Y",
+      "img": "img/oven-mydear-conventional-35l.jpg",
+      "imgUrl": "https://harupick.github.io/img/oven-mydear-conventional-35l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "오븐",
+        "마이디어",
+        "35L",
+        "컨벤셔널"
+      ],
+      "band": "mid",
+      "search": "마이디어 컨벤셔널 오븐 35L 고객직접설치",
+      "meta": "리뷰 4,304개 · 1개 · PT3540(LA) · 로켓배송 · 12/25 기준",
+      "imgAlt": "마이디어 컨벤셔널 오븐",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiyb7jU5Y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6511908960",
+      "itemId": "14387146729"
+    },
+    {
+      "id": "brushhead-oa-cleanisoft-micro-4",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "오아 클린이소프트 시리즈 전용 리필 미세모 화이트, 4개, OET-076-OTOWH",
+      "brand": "오아",
+      "price": 10230,
+      "priceText": "10,230원",
+      "unitPrice": "4개 · 1개당 2,558원",
+      "reviews": 1217,
+      "fit": "오아 클린이소프트 전동칫솔에 갈아 끼우는 전용 리필 미세모 화이트 4개 묶음이에요.",
+      "con": "단점: 클린이소프트 시리즈 전용이라 다른 칫솔엔 안 맞음 · 패스: 호환 칫솔모를 원하면",
+      "link": "https://link.coupang.com/a/jLiy4LrQ8i",
+      "img": "img/brushhead-oa-cleanisoft-micro-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/brushhead-oa-cleanisoft-micro-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔모",
+        "오아",
+        "클린이소프트",
+        "4개"
+      ],
+      "band": "low",
+      "search": "오아 클린이소프트 시리즈 전용 리필 미세모 화이트 4개",
+      "meta": "리뷰 1,217개 · 4개 · 1개당 2,558원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오아 클린이소프트 리필 칫솔모",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiy4LrQ8i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "4847970517",
+      "itemId": "28371914413"
     }
   ]
 }
