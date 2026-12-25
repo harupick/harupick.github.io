@@ -35,10 +35,10 @@
         if(sh) sh.scrollTop = Number(q.get("sy") || 0);
       } else if(v === "hero"){
         var hs = d.querySelector("#heroSection");
-        if(hs) w.scrollTo(0, hs.getBoundingClientRect().top + w.scrollY - 58);
+        if(hs) w.scrollTo(0, hs.getBoundingClientRect().top + w.scrollY - 58 + Number(q.get("sy") || 0));
       } else if(v === "top10"){
         var t = d.querySelector("#v12Top10");
-        if(t) w.scrollTo(0, t.getBoundingClientRect().top + w.scrollY - 58);
+        if(t) w.scrollTo(0, t.getBoundingClientRect().top + w.scrollY - 58 + Number(q.get("sy") || 0));
       } else if(v === "home"){
         w.scrollTo(0, 0);
       }
