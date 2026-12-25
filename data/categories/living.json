@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "living",
     "label": "욕실·수납·정리",
@@ -14,9 +14,9 @@
       "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
       "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
     ],
-    "count": 10
+    "count": 19
   },
-  "count": 10,
+  "count": 19,
   "order": [
     "shower-kometh",
     "shelf-janbio",
@@ -27,7 +27,16 @@
     "steamiron-tefal-dt2026",
     "pantshanger-natureliving",
     "storagebox-comet-66l",
-    "towel-softtouch-hotel"
+    "towel-softtouch-hotel",
+    "doorrack-novalliving-3tier",
+    "drawer-iris-bc370",
+    "foodbin-locknlock-brown-2",
+    "closetcover-katz-window-3",
+    "hanger-solve-living-20",
+    "slimdrawer-bonohouse-3tier-2",
+    "towel-cottoncloud-200g-5",
+    "bathmat-diatom-shiba",
+    "shelf-monsterrack-4tier"
   ],
   "items": [
     {
@@ -594,6 +603,502 @@
         "studio",
         "parents"
       ]
+    },
+    {
+      "id": "doorrack-novalliving-3tier",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "노바리빙 3단 다용도 문걸이 수납선반, 화이트, 2개",
+      "brand": "노바리빙",
+      "price": 41640,
+      "priceText": "41,640원",
+      "unitPrice": "1개당 약 20,820원",
+      "reviews": 11259,
+      "fit": "문 뒤에 걸어 두는 3단 선반이라 좁은 원룸·자취방에서 벽면을 수납 공간으로 바꿀 수 있어요.",
+      "con": "단점: 문 두께·틈새에 맞아야 하고 무거운 짐은 부담됨 · 패스: 문을 자주 여닫거나 높은 하중을 받쳐야 하면",
+      "link": "https://link.coupang.com/a/jK4CWDxJ3k",
+      "img": "img/doorrack-novalliving-3tier.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorrack-novalliving-3tier.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3단 문걸이",
+        "2개 세트"
+      ],
+      "band": "mid",
+      "search": "노바리빙 3단 다용도 문걸이 수납선반 화이트 2개 원룸 문 뒤 수납",
+      "meta": "리뷰 11,259개 · 1개당 약 20,820원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "노바리빙 3단 다용도 문걸이 수납선반, 화이트, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4CWDxJ3k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "309492343",
+      "itemId": "8858137079"
+    },
+    {
+      "id": "drawer-iris-bc370",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370, 1단, 클리어 + 화이트, 3개",
+      "brand": "아이리스",
+      "price": 23510,
+      "priceText": "23,510원",
+      "unitPrice": "1개당 약 7,837원",
+      "reviews": 6529,
+      "fit": "안이 보이는 슬라이딩 서랍장 3개로, 옷장·책상 밑 자투리 공간을 정리하기 좋아요.",
+      "con": "단점: 3개 세트라 놓을 자리가 필요하고 레일에 먼지가 끼면 뻑뻑해짐 · 패스: 넓은 수납장 하나를 찾으면",
+      "link": "https://link.coupang.com/a/jK4Fh93rKm",
+      "img": "img/drawer-iris-bc370.jpg",
+      "imgUrl": "https://harupick.github.io/img/drawer-iris-bc370.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "슬라이딩 서랍",
+        "3개 세트"
+      ],
+      "band": "mid",
+      "search": "아이리스 시스템 수납함 슬라이딩 서랍장 BC-370 1단 클리어 화이트 3개",
+      "meta": "리뷰 6,529개 · 1개당 약 7,837원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370, 1단, 클리어 + 화이트, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4Fh93rKm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "92286641",
+      "itemId": "24291803348"
+    },
+    {
+      "id": "foodbin-locknlock-brown-2",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "락앤락 음식물 쓰레기통, 브라운, 2개",
+      "brand": "락앤락",
+      "price": 20730,
+      "priceText": "20,730원",
+      "unitPrice": "1개당 약 10,365원",
+      "reviews": 34086,
+      "fit": "냄새와 벌레를 막아 주는 음식물 쓰레기통 2개 세트로, 주방·싱크대 옆에 하나씩 두기 좋아요.",
+      "con": "단점: 2개 세트·뚜껑을 손으로 열고 닫아야 함 · 패스: 한 개만 필요하거나 자동 개폐 휴지통을 찾으면",
+      "link": "https://link.coupang.com/a/jK4NcUYKtg",
+      "img": "img/foodbin-locknlock-brown-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/foodbin-locknlock-brown-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2개 세트",
+        "음식물 쓰레기통"
+      ],
+      "band": "mid",
+      "search": "락앤락 음식물 쓰레기통 브라운 2개 냄새 밀폐",
+      "meta": "리뷰 34,086개 · 1개당 약 10,365원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 음식물 쓰레기통, 브라운, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4NcUYKtg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8816697650",
+      "itemId": "19863916974"
+    },
+    {
+      "id": "closetcover-katz-window-3",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "가쯔 캐릭터더블윈도우행거옷커버고급형, 1개입, 3개",
+      "brand": "가쯔",
+      "price": 23730,
+      "priceText": "23,730원",
+      "unitPrice": "1매당 약 7,910원",
+      "reviews": 3640,
+      "fit": "겨울 패딩·정장처럼 먼지 쌓이기 쉬운 옷을 덮어 두는 행거 옷커버 3장이에요.",
+      "con": "단점: 3장 묶음이라 옷이 적으면 남고 긴 코트 길이에 따라 안 맞을 수 있음 · 패스: 옷장에 그냥 걸어 두는 편이면",
+      "link": "https://link.coupang.com/a/jK5r01of00",
+      "img": "img/closetcover-katz-window-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/closetcover-katz-window-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3개 세트",
+        "행거 옷커버"
+      ],
+      "band": "mid",
+      "search": "가쯔 캐릭터더블윈도우행거옷커버 3개 옷 먼지 커버",
+      "meta": "리뷰 3,640개 · 1매당 약 7,910원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "가쯔 캐릭터더블윈도우행거옷커버고급형, 1개입, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5r01of00",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "1209576",
+      "itemId": "29203321263"
+    },
+    {
+      "id": "hanger-solve-living-20",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이, 파란색, 20개",
+      "brand": "솔브리빙",
+      "price": 6770,
+      "priceText": "6,770원",
+      "unitPrice": "1개당 약 339원",
+      "reviews": 3235,
+      "fit": "미끄럼 방지 코팅이 있는 옷걸이 20개 묶음으로, 옷이 쏟아지지 않게 통일해서 걸기 좋아요.",
+      "con": "단점: 파란색 한 가지 색상·두꺼운 코트엔 어깨봉이 부담될 수 있음 · 패스: 원목·슬림형 옷걸이를 찾으면",
+      "link": "https://link.coupang.com/a/jK4OtJmnwi",
+      "img": "img/hanger-solve-living-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/hanger-solve-living-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "20개 묶음",
+        "논슬립"
+      ],
+      "band": "low",
+      "search": "솔브리빙 논슬립 고급형 옷걸이 파란색 20개",
+      "meta": "리뷰 3,235개 · 1개당 약 339원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이, 파란색, 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4OtJmnwi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7197033916",
+      "itemId": "19991472366"
+    },
+    {
+      "id": "slimdrawer-bonohouse-3tier-2",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "보노하우스 모던 틈새 슬림 서랍장 3단, 투명, 2개",
+      "brand": "보노하우스",
+      "price": 35810,
+      "priceText": "35,810원",
+      "unitPrice": "1개당 약 17,905원",
+      "reviews": 2509,
+      "fit": "세탁기·냉장고 옆 좁은 틈에 넣는 슬림 서랍장 3단 2개 세트예요.",
+      "con": "단점: 폭이 좁은 틈새형이라 큰 물건은 안 들어가고 2개 세트 · 패스: 넓은 서랍장이나 빨래 바구니를 찾으면",
+      "link": "https://link.coupang.com/a/jK4PT30084",
+      "img": "img/slimdrawer-bonohouse-3tier-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/slimdrawer-bonohouse-3tier-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "틈새 수납",
+        "3단 2개 세트"
+      ],
+      "band": "mid",
+      "search": "보노하우스 모던 틈새 슬림 서랍장 3단 투명 2개",
+      "meta": "리뷰 2,509개 · 1개당 약 17,905원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "보노하우스 모던 틈새 슬림 서랍장 3단, 투명, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4PT30084",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7751153244",
+      "itemId": "2113307874"
+    },
+    {
+      "id": "towel-cottoncloud-200g-5",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "코튼클라우드 호텔수건 200g 40수 코마사, 블루그레이, 5개",
+      "brand": "코튼클라우드",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": "1개당 약 3,980원",
+      "reviews": 52824,
+      "fit": "200g·40수 코마사 호텔 수건 5장 묶음으로, 도톰한 감촉을 찾는 집에 좋아요.",
+      "con": "단점: 5장 세트·블루그레이 색상 한 가지 · 패스: 얇고 빨리 마르는 업소용 수건을 찾으면",
+      "link": "https://link.coupang.com/a/jK4RdiQmjs",
+      "img": "img/towel-cottoncloud-200g-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-cottoncloud-200g-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "200g 40수",
+        "5장 세트"
+      ],
+      "band": "low",
+      "search": "코튼클라우드 호텔수건 200g 40수 코마사 블루그레이 5개",
+      "meta": "리뷰 52,824개 · 1개당 약 3,980원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코튼클라우드 호텔수건 200g 40수 코마사, 블루그레이, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4RdiQmjs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9807500837",
+      "itemId": "20282235001"
+    },
+    {
+      "id": "bathmat-diatom-shiba",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "일상나눔 빨아쓰는 깨지지 않는 규조토 발매트, 시바견, 1개",
+      "brand": "일상나눔",
+      "price": 10630,
+      "priceText": "10,630원",
+      "unitPrice": "규조토 · 시바견 디자인",
+      "reviews": 14972,
+      "fit": "물기를 빨리 흡수하는 규조토 발매트로, 샤워 후 욕실 바닥이 미끄럽지 않게 도와줘요.",
+      "con": "단점: 규조토 소재라 세게 구부리면 갈라질 수 있고 주기적으로 말려야 함 · 패스: 폭신한 패브릭 발매트를 원하면",
+      "link": "https://link.coupang.com/a/jK4SM3nSuW",
+      "img": "img/bathmat-diatom-shiba.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathmat-diatom-shiba.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "규조토",
+        "시바견 디자인"
+      ],
+      "band": "low",
+      "search": "일상나눔 빨아쓰는 규조토 발매트 시바견 욕실",
+      "meta": "리뷰 14,972개 · 규조토 · 시바견 디자인 · 로켓배송 · 12/25 기준",
+      "imgAlt": "일상나눔 빨아쓰는 깨지지 않는 규조토 발매트, 시바견, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4SM3nSuW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6396133388",
+      "itemId": "18219846414"
+    },
+    {
+      "id": "shelf-monsterrack-4tier",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "몬스터랙 플러스 철제 선반, 4단, 아이보리",
+      "brand": "몬스터랙",
+      "price": 87500,
+      "priceText": "87,500원",
+      "unitPrice": "4단 · 아이보리",
+      "reviews": 1166,
+      "fit": "수납력을 크게 늘려 주는 철제 4단 선반으로, 펜트리·베란다 정리용으로 좋아요.",
+      "con": "단점: 가격대가 있고 조립 공간·높이가 필요함 · 패스: 작은 틈새 수납이나 미니 선반을 찾으면",
+      "link": "https://link.coupang.com/a/jK4VpdiYwu",
+      "img": "img/shelf-monsterrack-4tier.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf-monsterrack-4tier.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "철제 4단",
+        "아이보리"
+      ],
+      "band": "mid",
+      "search": "몬스터랙 플러스 철제 선반 4단 아이보리 베란다 수납",
+      "meta": "리뷰 1,166개 · 4단 · 아이보리 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몬스터랙 플러스 철제 선반, 4단, 아이보리",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4VpdiYwu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9614894903",
+      "itemId": "18758657"
     }
   ]
 }

@@ -21,11 +21,11 @@
  11. 홈 v13 대기업 플래그십 보호 (중복 0 + 1,200px 2단 쇼케이스): 헤더 EN/中文 제거 + 푸터 EN/中文 링크 + #viewModeBtn(PC 버전으로 보기 · viewport 1280↔device-width · hp_view_mode),
      헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼, --container 1200px,
      #homeView = 히어로 밴드 단일 라운드 카드(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px · 풀블리드 트릭 0 · 46px/28px 타이포 · 2버튼 가로/세로)
-     = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 + 고정 신뢰선 '실패 줄이는 셀렉션 · 구매 전 3초 비교'(할인 링크 0 · 하루픽만의 차별점)
+     = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 'Less regret, Better pick.'(.v12-title · lang=en · 모바일 2줄 .v12-title-br) + 고정 신뢰선 '단점까지 고른 오늘의 셀렉션'(할인 링크 0 · 하루픽만의 차별점)
      + 인기 칩 3개만(전기세 아끼기 → /guide/winter-heating-cost.html · 원룸 필수템 → data-sit-chip="studio" 상황 필터 · 가성비 선물 → /guide/seollal-gifts-2027.html · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest())
      → 2단 에디토리얼 쇼케이스(.v13-showcase · 5fr 7fr · gap 24px · stretch): 좌 #v12DealCard(1등 카드 '오늘 최대 할인' + 2~3등 카드 '오늘 확인된 할인' TOP 3 · 할인율 % 최대 · 리뷰 1,000+ 우선 · 실하락 1건=1장·2건=2장·3건+=3장 · 0건 hidden)
      / 우 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) — #v12DealCard hidden이면 #heroSection 이 grid-column: 1 / -1 전체 폭
-     → 베스트 상품 TOP 10(#v12Top10 · v15 실시간 랭킹 엔진: 실데이터 price-history 할인/리뷰증가 가산 + KST 정각 순환 · ▲/▼/NEW/— 배지 · live dot 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 120종 보기 →' /all/)
+     → 베스트 상품 TOP 10(#v12Top10 · v15 실시간 랭킹 엔진: 실데이터 price-history 할인/리뷰증가 가산 + KST 정각 순환 · ▲/▼/NEW/— 배지 · live dot 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 N종 보기 →'(BUILD:COUNT:products) /all/)
      · 오늘의 픽 3종 없음 · 툴 도크/인트로/카테고리 BEST 6/추천/기획전/최근 본 상품 없음,
      .is-mini / '사용법 다시 보기' 축소 로직 0, 베스트 탭(#bestView)은 같은 TOP 10 목록으로 동기화,
      전기세 계산 모달(#calcModal/#finderCalc) · 조건 설정 강조 훅(#filterBar/is-flash) · 메뉴 드로어 바로가기 존재 · 푸터 리틀리 링크
@@ -605,6 +605,7 @@ def check_site(rep: Report, data: dict):
 
     for gone in ('id="introStrip"', 'id="toolDock"', 'id="catGrid"', 'id="homePicks"', 'id="homeInfo"',
                  'id="recentStrip"', 'class="promo-sec"', "단점까지 따져 고르는 가성비 비교</p>",
+                 "단점까지 따져 고르는 가성비 비교</h1>", "실패 줄이는 셀렉션", "구매 전 3초 비교",
                  'id="finderSection"', 'id="finderMatch"', 'id="todayPick"', "오늘의 추천 4선", "3초 추천",
                  "data-goto-finder", "hpTodayPick"):
         if gone in index_text:
@@ -617,17 +618,21 @@ def check_site(rep: Report, data: dict):
     else:
         hv_html = hv_m.group(1)
         products_n = len(data["products"])
-        # ① 1줄 정체성 헤드라인 + 날짜 kicker
-        if '<h1 class="v12-title">단점까지 따져 고르는 가성비 비교</h1>' not in hv_html:
-            rep.err("home_diet: #homeView must carry the 1-line identity headline '단점까지 따져 고르는 가성비 비교' (.v12-title)")
+        # ① 1줄 정체성 헤드라인(매거진 영문 카피 'Less regret, Better pick.') + 날짜 kicker
+        hero_h1 = '<h1 class="v12-title" lang="en">Less regret,<br class="v12-title-br"> Better pick.</h1>'
+        if hero_h1 not in hv_html:
+            rep.err("home_diet: #homeView must carry the identity headline 'Less regret, Better pick.' (.v12-title · lang=en · .v12-title-br)")
+        h1_m = re.search(r'<h1 class="v12-title"[^>]*>(.*?)</h1>', hv_html, re.S)
+        if not h1_m or re.sub(r'<[^>]+>', '', h1_m.group(1)) != 'Less regret, Better pick.':
+            rep.err("home_diet: #homeView H1 text must read exactly 'Less regret, Better pick.'")
         if 'id="v12Today"' not in hv_html:
             rep.err("home_diet: #homeView must keep the date kicker #v12Today")
-        # ② 실시간 신뢰 1줄 고정 (v13.3 트렌디·차별점 문구 · 할인 링크 0 · '실패 줄이는 셀렉션 · 구매 전 3초 비교')
-        trust_line = (f'<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">실패 줄이는 셀렉션</span>'
-                      f'<span class="v11-trust-tail"> · 구매 전 3초 비교</span></p>')
+        # ② 실시간 신뢰 1줄 고정 (매거진 서브 카피 · 할인 링크 0 · '단점까지 고른 오늘의 셀렉션')
+        trust_line = '<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 고른 오늘의 셀렉션</span></p>'
         if trust_line not in hv_html:
-            rep.err("home_diet: #homeView trust line must be fixed '실패 줄이는 셀렉션 · 구매 전 3초 비교'")
-        for old in ("120종 검증 · 쿠팡·토스 비교", "매일 갱신", "실패 줄이는 120종", "단점까지 공개한"):
+            rep.err("home_diet: #homeView trust line must be fixed '단점까지 고른 오늘의 셀렉션'")
+        for old in ("120종 검증 · 쿠팡·토스 비교", "매일 갱신", "실패 줄이는 120종", "단점까지 공개한",
+                    "실패 줄이는 셀렉션", "구매 전 3초 비교"):
             if old in hv_html:
                 rep.err(f"home_diet: old trust-line wording '{old}' must be replaced (v13.3)")
         for gone in ("v11DealLink", "v11-deal-link", "v11TrustTail"):
@@ -748,7 +753,10 @@ def check_site(rep: Report, data: dict):
         # v13.1 히어로 밴드: 풀-블리드 확장 트릭 제거(삼성 인터넷 강제 다크모드 양옆 색 이음새) → 단일 라운드 카드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
         for need in ('.v12-home.v13-hero-band {', 'background: #F7F7F5;', 'border: 1px solid #E6E6E2;',
                      'border-radius: 16px;',
-                     'font-size: clamp(34px, 3.6vw, 46px)', '.v13-hero-band .v12-title { font-size: 28px;',
+                     'font-size: clamp(34px, 3.6vw, 46px)',
+                     '.v13-hero-band .v12-title .v12-title-br { display: none; }',
+                     '.v13-hero-band .v12-title { font-size: 30px; letter-spacing: -.022em; line-height: 1.16; }',
+                     '.v13-hero-band .v12-title .v12-title-br { display: inline; }',
                      '.v13-hero-band .v12-actions {', 'flex-direction: row;',
                      '.v13-hero-band .v12-actions { flex-direction: column;'):
             if need not in index_text:
@@ -760,7 +768,8 @@ def check_site(rep: Report, data: dict):
         hb_m = re.search(r'\.v12-home\.v13-hero-band \{([^}]*)\}', index_text, re.S)
         if not hb_m or 'box-shadow' in hb_m.group(1):
             rep.err("v13_layout: .v12-home.v13-hero-band must be a single plain background card (no box-shadow bleed)")
-        if 'info.label + " · 하루픽 셀렉션"' not in index_text or '오늘의 셀렉션' in index_text:
+        kick_m = re.search(r'<p class="v12-kicker" id="v12Today">(.*?)</p>', index_text)
+        if 'info.label + " · 하루픽 셀렉션"' not in index_text or not kick_m or '오늘의 셀렉션' in kick_m.group(1):
             rep.err("v13_layout: date kicker must read '<날짜> · 하루픽 셀렉션' (v13)")
         if '--container: 1200px;' not in index_text:
             rep.err("v13_layout: --container must be 1200px (wide desktop flagship grid)")
@@ -804,7 +813,7 @@ def check_site(rep: Report, data: dict):
         if not re.search(r'<section class="v12-top10 v13-top10" id="v12Top10" aria-label="베스트 상품 TOP 10">', hv_html):
             rep.err("home_diet: #v12Top10 (베스트 상품 TOP 10) section missing in #homeView")
         for need in ('<h2>베스트 상품 TOP 10</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
-                     '<a class="v12-top10-more" href="/all/">전체 120종 보기 →</a>'):
+                     f'<a class="v12-top10-more" href="/all/">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종 보기 →</a>'):
             if need not in hv_html:
                 rep.err(f"home_diet: #v12Top10 missing hook: {need}")
         if '베스트 탭에서 크게 보기' in hv_html:
@@ -870,8 +879,10 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"v12_deal: TOP 3 deal list hook missing: {need}")
         if re.search(r'<span class="v12-deal-tag">오늘 최대 할인', index_text):
             rep.err("v12_deal: '오늘 최대 할인' must be rendered only for idx===0 (first card) via dealTag, not hard-coded")
-        if products_n != 120:
-            rep.err(f"v12_deal: '검증 120종 중 할인 1위' 표기 기준 상품 수가 120이 아님 (products={products_n})")
+        if "검증 120종" in index_text:
+            rep.err("v12_deal: '검증 N종 중 할인 1위' count must stay dynamic via DEAL_TOTAL (hard-coded 120 found)")
+        if 'const DEAL_TOTAL = cards.filter(c => c.dataset.kind === "ad").length;' not in index_text:
+            rep.err("v12_deal: DEAL_TOTAL must be computed live from the rendered ad cards")
         # 구 금액 차 정렬 단독(b.diff - a.diff)으로의 회귀 금지 — 할인율 % 기준
         if re.search(r'drops\.sort\(\(a, b\) => b\.diff - a\.diff\);', index_text):
             rep.err("v12_deal: deal must be picked by discount rate % (not by amount diff alone)")
@@ -905,7 +916,7 @@ def check_site(rep: Report, data: dict):
         if '.search-row { position: relative; }' not in index_text or '#searchSuggest {' not in index_text:
             rep.err("v11_search: #searchSuggest positioning CSS (.search-row relative + #searchSuggest absolute) missing")
         rep.ok(f"home_diet: v13 flagship home — hero band(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px 단일 카드 · 풀블리드 트릭 0 · 46px/28px) + date kicker #v12Today '<날짜> · 하루픽 셀렉션' "
-               f"+ fixed trust line '실패 줄이는 셀렉션 · 구매 전 3초 비교' (deal link removed) + 3 popular chips only (전기세 아끼기 · 원룸 필수템→studio 필터 · 가성비 선물 · deal chip 0) + "
+               f"+ headline 'Less regret, Better pick.' + fixed trust line '단점까지 고른 오늘의 셀렉션' (deal link removed) + 3 popular chips only (전기세 아끼기 · 원룸 필수템→studio 필터 · 가성비 선물 · deal chip 0) + "
                "2 buttons (#guideStartBtn 영구 대형 다크 + '바로 사용해보기 →' #tryNowBtn data-goto-best → goBest() #bestView · desktop row / mobile column) + "
                "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(1등 '오늘 최대 할인' + '검증 120종 중 할인 1위' + 2~3등 '오늘 확인된 할인' TOP 3 · hidden until real drops · 1건=1장) / right #heroSection "
                "(hidden deal 시 hero grid-column 1 / -1) + #v12Top10 2-col×5-row ranking board (header '전체 120종 보기 →' /all/) · 오늘의 픽 3종 없음 · --container 1200px")
@@ -1038,8 +1049,8 @@ def check_site(rep: Report, data: dict):
         '<p class="ob-desc">시끄러운 거, 자꾸 사야 하는 거처럼 안 맞는 조건을 끄면 마음에 드는 것만 남아요.</p>',
         '<button class="ob-action" type="button" data-ob-action="filter">직접 빼 보기</button>',
         '<h2 class="ob-title">한눈에 보고 편한 곳에서 사세요</h2>',
-        '<p class="ob-desc">120개 물건을 한 표에서 쭉 훑어보고, 쿠팡이랑 토스 중 더 편한 곳을 고르면 돼요.</p>',
-        '<a class="ob-action" href="/all/">120개 한눈에 보기</a>',
+        f'<p class="ob-desc"><!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->개 물건을 한 표에서 쭉 훑어보고, 쿠팡이랑 토스 중 더 편한 곳을 고르면 돼요.</p>',
+        f'<a class="ob-action" href="/all/"><!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->개 한눈에 보기</a>',
         '<h2 class="ob-title">돈 아끼는 도구도 같이 써요</h2>',
         '<p class="ob-desc">전기세가 얼마나 나올지 계산해 보고, 가격이 내려가면 텔레그램으로 조용히 알려 줘요.</p>',
         '>전기세 계산</button>', '<a class="ob-chip" href="/guide/">꿀팁 노트</a>',
@@ -1082,8 +1093,8 @@ def check_site(rep: Report, data: dict):
         rep.err("onboard_tour: step 1 '둘 중 뭐가 좋을지 보기' must jump to the home hero (#heroSection)")
     if 'if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }' not in index_text:
         rep.err("onboard_tour: step 2 '직접 빼 보기' must switch to #shelvesView + #filterBar")
-    if not re.search(r'<a class="ob-action" href="/all/">120개 한눈에 보기</a>', index_text):
-        rep.err("onboard_tour: step 3 deep action must read '120개 한눈에 보기' and link to /all/")
+    if f'<a class="ob-action" href="/all/"><!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->개 한눈에 보기</a>' not in index_text:
+        rep.err(f"onboard_tour: step 3 deep action must read '{products_n}개 한눈에 보기' and link to /all/")
     if '<a class="ob-chip" href="/guide/">꿀팁 노트</a>' not in index_text:
         rep.err("onboard_tour: step 4 must link to /guide/")
     if '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">할인 알림 받기</a>' not in index_text:
@@ -1816,7 +1827,7 @@ def check_pwa(rep: Report):
             expected = {
                 "name": "하루픽 셀렉트샵",
                 "short_name": "하루픽",
-                "description": "실패 줄이는 셀렉션 · 구매 전 3초 비교",
+                "description": "단점까지 고른 오늘의 셀렉션",
                 "start_url": "/",
                 "scope": "/",
                 "display": "standalone",

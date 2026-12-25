@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "daily",
     "label": "생필품·세제·화장지",
@@ -14,9 +14,9 @@
       "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
       "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
     ],
-    "count": 8
+    "count": 15
   },
-  "count": 8,
+  "count": 15,
   "order": [
     "wipes-magicbright",
     "detergent-touch",
@@ -25,7 +25,14 @@
     "softener-downy",
     "tissue-kleenex-deco",
     "kitchentowel-comet-150",
-    "drain-punklin-2l"
+    "drain-punklin-2l",
+    "softener-pigeon-pinkrose-refill",
+    "detergent-acts-indoor-3",
+    "handsoap-kekkisy-4",
+    "fabric-febreze-antibac-6",
+    "moldspray-homestar-750",
+    "bleach-momchoice-oxygen-3kg",
+    "woolshampoo-refill-4"
   ],
   "items": [
     {
@@ -511,6 +518,397 @@
       "situations": [
         "studio"
       ]
+    },
+    {
+      "id": "softener-pigeon-pinkrose-refill",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개",
+      "brand": "피죤",
+      "price": 16020,
+      "priceText": "16,020원",
+      "unitPrice": "100ml당 약 127원",
+      "reviews": 150350,
+      "fit": "2.1L 리필 6개로 총 12.6L, 빨래를 자주 하는 집에서 오래 쓰는 피죤 섬유유연제예요.",
+      "con": "단점: 6개 대용량이라 보관 공간·무게 부담이 있음 · 패스: 소용량 리필이나 무향 유연제를 찾으면",
+      "link": "https://link.coupang.com/a/jK5hC0Ayom",
+      "img": "img/softener-pigeon-pinkrose-refill.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-pinkrose-refill.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2.1L×6개",
+        "핑크로즈"
+      ],
+      "band": "low",
+      "search": "피죤 레귤러 섬유유연제 핑크로즈 리필 2.1L 6개",
+      "meta": "리뷰 150,350개 · 100ml당 약 127원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5hC0Ayom",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7751136354",
+      "itemId": "6825530967"
+    },
+    {
+      "id": "detergent-acts-indoor-3",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
+      "brand": "액츠",
+      "price": 26600,
+      "priceText": "26,600원",
+      "unitPrice": "100ml당 약 328원",
+      "reviews": 125001,
+      "fit": "실내 건조 냄새를 줄여 주는 액상세제 2.7L 3개 묶음이에요.",
+      "con": "단점: 2.7L×3개로 무겁고 일반용이라 드럼·기타 세탁기 겸용 여부 확인이 필요함 · 패스: 소용량·드럼용 세제를 찾으면",
+      "link": "https://link.coupang.com/a/jK5iUR1q5Q",
+      "img": "img/detergent-acts-indoor-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-acts-indoor-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "실내건조",
+        "2.7L×3개"
+      ],
+      "band": "mid",
+      "search": "액츠 퍼펙트 실내건조 액상세제 일반용 2.7L 3개",
+      "meta": "리뷰 125,001개 · 100ml당 약 328원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5iUR1q5Q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9711973763",
+      "itemId": "28833244715"
+    },
+    {
+      "id": "handsoap-kekkisy-4",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
+      "brand": "아이깨끗해",
+      "price": 10990,
+      "priceText": "10,990원",
+      "unitPrice": "100ml당 약 611원",
+      "reviews": 125686,
+      "fit": "항균 폼 핸드솝 리필 450ml 4개로, 손을 자주 씻는 집·화장실용으로 좋아요.",
+      "con": "단점: 리필용이라 폼 전용 용기가 따로 있어야 함 · 패스: 일반 펌프형 핸드솝이나 비누를 쓰면",
+      "link": "https://link.coupang.com/a/jK5kRwF616",
+      "img": "img/handsoap-kekkisy-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/handsoap-kekkisy-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "항균 폼핸드솝",
+        "450ml×4개"
+      ],
+      "band": "low",
+      "search": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용 450ml 4개",
+      "meta": "리뷰 125,686개 · 100ml당 약 611원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5kRwF616",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8802041287",
+      "itemId": "24489442528"
+    },
+    {
+      "id": "fabric-febreze-antibac-6",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
+      "brand": "페브리즈",
+      "price": 29160,
+      "priceText": "29,160원",
+      "unitPrice": "100ml당 약 1,350원",
+      "reviews": 84447,
+      "fit": "옷·커튼·침구에 뿌려 냄새를 잡는 페브리즈 항균플러스 360ml 6개 묶음이에요.",
+      "con": "단점: 6개 대용량·향이 남는 편이라 향에 민감하면 부담 · 패스: 무향 탈취제나 소량 구매를 원하면",
+      "link": "https://link.coupang.com/a/jK5lZ5rYv6",
+      "img": "img/fabric-febreze-antibac-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/fabric-febreze-antibac-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유탈취제",
+        "360ml×6개"
+      ],
+      "band": "mid",
+      "search": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품 360ml 6개",
+      "meta": "리뷰 84,447개 · 100ml당 약 1,350원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5lZ5rYv6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7677851491",
+      "itemId": "20092100507"
+    },
+    {
+      "id": "moldspray-homestar-750",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
+      "brand": "홈스타",
+      "price": 4640,
+      "priceText": "4,640원",
+      "unitPrice": "750ml · 1개",
+      "reviews": 68497,
+      "fit": "욕실·베란다 벽의 곰팡이를 뿌려 제거하는 세정제예요.",
+      "con": "단점: 뿌린 뒤 방치·헹굼이 필요하고 냄새가 강해 환기·장갑이 필요함 · 패스: 냄새가 순한 세제를 원하면",
+      "link": "https://link.coupang.com/a/jK5ofihhvM",
+      "img": "img/moldspray-homestar-750.jpg",
+      "imgUrl": "https://harupick.github.io/img/moldspray-homestar-750.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "곰팡이 세정제",
+        "750ml"
+      ],
+      "band": "low",
+      "search": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제 750ml",
+      "meta": "리뷰 68,497개 · 750ml · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5ofihhvM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "106486626",
+      "itemId": "24860369314"
+    },
+    {
+      "id": "bleach-momchoice-oxygen-3kg",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "엄마의선택 과탄산소다 표백제, 3kg, 1개",
+      "brand": "엄마의선택",
+      "price": 10890,
+      "priceText": "10,890원",
+      "unitPrice": "3kg · 1개",
+      "reviews": 53777,
+      "fit": "빨래·싱크대·욕실을 산소계로 표백·세정하는 과탄산소다 3kg이에요.",
+      "con": "단점: 뜨거운 물에 녹여 써야 하고 3kg이라 보관 용기가 필요함 · 패스: 액상 표백제나 소용량을 찾으면",
+      "link": "https://link.coupang.com/a/jK5pxLkQ9Y",
+      "img": "img/bleach-momchoice-oxygen-3kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-momchoice-oxygen-3kg.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "과탄산소다",
+        "3kg"
+      ],
+      "band": "low",
+      "search": "엄마의선택 과탄산소다 표백제 3kg",
+      "meta": "리뷰 53,777개 · 3kg · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "엄마의선택 과탄산소다 표백제, 3kg, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5pxLkQ9Y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6976716692",
+      "itemId": "15844827803"
+    },
+    {
+      "id": "woolshampoo-refill-4",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "울샴푸 오리지널 리필, 1.5L, 4개",
+      "brand": "울샴푸",
+      "price": 14700,
+      "priceText": "14,700원",
+      "unitPrice": "100ml당 약 245원",
+      "reviews": 49731,
+      "fit": "울·니트·캐시미어 의류를 집에서 세탁하는 울샴푸 1.5L 리필 4개 묶음이에요.",
+      "con": "단점: 1.5L×4개로 무겁고 리필용이라 펌프·용기 별도 확인이 필요함 · 패스: 소량 1개만 필요하거나 드라이클리닝을 주로 하면",
+      "link": "https://link.coupang.com/a/jK5qvqdK8G",
+      "img": "img/woolshampoo-refill-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/woolshampoo-refill-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "울세제",
+        "1.5L×4개"
+      ],
+      "band": "low",
+      "search": "울샴푸 오리지널 리필 1.5L 4개 울의류 세제",
+      "meta": "리뷰 49,731개 · 100ml당 약 245원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "울샴푸 오리지널 리필, 1.5L, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5qvqdK8G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "28578793",
+      "itemId": "109733137"
     }
   ]
 }

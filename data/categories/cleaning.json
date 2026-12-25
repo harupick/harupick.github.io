@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "cleaning",
     "label": "청소·세탁",
@@ -17,9 +17,9 @@
       "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
       "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인."
     ],
-    "count": 7
+    "count": 14
   },
-  "count": 7,
+  "count": 14,
   "order": [
     "mc607b",
     "wl05",
@@ -27,7 +27,14 @@
     "dehumidifier-duplex",
     "robot-teendow",
     "vacuum-mihol-m22",
-    "dryrack-comet"
+    "dryrack-comet",
+    "mopcloth-cakecleanup-30x10",
+    "dustcloth-scotch-pet60x3",
+    "alcohol-tissue-labsin-4",
+    "mop-comet-set-2",
+    "tapecleaner-scotch-refill-2",
+    "recyclebin-dailylike-tarpaulin",
+    "glasstissue-scart-30x20"
   ],
   "items": [
     {
@@ -476,6 +483,398 @@
       "situations": [
         "studio"
       ]
+    },
+    {
+      "id": "mopcloth-cakecleanup-30x10",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "케이크린업 물걸레 청소포 30매, 10개",
+      "brand": "케이크린업",
+      "price": 14210,
+      "priceText": "14,210원",
+      "unitPrice": "10매당 약 474원",
+      "reviews": 31098,
+      "fit": "물걸레 밀대에 끼워 쓰는 청소포 30매 10팩으로, 원룸 바닥을 자주 닦기에 넉넉해요.",
+      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인이 필요함 · 패스: 걸레를 빨아 재사용하는 편이면",
+      "link": "https://link.coupang.com/a/jK48Pm0Yjm",
+      "img": "img/mopcloth-cakecleanup-30x10.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-cakecleanup-30x10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물걸레 청소포",
+        "30매×10개"
+      ],
+      "band": "low",
+      "search": "케이크린업 물걸레 청소포 30매 10개",
+      "meta": "리뷰 31,098개 · 10매당 약 474원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "케이크린업 물걸레 청소포 30매, 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK48Pm0Yjm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7615319945",
+      "itemId": "25116590177"
+    },
+    {
+      "id": "dustcloth-scotch-pet60x3",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p, 3개",
+      "brand": "스카치브라이트",
+      "price": 13020,
+      "priceText": "13,020원",
+      "unitPrice": "10매당 약 723원",
+      "reviews": 9232,
+      "fit": "재활용 PET 소재를 50% 쓴 정전기 청소포 60매 3팩으로, 머리카락·먼지를 한 번에 쓸어 담기 좋아요.",
+      "con": "단점: 정전기 방식이라 물때·기름때는 잘 안 지워짐 · 패스: 물걸레질용 청소포를 찾으면",
+      "link": "https://link.coupang.com/a/jK498E0HAW",
+      "img": "img/dustcloth-scotch-pet60x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dustcloth-scotch-pet60x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "정전기 청소포",
+        "60매×3개"
+      ],
+      "band": "low",
+      "search": "스카치브라이트 올뉴 베이직 재활용 PET 정전기 청소포 60p 3개",
+      "meta": "리뷰 9,232개 · 10매당 약 723원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK498E0HAW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9770972697",
+      "itemId": "29146770593"
+    },
+    {
+      "id": "alcohol-tissue-labsin-4",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "랩신 냄새제거 다목적 알코올 티슈 캡형, 45g, 50매입, 4개",
+      "brand": "랩신",
+      "price": 14820,
+      "priceText": "14,820원",
+      "unitPrice": "1매당 약 74원",
+      "reviews": 8171,
+      "fit": "알코올 성분으로 책상·주방·욕실을 닦아 냄새와 먼지를 지우는 다목적 티슈예요.",
+      "con": "단점: 알코올 성분이라 코팅·가죽 표면에는 사용 전 확인이 필요함 · 패스: 순한 물티슈로 닦는 편이면",
+      "link": "https://link.coupang.com/a/jK5bp0gZ2W",
+      "img": "img/alcohol-tissue-labsin-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/alcohol-tissue-labsin-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "알코올 티슈",
+        "50매×4개"
+      ],
+      "band": "low",
+      "search": "랩신 냄새제거 다목적 알코올 티슈 캡형 50매 4개",
+      "meta": "리뷰 8,171개 · 1매당 약 74원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "랩신 냄새제거 다목적 알코올 티슈 캡형, 45g, 50매입, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5bp0gZ2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8879799603",
+      "itemId": "28171071724"
+    },
+    {
+      "id": "mop-comet-set-2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "코멧 막대걸레 + 정전기 청소포 30매 4팩, 2세트",
+      "brand": "코멧",
+      "price": 19380,
+      "priceText": "19,380원",
+      "unitPrice": "1개당 약 9,690원",
+      "reviews": 6587,
+      "fit": "막대걸레와 정전기 청소포 30매 4팩이 함께 오는 2세트 구성이에요.",
+      "con": "단점: 2세트라 쓰지 않는 세트는 보관 부피가 생김 · 패스: 밀대 없이 청소포만 사려면",
+      "link": "https://link.coupang.com/a/jK5chUl7wz",
+      "img": "img/mop-comet-set-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/mop-comet-set-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "막대걸레",
+        "청소포 포함"
+      ],
+      "band": "low",
+      "search": "코멧 막대걸레 정전기 청소포 30매 4팩 2세트",
+      "meta": "리뷰 6,587개 · 1개당 약 9,690원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 막대걸레 + 정전기 청소포 30매 4팩, 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5chUl7wz",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "5171607878",
+      "itemId": "22599492196"
+    },
+    {
+      "id": "tapecleaner-scotch-refill-2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 클린컷 테이프 클리너 세트 리필 8개입, 2개",
+      "brand": "스카치브라이트",
+      "price": 55800,
+      "priceText": "55,800원",
+      "unitPrice": "1개당 약 27,900원",
+      "reviews": 4247,
+      "fit": "테이프 클리너 리필 8개입 2묶음으로, 옷·소파의 먼지·털을 떼는 클리너를 오래 쓸 수 있어요.",
+      "con": "단점: 리필만 오므로 클리너 본체가 있어야 함 · 패스: 클리너를 처음 사는 경우엔 본품 세트가 나음",
+      "link": "https://link.coupang.com/a/jK5dw7KTQq",
+      "img": "img/tapecleaner-scotch-refill-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/tapecleaner-scotch-refill-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "테이프 클리너",
+        "리필 8개입×2"
+      ],
+      "band": "mid",
+      "search": "스카치브라이트 클린컷 테이프 클리너 리필 8개입 2개",
+      "meta": "리뷰 4,247개 · 1개당 약 27,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 클린컷 테이프 클리너 세트 리필 8개입, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5dw7KTQq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "4354708755",
+      "itemId": "25418846335"
+    },
+    {
+      "id": "recyclebin-dailylike-tarpaulin",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "데일리라이크 타포린 분리수거함 세트, 혼합색상, 1세트",
+      "brand": "데일리라이크",
+      "price": 10080,
+      "priceText": "10,080원",
+      "unitPrice": "1세트 · 혼합색상",
+      "reviews": 3700,
+      "fit": "장 보고 나온 재활용 쓰레기를 한곳에 모으는 타포린 분리수거함 세트예요.",
+      "con": "단점: 타포린 천 재질이라 오래 쓰면 모양이 흐물흐물해짐 · 패스: 단단한 플라스틱 분리수거함을 찾으면",
+      "link": "https://link.coupang.com/a/jK5exPWcMu",
+      "img": "img/recyclebin-dailylike-tarpaulin.jpg",
+      "imgUrl": "https://harupick.github.io/img/recyclebin-dailylike-tarpaulin.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "타포린",
+        "분리수거함 세트"
+      ],
+      "band": "low",
+      "search": "데일리라이크 타포린 분리수거함 세트",
+      "meta": "리뷰 3,700개 · 1세트 · 혼합색상 · 로켓배송 · 12/25 기준",
+      "imgAlt": "데일리라이크 타포린 분리수거함 세트, 혼합색상, 1세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5exPWcMu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "2252098611",
+      "itemId": "3850306436"
+    },
+    {
+      "id": "glasstissue-scart-30x20",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "스카트 유리거울 이지앤퀵 청소티슈 30p, 20개",
+      "brand": "스카트",
+      "price": 42660,
+      "priceText": "42,660원",
+      "unitPrice": "10매당 약 711원",
+      "reviews": 5385,
+      "fit": "유리창·거울을 한 장으로 닦는 청소티슈 30매 20팩 대용량이에요.",
+      "con": "단점: 20팩이라 보관 공간이 필요하고 얼룩이 심한 유리에는 여러 장 써야 함 · 패스: 소량씩 자주 사는 편이면",
+      "link": "https://link.coupang.com/a/jK5fzef13I",
+      "img": "img/glasstissue-scart-30x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/glasstissue-scart-30x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "유리·거울용",
+        "30매×20개"
+      ],
+      "band": "mid",
+      "search": "스카트 유리거울 이지앤퀵 청소티슈 30p 20개",
+      "meta": "리뷰 5,385개 · 10매당 약 711원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카트 유리거울 이지앤퀵 청소티슈 30p, 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5fzef13I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8902083331",
+      "itemId": "29197113196"
     }
   ]
 }

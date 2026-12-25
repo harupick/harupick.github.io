@@ -4,10 +4,11 @@
   "currency": "KRW",
   "site": "https://harupick.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-24T14:40:00+09:00",
+  "updatedAt": "2026-12-25T11:05:57+09:00",
   "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "history": {
     "2026-12-23": {
@@ -892,6 +893,876 @@
       "milk-seoul-23l": {
         "price": 18710,
         "reviews": 1707592
+      }
+    },
+    "2026-12-25": {
+      "mc607b": {
+        "price": 21990,
+        "reviews": 22005
+      },
+      "wl05": {
+        "price": 27990,
+        "reviews": 7735
+      },
+      "steam-mw801": {
+        "price": 26990,
+        "reviews": 53810
+      },
+      "dehumidifier-duplex": {
+        "price": 118000,
+        "reviews": 2204
+      },
+      "robot-teendow": {
+        "price": 124060,
+        "reviews": 3808
+      },
+      "vacuum-mihol-m22": {
+        "price": 141550,
+        "reviews": 180
+      },
+      "dryrack-comet": {
+        "price": 15210,
+        "reviews": 23881
+      },
+      "heater-seh": {
+        "price": 19900,
+        "reviews": 10517
+      },
+      "mat-hanil": {
+        "price": 27900,
+        "reviews": 81551
+      },
+      "humidifier-rd210": {
+        "price": 23690,
+        "reviews": 52301
+      },
+      "mat-hanil101": {
+        "price": 14850,
+        "reviews": 8033
+      },
+      "heater-ab992ph": {
+        "price": 37800,
+        "reviews": 2296
+      },
+      "airpurifier-samsung": {
+        "price": 190000,
+        "reviews": 1897
+      },
+      "heater-nico-nkh1001s": {
+        "price": 19800,
+        "reviews": 192
+      },
+      "heater-hanil-hef1000ue": {
+        "price": 48000,
+        "reviews": 479
+      },
+      "hygrometer-bruma-bt11": {
+        "price": 7110,
+        "reviews": 2428
+      },
+      "airfryer-oyeah": {
+        "price": 49800,
+        "reviews": 4401
+      },
+      "ricecooker-cuckoo": {
+        "price": 38000,
+        "reviews": 1500
+      },
+      "kettle-kaep1516": {
+        "price": 8900,
+        "reviews": 3167
+      },
+      "microwave-cuckoo": {
+        "price": 54560,
+        "reviews": 52155
+      },
+      "chopper-ninja": {
+        "price": 50000,
+        "reviews": 14087
+      },
+      "toaster-philips": {
+        "price": 25520,
+        "reviews": 26407
+      },
+      "coffee-dolce-genio-s": {
+        "price": 66240,
+        "reviews": 7516
+      },
+      "scale-homeplanet-1kg": {
+        "price": 6590,
+        "reviews": 44864
+      },
+      "vacuumsealer-oku": {
+        "price": 35190,
+        "reviews": 313
+      },
+      "lunchbox-glasslock-1300": {
+        "price": 31210,
+        "reviews": 361
+      },
+      "waterfilter-brita-marella-xl": {
+        "price": 29610,
+        "reviews": 23896
+      },
+      "pan-tefal-28cm": {
+        "price": 56660,
+        "reviews": 374
+      },
+      "container-locknlock-bisfree": {
+        "price": 31320,
+        "reviews": 178
+      },
+      "tumbler-stanley-quencher-887": {
+        "price": 48400,
+        "reviews": 51582
+      },
+      "keyboard-aula": {
+        "price": 54870,
+        "reviews": 4708
+      },
+      "laptopstand-jabatap": {
+        "price": 13800,
+        "reviews": 733
+      },
+      "smartplug-tapo-p110m": {
+        "price": 15400,
+        "reviews": 5095
+      },
+      "earphone-xiaomi-clip": {
+        "price": 167800,
+        "reviews": null
+      },
+      "charger-gan65-goodvalue": {
+        "price": 16900,
+        "reviews": 1155
+      },
+      "powerbank-spidy-10000": {
+        "price": 12990,
+        "reviews": 5768
+      },
+      "microsd-sandisk-256": {
+        "price": 70540,
+        "reviews": 3907
+      },
+      "usbhub-ugreen-cm478": {
+        "price": 64700,
+        "reviews": 0
+      },
+      "charger-anker-nano3-30w": {
+        "price": 23900,
+        "reviews": 413
+      },
+      "cable-belkin-usbc-2m": {
+        "price": 18900,
+        "reviews": 1432
+      },
+      "powerbank-xiaomi-20000": {
+        "price": 37600,
+        "reviews": 0
+      },
+      "usb-samsung-fitplus-128": {
+        "price": 52770,
+        "reviews": 7541
+      },
+      "monitorstand-hp": {
+        "price": 12010,
+        "reviews": 2423
+      },
+      "ipad-a16": {
+        "price": 693500,
+        "reviews": 9690
+      },
+      "mouse-logitech-m331": {
+        "price": 24870,
+        "reviews": 27472
+      },
+      "monitorarm-nb-f80": {
+        "price": 29000,
+        "reviews": 8315
+      },
+      "monitorlight-homeplanet": {
+        "price": 16730,
+        "reviews": 832
+      },
+      "deskmat-leto": {
+        "price": 14800,
+        "reviews": 5221
+      },
+      "keyboard-logitech-k380s": {
+        "price": 35600,
+        "reviews": 8068
+      },
+      "webcam-logitech-c920": {
+        "price": 142690,
+        "reviews": 712
+      },
+      "footrest-fellowes": {
+        "price": 18200,
+        "reviews": 37
+      },
+      "headset-logitech-h390": {
+        "price": 38690,
+        "reviews": 195
+      },
+      "labelprinter-brother-ptp300bt": {
+        "price": 79000,
+        "reviews": 854
+      },
+      "printer-canon-ts3490": {
+        "price": 84900,
+        "reviews": 2344
+      },
+      "shower-kometh": {
+        "price": 6290,
+        "reviews": 100
+      },
+      "shelf-janbio": {
+        "price": 10990,
+        "reviews": 1582
+      },
+      "bathmat-natureliving": {
+        "price": 8910,
+        "reviews": 1988
+      },
+      "multitap-sseazio": {
+        "price": 11500,
+        "reviews": 94817
+      },
+      "toothbrush-utorex-utc83uv": {
+        "price": 49900,
+        "reviews": 761
+      },
+      "dryer-panasonic-ehna0j": {
+        "price": 229000,
+        "reviews": 95
+      },
+      "steamiron-tefal-dt2026": {
+        "price": 41990,
+        "reviews": 899
+      },
+      "candle-comet": {
+        "price": 20990,
+        "reviews": 3132
+      },
+      "moodlight-hp": {
+        "price": 9890,
+        "reviews": 3500
+      },
+      "blanket-kurua": {
+        "price": 22100,
+        "reviews": 1529
+      },
+      "lamp-homeplanet": {
+        "price": 23760,
+        "reviews": 20500
+      },
+      "blanket-geumkkaebi": {
+        "price": 8250,
+        "reviews": 1589
+      },
+      "sensorlight-hizn": {
+        "price": 8700,
+        "reviews": 8189
+      },
+      "blackoutcurtain-onthefloor": {
+        "price": 27550,
+        "reviews": 698
+      },
+      "bulb-philips-hue-white": {
+        "price": 41700,
+        "reviews": 103
+      },
+      "lantern-kometh": {
+        "price": 7990,
+        "reviews": 2663
+      },
+      "charger-sinjimoru": {
+        "price": 9900,
+        "reviews": 1391
+      },
+      "airgun-freelabel": {
+        "price": 26900,
+        "reviews": 9483
+      },
+      "campchair-comet": {
+        "price": 27990,
+        "reviews": 13591
+      },
+      "carmount-sinjimoru": {
+        "price": 28900,
+        "reviews": 2485
+      },
+      "airpump-xiaomi-2": {
+        "price": 39180,
+        "reviews": 55
+      },
+      "camptable-naturehike": {
+        "price": 30000,
+        "reviews": 0
+      },
+      "cooler-coleman-28l": {
+        "price": 79910,
+        "reviews": 84
+      },
+      "socks-duballo": {
+        "price": 12900,
+        "reviews": 17977
+      },
+      "gloves-naesongpum": {
+        "price": 5800,
+        "reviews": 204
+      },
+      "balaclava-leolex": {
+        "price": 15900,
+        "reviews": 1303
+      },
+      "vest-topboy": {
+        "price": 23700,
+        "reviews": 10257
+      },
+      "inner-armodes-ar34": {
+        "price": 15930,
+        "reviews": 444
+      },
+      "muffler-withers": {
+        "price": 4990,
+        "reviews": 746
+      },
+      "wipes-magicbright": {
+        "price": 19900,
+        "reviews": 7621
+      },
+      "detergent-touch": {
+        "price": 17860,
+        "reviews": 2306
+      },
+      "tissue-jalpul": {
+        "price": 14480,
+        "reviews": 2490
+      },
+      "dishsoap-pongpong": {
+        "price": 5950,
+        "reviews": 75775
+      },
+      "softener-downy": {
+        "price": 22060,
+        "reviews": 60835
+      },
+      "water-suksu": {
+        "price": 13520,
+        "reviews": 89354
+      },
+      "rice-hetbahn": {
+        "price": 26770,
+        "reviews": 104459
+      },
+      "nuts-ugorabbit": {
+        "price": 52900,
+        "reviews": 3364
+      },
+      "cupbap-ottogi": {
+        "price": 32680,
+        "reviews": 3191
+      },
+      "chicken-hatsal": {
+        "price": 65900,
+        "reviews": 15607
+      },
+      "massager-zepa": {
+        "price": 39800,
+        "reviews": 18473
+      },
+      "lactofit-plus": {
+        "price": 23520,
+        "reviews": 9449
+      },
+      "bpmonitor-rosemax-mj701f": {
+        "price": 33000,
+        "reviews": null
+      },
+      "heater-lzen-lzhb100": {
+        "price": 25210,
+        "reviews": 5260
+      },
+      "toothbrush-philips-hx4031": {
+        "price": 54900,
+        "reviews": 13341
+      },
+      "waterflosser-aquapick-aq207": {
+        "price": 64900,
+        "reviews": 578
+      },
+      "toothbrush-oralb-pro1000": {
+        "price": 49500,
+        "reviews": 4348
+      },
+      "pantshanger-natureliving": {
+        "price": 8910,
+        "reviews": 53154
+      },
+      "storagebox-comet-66l": {
+        "price": 37180,
+        "reviews": 18073
+      },
+      "towel-softtouch-hotel": {
+        "price": 26500,
+        "reviews": 6038
+      },
+      "sleepingbag-vinson": {
+        "price": 63000,
+        "reviews": 7189
+      },
+      "firewood-comet": {
+        "price": 10390,
+        "reviews": 25574
+      },
+      "coolbag-apdm": {
+        "price": 15360,
+        "reviews": 5266
+      },
+      "muffler-susda": {
+        "price": 5400,
+        "reviews": 2884
+      },
+      "neckwarmer-incon": {
+        "price": 9900,
+        "reviews": 2441
+      },
+      "gloves-zeco-zmg1605": {
+        "price": 5930,
+        "reviews": 1397
+      },
+      "massager-hyuplus-c11": {
+        "price": 85000,
+        "reviews": 1125
+      },
+      "mask-kleenex-kf80": {
+        "price": 15950,
+        "reviews": 18022
+      },
+      "vitc-chongkundang-1000": {
+        "price": 34740,
+        "reviews": 30023
+      },
+      "tissue-kleenex-deco": {
+        "price": 31900,
+        "reviews": 335619
+      },
+      "kitchentowel-comet-150": {
+        "price": 32480,
+        "reviews": 251513
+      },
+      "drain-punklin-2l": {
+        "price": 21420,
+        "reviews": 113627
+      },
+      "ramen-ottogi-jin": {
+        "price": 39400,
+        "reviews": 595235
+      },
+      "barleytea-haneul-15l": {
+        "price": 80730,
+        "reviews": 326790
+      },
+      "milk-seoul-23l": {
+        "price": 18710,
+        "reviews": 1707592
+      },
+      "speaker-pleigo-bs15": {
+        "price": 11200,
+        "reviews": 5208
+      },
+      "watch-galaxy8-l330n": {
+        "price": 385580,
+        "reviews": 9520
+      },
+      "ricecooker-cuckoo-6in-cr0685gwm": {
+        "price": 72890,
+        "reviews": 3241
+      },
+      "blender-philips-3000-hr2041": {
+        "price": 35280,
+        "reviews": 10403
+      },
+      "eggcooker-bear-7gu-2tier": {
+        "price": 32980,
+        "reviews": 10843
+      },
+      "cuttingboard-angelcook-double": {
+        "price": 23900,
+        "reviews": 8736
+      },
+      "fryingpan-locknlock-hardlight-30": {
+        "price": 25070,
+        "reviews": 44287
+      },
+      "container-neoflam-komodo-8x600": {
+        "price": 32490,
+        "reviews": 2969
+      },
+      "bowl-portmeirion-accent-set": {
+        "price": 31600,
+        "reviews": 13518
+      },
+      "tumbler-cleana-onetouch-500": {
+        "price": 9900,
+        "reviews": 28192
+      },
+      "wok-kitchenart-induction-28": {
+        "price": 18180,
+        "reviews": 4420
+      },
+      "microwave-magicchef-memgw20u": {
+        "price": 68560,
+        "reviews": 1399
+      },
+      "airfryer-zilec-oven-18l": {
+        "price": 62900,
+        "reviews": 3316
+      },
+      "mat-gompyohanil-msc100gy-single": {
+        "price": 42900,
+        "reviews": 14762
+      },
+      "heater-homeplanet-ptc-tower-dq2133r": {
+        "price": 34990,
+        "reviews": 7328
+      },
+      "heater-unimax-5way-umh2518kq": {
+        "price": 50990,
+        "reviews": 2051
+      },
+      "radiator-nico-whm05": {
+        "price": 26800,
+        "reviews": 2142
+      },
+      "dehumidifier-winix-19l-dxje193": {
+        "price": 357680,
+        "reviews": 1011
+      },
+      "heater-lumena-warmerpot-pro": {
+        "price": 68990,
+        "reviews": 1121
+      },
+      "mat-hanilplus-hip3000-large": {
+        "price": 39000,
+        "reviews": 1833
+      },
+      "mat-hanilmedical-ondol-lancho-mini": {
+        "price": 57200,
+        "reviews": 10623
+      },
+      "mouse-homeplanet-hp01": {
+        "price": 7290,
+        "reviews": 26642
+      },
+      "keyboardset-logitech-mk235": {
+        "price": 24400,
+        "reviews": 13301
+      },
+      "mouse-logitech-g304": {
+        "price": 38440,
+        "reviews": 6094
+      },
+      "hdd-wd-elements-2tb": {
+        "price": 155000,
+        "reviews": 10590
+      },
+      "usbhub-homeplanet-4port-30": {
+        "price": 8990,
+        "reviews": 7373
+      },
+      "webcam-homeplanet-hcam01q": {
+        "price": 20300,
+        "reviews": 11234
+      },
+      "headset-qcy-h2-pro": {
+        "price": 22400,
+        "reviews": 5942
+      },
+      "keyboard-pleigo-kb10": {
+        "price": 8900,
+        "reviews": 3449
+      },
+      "laptopstand-reto-lcs-s01": {
+        "price": 12510,
+        "reviews": 14694
+      },
+      "monitorarm-camel-ca1": {
+        "price": 28710,
+        "reviews": 4855
+      },
+      "monitorstand-imhome-simplec": {
+        "price": 9990,
+        "reviews": 2544
+      },
+      "deskmat-kyecheong-glass-60x60": {
+        "price": 8660,
+        "reviews": 16549
+      },
+      "deskmat-yast-leather-wide": {
+        "price": 9700,
+        "reviews": 15807
+      },
+      "deskorganizer-modernhouse-porta": {
+        "price": 7460,
+        "reviews": 18422
+      },
+      "bookend-sysmax-42300": {
+        "price": 18070,
+        "reviews": 13351
+      },
+      "calculator-casio-js40b": {
+        "price": 38620,
+        "reviews": 1457
+      },
+      "chair-chairfocus-aladdin-al360": {
+        "price": 55700,
+        "reviews": 2378
+      },
+      "lamp-reto-lls01-desk": {
+        "price": 29900,
+        "reviews": 4073
+      },
+      "doorrack-novalliving-3tier": {
+        "price": 41640,
+        "reviews": 11259
+      },
+      "drawer-iris-bc370": {
+        "price": 23510,
+        "reviews": 6529
+      },
+      "foodbin-locknlock-brown-2": {
+        "price": 20730,
+        "reviews": 34086
+      },
+      "closetcover-katz-window-3": {
+        "price": 23730,
+        "reviews": 3640
+      },
+      "hanger-solve-living-20": {
+        "price": 6770,
+        "reviews": 3235
+      },
+      "slimdrawer-bonohouse-3tier-2": {
+        "price": 35810,
+        "reviews": 2509
+      },
+      "towel-cottoncloud-200g-5": {
+        "price": 19900,
+        "reviews": 52824
+      },
+      "bathmat-diatom-shiba": {
+        "price": 10630,
+        "reviews": 14972
+      },
+      "shelf-monsterrack-4tier": {
+        "price": 87500,
+        "reviews": 1166
+      },
+      "mattresscover-comet-waterproof": {
+        "price": 6280,
+        "reviews": 97670
+      },
+      "bedpad-dejari-quilted": {
+        "price": 14780,
+        "reviews": 32679
+      },
+      "pillowcover-purey-zipper": {
+        "price": 8550,
+        "reviews": 22847
+      },
+      "topper-theriks-9zone-12cm": {
+        "price": 98010,
+        "reviews": 16528
+      },
+      "lamp-osram-20w-25": {
+        "price": 64000,
+        "reviews": 18150
+      },
+      "bookshelf-comet-3tier": {
+        "price": 19580,
+        "reviews": 32695
+      },
+      "drawer-shabas-400-3": {
+        "price": 43490,
+        "reviews": 5983
+      },
+      "doormat-sunsu-coil-2": {
+        "price": 43550,
+        "reviews": 2119
+      },
+      "diffuser-cocodor-frenchlavender": {
+        "price": 25040,
+        "reviews": 191177
+      },
+      "bedpad-amante-fleece": {
+        "price": 18620,
+        "reviews": 4210
+      },
+      "mopcloth-cakecleanup-30x10": {
+        "price": 14210,
+        "reviews": 31098
+      },
+      "dustcloth-scotch-pet60x3": {
+        "price": 13020,
+        "reviews": 9232
+      },
+      "alcohol-tissue-labsin-4": {
+        "price": 14820,
+        "reviews": 8171
+      },
+      "mop-comet-set-2": {
+        "price": 19380,
+        "reviews": 6587
+      },
+      "tapecleaner-scotch-refill-2": {
+        "price": 55800,
+        "reviews": 4247
+      },
+      "recyclebin-dailylike-tarpaulin": {
+        "price": 10080,
+        "reviews": 3700
+      },
+      "glasstissue-scart-30x20": {
+        "price": 42660,
+        "reviews": 5385
+      },
+      "softener-pigeon-pinkrose-refill": {
+        "price": 16020,
+        "reviews": 150350
+      },
+      "detergent-acts-indoor-3": {
+        "price": 26600,
+        "reviews": 125001
+      },
+      "handsoap-kekkisy-4": {
+        "price": 10990,
+        "reviews": 125686
+      },
+      "fabric-febreze-antibac-6": {
+        "price": 29160,
+        "reviews": 84447
+      },
+      "moldspray-homestar-750": {
+        "price": 4640,
+        "reviews": 68497
+      },
+      "bleach-momchoice-oxygen-3kg": {
+        "price": 10890,
+        "reviews": 53777
+      },
+      "woolshampoo-refill-4": {
+        "price": 14700,
+        "reviews": 49731
+      },
+      "rice-ottogi-white-210x36": {
+        "price": 30500,
+        "reviews": 900896
+      },
+      "milk-namyang-gt-900x4": {
+        "price": 8880,
+        "reviews": 691217
+      },
+      "coffee-kanu-mini-dark-30": {
+        "price": 7240,
+        "reviews": 135604
+      },
+      "tea-tizen-kombucha-lemon-30x6": {
+        "price": 44620,
+        "reviews": 115406
+      },
+      "snack-chocopie-468x6": {
+        "price": 20290,
+        "reviews": 201272
+      },
+      "snack-ace-73x4": {
+        "price": 3960,
+        "reviews": 127090
+      },
+      "ramen-samyang-120x20": {
+        "price": 11080,
+        "reviews": 67161
+      },
+      "kimchi-jongga-sliced-750": {
+        "price": 12060,
+        "reviews": 106138
+      },
+      "soy-vegemil-blackbean-190x80": {
+        "price": 41780,
+        "reviews": 58179
+      },
+      "tea-woongjin-nurungji-500x20": {
+        "price": 13400,
+        "reviews": 39784
+      },
+      "vitac-vita500-plus-100x50": {
+        "price": 25110,
+        "reviews": 128238
+      },
+      "lutein-iwon-60x5": {
+        "price": 57300,
+        "reviews": 12025
+      },
+      "kneebrace-zamst-jkband-2": {
+        "price": 29400,
+        "reviews": 18322
+      },
+      "handmassager-medinis-mvp7780": {
+        "price": 83900,
+        "reviews": 7674
+      },
+      "earmuffs-fila-5": {
+        "price": 46250,
+        "reviews": 1100
+      },
+      "socks-basealpha-mid-10": {
+        "price": 9430,
+        "reviews": 48490
+      },
+      "fakesocks-sakpiens-10": {
+        "price": 13910,
+        "reviews": 14153
+      },
+      "umbrella-armerex-3fold": {
+        "price": 9900,
+        "reviews": 20005
+      },
+      "crossbag-bubblelady-sb020": {
+        "price": 6500,
+        "reviews": 6900
+      },
+      "yogamat-comet-nbr-10-3": {
+        "price": 20870,
+        "reviews": 18729
+      },
+      "torch-kovea-master-kgt2211": {
+        "price": 7800,
+        "reviews": 1299
+      },
+      "airmat-loticamp-selfinflate": {
+        "price": 77670,
+        "reviews": 1018
+      },
+      "hotpack-inlife-zoo-40x12": {
+        "price": 103920,
+        "reviews": 3520
+      },
+      "hipass-tipass-tl720c": {
+        "price": 40540,
+        "reviews": 8276
+      },
+      "fuel-bullsone-shot-extreme-500": {
+        "price": 17410,
+        "reviews": 9930
+      },
+      "filter-hanil-c143-3": {
+        "price": 9400,
+        "reviews": 12195
+      },
+      "airfresh-cocodor-woodball-50x2": {
+        "price": 12930,
+        "reviews": 16391
       }
     }
   }

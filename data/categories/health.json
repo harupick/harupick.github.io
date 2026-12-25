@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 10
+    "count": 14
   },
-  "count": 10,
+  "count": 14,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -27,7 +27,11 @@
     "toothbrush-oralb-pro1000",
     "massager-hyuplus-c11",
     "mask-kleenex-kf80",
-    "vitc-chongkundang-1000"
+    "vitc-chongkundang-1000",
+    "vitac-vita500-plus-100x50",
+    "lutein-iwon-60x5",
+    "kneebrace-zamst-jkband-2",
+    "handmassager-medinis-mvp7780"
   ],
   "items": [
     {
@@ -601,6 +605,231 @@
       "situations": [
         "parents"
       ]
+    },
+    {
+      "id": "vitac-vita500-plus-100x50",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "비타500 C PLUS, 100ml, 50개",
+      "brand": "비타500",
+      "price": 25110,
+      "priceText": "25,110원",
+      "unitPrice": "100ml당 약 502원",
+      "reviews": 128238,
+      "fit": "비타500 C PLUS 100ml 50병으로, 비타민C 음료를 한 박스 챙겨 두기 좋아요.",
+      "con": "단점: 50병이라 무겁고 당류가 들어 있음 · 패스: 무설탕 비타민을 찾으면",
+      "link": "https://link.coupang.com/a/jK5HlBy45c",
+      "img": "img/vitac-vita500-plus-100x50.jpg",
+      "imgUrl": "https://harupick.github.io/img/vitac-vita500-plus-100x50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "100ml×50",
+        "비타민C"
+      ],
+      "band": "mid",
+      "search": "비타500 C PLUS 100ml 50개 비타500",
+      "meta": "리뷰 128,238개 · 100ml당 약 502원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "비타500 C PLUS 100ml 50개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5HlBy45c",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8144848128",
+      "itemId": "14311553073"
+    },
+    {
+      "id": "lutein-iwon-60x5",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "아이원 루테인지아잔틴 플러스, 60정, 5개",
+      "brand": "아이원",
+      "price": 57300,
+      "priceText": "57,300원",
+      "unitPrice": "1정당 약 191원",
+      "reviews": 12025,
+      "fit": "루테인지아잔틴 60정 5개로 총 300정, 화면·책을 오래 보는 눈 영양 관리용이에요.",
+      "con": "단점: 300정 대용량이라 장기 복용 계획이 필요함 · 패스: 소량 체험분을 찾으면",
+      "link": "https://link.coupang.com/a/jK5LQjXdEO",
+      "img": "img/lutein-iwon-60x5.jpg",
+      "imgUrl": "https://harupick.github.io/img/lutein-iwon-60x5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "60정×5",
+        "루테인"
+      ],
+      "band": "mid",
+      "search": "아이원 루테인지아잔틴 플러스 60정 5개 아이원",
+      "meta": "리뷰 12,025개 · 1정당 약 191원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이원 루테인지아잔틴 플러스 60정 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5LQjXdEO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "1400327887",
+      "itemId": "11932851154"
+    },
+    {
+      "id": "kneebrace-zamst-jkband-2",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "잠스트 JK-BAND 무릎보호대, 2개, 핑크",
+      "brand": "잠스트",
+      "price": 29400,
+      "priceText": "29,400원",
+      "unitPrice": "1개당 약 14,700원",
+      "reviews": 18322,
+      "fit": "무릎보호대 2개 세트로, 계단·등산·운동할 때 무릎을 받쳐 주기 좋아요.",
+      "con": "단점: 핑크 단일 색상이고 2개 한 세트 · 패스: 블랙·피부색이나 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK5PllBysm",
+      "img": "img/kneebrace-zamst-jkband-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/kneebrace-zamst-jkband-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2개 세트",
+        "무릎보호대"
+      ],
+      "band": "mid",
+      "search": "잠스트 JK-BAND 무릎보호대 2개 핑크 잠스트",
+      "meta": "리뷰 18,322개 · 1개당 약 14,700원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "잠스트 JK-BAND 무릎보호대 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5PllBysm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "24406364",
+      "itemId": "23019598443"
+    },
+    {
+      "id": "handmassager-medinis-mvp7780",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
+      "brand": "메디니스",
+      "price": 83900,
+      "priceText": "83,900원",
+      "unitPrice": "1대당 83,900원",
+      "reviews": 7674,
+      "fit": "손을 감싸 주무르는 손마사지기로, 손이 자주 뻐근한 사람에게 홈케어용으로 좋아요.",
+      "con": "단점: 83,900원으로 가격이 높음 · 패스: 저렴한 손 마사지를 찾으면",
+      "link": "https://link.coupang.com/a/jK5Qgzcf6G",
+      "img": "img/handmassager-medinis-mvp7780.jpg",
+      "imgUrl": "https://harupick.github.io/img/handmassager-medinis-mvp7780.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "손마사지기",
+        "MVP-7780"
+      ],
+      "band": "mid",
+      "search": "메디니스 휴먼터치 핸드케어 손마사지기 MVP-7780 와인 메디니스",
+      "meta": "리뷰 7,674개 · 1대당 83,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "메디니스 휴먼터치 핸드케어 손마사지기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5Qgzcf6G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "parents",
+        "desk"
+      ],
+      "productId": "179028185",
+      "itemId": "512787144"
     }
   ]
 }

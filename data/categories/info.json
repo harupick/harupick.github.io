@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "info",
     "label": "절약·경제 정보",

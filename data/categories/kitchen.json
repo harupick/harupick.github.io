@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "kitchen",
     "label": "주방·식기",
@@ -14,9 +14,9 @@
       "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
       "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
     ],
-    "count": 14
+    "count": 25
   },
-  "count": 14,
+  "count": 25,
   "order": [
     "airfryer-oyeah",
     "ricecooker-cuckoo",
@@ -31,7 +31,18 @@
     "waterfilter-brita-marella-xl",
     "pan-tefal-28cm",
     "container-locknlock-bisfree",
-    "tumbler-stanley-quencher-887"
+    "tumbler-stanley-quencher-887",
+    "ricecooker-cuckoo-6in-cr0685gwm",
+    "blender-philips-3000-hr2041",
+    "eggcooker-bear-7gu-2tier",
+    "cuttingboard-angelcook-double",
+    "fryingpan-locknlock-hardlight-30",
+    "container-neoflam-komodo-8x600",
+    "bowl-portmeirion-accent-set",
+    "tumbler-cleana-onetouch-500",
+    "wok-kitchenart-induction-28",
+    "microwave-magicchef-memgw20u",
+    "airfryer-zilec-oven-18l"
   ],
   "items": [
     {
@@ -844,6 +855,620 @@
         "desk",
         "camping"
       ]
+    },
+    {
+      "id": "ricecooker-cuckoo-6in-cr0685gwm",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "쿠쿠 전기밥솥 6인용, CR-0685GWM, 그레이스화이트",
+      "brand": "쿠쿠",
+      "price": 72890,
+      "priceText": "72,890원",
+      "unitPrice": "6인용 · CR-0685GWM",
+      "reviews": 3241,
+      "fit": "1~2인 가구도 주말에 밥을 넉넉히 지어 두고 나눠 먹기 좋은 6인용 전기밥솥이에요.",
+      "con": "단점: 6인용이라 1인 가구엔 주방 자리·취사량이 큼 · 패스: 1~2인 소용량·압력밥솥 식감을 원하면",
+      "link": "https://link.coupang.com/a/jK6bvRMZau",
+      "img": "img/ricecooker-cuckoo-6in-cr0685gwm.jpg",
+      "imgUrl": "https://harupick.github.io/img/ricecooker-cuckoo-6in-cr0685gwm.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "6인용",
+        "쿠쿠"
+      ],
+      "band": "high",
+      "search": "쿠쿠 전기밥솥 6인용 CR-0685GWM 그레이스화이트 로켓배송",
+      "meta": "리뷰 3,241개 · 6인용 · CR-0685GWM · 로켓배송 · 12/25 기준",
+      "imgAlt": "쿠쿠 전기밥솥 6인용 CR-0685GWM",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6bvRMZau",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7678316641",
+      "itemId": "20502136745"
+    },
+    {
+      "id": "blender-philips-3000-hr2041",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "필립스 블렌더 3000 시리즈, HR2041/01",
+      "brand": "필립스",
+      "price": 35280,
+      "priceText": "35,280원",
+      "unitPrice": "3000 시리즈 · HR2041/01",
+      "reviews": 10403,
+      "fit": "아침 스무디·과일 주스·간단한 반죽까지 한 대로 해결하는 필립스 입문 블렌더예요.",
+      "con": "단점: 용기와 칼날 세척이 번거롭고 돌릴 때 소리가 있음 · 패스: 한 잔만 갈아 마시는 미니 블렌더를 찾으면",
+      "link": "https://link.coupang.com/a/jK6ceECUnI",
+      "img": "img/blender-philips-3000-hr2041.jpg",
+      "imgUrl": "https://harupick.github.io/img/blender-philips-3000-hr2041.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3000 시리즈",
+        "블렌더"
+      ],
+      "band": "mid",
+      "search": "필립스 블렌더 3000 시리즈 HR2041/01 주방가전 로켓배송",
+      "meta": "리뷰 10,403개 · 3000 시리즈 · HR2041/01 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 블렌더 3000 시리즈",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6ceECUnI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "noise"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8548560565",
+      "itemId": "12814576608"
+    },
+    {
+      "id": "eggcooker-bear-7gu-2tier",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "Bear 올스텐 다용도 7구 계란찜기, 2단 계란찜기",
+      "brand": "Bear",
+      "price": 32980,
+      "priceText": "32,980원",
+      "unitPrice": "2단 7구 · 스테인리스",
+      "reviews": 10843,
+      "fit": "삶은계란·찐달걀을 한 번에 7구까지 찌는 2단 올스텐 계란찜기예요.",
+      "con": "단점: 2단이라 받침대까지 설거지·보관 공간이 필요 · 패스: 1단 소형으로 충분하면",
+      "link": "https://link.coupang.com/a/jK6dpMDJPU",
+      "img": "img/eggcooker-bear-7gu-2tier.jpg",
+      "imgUrl": "https://harupick.github.io/img/eggcooker-bear-7gu-2tier.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2단",
+        "7구",
+        "스테인리스"
+      ],
+      "band": "mid",
+      "search": "Bear 올스텐 다용도 7구 계란찜기 2단 에그쿠커",
+      "meta": "리뷰 10,843개 · 2단 7구 · 스테인리스 · 로켓배송 · 12/25 기준",
+      "imgAlt": "Bear 올스텐 7구 계란찜기 2단",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6dpMDJPU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7045799503",
+      "itemId": "25015896500"
+    },
+    {
+      "id": "cuttingboard-angelcook-double",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "엔젤쿡 다용도 양면 스텐 도마, 혼합색상, 1개",
+      "brand": "엔젤쿡",
+      "price": 23900,
+      "priceText": "23,900원",
+      "unitPrice": "양면 스테인리스 · 1개",
+      "reviews": 8736,
+      "fit": "고기·생선과 채소를 양면으로 나눠 쓰는 스테인리스 도마예요.",
+      "con": "단점: 스테인리스라 칼날이 미끄러지고 흠집이 생기기 쉬움 · 패스: 칼집이 덜 나는 우드 도마를 원하면",
+      "link": "https://link.coupang.com/a/jK6efUJrZ6",
+      "img": "img/cuttingboard-angelcook-double.jpg",
+      "imgUrl": "https://harupick.github.io/img/cuttingboard-angelcook-double.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "양면",
+        "스테인리스"
+      ],
+      "band": "mid",
+      "search": "엔젤쿡 다용도 양면 스텐 도마 스테인리스",
+      "meta": "리뷰 8,736개 · 양면 스테인리스 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "엔젤쿡 양면 스텐 도마",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6efUJrZ6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8096854841",
+      "itemId": "22892884867"
+    },
+    {
+      "id": "fryingpan-locknlock-hardlight-30",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 하드앤라이트 프라이팬, 30cm, 1개",
+      "brand": "락앤락",
+      "price": 25070,
+      "priceText": "25,070원",
+      "unitPrice": "30cm · 1개",
+      "reviews": 44287,
+      "fit": "계란프라이부터 볶음 요리까지 자주 쓰는 30cm 한 사이즈로 넉넉히 쓰는 프라이팬이에요.",
+      "con": "단점: 30cm라 1인 가구엔 크고 코팅 팬은 금속 조리도구에 약함 · 패스: 24~26cm 소형 팬을 원하면",
+      "link": "https://link.coupang.com/a/jK6fGDvZGm",
+      "img": "img/fryingpan-locknlock-hardlight-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/fryingpan-locknlock-hardlight-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "30cm",
+        "프라이팬"
+      ],
+      "band": "mid",
+      "search": "락앤락 하드앤라이트 프라이팬 30cm 1개",
+      "meta": "리뷰 44,287개 · 30cm · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "락앤락 하드앤라이트 프라이팬 30cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6fGDvZGm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "5428206617",
+      "itemId": "8219075218"
+    },
+    {
+      "id": "container-neoflam-komodo-8x600",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "네오플램 코모도 내열유리 직사각 밀폐용기, 8개, 600ml",
+      "brand": "네오플램",
+      "price": 32490,
+      "priceText": "32,490원",
+      "unitPrice": "600ml × 8개 (1세트당 약 4,061원)",
+      "reviews": 2969,
+      "fit": "밑반찬·과일을 600ml 크기로 8개 나눠 냉장 보관하는 내열유리 밀폐용기 세트예요.",
+      "con": "단점: 내열유리 8개라 부피·무게가 꽤 나감 · 패스: 몇 개만 필요하거나 가벼운 플라스틱을 원하면",
+      "link": "https://link.coupang.com/a/jK6gqIBe2u",
+      "img": "img/container-neoflam-komodo-8x600.jpg",
+      "imgUrl": "https://harupick.github.io/img/container-neoflam-komodo-8x600.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "내열유리",
+        "8개 세트",
+        "600ml"
+      ],
+      "band": "mid",
+      "search": "네오플램 코모도 내열유리 직사각 밀폐용기 8개 600ml",
+      "meta": "리뷰 2,969개 · 600ml × 8개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "네오플램 코모도 내열유리 밀폐용기 8개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6gqIBe2u",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8200392493",
+      "itemId": "23650478759"
+    },
+    {
+      "id": "bowl-portmeirion-accent-set",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "포트메리온 악센트 볼 세트, 1개, 접시 1p + 미니볼 4p, 혼합색상",
+      "brand": "포트메리온",
+      "price": 31600,
+      "priceText": "31,600원",
+      "unitPrice": "접시 1p + 미니볼 4p",
+      "reviews": 13518,
+      "fit": "밑반찬·샐러드·과일을 담아 상에 올리기 좋은 접시 1p + 미니볼 4p 세트예요.",
+      "con": "단점: 미니볼 4p라 성인 밥그릇으론 작음 · 패스: 밥공기까지 포함한 홈세트가 필요하면",
+      "link": "https://link.coupang.com/a/jK6hvGxZpQ",
+      "img": "img/bowl-portmeirion-accent-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/bowl-portmeirion-accent-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "접시 1p",
+        "미니볼 4p"
+      ],
+      "band": "mid",
+      "search": "포트메리온 악센트 볼 세트 접시 1p 미니볼 4p",
+      "meta": "리뷰 13,518개 · 접시 1p + 미니볼 4p · 로켓배송 · 12/25 기준",
+      "imgAlt": "포트메리온 악센트 볼 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6hvGxZpQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [],
+      "productId": "7591914650",
+      "itemId": "20063833865"
+    },
+    {
+      "id": "tumbler-cleana-onetouch-500",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "클리나 원터치 텀블러, 블랙, 500ml, 1개",
+      "brand": "클리나",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "500ml · 1개",
+      "reviews": 28192,
+      "fit": "카페·출근길에 들고 다니기 좋은 원터치 500ml 텀블러예요.",
+      "con": "단점: 500ml 1개라 물을 자주 채워야 하고 원터치 뚜껑 부품 세척이 필요 · 패스: 크고 오래 마시는 텀블러를 원하면",
+      "link": "https://link.coupang.com/a/jK6in4Moay",
+      "img": "img/tumbler-cleana-onetouch-500.jpg",
+      "imgUrl": "https://harupick.github.io/img/tumbler-cleana-onetouch-500.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "500ml",
+        "원터치"
+      ],
+      "band": "low",
+      "search": "클리나 원터치 텀블러 블랙 500ml 1개",
+      "meta": "리뷰 28,192개 · 500ml · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "클리나 원터치 텀블러 500ml",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6in4Moay",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "13180563",
+      "itemId": "55163055"
+    },
+    {
+      "id": "wok-kitchenart-induction-28",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "키친아트 인덕션 꼬뜨 실버 궁중팬, 28cm, 1개",
+      "brand": "키친아트",
+      "price": 18180,
+      "priceText": "18,180원",
+      "unitPrice": "28cm · 1개",
+      "reviews": 4420,
+      "fit": "라면·찌개·튀김까지 한 팬으로 해결하는 28cm 인덕션 겸용 궁중팬이에요.",
+      "con": "단점: 28cm 깊은 팬이라 1인 조리엔 크고 부피를 차지함 · 패스: 작은 편수냄비를 찾으면",
+      "link": "https://link.coupang.com/a/jK6jt2WoTI",
+      "img": "img/wok-kitchenart-induction-28.jpg",
+      "imgUrl": "https://harupick.github.io/img/wok-kitchenart-induction-28.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "28cm",
+        "궁중팬",
+        "인덕션"
+      ],
+      "band": "low",
+      "search": "키친아트 인덕션 꼬뜨 실버 궁중팬 28cm",
+      "meta": "리뷰 4,420개 · 28cm · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "키친아트 인덕션 궁중팬 28cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6jt2WoTI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [],
+      "productId": "1505689780",
+      "itemId": "2584905472"
+    },
+    {
+      "id": "microwave-magicchef-memgw20u",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "매직쉐프 디지털 전자레인지 다이얼&버튼방식 20L, MEM-GW20U(기본_화이트)",
+      "brand": "매직쉐프",
+      "price": 68560,
+      "priceText": "68,560원",
+      "unitPrice": "20L · 다이얼&버튼",
+      "reviews": 1399,
+      "fit": "다이얼과 버튼을 같이 써서 간단 데우기와 시간 설정을 함께 쓰는 20L 전자레인지예요.",
+      "con": "단점: 20L라 큰 접시·대용량 조리는 어렵고 다이얼식보다 가격이 높음 · 패스: 데우기만 한다면 다이얼식이 가벼움",
+      "link": "https://link.coupang.com/a/jK6ktBchzw",
+      "img": "img/microwave-magicchef-memgw20u.jpg",
+      "imgUrl": "https://harupick.github.io/img/microwave-magicchef-memgw20u.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "20L",
+        "다이얼+버튼"
+      ],
+      "band": "high",
+      "search": "매직쉐프 디지털 전자레인지 다이얼 버튼 20L MEM-GW20U",
+      "meta": "리뷰 1,399개 · 20L · 다이얼&버튼 · 로켓배송 · 12/25 기준",
+      "imgAlt": "매직쉐프 디지털 전자레인지 20L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6ktBchzw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "207899870",
+      "itemId": "29118799454"
+    },
+    {
+      "id": "airfryer-zilec-oven-18l",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "자일렉 오븐 에어프라이어 18L, ZL-23AF",
+      "brand": "자일렉",
+      "price": 62900,
+      "priceText": "62,900원",
+      "unitPrice": "18L · ZL-23AF",
+      "reviews": 3316,
+      "fit": "감자·닭다리 같은 부피 있는 요리를 18L 오븐형으로 넉넉히 조리하는 에어프라이어예요.",
+      "con": "단점: 18L 오븐형이라 주방 한 자리를 크게 차지하고 바스켓형보다 예열이 걸림 · 패스: 1인 소용량 바스켓형이면 충분하면",
+      "link": "https://link.coupang.com/a/jK6mtvn9RA",
+      "img": "img/airfryer-zilec-oven-18l.jpg",
+      "imgUrl": "https://harupick.github.io/img/airfryer-zilec-oven-18l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "18L",
+        "오븐형"
+      ],
+      "band": "mid",
+      "search": "자일렉 오븐 에어프라이어 18L ZL-23AF",
+      "meta": "리뷰 3,316개 · 18L · 오븐형 · 로켓배송 · 12/25 기준",
+      "imgAlt": "자일렉 오븐 에어프라이어 18L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6mtvn9RA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8493338943",
+      "itemId": "24578865965"
     }
   ]
 }

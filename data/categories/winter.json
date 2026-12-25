@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "winter",
     "label": "난방·계절가전",
@@ -17,9 +17,9 @@
       "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
       "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요."
     ],
-    "count": 9
+    "count": 17
   },
-  "count": 9,
+  "count": 17,
   "order": [
     "heater-seh",
     "mat-hanil",
@@ -29,7 +29,15 @@
     "airpurifier-samsung",
     "heater-nico-nkh1001s",
     "heater-hanil-hef1000ue",
-    "hygrometer-bruma-bt11"
+    "hygrometer-bruma-bt11",
+    "mat-gompyohanil-msc100gy-single",
+    "heater-homeplanet-ptc-tower-dq2133r",
+    "heater-unimax-5way-umh2518kq",
+    "radiator-nico-whm05",
+    "dehumidifier-winix-19l-dxje193",
+    "heater-lumena-warmerpot-pro",
+    "mat-hanilplus-hip3000-large",
+    "mat-hanilmedical-ondol-lancho-mini"
   ],
   "items": [
     {
@@ -576,6 +584,461 @@
       "situations": [
         "studio"
       ]
+    },
+    {
+      "id": "mat-gompyohanil-msc100gy-single",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY, 진그레이, 싱글(105 x 180 cm)",
+      "brand": "곰표한일",
+      "price": 42900,
+      "priceText": "42,900원",
+      "unitPrice": "싱글(105×180cm) · 진그레이",
+      "reviews": 14762,
+      "fit": "보일러 온도를 낮추고 침대 속만 데우는 싱글(105×180cm) 카본 탄소매트예요.",
+      "con": "단점: 싱글 1인용 크기(105×180cm) · 패스: 2인 침대나 더 넓은 사이즈가 필요하면",
+      "link": "https://link.coupang.com/a/jK6nlsJOVw",
+      "img": "img/mat-gompyohanil-msc100gy-single.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat-gompyohanil-msc100gy-single.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "싱글(105×180)",
+        "카본",
+        "EMF"
+      ],
+      "band": "mid",
+      "search": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY 싱글",
+      "meta": "리뷰 14,762개 · 싱글 105×180cm · 진그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "곰표한일 EMF 카본 탄소매트 싱글",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6nlsJOVw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6804119462",
+      "itemId": "16074232716"
+    },
+    {
+      "id": "heater-homeplanet-ptc-tower-dq2133r",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
+      "brand": "홈플래닛",
+      "price": 34990,
+      "priceText": "34,990원",
+      "unitPrice": "DQ2133R · 화이트",
+      "reviews": 7328,
+      "fit": "리모컨으로 켜고 끄는 타워형 PTC 온풍기로 침실·원룸 보조 난방에 맞아요.",
+      "con": "단점: PTC 온풍기는 팬 소리가 있고 방 전체 난방엔 부족 · 패스: 무소음·무풍 난방을 원하면",
+      "link": "https://link.coupang.com/a/jK6ocCEVno",
+      "img": "img/heater-homeplanet-ptc-tower-dq2133r.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-homeplanet-ptc-tower-dq2133r.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "PTC",
+        "리모컨",
+        "타워형"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R 화이트",
+      "meta": "리뷰 7,328개 · PTC · 타워형 · 리모컨 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 PTC 타워 리모컨 온풍기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6ocCEVno",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6073583477",
+      "itemId": "11224102499"
+    },
+    {
+      "id": "heater-unimax-5way-umh2518kq",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "유니맥스 오방향 전기난로, UMH-2518KQ, white",
+      "brand": "유니맥스",
+      "price": 50990,
+      "priceText": "50,990원",
+      "unitPrice": "UMH-2518KQ · white",
+      "reviews": 2051,
+      "fit": "의자 앞이나 방 한쪽에 두고 다섯 방향으로 따뜻하게 데우는 오방향 전기난로예요.",
+      "con": "단점: 오방향이라 주변만 덥히고 히터류라 전기 소모가 큼 · 패스: 방 전체를 오래 데우는 주난방이면",
+      "link": "https://link.coupang.com/a/jK6pgTTcgC",
+      "img": "img/heater-unimax-5way-umh2518kq.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-unimax-5way-umh2518kq.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "오방향",
+        "전기난로"
+      ],
+      "band": "mid",
+      "search": "유니맥스 오방향 전기난로 UMH-2518KQ white",
+      "meta": "리뷰 2,051개 · 오방향 · white · 로켓배송 · 12/25 기준",
+      "imgAlt": "유니맥스 오방향 전기난로 UMH-2518KQ",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6pgTTcgC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "54713265",
+      "itemId": "190806930"
+    },
+    {
+      "id": "radiator-nico-whm05",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "니코 미니 오일 라디에이터, WH-M05",
+      "brand": "니코",
+      "price": 26800,
+      "priceText": "26,800원",
+      "unitPrice": "WH-M05",
+      "reviews": 2142,
+      "fit": "작은 방·책상 옆에 놓고 바람 없이 은은하게 데우는 미니 오일 라디에이터예요.",
+      "con": "단점: 오일 라디에이터는 예열이 느리고 미니 사이즈라 좁은 범위만 데움 · 패스: 빠른 초기 난방을 원하면",
+      "link": "https://link.coupang.com/a/jK6p6NKBWK",
+      "img": "img/radiator-nico-whm05.jpg",
+      "imgUrl": "https://harupick.github.io/img/radiator-nico-whm05.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "오일 라디에이터",
+        "미니"
+      ],
+      "band": "mid",
+      "search": "니코 미니 오일 라디에이터 WH-M05",
+      "meta": "리뷰 2,142개 · 미니 오일 라디에이터 · WH-M05 · 로켓배송 · 12/25 기준",
+      "imgAlt": "니코 미니 오일 라디에이터 WH-M05",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6p6NKBWK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1195421",
+      "itemId": "5168052"
+    },
+    {
+      "id": "dehumidifier-winix-19l-dxje193",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "위닉스 뽀송 인버터 제습기 19L, DXJE193-LMK",
+      "brand": "위닉스",
+      "price": 357680,
+      "priceText": "357,680원",
+      "unitPrice": "19L · DXJE193-LMK",
+      "reviews": 1011,
+      "fit": "장마철·빨래 건조가 고민인 침실·거실에 두는 19L 인버터 제습기예요.",
+      "con": "단점: 19L 대용량이라 본체·무게가 크고 35만원대 가격 · 패스: 원룸 작은 평수엔 10~12L로 충분",
+      "link": "https://link.coupang.com/a/jK6rhiWb4m",
+      "img": "img/dehumidifier-winix-19l-dxje193.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier-winix-19l-dxje193.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "19L",
+        "인버터"
+      ],
+      "band": "high",
+      "search": "위닉스 뽀송 인버터 제습기 19L DXJE193-LMK",
+      "meta": "리뷰 1,011개 · 19L · 인버터 · 로켓배송 · 12/25 기준",
+      "imgAlt": "위닉스 뽀송 인버터 제습기 19L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6rhiWb4m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8105168255",
+      "itemId": "22938351311"
+    },
+    {
+      "id": "heater-lumena-warmerpot-pro",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "루메나 온풍기, WARMER POT PRO, 모던베이지",
+      "brand": "루메나",
+      "price": 68990,
+      "priceText": "68,990원",
+      "unitPrice": "WARMER POT PRO · 모던베이지",
+      "reviews": 1121,
+      "fit": "작은 부피로 책상·침대 옆에 두기 좋은 루메나 온풍기예요.",
+      "con": "단점: 68,990원으로 기본 미니 온풍기보다 높은 가격대 · 패스: 가격만 보면 로켓배송 기본 온풍기",
+      "link": "https://link.coupang.com/a/jK6r5gCGyq",
+      "img": "img/heater-lumena-warmerpot-pro.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-lumena-warmerpot-pro.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "온풍기",
+        "WARMER POT PRO"
+      ],
+      "band": "high",
+      "search": "루메나 온풍기 WARMER POT PRO 모던베이지",
+      "meta": "리뷰 1,121개 · WARMER POT PRO · 모던베이지 · 로켓배송 · 12/25 기준",
+      "imgAlt": "루메나 온풍기 WARMER POT PRO",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6r5gCGyq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8438884995",
+      "itemId": "24408681235"
+    },
+    {
+      "id": "mat-hanilplus-hip3000-large",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한일플러스 고급 양면 전기요 HIP-3000, 해링본그레이, 대",
+      "brand": "한일플러스",
+      "price": 39000,
+      "priceText": "39,000원",
+      "unitPrice": "대(135×180cm) · 해링본그레이",
+      "reviews": 1833,
+      "fit": "양면을 뒤집어 쓰는 대형(135×180cm) 전기요로 2인 침대에도 깔 수 있어요.",
+      "con": "단점: 대형(135×180cm)이라 1인 침대엔 남고 접어 써야 함 · 패스: 싱글 전기요를 찾으면",
+      "link": "https://link.coupang.com/a/jK6tiE266C",
+      "img": "img/mat-hanilplus-hip3000-large.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat-hanilplus-hip3000-large.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "대(135×180cm)",
+        "양면"
+      ],
+      "band": "mid",
+      "search": "한일플러스 고급 양면 전기요 HIP-3000 해링본그레이 대",
+      "meta": "리뷰 1,833개 · 대 135×180cm · 해링본그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일플러스 고급 양면 전기요 HIP-3000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6tiE266C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6069452849",
+      "itemId": "11198303408"
+    },
+    {
+      "id": "mat-hanilmedical-ondol-lancho-mini",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한일의료기 거실용 온돌마루 전기매트 난초, 미니(70x183cm)",
+      "brand": "한일의료기",
+      "price": 57200,
+      "priceText": "57,200원",
+      "unitPrice": "미니(70×183cm)",
+      "reviews": 10623,
+      "fit": "거실 바닥에 깔아 소파 앞 발밑을 데우는 온돌마루 전기매트예요.",
+      "con": "단점: 미니(70×183cm)라 1~2인 거실용 폭 · 패스: 거실 전체나 침대용 매트가 필요하면",
+      "link": "https://link.coupang.com/a/jK6uaj9ia4",
+      "img": "img/mat-hanilmedical-ondol-lancho-mini.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat-hanilmedical-ondol-lancho-mini.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "거실용",
+        "미니(70×183cm)"
+      ],
+      "band": "mid",
+      "search": "한일의료기 거실용 온돌마루 전기매트 난초 미니 70x183",
+      "meta": "리뷰 10,623개 · 미니 70×183cm · 거실용 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일의료기 온돌마루 전기매트 난초 미니",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6uaj9ia4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7075593686",
+      "itemId": "24485075896"
     }
   ]
 }

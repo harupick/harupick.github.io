@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "digital",
     "label": "디지털·PC·주변기기",
@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 14
+    "count": 23
   },
-  "count": 14,
+  "count": 23,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -31,7 +31,16 @@
     "powerbank-xiaomi-20000",
     "usb-samsung-fitplus-128",
     "speaker-pleigo-bs15",
-    "watch-galaxy8-l330n"
+    "watch-galaxy8-l330n",
+    "mouse-homeplanet-hp01",
+    "keyboardset-logitech-mk235",
+    "mouse-logitech-g304",
+    "hdd-wd-elements-2tb",
+    "usbhub-homeplanet-4port-30",
+    "webcam-homeplanet-hcam01q",
+    "headset-qcy-h2-pro",
+    "keyboard-pleigo-kb10",
+    "laptopstand-reto-lcs-s01"
   ],
   "items": [
     {
@@ -810,6 +819,502 @@
       "situations": [
         "desk"
       ]
+    },
+    {
+      "id": "mouse-homeplanet-hp01",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "홈플래닛 저소음 조약돌 슬림디자인 무선마우스, HP-01, 블랙",
+      "brand": "홈플래닛",
+      "price": 7290,
+      "priceText": "7,290원",
+      "unitPrice": "HP-01 · 블랙",
+      "reviews": 26642,
+      "fit": "가방에 넣어 다니기 좋은 조약돌 모양 슬림 무선마우스예요.",
+      "con": "단점: 슬림한 모양이라 손이 큰 사람은 그립감이 아쉬움 · 패스: 손목 받침 있는 인체공학 마우스를 원하면",
+      "link": "https://link.coupang.com/a/jK6veTJEey",
+      "img": "img/mouse-homeplanet-hp01.jpg",
+      "imgUrl": "https://harupick.github.io/img/mouse-homeplanet-hp01.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "저소음",
+        "슬림",
+        "무선"
+      ],
+      "band": "low",
+      "search": "홈플래닛 저소음 조약돌 슬림 무선마우스 HP-01 블랙",
+      "meta": "리뷰 26,642개 · HP-01 · 블랙 · 저소음 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 조약돌 슬림 무선마우스 HP-01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6veTJEey",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "310774469",
+      "itemId": "980281605"
+    },
+    {
+      "id": "keyboardset-logitech-mk235",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "로지텍 무선키보드 마우스 세트, MK235, 혼합색상, 일반형",
+      "brand": "로지텍",
+      "price": 24400,
+      "priceText": "24,400원",
+      "unitPrice": "MK235 · 키보드+마우스",
+      "reviews": 13301,
+      "fit": "키보드·마우스를 한 번에 맞추는 로지텍 무선 세트, 데스크 정리가 간단해져요.",
+      "con": "단점: 일반형 풀사이즈라 책상 폭을 많이 쓰고 타자감은 기계식보다 단순함 · 패스: 텐키리스·기계식을 원하면",
+      "link": "https://link.coupang.com/a/jK6wahsKTQ",
+      "img": "img/keyboardset-logitech-mk235.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboardset-logitech-mk235.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키보드+마우스",
+        "무선"
+      ],
+      "band": "mid",
+      "search": "로지텍 무선키보드 마우스 세트 MK235",
+      "meta": "리뷰 13,301개 · MK235 · 키보드+마우스 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로지텍 무선키보드 마우스 세트 MK235",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6wahsKTQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "5561174812",
+      "itemId": "8821612417"
+    },
+    {
+      "id": "mouse-logitech-g304",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 M-R0071 + 피트 세트, 블랙(마우스)",
+      "brand": "로지텍",
+      "price": 38440,
+      "priceText": "38,440원",
+      "unitPrice": "M-R0071 · 블랙 · 피트 세트",
+      "reviews": 6094,
+      "fit": "게이밍·업무용으로 반응 속도를 챙긴 로지텍 LIGHTSPEED 무선 마우스예요.",
+      "con": "단점: 게이밍용이라 일반 마우스보다 가격이 높고 USB 리시버를 꽂아야 함 · 패스: 1만원대 사무용 마우스면 충분하면",
+      "link": "https://link.coupang.com/a/jK6w8l7mea",
+      "img": "img/mouse-logitech-g304.jpg",
+      "imgUrl": "https://harupick.github.io/img/mouse-logitech-g304.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "LIGHTSPEED",
+        "무선",
+        "게이밍"
+      ],
+      "band": "mid",
+      "search": "로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 피트 세트",
+      "meta": "리뷰 6,094개 · M-R0071 · 블랙 · 피트 세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로지텍 G304 LIGHTSPEED 무선 마우스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6w8l7mea",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "6787620240",
+      "itemId": "14292385988"
+    },
+    {
+      "id": "hdd-wd-elements-2tb",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "WD Elements Portable 휴대용 외장하드 + 파우치, 2TB, 블랙",
+      "brand": "WD",
+      "price": 155000,
+      "priceText": "155,000원",
+      "unitPrice": "2TB · 블랙 · 파우치 포함",
+      "reviews": 10590,
+      "fit": "노트북·PC 백업용으로 2TB를 들고 다니는 WD Elements 휴대용 외장하드예요.",
+      "con": "단점: HDD라 SSD보다 전송 속도가 느리고 낙하에 약함 · 패스: 빠른 SSD 외장을 원하면",
+      "link": "https://link.coupang.com/a/jK6xYafZCu",
+      "img": "img/hdd-wd-elements-2tb.jpg",
+      "imgUrl": "https://harupick.github.io/img/hdd-wd-elements-2tb.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2TB",
+        "파우치 포함"
+      ],
+      "band": "high",
+      "search": "WD Elements Portable 휴대용 외장하드 파우치 2TB 블랙",
+      "meta": "리뷰 10,590개 · 2TB · 블랙 · 파우치 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "WD Elements Portable 외장하드 2TB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6xYafZCu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "25271683",
+      "itemId": "98239783"
+    },
+    {
+      "id": "usbhub-homeplanet-4port-30",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "홈플래닛 USB 3.0 4포트 멀티 허브, 블랙, 1개",
+      "brand": "홈플래닛",
+      "price": 8990,
+      "priceText": "8,990원",
+      "unitPrice": "USB 3.0 · 4포트 · 블랙",
+      "reviews": 7373,
+      "fit": "노트북 USB 포트가 부족할 때 마우스·키보드·USB를 늘려 쓰는 4포트 허브예요.",
+      "con": "단점: USB-A 4포트 허브라 C타입만 있는 노트북엔 별도 연결이 필요 · 패스: HDMI·랜포트까지 있는 허브를 원하면",
+      "link": "https://link.coupang.com/a/jK6yR3TMlw",
+      "img": "img/usbhub-homeplanet-4port-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/usbhub-homeplanet-4port-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "USB 3.0",
+        "4포트"
+      ],
+      "band": "low",
+      "search": "홈플래닛 USB 3.0 4포트 멀티 허브 블랙",
+      "meta": "리뷰 7,373개 · USB 3.0 · 4포트 · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 USB 3.0 4포트 멀티 허브",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6yR3TMlw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "7170574913",
+      "itemId": "18064020307"
+    },
+    {
+      "id": "webcam-homeplanet-hcam01q",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "홈플래닛 방송용/수업용 HD웹캠 화상카메라 (마이크내장), HCAM01Q",
+      "brand": "홈플래닛",
+      "price": 20300,
+      "priceText": "20,300원",
+      "unitPrice": "HCAM01Q · 마이크 내장",
+      "reviews": 11234,
+      "fit": "화상 수업·재택 회의에 필요한 화상카메라를 마이크 내장으로 쓰는 HD 웹캠이에요.",
+      "con": "단점: HD 입문용이라 고화질 촬영·오토포커스가 필요한 용도엔 부족 · 패스: 고화질 웹캠이 필요하면",
+      "link": "https://link.coupang.com/a/jK6AOrN7BY",
+      "img": "img/webcam-homeplanet-hcam01q.jpg",
+      "imgUrl": "https://harupick.github.io/img/webcam-homeplanet-hcam01q.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "HD",
+        "마이크 내장"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 방송용 수업용 HD 웹캠 화상카메라 HCAM01Q",
+      "meta": "리뷰 11,234개 · HCAM01Q · 마이크 내장 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 HD 웹캠 HCAM01Q",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6AOrN7BY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "4315787913",
+      "itemId": "5014790334"
+    },
+    {
+      "id": "headset-qcy-h2-pro",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "QCY H2 PRO 블루투스 헤드셋, 블랙, QCY-H2APP PRO",
+      "brand": "QCY",
+      "price": 22400,
+      "priceText": "22,400원",
+      "unitPrice": "QCY-H2APP PRO · 블랙",
+      "reviews": 5942,
+      "fit": "2만원대로 블루투스 무선 헤드셋을 쓰고 싶을 때 보는 QCY H2 PRO예요.",
+      "con": "단점: 2만원대 무선 헤드셋이라 통화 품질·차음은 고가 모델보다 아쉬움 · 패스: 통화 품질이 중요하면",
+      "link": "https://link.coupang.com/a/jK6BFa8L7I",
+      "img": "img/headset-qcy-h2-pro.jpg",
+      "imgUrl": "https://harupick.github.io/img/headset-qcy-h2-pro.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "블루투스",
+        "헤드셋"
+      ],
+      "band": "mid",
+      "search": "QCY H2 PRO 블루투스 헤드셋 QCY-H2APP PRO 블랙",
+      "meta": "리뷰 5,942개 · QCY-H2APP PRO · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "QCY H2 PRO 블루투스 헤드셋",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6BFa8L7I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7576485480",
+      "itemId": "19991452173"
+    },
+    {
+      "id": "keyboard-pleigo-kb10",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 블랙, KB10, 제조사축",
+      "brand": "PLEIGO",
+      "price": 8900,
+      "priceText": "8,900원",
+      "unitPrice": "KB10 · 블랙",
+      "reviews": 3449,
+      "fit": "태블릿·노트북에 붙여 쓰는 8,900원 슬림 블루투스 키보드예요.",
+      "con": "단점: 슬림 저소음 키보드라 깊은 타자감은 기대하기 어려움 · 패스: 기계식 타자감을 원하면",
+      "link": "https://link.coupang.com/a/jK6CG82ndc",
+      "img": "img/keyboard-pleigo-kb10.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-pleigo-kb10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "블루투스",
+        "슬림",
+        "저소음"
+      ],
+      "band": "low",
+      "search": "PLEIGO 무선 저소음 휴대용 슬림 블루투스 키보드 KB10",
+      "meta": "리뷰 3,449개 · KB10 · 블랙 · 저소음 · 로켓배송 · 12/25 기준",
+      "imgAlt": "PLEIGO 슬림 블루투스 키보드 KB10",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6CG82ndc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "8190240952",
+      "itemId": "23517861358"
+    },
+    {
+      "id": "laptopstand-reto-lcs-s01",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01, 블랙, 1개",
+      "brand": "레토",
+      "price": 12510,
+      "priceText": "12,510원",
+      "unitPrice": "LCS-S01 · 블랙",
+      "reviews": 14694,
+      "fit": "노트북을 위로 세워 쿨링팬 두 개로 식히는 메탈 거치대예요.",
+      "con": "단점: 쿨링팬에서 소리가 나고 들고 다니기엔 부피가 있음 · 패스: 휴대용 접이식 거치대를 원하면",
+      "link": "https://link.coupang.com/a/jK6DvxRK0G",
+      "img": "img/laptopstand-reto-lcs-s01.jpg",
+      "imgUrl": "https://harupick.github.io/img/laptopstand-reto-lcs-s01.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "듀얼쿨러",
+        "메탈"
+      ],
+      "band": "low",
+      "search": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01 블랙",
+      "meta": "리뷰 14,694개 · LCS-S01 · 블랙 · 듀얼쿨러 · 로켓배송 · 12/25 기준",
+      "imgAlt": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6DvxRK0G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "1323490",
+      "itemId": "5731287"
     }
   ]
 }

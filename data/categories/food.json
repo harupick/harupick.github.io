@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "food",
     "label": "식품·생수·간편식",
@@ -14,9 +14,9 @@
       "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
       "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
     ],
-    "count": 8
+    "count": 18
   },
-  "count": 8,
+  "count": 18,
   "order": [
     "water-suksu",
     "rice-hetbahn",
@@ -25,7 +25,17 @@
     "chicken-hatsal",
     "ramen-ottogi-jin",
     "barleytea-haneul-15l",
-    "milk-seoul-23l"
+    "milk-seoul-23l",
+    "rice-ottogi-white-210x36",
+    "milk-namyang-gt-900x4",
+    "coffee-kanu-mini-dark-30",
+    "tea-tizen-kombucha-lemon-30x6",
+    "snack-chocopie-468x6",
+    "snack-ace-73x4",
+    "ramen-samyang-120x20",
+    "kimchi-jongga-sliced-750",
+    "soy-vegemil-blackbean-190x80",
+    "tea-woongjin-nurungji-500x20"
   ],
   "items": [
     {
@@ -477,6 +487,572 @@
       "situations": [
         "parents"
       ]
+    },
+    {
+      "id": "rice-ottogi-white-210x36",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 오뚜기밥 흰밥, 210g, 36개",
+      "brand": "오뚜기",
+      "price": 30500,
+      "priceText": "30,500원",
+      "unitPrice": "100g당 약 403원",
+      "reviews": 900896,
+      "fit": "210g 흰밥 36개 묶음으로, 밥 짓기 번거로운 날 한 그릇씩 데워 먹기 좋아요.",
+      "con": "단점: 36개 대용량이라 보관 공간을 차지함 · 패스: 잡곡밥·현미밥을 찾으면",
+      "link": "https://link.coupang.com/a/jK5tSi0iIe",
+      "img": "img/rice-ottogi-white-210x36.jpg",
+      "imgUrl": "https://harupick.github.io/img/rice-ottogi-white-210x36.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "36개 묶음",
+        "흰밥"
+      ],
+      "band": "mid",
+      "search": "오뚜기 오뚜기밥 흰밥 210g 36개 오뚜기",
+      "meta": "리뷰 900,896개 · 100g당 약 403원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기밥 흰밥 210g 36개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5tSi0iIe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9052582961",
+      "itemId": "24762232490"
+    },
+    {
+      "id": "milk-namyang-gt-900x4",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "남양유업 맛있는 우유 GT, 900ml, 4개",
+      "brand": "남양유업",
+      "price": 8880,
+      "priceText": "8,880원",
+      "unitPrice": "100ml당 약 247원",
+      "reviews": 691217,
+      "fit": "900ml 4개에 8,880원으로 100ml당 247원, 집에서 매일 우유를 마실 때 부담이 적어요.",
+      "con": "단점: 900ml 4개라 냉장 보관 공간이 필요하고 유통기한 안에 마셔야 함 · 패스: 작은 용량 낱개를 찾으면",
+      "link": "https://link.coupang.com/a/jK5uCBGQN2",
+      "img": "img/milk-namyang-gt-900x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-namyang-gt-900x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "900ml×4",
+        "100ml당 247원"
+      ],
+      "band": "low",
+      "search": "남양유업 맛있는 우유 GT 900ml 4개 남양유업",
+      "meta": "리뷰 691,217개 · 100ml당 약 247원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "남양 맛있는 우유 GT 900ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5uCBGQN2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "172859237",
+      "itemId": "19225630850"
+    },
+    {
+      "id": "coffee-kanu-mini-dark-30",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "카누 미니 다크 로스트 아메리카노 원두커피믹스, 900mg, 30개입, 1개",
+      "brand": "카누",
+      "price": 7240,
+      "priceText": "7,240원",
+      "unitPrice": "1개입당 약 241원",
+      "reviews": 135604,
+      "fit": "커피믹스 30개입 한 상자 7,240원으로, 커피머신 없이 뜨거운 물만으로 마시기 좋아요.",
+      "con": "단점: 30개입 한 상자라 자주 마시면 금방 떨어짐 · 패스: 대용량 커피믹스 박스를 찾으면",
+      "link": "https://link.coupang.com/a/jK5yjwksrQ",
+      "img": "img/coffee-kanu-mini-dark-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/coffee-kanu-mini-dark-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "30개입",
+        "다크로스트"
+      ],
+      "band": "low",
+      "search": "카누 미니 다크 로스트 아메리카노 원두커피믹스 900mg 30개입 1개 카누",
+      "meta": "리뷰 135,604개 · 1개입당 약 241원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "카누 미니 다크 로스트 아메리카노 30개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5yjwksrQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8533621700",
+      "itemId": "22320930059"
+    },
+    {
+      "id": "tea-tizen-kombucha-lemon-30x6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "티젠 콤부차 레몬, 5g, 30개입, 6개",
+      "brand": "티젠",
+      "price": 44620,
+      "priceText": "44,620원",
+      "unitPrice": "1개입당 약 248원",
+      "reviews": 115406,
+      "fit": "콤부차 레몬 5g 스틱 30개입 6박스로, 물에 타 마시는 탄산 음료 대용으로 좋아요.",
+      "con": "단점: 180개입 대용량이라 입맛이 식으면 남기 쉬움 · 패스: 다른 맛 소량 체험을 원하면",
+      "link": "https://link.coupang.com/a/jK5zglPXSS",
+      "img": "img/tea-tizen-kombucha-lemon-30x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/tea-tizen-kombucha-lemon-30x6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "30개입×6",
+        "콤부차"
+      ],
+      "band": "mid",
+      "search": "티젠 콤부차 레몬 5g 30개입 6개 티젠",
+      "meta": "리뷰 115,406개 · 1개입당 약 248원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "티젠 콤부차 레몬 5g 30개입 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5zglPXSS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8565469558",
+      "itemId": "27707136168"
+    },
+    {
+      "id": "snack-chocopie-468x6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오리온초코파이 정, 468g, 6개",
+      "brand": "오리온",
+      "price": 20290,
+      "priceText": "20,290원",
+      "unitPrice": "10g당 약 72원",
+      "reviews": 201272,
+      "fit": "초코파이 정 468g 6박스로, 과자 간식을 한 번에 채워 두기 좋아요.",
+      "con": "단점: 6박스 대용량이라 유통기한 안에 먹을 계획이 필요함 · 패스: 낱개 소량만 필요하면",
+      "link": "https://link.coupang.com/a/jK5AfZUMjB",
+      "img": "img/snack-chocopie-468x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-chocopie-468x6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "468g×6",
+        "초코파이"
+      ],
+      "band": "mid",
+      "search": "오리온초코파이 정 468g 6개 오리온",
+      "meta": "리뷰 201,272개 · 10g당 약 72원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오리온 초코파이 정 468g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5AfZUMjB",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9073375",
+      "itemId": "16967798186"
+    },
+    {
+      "id": "snack-ace-73x4",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "해태제과 에이스, 73g, 4개",
+      "brand": "해태제과",
+      "price": 3960,
+      "priceText": "3,960원",
+      "unitPrice": "10g당 약 136원",
+      "reviews": 127090,
+      "fit": "에이스 73g 4개에 3,960원으로, 커피 옆에 두고 먹을 개별 포장 간식이에요.",
+      "con": "단점: 4개 묶음이라 개수가 적음 · 패스: 더 큰 묶음을 찾으면",
+      "link": "https://link.coupang.com/a/jK5BicN0qO",
+      "img": "img/snack-ace-73x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-ace-73x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "73g×4",
+        "개별포장"
+      ],
+      "band": "low",
+      "search": "해태제과 에이스 73g 4개 해태제과",
+      "meta": "리뷰 127,090개 · 10g당 약 136원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "해태 에이스 73g 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5BicN0qO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9344091449",
+      "itemId": "28644411712"
+    },
+    {
+      "id": "ramen-samyang-120x20",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "삼양라면 120g, 20개",
+      "brand": "삼양",
+      "price": 11080,
+      "priceText": "11,080원",
+      "unitPrice": "100g당 약 462원",
+      "reviews": 67161,
+      "fit": "삼양라면 120g 20개 묶음으로, 얼큰한 라면을 자주 끓여 먹는 자취·원룸에 좋아요.",
+      "con": "단점: 20개라 보관함에 자리를 차지함 · 패스: 컵라면이나 다른 맛 믹스를 찾으면",
+      "link": "https://link.coupang.com/a/jK5Ct02YFg",
+      "img": "img/ramen-samyang-120x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-samyang-120x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "20개 묶음",
+        "삼양라면"
+      ],
+      "band": "low",
+      "search": "삼양라면 120g 20개 삼양",
+      "meta": "리뷰 67,161개 · 100g당 약 462원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼양라면 120g 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5Ct02YFg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "6659184711",
+      "itemId": "2427523101"
+    },
+    {
+      "id": "kimchi-jongga-sliced-750",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "종가 아삭아삭 맛있게 썰어담은 맛김치, 750g, 1개",
+      "brand": "종가",
+      "price": 12060,
+      "priceText": "12,060원",
+      "unitPrice": "100g당 약 1,608원",
+      "reviews": 106138,
+      "fit": "썰어 담은 맛김치 750g 한 통으로, 밥·라면 곁들일 반찬을 따로 담그지 않아도 돼요.",
+      "con": "단점: 냉장 보관해야 하고 열면 김치 냄새가 퍼짐 · 패스: 매운 김치나 총각김치를 찾으면",
+      "link": "https://link.coupang.com/a/jK5Dpbkk2K",
+      "img": "img/kimchi-jongga-sliced-750.jpg",
+      "imgUrl": "https://harupick.github.io/img/kimchi-jongga-sliced-750.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "750g",
+        "맛김치"
+      ],
+      "band": "low",
+      "search": "종가 아삭아삭 맛있게 썰어담은 맛김치 750g 1개 종가",
+      "meta": "리뷰 106,138개 · 100g당 약 1,608원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "종가 썰어담은 맛김치 750g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5Dpbkk2K",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7769994860",
+      "itemId": "18169925736"
+    },
+    {
+      "id": "soy-vegemil-blackbean-190x80",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "베지밀 검은콩 두유 고칼슘, 190ml, 80개",
+      "brand": "베지밀",
+      "price": 41780,
+      "priceText": "41,780원",
+      "unitPrice": "100ml당 약 275원",
+      "reviews": 58179,
+      "fit": "베지밀 검은콩 두유 고칼슘 190ml 80팩으로, 아침 대용·간식으로 두유를 챙겨 마시기 좋아요.",
+      "con": "단점: 80팩 대용량이라 보관 공간이 필요함 · 패스: 24팩 이하 소량 구성을 찾으면",
+      "link": "https://link.coupang.com/a/jK5Eu8J9yu",
+      "img": "img/soy-vegemil-blackbean-190x80.jpg",
+      "imgUrl": "https://harupick.github.io/img/soy-vegemil-blackbean-190x80.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "190ml×80",
+        "검은콩 두유"
+      ],
+      "band": "mid",
+      "search": "베지밀 검은콩 두유 고칼슘 190ml 80개 베지밀",
+      "meta": "리뷰 58,179개 · 100ml당 약 275원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "베지밀 검은콩 두유 고칼슘 190ml 80개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5Eu8J9yu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5116309312",
+      "itemId": "29191888245"
+    },
+    {
+      "id": "tea-woongjin-nurungji-500x20",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "웅진 맑게 우려낸 누룽지차, 500ml, 20개",
+      "brand": "웅진",
+      "price": 13400,
+      "priceText": "13,400원",
+      "unitPrice": "100ml당 약 134원",
+      "reviews": 39784,
+      "fit": "누룽지차 500ml 20개 묶음으로, 단맛 나는 보리차 대신 마실 차로 좋아요.",
+      "con": "단점: 500ml 20개라 무겁고 보관 공간이 필요함 · 패스: 가루·티백 형태를 찾으면",
+      "link": "https://link.coupang.com/a/jK5FvaQgRU",
+      "img": "img/tea-woongjin-nurungji-500x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/tea-woongjin-nurungji-500x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "500ml×20",
+        "누룽지차"
+      ],
+      "band": "low",
+      "search": "웅진 맑게 우려낸 누룽지차 500ml 20개 웅진",
+      "meta": "리뷰 39,784개 · 100ml당 약 134원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "웅진 맑게 우려낸 누룽지차 500ml 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5FvaQgRU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "10294558",
+      "itemId": "21318606840"
     }
   ]
 }

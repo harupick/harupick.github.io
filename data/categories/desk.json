@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "desk",
     "label": "사무·공부·책상템",
@@ -14,9 +14,9 @@
       "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.",
       "같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려."
     ],
-    "count": 12
+    "count": 21
   },
-  "count": 12,
+  "count": 21,
   "order": [
     "monitorstand-hp",
     "ipad-a16",
@@ -29,7 +29,16 @@
     "footrest-fellowes",
     "headset-logitech-h390",
     "labelprinter-brother-ptp300bt",
-    "printer-canon-ts3490"
+    "printer-canon-ts3490",
+    "monitorarm-camel-ca1",
+    "monitorstand-imhome-simplec",
+    "deskmat-kyecheong-glass-60x60",
+    "deskmat-yast-leather-wide",
+    "deskorganizer-modernhouse-porta",
+    "bookend-sysmax-42300",
+    "calculator-casio-js40b",
+    "chair-chairfocus-aladdin-al360",
+    "lamp-reto-lls01-desk"
   ],
   "items": [
     {
@@ -676,6 +685,497 @@
       "situations": [
         "desk"
       ]
+    },
+    {
+      "id": "monitorarm-camel-ca1",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "카멜 싱글 모니터암 CA1, 1세트",
+      "brand": "카멜",
+      "price": 28710,
+      "priceText": "28,710원",
+      "unitPrice": "CA1 · 1세트",
+      "reviews": 4855,
+      "fit": "모니터를 책상 위로 띄워 시선 높이와 책상 공간을 같이 잡는 싱글 모니터암이에요.",
+      "con": "단점: 싱글 암이라 듀얼 모니터는 2개를 따로 사야 함 · 패스: 듀얼 모니터암을 찾으면",
+      "link": "https://link.coupang.com/a/jK6EtstcjI",
+      "img": "img/monitorarm-camel-ca1.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorarm-camel-ca1.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "모니터암",
+        "싱글",
+        "CA1"
+      ],
+      "band": "mid",
+      "search": "카멜 싱글 모니터암 CA1 1세트",
+      "meta": "리뷰 4,855개 · CA1 · 1세트 · 12/25 기준",
+      "imgAlt": "카멜 싱글 모니터암 CA1",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6EtstcjI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "8586588219",
+      "itemId": "24893207123"
+    },
+    {
+      "id": "monitorstand-imhome-simplec",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "아임홈리빙 심플C 모니터 받침대, 화이트",
+      "brand": "아임홈리빙",
+      "price": 9990,
+      "priceText": "9,990원",
+      "unitPrice": "화이트",
+      "reviews": 2544,
+      "fit": "모니터 아래 공간을 살려 키보드·소품을 넣는 심플한 모니터 받침대예요.",
+      "con": "단점: 높이 조절이 없는 기본형이라 시선 높이를 맞추기엔 부족 · 패스: 3단 높이조절 받침대가 필요하면",
+      "link": "https://link.coupang.com/a/jK6Gg37T3I",
+      "img": "img/monitorstand-imhome-simplec.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorstand-imhome-simplec.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "화이트",
+        "모니터 받침대"
+      ],
+      "band": "low",
+      "search": "아임홈리빙 심플C 모니터 받침대 화이트",
+      "meta": "리뷰 2,544개 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아임홈리빙 심플C 모니터 받침대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6Gg37T3I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "7786103272",
+      "itemId": "21053859000"
+    },
+    {
+      "id": "deskmat-kyecheong-glass-60x60",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩, 투명, 60cm x 60cm x 2mm, 1개",
+      "brand": "쾌청",
+      "price": 8660,
+      "priceText": "8,660원",
+      "unitPrice": "투명 · 60×60cm × 2mm · 1개",
+      "reviews": 16549,
+      "fit": "책상·식탁 위를 긁힘과 물때로부터 막아 주는 투명 60×60cm 테이블 매트예요.",
+      "con": "단점: 60×60cm 한 장이라 넓은 책상은 여러 장 이어 붙여야 함 · 패스: 90cm 이상 통매트를 원하면",
+      "link": "https://link.coupang.com/a/jK6Hap2UCa",
+      "img": "img/deskmat-kyecheong-glass-60x60.jpg",
+      "imgUrl": "https://harupick.github.io/img/deskmat-kyecheong-glass-60x60.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "60×60cm",
+        "투명"
+      ],
+      "band": "low",
+      "search": "쾌청 책상 유리대용 테이블 매트 투명 60x60x2mm",
+      "meta": "리뷰 16,549개 · 투명 · 60×60cm · 2mm · 로켓배송 · 12/25 기준",
+      "imgAlt": "쾌청 책상 유리대용 테이블 매트 60×60",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6Hap2UCa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "9624326783",
+      "itemId": "24724508211"
+    },
+    {
+      "id": "deskmat-yast-leather-wide",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드, 라이트 그레이",
+      "brand": "야스트",
+      "price": 9700,
+      "priceText": "9,700원",
+      "unitPrice": "라이트 그레이 · 와이드",
+      "reviews": 15807,
+      "fit": "책상 위를 덮고 마우스 장패드로도 쓰는 가죽 데스크 매트예요.",
+      "con": "단점: 가죽 재질이라 음식물·물 얼룩 관리가 필요 · 패스: 세탁 가능한 패브릭 패드를 원하면",
+      "link": "https://link.coupang.com/a/jK6IhYUaWq",
+      "img": "img/deskmat-yast-leather-wide.jpg",
+      "imgUrl": "https://harupick.github.io/img/deskmat-yast-leather-wide.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "와이드",
+        "가죽"
+      ],
+      "band": "low",
+      "search": "야스트 가죽 데스크 매트 논슬립 와이드 라이트 그레이",
+      "meta": "리뷰 15,807개 · 라이트 그레이 · 와이드 · 로켓배송 · 12/25 기준",
+      "imgAlt": "야스트 가죽 와이드 데스크 매트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6IhYUaWq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "5597399414",
+      "itemId": "9003820842"
+    },
+    {
+      "id": "deskorganizer-modernhouse-porta",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "모던하우스 포르타 컴팩트 책상 정리함, 아이보리, 1개",
+      "brand": "모던하우스",
+      "price": 7460,
+      "priceText": "7,460원",
+      "unitPrice": "아이보리 · 1개",
+      "reviews": 18422,
+      "fit": "책상 위 펜·소품을 한곳에 모아 정리하는 컴팩트 책상 정리함이에요.",
+      "con": "단점: 컴팩트 크기라 서류·큰 문구는 안 들어감 · 패스: 서랍형 대용량 정리함이 필요하면",
+      "link": "https://link.coupang.com/a/jK6I8K9Yqa",
+      "img": "img/deskorganizer-modernhouse-porta.jpg",
+      "imgUrl": "https://harupick.github.io/img/deskorganizer-modernhouse-porta.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이보리",
+        "컴팩트"
+      ],
+      "band": "low",
+      "search": "모던하우스 포르타 컴팩트 책상 정리함 아이보리",
+      "meta": "리뷰 18,422개 · 아이보리 · 컴팩트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모던하우스 포르타 컴팩트 책상 정리함",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6I8K9Yqa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "1629823500",
+      "itemId": "20920299974"
+    },
+    {
+      "id": "bookend-sysmax-42300",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "시스맥스 서랍 책꽂이 42300, 화이트",
+      "brand": "시스맥스",
+      "price": 18070,
+      "priceText": "18,070원",
+      "unitPrice": "42300 · 화이트",
+      "reviews": 13351,
+      "fit": "책상 위에 세워 두고 서류와 책을 꽂아 정리하는 서랍 타입 책꽂이예요.",
+      "con": "단점: 세워 두는 사이즈라 A4 서류·책이 많으면 여러 개가 필요 · 패스: 높은 책장을 원하면",
+      "link": "https://link.coupang.com/a/jK6JY3FGJo",
+      "img": "img/bookend-sysmax-42300.jpg",
+      "imgUrl": "https://harupick.github.io/img/bookend-sysmax-42300.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "화이트",
+        "서랍 책꽂이"
+      ],
+      "band": "low",
+      "search": "시스맥스 서랍 책꽂이 42300 화이트",
+      "meta": "리뷰 13,351개 · 42300 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "시스맥스 서랍 책꽂이 42300",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6JY3FGJo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "2532098",
+      "itemId": "11670522"
+    },
+    {
+      "id": "calculator-casio-js40b",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "카시오 일반 계산기 JS-40B, 블랙, 1개",
+      "brand": "카시오",
+      "price": 38620,
+      "priceText": "38,620원",
+      "unitPrice": "JS-40B · 블랙",
+      "reviews": 1457,
+      "fit": "세무·회계·시험용으로 쓰는 카시오 사무용 계산기 JS-40B예요.",
+      "con": "단점: 사무용 계산기라 일반 계산기보다 가격이 높고 기능이 많아 익숙해지기 전엔 복잡 · 패스: 간단 계산만 한다면 저가 계산기",
+      "link": "https://link.coupang.com/a/jK6KKliP7I",
+      "img": "img/calculator-casio-js40b.jpg",
+      "imgUrl": "https://harupick.github.io/img/calculator-casio-js40b.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "사무용",
+        "JS-40B"
+      ],
+      "band": "mid",
+      "search": "카시오 일반 계산기 JS-40B 블랙 사무용",
+      "meta": "리뷰 1,457개 · JS-40B · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "카시오 일반 계산기 JS-40B",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6KKliP7I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "62716578",
+      "itemId": "213999460"
+    },
+    {
+      "id": "chair-chairfocus-aladdin-al360",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "체어포커스 알라딘 메쉬 회전 의자 AL-360, 그레이",
+      "brand": "체어포커스",
+      "price": 55700,
+      "priceText": "55,700원",
+      "unitPrice": "AL-360 · 그레이",
+      "reviews": 2378,
+      "fit": "책상 공부·재택 근무용으로 메쉬 등판에 회전 기능을 갖춘 사무용 의자예요.",
+      "con": "단점: 입문용 사무 의자라 장시간 앉을 때 쿠션감은 고급 의자보다 아쉬움 · 패스: 장시간 고급 인체공학 의자가 필요하면",
+      "link": "https://link.coupang.com/a/jK6LGAY5Gm",
+      "img": "img/chair-chairfocus-aladdin-al360.jpg",
+      "imgUrl": "https://harupick.github.io/img/chair-chairfocus-aladdin-al360.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "메쉬",
+        "회전 의자"
+      ],
+      "band": "mid",
+      "search": "체어포커스 알라딘 메쉬 회전 의자 AL-360 그레이",
+      "meta": "리뷰 2,378개 · AL-360 · 그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "체어포커스 알라딘 메쉬 회전 의자 AL-360",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6LGAY5Gm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "9006939493",
+      "itemId": "3371649059"
+    },
+    {
+      "id": "lamp-reto-lls01-desk",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01, 화이트",
+      "brand": "레토",
+      "price": 29900,
+      "priceText": "29,900원",
+      "unitPrice": "LLS-01 · 화이트",
+      "reviews": 4073,
+      "fit": "책상 위에서 눈부심을 줄여 공부·작업을 돕는 학습용 LED 스탠드예요.",
+      "con": "단점: 29,900원 데스크 스탠드라 리모컨·무드등 같은 부가 기능은 없음 · 패스: 리모컨 무드등 겸용을 원하면",
+      "link": "https://link.coupang.com/a/jK6MuhY2YS",
+      "img": "img/lamp-reto-lls01-desk.jpg",
+      "imgUrl": "https://harupick.github.io/img/lamp-reto-lls01-desk.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "LED",
+        "데스크 스탠드"
+      ],
+      "band": "mid",
+      "search": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01 화이트",
+      "meta": "리뷰 4,073개 · LLS-01 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6MuhY2YS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "9768018726",
+      "itemId": "29231757124"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "interior",
     "label": "침구·인테리어·조명",
@@ -14,9 +14,9 @@
       "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
       "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
     ],
-    "count": 8
+    "count": 18
   },
-  "count": 8,
+  "count": 18,
   "order": [
     "candle-comet",
     "moodlight-hp",
@@ -25,7 +25,17 @@
     "blanket-geumkkaebi",
     "sensorlight-hizn",
     "blackoutcurtain-onthefloor",
-    "bulb-philips-hue-white"
+    "bulb-philips-hue-white",
+    "mattresscover-comet-waterproof",
+    "bedpad-dejari-quilted",
+    "pillowcover-purey-zipper",
+    "topper-theriks-9zone-12cm",
+    "lamp-osram-20w-25",
+    "bookshelf-comet-3tier",
+    "drawer-shabas-400-3",
+    "doormat-sunsu-coil-2",
+    "diffuser-cocodor-frenchlavender",
+    "bedpad-amante-fleece"
   ],
   "items": [
     {
@@ -499,6 +509,559 @@
         "app"
       ],
       "situations": []
+    },
+    {
+      "id": "mattresscover-comet-waterproof",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코멧 홈 프리미엄 방수 매트리스 커버, 화이트",
+      "brand": "코멧",
+      "price": 6280,
+      "priceText": "6,280원",
+      "unitPrice": "화이트 · 방수 커버",
+      "reviews": 97670,
+      "fit": "매트리스 위에 씌워 땀·오염을 막아 주는 방수 커버로, 침대를 오래 쓰고 싶을 때 좋아요.",
+      "con": "단점: 사이즈 옵션 확인이 필요하고 방수 코팅 때문에 통기성은 일반 커버보다 덜함 · 패스: 부드러운 순면 커버를 원하면",
+      "link": "https://link.coupang.com/a/jK4Wr5Qog0",
+      "img": "img/mattresscover-comet-waterproof.jpg",
+      "imgUrl": "https://harupick.github.io/img/mattresscover-comet-waterproof.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "방수 커버",
+        "매트리스"
+      ],
+      "band": "low",
+      "search": "코멧 홈 프리미엄 방수 매트리스 커버 화이트",
+      "meta": "리뷰 97,670개 · 화이트 · 방수 커버 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 홈 프리미엄 방수 매트리스 커버, 화이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4Wr5Qog0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "1074277210",
+      "itemId": "18204851904"
+    },
+    {
+      "id": "bedpad-dejari-quilted",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 루나아이보리",
+      "brand": "더자리",
+      "price": 14780,
+      "priceText": "14,780원",
+      "unitPrice": "고정밴드형 · 루나아이보리",
+      "reviews": 32679,
+      "fit": "고정밴드로 밤새 밀리지 않는 누빔 침대패드라, 침대 위에 한 장 깔아 쓰기 좋아요.",
+      "con": "단점: 침대 사이즈(SS/Q/K)에 맞춰 골라야 함 · 패스: 사계절용 극세사·양면 패드를 찾으면",
+      "link": "https://link.coupang.com/a/jK4XKxZm2K",
+      "img": "img/bedpad-dejari-quilted.jpg",
+      "imgUrl": "https://harupick.github.io/img/bedpad-dejari-quilted.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "누빔 침대패드",
+        "고정밴드"
+      ],
+      "band": "low",
+      "search": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드 루나아이보리",
+      "meta": "리뷰 32,679개 · 고정밴드형 · 루나아이보리 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 루나아이보리",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4XKxZm2K",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "284748034",
+      "itemId": "10153174560"
+    },
+    {
+      "id": "pillowcover-purey-zipper",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "퓨어리 지퍼형 순면 양면 베개커버",
+      "brand": "퓨어리",
+      "price": 8550,
+      "priceText": "8,550원",
+      "unitPrice": "지퍼형 · 순면 양면",
+      "reviews": 22847,
+      "fit": "지퍼로 닫아 속 베개가 빠지지 않는 순면 베개커버예요.",
+      "con": "단점: 베개 사이즈·컬러 옵션을 확인해야 함 · 패스: 베개솜까지 함께 사야 하면",
+      "link": "https://link.coupang.com/a/jK4YJMaS9k",
+      "img": "img/pillowcover-purey-zipper.jpg",
+      "imgUrl": "https://harupick.github.io/img/pillowcover-purey-zipper.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "순면",
+        "지퍼형"
+      ],
+      "band": "low",
+      "search": "퓨어리 지퍼형 순면 양면 베개커버",
+      "meta": "리뷰 22,847개 · 지퍼형 · 순면 양면 · 로켓배송 · 12/25 기준",
+      "imgAlt": "퓨어리 지퍼형 순면 양면 베개커버",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4YJMaS9k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "2414711",
+      "itemId": "11119986"
+    },
+    {
+      "id": "topper-theriks-9zone-12cm",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "더릭스홈 9존 토퍼 매트리스, 라벤더, 12cm",
+      "brand": "더릭스홈",
+      "price": 98010,
+      "priceText": "98,010원",
+      "unitPrice": "12cm · 라벤더",
+      "reviews": 16528,
+      "fit": "기존 매트리스 위에 올려 허리·어깨 압력을 나눠 주는 9존 토퍼 매트리스예요.",
+      "con": "단점: 두께 12cm라 침대가 높아지고 시트·사이즈 확인이 필요함 · 패스: 얇은 패드나 매트리스를 바꾸려면",
+      "link": "https://link.coupang.com/a/jK4Z9iJtUi",
+      "img": "img/topper-theriks-9zone-12cm.jpg",
+      "imgUrl": "https://harupick.github.io/img/topper-theriks-9zone-12cm.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "9존 토퍼",
+        "12cm"
+      ],
+      "band": "mid",
+      "search": "더릭스홈 9존 토퍼 매트리스 라벤더 12cm",
+      "meta": "리뷰 16,528개 · 12cm · 라벤더 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더릭스홈 9존 토퍼 매트리스, 라벤더, 12cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK4Z9iJtUi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8284328169",
+      "itemId": "23799227275"
+    },
+    {
+      "id": "lamp-osram-20w-25",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "오스람 안정기내장형램프 20W E26, 주광색, 25개",
+      "brand": "오스람",
+      "price": 64000,
+      "priceText": "64,000원",
+      "unitPrice": "1개당 약 2,560원",
+      "reviews": 18150,
+      "fit": "천장등에 쓰는 20W E26 전구 25개 묶음으로, 집·사무실 조명을 한꺼번에 교체할 때 좋아요.",
+      "con": "단점: E26 소켓인지 확인해야 하고 25개라 남으면 보관 부피가 생김 · 패스: 전구를 1~2개만 바꿀 때",
+      "link": "https://link.coupang.com/a/jK401rGlj2",
+      "img": "img/lamp-osram-20w-25.jpg",
+      "imgUrl": "https://harupick.github.io/img/lamp-osram-20w-25.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "20W E26",
+        "25개"
+      ],
+      "band": "mid",
+      "search": "오스람 안정기내장형램프 20W E26 주광색 25개",
+      "meta": "리뷰 18,150개 · 1개당 약 2,560원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오스람 안정기내장형램프 20W E26, 주광색, 25개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK401rGlj2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8531975215",
+      "itemId": "29197597724"
+    },
+    {
+      "id": "bookshelf-comet-3tier",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코멧 3단 책장, 화이트",
+      "brand": "코멧",
+      "price": 19580,
+      "priceText": "19,580원",
+      "unitPrice": "3단 · 화이트",
+      "reviews": 32695,
+      "fit": "책·바인더를 정리하는 화이트 3단 책장으로, 자취방 벽면 수납에 부담 없는 가격이에요.",
+      "con": "단점: 폭·높이·하중과 조립이 필요함 · 패스: 넓은 거실용 책장이나 원목 가구를 찾으면",
+      "link": "https://link.coupang.com/a/jK415R8qlM",
+      "img": "img/bookshelf-comet-3tier.jpg",
+      "imgUrl": "https://harupick.github.io/img/bookshelf-comet-3tier.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3단 책장",
+        "화이트"
+      ],
+      "band": "low",
+      "search": "코멧 3단 책장 화이트 원룸 책꽂이",
+      "meta": "리뷰 32,695개 · 3단 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 3단 책장, 화이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK415R8qlM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "2160094975",
+      "itemId": "3669484003"
+    },
+    {
+      "id": "drawer-shabas-400-3",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "샤바스 컬러스토리 서랍장 400, 화이트, 1단, 3개",
+      "brand": "샤바스",
+      "price": 43490,
+      "priceText": "43,490원",
+      "unitPrice": "1개당 약 14,497원 (43,490원÷3)",
+      "reviews": 5983,
+      "fit": "옷·잡화를 넣는 화이트 서랍장 1단 3개 세트로, 옷장 옆이나 침대 밑에 두기 좋아요.",
+      "con": "단점: 3개 세트·1단이라 수납량이 많지 않고 조립이 필요함 · 패스: 높은 서랍장 하나를 찾으면",
+      "link": "https://link.coupang.com/a/jK43uIdMLQ",
+      "img": "img/drawer-shabas-400-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/drawer-shabas-400-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "서랍장 3개",
+        "화이트"
+      ],
+      "band": "mid",
+      "search": "샤바스 컬러스토리 서랍장 400 화이트 1단 3개",
+      "meta": "리뷰 5,983개 · 1개당 약 14,497원 (43,490원÷3) · 로켓배송 · 12/25 기준",
+      "imgAlt": "샤바스 컬러스토리 서랍장 400, 화이트, 1단, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK43uIdMLQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "81526159",
+      "itemId": "29310146672"
+    },
+    {
+      "id": "doormat-sunsu-coil-2",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "순수 코일 현관매트 120 x 100 cm 두께 12mm, 초코, 2개",
+      "brand": "순수",
+      "price": 43550,
+      "priceText": "43,550원",
+      "unitPrice": "1개당 약 21,775원",
+      "reviews": 2119,
+      "fit": "현관·출입구 먼지를 털어 주는 두께 12mm 코일 매트 2개 세트예요.",
+      "con": "단점: 120×100cm로 크고 2개 세트라 현관 크기에 맞는지 재 봐야 함 · 패스: 작은 현관이나 얇은 매트를 찾으면",
+      "link": "https://link.coupang.com/a/jK45Aj7TVY",
+      "img": "img/doormat-sunsu-coil-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/doormat-sunsu-coil-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "코일 현관매트",
+        "2개 세트"
+      ],
+      "band": "mid",
+      "search": "순수 코일 현관매트 120x100 12mm 초코 2개",
+      "meta": "리뷰 2,119개 · 1개당 약 21,775원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "순수 코일 현관매트 120 x 100 cm 두께 12mm, 초코, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK45Aj7TVY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "55437008",
+      "itemId": "27449373277"
+    },
+    {
+      "id": "diffuser-cocodor-frenchlavender",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코코도르 디퓨저, 프렌치라벤더, 200ml, 5개",
+      "brand": "코코도르",
+      "price": 25040,
+      "priceText": "25,040원",
+      "unitPrice": "10ml당 약 250원",
+      "reviews": 191177,
+      "fit": "200ml 디퓨저 5개 묶음으로, 화장실·현관·방에 하나씩 두고 오래 쓰기 좋아요.",
+      "con": "단점: 5개 대용량이라 향이 부담스러울 수 있고 막대·오일 소모품이 필요함 · 패스: 무향 제품이나 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK46FkJWPQ",
+      "img": "img/diffuser-cocodor-frenchlavender.jpg",
+      "imgUrl": "https://harupick.github.io/img/diffuser-cocodor-frenchlavender.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "200ml×5개",
+        "프렌치라벤더"
+      ],
+      "band": "mid",
+      "search": "코코도르 디퓨저 프렌치라벤더 200ml 5개",
+      "meta": "리뷰 191,177개 · 10ml당 약 250원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코도르 디퓨저, 프렌치라벤더, 200ml, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK46FkJWPQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7154449918",
+      "itemId": "22930541261"
+    },
+    {
+      "id": "bedpad-amante-fleece",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "아망떼 소울메이트 장모 극세사 침대패드, 소프트핑크",
+      "brand": "아망떼",
+      "price": 18620,
+      "priceText": "18,620원",
+      "unitPrice": "장모 극세사 · 소프트핑크",
+      "reviews": 4210,
+      "fit": "겨울철 침대 위에 깔아 부드럽고 따뜻하게 쓰는 장모 극세사 침대패드예요.",
+      "con": "단점: 겨울용 장모 소재라 여름엔 덥고 세탁 후 털 빠짐·사이즈 확인이 필요함 · 패스: 사계절 얇은 패드를 찾으면",
+      "link": "https://link.coupang.com/a/jK47UIQkqO",
+      "img": "img/bedpad-amante-fleece.jpg",
+      "imgUrl": "https://harupick.github.io/img/bedpad-amante-fleece.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "장모 극세사",
+        "겨울 침대패드"
+      ],
+      "band": "low",
+      "search": "아망떼 소울메이트 장모 극세사 침대패드 소프트핑크",
+      "meta": "리뷰 4,210개 · 장모 극세사 · 소프트핑크 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아망떼 소울메이트 장모 극세사 침대패드, 소프트핑크",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK47UIQkqO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6764152921",
+      "itemId": "24495319814"
     }
   ]
 }

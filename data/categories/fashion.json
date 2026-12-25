@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": {
     "id": "fashion",
     "label": "방한·패션잡화",
@@ -14,9 +14,9 @@
       "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
       "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
     ],
-    "count": 9
+    "count": 14
   },
-  "count": 9,
+  "count": 14,
   "order": [
     "socks-duballo",
     "gloves-naesongpum",
@@ -26,7 +26,12 @@
     "muffler-withers",
     "muffler-susda",
     "neckwarmer-incon",
-    "gloves-zeco-zmg1605"
+    "gloves-zeco-zmg1605",
+    "earmuffs-fila-5",
+    "socks-basealpha-mid-10",
+    "fakesocks-sakpiens-10",
+    "umbrella-armerex-3fold",
+    "crossbag-bubblelady-sb020"
   ],
   "items": [
     {
@@ -547,6 +552,278 @@
       "situations": [
         "parents"
       ]
+    },
+    {
+      "id": "earmuffs-fila-5",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "휠라 방한 귀마개, 화이트, 5개",
+      "brand": "휠라",
+      "price": 46250,
+      "priceText": "46,250원",
+      "unitPrice": "1개당 약 9,250원",
+      "reviews": 1100,
+      "fit": "휠라 방한 귀마개 5개 묶음으로, 겨울 야외활동·등하굣길에 귀를 따뜻하게 보호해요.",
+      "con": "단점: 화이트 단색 5개라 더러워지면 관리가 필요함 · 패스: 1개만 사거나 다른 색을 원하면",
+      "link": "https://link.coupang.com/a/jK5Rkw9fEW",
+      "img": "img/earmuffs-fila-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/earmuffs-fila-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "5개 묶음",
+        "방한 귀마개"
+      ],
+      "band": "mid",
+      "search": "휠라 방한 귀마개 화이트 5개 휠라",
+      "meta": "리뷰 1,100개 · 1개당 약 9,250원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "휠라 방한 귀마개 화이트 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5Rkw9fEW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "7525717109",
+      "itemId": "29221745522"
+    },
+    {
+      "id": "socks-basealpha-mid-10",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "베이스알파에센셜 여성용 무지 중목 양말 10켤레",
+      "brand": "베이스알파에센셜",
+      "price": 9430,
+      "priceText": "9,430원",
+      "unitPrice": "1켤레당 약 943원",
+      "reviews": 48490,
+      "fit": "무지 중목 양말 10켤레로 1켤레당 943원, 여성용 기본 양말을 한 번에 채우기 좋아요.",
+      "con": "단점: 무지 단색 10켤레라 디자인이 단조로움 · 패스: 두꺼운 기모 양말을 찾으면",
+      "link": "https://link.coupang.com/a/jK5Tu4lRGS",
+      "img": "img/socks-basealpha-mid-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/socks-basealpha-mid-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "10켤레",
+        "중목 양말"
+      ],
+      "band": "low",
+      "search": "베이스알파에센셜 여성용 무지 중목 양말 10켤레 베이스알파에센셜",
+      "meta": "리뷰 48,490개 · 1켤레당 약 943원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "베이스알파에센셜 여성용 무지 중목 양말 10켤레",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5Tu4lRGS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "1806346903",
+      "itemId": "3073576081"
+    },
+    {
+      "id": "fakesocks-sakpiens-10",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "삭피엔스 여성용 절대 벗겨지지 않는 앞코보강 페이크삭스 10켤레 세트",
+      "brand": "삭피엔스",
+      "price": 13910,
+      "priceText": "13,910원",
+      "unitPrice": "1켤레당 약 1,391원",
+      "reviews": 14153,
+      "fit": "앞코가 보강된 페이크삭스 10켤레로, 로퍼·운동화에 신어도 잘 벗겨지지 않아요.",
+      "con": "단점: 여성용 10켤레 세트라 발이 크면 작을 수 있음 · 패스: 남성용 또는 두꺼운 덧신을 찾으면",
+      "link": "https://link.coupang.com/a/jK5UENhDHw",
+      "img": "img/fakesocks-sakpiens-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/fakesocks-sakpiens-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "10켤레",
+        "페이크삭스"
+      ],
+      "band": "low",
+      "search": "삭피엔스 여성용 절대 벗겨지지 않는 앞코보강 페이크삭스 10켤레 세트 삭피엔스",
+      "meta": "리뷰 14,153개 · 1켤레당 약 1,391원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삭피엔스 앞코보강 페이크삭스 10켤레",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5UENhDHw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "5387284782",
+      "itemId": "8022582090"
+    },
+    {
+      "id": "umbrella-armerex-3fold",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "아머렉스 UV자외선차단 3단자동우산 접이식 암막 우양산 자동 3단 우산",
+      "brand": "아머렉스",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "1개당 9,900원",
+      "reviews": 20005,
+      "fit": "3단 접이식 자동 우산으로 UV차단·암막을 겸해 가방에 넣고 다니기 좋아요.",
+      "con": "단점: 3단 접이식이라 바람이 강한 날에는 뒤집히기 쉬움 · 패스: 튼튼한 장우산을 찾으면",
+      "link": "https://link.coupang.com/a/jK5XIkiT7I",
+      "img": "img/umbrella-armerex-3fold.jpg",
+      "imgUrl": "https://harupick.github.io/img/umbrella-armerex-3fold.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3단 접이식",
+        "UV차단"
+      ],
+      "band": "low",
+      "search": "아머렉스 UV자외선차단 3단자동우산 접이식 암막 우양산 자동 3단 우산 아머렉스",
+      "meta": "리뷰 20,005개 · 1개당 9,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아머렉스 UV차단 3단자동우산",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5XIkiT7I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8109253423",
+      "itemId": "22965024422"
+    },
+    {
+      "id": "crossbag-bubblelady-sb020",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "버블리데이 로티 SB020 핸드폰가방 미니크로스백",
+      "brand": "버블리데이",
+      "price": 6500,
+      "priceText": "6,500원",
+      "unitPrice": "1개당 6,500원",
+      "reviews": 6900,
+      "fit": "스마트폰과 카드 정도를 넣는 미니 크로스백 6,500원으로, 가볍게 나갈 때 좋아요.",
+      "con": "단점: 미니 사이즈라 지갑·우산까지 넣기 어려움 · 패스: 수납이 큰 가방을 찾으면",
+      "link": "https://link.coupang.com/a/jK5YIVOtUG",
+      "img": "img/crossbag-bubblelady-sb020.jpg",
+      "imgUrl": "https://harupick.github.io/img/crossbag-bubblelady-sb020.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "미니크로스백",
+        "SB020"
+      ],
+      "band": "low",
+      "search": "버블리데이 로티 SB020 핸드폰가방 미니크로스백 버블리데이",
+      "meta": "리뷰 6,900개 · 1개당 6,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "버블리데이 로티 미니크로스백",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5YIVOtUG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "150405882",
+      "itemId": "434427903"
     }
   ]
 }
