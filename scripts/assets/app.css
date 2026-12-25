@@ -1976,7 +1976,7 @@
   .v12-home.v13-hero-band {
     display: block; position: relative;
     margin: 0;
-    padding: clamp(20px, 2.2vw, 30px) clamp(18px, 3.2vw, 44px) clamp(22px, 2.2vw, 30px);
+    padding: clamp(16px, 1.8vw, 24px) clamp(18px, 3.2vw, 44px) clamp(18px, 1.8vw, 24px);
     background: #F7F7F5;
     border: 1px solid #E6E6E2;
     border-radius: 16px;
@@ -3812,36 +3812,36 @@ html.font-lg .hd-win-tag { font-size: 10px; height: 19px; }
   .v13-showcase.is-solo .hero-slide,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-slide { grid-template-columns: minmax(0, 55fr) minmax(0, 45fr); }
   .v13-showcase.is-solo .hero-copy,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 18px 28px 16px; gap: 7px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 14px 28px 12px; gap: 6px; }
   .v13-showcase.is-solo .hero-kicker,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-kicker { font-size: 10.5px; }
   .v13-showcase.is-solo .hero h2,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero h2 { font-size: 25px; line-height: 1.2; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero h2 { font-size: 24px; line-height: 1.2; }
   .v13-showcase.is-solo .hero-pros,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros { padding: 8px 11px 9px; gap: 4px; max-width: none; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros { padding: 6px 10px 7px; gap: 3px; max-width: none; }
   .v13-showcase.is-solo .hero-pros-badge,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros-badge { height: 20px; padding: 0 8px; font-size: 10.5px; }
   .v13-showcase.is-solo .hp-who,
   .v13-showcase:has(> #v12DealCard[hidden]) .hp-who { font-size: 11px; }
   .v13-showcase.is-solo .hp-fit,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hp-fit { font-size: 13px; line-height: 1.42; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hp-fit { font-size: 12.5px; line-height: 1.38; }
   .v13-showcase.is-solo .hero-compare.hero-diff,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-compare.hero-diff { max-width: none; margin-top: 0; }
   .v13-showcase.is-solo .hero-diff-row .hd-cell,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell { padding: 4px 9px; font-size: 11px; line-height: 1.42; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell { padding: 3px 9px; font-size: 10.5px; line-height: 1.38; }
   .v13-showcase.is-solo .hero-diff-row .hd-cell strong,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell strong { font-size: 13px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell strong { font-size: 12.5px; }
   .v13-showcase.is-solo .hd-head .hd-cell,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hd-head .hd-cell { padding: 4px 9px; font-size: 10.5px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hd-head .hd-cell { padding: 3px 9px; font-size: 10px; }
   .v13-showcase.is-solo .hero-cons,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons { max-width: none; padding-top: 0; font-size: 11.5px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons { max-width: none; padding-top: 0; font-size: 11px; }
   .v13-showcase.is-solo .hero .btn-row,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn-row { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
   .v13-showcase.is-solo .hero .btn,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn { min-height: 36px; font-size: 11.5px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn { min-height: 34px; font-size: 11.5px; }
   .v13-showcase.is-solo .hero-dots,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-dots { padding: 6px 0 0; }
-  #heroTrack { min-height: 400px; }
+  #heroTrack { min-height: 444px; }
   #heroDots { min-height: 25px; }
 }
 
@@ -3876,7 +3876,7 @@ html[data-season="xmas"] .xmas-snow {
 }
 html[data-season="xmas"] .v13-hero-band .v13-hero { position: relative; z-index: 1; }
 html[data-season="xmas"] .xmas-pill {
-  display: inline-flex; align-items: center; gap: 6px; margin: 0 0 10px; height: 26px; padding: 0 12px;
+  display: inline-flex; align-items: center; gap: 6px; margin: 0 0 8px; height: 26px; padding: 0 12px;
   border-radius: 999px; background: #14532D; color: #FFFFFF; font-size: 11px; font-weight: 800; letter-spacing: .09em;
   box-shadow: 0 2px 8px rgba(20,83,45,.18);
 }
@@ -3890,6 +3890,7 @@ html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start .gs-sub { colo
 html[data-season="xmas"] .v13-hero-band .v12-actions .v12-all-btn { border-color: #B4232E; color: #9E1E28; font-weight: 800; }
 html[data-season="xmas"] .v13-hero-band .v12-actions .v12-all-btn:hover { background: #FBECEC; border-color: #B4232E; color: #8E1A24; }
 html[data-season="xmas"] .season-badge { background: #B4232E; box-shadow: 0 2px 8px rgba(180,35,46,.24); }
+html:not([data-bg-theme="xmas"]) .season-badge { display: none !important; }
 html[data-season="xmas"] .v13-showcase .hero,
 html[data-season="xmas"] .v13-showcase .v12-deal-card { border-color: #D9E5D6; }
 html[data-theme="dark"][data-season="xmas"] .v12-home.v13-hero-band { background: linear-gradient(180deg,#151915 0%,#111612 60%,#0F1411 100%); border-color: #26352B; }
