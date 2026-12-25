@@ -3789,3 +3789,10 @@ html.font-lg .hp-fit { font-size: 15.5px; }
 html.font-lg .hero-cons { font-size: 13px; }
 html.font-lg .hero-pros-badge { font-size: 12.5px; height: 24px; }
 html.font-lg .hd-win-tag { font-size: 10px; height: 19px; }
+
+/* v25: 자동 넘김(5초) 시 66장 확장에도 높이 변동 0 — 모바일 최대 슬라이드 높이 예약 */
+@media (max-width: 759px) {
+  #heroTrack { min-height: 880px; }
+  html.font-lg #heroTrack { min-height: 970px; }
+}
+.hero-copy { justify-content: center; }
