@@ -59,6 +59,23 @@ self.addEventListener('fetch', (event) => {
 
   const isDocument = req.mode === 'navigate' || req.destination === 'document';
   const isData = url.pathname.indexOf('/data/') === 0 || url.pathname === '/manifest.json';
+  const isAsset = url.pathname.indexOf('/assets/') === 0;
+  // v24: 해시 자산 assets/app.<sha8>.css|js — 파일명이 내용 해시라 영구 캐시(캐시 우선 → 없으면 네트워크 후 캐시)
+  if (isAsset && !isDocument) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then((cache) => cache.match(req)).then((hit) => {
+        if (hit) return hit;
+        return fetch(req).then((res) => {
+          if (res && res.ok && res.type === 'basic') {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
   if (!isDocument && !isData) return;
 
   event.respondWith(

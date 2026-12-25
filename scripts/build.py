@@ -35,6 +35,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import re
 import sys
 import time
@@ -42,6 +43,24 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://harupick.github.io"
+
+# ---------------------------------------------------------------------------
+# v24: 초경량 홈(2세대 속도 개선 엔진)
+#   index.html = 얇은 셸(헤드·히어로·모달·하단바) + SEO 필수 정적 TOP 10 카드 + 18개 선반 메타
+#                + 축약 JSON-LD(TOP 10) + #hpSlimMeta JSON
+#   CSS·JS      = scripts/assets/app.css · app.js(+ slim_catalog_inject.js) → assets/app.<sha8>.css|js
+#   나머지 713종 = data/categories/{cat}.json 샤드 → 브라우저 IntersectionObserver + rAF 12장 청크 렌더
+# ---------------------------------------------------------------------------
+SLIM_TOP10_MIN_REVIEWS = 3000
+SLIM_TOP10_COUNT = 10
+ASSET_DIRNAME = "assets"
+ASSET_SRC_DIR = Path(__file__).resolve().parent / "assets"
+ASSET_CSS_SRC = ASSET_SRC_DIR / "app.css"
+ASSET_JS_SRC = ASSET_SRC_DIR / "app.js"
+ASSET_INJECT_SRC = ASSET_SRC_DIR / "slim_catalog_inject.js"
+ASSET_CSS_RE = re.compile(r'<link rel="stylesheet" href="assets/app\.[0-9a-f]{8}\.css">')
+ASSET_JS_RE = re.compile(r'<script src="assets/app\.[0-9a-f]{8}\.js" defer></script>')
+SLIM_META_RE = re.compile(r'(<script type="application/json" id="hpSlimMeta">)(.*?)(</script>)', re.S)
 
 HEART_SVG = (
     '<svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
@@ -126,7 +145,7 @@ def canonical_json(obj) -> str:
 
 
 CACHE_DIRNAME = ".build-cache"
-MANIFEST_VERSION = 1
+MANIFEST_VERSION = 2
 CATALOG_INDEX_SCHEMA = "harupick.catalog-index"
 CATALOG_CATEGORY_SCHEMA = "harupick.category"
 CATALOG_VERSION = 1
@@ -502,6 +521,62 @@ def shelf_fingerprint(cat: dict, items: list[dict], dcounts: dict, detail: set[s
     return _sha(json.dumps(payload, sort_keys=True, ensure_ascii=False, separators=(",", ":")))
 
 
+def slim_base_score(p: dict, trends: dict):
+    """v24 정적 TOP 10 — 런타임 JS top10BaseScore(리뷰 log10×10 + 할인 가산 + 토스 가산, 슬롯 지터 제외)의 파이썬 동일식."""
+    rev = p.get("reviews")
+    if not isinstance(rev, (int, float)) or isinstance(rev, bool) or rev < SLIM_TOP10_MIN_REVIEWS:
+        return None
+    score = math.log10(max(rev, 1)) * 10.0
+    delta = trends.get(p["id"])
+    if delta and delta < 0:
+        prev = (p.get("price") or 0) - delta
+        rate = (-delta) / prev * 100.0 if prev else 0.0
+        score += 4 + rate * 0.6
+    if toss_active(p):
+        score += 2
+    return score
+
+
+def pick_top10(data: dict, trends: dict) -> list[str]:
+    """카테고리별 1종(리뷰 3,000+ 후보) → 상위 10개 분야 대표 10종 id."""
+    best: dict[str, tuple] = {}
+    for p in data["products"]:
+        if p.get("kind") != "ad":
+            continue
+        cat = p.get("cat")
+        if not cat or cat == "info":
+            continue
+        s = slim_base_score(p, trends)
+        if s is None:
+            continue
+        cur = best.get(cat)
+        key = (s, p.get("reviews") or 0)
+        if cur is None or key > (cur[0], cur[1]) or (key == (cur[0], cur[1]) and p["id"] < cur[2]):
+            best[cat] = (s, p.get("reviews") or 0, p["id"])
+    ranked = sorted(best.values(), key=lambda t: (-t[0], t[2]))
+    return [t[2] for t in ranked[:SLIM_TOP10_COUNT]]
+
+
+def render_slim_shelves(data: dict, root: Path, trends: dict, top10_ids: list[str]) -> str:
+    """v24 초경량 선반: 18개 카테고리 메타(선반 헤드·고르는 기준·개수) + 정적 카드 TOP 10장만.
+    나머지 카드는 data/categories/{cat}.json 샤드에서 slim_catalog_inject.js 가 즉시 렌더한다."""
+    cats = {c["id"]: c["label"] for c in data["categories"]}
+    dcounts = category_counts(data)
+    detail = detail_ids(root, data)
+    top10_set = set(top10_ids)
+    by_cat: dict[str, list[dict]] = {c["id"]: [] for c in data["categories"]}
+    for p in data["products"] + data["info"]:
+        if p["id"] in top10_set and p["cat"] in by_cat:
+            by_cat[p["cat"]].append(p)
+    lines = ['  <div id="shelvesView" data-slim="1">',
+             '    <noscript><p class="slim-noscript">카테고리별 전체 목록은 <a href="/all/">전체 상품 목록</a>에서 볼 수 있어요.</p></noscript>']
+    for i, cat in enumerate(data["categories"]):
+        lines.append("")
+        lines.append(render_shelf_section(i, cat, by_cat[cat["id"]], cats, dcounts, detail, trends))
+    lines.append("  </div>")
+    return "\n".join(lines)
+
+
 def render_shelves(data: dict, root: Path, trends: dict, cache: dict | None = None) -> str:
     """cache 가 주어지면 지문이 같고 캐시 파일이 있는 카테고리 선반은 재렌더 없이 재사용(증분)."""
     cats = {c["id"]: c["label"] for c in data["categories"]}
@@ -608,6 +683,216 @@ def render_jsonld(data: dict) -> str:
     }
     body = json.dumps(graph, ensure_ascii=False, indent=2)
     return f'<script type="application/ld+json">\n{body}\n</script>'
+
+
+# ---------------------------------------------------------------------------
+# v24: 축약 JSON-LD (WebSite + TOP 10 ItemList + 정보글) · #hpSlimMeta · 해시 자산
+# ---------------------------------------------------------------------------
+def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
+    counts = compute_counts(data)
+    by_id = {p["id"]: p for p in data["products"]}
+    items = []
+    for i, pid in enumerate(top10_ids, 1):
+        p = by_id.get(pid)
+        if p is None:
+            raise BuildError(f"TOP10 id not found in products: {pid}")
+        items.append({
+            "@type": "ListItem",
+            "position": i,
+            "item": {
+                "@type": "Product",
+                "name": p["name"],
+                "brand": {"@type": "Brand", "name": p.get("brand") or ""},
+                "description": product_description(p),
+                "image": p["imgUrl"],
+                "url": p["link"],
+                "category": p["catLabel"],
+                "offers": {
+                    "@type": "Offer",
+                    "price": str(p["price"]),
+                    "priceCurrency": "KRW",
+                    "availability": "https://schema.org/InStock",
+                    "url": p["link"],
+                },
+            },
+        })
+    articles = []
+    for i, p in enumerate(data["info"], 1):
+        articles.append({
+            "@type": "ListItem",
+            "position": i,
+            "item": {
+                "@type": "Article",
+                "name": p["name"],
+                "url": p["link"],
+                "image": p["imgUrl"],
+                "articleSection": p["catLabel"],
+            },
+        })
+    graph = {
+        "@context": "https://schema.org",
+        "@graph": [
+            WEBSITE_LD,
+            {
+                "@type": "ItemList",
+                "@id": f"{SITE}/#products",
+                "name": f"하루픽 베스트 상품 TOP {len(items)} (전체 {counts['products']}종)",
+                "numberOfItems": len(items),
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": items,
+            },
+            {
+                "@type": "ItemList",
+                "@id": f"{SITE}/#articles",
+                "name": f"하루픽 절약·경제 정보 글 {counts['info']}편",
+                "numberOfItems": counts["info"],
+                "itemListElement": articles,
+            },
+        ],
+    }
+    body = json.dumps(graph, ensure_ascii=False, indent=2)
+    return f'<script type="application/ld+json">\n{body}\n</script>'
+
+
+def slim_meta_obj(data: dict, root: Path, trends: dict, top10_ids: list[str]) -> dict:
+    """#hpSlimMeta — 클라이언트 렌더러가 쓰는 작은 메타(개수·라벨·추세·상세 id·TOP10·맞대결 쌍 카테고리)."""
+    cats = {c["id"]: c["label"] for c in data["categories"]}
+    by_id = {p["id"]: p for p in data["products"]}
+    pcat: dict[str, str] = {}
+    for pair in hero_pool(data):
+        for pid in (pair["a"], pair["b"]):
+            if pid in by_id:
+                pcat[pid] = by_id[pid]["cat"]
+    return {
+        "counts": category_counts(data),
+        "labels": cats,
+        "trends": {k: v for k, v in trends.items() if v},
+        "detail": sorted(detail_ids(root, data)),
+        "top10": top10_ids,
+        "pcat": pcat,
+    }
+
+
+def render_slim_meta(data: dict, root: Path, trends: dict, top10_ids: list[str]) -> str:
+    meta = slim_meta_obj(data, root, trends, top10_ids)
+    return json.dumps(meta, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+
+def _sha8(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()[:8]
+
+
+def compute_asset_bundle() -> dict:
+    """scripts/assets/app.css + app.js(+ slim_catalog_inject.js 주입) → 해시 파일명 자산 2개."""
+    if not ASSET_CSS_SRC.is_file() or not ASSET_JS_SRC.is_file() or not ASSET_INJECT_SRC.is_file():
+        raise BuildError("scripts/assets/app.css · app.js · slim_catalog_inject.js 가 필요합니다 (v24)")
+    css = ASSET_CSS_SRC.read_text(encoding="utf-8")
+    main_js = ASSET_JS_SRC.read_text(encoding="utf-8")
+    inject = ASSET_INJECT_SRC.read_text(encoding="utf-8")
+    close_at = main_js.rfind("})();")
+    if close_at == -1 or close_at < len(main_js) - 40:
+        raise BuildError("scripts/assets/app.js 는 메인 IIFE `})();` 로 끝나야 합니다")
+    js = main_js[:close_at] + "\n" + inject.strip() + "\n" + main_js[close_at:]
+    css_b, js_b = css.encode("utf-8"), js.encode("utf-8")
+    return {
+        "css_text": css, "css_bytes": css_b, "css_name": f"app.{_sha8(css_b)}.css",
+        "js_text": js, "js_bytes": js_b, "js_name": f"app.{_sha8(js_b)}.js",
+    }
+
+
+def apply_asset_links(html: str, bundle: dict) -> str:
+    css_tag = f'<link rel="stylesheet" href="{ASSET_DIRNAME}/{bundle["css_name"]}">'
+    js_tag = f'<script src="{ASSET_DIRNAME}/{bundle["js_name"]}" defer></script>'
+    n_css, n_js = len(ASSET_CSS_RE.findall(html)), len(ASSET_JS_RE.findall(html))
+    if n_css != 1 or n_js != 1:
+        raise BuildError(f"index.html must carry exactly one assets/app.<sha8>.css|js link (found css={n_css}, js={n_js})")
+    html = ASSET_CSS_RE.sub(css_tag, html, count=1)
+    html = ASSET_JS_RE.sub(js_tag, html, count=1)
+    return html
+
+
+def compute_asset_updates(root: Path, bundle: dict) -> tuple[dict[Path, bytes], list[Path]]:
+    """새 해시 자산 파일(내용이 다를 때만) + 지워야 할 구버전 assets/app.* 파일."""
+    adir = root / ASSET_DIRNAME
+    updates: dict[Path, bytes] = {}
+    for name, b in ((bundle["css_name"], bundle["css_bytes"]), (bundle["js_name"], bundle["js_bytes"])):
+        f = adir / name
+        if not f.is_file() or f.read_bytes() != b:
+            updates[f] = b
+    keep = {bundle["css_name"], bundle["js_name"]}
+    stale = sorted(f for f in adir.glob("app.*.*") if f.name not in keep) if adir.is_dir() else []
+    return updates, stale
+
+
+def slim_check_issues(root: Path, data: dict, top10_ids: list[str], bundle: dict) -> list[str]:
+    """v24 --check 보강: 정적 TOP10 == pick_top10 · 샤드 합 == products+info · 샤드 항목 == 원본 · 자산 해시."""
+    issues: list[str] = []
+    html = (root / "index.html").read_text(encoding="utf-8")
+    static_ids = []
+    for tag in re.findall(r'<article class="p-card"[^>]*>', html):
+        m = re.search(r'data-id="([^"]+)"', tag)
+        if m:
+            static_ids.append(m.group(1))
+    if sorted(static_ids) != sorted(top10_ids):
+        issues.append(f"index.html 정적 카드 {len(static_ids)}장 != TOP10 id {len(top10_ids)}종")
+    by_id = {p["id"]: p for p in data["products"] + data["info"]}
+    seen: dict[str, dict] = {}
+    for c in data["categories"]:
+        f = root / "data" / "categories" / f"{c['id']}.json"
+        if not f.is_file():
+            issues.append(f"샤드 누락: data/categories/{c['id']}.json")
+            continue
+        try:
+            obj = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            issues.append(f"샤드 JSON 오류: {c['id']} ({e})")
+            continue
+        items = obj.get("items") or []
+        if [it.get("id") for it in items] != obj.get("order"):
+            issues.append(f"샤드 order != items 순서: {c['id']}")
+        if obj.get("count") != len(items):
+            issues.append(f"샤드 count != items 수: {c['id']}")
+        for it in items:
+            pid = it.get("id")
+            if pid in seen:
+                issues.append(f"샤드 중복 항목: {pid}")
+            seen[pid] = it
+            if it.get("cat") != c["id"]:
+                issues.append(f"샤드 카테고리 불일치: {pid} ({c['id']})")
+    if set(seen) != set(by_id):
+        issues.append(f"샤드 항목 {len(seen)}개 != products+info {len(by_id)}개")
+    for pid, p in by_id.items():
+        if pid in seen and seen[pid] != p:
+            issues.append(f"샤드 항목이 products.json 과 다름: {pid}")
+            break
+    ci = root / "data" / "catalog-index.json"
+    if not ci.is_file():
+        issues.append("data/catalog-index.json 누락")
+    else:
+        try:
+            cobj = json.loads(ci.read_text(encoding="utf-8"))
+            ids = [it.get("id") for it in cobj.get("items") or []]
+            if len(ids) != len(by_id) or set(ids) != set(by_id):
+                issues.append(f"catalog-index 항목 {len(ids)}개 != products+info {len(by_id)}개")
+        except Exception as e:
+            issues.append(f"catalog-index JSON 오류: {e}")
+    for name, b in ((bundle["css_name"], bundle["css_bytes"]), (bundle["js_name"], bundle["js_bytes"])):
+        f = root / ASSET_DIRNAME / name
+        if not f.is_file():
+            issues.append(f"자산 누락: assets/{name}")
+        elif f.read_bytes() != b:
+            issues.append(f"자산 내용 불일치: assets/{name}")
+    m = SLIM_META_RE.search(html)
+    if not m:
+        issues.append("#hpSlimMeta 누락")
+    else:
+        try:
+            meta = json.loads(m.group(2))
+            if meta.get("top10") != top10_ids:
+                issues.append("#hpSlimMeta.top10 != pick_top10")
+        except Exception as e:
+            issues.append(f"#hpSlimMeta JSON 오류: {e}")
+    return issues
 
 
 # ---------------------------------------------------------------------------
@@ -1040,13 +1325,15 @@ def render_hero_blocks(html: str, data: dict) -> str:
     return html
 
 
-def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = None, jsonld: str | None = None) -> str:
+def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = None, jsonld: str | None = None,
+                 bundle: dict | None = None) -> str:
     counts = compute_counts(data)
     dcounts = category_counts(data)
     trends = price_trends(load_price_history(root))
+    top10_ids = pick_top10(data, trends)
 
-    html = replace_block(html, "JSONLD", render_jsonld(data) if jsonld is None else jsonld)
-    html = replace_block(html, "PRODUCTS", render_shelves(data, root, trends, cache=shelf_cache))
+    html = replace_block(html, "JSONLD", render_slim_jsonld(data, top10_ids) if jsonld is None else jsonld)
+    html = replace_block(html, "PRODUCTS", render_slim_shelves(data, root, trends, top10_ids))
     top, footer = render_disclosures(data)
     html = replace_block(html, "TOP_DISCLOSURE", top)
     html = replace_block(html, "FOOTER_DISCLOSURE", footer)
@@ -1073,6 +1360,14 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
     date = data.get("updatedAt") or ""
     html = re.sub(r"<!--BUILD:DATE-->.*?<!--/BUILD:DATE-->", lambda m: f"<!--BUILD:DATE-->{esc_text(date)}<!--/BUILD:DATE-->", html, flags=re.S)
     html = render_hero_blocks(html, data)
+    # v24: #hpSlimMeta JSON + 해시 자산 링크
+    metas = SLIM_META_RE.findall(html)
+    if len(metas) != 1:
+        raise BuildError(f"hpSlimMeta block must appear exactly once in index.html (found {len(metas)})")
+    m = SLIM_META_RE.search(html)
+    meta_json = render_slim_meta(data, root, trends, top10_ids)
+    html = html[:m.start()] + m.group(1) + meta_json + m.group(3) + html[m.end():]
+    html = apply_asset_links(html, bundle if bundle is not None else compute_asset_bundle())
     return html
 
 
@@ -1390,7 +1685,10 @@ def build(root: Path = ROOT, check: bool = False) -> int:
 
     index_path = root / "index.html"
     index_before = index_path.read_text(encoding="utf-8")
-    index_after = render_index(index_before, data, root)
+    trends = price_trends(load_price_history(root))
+    top10_ids = pick_top10(data, trends)
+    bundle = compute_asset_bundle()
+    index_after = render_index(index_before, data, root, bundle=bundle)
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
@@ -1399,6 +1697,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     guide_updates = compute_guide_updates(data, root)
     detail_updates = compute_detail_updates(data, root)
     catalog_updates = compute_catalog_updates(data, root)
+    asset_updates, stale_assets = compute_asset_updates(root, bundle)
 
     changed: list[str] = []
     if raw_before != synced_text:
@@ -1413,19 +1712,24 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         changed.append("sitemap.xml")
         if not check:
             sitemap_path.write_text(sitemap_after, encoding="utf-8")
-    for f, new in guide_updates.items():
-        changed.append(str(f.relative_to(root)))
-        if not check:
-            f.write_text(new, encoding="utf-8")
-    for f, new in detail_updates.items():
-        changed.append(str(f.relative_to(root)))
-        if not check:
-            f.write_text(new, encoding="utf-8")
-    for f, new in catalog_updates.items():
+    for f in list(guide_updates) + list(detail_updates) + list(catalog_updates):
+        new = guide_updates.get(f) or detail_updates.get(f) or catalog_updates.get(f)
         changed.append(str(f.relative_to(root)))
         if not check:
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(new, encoding="utf-8")
+    for f, b in asset_updates.items():
+        changed.append(f"assets/{f.name}")
+        if not check:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(b)
+    for f in stale_assets:
+        changed.append(f"assets/{f.name} (stale)")
+        if not check:
+            try:
+                f.unlink()
+            except OSError:
+                pass
 
     counts = compute_counts(data)
     detail = detail_ids(root, data)
@@ -1435,6 +1739,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     guide_links = count_guide_detail_links(
         [f.read_text(encoding="utf-8") for f in sorted((root / "guide").glob("*.html"))]
     )
+    issues = slim_check_issues(root, data, top10_ids, bundle) if not check or not changed else []
     summary = (
         f"cards={counts['total']} (products={counts['products']}, info={counts['info']}), "
         f"categories={counts['categories']}, detail_links_home={len(detail)}, "
@@ -1442,14 +1747,21 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         f"pass_tagged={pass_tagged}, sit_tagged={sit_tagged}, updatedAt={data.get('updatedAt')}"
     )
     if check:
-        if changed:
+        if changed or issues:
             print("OUT OF SYNC: " + summary)
             for c in changed:
                 print("  - " + c)
+            for i in issues:
+                print("  ! " + i)
             print("run: python3 scripts/build.py")
             return 1
         print("IN SYNC: " + summary)
         return 0
+    if issues:
+        print("slim check failed after build: " + summary)
+        for i in issues:
+            print("  ! " + i)
+        return 2
     if changed:
         print("built: " + summary)
         for c in changed:
@@ -1493,24 +1805,24 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     detail_set = detail_ids(root, data, p_ids)
     index_path = root / "index.html"
     index_before = index_path.read_text(encoding="utf-8")
-    shelf_cache = {
-        "dir": root / CACHE_DIRNAME / "shelves",
-        "old": (manifest or {}).get("shelves") or {},
-        "full": bootstrap,
-        "hashes": new_hashes,
-        "detail": detail_set,
-    }
-    jsonld_path = root / CACHE_DIRNAME / "jsonld.html"
-    jsonld = None
-    if (not bootstrap) and not changed_ids and jsonld_path.is_file():
-        jsonld = jsonld_path.read_text(encoding="utf-8")   # 상품 변경 0 → JSON-LD 재사용
-    index_after = render_index(index_before, data, root, shelf_cache=shelf_cache, jsonld=jsonld)
-    if jsonld is None:
-        jsonld_path.parent.mkdir(parents=True, exist_ok=True)
-        jsonld_path.write_text(render_jsonld(data), encoding="utf-8")
+    trends = price_trends(load_price_history(root))
+    top10_ids = pick_top10(data, trends)
+    bundle = compute_asset_bundle()
+    index_after = render_index(index_before, data, root, bundle=bundle)
     if index_before != index_after:
         changed.append("index.html")
         index_path.write_text(index_after, encoding="utf-8")
+    asset_updates, stale_assets = compute_asset_updates(root, bundle)
+    for f, b in asset_updates.items():
+        changed.append(f"assets/{f.name}")
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(b)
+    for f in stale_assets:
+        changed.append(f"assets/{f.name} (stale)")
+        try:
+            f.unlink()
+        except OSError:
+            pass
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
@@ -1558,10 +1870,11 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
         "savedAt": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "updatedAt": data.get("updatedAt"),
         "products": new_hashes,
-        "shelves": shelf_cache.get("fingerprints") or {},
         "detail_map_hash": dmap_hash,
+        "assets": {"css": bundle["css_name"], "js": bundle["js_name"]},
     })
 
+    issues = slim_check_issues(root, data, top10_ids, bundle)
     elapsed_ms = (time.perf_counter() - t0) * 1000
     counts = compute_counts(data)
     detail = detail_set
@@ -1573,14 +1886,21 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     print(f"built({mode}): " + summary)
     print(
         f"  changed_ids={len(changed_ids)} (added {len(added_ids)}, removed {len(removed_ids)}) · "
-        f"shelves dirty={len(shelf_cache.get('dirty', []))}/{len(data['categories'])} "
-        f"(reused {len(shelf_cache.get('reused', []))}) · p_pages={p_scanned} (updated {len(detail_updates)}) · "
-        f"guide_files={len(guide_updates)} · catalog_files={len(catalog_updates)} · {elapsed_ms:.0f} ms"
+        f"p_pages={p_scanned} (updated {len(detail_updates)}) · guide_files={len(guide_updates)} · "
+        f"catalog_files={len(catalog_updates)} · assets={len(asset_updates)} · {elapsed_ms:.0f} ms"
     )
+    printed = set()
     for c in changed:
-        print("  updated " + c)
+        if c not in printed:
+            print("  updated " + c)
+            printed.add(c)
     if not changed:
         print("no changes")
+    if issues:
+        print("slim check failed after build:")
+        for i in issues:
+            print("  ! " + i)
+        return 2
     return 0
 
 

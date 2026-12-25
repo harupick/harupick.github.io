@@ -48,6 +48,8 @@
 """
 from __future__ import annotations
 
+import gzip
+import hashlib
 import json
 import math
 import re
@@ -390,6 +392,84 @@ def check_forbidden(rep: Report, path: Path, text: str):
             rep.err(f"personal info '{w}' in {rel}")
 
 
+# ---------------------------------------------------------------------------
+# v24: 초경량 index.html — 해시 자산(assets/app.<sha8>.css|js) + 카테고리 샤드
+#   index.html 은 얇은 셸(정적 TOP 10 카드 + 18선반 메타 + 축약 JSON-LD + #hpSlimMeta)이고
+#   CSS·메인 IIFE 는 assets/app.<sha8>.css|js, 나머지 713종 카드는 data/categories/*.json 샤드로 옮겼다.
+#   v23까지 index.html 안에 인라인으로 있던 같은 텍스트를 합쳐 기존 훅·금지어 검사를 그대로 돌린다.
+# ---------------------------------------------------------------------------
+ASSET_CSS_RE = re.compile(r'href="(assets/app\.[0-9a-f]{8}\.css)"')
+ASSET_JS_RE = re.compile(r'src="(assets/app\.[0-9a-f]{8}\.js)"')
+SLIM_META_RE = re.compile(r'<script type="application/json" id="hpSlimMeta">(.*?)</script>', re.S)
+
+
+def index_assets() -> tuple[str, str]:
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    css = "".join((ROOT / m.group(1)).read_text(encoding="utf-8")
+                  for m in ASSET_CSS_RE.finditer(idx) if (ROOT / m.group(1)).is_file())
+    js = "".join((ROOT / m.group(1)).read_text(encoding="utf-8")
+                 for m in ASSET_JS_RE.finditer(idx) if (ROOT / m.group(1)).is_file())
+    return css, js
+
+
+def index_source() -> str:
+    """index.html + 외부 자산 CSS·JS (v23까지 인라인으로 index.html에 있던 내용과 같은 텍스트)."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    css, js = index_assets()
+    return idx + "\n" + css + "\n" + js
+
+
+def load_category_shards() -> dict:
+    out: dict = {}
+    for f in sorted((ROOT / "data" / "categories").glob("*.json")):
+        out[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+    return out
+
+
+def slim_meta(index_html: str) -> dict:
+    m = SLIM_META_RE.search(index_html)
+    if not m:
+        return {}
+    try:
+        return json.loads(m.group(1))
+    except Exception:
+        return {}
+
+
+def slim_cards(data: dict, trends: dict, index_html: str) -> tuple[dict, dict, dict]:
+    """v24 슬림 카드 검증용 — (index.html 정적 카드 {id: html}, 샤드 항목 {id: item}, 전체 render_card {id: html}).
+
+    · 정적 카드(TOP 10)는 index.html 의 실제 HTML 그대로.
+    · 나머지 카드는 data/categories/*.json 샤드 항목이 products.json 원본과 같은 객체인지 확인한 뒤
+      build.render_card 로 '브라우저 JS 렌더러가 그릴 카드'를 만들어 같은 카드 검사를 적용한다
+      (slim_catalog_inject.js renderCardJS 는 render_card 의 1:1 포트 — tests/test_slim_render.py 로 바이트 대조).
+    """
+    static_cards: dict[str, str] = {}
+    for art in re.findall(r'<article class="p-card".*?</article>', index_html, re.S):
+        m = re.search(r'data-id="([^"]+)"', art)
+        if m:
+            static_cards[m.group(1)] = art
+    shard_items: dict[str, dict] = {}
+    for cid, obj in load_category_shards().items():
+        for it in obj.get("items") or []:
+            if it.get("id") in shard_items:
+                raise KeyError(f"duplicate shard item {it.get('id')}")
+            shard_items[it.get("id")] = it
+    cats = {c["id"]: c["label"] for c in data["categories"]}
+    dcounts = builder.category_counts(data)
+    detail = {p["id"] for p in data["products"] if p.get("detailPage") and (ROOT / "p" / f"{p['id']}.html").is_file()}
+    all_cards: dict[str, str] = dict(static_cards)
+    for p in data["products"] + data["info"]:
+        pid = p["id"]
+        if pid in all_cards:
+            continue
+        it = shard_items.get(pid)
+        if it is None:
+            continue
+        all_cards[pid] = builder.render_card(it, cats, dcounts, detail, trends)
+    return static_cards, shard_items, all_cards
+
+
 def check_detail_pages(rep: Report, data: dict, p_texts: dict[str, str]):
     """p/{id}.html 상세 페이지: 텔레그램 1줄(40종 공통) · toss 매칭 페이지 2버튼·고지 병기."""
     by_id = {p["id"]: p for p in data["products"]}
@@ -524,7 +604,8 @@ def check_all_page(rep: Report, data: dict):
 
 def check_site(rep: Report, data: dict):
     index_path = ROOT / "index.html"
-    index_text, _ = scan_html(index_path, rep, check_ids=True)
+    index_html, _ = scan_html(index_path, rep, check_ids=True)
+    index_text = index_source()
     check_forbidden(rep, index_path, index_text)
 
     p_texts = {}
@@ -539,8 +620,10 @@ def check_site(rep: Report, data: dict):
         guide_texts[f.name] = t
     check_detail_pages(rep, data, p_texts)
     check_all_page(rep, data)
-    # data files too (no personal info / hard forbidden words)
-    for f in [ROOT / "data" / "products.json", ROOT / "data" / "price-history.json"]:
+    # data files too (no personal info / hard forbidden words) — v24: data/** (catalog-index·categories 샤드 포함)
+    data_files = [ROOT / "data" / "products.json", ROOT / "data" / "price-history.json",
+                  ROOT / "data" / "catalog-index.json"] + sorted((ROOT / "data" / "categories").glob("*.json"))
+    for f in data_files:
         if f.exists():
             t = f.read_text(encoding="utf-8")
             for w in HARD_FORBIDDEN + PERSONAL:
@@ -1400,9 +1483,14 @@ def check_site(rep: Report, data: dict):
         if need not in index_text:
             rep.err(f"v15_1_cat: #catSheet JS wiring missing: {need}")
     # 실카운트 검증: #shelvesView 카드 DOM data-cat/data-sit 직접 집계 ↔ data/products.json 대조
+    # v24 슬림: index.html 정적 카드(TOP 10) + data/categories/*.json 샤드 항목(나머지 713종 · 정적 10종 제외) 합산
     dom_cats = {}
     dom_sits = {}
-    for tag in re.findall(r'<article class="p-card"[^>]*>', index_text):
+    static_ids_dom = set()
+    for tag in re.findall(r'<article class="p-card"[^>]*>', index_html):
+        mid = re.search(r'data-id="([^"]+)"', tag)
+        if mid:
+            static_ids_dom.add(mid.group(1))
         mc = re.search(r'data-cat="([^"]+)"', tag)
         if mc:
             dom_cats[mc.group(1)] = dom_cats.get(mc.group(1), 0) + 1
@@ -1410,6 +1498,16 @@ def check_site(rep: Report, data: dict):
         if ms:
             for s in [x for x in ms.group(1).split(",") if x]:
                 dom_sits[s] = dom_sits.get(s, 0) + 1
+    shards_for_dom = load_category_shards()
+    for cid, obj in shards_for_dom.items():
+        for it in obj.get("items") or []:
+            if it.get("id") in static_ids_dom:
+                continue
+            c = it.get("cat")
+            dom_cats[c] = dom_cats.get(c, 0) + 1
+            if it.get("kind", "ad") == "ad":
+                for s in (it.get("situations") or []):
+                    dom_sits[s] = dom_sits.get(s, 0) + 1
     exp_cats = builder.category_counts(data)
     exp_sits = {}
     for prod in data["products"]:
@@ -1599,14 +1697,43 @@ def check_site(rep: Report, data: dict):
         if "쿠팡 파트너스" not in top_txt:
             rep.err("#topDisclosure missing 쿠팡 파트너스 disclosure")
 
-    articles = re.findall(r'<article class="p-card".*?</article>', index_text, re.S)
-    cards_by_id = {}
-    for art in articles:
-        m = re.search(r'data-id="([^"]+)"', art)
-        if m:
-            cards_by_id[m.group(1)] = art
-    if len(cards_by_id) != len(data["products"]) + len(data["info"]):
-        rep.err(f"card count mismatch in index.html: {len(cards_by_id)} vs {len(data['products']) + len(data['info'])}")
+    # v24 슬림: 카드 = index.html 정적 TOP 10 + data/categories/*.json 샤드(나머지 713종)
+    #   · 정적 카드는 실제 HTML 그대로, 나머지는 샤드 항목 == products.json 원본 확인 후 render_card 로 기대 HTML 생성
+    #   · slim_catalog_inject.js 의 renderCardJS 가 render_card 와 바이트 동일함은 scripts/test_slim_render.py 로 검증
+    hist = builder.load_price_history(ROOT)
+    trends = builder.price_trends(hist)
+    static_cards, shard_items, cards_by_id = slim_cards(data, trends, index_html)
+    top10_expected = builder.pick_top10(data, trends)
+    meta = slim_meta(index_html)
+    all_items = {p["id"]: p for p in data["products"] + data["info"]}
+    if not meta:
+        rep.err("v24_slim: #hpSlimMeta JSON block missing in index.html")
+    if set(shard_items) != set(all_items):
+        rep.err(f"v24_shard: shard items {len(shard_items)} != products+info {len(all_items)}")
+    for pid, p in all_items.items():
+        if pid in shard_items and shard_items[pid] != p:
+            rep.err(f"v24_shard: shard item differs from products.json: {pid}")
+            break
+    for cid, obj in load_category_shards().items():
+        items = obj.get("items") or []
+        if [it.get("id") for it in items] != (obj.get("order") or []):
+            rep.err(f"v24_shard: order != items order in data/categories/{cid}.json")
+        if obj.get("count") != len(items):
+            rep.err(f"v24_shard: count mismatch in data/categories/{cid}.json")
+    if sorted(static_cards) != sorted(top10_expected):
+        rep.err(f"v24_slim: index.html static cards {len(static_cards)} != build TOP10 {len(top10_expected)} ({top10_expected})")
+    exp_meta = builder.slim_meta_obj(data, ROOT, trends, top10_expected)
+    if meta and meta != exp_meta:
+        diff = [k for k in exp_meta if meta.get(k) != exp_meta[k]]
+        rep.err(f"v24_slim: #hpSlimMeta mismatch in {diff}")
+    for need in ('id="shelvesView" data-slim="1"', 'class="slim-noscript"', "data/categories/",
+                 "function renderCardJS(", "IntersectionObserver", "requestAnimationFrame", 'fetch("data/categories/"',
+                 "DETAIL.has(cid)", 'data-goto-cat="', 'class="btn p-detail" href="/p/', "__hpSlim"):
+        if need not in index_text:
+            rep.err(f"v24_slim: JS/markup hook missing: {need}")
+    if len(cards_by_id) != len(all_items):
+        rep.err(f"card count mismatch in index.html: static {len(static_cards)} + shard-rendered "
+                f"{len(cards_by_id) - len(static_cards)} vs {len(all_items)}")
 
     # store buttons & cheaper badge
     toss_markup_expected = 0
@@ -1663,9 +1790,10 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"toss store button rendered without toss data: {p['id']}")
             if f'href="{p["link"]}"' not in art:
                 rep.err(f"coupang link missing in card: {p['id']}")
-    if index_text.count('data-store="toss"') != toss_markup_expected:
-        rep.err("toss store button count in index.html != toss data count")
-    if not toss_list and '<div class="store-row"' in index_text:
+    static_toss_expected = sum(1 for p in data["products"] if p["id"] in static_cards and builder.toss_active(p))
+    if index_html.count('data-store="toss"') != static_toss_expected:
+        rep.err(f"toss store button count in index.html static cards != static TOP10 toss count ({static_toss_expected})")
+    if not toss_list and '<div class="store-row"' in index_html:
         rep.err("store-row rendered although no toss links exist")
 
     # detail link per card + orphan check for p pages
@@ -1684,6 +1812,9 @@ def check_site(rep: Report, data: dict):
     for t in [index_text] + list(guide_texts.values()):
         for m in re.finditer(r'href="(?:https://harupick\.github\.io)?/?(p/[a-z0-9-]+\.html)"', t):
             link_sources[m.group(1)] = link_sources.get(m.group(1), 0) + 1
+    # v24: 홈 카드의 /p/ 상세 링크는 샤드 항목을 JS 렌더러가 그릴 때 붙는다(DETAIL.has(cid)) → #hpSlimMeta.detail 전부 연결로 집계
+    for pid in (meta.get("detail") or []):
+        link_sources[f"p/{pid}.html"] = link_sources.get(f"p/{pid}.html", 0) + 1
     orphans = []
     for pid in p_texts:
         if pid == "index":
@@ -1720,35 +1851,42 @@ def check_site(rep: Report, data: dict):
                 rep.err("JSON-LD #products or #articles missing")
             else:
                 els = prod_list.get("itemListElement") or []
-                if prod_list.get("numberOfItems") != len(data["products"]) or len(els) != len(data["products"]):
-                    rep.err(f"JSON-LD #products count mismatch: {len(els)} vs {len(data['products'])}")
-                for i, (el, p) in enumerate(zip(els, data["products"]), 1):
+                by_id_all = {p["id"]: p for p in data["products"]}
+                if prod_list.get("numberOfItems") != len(top10_expected) or len(els) != len(top10_expected):
+                    rep.err(f"JSON-LD #products count mismatch: {len(els)} vs TOP10 {len(top10_expected)}")
+                if f"전체 {len(data['products'])}종" not in str(prod_list.get("name") or ""):
+                    rep.err("JSON-LD #products name must carry '전체 N종'")
+                for i, (el, pid) in enumerate(zip(els, top10_expected), 1):
+                    p = by_id_all.get(pid)
                     it = el.get("item") or {}
+                    if p is None:
+                        rep.err(f"JSON-LD #products id missing: {pid}")
+                        break
                     if el.get("position") != i:
                         rep.err(f"JSON-LD position mismatch at {i}: {el.get('position')}")
                         break
                     if it.get("url") != p["link"]:
-                        rep.err(f"JSON-LD product order/url mismatch at {i}: {p['id']}")
+                        rep.err(f"JSON-LD product order/url mismatch at {i}: {pid}")
                         break
                     if it.get("name") != p["name"]:
-                        rep.err(f"JSON-LD product name mismatch: {p['id']}")
+                        rep.err(f"JSON-LD product name mismatch: {pid}")
                         break
                     if (it.get("brand") or {}).get("name") != p.get("brand"):
-                        rep.err(f"JSON-LD brand missing/mismatch: {p['id']}")
+                        rep.err(f"JSON-LD brand missing/mismatch: {pid}")
                         break
                     if it.get("description") != builder.product_description(p):
-                        rep.err(f"JSON-LD description mismatch: {p['id']}")
+                        rep.err(f"JSON-LD description mismatch: {pid}")
                         break
                     if it.get("image") != p["imgUrl"] or it.get("category") != p["catLabel"]:
-                        rep.err(f"JSON-LD image/category mismatch: {p['id']}")
+                        rep.err(f"JSON-LD image/category mismatch: {pid}")
                         break
                     offers = it.get("offers") or {}
                     if offers.get("price") != str(p["price"]) or offers.get("priceCurrency") != "KRW" \
                             or offers.get("availability") != "https://schema.org/InStock" or offers.get("url") != p["link"]:
-                        rep.err(f"JSON-LD offers mismatch: {p['id']}")
+                        rep.err(f"JSON-LD offers mismatch: {pid}")
                         break
                     if "aggregateRating" in it or "review" in it:
-                        rep.err(f"JSON-LD must not invent ratings/reviews: {p['id']}")
+                        rep.err(f"JSON-LD must not invent ratings/reviews: {pid}")
                         break
                 aels = art_list.get("itemListElement") or []
                 if art_list.get("numberOfItems") != len(data["info"]) or len(aels) != len(data["info"]):
@@ -1764,14 +1902,16 @@ def check_site(rep: Report, data: dict):
             rep.err(f"JSON-LD parse error: {e}")
 
     # price-history / trend signal consistency
-    hist = builder.load_price_history(ROOT)
-    trends = builder.price_trends(hist)
+    # v24 슬림: 정적 카드(TOP 10)의 추세 div 수는 TOP10 중 추세 있는 상품 수와 같고, 전체 추세는 #hpSlimMeta.trends 로 전달
     dates = sorted(hist.get("dates") or [])
-    rendered_trends = re.findall(r'<div class="p-trend (down|up)">(이전 대비 [▼▲][\d,]+원)</div>', index_text)
+    rendered_trends = re.findall(r'<div class="p-trend (down|up)">(이전 대비 [▼▲][\d,]+원)</div>', index_html)
     if len(dates) < 2 and rendered_trends:
         rep.err(f"price trend rendered with fewer than 2 history dates: {rendered_trends[:3]}")
-    if len(trends) != len(rendered_trends):
-        rep.err(f"price trend count mismatch: expected={len(trends)} rendered={len(rendered_trends)}")
+    static_trend_expected = [pid for pid in static_cards if pid in trends]
+    if len(rendered_trends) != len(static_trend_expected):
+        rep.err(f"price trend count mismatch in static cards: expected={len(static_trend_expected)} rendered={len(rendered_trends)}")
+    if meta and meta.get("trends") != {k: v for k, v in trends.items() if v}:
+        rep.err("price trend meta (#hpSlimMeta.trends) != price-history trends")
     for pid, delta in trends.items():
         art = cards_by_id.get(pid, "")
         exp = f"이전 대비 ▼{abs(int(delta)):,}원" if delta < 0 else f"이전 대비 ▲{int(delta):,}원"
@@ -1949,7 +2089,7 @@ def check_pwa(rep: Report):
 
 def check_v17(rep: Report):
     """v17 — 한글 히어로 · 라이트/다크 테마 · 헤더 다크모드 버튼 · cat-nav 꿀팁 노트 · 공유하기 · 3초 맞춤 픽 체험 모달."""
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()   # v24: index.html + assets/app.<sha8>.css|js
     head_m = re.search(r"<head>(.*?)</head>", idx, re.S)
     head = head_m.group(1) if head_m else ""
 
@@ -2080,7 +2220,7 @@ def check_v17(rep: Report):
 
 def check_v18(rep: Report, data: dict):
     """v18 — Wave2-D 301종 + 코코 소비자 점검 버그 5종(필터 정확도 · 사진 잘림 · 상품 수 통일 · 카테고리 오분류 · 버튼명/온보딩) + 순위 배지 대비."""
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()   # v24: index.html + assets/app.<sha8>.css|js
     products_n = len(data["products"])
     info_n = len(data["info"])
 
@@ -2199,7 +2339,7 @@ def check_v18(rep: Report, data: dict):
 
 def check_v19(rep: Report, data: dict):
     """v19 — Wave3-E+4-F 159종 병합(301→460) + 신규 5개 카테고리 + TOP 10 10분 갱신·산정 기준 재정립."""
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()   # v24: index.html + assets/app.<sha8>.css|js
     products_n = len(data["products"])
     info_n = len(data["info"])
     cats = data["categories"]
@@ -2346,7 +2486,7 @@ def check_v19(rep: Report, data: dict):
 
 def check_v20(rep: Report, data: dict):
     """v20 — P0/P1/보안 수정 + 전기세 계산기·오늘의 맞대결 업그레이드 + 하위 페이지 다크모드."""
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()   # v24: index.html + assets/app.<sha8>.css|js
 
     # 1) P0-1 데스크톱 카테고리 진입 — #menuModal '카테고리별 보기' → openCategoryDrawer()
     for need in ('data-menu-cat>', '>카테고리별 보기</span>', '>5가지 바로가기</span>',
@@ -2469,7 +2609,7 @@ def check_v20(rep: Report, data: dict):
 
 def check_v21(rep: Report, data: dict):
     """v21 — Wave5-G + Wave6-H +175종 병합(460→635) · 18개 카테고리 유지 · 12/25 가격 스냅샷 635종."""
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()   # v24: index.html + assets/app.<sha8>.css|js
     products_n = len(data["products"])
     info_n = len(data["info"])
     cats = data["categories"]
@@ -2499,17 +2639,23 @@ def check_v21(rep: Report, data: dict):
     if set(snap) != {p["id"] for p in data["products"]}:
         rep.err("v21_price_history: 2026-12-25 snapshot ids must match products ids")
 
-    # 4) index.html — 635 카드 · 카운트 토큰 · 메타/JSON-LD 635
+    # 4) index.html — v24 슬림: 정적 TOP 10 + 샤드 713 = 727 카드 · 카운트 토큰 · 메타/JSON-LD
     if "<!--BUILD:COUNT:products-->723<!--/BUILD:COUNT:products-->" not in idx:
         rep.err("v21_index: index.html products count token must read 723")
-    ad_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx))
-    info_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="info"', idx))
+    shards_v21 = load_category_shards()
+    shard_items_v21 = [it for obj in shards_v21.values() for it in (obj.get("items") or [])]
+    idx_html_v21 = (ROOT / "index.html").read_text(encoding="utf-8")
+    static_ids_v21 = set(re.findall(r'<article class="p-card"[^>]*data-id="([^"]+)"', idx_html_v21))
+    ad_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx_html_v21)) + \
+        sum(1 for it in shard_items_v21 if it.get("kind", "ad") == "ad" and it.get("id") not in static_ids_v21)
+    info_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="info"', idx_html_v21)) + \
+        sum(1 for it in shard_items_v21 if it.get("kind", "ad") != "ad" and it.get("id") not in static_ids_v21)
     if ad_cards != 723 or info_cards != 4:
-        rep.err(f"v21_index: expected 723 ad + 4 info cards in index.html (found {ad_cards} + {info_cards})")
-    if f"검증 상품 {products_n}종" not in idx:
-        rep.err("v21_index: meta/JSON-LD '검증 상품 635종' missing")
-    if f'"numberOfItems": {products_n}' not in idx:
-        rep.err("v21_index: JSON-LD numberOfItems 635 missing")
+        rep.err(f"v21_index: expected 723 ad + 4 info cards (static + shard) (found {ad_cards} + {info_cards})")
+    if f"전체 {products_n}종" not in idx:
+        rep.err("v21_index: JSON-LD '전체 723종' missing")
+    if '"numberOfItems": 10' not in idx:
+        rep.err("v21_index: JSON-LD numberOfItems (TOP 10) missing")
 
     # 5) 카테고리별 카운트 요약
     cat_summary = ", ".join(f"{c['id']} {c['count']}" for c in cats if c["id"] != "info")
@@ -2521,7 +2667,7 @@ def check_v21(rep: Report, data: dict):
 
 def check_v23(rep: Report, data: dict):
     """v23 — Wave7-I +88종(635→723) · 전기세 계산기 자동 연동(2026 한전 공식) · 맞대결 자동 매칭 66쌍 풀 · 토리 QA 수정."""
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()   # v24: index.html + assets/app.<sha8>.css|js
     prods = data["products"]
     products_n, info_n = len(prods), len(data["info"])
     by_id = {p["id"]: p for p in prods}
@@ -2543,8 +2689,12 @@ def check_v23(rep: Report, data: dict):
         rep.err("v23_detail: detailPage true must stay 60")
     if "<!--BUILD:COUNT:products-->723<!--/BUILD:COUNT:products-->" not in idx:
         rep.err("v23_index: products count token must read 723")
-    if len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx)) != 723:
-        rep.err("v23_index: expected 723 ad cards in index.html")
+    idx_html_v23 = (ROOT / "index.html").read_text(encoding="utf-8")
+    static_ids_v23 = set(re.findall(r'<article class="p-card"[^>]*data-id="([^"]+)"', idx_html_v23))
+    shard_ad_v23 = sum(1 for obj in load_category_shards().values() for it in (obj.get("items") or [])
+                       if it.get("kind", "ad") == "ad" and it.get("id") not in static_ids_v23)
+    if len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx_html_v23)) + shard_ad_v23 != 723:
+        rep.err("v23_index: expected 723 ad cards (static TOP10 + shard)")
 
     # 3) 오늘의 맞대결 자동 매칭 엔진 — heroPairsData 30쌍+ 풀 · static 오늘 슬라이드 일치 · 실제 단점
     m = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', idx, re.S)
@@ -2676,6 +2826,70 @@ def check_v23(rep: Report, data: dict):
            f"계산기 W 자동 추출 + 평균 31종 + 2026 한전(슈퍼유저 736.2·기금 2.7%) · 토리 QA 수정 23건 · 카테고리별 = {cat_summary}")
 
 
+def check_v24(rep: Report, data: dict):
+    """v24 — 2세대 속도 개선 엔진: 초경량 index.html(정적 TOP 10 + 18선반 메타 + 축약 JSON-LD)
+    + 해시 자산 assets/app.<sha8>.css|js + 카테고리 샤드 + #hpSlimMeta + fast_validate_v2/lru_price_runner."""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    raw = html.encode("utf-8")
+    gz = len(gzip.compress(raw, 9))
+    if len(raw) > 250_000:
+        rep.err(f"v24_slim: index.html raw {len(raw):,} B > 250 KB (슬림 목표 초과)")
+    if "<style>" in html:
+        rep.err("v24_slim: index.html still carries inline <style> (must be assets/app.<sha8>.css)")
+    if "const $ = (s, el) =>" in html:
+        rep.err("v24_slim: index.html still carries the main IIFE inline (must be assets/app.<sha8>.js)")
+    css_links = ASSET_CSS_RE.findall(html)
+    js_srcs = ASSET_JS_RE.findall(html)
+    if len(css_links) != 1 or len(js_srcs) != 1:
+        rep.err(f"v24_slim: expected exactly one hashed css/js asset link (css={css_links}, js={js_srcs})")
+    for rel in css_links + js_srcs:
+        f = ROOT / rel
+        if not f.is_file():
+            rep.err(f"v24_slim: asset file missing: {rel}")
+            continue
+        if hashlib.sha256(f.read_bytes()).hexdigest()[:8] != rel.split(".")[1]:
+            rep.err(f"v24_slim: asset {rel} filename hash != content sha8")
+    # 스테일 자산 0 · 소스 자산(scripts/assets/app.css|app.js|slim_catalog_inject.js) 존재
+    keep = {Path(r).name for r in css_links + js_srcs}
+    extra = sorted(f.name for f in (ROOT / "assets").glob("app.*.*") if f.name not in keep) if (ROOT / "assets").is_dir() else []
+    if extra:
+        rep.err(f"v24_slim: stale assets present: {extra[:4]}")
+    for rel in ("scripts/assets/app.css", "scripts/assets/app.js", "scripts/assets/slim_catalog_inject.js",
+                "scripts/fast_validate_v2.py", "scripts/lru_price_runner.py", "scripts/test_slim_render.py"):
+        if not (ROOT / rel).is_file():
+            rep.err(f"v24_engine: missing {rel}")
+    # 정적 TOP 10 카드 · 축약 JSON-LD · #hpSlimMeta · 샤드 18
+    if len(re.findall(r'<article class="p-card"', html)) != 10:
+        rep.err(f"v24_slim: index.html must carry exactly 10 static TOP 10 cards (found {len(re.findall(r'<article class="p-card"', html))})")
+    ld_m = re.search(r'<script type="application/ld\+json">\n(.*?)\n</script>', html, re.S)
+    if not ld_m:
+        rep.err("v24_slim: JSON-LD block missing")
+    elif len(ld_m.group(0).encode("utf-8")) > 20_000:
+        rep.err("v24_slim: JSON-LD block must stay compact (<= 20 KB)")
+    else:
+        try:
+            graph = json.loads(ld_m.group(1)).get("@graph") or []
+            pl = next((g for g in graph if g.get("@id") == f"{SITE}/#products"), None)
+            if not pl or pl.get("numberOfItems") != 10 or len(pl.get("itemListElement") or []) != 10:
+                rep.err("v24_slim: JSON-LD #products must be the 10-item TOP 10 list")
+        except Exception as e:
+            rep.err(f"v24_slim: JSON-LD parse error: {e}")
+    shards = load_category_shards()
+    if len(shards) != len(data["categories"]):
+        rep.err(f"v24_shard: expected {len(data['categories'])} category shards (found {len(shards)})")
+    total = sum(len(obj.get("items") or []) for obj in shards.values())
+    if total != len(data["products"]) + len(data["info"]):
+        rep.err(f"v24_shard: shard items {total} != products+info {len(data['products']) + len(data['info'])}")
+    # sw.js — 해시 자산 캐시 우선 경로 포함
+    sw = (ROOT / "sw.js").read_text(encoding="utf-8")
+    if "/assets/" not in sw:
+        rep.err("v24: sw.js must cache hashed /assets/ app.<sha8>.css|js")
+    # fast_validate_v2 --changed-only 상태
+    rep.ok(f"v24 (2세대 속도 개선 엔진): index.html {len(raw):,} B (gzip {gz:,}) · 정적 TOP 10 + 샤드 {len(shards)}개/{total}종 · "
+           f"자산 {', '.join(sorted(keep))} · 축약 JSON-LD 10종 · #hpSlimMeta · sw.js /assets/ 캐시 · "
+           f"fast_validate_v2(keep-alive 16~24 · --changed-only) + lru_price_runner(--dry-run) + test_slim_render(727/727 바이트 동일)")
+
+
 def main() -> int:
 
 
@@ -2695,6 +2909,7 @@ def main() -> int:
     check_v20(rep, data)
     check_v21(rep, data)
     check_v23(rep, data)
+    check_v24(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

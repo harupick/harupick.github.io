@@ -148,6 +148,9 @@ def check_site(repo: Path, data: dict, workers: int) -> dict:
     guide_files = sorted(f for f in (repo / "guide").glob("*.html") if f.name not in CAT_FILE_SKIP)
     targets.extend(p_files)
     targets.extend(guide_files)
+    # v24 슬림: 데이터 파일(data/**)도 금지어·개인정보 검사 대상에 포함 (catalog-index·categories 샤드)
+    data_targets = [repo / "data" / "catalog-index.json"] + sorted((repo / "data" / "categories").glob("*.json"))
+    targets.extend(f for f in data_targets if f.is_file())
 
     issues: list[dict] = []
     texts: dict[Path, str] = {}
@@ -178,6 +181,13 @@ def check_site(repo: Path, data: dict, workers: int) -> dict:
     linked: set[str] = set()
     index_text = texts.get(repo / "index.html", "")
     linked.update(P_HREF_RE.findall(index_text))
+    # v24 슬림: 홈 카드의 /p/ 상세 링크는 샤드 항목을 JS 렌더러가 그릴 때 붙는다 → #hpSlimMeta.detail 도 연결로 집계
+    _sm = re.search(r'<script type="application/json" id="hpSlimMeta">(.*?)</script>', index_text, re.S)
+    if _sm:
+        try:
+            linked.update(json.loads(_sm.group(1)).get("detail") or [])
+        except Exception:
+            pass
     for f in guide_files:
         linked.update(P_HREF_RE.findall(texts.get(f, "")))
     p_stems = {f.stem for f in p_files}
