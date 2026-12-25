@@ -25,7 +25,12 @@
 <link rel="alternate" hreflang="en" href="https://harupick.github.io/en/">
 <link rel="alternate" hreflang="zh-Hans" href="https://harupick.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://harupick.github.io/">
-<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#141414">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="하루픽">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="img/logo.png">
 <meta property="og:site_name" content="하루픽">
 <meta property="og:title" content="하루픽 셀렉트샵 | 가성비 검증 상품 비교 노트">
@@ -8365,6 +8370,13 @@
               <span class="mr-arrow" aria-hidden="true">→</span>
             </button>
           </li>
+          <li id="menuInstallLi">
+            <button class="menu-row" id="menuInstallBtn" type="button" data-menu-install>
+              <span class="mr-name">앱으로 설치하기</span>
+              <span class="mr-desc">홈 화면에 추가</span>
+              <span class="mr-arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
         </ul>
       </section>
     </div>
@@ -10641,6 +10653,7 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => t.classList.remove("show"), 2300);
   }
+  window.hpToast = showToast;
   function productIdFromHash(){
     let h = (location.hash || "").slice(1);
     try { h = decodeURIComponent(h); } catch(e){}
@@ -10953,6 +10966,64 @@
   if(cmpParamIds.length) openCompareModal(cmpParamIds);
   else openFromHash();
   window.addEventListener("hashchange", onHashChange);
+})();
+</script>
+<!-- v16.2: PWA 웹앱 설치 (0원 · 외부 라이브러리 0 · manifest.json + sw.js · beforeinstallprompt + iOS 안내) -->
+<script>
+(function(){
+  "use strict";
+  var installEvent = null;
+  var installLi = document.getElementById("menuInstallLi");
+  var installBtn = document.getElementById("menuInstallBtn");
+  function isStandalone(){
+    try { return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true; }
+    catch(e){ return false; }
+  }
+  function toast(msg){
+    if(typeof window.hpToast === "function"){ window.hpToast(msg); return; }
+    var t = document.getElementById("toast"); if(!t) return;
+    t.textContent = msg; t.classList.add("show");
+    setTimeout(function(){ t.classList.remove("show"); }, 2600);
+  }
+  function syncInstallRow(){ if(installLi) installLi.hidden = isStandalone(); }
+  syncInstallRow();
+  try {
+    var mq = window.matchMedia("(display-mode: standalone)");
+    if(mq.addEventListener) mq.addEventListener("change", syncInstallRow);
+  } catch(e){}
+  window.addEventListener("beforeinstallprompt", function(e){
+    e.preventDefault();
+    installEvent = e;
+    syncInstallRow();
+  });
+  window.addEventListener("appinstalled", function(){
+    installEvent = null;
+    if(installLi) installLi.hidden = true;
+    toast("홈 화면에 하루픽 앱을 설치했어요");
+  });
+  if(installBtn){
+    installBtn.addEventListener("click", function(e){
+      e.preventDefault();
+      if(installEvent){
+        var ev = installEvent; installEvent = null;
+        ev.prompt();
+        if(ev.userChoice && ev.userChoice.then){
+          ev.userChoice.then(function(res){
+            if(res && res.outcome === "accepted") toast("홈 화면에 하루픽 앱을 설치했어요");
+          }).catch(function(){});
+        }
+        return;
+      }
+      var ua = navigator.userAgent || "";
+      var isIOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      toast(isIOS ? "공유 → 홈 화면에 추가" : "브라우저 메뉴 → 홈 화면에 추가");
+    });
+  }
+  if("serviceWorker" in navigator){
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register('/sw.js').catch(function(){});
+    });
+  }
 })();
 </script>
 </body>

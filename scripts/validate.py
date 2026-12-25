@@ -1787,6 +1787,127 @@ def check_site(rep: Report, data: dict):
         rep.ok("build --check: " + proc.stdout.strip())
 
 
+def _png_size(path: Path):
+    """stdlib 만으로 PNG IHDR 크기(가로×세로)를 읽는다."""
+    try:
+        data = path.read_bytes()[:24]
+    except OSError:
+        return None
+    if len(data) < 24 or data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
+        return None
+    return (int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big"))
+
+
+def check_pwa(rep: Report):
+    """16. PWA 웹앱 설치 기능 (0원 · manifest.json + sw.js 네트워크 우선 + H+check 아이콘 4종 + 앱으로 설치하기 행)."""
+    # manifest.json — 유효 JSON + 필수 필드 + 아이콘 3종 실파일·크기
+    manifest_path = ROOT / "manifest.json"
+    if not manifest_path.is_file():
+        rep.err("pwa: manifest.json missing")
+    else:
+        try:
+            m = json.loads(manifest_path.read_text(encoding="utf-8"))
+            if not isinstance(m, dict):
+                raise ValueError("manifest root must be a JSON object")
+        except Exception as e:
+            rep.err(f"pwa: manifest.json invalid JSON: {e}")
+            m = None
+        if m is not None:
+            expected = {
+                "name": "하루픽 셀렉트샵",
+                "short_name": "하루픽",
+                "description": "실패 줄이는 셀렉션 · 구매 전 3초 비교",
+                "start_url": "/",
+                "scope": "/",
+                "display": "standalone",
+                "background_color": "#FFFFFF",
+                "theme_color": "#141414",
+                "lang": "ko",
+            }
+            for k, v in expected.items():
+                if m.get(k) != v:
+                    rep.err(f"pwa: manifest.{k} must be {v!r} (found {m.get(k)!r})")
+            icons = m.get("icons")
+            if not isinstance(icons, list) or not icons:
+                rep.err("pwa: manifest.icons must be a non-empty list")
+            else:
+                want = {
+                    ("/icons/icon-192.png", "192x192", "any"),
+                    ("/icons/icon-512.png", "512x512", "any"),
+                    ("/icons/icon-maskable-512.png", "512x512", "maskable"),
+                }
+                got = set()
+                for ic in icons:
+                    if not isinstance(ic, dict):
+                        rep.err("pwa: manifest.icons entries must be objects")
+                        continue
+                    src = str(ic.get("src") or "")
+                    sizes = str(ic.get("sizes") or "")
+                    purpose = str(ic.get("purpose") or "any")
+                    got.add((src, sizes, purpose))
+                    if str(ic.get("type") or "") != "image/png":
+                        rep.err(f"pwa: icon {src} type must be image/png")
+                    f = ROOT / src.lstrip("/")
+                    if not src or not f.is_file():
+                        rep.err(f"pwa: manifest icon file missing: {src or '(empty src)'}")
+                        continue
+                    dim = _png_size(f)
+                    if dim is None or f"{dim[0]}x{dim[1]}" != sizes:
+                        rep.err(f"pwa: icon {src} size mismatch (manifest {sizes}, file {dim})")
+                for w in sorted(want - got):
+                    rep.err(f"pwa: manifest icon entry missing: {w[0]} ({w[1]} {w[2]})")
+    # apple-touch-icon 180×180
+    ati = ROOT / "icons" / "apple-touch-icon.png"
+    if not ati.is_file():
+        rep.err("pwa: icons/apple-touch-icon.png missing")
+    elif _png_size(ati) != (180, 180):
+        rep.err(f"pwa: apple-touch-icon.png must be 180x180 (found {_png_size(ati)})")
+    # sw.js — 실존 + 네트워크 우선(fetch 먼저 → caches.match 폴백) + 캐시 버전 키 + 구버전 정리
+    sw_path = ROOT / "sw.js"
+    if not sw_path.is_file():
+        rep.err("pwa: sw.js missing")
+    else:
+        sw = sw_path.read_text(encoding="utf-8")
+        for need in ("harupick-pwa-v1", "addEventListener('install'", "addEventListener('activate'",
+                     "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
+                     "skipWaiting()", "clients.claim()", "offlinePage()"):
+            if need not in sw:
+                rep.err(f"pwa: sw.js missing: {need}")
+        i_fetch = sw.find("fetch(req)")
+        i_cache = sw.find("caches.match(req)")
+        if i_fetch == -1 or i_cache == -1 or i_fetch > i_cache:
+            rep.err("pwa: sw.js must be network-first (fetch(req) before caches.match(req))")
+        if "cache.addAll" not in sw and "cache.put" not in sw:
+            rep.err("pwa: sw.js never stores a response in Cache Storage")
+    # index.html — head 메타 + SW 등록 + beforeinstallprompt + 메뉴 행
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    head_m = re.search(r"<head>(.*?)</head>", idx, re.S)
+    head = head_m.group(1) if head_m else ""
+    for need in ('<link rel="manifest" href="/manifest.json">',
+                 '<meta name="theme-color" content="#141414">',
+                 '<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">'):
+        if need not in head:
+            rep.err(f"pwa: index.html <head> missing: {need}")
+    if idx.count('name="theme-color"') != 1:
+        rep.err(f"pwa: index.html must carry exactly one theme-color meta (found {idx.count('name=\"theme-color\"')})")
+    for need in ("navigator.serviceWorker.register('/sw.js')",
+                 '"beforeinstallprompt"', "display-mode: standalone",
+                 'id="menuInstallBtn"', 'id="menuInstallLi"', 'data-menu-install',
+                 '>앱으로 설치하기</span>', "공유 → 홈 화면에 추가", "appinstalled", "userChoice"):
+        if need not in idx:
+            rep.err(f"pwa: index.html missing: {need}")
+    mm = re.search(r'<div class="modal" id="menuModal".*?(?=<!-- v15\.1: 카테고리 시트)', idx, re.S)
+    if not mm:
+        rep.err("pwa: #menuModal block not found for install row check")
+    else:
+        mm_html = mm.group(0)
+        if 'id="menuInstallBtn"' not in mm_html:
+            rep.err("pwa: #menuModal '하루픽 소식 · 문의' section missing '앱으로 설치하기' row")
+        elif mm_html.find('id="menuViewModeBtn"') > mm_html.find('id="menuInstallBtn"'):
+            rep.err("pwa: '앱으로 설치하기' row must come after 'PC 버전으로 보기' in #menuModal")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v1) · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+
+
 def main() -> int:
     rep = Report()
     try:
@@ -1796,6 +1917,7 @@ def main() -> int:
         return 1
     check_products(rep, data)
     check_site(rep, data)
+    check_pwa(rep)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")
