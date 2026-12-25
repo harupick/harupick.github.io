@@ -633,15 +633,15 @@
     /* 스와이프 시작 시 66장 확장(사용자 입력 직후 레이아웃 변화는 CLS 집계 제외) */
     track.addEventListener("pointerdown", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
     track.addEventListener("touchstart", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
-    /* 히어로가 화면 밖으로 나가면 조용히 66장 확장 (보이는 영역 레이아웃 변화 0) */
+    /* 히어로가 화면 위로 완전히 지나가면(스크롤 후) 조용히 66장 확장 — 보이는 영역 레이아웃 변화 0 */
     const heroSec = $("#heroSection");
-    if(heroSec && "IntersectionObserver" in window){
-      try {
-        const io = new IntersectionObserver(entries => {
-          if(entries[0] && !entries[0].isIntersecting) heroExpand();
-        }, { threshold: 0 });
-        io.observe(heroSec);
-      } catch(e){}
+    if(heroSec){
+      const heroOutCheck = () => {
+        if(heroExpanded) return;
+        const hr = heroSec.getBoundingClientRect();
+        if(hr.bottom < 10) heroExpand();
+      };
+      window.addEventListener("scroll", heroOutCheck, { passive: true });
     }
     let lastW = track.clientWidth;
     const realign = () => {
