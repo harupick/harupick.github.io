@@ -3950,6 +3950,7 @@ html[data-theme="dark"][data-season="xmas"] .v13-hero-band .v12-actions .v12-all
 html[data-theme="dark"] .site-head { background: rgba(14,14,16,.97); }
 
 
+
 /* ============================================================================
    v25.2 — 15초 자동 넘김 · 2px 진행 바 · 일시정지 · A|B VS 실사진 · 한줄 결론
            · 컴팩트 슬림화(PC 솔로 ~360-390px / 모바일 1화면) · A/B 배지 · 아쉬운 점 2줄
@@ -4008,12 +4009,12 @@ html[data-theme="dark"] .hero-pause:hover { background: #1E1E22; border-color: v
   padding: 5px 5px 0;
 }
 .hero-vs-img {
-  flex: 1 1 auto; width: 100%; aspect-ratio: 4 / 3; min-height: 0;
-  display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 8px;
+  position: relative; flex: 1 1 auto; width: 100%; aspect-ratio: 4 / 3; min-height: 0;
+  overflow: hidden; border-radius: 8px;
 }
 @media (min-width: 760px) { .hero-vs-img { aspect-ratio: auto; } }
 .hero-media.hero-vs .hero-vs-img img {
-  position: static; width: 100%; height: 100%; object-fit: contain; display: block;
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block;
 }
 .hero-vs-cap {
   flex: 0 0 auto; display: flex; align-items: center; gap: 5px; min-width: 0;
