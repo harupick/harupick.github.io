@@ -24291,7 +24291,8 @@
     if(u && u.textContent.trim()) return u.textContent.trim().replace(/\s*\([^)]*\)\s*$/, "");
     const meta = c.querySelector(".p-meta");
     if(!meta) return "—";
-    const parts = meta.textContent.split("·").map(s => s.trim()).filter(Boolean)
+    /* 구분자는 앞뒤 공백이 있는 " · " 만 — "의자·좌식용"·"33.1㎡(원룸·작은 거실)" 같은 토큰 내부 가운뎃점은 보존 */
+    const parts = meta.textContent.split(/\s+·\s+/).map(s => s.trim()).filter(Boolean)
       .filter(s => !/^리뷰\s/.test(s) && !/^\d+\/\d+\s*기준$/.test(s) && s.indexOf("가격 변동") === -1 && s.indexOf("로켓배송") === -1);
     return parts.slice(0, 3).join(" · ") || "—";
   }
