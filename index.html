@@ -7559,17 +7559,17 @@
 
   /* 5) 3초 맞춤 픽 체험 모달 (#finderTryModal) — 실제 217종 실시간 필터 */
   .fty-sheet { max-width: 620px; padding: 0; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden; }
-  .fty-head { padding: 20px 56px 13px 20px; border-bottom: 1px solid var(--line); background: var(--surface); }
+  .fty-head { padding: 16px 56px 10px 20px; border-bottom: 1px solid var(--line); background: var(--surface); }
   .fty-kicker { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent-ink); }
   .fty-title { margin: 3px 0 0; font-size: 21px; font-weight: 800; letter-spacing: -.035em; color: var(--ink); }
   .fty-sub { margin: 5px 0 0; font-size: 12px; line-height: 1.55; color: var(--sub); }
   .fty-bars { display: flex; gap: 4px; margin-top: 12px; }
   .fty-bars i { flex: 1 1 0; height: 3px; border-radius: 2px; background: var(--line); }
   .fty-bars i.on { background: var(--ink); }
-  .fty-body { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 15px 20px 20px; }
+  .fty-body { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 12px 20px 14px; }
   .fty-step { display: none; }
   .fty-step.active { display: block; }
-  .fty-q { display: flex; align-items: baseline; gap: 8px; margin: 0 0 12px; font-size: 16px; font-weight: 800; letter-spacing: -.03em; line-height: 1.35; color: var(--ink); }
+  .fty-q { display: flex; align-items: baseline; gap: 8px; margin: 0 0 9px; font-size: 16px; font-weight: 800; letter-spacing: -.03em; line-height: 1.35; color: var(--ink); }
   .fty-q .fty-num { flex: 0 0 auto; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
   .fty-q small { font-size: 11.5px; font-weight: 600; color: var(--sub); letter-spacing: -.01em; }
   .fty-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
@@ -7590,10 +7590,10 @@
   .fty-next { height: 42px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 8px; background: var(--ink); color: #fff; font-family: inherit; font-size: 12.5px; font-weight: 800; }
   html[data-theme="dark"] .fty-next { color: #0E0E10; }
   .fty-next:hover { opacity: .9; }
-  .fty-result-note { margin: 0 0 10px; font-size: 12px; line-height: 1.55; color: var(--sub); }
+  .fty-result-note { margin: 0 0 8px; font-size: 12px; line-height: 1.55; color: var(--sub); }
   .fty-result-note b { color: var(--ink); font-weight: 800; }
-  .fty-results { display: flex; flex-direction: column; gap: 8px; }
-  .fty-card { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 12px; align-items: start; width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font-family: inherit; text-align: left; cursor: pointer; transition: border-color .15s, background .15s; }
+  .fty-results { display: flex; flex-direction: column; gap: 6px; }
+  .fty-card { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 11px; align-items: start; width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font-family: inherit; text-align: left; cursor: pointer; transition: border-color .15s, background .15s; }
   .fty-card:hover { border-color: var(--ink); }
   .fty-card:active { transform: scale(.995); }
   .fty-card-thumb { position: relative; display: block; width: 74px; height: 74px; border-radius: 9px; overflow: hidden; background: #F2F2EF; }
@@ -7605,19 +7605,19 @@
   .fty-card-price b { font-size: 16px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
   .fty-card-rev { font-size: 11px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .fty-card-flag { display: inline-flex; align-items: center; height: 18px; padding: 0 6px; border-radius: 4px; background: var(--accent-soft); color: var(--accent-ink); font-size: 10px; font-weight: 800; white-space: nowrap; }
-  .fty-card-line { display: block; margin: 1px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--sub); overflow-wrap: anywhere; }
+  .fty-card-line { display: block; margin: 1px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--sub); overflow-wrap: anywhere; }
   .fty-card-line b { display: inline-block; margin-right: 5px; padding: 1px 5px; border-radius: 3px; font-size: 10px; font-weight: 800; letter-spacing: .01em; vertical-align: 1px; }
   .fty-reason b { background: var(--accent-soft); color: var(--accent-ink); }
   .fty-weak b { background: #FAF6EE; color: #7A4A1E; border: 1px solid #EFE6D6; }
   html[data-theme="dark"] .fty-weak b { background: #201A12; color: #E5B98A; border-color: #3A2E1E; }
   .fty-weak { color: #7A4A1E; }
   html[data-theme="dark"] .fty-weak { color: #E5B98A; }
-  .fty-result-actions { display: flex; flex-direction: column; gap: 7px; margin-top: 14px; }
-  .fty-all-link { height: 46px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 8px; background: var(--ink); color: #fff; font-family: inherit; font-size: 13px; font-weight: 800; letter-spacing: -.02em; }
+  .fty-result-actions { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+  .fty-all-link { height: 44px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 8px; background: var(--ink); color: #fff; font-family: inherit; font-size: 13px; font-weight: 800; letter-spacing: -.02em; }
   html[data-theme="dark"] .fty-all-link { color: #0E0E10; }
   .fty-all-link:hover { opacity: .9; }
   .fty-all-link[hidden] { display: none; }
-  .fty-retry { height: 42px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--sub); font-family: inherit; font-size: 12.5px; font-weight: 700; }
+  .fty-retry { height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--sub); font-family: inherit; font-size: 12.5px; font-weight: 700; }
   .fty-retry:hover { border-color: var(--ink); color: var(--ink); }
   @media (max-width: 380px) {
     .fty-head { padding: 16px 50px 11px 14px; }
