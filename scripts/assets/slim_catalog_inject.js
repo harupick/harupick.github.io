@@ -283,8 +283,8 @@
         if(typeof qsRender === "function") qsRender();
         var allLoaded = loaded.size >= shelves.length;
         if(typeof renderHero === "function"){
-          var trk = $("#heroTrack");
-          if(allLoaded || !trk || trk.querySelectorAll(".hero-slide").length <= 1) renderHero();
+          /* v25 CLS: renderHero 는 확장(heroExpanded) 전에는 정적 슬라이드를 유지한다 */
+          renderHero();
         }
         if(allLoaded && typeof initV11Deal === "function") initV11Deal();
       } catch(err) {

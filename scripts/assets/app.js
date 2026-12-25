@@ -423,6 +423,9 @@
   let heroIso = null;
   let heroTodayIdx = 0;
   let heroActiveIdx = 0;
+  /* v25 CLS: 첫 화면에서는 build.py 정적 슬라이드 1장만 두고, 사용자가 캐러셀을 조작하거나
+     히어로가 화면 밖으로 나간 뒤에만 66장 전체를 렌더한다(슬라이드 높이 차이로 인한 CLS 0). */
+  let heroExpanded = false;
   function heroPriceText(c){
     const el = c.querySelector(".p-price");
     let t = el ? el.textContent.trim() : "";
@@ -555,6 +558,14 @@
     if(kicker) kicker.textContent = info.label + " · 하루픽 셀렉션";
     const n = HERO_PAIRS.length;
     if(!n){ heroEl.classList.add("hidden"); return null; }
+    if(!heroExpanded){
+      /* 정적 오늘 슬라이드가 있으면 그대로 유지 — 첫 진입 화면 떨림 방지 */
+      const trk0 = $("#heroTrack");
+      if(trk0 && trk0.querySelector(".hero-slide.is-today")){
+        heroEl.classList.remove("hidden");
+        return null;
+      }
+    }
     const todayIdx = ((info.dayNum % n) + n) % n;
     /* 오늘의 맞대결이 항상 슬라이드 0(맨앞) — 오늘 → 어제 → 그제 → … 순, 품절/삭제 상품 쌍은 자동 건너뛰기 */
     const order = HERO_PAIRS.map((p, i) => HERO_PAIRS[(todayIdx - i + n) % n]).filter(heroPairOk);
@@ -589,6 +600,14 @@
     heroScrollTo(0, false);
     return pair;
   }
+  function heroExpand(){
+    if(heroExpanded) return false;
+    const trk = $("#heroTrack");
+    if(!trk) return false;
+    heroExpanded = true;
+    renderHero();
+    return true;
+  }
   (function initHeroCarousel(){
     const track = $("#heroTrack");
     if(!track) return;
@@ -601,15 +620,29 @@
     if(dots) dots.addEventListener("click", e => {
       const b = e.target.closest("[data-hero-go]");
       if(!b) return;
+      heroExpand();
       heroScrollTo(Number(b.dataset.heroGo), true);
     });
     const prev = $("#heroPrev"), next = $("#heroNext");
-    if(prev) prev.addEventListener("click", () => heroScrollTo(heroActiveIdx - 1, true));
-    if(next) next.addEventListener("click", () => heroScrollTo(heroActiveIdx + 1, true));
+    if(prev) prev.addEventListener("click", () => { heroExpand(); heroScrollTo(heroActiveIdx - 1, true); });
+    if(next) next.addEventListener("click", () => { heroExpand(); heroScrollTo(heroActiveIdx + 1, true); });
     track.addEventListener("keydown", e => {
-      if(e.key === "ArrowRight"){ e.preventDefault(); heroScrollTo(heroActiveIdx + 1, true); }
-      else if(e.key === "ArrowLeft"){ e.preventDefault(); heroScrollTo(heroActiveIdx - 1, true); }
+      if(e.key === "ArrowRight"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx + 1, true); }
+      else if(e.key === "ArrowLeft"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx - 1, true); }
     });
+    /* 스와이프 시작 시 66장 확장(사용자 입력 직후 레이아웃 변화는 CLS 집계 제외) */
+    track.addEventListener("pointerdown", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
+    track.addEventListener("touchstart", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
+    /* 히어로가 화면 밖으로 나가면 조용히 66장 확장 (보이는 영역 레이아웃 변화 0) */
+    const heroSec = $("#heroSection");
+    if(heroSec && "IntersectionObserver" in window){
+      try {
+        const io = new IntersectionObserver(entries => {
+          if(entries[0] && !entries[0].isIntersecting) heroExpand();
+        }, { threshold: 0 });
+        io.observe(heroSec);
+      } catch(e){}
+    }
     let lastW = track.clientWidth;
     const realign = () => {
       const w = track.clientWidth;
@@ -621,7 +654,7 @@
     window.addEventListener("resize", realign);
     if(window.ResizeObserver) new ResizeObserver(realign).observe(track);
   })();
-  window.hpHero = { pairs: HERO_PAIRS, available: () => HERO_PAIRS.filter(heroPairOk), render: renderHero, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
+  window.hpHero = { pairs: HERO_PAIRS, available: () => HERO_PAIRS.filter(heroPairOk), render: renderHero, expand: heroExpand, expanded: () => heroExpanded, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
 
   /* ---------- v15.1: 카테고리 시트(#catSheet) — 상황 4칩 + 분야별 2열 타일 (실카운트 = DOM data-cat/data-sit 실시간 계산) ---------- */
   function countBySit(key){
@@ -683,6 +716,8 @@
     });
     const savedCards = cards.filter(c => isSaved(c.dataset.id));
     savedCnt.textContent = savedCards.length;
+    savedNavBtn.setAttribute("aria-label", "찜한 상품 " + savedCards.length + "개");
+    savedNavBtn.setAttribute("title", "찜한 상품 " + savedCards.length + "개");
     savedNavBtn.classList.toggle("has-saved", savedCards.length > 0);
 
     if(savedCards.length === 0){
