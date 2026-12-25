@@ -1804,9 +1804,8 @@ def hero_pool(data: dict) -> list[dict]:
             "fitB": HERO_FIT_SHORT.get(b["id"]) or hero_fit_phrase(b.get("fit") or ""),
             "verdict": hero_verdict(a, b),
         })
-    if pool:
-        idx = kst_today()["dayNum"] % len(pool)
-        pool = pool[-idx:] + pool[:-idx] if idx else pool
+    # v25.3: 풀 회전 제거 — 오늘의 쌍은 호출부에서 pool[dayNum % n] 로 고른다.
+    #        (회전 + dayNum % n 이중 적용 시 매일 같은 old[0] 쌍만 나오던 버그 수정)
     return pool
 
 
@@ -1816,7 +1815,9 @@ def kst_today() -> dict:
     y, mo, d = kst_now.tm_year, kst_now.tm_mon, kst_now.tm_mday
     import datetime
     day_num = (datetime.date(y, mo, d) - datetime.date(1970, 1, 1)).days
-    return {"iso": f"{y:04d}-{mo:02d}-{d:02d}", "dayNum": day_num}
+    wd = "월화수목금토일"[datetime.date(y, mo, d).weekday()]
+    return {"iso": f"{y:04d}-{mo:02d}-{d:02d}", "dayNum": day_num,
+            "label": f"{mo}월 {d}일 ({wd})"}
 
 
 _HERO_CHECK_SVG = ('<svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
@@ -2000,6 +2001,9 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
     date = data.get("updatedAt") or ""
     html = re.sub(r"<!--BUILD:DATE-->.*?<!--/BUILD:DATE-->", lambda m: f"<!--BUILD:DATE-->{esc_text(date)}<!--/BUILD:DATE-->", html, flags=re.S)
     html = render_hero_blocks(html, data)
+    # v25.3: 날짜 kicker(#v12Today) 도 build 시점 KST 날짜로 갱신(정적 텍스트 stale 방지)
+    if "<!-- BUILD:TODAY_START -->" in html:
+        html = replace_block(html, "TODAY", f'        <p class="v12-kicker" id="v12Today">{esc_text(kst_today()["label"])} · 하루픽 셀렉션</p>')
     # v24: #hpSlimMeta JSON + 해시 자산 링크
     metas = SLIM_META_RE.findall(html)
     if len(metas) != 1:
@@ -2170,6 +2174,10 @@ def apply_detail_page(src: str, p: dict | None) -> str:
                     continue
                 repl = f'{indent}<!-- BUILD:{name}_START -->\n{indent}<!-- BUILD:{name}_END -->\n'
                 src = src[: m.start()] + repl + src[m.end():]
+    src = src.replace(
+        "이 포스팅은 쿠팡 파트너스 활동의 일환으로",
+        "이 포스팅은 쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로",
+    )
     src = src.replace(
         "쿠팡 파트너스 활동으로 링크 구매 시",
         "쿠팡 파트너스·토스쇼핑 쉐어링크 활동으로 링크 구매 시",
