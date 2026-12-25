@@ -3772,22 +3772,22 @@
 
   /* ============ v15.1: 전체 메뉴 허브(#menuModal) + 카테고리 시트(#catSheet) ============ */
   /* 전체 메뉴 = 도구 · 안내 · 소식 허브 (카테고리 목록 0 — 분야별 상품은 하단 바 '카테고리' #catSheet 전담) */
-  .menu-sheet { max-width: 560px; padding: 22px 0 14px; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden; }
-  .menu-head { padding: 0 20px 12px; }
+  .menu-sheet { max-width: 560px; padding: 16px 0 12px; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden; }
+  .menu-head { padding: 0 20px 10px; }
   .menu-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: var(--sub); }
   .menu-head h2 { margin: 3px 0 0; font-size: 20px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); }
   .menu-head p { margin: 5px 0 0; font-size: 12px; line-height: 1.55; color: var(--sub); }
   .menu-head p b { color: var(--ink); font-weight: 800; }
   .menu-body { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 2px 16px; border-top: 1px solid var(--line); }
-  .menu-group { padding: 14px 0 8px; }
+  .menu-group { padding: 10px 0 6px; }
   .menu-group + .menu-group { border-top: 1px solid var(--line); }
-  .menu-ghead { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0 2px 9px; }
+  .menu-ghead { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0 2px 7px; }
   .menu-ghead h3 { margin: 0; font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
   .menu-ghead span { font-size: 11px; font-weight: 600; color: var(--sub); }
   .menu-tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .menu-tool { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 11px 12px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-family: inherit; text-align: left; text-decoration: none; cursor: pointer; transition: border-color .15s, background .15s; }
+  .menu-tool { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 9px 12px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-family: inherit; text-align: left; text-decoration: none; cursor: pointer; transition: border-color .15s, background .15s; }
   .menu-tool:hover { border-color: var(--ink); background: var(--canvas); }
-  .menu-tool .mt-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .menu-tool .mt-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
   .menu-tool .mt-ico { width: 34px; height: 34px; border-radius: 8px; background: var(--canvas); display: grid; place-items: center; color: var(--ink); }
   .menu-tool .mt-ico svg { width: 18px; height: 18px; display: block; }
   .menu-tool .mt-arrow { font-size: 12px; color: var(--muted); line-height: 1; }
@@ -3800,7 +3800,7 @@
   .menu-row .mr-name { flex: 0 1 auto; min-width: 0; }
   .menu-row .mr-desc { margin-left: auto; font-size: 10.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
   .menu-row .mr-arrow { flex: 0 0 auto; font-size: 12px; color: var(--muted); }
-  .menu-note { padding: 10px 20px 0; margin: 0; font-size: 11px; color: var(--muted); line-height: 1.6; }
+  .menu-note { padding: 8px 20px 0; margin: 0; font-size: 11px; color: var(--muted); line-height: 1.6; }
 
   /* 카테고리 시트 (#catSheet) — 하단 바 '카테고리' 전용 쇼핑 탐색 시트 */
   .cat-sheet { max-width: 560px; padding: 0; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden; }
