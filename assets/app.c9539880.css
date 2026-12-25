@@ -3954,6 +3954,7 @@ html[data-theme="dark"] .site-head { background: rgba(14,14,16,.97); }
 
 
 
+
 /* ============================================================================
    v25.2 — 15초 자동 넘김 · 2px 진행 바 · 일시정지 · A|B VS 실사진 · 한줄 결론
            · 컴팩트 슬림화(PC 솔로 ~360-390px / 모바일 1화면) · A/B 배지 · 아쉬운 점 2줄
@@ -4208,19 +4209,20 @@ html.font-lg .hero-cons .hd-con { font-size: 12px; }
 }
 
 /* 10) v25.2 높이 예약 — 61장 전수 실측 최대 자연높이 (CLS 0 · 들썩임 0) */
-@media (max-width: 520px) { #heroTrack { min-height: 704px; } html.font-lg #heroTrack { min-height: 792px; } }
-@media (min-width: 521px) and (max-width: 640px) { #heroTrack { min-height: 744px; } html.font-lg #heroTrack { min-height: 812px; } }
-@media (min-width: 641px) and (max-width: 759px) { #heroTrack { min-height: 764px; } html.font-lg #heroTrack { min-height: 858px; } }
+@media (max-width: 430px) { #heroTrack { min-height: 632px; } html.font-lg #heroTrack { min-height: 756px; } }
+@media (min-width: 431px) and (max-width: 520px) { #heroTrack { min-height: 670px; } html.font-lg #heroTrack { min-height: 740px; } }
+@media (min-width: 521px) and (max-width: 640px) { #heroTrack { min-height: 710px; } html.font-lg #heroTrack { min-height: 780px; } }
+@media (min-width: 641px) and (max-width: 759px) { #heroTrack { min-height: 732px; } html.font-lg #heroTrack { min-height: 824px; } }
 @media (min-width: 760px) and (max-width: 959px) { #heroTrack { min-height: 794px; } html.font-lg #heroTrack { min-height: 832px; } }
 @media (min-width: 960px) {
-  #heroTrack { min-height: 484px; }
-  html.font-lg #heroTrack { min-height: 700px; }
+  #heroTrack { min-height: 474px; }
+  html.font-lg #heroTrack { min-height: 690px; }
   .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 330px; }
   html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 334px; }
 }
 @media (min-width: 1100px) {
-  #heroTrack { min-height: 444px; }
-  html.font-lg #heroTrack { min-height: 556px; }
+  #heroTrack { min-height: 434px; }
+  html.font-lg #heroTrack { min-height: 546px; }
   .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 330px; }
   html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 334px; }
 }
