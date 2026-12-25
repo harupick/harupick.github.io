@@ -14,9 +14,9 @@
       "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
       "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
     ],
-    "count": 12
+    "count": 23
   },
-  "count": 12,
+  "count": 23,
   "order": [
     "lintremover-philips-gc026",
     "nosetrimmer-panasonic-ergn30",
@@ -29,7 +29,18 @@
     "kettle-kitchenart-kk750hf",
     "waterflosser-philips-hx3826",
     "toothbrushsterilizer-hanssem-hs600",
-    "iron-shinil-sei-gy58a"
+    "iron-shinil-sei-gy58a",
+    "lintremover-deluce-sflt303",
+    "lintremover-blauwpungt-blplr101",
+    "iron-tefal-fv2839k0",
+    "ricecooker-calobowl-cream",
+    "chopper-wireless-czh105",
+    "hairstyler-yesbeauty-yb3000",
+    "shaverhead-philips-sh50",
+    "brushhead-philips-c2-4p-2",
+    "doorlock-evernet-en250n",
+    "beautydevice-clo-medisonic",
+    "shaverclean-braun-ccr-6"
   ],
   "items": [
     {
@@ -740,6 +751,651 @@
       ],
       "productId": "80104555",
       "itemId": "256389991"
+    },
+    {
+      "id": "lintremover-deluce-sflt303",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "델루체 보풀제거기, 화이트, SF-LT303",
+      "brand": "델루체",
+      "price": 10900,
+      "priceText": "10,900원",
+      "unitPrice": "SF-LT303 · 화이트 · 1개",
+      "reviews": 12349,
+      "fit": "겨울 니트와 코트에 붙은 보풀을 날을 대고 밀어 떼는 델루체 SF-LT303 보풀제거기예요.",
+      "con": "단점: 유선형이라 콘센트 가까이에서만 쓰고 두꺼운 보풀은 반복 필요 · 패스: 충전식 무선을 원하면",
+      "link": "https://link.coupang.com/a/jLb3Os0L4C",
+      "img": "img/lintremover-deluce-sflt303.jpg",
+      "imgUrl": "https://harupick.github.io/img/lintremover-deluce-sflt303.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "보풀제거기",
+        "SF-LT303",
+        "유선"
+      ],
+      "band": "low",
+      "search": "델루체 보풀제거기 SF-LT303 화이트",
+      "meta": "리뷰 12,349개 · SF-LT303 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "델루체 SF-LT303 보풀제거기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLb3Os0L4C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6398027106",
+      "itemId": "13669566244"
+    },
+    {
+      "id": "lintremover-blauwpungt-blplr101",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "블라우풍트 무선 충전식 6중날 대용량 보풀제거기, BLP-LR101, 혼합색상",
+      "brand": "블라우풍트",
+      "price": 15900,
+      "priceText": "15,900원",
+      "unitPrice": "6중날 · 무선 충전식",
+      "reviews": 1873,
+      "fit": "충전해서 선 없이 쓰는 6중날 보풀제거기로, 니트와 소파, 커튼의 보풀을 한 번에 훑어요.",
+      "con": "단점: 충전이 필요하고 아주 두꺼운 보풀은 반복해야 함 · 패스: 저렴한 유선형을 원하면",
+      "link": "https://link.coupang.com/a/jLb47n22CG",
+      "img": "img/lintremover-blauwpungt-blplr101.jpg",
+      "imgUrl": "https://harupick.github.io/img/lintremover-blauwpungt-blplr101.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "보풀제거기",
+        "6중날",
+        "무선"
+      ],
+      "band": "low",
+      "search": "블라우풍트 무선 충전식 6중날 보풀제거기 BLP-LR101",
+      "meta": "리뷰 1,873개 · 6중날 · 무선 충전식 · 로켓배송 · 12/25 기준",
+      "imgAlt": "블라우풍트 BLP-LR101 무선 보풀제거기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLb47n22CG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7699345653",
+      "itemId": "20610022031"
+    },
+    {
+      "id": "iron-tefal-fv2839k0",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "테팔 익스프레스 스팀다리미, FV2839K0, 화이트 + 블루",
+      "brand": "테팔",
+      "price": 37560,
+      "priceText": "37,560원",
+      "unitPrice": "FV2839K0 · 화이트+블루",
+      "reviews": 1554,
+      "fit": "셔츠와 면바지의 주름을 스팀으로 펴는 테팔 익스프레스 스팀다리미 FV2839K0이에요.",
+      "con": "단점: 유선형이라 다림판을 함께 써야 함 · 패스: 코드리스 핸디 스티머를 원하면",
+      "link": "https://link.coupang.com/a/jLb7i6gmzs",
+      "img": "img/iron-tefal-fv2839k0.jpg",
+      "imgUrl": "https://harupick.github.io/img/iron-tefal-fv2839k0.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스팀다리미",
+        "FV2839K0",
+        "테팔"
+      ],
+      "band": "mid",
+      "search": "테팔 익스프레스 스팀다리미 FV2839K0",
+      "meta": "리뷰 1,554개 · FV2839K0 · 화이트+블루 · 로켓배송 · 12/25 기준",
+      "imgAlt": "테팔 FV2839K0 스팀다리미",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLb7i6gmzs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6100213284",
+      "itemId": "11426407572"
+    },
+    {
+      "id": "ricecooker-calobowl-cream",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "칼로볼 전자레인지 저당밥솥 자취생 저칼로리 밥솥, 크림, 1개",
+      "brand": "칼로볼",
+      "price": 43300,
+      "priceText": "43,300원",
+      "unitPrice": "크림 · 1개",
+      "reviews": 2630,
+      "fit": "전자레인지에 넣고 돌려 담백한 저당 밥을 만드는 칼로볼 저당밥솥이에요.",
+      "con": "단점: 전자레인지 조리라 일반 밥솥 같은 찰기가 덜함 · 패스: 일반 전기밥솥을 원하면",
+      "link": "https://link.coupang.com/a/jLb8CXmrqS",
+      "img": "img/ricecooker-calobowl-cream.jpg",
+      "imgUrl": "https://harupick.github.io/img/ricecooker-calobowl-cream.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "저당밥솥",
+        "전자레인지",
+        "칼로볼"
+      ],
+      "band": "mid",
+      "search": "칼로볼 전자레인지 저당밥솥 크림",
+      "meta": "리뷰 2,630개 · 크림 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "칼로볼 저당밥솥 크림",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLb8CXmrqS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7503367956",
+      "itemId": "29191144876"
+    },
+    {
+      "id": "chopper-wireless-czh105",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "마늘다지기 무선 전동 멀티 다지기 야채, CZH-105, 300ml",
+      "brand": "CZH",
+      "price": 17800,
+      "priceText": "17,800원",
+      "unitPrice": "CZH-105 · 300ml",
+      "reviews": 1536,
+      "fit": "마늘과 양파, 고추를 손칼 없이 버튼 한 번으로 다지는 무선 전동 다지기예요.",
+      "con": "단점: 300ml 소용량이라 대량 장아찌용은 부족 · 패스: 1L 이상 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLcapvDyX7",
+      "img": "img/chopper-wireless-czh105.jpg",
+      "imgUrl": "https://harupick.github.io/img/chopper-wireless-czh105.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "다지기",
+        "무선",
+        "300ml"
+      ],
+      "band": "low",
+      "search": "마늘다지기 무선 전동 멀티 다지기 CZH-105 300ml",
+      "meta": "리뷰 1,536개 · CZH-105 · 300ml · 로켓배송 · 12/25 기준",
+      "imgAlt": "무선 전동 멀티 다지기 CZH-105",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcapvDyX7",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9185427348",
+      "itemId": "28712797952"
+    },
+    {
+      "id": "hairstyler-yesbeauty-yb3000",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "예스뷰티 가정용 매직기 긴머리용, YB-3000",
+      "brand": "예스뷰티",
+      "price": 31210,
+      "priceText": "31,210원",
+      "unitPrice": "YB-3000 · 긴머리용",
+      "reviews": 1253,
+      "fit": "집에서 머리를 말거나 펴는 예스뷰티 가정용 매직기 긴머리용 YB-3000이에요.",
+      "con": "단점: 유선형이고 열판 온도 조절 폭이 넓지 않음 · 패스: 무선·저온 모델을 원하면",
+      "link": "https://link.coupang.com/a/jLcdhQnqJU",
+      "img": "img/hairstyler-yesbeauty-yb3000.jpg",
+      "imgUrl": "https://harupick.github.io/img/hairstyler-yesbeauty-yb3000.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "매직기",
+        "고데기",
+        "YB-3000"
+      ],
+      "band": "mid",
+      "search": "예스뷰티 가정용 매직기 긴머리용 YB-3000",
+      "meta": "리뷰 1,253개 · YB-3000 · 긴머리용 · 로켓배송 · 12/25 기준",
+      "imgAlt": "예스뷰티 YB-3000 매직기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcdhQnqJU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "257669005",
+      "itemId": "808470451"
+    },
+    {
+      "id": "shaverhead-philips-sh50",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 면도기 시리즈 5000 쉐이빙 헤드 교체용 면도기날, SH50, 혼합 색상, 1개",
+      "brand": "필립스",
+      "price": 32000,
+      "priceText": "32,000원",
+      "unitPrice": "SH50 · 교체용 1개",
+      "reviews": 3339,
+      "fit": "필립스 시리즈 5000 면도기의 날을 새로 갈아 끼우는 SH50 교체용 헤드예요.",
+      "con": "단점: 시리즈 5000 전용이라 다른 기종엔 안 맞음 · 패스: 면도기 본체를 원하면",
+      "link": "https://link.coupang.com/a/jLceszpyKq",
+      "img": "img/shaverhead-philips-sh50.jpg",
+      "imgUrl": "https://harupick.github.io/img/shaverhead-philips-sh50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "면도기날",
+        "SH50",
+        "필립스"
+      ],
+      "band": "mid",
+      "search": "필립스 시리즈 5000 교체용 면도기날 SH50",
+      "meta": "리뷰 3,339개 · SH50 · 교체용 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 SH50 교체용 면도기날",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLceszpyKq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1291560738",
+      "itemId": "2302738382"
+    },
+    {
+      "id": "brushhead-philips-c2-4p-2",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 C2 옵티멀 칫솔모 화이트 4p, HX9024/14, 2개",
+      "brand": "필립스",
+      "price": 58710,
+      "priceText": "58,710원",
+      "unitPrice": "4p × 2개 · 1개당 29,355원",
+      "reviews": 8183,
+      "fit": "필립스 소닉케어 칫솔에 갈아 끼우는 C2 옵티멀 칫솔모 화이트 4p 2개 묶음이에요.",
+      "con": "단점: 필립스 소닉케어 전용이라 다른 칫솔엔 안 맞음 · 패스: 호환 칫솔모를 원하면",
+      "link": "https://link.coupang.com/a/jLfkMaqxdQ",
+      "img": "img/brushhead-philips-c2-4p-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/brushhead-philips-c2-4p-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔모",
+        "필립스",
+        "4p×2"
+      ],
+      "band": "mid",
+      "search": "필립스 C2 옵티멀 칫솔모 4p 2개",
+      "meta": "리뷰 8,183개 · 4p × 2개 · 1개당 29,355원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "필립스 C2 옵티멀 칫솔모",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfkMaqxdQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "179543416",
+      "itemId": "29125707078"
+    },
+    {
+      "id": "doorlock-evernet-en250n",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "에버넷 보조키형 도어락 번호전용, EN250-N, 고객직접설치",
+      "brand": "에버넷",
+      "price": 44800,
+      "priceText": "44,800원",
+      "unitPrice": "1개 · EN250-N",
+      "reviews": 1186,
+      "fit": "현관문에 번호로 여는 에버넷 보조키형 도어락 EN250-N이에요.",
+      "con": "단점: 셀프 설치라 문 두께·구멍 위치를 확인해야 함 · 패스: 설치 서비스 포함을 원하면",
+      "link": "https://link.coupang.com/a/jLflsfYOgS",
+      "img": "img/doorlock-evernet-en250n.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorlock-evernet-en250n.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "도어락",
+        "에버넷",
+        "번호전용"
+      ],
+      "band": "mid",
+      "search": "에버넷 보조키형 도어락 EN250-N 번호전용",
+      "meta": "리뷰 1,186개 · 1개 · EN250-N · 로켓배송 · 12/25 기준",
+      "imgAlt": "에버넷 보조키형 도어락",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLflsfYOgS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "42151113",
+      "itemId": "153042469"
+    },
+    {
+      "id": "beautydevice-clo-medisonic",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용, ZHX-CM01, 화이트",
+      "brand": "CLO",
+      "price": 61920,
+      "priceText": "61,920원",
+      "unitPrice": "1개 · ZHX-CM01",
+      "reviews": 1537,
+      "fit": "집에서 얼굴 고주파 케어를 하는 CLO 메디소닉 갈바닉 마사지기예요.",
+      "con": "단점: 꾸준히 써야 하고 효과는 개인차가 큼 · 패스: 저렴한 마사지기를 원하면",
+      "link": "https://link.coupang.com/a/jLfmkb8hki",
+      "img": "img/beautydevice-clo-medisonic.jpg",
+      "imgUrl": "https://harupick.github.io/img/beautydevice-clo-medisonic.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "갈바닉마사지기",
+        "뷰티디바이스",
+        "고주파"
+      ],
+      "band": "mid",
+      "search": "CLO 메디소닉 갈바닉 마사지기 고주파 피부관리기",
+      "meta": "리뷰 1,537개 · 1개 · ZHX-CM01 · 로켓배송 · 12/25 기준",
+      "imgAlt": "CLO 메디소닉 갈바닉 마사지기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfmkb8hki",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7881275663",
+      "itemId": "21554317633"
+    },
+    {
+      "id": "shaverclean-braun-ccr-6",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "BRAUN 클린 앤 리뉴 면도기 세정액 6개입, CCR, 1개",
+      "brand": "BRAUN",
+      "price": 35110,
+      "priceText": "35,110원",
+      "unitPrice": "6개입 · 1개당 35,110원",
+      "reviews": 41223,
+      "fit": "BRAUN 클린 앤 리뉴 세정 스테이션에 넣는 면도기 세정액 6개입이에요.",
+      "con": "단점: 클린 앤 리뉴 스테이션 전용이라 일반 면도기엔 필요 없음 · 패스: 물 세척 면도기를 원하면",
+      "link": "https://link.coupang.com/a/jLfmX1dUFU",
+      "img": "img/shaverclean-braun-ccr-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/shaverclean-braun-ccr-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "세정액",
+        "BRAUN",
+        "6개입"
+      ],
+      "band": "mid",
+      "search": "BRAUN 클린 앤 리뉴 면도기 세정액 6개입 CCR",
+      "meta": "리뷰 41,223개 · 6개입 · 1개당 35,110원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "BRAUN 클린 앤 리뉴 세정액 6개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfmX1dUFU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9711453016",
+      "itemId": "21555795641"
     }
   ]
 }

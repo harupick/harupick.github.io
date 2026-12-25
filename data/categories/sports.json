@@ -14,9 +14,9 @@
       "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
       "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
     ],
-    "count": 11
+    "count": 21
   },
-  "count": 11,
+  "count": 21,
   "order": [
     "facemask-blackyak-cool-3",
     "socks-puma-cushion-10sets",
@@ -28,7 +28,17 @@
     "golfball-volvik-v12-12",
     "sunglasses-oklanz-q320",
     "yogablock-daehan-eva-8",
-    "dumbbell-arif-octagon-18"
+    "dumbbell-arif-octagon-18",
+    "kneeguard-zamst-ek1-2",
+    "grip-spottler-dual-6",
+    "whistle-everlast-electronic",
+    "tennisball-head-champ-12",
+    "overgrip-spony-n1000-100",
+    "golfglove-avebive-pink-2",
+    "skateboard-perak-manchester",
+    "elbowpad-zerotohero-camo",
+    "belt-zerotohero-leather-pink",
+    "kneepad-zamst-jk2-2"
   ],
   "items": [
     {
@@ -673,6 +683,595 @@
       ],
       "productId": "177200988",
       "itemId": "3801341242"
+    },
+    {
+      "id": "kneeguard-zamst-ek1-2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "잠스트 EK-1 무릎보호대, 2개, 블랙",
+      "brand": "잠스트",
+      "price": 48800,
+      "priceText": "48,800원",
+      "unitPrice": "2개 · 1개당 24,400원",
+      "reviews": 4776,
+      "fit": "런닝과 스쿼트 때 무릎을 잡아 주는 잠스트 EK-1 무릎보호대 2개 세트예요.",
+      "con": "단점: 2개 세트라 한쪽만 필요하면 남음 · 패스: 1개를 원하면",
+      "link": "https://link.coupang.com/a/jLcLYqZqQS",
+      "img": "img/kneeguard-zamst-ek1-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/kneeguard-zamst-ek1-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무릎보호대",
+        "잠스트",
+        "2개"
+      ],
+      "band": "mid",
+      "search": "잠스트 EK-1 무릎보호대 2개 블랙",
+      "meta": "리뷰 4,776개 · 2개 · 1개당 24,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "잠스트 EK-1 무릎보호대 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcLYqZqQS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "94167476",
+      "itemId": "28393160892"
+    },
+    {
+      "id": "grip-spottler-dual-6",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "스포틀러 실리콘 듀얼 악력기, 그레이, 6개",
+      "brand": "스포틀러",
+      "price": 23620,
+      "priceText": "23,620원",
+      "unitPrice": "6개 · 1개당 3,937원",
+      "reviews": 1408,
+      "fit": "손아귀 힘을 기르는 스포틀러 실리콘 듀얼 악력기를 6개로 담은 구성이에요.",
+      "con": "단점: 강도 조절이 안 되는 실리콘형이라 힘 세기에 한계 · 패스: 강도 조절 악력기를 원하면",
+      "link": "https://link.coupang.com/a/jLcMU48Y5k",
+      "img": "img/grip-spottler-dual-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/grip-spottler-dual-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "악력기",
+        "실리콘",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "스포틀러 실리콘 듀얼 악력기 그레이 6개",
+      "meta": "리뷰 1,408개 · 6개 · 1개당 3,937원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스포틀러 실리콘 듀얼 악력기 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcMU48Y5k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7351139897",
+      "itemId": "29199838232"
+    },
+    {
+      "id": "whistle-everlast-electronic",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "에버라스트 전자 휘슬, 오렌지, 1개",
+      "brand": "에버라스트",
+      "price": 19090,
+      "priceText": "19,090원",
+      "unitPrice": "오렌지 · 1개",
+      "reviews": 2582,
+      "fit": "운동과 레슨 현장에서 소리를 크게 내는 에버라스트 전자 휘슬이에요.",
+      "con": "단점: 건전지가 들어가는 전자식이라 방수엔 약함 · 패스: 일반 호각을 원하면",
+      "link": "https://link.coupang.com/a/jLcPrjI5ZI",
+      "img": "img/whistle-everlast-electronic.jpg",
+      "imgUrl": "https://harupick.github.io/img/whistle-everlast-electronic.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "휘슬",
+        "전자휘슬",
+        "에버라스트"
+      ],
+      "band": "low",
+      "search": "에버라스트 전자 휘슬 오렌지 1개",
+      "meta": "리뷰 2,582개 · 오렌지 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에버라스트 전자 휘슬 오렌지",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcPrjI5ZI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8520334132",
+      "itemId": "932059632"
+    },
+    {
+      "id": "tennisball-head-champ-12",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "헤드 테니스 챔피언쉽 볼 2종, 옐로우, 12개",
+      "brand": "헤드",
+      "price": 42000,
+      "priceText": "42,000원",
+      "unitPrice": "12개 · 1개당 3,500원",
+      "reviews": 2391,
+      "fit": "테니스와 연습용으로 12개를 한 박스에 담은 헤드 챔피언쉽 볼이에요.",
+      "con": "단점: 12개 한 상자라 휴대가 부담 · 패스: 3~4개 소포장을 원하면",
+      "link": "https://link.coupang.com/a/jLcQehZDc4",
+      "img": "img/tennisball-head-champ-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/tennisball-head-champ-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "테니스공",
+        "헤드",
+        "12개"
+      ],
+      "band": "mid",
+      "search": "헤드 테니스 챔피언쉽 볼 12개",
+      "meta": "리뷰 2,391개 · 12개 · 1개당 3,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "헤드 테니스 챔피언쉽 볼 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcQehZDc4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "8522074640",
+      "itemId": "29366994198"
+    },
+    {
+      "id": "overgrip-spony-n1000-100",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개",
+      "brand": "스포니",
+      "price": 56500,
+      "priceText": "56,500원",
+      "unitPrice": "100개 · 1개당 565원",
+      "reviews": 1249,
+      "fit": "배드민턴 라켓 손잡이에 감아 미끄럼을 줄이는 스포니 N-1000 오버그립 100개예요.",
+      "con": "단점: 100개 대용량이라 클럽이나 동호회가 아니면 남음 · 패스: 5~10개를 원하면",
+      "link": "https://link.coupang.com/a/jLcQ42X40W",
+      "img": "img/overgrip-spony-n1000-100.jpg",
+      "imgUrl": "https://harupick.github.io/img/overgrip-spony-n1000-100.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배드민턴",
+        "오버그립",
+        "100개"
+      ],
+      "band": "mid",
+      "search": "스포니 소프트핏 배드민턴 오버그립 N-1000 100개",
+      "meta": "리뷰 1,249개 · 100개 · 1개당 565원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스포니 N-1000 배드민턴 오버그립 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcQ42X40W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "18040108",
+      "itemId": "2584368408"
+    },
+    {
+      "id": "golfglove-avebive-pink-2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "어베이브 여성용 스컬로고 칼라 골프장갑 왼손용, 핑크, 2개",
+      "brand": "어베이브",
+      "price": 13670,
+      "priceText": "13,670원",
+      "unitPrice": "왼손용 · 핑크 · 2개 · 1개당 6,835원",
+      "reviews": 2759,
+      "fit": "그립 미끄럼을 줄이는 어베이브 여성용 칼라 골프장갑 왼손용 핑크 2개예요.",
+      "con": "단점: 왼손용 2개라 오른손잡이 한 명이 두 장 쓰는 구성 · 패스: 양손 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLcTtSJOyi",
+      "img": "img/golfglove-avebive-pink-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/golfglove-avebive-pink-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "골프장갑",
+        "여성용",
+        "2개"
+      ],
+      "band": "low",
+      "search": "어베이브 여성용 스컬로고 칼라 골프장갑 왼손용 핑크 2개",
+      "meta": "리뷰 2,759개 · 왼손용 · 핑크 · 2개 · 1개당 6,835원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "어베이브 여성용 골프장갑 핑크 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcTtSJOyi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "6123147698",
+      "itemId": "29203102859"
+    },
+    {
+      "id": "skateboard-perak-manchester",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "페락 스케이트보드, 멘체스터, 1개",
+      "brand": "페락",
+      "price": 39000,
+      "priceText": "39,000원",
+      "unitPrice": "1개 · 1개당 39,000원",
+      "reviews": 1902,
+      "fit": "동네에서 타고 다니기 좋은 입문용 페락 스케이트보드 멘체스터예요.",
+      "con": "단점: 입문용이라 트릭 연습에는 내구성이 약함 · 패스: 프로용 보드를 원하면",
+      "link": "https://link.coupang.com/a/jLfgt4kS72",
+      "img": "img/skateboard-perak-manchester.jpg",
+      "imgUrl": "https://harupick.github.io/img/skateboard-perak-manchester.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스케이트보드",
+        "페락",
+        "입문용"
+      ],
+      "band": "mid",
+      "search": "페락 스케이트보드 멘체스터",
+      "meta": "리뷰 1,902개 · 1개 · 1개당 39,000원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "페락 스케이트보드 멘체스터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfgt4kS72",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "30303356",
+      "itemId": "115409555"
+    },
+    {
+      "id": "elbowpad-zerotohero-camo",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "제로투히어로 카모 팔꿈치보호대 EXCLUSIVE 좌우세트, 1세트, 블랙 카모",
+      "brand": "제로투히어로",
+      "price": 14940,
+      "priceText": "14,940원",
+      "unitPrice": "1세트 · 좌우",
+      "reviews": 2691,
+      "fit": "데드리프트·벤치프레스 때 팔꿈치를 받쳐 주는 제로투히어로 카모 팔꿈치보호대 세트예요.",
+      "con": "단점: 사이즈가 안 맞으면 혈액순환이 눌릴 수 있음 · 패스: 무릎보호대를 원하면",
+      "link": "https://link.coupang.com/a/jLfhjjSvsa",
+      "img": "img/elbowpad-zerotohero-camo.jpg",
+      "imgUrl": "https://harupick.github.io/img/elbowpad-zerotohero-camo.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "팔꿈치보호대",
+        "제로투히어로",
+        "헬스"
+      ],
+      "band": "low",
+      "search": "제로투히어로 카모 팔꿈치보호대 좌우세트",
+      "meta": "리뷰 2,691개 · 1세트 · 좌우 · 로켓배송 · 12/25 기준",
+      "imgAlt": "제로투히어로 팔꿈치보호대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfhjjSvsa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8544935116",
+      "itemId": "8950046516"
+    },
+    {
+      "id": "belt-zerotohero-leather-pink",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "제로투히어로 리프팅 프리미엄 레더 벨트, 3개, PINK",
+      "brand": "제로투히어로",
+      "price": 190750,
+      "priceText": "190,750원",
+      "unitPrice": "3개 · 1개당 63,583원",
+      "reviews": 3273,
+      "fit": "스쿼트·데드리프트 무게를 버티게 해 주는 제로투히어로 리프팅 레더 벨트 PINK예요.",
+      "con": "단점: 헬스 입문자에겐 가격대가 높고 3개 묶음이라 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfhXolAGW",
+      "img": "img/belt-zerotohero-leather-pink.jpg",
+      "imgUrl": "https://harupick.github.io/img/belt-zerotohero-leather-pink.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "리프팅벨트",
+        "제로투히어로",
+        "헬스"
+      ],
+      "band": "high",
+      "search": "제로투히어로 리프팅 프리미엄 레더 벨트 PINK",
+      "meta": "리뷰 3,273개 · 3개 · 1개당 63,583원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "제로투히어로 리프팅 레더 벨트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfhXolAGW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "5569057581",
+      "itemId": "29528009388"
+    },
+    {
+      "id": "kneepad-zamst-jk2-2",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "잠스트 스포츠 무릎보호대 JK-2, 2개, 블랙",
+      "brand": "잠스트",
+      "price": 88740,
+      "priceText": "88,740원",
+      "unitPrice": "2개 · 1개당 44,370원",
+      "reviews": 1343,
+      "fit": "등산·러닝 때 무릎을 지지해 주는 잠스트 스포츠 무릎보호대 JK-2 2개예요.",
+      "con": "단점: 2개 묶음이라 1개만 필요하면 부담 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfj3MbR2i",
+      "img": "img/kneepad-zamst-jk2-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/kneepad-zamst-jk2-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무릎보호대",
+        "잠스트",
+        "스포츠"
+      ],
+      "band": "high",
+      "search": "잠스트 스포츠 무릎보호대 JK-2 2개",
+      "meta": "리뷰 1,343개 · 2개 · 1개당 44,370원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "잠스트 스포츠 무릎보호대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfj3MbR2i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "6225024090",
+      "itemId": "28393160942"
     }
   ]
 }

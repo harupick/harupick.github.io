@@ -14,9 +14,9 @@
       "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
       "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
     ],
-    "count": 11
+    "count": 42
   },
-  "count": 11,
+  "count": 42,
   "order": [
     "hairdye-miseenscene-hellobubble-4",
     "shampoo-kerasys-perfume-980x15",
@@ -28,7 +28,38 @@
     "eyeliner-tonymoly-backgel-3",
     "shavinggel-gillette-fusion-195x3",
     "aloe-touchme-soothing-550x2",
-    "suncream-cellfusion-laseruv-3"
+    "suncream-cellfusion-laseruv-3",
+    "shampoo-kerasys-elegance-4",
+    "conditioner-kerasys-damage-4",
+    "haircolor-elastin-shampoo-10",
+    "lipbalm-vaseline-grapefruit",
+    "cushion-agetwenty-21-3",
+    "eyeliner-heroine-03-4",
+    "gelpolish-jellojello-jc09",
+    "cream-medifill-melanon-3",
+    "cleansingoil-tiss-deepoff-4",
+    "suncream-roundlab-dokdo-2",
+    "menallinone-iope-allinone",
+    "bodywash-dermab-peach-3",
+    "concealer-thesaem-tip-6",
+    "palette-romand-betterdan-5",
+    "highlighter-imeme-multistik",
+    "cushion-vanic-ultimate-19",
+    "tonerpad-picam-lacto-60-3",
+    "patch-mefactory-spot-125-4",
+    "gel-bringgreen-aloe-300-2",
+    "shampoo-kundal-babypowder-718-15",
+    "haircolor-loreal-duo-63-6",
+    "hairspray-ardorpo-280-2",
+    "footwash-onbody-cottonfoot-40",
+    "handwash-ikekkut-portable-5",
+    "handcream-wdressroom-perfume-3",
+    "cleansingoil-hanskin-pha-300",
+    "peeling-drg-brightening-set",
+    "sunserum-nivea-perfect-90-3",
+    "sunstick-nutseline-cica-20-2",
+    "lotion-purederm-aqua-500-5",
+    "lipbalm-grafen-triplip"
   ],
   "items": [
     {
@@ -675,6 +706,1842 @@
       ],
       "productId": "9182544997",
       "itemId": "21351237844"
+    },
+    {
+      "id": "shampoo-kerasys-elegance-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼, 980ml, 4개",
+      "brand": "케라시스",
+      "price": 22200,
+      "priceText": "22,200원",
+      "unitPrice": "980ml×4 · 100ml당 566원",
+      "reviews": 36400,
+      "fit": "은은한 향이 남는 케라시스 퍼퓸 샴푸를 980ml 4개로 채우는 대용량 구성이에요.",
+      "con": "단점: 3.9L 대용량이라 향이 취향에 안 맞으면 부담 · 패스: 1개 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLcfBf36gS",
+      "img": "img/shampoo-kerasys-elegance-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/shampoo-kerasys-elegance-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "샴푸",
+        "대용량",
+        "980ml×4"
+      ],
+      "band": "mid",
+      "search": "케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼 980ml 4개",
+      "meta": "리뷰 36,400개 · 980ml×4 · 100ml당 566원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "케라시스 퍼퓸 샴푸 980ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcfBf36gS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2220387",
+      "itemId": "18173227905"
+    },
+    {
+      "id": "conditioner-kerasys-damage-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "케라시스 데미지 클리닉 단백질 컨디셔너, 980ml, 4개",
+      "brand": "케라시스",
+      "price": 19480,
+      "priceText": "19,480원",
+      "unitPrice": "980ml×4 · 10ml당 50원",
+      "reviews": 37203,
+      "fit": "손상된 머릿결을 단백질로 채워 주는 케라시스 데미지 클리닉 컨디셔너 980ml 4개예요.",
+      "con": "단점: 4개 대용량이라 보관 공간이 필요 · 패스: 1개만 써 보고 싶으면",
+      "link": "https://link.coupang.com/a/jLcgVfF82e",
+      "img": "img/conditioner-kerasys-damage-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/conditioner-kerasys-damage-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컨디셔너",
+        "단백질",
+        "980ml×4"
+      ],
+      "band": "low",
+      "search": "케라시스 데미지 클리닉 단백질 컨디셔너 980ml 4개",
+      "meta": "리뷰 37,203개 · 980ml×4 · 10ml당 50원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "케라시스 데미지 클리닉 컨디셔너 980ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcgVfF82e",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6523610496",
+      "itemId": "18037450946"
+    },
+    {
+      "id": "haircolor-elastin-shampoo-10",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "엘라스틴 샴푸하듯 간편 염색제 세트 60g, 짙은갈색, 10개",
+      "brand": "엘라스틴",
+      "price": 49300,
+      "priceText": "49,300원",
+      "unitPrice": "60g×10 · 10g당 822원",
+      "reviews": 19387,
+      "fit": "샴푸하듯 거품 내서 새치를 덮는 엘라스틴 간편 염색제 짙은갈색 10개 묶음이에요.",
+      "con": "단점: 10개 대량이라 한 사람이 다 쓰기엔 길고 색상 선택이 제한됨 · 패스: 1~2개씩 원하면",
+      "link": "https://link.coupang.com/a/jLchOYXpVk",
+      "img": "img/haircolor-elastin-shampoo-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-elastin-shampoo-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "새치염색",
+        "간편염색",
+        "짙은갈색"
+      ],
+      "band": "mid",
+      "search": "엘라스틴 샴푸하듯 간편 염색제 짙은갈색 60g 10개",
+      "meta": "리뷰 19,387개 · 60g×10 · 10g당 822원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "엘라스틴 간편 염색제 짙은갈색 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLchOYXpVk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "104475661",
+      "itemId": "24251848808"
+    },
+    {
+      "id": "lipbalm-vaseline-grapefruit",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "바세린 립 테라피 컬러 케어 립밤, 고져스 그레이프프룻, 4.2g, 1개",
+      "brand": "바세린",
+      "price": 5100,
+      "priceText": "5,100원",
+      "unitPrice": "4.2g · 1개",
+      "reviews": 35797,
+      "fit": "입술에 발라 촉촉함과 은은한 컬러를 동시에 챙기는 바세린 립 테라피 립밤이에요.",
+      "con": "단점: 4.2g 한 개라 자주 쓰면 금방 닳음 · 패스: 3~4개 묶음을 원하면",
+      "link": "https://link.coupang.com/a/jLciKkbfhI",
+      "img": "img/lipbalm-vaseline-grapefruit.jpg",
+      "imgUrl": "https://harupick.github.io/img/lipbalm-vaseline-grapefruit.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "립밤",
+        "바세린",
+        "그레이프프룻"
+      ],
+      "band": "low",
+      "search": "바세린 립 테라피 컬러 케어 립밤 고져스 그레이프프룻",
+      "meta": "리뷰 35,797개 · 4.2g · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바세린 립 테라피 컬러 케어 립밤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLciKkbfhI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6330577378",
+      "itemId": "20445389000"
+    },
+    {
+      "id": "cushion-agetwenty-21-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스 케이스 1p + 리필 14g 2p, 21호, 3개",
+      "brand": "에이지투웨니스",
+      "price": 71570,
+      "priceText": "71,570원",
+      "unitPrice": "14g · 21호 · 3개",
+      "reviews": 57955,
+      "fit": "에센스 커버 팩트와 리필을 21호로 3세트 챙기는 에이지투웨니스 구성이에요.",
+      "con": "단점: 21호 고정이라 피부톤이 밝으면 맞지 않음 · 패스: 호수 선택이 필요하면",
+      "link": "https://link.coupang.com/a/jLcjEkVGSW",
+      "img": "img/cushion-agetwenty-21-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/cushion-agetwenty-21-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "커버팩트",
+        "21호",
+        "에이지투웨니스"
+      ],
+      "band": "high",
+      "search": "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스 21호 3개",
+      "meta": "리뷰 57,955개 · 14g · 21호 · 3개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에이지투웨니스 시그니처 커버 팩트 21호",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcjEkVGSW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9165805224",
+      "itemId": "22783386542"
+    },
+    {
+      "id": "eyeliner-heroine-03-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "히로인메이크 스무스 슈퍼 킵 리퀴드 아이라이너 0.4ml, 03브라운블랙, 4개",
+      "brand": "히로인메이크",
+      "price": 43520,
+      "priceText": "43,520원",
+      "unitPrice": "0.4ml×4 · 1개당 10,880원",
+      "reviews": 50898,
+      "fit": "뭉침 없이 얇게 그려지는 히로인메이크 리퀴드 아이라이너 03브라운블랙 4개예요.",
+      "con": "단점: 브라운블랙 한 색상 4개라 다른 컬러는 못 고름 · 패스: 여러 색을 섞고 싶으면",
+      "link": "https://link.coupang.com/a/jLckx1kVFI",
+      "img": "img/eyeliner-heroine-03-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/eyeliner-heroine-03-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이라이너",
+        "리퀴드",
+        "03브라운블랙"
+      ],
+      "band": "mid",
+      "search": "히로인메이크 스무스 슈퍼 킵 리퀴드 아이라이너 03브라운블랙 4개",
+      "meta": "리뷰 50,898개 · 0.4ml×4 · 1개당 10,880원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "히로인메이크 리퀴드 아이라이너 03브라운블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLckx1kVFI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1067325925",
+      "itemId": "19166819158"
+    },
+    {
+      "id": "gelpolish-jellojello-jc09",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "젤로젤로 프리미엄 젤 폴리쉬, JC-09 트루레드, 10ml, 1개",
+      "brand": "젤로젤로",
+      "price": 8380,
+      "priceText": "8,380원",
+      "unitPrice": "10ml · 1개 · 1ml당 838원",
+      "reviews": 22651,
+      "fit": "셀프 젤네일용 선명한 레드 컬러, 젤로젤로 프리미엄 젤 폴리쉬 JC-09예요.",
+      "con": "단점: 젤 전용 램프와 베이스가 따로 필요함 · 패스: 일반 매니큐어를 원하면",
+      "link": "https://link.coupang.com/a/jLcltAjomO",
+      "img": "img/gelpolish-jellojello-jc09.jpg",
+      "imgUrl": "https://harupick.github.io/img/gelpolish-jellojello-jc09.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "젤네일",
+        "젤폴리쉬",
+        "트루레드"
+      ],
+      "band": "low",
+      "search": "젤로젤로 프리미엄 젤 폴리쉬 JC-09 트루레드 10ml",
+      "meta": "리뷰 22,651개 · 10ml · 1개 · 1ml당 838원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "젤로젤로 프리미엄 젤 폴리쉬 JC-09",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcltAjomO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8213767478",
+      "itemId": "2238071886"
+    },
+    {
+      "id": "cream-medifill-melanon-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "메디필 멜라논 엑스 크림, 30ml, 3개",
+      "brand": "메디필",
+      "price": 24700,
+      "priceText": "24,700원",
+      "unitPrice": "30ml×3 · 10ml당 2,744원",
+      "reviews": 41510,
+      "fit": "칙칙한 피부톤을 케어하는 메디필 멜라논 엑스 크림을 30ml 3개로 챙기는 구성이에요.",
+      "con": "단점: 3개라 한꺼번에 쓰면 유통기한이 길어짐 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLcmtN9FbE",
+      "img": "img/cream-medifill-melanon-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/cream-medifill-melanon-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "크림",
+        "메디필",
+        "멜라논"
+      ],
+      "band": "mid",
+      "search": "메디필 멜라논 엑스 크림 30ml 3개",
+      "meta": "리뷰 41,510개 · 30ml×3 · 10ml당 2,744원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "메디필 멜라논 엑스 크림 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcmtN9FbE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7694655931",
+      "itemId": "28575106178"
+    },
+    {
+      "id": "cleansingoil-tiss-deepoff-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "티스 딥 오프 클렌징 오일, 280ml, 4개",
+      "brand": "티스",
+      "price": 29840,
+      "priceText": "29,840원",
+      "unitPrice": "280ml×4 · 10ml당 266원",
+      "reviews": 64829,
+      "fit": "메이크업과 블랙헤드를 녹여 내는 티스 딥 오프 클렌징 오일 280ml 4개예요.",
+      "con": "단점: 1.1L 대용량이라 유통기한 안에 써야 함 · 패스: 1개 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLcnrPPDeS",
+      "img": "img/cleansingoil-tiss-deepoff-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleansingoil-tiss-deepoff-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "클렌징오일",
+        "블랙헤드",
+        "280ml×4"
+      ],
+      "band": "mid",
+      "search": "티스 딥 오프 클렌징 오일 280ml 4개",
+      "meta": "리뷰 64,829개 · 280ml×4 · 10ml당 266원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "티스 딥 오프 클렌징 오일 280ml 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcnrPPDeS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8209850103",
+      "itemId": "19166816294"
+    },
+    {
+      "id": "suncream-roundlab-dokdo-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "라운드랩 1025 독도 선크림 SPF 50+ PA++++, 50ml, 2개",
+      "brand": "라운드랩",
+      "price": 25520,
+      "priceText": "25,520원",
+      "unitPrice": "50ml×2 · 10ml당 2,552원",
+      "reviews": 6767,
+      "fit": "산뜻하게 발리고 자외선을 막아 주는 라운드랩 독도 선크림 SPF50+ 50ml 2개예요.",
+      "con": "단점: 2개라 휴대용 소형은 아님 · 패스: 선스틱을 원하면",
+      "link": "https://link.coupang.com/a/jLcokSHthk",
+      "img": "img/suncream-roundlab-dokdo-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/suncream-roundlab-dokdo-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선크림",
+        "SPF50+",
+        "독도"
+      ],
+      "band": "mid",
+      "search": "라운드랩 1025 독도 선크림 SPF50+ 50ml 2개",
+      "meta": "리뷰 6,767개 · 50ml×2 · 10ml당 2,552원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "라운드랩 독도 선크림 50ml 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcokSHthk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "6598003859",
+      "itemId": "19169008276"
+    },
+    {
+      "id": "menallinone-iope-allinone",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "아이오페 맨 올데이 퍼펙트 올인원, 120ml, 1개",
+      "brand": "아이오페",
+      "price": 15600,
+      "priceText": "15,600원",
+      "unitPrice": "120ml · 1개 · 10ml당 1,300원",
+      "reviews": 48443,
+      "fit": "남성 피부에 토너와 로션을 한 번에 바르는 아이오페 맨 올데이 퍼펙트 올인원이에요.",
+      "con": "단점: 120ml 한 병이라 건성 피부엔 보습이 부족할 수 있음 · 패스: 2종 세트를 원하면",
+      "link": "https://link.coupang.com/a/jLco8qAvJc",
+      "img": "img/menallinone-iope-allinone.jpg",
+      "imgUrl": "https://harupick.github.io/img/menallinone-iope-allinone.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "남성화장품",
+        "올인원",
+        "아이오페"
+      ],
+      "band": "low",
+      "search": "아이오페 맨 올데이 퍼펙트 올인원 120ml",
+      "meta": "리뷰 48,443개 · 120ml · 1개 · 10ml당 1,300원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이오페 맨 올데이 퍼펙트 올인원",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLco8qAvJc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7853426780",
+      "itemId": "21412330171"
+    },
+    {
+      "id": "bodywash-dermab-peach-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "더마비 데일리 모이스처 바디워시 프레쉬 피치향, 1L, 3개",
+      "brand": "더마비",
+      "price": 34800,
+      "priceText": "34,800원",
+      "unitPrice": "1L×3 · 100ml당 1,160원",
+      "reviews": 7773,
+      "fit": "복숭아 향이 은은하게 남는 더마비 데일리 모이스처 바디워시 1L 3개 구성이에요.",
+      "con": "단점: 3L 대용량이라 욕실 보관 자리를 차지 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLcp0H0xmm",
+      "img": "img/bodywash-dermab-peach-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/bodywash-dermab-peach-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바디워시",
+        "더마비",
+        "1L×3"
+      ],
+      "band": "mid",
+      "search": "더마비 데일리 모이스처 바디워시 프레쉬 피치향 1L 3개",
+      "meta": "리뷰 7,773개 · 1L×3 · 100ml당 1,160원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더마비 데일리 모이스처 바디워시 1L 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcp0H0xmm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6348132855",
+      "itemId": "18011385688"
+    },
+    {
+      "id": "concealer-thesaem-tip-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "더샘 커버 퍼펙션 팁 리퀴드 컨실러 6.5g, 6개, 미들 베이지",
+      "brand": "더샘",
+      "price": 26400,
+      "priceText": "26,400원",
+      "unitPrice": "6.5g × 6개",
+      "reviews": 49424,
+      "fit": "다크서클·잡티를 톡톡 찍어 가리는 더샘 커버 퍼펙션 팁 리퀴드 컨실러 6개 묶음이에요.",
+      "con": "단점: 6개 묶음이라 다 쓰기 전에 마르기 쉬움 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLd7kecZuS",
+      "img": "img/concealer-thesaem-tip-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/concealer-thesaem-tip-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컨실러",
+        "더샘",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "더샘 커버 퍼펙션 팁 컨실러 6개",
+      "meta": "리뷰 49,424개 · 6.5g × 6개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더샘 커버 퍼펙션 컨실러",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd7kecZuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "3161567",
+      "itemId": "19176169968"
+    },
+    {
+      "id": "palette-romand-betterdan-5",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "롬앤 베러 댄 아이팔레트, 13오드브리즈가든, 5개",
+      "brand": "롬앤",
+      "price": 65500,
+      "priceText": "65,500원",
+      "unitPrice": "5개 · 1개당 13,100원",
+      "reviews": 21197,
+      "fit": "데일리 음영을 한 팔레트에 담은 롬앤 베러 댄 아이팔레트 5개예요.",
+      "con": "단점: 5개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLd8i2cy9k",
+      "img": "img/palette-romand-betterdan-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/palette-romand-betterdan-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "아이섀도",
+        "롬앤",
+        "팔레트"
+      ],
+      "band": "high",
+      "search": "롬앤 베러 댄 아이팔레트 5개",
+      "meta": "리뷰 21,197개 · 5개 · 1개당 13,100원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롬앤 베러 댄 아이팔레트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd8i2cy9k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "5455902399",
+      "itemId": "27803702157"
+    },
+    {
+      "id": "highlighter-imeme-multistik",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "아임미미 아임 멀티스틱 하이라이터 6.7g, 002선샤인핑크, 1개",
+      "brand": "아임미미",
+      "price": 5900,
+      "priceText": "5,900원",
+      "unitPrice": "6.7g · 1g당 881원",
+      "reviews": 17285,
+      "fit": "볼·코끝에 쓱 발라 입체감을 주는 아임미미 멀티스틱 하이라이터예요.",
+      "con": "단점: 스틱형이라 땀·유분에 밀릴 수 있음 · 패스: 파우더 하이라이터를 원하면",
+      "link": "https://link.coupang.com/a/jLd9a9JqUK",
+      "img": "img/highlighter-imeme-multistik.jpg",
+      "imgUrl": "https://harupick.github.io/img/highlighter-imeme-multistik.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "하이라이터",
+        "아임미미",
+        "멀티스틱"
+      ],
+      "band": "low",
+      "search": "아임미미 멀티스틱 하이라이터 002 선샤인핑크",
+      "meta": "리뷰 17,285개 · 6.7g · 1g당 881원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아임미미 멀티스틱 하이라이터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd9a9JqUK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8509526192",
+      "itemId": "27247574653"
+    },
+    {
+      "id": "cushion-vanic-ultimate-19",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 14g, 19라이트, 1개",
+      "brand": "바닐라코",
+      "price": 15680,
+      "priceText": "15,680원",
+      "unitPrice": "14g · 19라이트",
+      "reviews": 9320,
+      "fit": "피부 톤을 화사하게 올려 주는 바닐라코 커버리셔스 얼티밋 화이트 쿠션 19라이트예요.",
+      "con": "단점: 19호 라이트 단일 호수라 피부가 어두우면 밝게 뜸 · 패스: 21·23호를 원하면",
+      "link": "https://link.coupang.com/a/jLd92KGPvg",
+      "img": "img/cushion-vanic-ultimate-19.jpg",
+      "imgUrl": "https://harupick.github.io/img/cushion-vanic-ultimate-19.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿠션",
+        "바닐라코",
+        "19호"
+      ],
+      "band": "low",
+      "search": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 19라이트",
+      "meta": "리뷰 9,320개 · 14g · 19라이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바닐라코 커버리셔스 쿠션",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd92KGPvg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6850315695",
+      "itemId": "16317239148"
+    },
+    {
+      "id": "tonerpad-picam-lacto-60-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "피캄 베리어 사이클 락토P 토너 패드 160ml, 60매입, 3개",
+      "brand": "피캄",
+      "price": 30080,
+      "priceText": "30,080원",
+      "unitPrice": "60매 × 3개 · 1매당 167원",
+      "reviews": 10826,
+      "fit": "세안 후 닦아 내거나 팩처럼 붙이는 피캄 베리어 사이클 락토P 토너 패드 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 다 열기 전까지 보관 공간이 필요함 · 패스: 1개를 원하면",
+      "link": "https://link.coupang.com/a/jLeaVXOg1I",
+      "img": "img/tonerpad-picam-lacto-60-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/tonerpad-picam-lacto-60-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "토너패드",
+        "피캄",
+        "60매×3"
+      ],
+      "band": "mid",
+      "search": "피캄 베리어 사이클 락토P 토너 패드 60매 3개",
+      "meta": "리뷰 10,826개 · 60매 × 3개 · 1매당 167원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피캄 락토P 토너 패드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLeaVXOg1I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6789669237",
+      "itemId": "23398553177"
+    },
+    {
+      "id": "patch-mefactory-spot-125-4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "미팩토리 티 안 나는 스팟패치 11.2g, 125개입, 4개",
+      "brand": "미팩토리",
+      "price": 28620,
+      "priceText": "28,620원",
+      "unitPrice": "125개입 × 4개 · 1개당 57원",
+      "reviews": 5707,
+      "fit": "트러블이 올라오면 붙여 두는 미팩토리 티 안 나는 스팟패치 125개입 4개 묶음이에요.",
+      "con": "단점: 500매 대량이라 보관 공간이 필요함 · 패스: 1팩만 필요하면",
+      "link": "https://link.coupang.com/a/jLecAI8vQa",
+      "img": "img/patch-mefactory-spot-125-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/patch-mefactory-spot-125-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스팟패치",
+        "미팩토리",
+        "125개"
+      ],
+      "band": "mid",
+      "search": "미팩토리 티 안 나는 스팟패치 125개입 4개",
+      "meta": "리뷰 5,707개 · 125개입 × 4개 · 1개당 57원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "미팩토리 스팟패치",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLecAI8vQa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6234840284",
+      "itemId": "19169006310"
+    },
+    {
+      "id": "gel-bringgreen-aloe-300-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "브링그린 알로에 97% 수딩젤 더블기획 (+마스크시트 5매), 300ml, 2개",
+      "brand": "브링그린",
+      "price": 10800,
+      "priceText": "10,800원",
+      "unitPrice": "300ml × 2개 (+마스크시트 5매)",
+      "reviews": 3253,
+      "fit": "햇볕에 달아 오른 피부를 진정시키는 브링그린 알로에 97% 수딩젤 300ml 2개 기획이에요.",
+      "con": "단점: 300ml 2개라 가볍게 쓰기엔 부담 · 패스: 1개를 원하면",
+      "link": "https://link.coupang.com/a/jLedrNg2vY",
+      "img": "img/gel-bringgreen-aloe-300-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/gel-bringgreen-aloe-300-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "알로에",
+        "수딩젤",
+        "브링그린"
+      ],
+      "band": "low",
+      "search": "브링그린 알로에 97% 수딩젤 300ml 2개",
+      "meta": "리뷰 3,253개 · 300ml × 2개 (+마스크시트 5매) · 로켓배송 · 12/25 기준",
+      "imgAlt": "브링그린 알로에 수딩젤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLedrNg2vY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1907308941",
+      "itemId": "28974023772"
+    },
+    {
+      "id": "shampoo-kundal-babypowder-718-15",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향, 718ml, 15개",
+      "brand": "쿤달",
+      "price": 159750,
+      "priceText": "159,750원",
+      "unitPrice": "718ml × 15개 · 100ml당 1,483원",
+      "reviews": 107285,
+      "fit": "온 가족이 같이 쓰는 쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향 718ml 15개 묶음이에요.",
+      "con": "단점: 15개 대량이라 욕실·창고에 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLeei7X81s",
+      "img": "img/shampoo-kundal-babypowder-718-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/shampoo-kundal-babypowder-718-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "샴푸",
+        "쿤달",
+        "718ml×15"
+      ],
+      "band": "high",
+      "search": "쿤달 허니 앤드 마카다미아 샴푸 베이비파우더향 718ml 15개",
+      "meta": "리뷰 107,285개 · 718ml × 15개 · 100ml당 1,483원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쿤달 네이처 샴푸",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLeei7X81s",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "266241223",
+      "itemId": "29199154409"
+    },
+    {
+      "id": "haircolor-loreal-duo-63-6",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "로레알파리 엑셀랑스 듀오크림 염색약, 6.3호 골드 브라운, 6개",
+      "brand": "로레알파리",
+      "price": 61390,
+      "priceText": "61,390원",
+      "unitPrice": "6.3호 골드브라운 × 6개",
+      "reviews": 67994,
+      "fit": "집에서 새치·염색을 셀프로 하는 로레알파리 엑셀랑스 듀오크림 6.3호 6개 묶음이에요.",
+      "con": "단점: 6.3호 한 색상 6개라 결과가 마음에 안 들면 남음 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLefemU2PQ",
+      "img": "img/haircolor-loreal-duo-63-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/haircolor-loreal-duo-63-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "염색약",
+        "로레알",
+        "6.3호"
+      ],
+      "band": "mid",
+      "search": "로레알파리 엑셀랑스 듀오크림 염색약 6.3호 6개",
+      "meta": "리뷰 67,994개 · 6.3호 골드브라운 × 6개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로레알파리 엑셀랑스 염색약",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLefemU2PQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7475233056",
+      "itemId": "25436822332"
+    },
+    {
+      "id": "hairspray-ardorpo-280-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "LG생활건강 아르도포 헤어 스프레이, 280ml, 2개",
+      "brand": "아르도포",
+      "price": 6650,
+      "priceText": "6,650원",
+      "unitPrice": "280ml × 2개 · 10ml당 119원",
+      "reviews": 6878,
+      "fit": "앞머리·스타일을 하루 종일 고정하는 아르도포 헤어 스프레이 280ml 2개예요.",
+      "con": "단점: 향이 강하고 뿌리면 푸석해질 수 있음 · 패스: 무향·소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLef5uBId2",
+      "img": "img/hairspray-ardorpo-280-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/hairspray-ardorpo-280-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헤어스프레이",
+        "아르도포",
+        "2개"
+      ],
+      "band": "low",
+      "search": "아르도포 헤어 스프레이 280ml 2개",
+      "meta": "리뷰 6,878개 · 280ml × 2개 · 10ml당 119원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아르도포 헤어 스프레이",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLef5uBId2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "11738559",
+      "itemId": "13466008865"
+    },
+    {
+      "id": "footwash-onbody-cottonfoot-40",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "온더바디 코튼풋 발을씻자 풋샴푸 레몬민트향, 1개입, 40개, 385ml",
+      "brand": "온더바디",
+      "price": 157200,
+      "priceText": "157,200원",
+      "unitPrice": "385ml × 40개 · 10ml당 102원",
+      "reviews": 75858,
+      "fit": "샤워할 때 발을 문질러 씻어내는 온더바디 코튼풋 발을씻자 풋샴푸 40개 묶음이에요.",
+      "con": "단점: 40개 대량이라 보관 공간이 많이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLegVusKrc",
+      "img": "img/footwash-onbody-cottonfoot-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/footwash-onbody-cottonfoot-40.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "풋샴푸",
+        "온더바디",
+        "40개"
+      ],
+      "band": "high",
+      "search": "온더바디 코튼풋 발을씻자 풋샴푸 40개",
+      "meta": "리뷰 75,858개 · 385ml × 40개 · 10ml당 102원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "온더바디 코튼풋 풋샴푸",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLegVusKrc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "116651697",
+      "itemId": "29513475561"
+    },
+    {
+      "id": "handwash-ikekkut-portable-5",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "아이깨끗해 휴대용 핸드워시 레몬향, 50ml, 5개",
+      "brand": "아이깨끗해",
+      "price": 16060,
+      "priceText": "16,060원",
+      "unitPrice": "50ml × 5개 · 100ml당 6,424원",
+      "reviews": 47132,
+      "fit": "가방·차에 넣어 다니는 아이깨끗해 휴대용 핸드워시 50ml 5개 세트예요.",
+      "con": "단점: 50ml 소용량 5개라 집에서 쓰기엔 적음 · 패스: 대용량 리필을 원하면",
+      "link": "https://link.coupang.com/a/jLehNgaRau",
+      "img": "img/handwash-ikekkut-portable-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/handwash-ikekkut-portable-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핸드워시",
+        "휴대용",
+        "아이깨끗해"
+      ],
+      "band": "low",
+      "search": "아이깨끗해 휴대용 핸드워시 레몬향 50ml 5개",
+      "meta": "리뷰 47,132개 · 50ml × 5개 · 100ml당 6,424원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이깨끗해 휴대용 핸드워시",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLehNgaRau",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "231056191",
+      "itemId": "10148748804"
+    },
+    {
+      "id": "handcream-wdressroom-perfume-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "더블유드레스룸 퍼퓸 핸드크림, 50ml, 3개",
+      "brand": "더블유드레스룸",
+      "price": 12300,
+      "priceText": "12,300원",
+      "unitPrice": "50ml × 3개 · 10ml당 820원",
+      "reviews": 3261,
+      "fit": "손끝을 촉촉하게 하며 은은한 향을 남기는 더블유드레스룸 퍼퓸 핸드크림 3개예요.",
+      "con": "단점: 3개 묶음이라 향이 안 맞으면 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLeiNuRVnw",
+      "img": "img/handcream-wdressroom-perfume-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/handcream-wdressroom-perfume-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핸드크림",
+        "퍼퓸",
+        "3개"
+      ],
+      "band": "low",
+      "search": "더블유드레스룸 퍼퓸 핸드크림 50ml 3개",
+      "meta": "리뷰 3,261개 · 50ml × 3개 · 10ml당 820원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더블유드레스룸 퍼퓸 핸드크림",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLeiNuRVnw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6515869593",
+      "itemId": "19038196078"
+    },
+    {
+      "id": "cleansingoil-hanskin-pha-300",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "한스킨 클렌징오일 앤 블랙헤드 PHA, 300ml, 1개",
+      "brand": "한스킨",
+      "price": 17370,
+      "priceText": "17,370원",
+      "unitPrice": "300ml · 10ml당 579원",
+      "reviews": 39653,
+      "fit": "메이크업과 블랙헤드를 한 번에 녹여 내는 한스킨 클렌징오일 앤 블랙헤드 PHA 300ml예요.",
+      "con": "단점: 오일 타입이라 물로 여러 번 헹궈야 함 · 패스: 폼 클렌저를 원하면",
+      "link": "https://link.coupang.com/a/jLejLUADOS",
+      "img": "img/cleansingoil-hanskin-pha-300.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleansingoil-hanskin-pha-300.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "클렌징오일",
+        "한스킨",
+        "300ml"
+      ],
+      "band": "low",
+      "search": "한스킨 클렌징오일 앤 블랙헤드 PHA 300ml",
+      "meta": "리뷰 39,653개 · 300ml · 10ml당 579원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한스킨 클렌징오일",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLejLUADOS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8398291616",
+      "itemId": "18387971072"
+    },
+    {
+      "id": "peeling-drg-brightening-set",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "닥터지 브라이트닝 필링 젤 120g 1p + 60g 2p 스페셜 세트, 240g, 2개",
+      "brand": "닥터지",
+      "price": 35820,
+      "priceText": "35,820원",
+      "unitPrice": "240g 세트 × 2개 · 10g당 746원",
+      "reviews": 23990,
+      "fit": "각질을 부드럽게 밀어내는 닥터지 브라이트닝 필링 젤 120g+60g 세트 2개 묶음이에요.",
+      "con": "단점: 2세트라 다 쓰기 전에 오래 보관해야 함 · 패스: 1세트만 필요하면",
+      "link": "https://link.coupang.com/a/jLekHVuoq4",
+      "img": "img/peeling-drg-brightening-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/peeling-drg-brightening-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "필링젤",
+        "닥터지",
+        "2세트"
+      ],
+      "band": "mid",
+      "search": "닥터지 브라이트닝 필링 젤 세트 2개",
+      "meta": "리뷰 23,990개 · 240g 세트 × 2개 · 10g당 746원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "닥터지 브라이트닝 필링 젤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLekHVuoq4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "4881873573",
+      "itemId": "19168025887"
+    },
+    {
+      "id": "sunserum-nivea-perfect-90-3",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "니베아 프로텍트 앤 라이트 필 퍼펙트 선 세럼, 90ml, 3개",
+      "brand": "니베아",
+      "price": 23460,
+      "priceText": "23,460원",
+      "unitPrice": "90ml × 3개 · 10ml당 869원",
+      "reviews": 6878,
+      "fit": "얼굴·팔에 뿌리듯 바르는 니베아 프로텍트 앤 라이트 필 퍼펙트 선 세럼 90ml 3개예요.",
+      "con": "단점: 90ml 3개라 휴대하기엔 큼 · 패스: 휴대용 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLelAI0rWC",
+      "img": "img/sunserum-nivea-perfect-90-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunserum-nivea-perfect-90-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선세럼",
+        "니베아",
+        "SPF50"
+      ],
+      "band": "mid",
+      "search": "니베아 프로텍트 앤 라이트 필 퍼펙트 선 세럼 90ml 3개",
+      "meta": "리뷰 6,878개 · 90ml × 3개 · 10ml당 869원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "니베아 선 세럼 90ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLelAI0rWC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7266009200",
+      "itemId": "17910176747"
+    },
+    {
+      "id": "sunstick-nutseline-cica-20-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "넛세린 시카 넛 워터풀 카밍 선스틱 SPF50+ PA++++, 20g, 2개",
+      "brand": "넛세린",
+      "price": 24840,
+      "priceText": "24,840원",
+      "unitPrice": "20g × 2개 · 10g당 6,210원",
+      "reviews": 6246,
+      "fit": "메이크업 위에 대고 발라도 밀리지 않는 넛세린 시카 넛 워터풀 카밍 선스틱 20g 2개예요.",
+      "con": "단점: 20g 2개라 다 쓰면 다시 사야 함 · 패스: 대용량 선크림을 원하면",
+      "link": "https://link.coupang.com/a/jLemwQew5A",
+      "img": "img/sunstick-nutseline-cica-20-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunstick-nutseline-cica-20-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "선스틱",
+        "넛세린",
+        "SPF50+"
+      ],
+      "band": "mid",
+      "search": "넛세린 시카 넛 워터풀 카밍 선스틱 20g 2개",
+      "meta": "리뷰 6,246개 · 20g × 2개 · 10g당 6,210원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "넛세린 시카 넛 선스틱",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLemwQew5A",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8741440244",
+      "itemId": "27830731433"
+    },
+    {
+      "id": "lotion-purederm-aqua-500-5",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "퓨어덤 옴므 아쿠아 올인원 로션, 500ml, 5개",
+      "brand": "퓨어덤",
+      "price": 68320,
+      "priceText": "68,320원",
+      "unitPrice": "500ml × 5개 · 10ml당 273원",
+      "reviews": 32935,
+      "fit": "세안 후 한 통으로 끝내는 퓨어덤 옴므 아쿠아 올인원 로션 500ml 5개 묶음이에요.",
+      "con": "단점: 500ml 5개라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLenqSAJbg",
+      "img": "img/lotion-purederm-aqua-500-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/lotion-purederm-aqua-500-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "올인원로션",
+        "남성",
+        "500ml×5"
+      ],
+      "band": "high",
+      "search": "퓨어덤 옴므 아쿠아 올인원 로션 500ml 5개",
+      "meta": "리뷰 32,935개 · 500ml × 5개 · 10ml당 273원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "퓨어덤 옴므 올인원 로션",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLenqSAJbg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1496474939",
+      "itemId": "24483671788"
+    },
+    {
+      "id": "lipbalm-grafen-triplip",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "그라펜 트리플립 남성 립밤, 컬러립, 1개",
+      "brand": "그라펜",
+      "price": 11950,
+      "priceText": "11,950원",
+      "unitPrice": "1개 · 10g당 27,791원",
+      "reviews": 10010,
+      "fit": "남성 입술에 은은한 컬러와 보습을 더하는 그라펜 트리플립 컬러립이에요.",
+      "con": "단점: 컬러립이라 발색이 호불호가 갈림 · 패스: 무색 립밤을 원하면",
+      "link": "https://link.coupang.com/a/jLeofv6QXA",
+      "img": "img/lipbalm-grafen-triplip.jpg",
+      "imgUrl": "https://harupick.github.io/img/lipbalm-grafen-triplip.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "립밤",
+        "그라펜",
+        "컬러립"
+      ],
+      "band": "low",
+      "search": "그라펜 트리플립 남성 립밤 컬러립",
+      "meta": "리뷰 10,010개 · 1개 · 10g당 27,791원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "그라펜 트리플립 남성 립밤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLeofv6QXA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7403222365",
+      "itemId": "23530863266"
     }
   ]
 }

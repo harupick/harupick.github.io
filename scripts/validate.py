@@ -2084,9 +2084,9 @@ def check_v18(rep: Report, data: dict):
     products_n = len(data["products"])
     info_n = len(data["info"])
 
-    # 1) 상품 수 통일 — 광고 상품 460종 (v19에서 301→460 · 정보 4편과 섞인 221/217 표기 제거)
-    if products_n != 460 or info_n != 4:
-        rep.err(f"v18_count: expected 460 products + 4 info (found {products_n} + {info_n})")
+    # 1) 상품 수 통일 — 광고 상품 635종 (v21에서 460→635 · 정보 4편과 섞인 221/217 표기 제거)
+    if products_n != 635 or info_n != 4:
+        rep.err(f"v18_count: expected 635 products + 4 info (found {products_n} + {info_n})")
     for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종</span>',
                  'if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";',
                  'if(resultCount) resultCount.textContent = "총 " + visible + "건";',
@@ -2194,7 +2194,7 @@ def check_v18(rep: Report, data: dict):
            "+ 사진 잘림 수정(.p-thumb/.fty-card-thumb object-fit: contain + #FFFFFF/#1A1A1E) "
            "+ fty-rank 대비 #FFFFFF on #141414 (다크 #141414 on #F5F5F7) "
            "+ #tryNowBtn '3초 맞춤 픽 →' + 온보딩 4단계 최신화(하단 검색·카테고리 / 단점·조건 설정 / 3초 맞춤 픽 직접 해보기 / 다크모드·공유·앱 설치) "
-           "+ 카테고리 오분류 3종 이동(멀티탭→digital · 스팀다리미→cleaning · 요가매트→health) + 2026-12-25 스냅샷 301종")
+           "+ 카테고리 오분류 3종 이동(멀티탭→digital · 스팀다리미→cleaning · 요가매트→health) + 2026-12-25 스냅샷 {products_n}종")
 
 
 def check_v19(rep: Report, data: dict):
@@ -2204,10 +2204,10 @@ def check_v19(rep: Report, data: dict):
     info_n = len(data["info"])
     cats = data["categories"]
 
-    # 1) 460종 + info 4편 + 쇼핑 카테고리 17개(+ info = 18)
-    if products_n != 460 or info_n != 4:
-        rep.err(f"v19_count: expected 460 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 460, "info": 4, "total": 464, "categories": 18}:
+    # 1) 635종 + info 4편 + 쇼핑 카테고리 17개(+ info = 18) — v21에서 460→635
+    if products_n != 635 or info_n != 4:
+        rep.err(f"v19_count: expected 635 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 635, "info": 4, "total": 639, "categories": 18}:
         rep.err(f"v19_count: unexpected counts {data.get('counts')}")
     want_new = {"appliance": "생활가전·헤어케어", "beauty": "뷰티·헤어·바디", "pet": "반려동물",
                 "stationery": "문구·오피스", "sports": "스포츠·레저·홈트"}
@@ -2224,8 +2224,8 @@ def check_v19(rep: Report, data: dict):
             rep.err(f"v19_cat: {cid} count must be > 0")
     if len(cats) != 18 or cats[-1]["id"] != "info":
         rep.err(f"v19_cat: data categories must be 18 entries ending with info (found {len(cats)})")
-    if sum(1 for p in data["products"] if p["cat"] in want_new) != 55:
-        rep.err("v19_cat: expected 55 new products across the 5 new categories")
+    if sum(1 for p in data["products"] if p["cat"] in want_new) < 55:
+        rep.err("v19_cat: expected at least 55 products across the 5 new categories")
 
     # 2) index.html CATS · CAT_ICON 에 신규 5개 등록
     for cid, lab in want_new.items():
@@ -2336,7 +2336,7 @@ def check_v19(rep: Report, data: dict):
     if len(seen_members) > 13:
         rep.err(f"v19_top10: rotation must stay within verified top categories (saw {len(seen_members)} distinct members)")
 
-    rep.ok(f"v19 (Wave3-E+4-F): products={products_n} + info={info_n} = total 464 · categories 18 (쇼핑 17 + info) · "
+    rep.ok(f"v19 (Wave3-E+4-F): products={products_n} + info={info_n} = total {products_n + info_n} · categories 18 (쇼핑 17 + info) · "
            "신규 5개 카테고리(appliance 12 · beauty 11 · pet 12 · stationery 9 · sports 11 = 55종) + "
            "TOP 10 재정립(리뷰 3,000+ 카테고리 대표 10종 · log10 리뷰 + 실할인 + 토스 가산 + 10분 슬롯 미세 회전 jitter 4 · "
            "24시간 144슬롯 변동 %d건/NEW %d건/노출 후보 %d종 · 10개 분야 중복 0) + "
@@ -2477,7 +2477,59 @@ def check_v20(rep: Report, data: dict):
            "보안(_config.yml exclude CONTRIBUTING.md·scripts/·README.md · robots Disallow · .nojekyll 제거)")
 
 
+def check_v21(rep: Report, data: dict):
+    """v21 — Wave5-G + Wave6-H +175종 병합(460→635) · 18개 카테고리 유지 · 12/25 가격 스냅샷 635종."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    products_n = len(data["products"])
+    info_n = len(data["info"])
+    cats = data["categories"]
+
+    # 1) 635종 + info 4편 = 639 · counts/categories 18 유지
+    if products_n != 635 or info_n != 4:
+        rep.err(f"v21_count: expected 635 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 635, "info": 4, "total": 639, "categories": 18}:
+        rep.err(f"v21_count: unexpected counts {data.get('counts')}")
+    if len(cats) != 18 or cats[-1]["id"] != "info":
+        rep.err(f"v21_cat: categories must stay 18 entries ending with info (found {len(cats)})")
+    if sum(c.get("count", 0) for c in cats if c["id"] != "info") != 635:
+        rep.err("v21_cat: shopping category counts must sum to 635")
+    if any(not c.get("count") for c in cats if c["id"] != "info"):
+        rep.err("v21_cat: every shopping category must have count > 0")
+
+    # 2) 신규 175종 detailPage=false → detailPage true 60 / false 575
+    dp_true = sum(1 for p in data["products"] if p.get("detailPage"))
+    if dp_true != 60 or products_n - dp_true != 575:
+        rep.err(f"v21_detail: expected detailPage true 60 / false 575 (found {dp_true} / {products_n - dp_true})")
+
+    # 3) 2026-12-25 가격 스냅샷 635종 (products id 집합과 일치)
+    ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
+    snap = ph.get("history", {}).get("2026-12-25", {})
+    if len(snap) != 635:
+        rep.err(f"v21_price_history: 2026-12-25 snapshot must have 635 entries (found {len(snap)})")
+    if set(snap) != {p["id"] for p in data["products"]}:
+        rep.err("v21_price_history: 2026-12-25 snapshot ids must match products ids")
+
+    # 4) index.html — 635 카드 · 카운트 토큰 · 메타/JSON-LD 635
+    if "<!--BUILD:COUNT:products-->635<!--/BUILD:COUNT:products-->" not in idx:
+        rep.err("v21_index: index.html products count token must read 635")
+    ad_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx))
+    info_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="info"', idx))
+    if ad_cards != 635 or info_cards != 4:
+        rep.err(f"v21_index: expected 635 ad + 4 info cards in index.html (found {ad_cards} + {info_cards})")
+    if f"검증 상품 {products_n}종" not in idx:
+        rep.err("v21_index: meta/JSON-LD '검증 상품 635종' missing")
+    if f'"numberOfItems": {products_n}' not in idx:
+        rep.err("v21_index: JSON-LD numberOfItems 635 missing")
+
+    # 5) 카테고리별 카운트 요약
+    cat_summary = ", ".join(f"{c['id']} {c['count']}" for c in cats if c["id"] != "info")
+    rep.ok(f"v21 (Wave5-G+Wave6-H): products={products_n} + info={info_n} = total {products_n + info_n} · categories 18 유지 · "
+           f"detailPage true 60 / false 575 · 2026-12-25 스냅샷 {len(snap)}종 · index 카드 635+4 · "
+           f"카테고리별 = {cat_summary}")
+
+
 def main() -> int:
+
 
 
     rep = Report()
@@ -2493,6 +2545,7 @@ def main() -> int:
     check_v18(rep, data)
     check_v19(rep, data)
     check_v20(rep, data)
+    check_v21(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

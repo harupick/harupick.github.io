@@ -14,9 +14,9 @@
       "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
       "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
     ],
-    "count": 43
+    "count": 75
   },
-  "count": 43,
+  "count": 75,
   "order": [
     "water-suksu",
     "rice-hetbahn",
@@ -60,7 +60,39 @@
     "mealkit-mychef-millefeuille-2",
     "doenjang-chungjungwon-1kg-2",
     "coffee-starbucks-dark-mix-50",
-    "kimchi-jongga-chonggak-5kg"
+    "kimchi-jongga-chonggak-5kg",
+    "banana-delmonte-800x6",
+    "tomato-gomgom-cherry-750x6",
+    "candy-chupachups-mini-600",
+    "kimchi-bibigo-yeolmu-2",
+    "cupramen-nongshim-shin-30",
+    "rice-yangban-brown-30",
+    "ramen-ottogi-yeol-35",
+    "soda-pepsi-zero-lime-72",
+    "milk-yonsei-white-900x3",
+    "tomato-cherry-2kg-6",
+    "pineapple-dole-gold-545-2",
+    "apple-freshine-chungju-2kg-3",
+    "banana-pungmi-3kg-5",
+    "udon-pulmuone-katsuo-5",
+    "fishcake-goraesa-skewer-949",
+    "mealkit-freshi-millefeuille-966",
+    "tteokguk-pulmuone-rice-15",
+    "cupramen-ottogi-jinmild-120",
+    "granola-kellogg-real-350-4",
+    "rice-ottogi-white-210-24",
+    "ramen-nongshim-black-134-16",
+    "noodle-sempio-wheat-800-6",
+    "cookie-oreo-white-600-8",
+    "snack-dryou-diget-351-5",
+    "pasta-ottogi-meat-sauce-600-2",
+    "hotsauce-tabasco-350",
+    "gochujang-sunchang-gold-170-2",
+    "salt-miwon-1kg-5",
+    "sauce-yondu-830-5",
+    "milk-mlekovita-uht-1l-48",
+    "tea-tgen-kombucha-peach-50-4",
+    "tea-dongsuh-brownrice-180-15"
   ],
   "items": [
     {
@@ -2520,6 +2552,1913 @@
       ],
       "productId": "5140279812",
       "itemId": "18108525884"
+    },
+    {
+      "id": "banana-delmonte-800x6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "델몬트 베트남산 바나나, 6개, 800g",
+      "brand": "델몬트",
+      "price": 10800,
+      "priceText": "10,800원",
+      "unitPrice": "800g×6 · 100g당 225원",
+      "reviews": 93240,
+      "fit": "아침과 간식으로 꺼내 먹는 델몬트 바나나를 800g 6개 묶음으로 사는 구성이에요.",
+      "con": "단점: 6송이라 후숙 전에 다 먹어야 함 · 패스: 1~2송이만 필요하면",
+      "link": "https://link.coupang.com/a/jLde6Mat2a",
+      "img": "img/banana-delmonte-800x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/banana-delmonte-800x6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바나나",
+        "과일",
+        "800g×6"
+      ],
+      "band": "low",
+      "search": "델몬트 베트남산 바나나 6개 800g",
+      "meta": "리뷰 93,240개 · 800g×6 · 100g당 225원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "델몬트 바나나 800g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLde6Mat2a",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8586474173",
+      "itemId": "24967604285"
+    },
+    {
+      "id": "tomato-gomgom-cherry-750x6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "곰곰 방울토마토, 750g, 6개",
+      "brand": "곰곰",
+      "price": 34860,
+      "priceText": "34,860원",
+      "unitPrice": "750g×6 · 100g당 775원",
+      "reviews": 52072,
+      "fit": "샐러드와 간식으로 씻어 먹는 곰곰 방울토마토 750g 6팩이에요.",
+      "con": "단점: 4.5kg 대량이라 신선도 안에 다 먹어야 함 · 패스: 1~2팩만 필요하면",
+      "link": "https://link.coupang.com/a/jLdfTnaFs4",
+      "img": "img/tomato-gomgom-cherry-750x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/tomato-gomgom-cherry-750x6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "방울토마토",
+        "과일",
+        "750g×6"
+      ],
+      "band": "mid",
+      "search": "곰곰 방울토마토 750g 6개",
+      "meta": "리뷰 52,072개 · 750g×6 · 100g당 775원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "곰곰 방울토마토 750g 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdfTnaFs4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1113910792",
+      "itemId": "19223680343"
+    },
+    {
+      "id": "candy-chupachups-mini-600",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "츄파춥스 미니, 600g, 1개",
+      "brand": "츄파춥스",
+      "price": 8120,
+      "priceText": "8,120원",
+      "unitPrice": "600g · 1개 · 10g당 135원",
+      "reviews": 62836,
+      "fit": "동전 크기 미니 막대사탕을 600g 한 봉에 담은 츄파춥스 미니예요.",
+      "con": "단점: 600g 대용량이라 간식으로 천천히 먹어야 함 · 패스: 작은 봉지를 원하면",
+      "link": "https://link.coupang.com/a/jLdgHP42ge",
+      "img": "img/candy-chupachups-mini-600.jpg",
+      "imgUrl": "https://harupick.github.io/img/candy-chupachups-mini-600.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "사탕",
+        "츄파춥스",
+        "600g"
+      ],
+      "band": "low",
+      "search": "츄파춥스 미니 600g",
+      "meta": "리뷰 62,836개 · 600g · 1개 · 10g당 135원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "츄파춥스 미니 600g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdgHP42ge",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "746646",
+      "itemId": "12988393569"
+    },
+    {
+      "id": "kimchi-bibigo-yeolmu-2",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "비비고 열무김치, 900g, 2개",
+      "brand": "비비고",
+      "price": 21000,
+      "priceText": "21,000원",
+      "unitPrice": "900g×2 · 100g당 1,167원",
+      "reviews": 36219,
+      "fit": "밥과 국수에 곁들이기 좋은 아삭한 비비고 열무김치 900g 2봉이에요.",
+      "con": "단점: 2봉이라 냉장 보관 공간이 필요 · 패스: 1봉만 필요하면",
+      "link": "https://link.coupang.com/a/jLdi2rsOrc",
+      "img": "img/kimchi-bibigo-yeolmu-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/kimchi-bibigo-yeolmu-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "열무김치",
+        "비비고",
+        "900g×2"
+      ],
+      "band": "mid",
+      "search": "비비고 열무김치 900g 2개",
+      "meta": "리뷰 36,219개 · 900g×2 · 100g당 1,167원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "비비고 열무김치 900g 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdi2rsOrc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1493641721",
+      "itemId": "19233286043"
+    },
+    {
+      "id": "cupramen-nongshim-shin-30",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "신라면 컵 65g, 30개",
+      "brand": "농심",
+      "price": 25840,
+      "priceText": "25,840원",
+      "unitPrice": "65g×30 · 100g당 1,325원",
+      "reviews": 193702,
+      "fit": "물만 부으면 되는 신라면 컵 65g을 30개로 채우는 컵라면 구성이에요.",
+      "con": "단점: 30개 대용량이라 보관 공간이 필요 · 패스: 용기면 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdjRtXDFc",
+      "img": "img/cupramen-nongshim-shin-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/cupramen-nongshim-shin-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컵라면",
+        "신라면",
+        "30개"
+      ],
+      "band": "mid",
+      "search": "신라면 컵 65g 30개",
+      "meta": "리뷰 193,702개 · 65g×30 · 100g당 1,325원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "신라면 컵 65g 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdjRtXDFc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "4498353",
+      "itemId": "27376595"
+    },
+    {
+      "id": "rice-yangban-brown-30",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "양반 100밥 현미밥, 130g, 30개",
+      "brand": "양반",
+      "price": 21930,
+      "priceText": "21,930원",
+      "unitPrice": "130g×30 · 100g당 562원",
+      "reviews": 83169,
+      "fit": "전자레인지 1분이면 되는 양반 현미밥 130g을 30개 쟁여 두는 구성이에요.",
+      "con": "단점: 30개 대용량이라 보관 공간이 필요 · 패스: 12개 이하를 원하면",
+      "link": "https://link.coupang.com/a/jLdkCO5OUe",
+      "img": "img/rice-yangban-brown-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/rice-yangban-brown-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "현미밥",
+        "양반",
+        "30개"
+      ],
+      "band": "mid",
+      "search": "양반 100밥 현미밥 130g 30개",
+      "meta": "리뷰 83,169개 · 130g×30 · 100g당 562원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "양반 100밥 현미밥 130g 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdkCO5OUe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "5829376555",
+      "itemId": "26889058322"
+    },
+    {
+      "id": "ramen-ottogi-yeol-35",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 열라면 120g, 35개",
+      "brand": "오뚜기",
+      "price": 19380,
+      "priceText": "19,380원",
+      "unitPrice": "120g×35 · 100g당 461원",
+      "reviews": 266791,
+      "fit": "매운 국물이 땡길 때 끓이는 오뚜기 열라면을 35개 묶음으로 사는 구성이에요.",
+      "con": "단점: 35개 대용량이라 매운맛이 부담되면 남음 · 패스: 순한맛·소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdlnEqeXs",
+      "img": "img/ramen-ottogi-yeol-35.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-ottogi-yeol-35.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "라면",
+        "열라면",
+        "35개"
+      ],
+      "band": "low",
+      "search": "오뚜기 열라면 120g 35개",
+      "meta": "리뷰 266,791개 · 120g×35 · 100g당 461원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 열라면 120g 35개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdlnEqeXs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "6930792814",
+      "itemId": "25981826896"
+    },
+    {
+      "id": "soda-pepsi-zero-lime-72",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "펩시 제로슈거 라임향, 355ml, 72개",
+      "brand": "펩시",
+      "price": 45200,
+      "priceText": "45,200원",
+      "unitPrice": "355ml×72 · 100ml당 177원",
+      "reviews": 100846,
+      "fit": "제로슈거 라임향 펩시를 355ml 72캔으로 쟁여 두는 탄산음료 구성이에요.",
+      "con": "단점: 72캔 대량이라 보관 공간이 큼 · 패스: 12~24캔을 원하면",
+      "link": "https://link.coupang.com/a/jLdl9Z0VHw",
+      "img": "img/soda-pepsi-zero-lime-72.jpg",
+      "imgUrl": "https://harupick.github.io/img/soda-pepsi-zero-lime-72.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "제로콜라",
+        "펩시",
+        "355ml×72"
+      ],
+      "band": "mid",
+      "search": "펩시 제로슈거 라임향 355ml 72개",
+      "meta": "리뷰 100,846개 · 355ml×72 · 100ml당 177원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "펩시 제로슈거 라임향 355ml 72캔",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdl9Z0VHw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "8323333308",
+      "itemId": "20048250812"
+    },
+    {
+      "id": "milk-yonsei-white-900x3",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "연세우유 전용목장 흰우유, 900ml, 3개",
+      "brand": "연세우유",
+      "price": 3340,
+      "priceText": "3,340원",
+      "unitPrice": "900ml×3 · 100ml당 124원",
+      "reviews": 48858,
+      "fit": "고소한 흰우유를 900ml 3개로 담은 연세우유 전용목장 우유예요.",
+      "con": "단점: 3개라 유통기한 안에 다 마셔야 함 · 패스: 멸균우유를 원하면",
+      "link": "https://link.coupang.com/a/jLdmUW6myq",
+      "img": "img/milk-yonsei-white-900x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-yonsei-white-900x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "우유",
+        "연세우유",
+        "900ml×3"
+      ],
+      "band": "low",
+      "search": "연세우유 전용목장 흰우유 900ml 3개",
+      "meta": "리뷰 48,858개 · 900ml×3 · 100ml당 124원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "연세우유 전용목장 흰우유 900ml 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdmUW6myq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "222511802",
+      "itemId": "19272804077"
+    },
+    {
+      "id": "tomato-cherry-2kg-6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "대추방울토마토, 2kg, 6박스",
+      "brand": "대추방울토마토",
+      "price": 54820,
+      "priceText": "54,820원",
+      "unitPrice": "2kg × 6박스 · 100g당 457원",
+      "reviews": 211989,
+      "fit": "샐러드·간식으로 매일 집어 먹는 대추방울토마토 2kg 6박스 묶음이에요.",
+      "con": "단점: 6박스 대량이라 다 먹기 전에 물러질 수 있음 · 패스: 1~2박스 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdGz0irU4",
+      "img": "img/tomato-cherry-2kg-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/tomato-cherry-2kg-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "방울토마토",
+        "2kg×6",
+        "과일"
+      ],
+      "band": "mid",
+      "search": "대추방울토마토 2kg 6박스",
+      "meta": "리뷰 211,989개 · 2kg × 6박스 · 100g당 457원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "대추방울토마토 2kg 6박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdGz0irU4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7623790443",
+      "itemId": "21043222114"
+    },
+    {
+      "id": "pineapple-dole-gold-545-2",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "델몬트 골드파인, 545g, 2개",
+      "brand": "델몬트",
+      "price": 11340,
+      "priceText": "11,340원",
+      "unitPrice": "545g × 2개 · 100g당 1,040원",
+      "reviews": 68938,
+      "fit": "껍질을 벗겨 바로 먹는 델몬트 골드파인 545g 두 통이에요.",
+      "con": "단점: 통조림이라 생 파인애플 향은 덜함 · 패스: 생과일 파인애플을 원하면",
+      "link": "https://link.coupang.com/a/jLdHl2XReK",
+      "img": "img/pineapple-dole-gold-545-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/pineapple-dole-gold-545-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "델몬트",
+        "파인애플",
+        "통조림"
+      ],
+      "band": "low",
+      "search": "델몬트 골드파인 545g 2개",
+      "meta": "리뷰 68,938개 · 545g × 2개 · 100g당 1,040원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "델몬트 골드파인 파인애플",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdHl2XReK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6486490867",
+      "itemId": "19225548860"
+    },
+    {
+      "id": "apple-freshine-chungju-2kg-3",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "프레샤인 당도선별 충주 세척 사과, 2kg(중과), 3박스",
+      "brand": "프레샤인",
+      "price": 52850,
+      "priceText": "52,850원",
+      "unitPrice": "2kg(중과) × 3박스 · 100g당 881원",
+      "reviews": 44465,
+      "fit": "아침 사과로 챙겨 먹는 프레샤인 충주 세척 사과 2kg 3박스 묶음이에요.",
+      "con": "단점: 6kg 대량이라 보관 공간이 필요하고 중과는 크기가 들쭉날쭉 · 패스: 소량·소과를 원하면",
+      "link": "https://link.coupang.com/a/jLdIeG69sa",
+      "img": "img/apple-freshine-chungju-2kg-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/apple-freshine-chungju-2kg-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "사과",
+        "충주",
+        "세척사과"
+      ],
+      "band": "mid",
+      "search": "프레샤인 충주 세척 사과 2kg 3박스",
+      "meta": "리뷰 44,465개 · 2kg(중과) × 3박스 · 100g당 881원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "프레샤인 충주 세척 사과",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdIeG69sa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5392751731",
+      "itemId": "19225406685"
+    },
+    {
+      "id": "banana-pungmi-3kg-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "풍미왕 바나나, 3kg 내외, 5개",
+      "brand": "풍미왕",
+      "price": 56750,
+      "priceText": "56,750원",
+      "unitPrice": "3kg 내외 × 5개 · 100g당 378원",
+      "reviews": 56641,
+      "fit": "집에서 듬뿍 꺼내 먹는 풍미왕 바나나 3kg 5박스 묶음이에요.",
+      "con": "단점: 15kg 대량이라 금방 익어 냉동 보관이 필요할 수 있음 · 패스: 1~2kg 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdIZLYlZA",
+      "img": "img/banana-pungmi-3kg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/banana-pungmi-3kg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "바나나",
+        "3kg×5",
+        "과일"
+      ],
+      "band": "mid",
+      "search": "풍미왕 바나나 3kg 5개",
+      "meta": "리뷰 56,641개 · 3kg 내외 × 5개 · 100g당 378원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "풍미왕 바나나 3kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdIZLYlZA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "116251088",
+      "itemId": "29138235242"
+    },
+    {
+      "id": "udon-pulmuone-katsuo-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "풀무원 정통 가쓰오 우동 4인분, 943.2g, 5개",
+      "brand": "풀무원",
+      "price": 40210,
+      "priceText": "40,210원",
+      "unitPrice": "4인분 943.2g × 5개 · 100g당 853원",
+      "reviews": 42988,
+      "fit": "저녁에 몇 분이면 끓이는 풀무원 가쓰오 우동 4인분 5개 묶음이에요.",
+      "con": "단점: 20인분 대량이라 냉동실 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLdJSY5Nv2",
+      "img": "img/udon-pulmuone-katsuo-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/udon-pulmuone-katsuo-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "가쓰오우동",
+        "4인분",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "풀무원 정통 가쓰오 우동 4인분 5개",
+      "meta": "리뷰 42,988개 · 4인분 943.2g × 5개 · 100g당 853원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "풀무원 가쓰오 우동 4인분",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdJSY5Nv2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1371175596",
+      "itemId": "19225064649"
+    },
+    {
+      "id": "fishcake-goraesa-skewer-949",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "고래사어묵 도톰하고 쫄깃한 꼬치어묵 22개입 (냉동), 949g, 1개",
+      "brand": "고래사어묵",
+      "price": 15900,
+      "priceText": "15,900원",
+      "unitPrice": "22개입 949g · 100g당 1,675원",
+      "reviews": 41636,
+      "fit": "우동·어묵탕 국물에 꽂아 넣는 고래사 꼬치어묵 22개입이에요.",
+      "con": "단점: 냉동 보관이라 해동 후에는 빨리 먹어야 함 · 패스: 국물용 사각 어묵을 원하면",
+      "link": "https://link.coupang.com/a/jLdKTCCVci",
+      "img": "img/fishcake-goraesa-skewer-949.jpg",
+      "imgUrl": "https://harupick.github.io/img/fishcake-goraesa-skewer-949.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "꼬치어묵",
+        "22개입",
+        "냉동"
+      ],
+      "band": "low",
+      "search": "고래사 꼬치어묵 22개입 949g",
+      "meta": "리뷰 41,636개 · 22개입 949g · 100g당 1,675원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "고래사 꼬치어묵 22개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdKTCCVci",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1241463834",
+      "itemId": "2237178489"
+    },
+    {
+      "id": "mealkit-freshi-millefeuille-966",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "프레시지 더큰 밀푀유 나베 밀키트 2인분, 966g, 1개",
+      "brand": "프레시지",
+      "price": 19200,
+      "priceText": "19,200원",
+      "unitPrice": "2인분 966g · 100g당 1,988원",
+      "reviews": 31494,
+      "fit": "집에서 배추·돼지고기 밀푀유 나베를 후다닥 끓여 먹는 프레시지 밀키트예요.",
+      "con": "단점: 2인분이라 1인 가구는 나눠 먹어야 함 · 패스: 1인분 반조리식을 원하면",
+      "link": "https://link.coupang.com/a/jLdLI00UeW",
+      "img": "img/mealkit-freshi-millefeuille-966.jpg",
+      "imgUrl": "https://harupick.github.io/img/mealkit-freshi-millefeuille-966.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀키트",
+        "밀푀유나베",
+        "2인분"
+      ],
+      "band": "low",
+      "search": "프레시지 더큰 밀푀유 나베 밀키트 2인분",
+      "meta": "리뷰 31,494개 · 2인분 966g · 100g당 1,988원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "프레시지 밀푀유 나베 밀키트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdLI00UeW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "273882943",
+      "itemId": "864059202"
+    },
+    {
+      "id": "tteokguk-pulmuone-rice-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "풀무원 순쌀 떡국떡, 1.5kg, 1개",
+      "brand": "풀무원",
+      "price": 5590,
+      "priceText": "5,590원",
+      "unitPrice": "1.5kg · 100g당 373원",
+      "reviews": 28596,
+      "fit": "주말 떡국 한 솥 끓이는 풀무원 순쌀 떡국떡 1.5kg이에요.",
+      "con": "단점: 1.5kg이라 한 끼에 다 먹기엔 많아 냉동 보관이 필요함 · 패스: 300~500g 소포장을 원하면",
+      "link": "https://link.coupang.com/a/jLdMzd4rAG",
+      "img": "img/tteokguk-pulmuone-rice-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/tteokguk-pulmuone-rice-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "떡국떡",
+        "순쌀",
+        "1.5kg"
+      ],
+      "band": "low",
+      "search": "풀무원 순쌀 떡국떡 1.5kg",
+      "meta": "리뷰 28,596개 · 1.5kg · 100g당 373원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "풀무원 순쌀 떡국떡 1.5kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdMzd4rAG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1278087108",
+      "itemId": "2285253352"
+    },
+    {
+      "id": "cupramen-ottogi-jinmild-120",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 진라면 컵 매운맛 65g, 120개",
+      "brand": "오뚜기",
+      "price": 74580,
+      "priceText": "74,580원",
+      "unitPrice": "65g × 120개 · 100g당 956원",
+      "reviews": 160550,
+      "fit": "야식·간식으로 한 컵씩 뜯어 먹는 오뚜기 진라면 컵 매운맛 120개 한 박스예요.",
+      "con": "단점: 120개 대량이라 보관 공간이 필요하고 매운맛이라 호불호가 갈림 · 패스: 순한맛·소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdN5WFsRM",
+      "img": "img/cupramen-ottogi-jinmild-120.jpg",
+      "imgUrl": "https://harupick.github.io/img/cupramen-ottogi-jinmild-120.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "컵라면",
+        "진라면",
+        "120개"
+      ],
+      "band": "high",
+      "search": "오뚜기 진라면 컵 매운맛 65g 120개",
+      "meta": "리뷰 160,550개 · 65g × 120개 · 100g당 956원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 진라면 컵 매운맛 120개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdN5WFsRM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "3833856",
+      "itemId": "29191893851"
+    },
+    {
+      "id": "granola-kellogg-real-350-4",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "켈로그 리얼 그래놀라 오리지널 시리얼, 350g, 4개",
+      "brand": "켈로그",
+      "price": 18800,
+      "priceText": "18,800원",
+      "unitPrice": "350g × 4개 · 100g당 1,343원",
+      "reviews": 81379,
+      "fit": "우유에 말아 아침으로 먹는 켈로그 리얼 그래놀라 오리지널 350g 4개 묶음이에요.",
+      "con": "단점: 4개 묶음이라 봉지가 커 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLdQGYqP4S",
+      "img": "img/granola-kellogg-real-350-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/granola-kellogg-real-350-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "그래놀라",
+        "켈로그",
+        "시리얼"
+      ],
+      "band": "low",
+      "search": "켈로그 리얼 그래놀라 오리지널 350g 4개",
+      "meta": "리뷰 81,379개 · 350g × 4개 · 100g당 1,343원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "켈로그 리얼 그래놀라",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdQGYqP4S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7012375223",
+      "itemId": "27838147220"
+    },
+    {
+      "id": "rice-ottogi-white-210-24",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 흰밥, 210g, 24개",
+      "brand": "오뚜기",
+      "price": 21810,
+      "priceText": "21,810원",
+      "unitPrice": "210g × 24개 · 100g당 433원",
+      "reviews": 103074,
+      "fit": "전자레인지에 데워 바로 먹는 오뚜기 흰밥 210g 24개 묶음이에요.",
+      "con": "단점: 24개 대량이라 보관 공간이 필요함 · 패스: 현미밥·소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdRsgzoe6",
+      "img": "img/rice-ottogi-white-210-24.jpg",
+      "imgUrl": "https://harupick.github.io/img/rice-ottogi-white-210-24.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "즉석밥",
+        "흰밥",
+        "24개"
+      ],
+      "band": "mid",
+      "search": "오뚜기 흰밥 210g 24개",
+      "meta": "리뷰 103,074개 · 210g × 24개 · 100g당 433원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 흰밥 210g 24개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdRsgzoe6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7038410650",
+      "itemId": "3961837189"
+    },
+    {
+      "id": "ramen-nongshim-black-134-16",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "신라면 블랙 134g, 16개",
+      "brand": "농심",
+      "price": 16660,
+      "priceText": "16,660원",
+      "unitPrice": "134g × 16개 · 100g당 777원",
+      "reviews": 62389,
+      "fit": "국물이 진한 신라면 블랙 134g 16개 묶음이에요.",
+      "con": "단점: 16개라 보관 공간이 필요하고 일반 신라면보다 가격대가 높음 · 패스: 일반 라면 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLdSj0X6uO",
+      "img": "img/ramen-nongshim-black-134-16.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-nongshim-black-134-16.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "신라면블랙",
+        "16개",
+        "라면"
+      ],
+      "band": "low",
+      "search": "신라면 블랙 134g 16개",
+      "meta": "리뷰 62,389개 · 134g × 16개 · 100g당 777원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "신라면 블랙 16개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdSj0X6uO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8243930101",
+      "itemId": "20271431441"
+    },
+    {
+      "id": "noodle-sempio-wheat-800-6",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "샘표 쌀 소면, 800g, 6개",
+      "brand": "샘표",
+      "price": 28020,
+      "priceText": "28,020원",
+      "unitPrice": "800g × 6개 · 100g당 584원",
+      "reviews": 31972,
+      "fit": "잔치국수·비빔국수용 샘표 쌀 소면 800g 6개 묶음이에요.",
+      "con": "단점: 4.8kg 대량이라 보관 공간이 필요함 · 패스: 1~2개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdTfnVzrg",
+      "img": "img/noodle-sempio-wheat-800-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/noodle-sempio-wheat-800-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "소면",
+        "샘표",
+        "쌀소면"
+      ],
+      "band": "mid",
+      "search": "샘표 쌀 소면 800g 6개",
+      "meta": "리뷰 31,972개 · 800g × 6개 · 100g당 584원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "샘표 쌀 소면 800g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdTfnVzrg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8244065249",
+      "itemId": "22204415180"
+    },
+    {
+      "id": "cookie-oreo-white-600-8",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오레오 화이트 샌드위치 쿠키, 600g, 8개",
+      "brand": "오레오",
+      "price": 41280,
+      "priceText": "41,280원",
+      "unitPrice": "600g × 8개 · 10g당 86원",
+      "reviews": 70880,
+      "fit": "우유·커피와 곁들이는 오레오 화이트 샌드위치 쿠키 600g 8개 묶음이에요.",
+      "con": "단점: 4.8kg 대량이라 보관 공간이 필요함 · 패스: 오리지널·소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdT6E02Vg",
+      "img": "img/cookie-oreo-white-600-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/cookie-oreo-white-600-8.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "오레오",
+        "화이트쿠키",
+        "600g×8"
+      ],
+      "band": "mid",
+      "search": "오레오 화이트 샌드위치 쿠키 600g 8개",
+      "meta": "리뷰 70,880개 · 600g × 8개 · 10g당 86원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오레오 화이트 샌드위치 쿠키",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdT6E02Vg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8402456448",
+      "itemId": "29306477155"
+    },
+    {
+      "id": "snack-dryou-diget-351-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "닥터유 다이제, 351g, 5개",
+      "brand": "오리온",
+      "price": 11160,
+      "priceText": "11,160원",
+      "unitPrice": "351g × 5개 · 10g당 64원",
+      "reviews": 30302,
+      "fit": "출출할 때 한 봉지씩 뜯는 닥터유 다이제 351g 5개 묶음이에요.",
+      "con": "단점: 5개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLdUVSXFDM",
+      "img": "img/snack-dryou-diget-351-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/snack-dryou-diget-351-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "다이제",
+        "닥터유",
+        "5개"
+      ],
+      "band": "low",
+      "search": "닥터유 다이제 351g 5개",
+      "meta": "리뷰 30,302개 · 351g × 5개 · 10g당 64원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "닥터유 다이제",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdUVSXFDM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "24081123",
+      "itemId": "9187929990"
+    },
+    {
+      "id": "pasta-ottogi-meat-sauce-600-2",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 프레스코 미트 파스타 소스, 600g, 2개",
+      "brand": "오뚜기",
+      "price": 8980,
+      "priceText": "8,980원",
+      "unitPrice": "600g × 2개 · 100g당 748원",
+      "reviews": 51647,
+      "fit": "스파게티 면에 부어 끓이는 오뚜기 프레스코 미트 파스타 소스 600g 2개예요.",
+      "con": "단점: 2개 묶음이라 개봉 후 빨리 써야 함 · 패스: 1개 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLdXqMyjoy",
+      "img": "img/pasta-ottogi-meat-sauce-600-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/pasta-ottogi-meat-sauce-600-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "파스타소스",
+        "미트소스",
+        "600g×2"
+      ],
+      "band": "low",
+      "search": "오뚜기 프레스코 미트 파스타 소스 600g 2개",
+      "meta": "리뷰 51,647개 · 600g × 2개 · 100g당 748원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오뚜기 프레스코 미트 파스타 소스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdXqMyjoy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5245001229",
+      "itemId": "17905187485"
+    },
+    {
+      "id": "hotsauce-tabasco-350",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "타바스코 핫소스, 350ml, 1개",
+      "brand": "타바스코",
+      "price": 9720,
+      "priceText": "9,720원",
+      "unitPrice": "350ml · 100ml당 2,777원",
+      "reviews": 41845,
+      "fit": "피자·달걀에 매콤함을 더하는 타바스코 핫소스 350ml 큰 병이에요.",
+      "con": "단점: 350ml 대용량이라 자주 안 쓰면 남기 쉬움 · 패스: 60ml 소병을 원하면",
+      "link": "https://link.coupang.com/a/jLdYd7Z6Zg",
+      "img": "img/hotsauce-tabasco-350.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotsauce-tabasco-350.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "타바스코",
+        "핫소스",
+        "350ml"
+      ],
+      "band": "low",
+      "search": "타바스코 핫소스 350ml",
+      "meta": "리뷰 41,845개 · 350ml · 100ml당 2,777원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "타바스코 핫소스 350ml",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdYd7Z6Zg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "177233",
+      "itemId": "18086187845"
+    },
+    {
+      "id": "gochujang-sunchang-gold-170-2",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "순창궁 태양초 골드 고추장, 170g, 2개",
+      "brand": "순창궁",
+      "price": 1690,
+      "priceText": "1,690원",
+      "unitPrice": "170g × 2개 · 100g당 497원",
+      "reviews": 55401,
+      "fit": "찌개·비빔밥 양념에 한 통씩 쓰는 순창궁 태양초 골드 고추장 170g 2개예요.",
+      "con": "단점: 170g 2개 소용량이라 자주 쓰면 금방 떨어짐 · 패스: 1kg 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLdY3DxRLM",
+      "img": "img/gochujang-sunchang-gold-170-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/gochujang-sunchang-gold-170-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "고추장",
+        "순창",
+        "170g×2"
+      ],
+      "band": "low",
+      "search": "순창궁 태양초 골드 고추장 170g 2개",
+      "meta": "리뷰 55,401개 · 170g × 2개 · 100g당 497원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "순창궁 태양초 골드 고추장",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdY3DxRLM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8411449173",
+      "itemId": "7246437251"
+    },
+    {
+      "id": "salt-miwon-1kg-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "미원 맛소금, 1kg, 5개",
+      "brand": "미원",
+      "price": 16640,
+      "priceText": "16,640원",
+      "unitPrice": "1kg × 5개 · 1세트당 3,328원",
+      "reviews": 111904,
+      "fit": "국·반찬 간을 맞추는 미원 맛소금 1kg 5개 묶음이에요.",
+      "con": "단점: 5kg 대량이라 보관 공간이 필요함 · 패스: 500g 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLdZ58mVWK",
+      "img": "img/salt-miwon-1kg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/salt-miwon-1kg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "맛소금",
+        "미원",
+        "1kg×5"
+      ],
+      "band": "low",
+      "search": "미원 맛소금 1kg 5개",
+      "meta": "리뷰 111,904개 · 1kg × 5개 · 1세트당 3,328원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "미원 맛소금 1kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdZ58mVWK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1483853018",
+      "itemId": "2548872586"
+    },
+    {
+      "id": "sauce-yondu-830-5",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "연두 요리에센스 순, 830ml, 5개",
+      "brand": "연두",
+      "price": 33020,
+      "priceText": "33,020원",
+      "unitPrice": "830ml × 5개 · 10ml당 80원",
+      "reviews": 45224,
+      "fit": "국·찌개에 조미료 대신 넣는 연두 요리에센스 순 830ml 5개 묶음이에요.",
+      "con": "단점: 5개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLd0OU06jQ",
+      "img": "img/sauce-yondu-830-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/sauce-yondu-830-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "연두",
+        "요리에센스",
+        "830ml×5"
+      ],
+      "band": "mid",
+      "search": "연두 요리에센스 순 830ml 5개",
+      "meta": "리뷰 45,224개 · 830ml × 5개 · 10ml당 80원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "연두 요리에센스 순",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd0OU06jQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8244245116",
+      "itemId": "19610820263"
+    },
+    {
+      "id": "milk-mlekovita-uht-1l-48",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "믈레코비타 3.5% 멸균우유, 1L, 48개",
+      "brand": "믈레코비타",
+      "price": 60400,
+      "priceText": "60,400원",
+      "unitPrice": "1L × 48개 · 100ml당 126원",
+      "reviews": 119006,
+      "fit": "상온 보관이 되는 믈레코비타 3.5% 멸균우유 1L 48개 한 박스예요.",
+      "con": "단점: 48개 대량이라 보관 공간이 필요함 · 패스: 6~12개 묶음을 원하면",
+      "link": "https://link.coupang.com/a/jLd1Dpnvy0",
+      "img": "img/milk-mlekovita-uht-1l-48.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-mlekovita-uht-1l-48.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "멸균우유",
+        "믈레코비타",
+        "1L×48"
+      ],
+      "band": "mid",
+      "search": "믈레코비타 3.5% 멸균우유 1L 48개",
+      "meta": "리뷰 119,006개 · 1L × 48개 · 100ml당 126원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "믈레코비타 멸균우유 1L 48개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd1Dpnvy0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9536213705",
+      "itemId": "28605621753"
+    },
+    {
+      "id": "tea-tgen-kombucha-peach-50-4",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "티젠 콤부차 피치, 5g, 50개입, 4개",
+      "brand": "티젠",
+      "price": 49200,
+      "priceText": "49,200원",
+      "unitPrice": "5g × 50개입 × 4개 · 10g당 492원",
+      "reviews": 51448,
+      "fit": "물에 녹여 마시는 티젠 콤부차 피치 50개입 4개 묶음이에요.",
+      "con": "단점: 200개입 대량이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLd5J1zbq0",
+      "img": "img/tea-tgen-kombucha-peach-50-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/tea-tgen-kombucha-peach-50-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "콤부차",
+        "티젠",
+        "피치"
+      ],
+      "band": "mid",
+      "search": "티젠 콤부차 피치 50개입 4개",
+      "meta": "리뷰 51,448개 · 5g × 50개입 × 4개 · 10g당 492원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "티젠 콤부차 피치",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd5J1zbq0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "9352874334",
+      "itemId": "29192679855"
+    },
+    {
+      "id": "tea-dongsuh-brownrice-180-15",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "동서 현미녹차, 1.5g, 180개입, 15개",
+      "brand": "동서",
+      "price": 133070,
+      "priceText": "133,070원",
+      "unitPrice": "1.5g × 180개입 × 15개 · 10g당 329원",
+      "reviews": 43188,
+      "fit": "식후에 한 잔씩 우려 마시는 동서 현미녹차 180개입 15개 묶음이에요.",
+      "con": "단점: 2,700개입 대량이라 보관 공간이 필요함 · 패스: 1~2개를 원하면",
+      "link": "https://link.coupang.com/a/jLd6vVWJFI",
+      "img": "img/tea-dongsuh-brownrice-180-15.jpg",
+      "imgUrl": "https://harupick.github.io/img/tea-dongsuh-brownrice-180-15.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "현미녹차",
+        "동서",
+        "180개입"
+      ],
+      "band": "high",
+      "search": "동서 현미녹차 180개입 15개",
+      "meta": "리뷰 43,188개 · 1.5g × 180개입 × 15개 · 10g당 329원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "동서 현미녹차",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLd6vVWJFI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6971832262",
+      "itemId": "29194421430"
     }
   ]
 }

@@ -17,9 +17,9 @@
       "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
       "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요."
     ],
-    "count": 20
+    "count": 22
   },
-  "count": 20,
+  "count": 22,
   "order": [
     "heater-seh",
     "mat-hanil",
@@ -40,7 +40,9 @@
     "mat-hanilmedical-ondol-lancho-mini",
     "hotpack-happydays-pocket-100",
     "hotpack-haruon-sticker-18",
-    "hotpack-livingsgongshik-foot-30"
+    "hotpack-livingsgongshik-foot-30",
+    "electricblanket-hanil-bear-single",
+    "carbonmat-caboni-largeking"
   ],
   "items": [
     {
@@ -1210,6 +1212,124 @@
       ],
       "productId": "7072250210",
       "itemId": "13509053500"
+    },
+    {
+      "id": "electricblanket-hanil-bear-single",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "HanilMedical 고급 전기요 곰인형, 그레이, 싱글(1000 x 1800 mm)",
+      "brand": "한일의료기",
+      "price": 25900,
+      "priceText": "25,900원",
+      "unitPrice": "싱글(1000×1800mm) · 그레이",
+      "reviews": 3800,
+      "fit": "한겨울 침대와 소파에 펴고 쓰는 한일의료기 고급 전기요 곰인형 싱글(1000×1800mm)예요.",
+      "con": "단점: 싱글 사이즈라 2인 침대엔 좁음 · 패스: 더블·라지 사이즈를 원하면",
+      "link": "https://link.coupang.com/a/jLdrO4i2LY",
+      "img": "img/electricblanket-hanil-bear-single.jpg",
+      "imgUrl": "https://harupick.github.io/img/electricblanket-hanil-bear-single.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기요",
+        "한일의료기",
+        "싱글"
+      ],
+      "band": "mid",
+      "search": "한일의료기 고급 전기요 곰인형 그레이 싱글 1000x1800",
+      "meta": "리뷰 3,800개 · 싱글(1000×1800mm) · 그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일의료기 고급 전기요 곰인형 그레이 싱글",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdrO4i2LY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8646136846",
+      "itemId": "25094517302"
+    },
+    {
+      "id": "carbonmat-caboni-largeking",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "본사 공식 카보니 IOT 탄소매트 카본 전기매트, 라지킹 기본형, 극세사그레이",
+      "brand": "카보니",
+      "price": 227920,
+      "priceText": "227,920원",
+      "unitPrice": "라지킹 · 극세사그레이",
+      "reviews": 1053,
+      "fit": "침대 위에 깔고 쓰는 카보니 IOT 탄소매트 카본 전기매트 라지킹(극세사그레이)이에요.",
+      "con": "단점: 227,920원으로 가격대가 높고 라지킹이라 침대 폭을 확인해야 함 · 패스: 싱글 전기요를 원하면",
+      "link": "https://link.coupang.com/a/jLdsFRTGeG",
+      "img": "img/carbonmat-caboni-largeking.jpg",
+      "imgUrl": "https://harupick.github.io/img/carbonmat-caboni-largeking.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기매트",
+        "탄소매트",
+        "라지킹"
+      ],
+      "band": "high",
+      "search": "카보니 IOT 탄소매트 카본 전기매트 라지킹",
+      "meta": "리뷰 1,053개 · 라지킹 · 극세사그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "카보니 IOT 탄소매트 라지킹",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdsFRTGeG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "8280048108",
+      "itemId": "23871089969"
     }
   ]
 }

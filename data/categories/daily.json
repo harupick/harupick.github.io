@@ -14,9 +14,9 @@
       "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
       "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
     ],
-    "count": 32
+    "count": 35
   },
-  "count": 32,
+  "count": 35,
   "order": [
     "wipes-magicbright",
     "detergent-touch",
@@ -49,7 +49,10 @@
     "freshener-febreze-refresh-refill-6",
     "freshener-wdressroom-97-3sets",
     "dehumidifier-pigeon-smgzero-18",
-    "dehumidifier-scart-closet-30"
+    "dehumidifier-scart-closet-30",
+    "kitchentowel-kodi-ukp-6x20",
+    "vinylbag-cleanlab-400x18",
+    "zipperbag-ezn-mini-5"
   ],
   "items": [
     {
@@ -1886,6 +1889,185 @@
       ],
       "productId": "7042979309",
       "itemId": "29352148398"
+    },
+    {
+      "id": "kitchentowel-kodi-ukp-6x20",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "코디 기름먹는 UKP 천연펄프 키친타올, 6롤, 20개",
+      "brand": "코디",
+      "price": 92280,
+      "priceText": "92,280원",
+      "unitPrice": "6롤×20 · 10매당 7,690원",
+      "reviews": 44616,
+      "fit": "기름 흡수가 좋은 천연펄프 키친타올을 6롤 20팩으로 쟁여 두는 코디 구성이에요.",
+      "con": "단점: 120롤 대용량이라 보관 공간이 큼 · 패스: 4~6롤만 필요하면",
+      "link": "https://link.coupang.com/a/jLdzlhSZtQ",
+      "img": "img/kitchentowel-kodi-ukp-6x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-kodi-ukp-6x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타올",
+        "코디",
+        "6롤×20"
+      ],
+      "band": "high",
+      "search": "코디 기름먹는 UKP 천연펄프 키친타올 6롤 20개",
+      "meta": "리뷰 44,616개 · 6롤×20 · 10매당 7,690원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코디 기름먹는 키친타올 6롤 20팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdzlhSZtQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1055968",
+      "itemId": "29192630177"
+    },
+    {
+      "id": "vinylbag-cleanlab-400x18",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "크린랩 크린백 25cm x 35cm, 중(M), 400개입, 18개",
+      "brand": "크린랩",
+      "price": 152050,
+      "priceText": "152,050원",
+      "unitPrice": "400매×18 · 1매당 21원",
+      "reviews": 78523,
+      "fit": "주방과 쓰레기통에 두루 쓰는 크린랩 크린백 25×35 중형을 400매 18팩으로 쟁여 둬요.",
+      "con": "단점: 7,200매 대용량이라 보관 상자가 필요 · 패스: 100매 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdz5Cop9o",
+      "img": "img/vinylbag-cleanlab-400x18.jpg",
+      "imgUrl": "https://harupick.github.io/img/vinylbag-cleanlab-400x18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "크린백",
+        "위생백",
+        "400매×18"
+      ],
+      "band": "high",
+      "search": "크린랩 크린백 25cm x 35cm 중 400개입 18개",
+      "meta": "리뷰 78,523개 · 400매×18 · 1매당 21원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크린랩 크린백 400매 18팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdz5Cop9o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8582731394",
+      "itemId": "29320746535"
+    },
+    {
+      "id": "zipperbag-ezn-mini-5",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "EZn이지엔 베이직 싱글지퍼백, 미니(XS), 240개입, 5개",
+      "brand": "EZn",
+      "price": 39100,
+      "priceText": "39,100원",
+      "unitPrice": "240매×5 · 1매당 33원",
+      "reviews": 3247,
+      "fit": "소량 반찬과 간식을 나눠 담는 이지엔 베이직 싱글 지퍼백 미니를 240매 5팩으로 담았어요.",
+      "con": "단점: 미니 사이즈라 큰 식재료는 못 담음 · 패스: 대형 지퍼백을 원하면",
+      "link": "https://link.coupang.com/a/jLdARVBIGa",
+      "img": "img/zipperbag-ezn-mini-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/zipperbag-ezn-mini-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "지퍼백",
+        "미니",
+        "240매×5"
+      ],
+      "band": "mid",
+      "search": "EZn 이지엔 베이직 싱글지퍼백 미니 240개입 5개",
+      "meta": "리뷰 3,247개 · 240매×5 · 1매당 33원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "EZn 이지엔 싱글 지퍼백 미니 240매 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdARVBIGa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8561117490",
+      "itemId": "25938046573"
     }
   ]
 }

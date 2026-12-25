@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 40
+    "count": 52
   },
-  "count": 40,
+  "count": 52,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -57,7 +57,19 @@
     "joycon-hssw506-orange-lime",
     "hub-iptime-h8005",
     "dock-nextu-852dcu3",
-    "speaker-ashton-at1000k"
+    "speaker-ashton-at1000k",
+    "usb-samsung-muf64be3",
+    "keyboard-abko-k560-red",
+    "keyboard-logitech-k270",
+    "powerstrip-aidgeong-4000w-7m",
+    "earbuds-britz-tws7",
+    "watchfilm-sinji-fullcover-5",
+    "charger-ellago-gw2-stand",
+    "hdd-seagate-onetouch-1tb",
+    "usb-samsung-typec-256",
+    "earbuds-akro-probuds-silver",
+    "monitorarm-camelmount-fmav2",
+    "charger-boltik-50w-cc"
   ],
   "items": [
     {
@@ -2295,6 +2307,706 @@
       ],
       "productId": "6441624878",
       "itemId": "58203863"
+    },
+    {
+      "id": "usb-samsung-muf64be3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 USB 메모리 MUF-64BE3/APC, 64GB, 1개",
+      "brand": "삼성전자",
+      "price": 40200,
+      "priceText": "40,200원",
+      "unitPrice": "64GB · 1개",
+      "reviews": 20857,
+      "fit": "과제와 문서, 사진을 64GB로 담아 옮기는 삼성전자 USB 메모리 MUF-64BE3예요.",
+      "con": "단점: 64GB라 대용량 영상 보관엔 부족 · 패스: 128~256GB를 원하면",
+      "link": "https://link.coupang.com/a/jLcZf0eKjc",
+      "img": "img/usb-samsung-muf64be3.jpg",
+      "imgUrl": "https://harupick.github.io/img/usb-samsung-muf64be3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "USB메모리",
+        "64GB",
+        "삼성전자"
+      ],
+      "band": "mid",
+      "search": "삼성전자 USB 메모리 MUF-64BE3 64GB",
+      "meta": "리뷰 20,857개 · 64GB · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼성전자 MUF-64BE3 USB 메모리 64GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcZf0eKjc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "111559792",
+      "itemId": "335977106"
+    },
+    {
+      "id": "keyboard-abko-k560-red",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "앱코 축교환 레인보우 무빙 LED 기계식 유선 일반형 키보드, 블랙, K560, 적축",
+      "brand": "앱코",
+      "price": 25600,
+      "priceText": "25,600원",
+      "unitPrice": "K560 · 적축 · 풀배열",
+      "reviews": 9943,
+      "fit": "조용한 적축으로 타건과 LED를 챙기는 앱코 K560 기계식 키보드예요.",
+      "con": "단점: 유선 전용이고 풀배열이라 책상 폭을 넓게 차지 · 패스: 무선 텐키리스면 충분하면",
+      "link": "https://link.coupang.com/a/jLc1JrslwG",
+      "img": "img/keyboard-abko-k560-red.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-abko-k560-red.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "기계식키보드",
+        "적축",
+        "K560"
+      ],
+      "band": "mid",
+      "search": "앱코 K560 기계식 키보드 적축 블랙",
+      "meta": "리뷰 9,943개 · K560 · 적축 · 풀배열 · 로켓배송 · 12/25 기준",
+      "imgAlt": "앱코 K560 기계식 키보드 적축",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLc1JrslwG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "5065639056",
+      "itemId": "6846651320"
+    },
+    {
+      "id": "keyboard-logitech-k270",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "로지텍 무선 일반형 키보드 K270, 제조사축",
+      "brand": "로지텍",
+      "price": 28250,
+      "priceText": "28,250원",
+      "unitPrice": "K270 · 무선 · 풀배열",
+      "reviews": 2206,
+      "fit": "2.4GHz 무선으로 책상 정리를 줄이는 로지텍 K270 일반형 키보드예요.",
+      "con": "단점: USB 리시버 방식이라 블루투스 멀티페어링은 아님 · 패스: 블루투스 키보드를 원하면",
+      "link": "https://link.coupang.com/a/jLc2wj9vjw",
+      "img": "img/keyboard-logitech-k270.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard-logitech-k270.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선키보드",
+        "로지텍",
+        "K270"
+      ],
+      "band": "mid",
+      "search": "로지텍 무선 일반형 키보드 K270",
+      "meta": "리뷰 2,206개 · K270 · 무선 · 풀배열 · 로켓배송 · 12/25 기준",
+      "imgAlt": "로지텍 K270 무선 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLc2wj9vjw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "56643675",
+      "itemId": "195950222"
+    },
+    {
+      "id": "powerstrip-aidgeong-4000w-7m",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "아이정 4000W 고용량 멀티탭 누전차단 3구 과부하포함, 7m, 그레이, 1개",
+      "brand": "아이정",
+      "price": 57320,
+      "priceText": "57,320원",
+      "unitPrice": "3구 · 7m · 4000W",
+      "reviews": 1890,
+      "fit": "전자렌지와 에어컨 등 고전력 기기를 7m 긴 선으로 연결하는 아이정 4000W 멀티탭이에요.",
+      "con": "단점: 3구 한정이고 7m 선이 자리마다 남을 수 있음 · 패스: 짧은 2~3구를 원하면",
+      "link": "https://link.coupang.com/a/jLc3mKs16W",
+      "img": "img/powerstrip-aidgeong-4000w-7m.jpg",
+      "imgUrl": "https://harupick.github.io/img/powerstrip-aidgeong-4000w-7m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "멀티탭",
+        "고용량",
+        "7m"
+      ],
+      "band": "mid",
+      "search": "아이정 4000W 고용량 멀티탭 누전차단 3구 7m",
+      "meta": "리뷰 1,890개 · 3구 · 7m · 4000W · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이정 4000W 고용량 멀티탭 3구 7m",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLc3mKs16W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6226178943",
+      "itemId": "24458263037"
+    },
+    {
+      "id": "earbuds-britz-tws7",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "브리츠 Storm TWS7 5.1 블루투스 이어폰 581013(이어폰) YJ701435(배터리 케이스) 블랙 6시간 방수가능, 581013(이어폰), YJ701435(배터리 케이스)",
+      "brand": "브리츠",
+      "price": 27900,
+      "priceText": "27,900원",
+      "unitPrice": "TWS7 · 5.1 · 블랙",
+      "reviews": 4730,
+      "fit": "게임과 영상 몰입감을 노린 5.1 사운드 브리츠 Storm TWS7 블루투스 이어폰이에요.",
+      "con": "단점: 6시간 사용이라 장시간 통화엔 부족 · 패스: 노이즈캔슬링 이어폰을 원하면",
+      "link": "https://link.coupang.com/a/jLc4lZ2u4a",
+      "img": "img/earbuds-britz-tws7.jpg",
+      "imgUrl": "https://harupick.github.io/img/earbuds-britz-tws7.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "블루투스이어폰",
+        "5.1",
+        "브리츠"
+      ],
+      "band": "mid",
+      "search": "브리츠 Storm TWS7 5.1 블루투스 이어폰 블랙",
+      "meta": "리뷰 4,730개 · TWS7 · 5.1 · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "브리츠 Storm TWS7 블루투스 이어폰",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLc4lZ2u4a",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6226749716",
+      "itemId": "12491848085"
+    },
+    {
+      "id": "watchfilm-sinji-fullcover-5",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "신지모루 풀커버 전면 강화유리 액정보호필름 3p 세트, 5개",
+      "brand": "신지모루",
+      "price": 33300,
+      "priceText": "33,300원",
+      "unitPrice": "3p×5 · 1개당 6,660원",
+      "reviews": 36485,
+      "fit": "스마트워치 화면을 긁힘과 충격에서 지키는 신지모루 풀커버 강화유리 3p 5세트예요.",
+      "con": "단점: 5세트 15매라 한 대엔 남음 · 패스: 1~2매만 필요하면",
+      "link": "https://link.coupang.com/a/jLc5bAXbOu",
+      "img": "img/watchfilm-sinji-fullcover-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/watchfilm-sinji-fullcover-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "스마트워치",
+        "강화유리",
+        "3p×5"
+      ],
+      "band": "mid",
+      "search": "신지모루 스마트워치 풀커버 강화유리 액정보호필름 3p 5세트",
+      "meta": "리뷰 36,485개 · 3p×5 · 1개당 6,660원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "신지모루 스마트워치 강화유리 필름 3p 5세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLc5bAXbOu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6267840940",
+      "itemId": "29197630670"
+    },
+    {
+      "id": "charger-ellago-gw2-stand",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "엘라고 GW2 갤럭시워치 충전거치대, 블랙, 1개",
+      "brand": "엘라고",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "1개 · 1개당 9,900원",
+      "reviews": 1926,
+      "fit": "책상 위에 갤럭시워치를 세워 충전하는 엘라고 GW2 충전거치대예요.",
+      "con": "단점: 충전 케이블이 별매라 따로 챙겨야 함 · 패스: 케이블 일체형을 원하면",
+      "link": "https://link.coupang.com/a/jLe4KDzkUS",
+      "img": "img/charger-ellago-gw2-stand.jpg",
+      "imgUrl": "https://harupick.github.io/img/charger-ellago-gw2-stand.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "충전거치대",
+        "엘라고",
+        "갤럭시워치"
+      ],
+      "band": "low",
+      "search": "엘라고 GW2 갤럭시워치 충전거치대 블랙",
+      "meta": "리뷰 1,926개 · 1개 · 1개당 9,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "엘라고 GW2 충전거치대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLe4KDzkUS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "productId": "6724024507",
+      "itemId": "15645544030"
+    },
+    {
+      "id": "hdd-seagate-onetouch-1tb",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "씨게이트 One Touch HDD 외장하드STKY1000400데이터복구+암호화 기능+파우치+USB케이블, 1TB, 블랙",
+      "brand": "씨게이트",
+      "price": 136940,
+      "priceText": "136,940원",
+      "unitPrice": "1TB · 블랙",
+      "reviews": 17783,
+      "fit": "사진·영상을 백업해 두는 씨게이트 One Touch 외장하드 1TB예요.",
+      "con": "단점: HDD라 충격에 약하고 SSD보다 느림 · 패스: 휴대용 SSD를 원하면",
+      "link": "https://link.coupang.com/a/jLe5BbpofA",
+      "img": "img/hdd-seagate-onetouch-1tb.jpg",
+      "imgUrl": "https://harupick.github.io/img/hdd-seagate-onetouch-1tb.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "외장하드",
+        "씨게이트",
+        "1TB"
+      ],
+      "band": "high",
+      "search": "씨게이트 One Touch 외장하드 1TB STKY1000400",
+      "meta": "리뷰 17,783개 · 1TB · 블랙 · 로켓배송 · 12/25 기준",
+      "imgAlt": "씨게이트 One Touch 외장하드 1TB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLe5BbpofA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7764368375",
+      "itemId": "20945233728"
+    },
+    {
+      "id": "usb-samsung-typec-256",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 Flash Drive Type-C MUF-256DA / APC USB 메모리, 256GB, 1개",
+      "brand": "삼성전자",
+      "price": 93060,
+      "priceText": "93,060원",
+      "unitPrice": "256GB · 1개",
+      "reviews": 2848,
+      "fit": "USB-C 노트북·태블릿에 바로 꽂아 쓰는 삼성 Flash Drive Type-C 256GB예요.",
+      "con": "단점: 256GB 한 개라 분실하면 데이터를 잃기 쉬움 · 패스: 소용량 64~128GB를 원하면",
+      "link": "https://link.coupang.com/a/jLe64gQHTg",
+      "img": "img/usb-samsung-typec-256.jpg",
+      "imgUrl": "https://harupick.github.io/img/usb-samsung-typec-256.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "USB메모리",
+        "삼성전자",
+        "256GB"
+      ],
+      "band": "high",
+      "search": "삼성전자 Flash Drive Type-C 256GB MUF-256DA",
+      "meta": "리뷰 2,848개 · 256GB · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼성 Type-C USB 메모리 256GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLe64gQHTg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6690074465",
+      "itemId": "15456961839"
+    },
+    {
+      "id": "earbuds-akro-probuds-silver",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "아크로 프로버즈 블루투스 무선 이어폰, 실버",
+      "brand": "아크로",
+      "price": 28310,
+      "priceText": "28,310원",
+      "unitPrice": "1개 · 실버",
+      "reviews": 5965,
+      "fit": "출근·운동 때 끼고 다니는 아크로 프로버즈 블루투스 무선 이어폰 실버예요.",
+      "con": "단점: 노이즈캔슬링이 없어 지하철에선 주변 소리가 들림 · 패스: 노이즈캔슬링 이어폰을 원하면",
+      "link": "https://link.coupang.com/a/jLe7IqTRa8",
+      "img": "img/earbuds-akro-probuds-silver.jpg",
+      "imgUrl": "https://harupick.github.io/img/earbuds-akro-probuds-silver.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선이어폰",
+        "아크로",
+        "블루투스"
+      ],
+      "band": "mid",
+      "search": "아크로 프로버즈 블루투스 무선 이어폰 실버",
+      "meta": "리뷰 5,965개 · 1개 · 실버 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아크로 프로버즈 무선 이어폰",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLe7IqTRa8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio",
+        "camping"
+      ],
+      "productId": "6424263940",
+      "itemId": "13836335485"
+    },
+    {
+      "id": "monitorarm-camelmount-fmav2",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "카멜마운트 상하 듀얼 모니터암 FMAV2, 블랙, 1개",
+      "brand": "카멜마운트",
+      "price": 33440,
+      "priceText": "33,440원",
+      "unitPrice": "1개 · 1개당 33,440원",
+      "reviews": 1264,
+      "fit": "모니터 두 대를 위아래로 배치하는 카멜마운트 상하 듀얼 모니터암 FMAV2예요.",
+      "con": "단점: 상하 배치라 좌우 듀얼을 원하면 안 맞음 · 패스: 좌우 듀얼 모니터암을 원하면",
+      "link": "https://link.coupang.com/a/jLe93spucS",
+      "img": "img/monitorarm-camelmount-fmav2.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorarm-camelmount-fmav2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "모니터암",
+        "카멜마운트",
+        "듀얼"
+      ],
+      "band": "mid",
+      "search": "카멜마운트 상하 듀얼 모니터암 FMAV2",
+      "meta": "리뷰 1,264개 · 1개 · 1개당 33,440원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "카멜마운트 FMAV2 모니터암",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLe93spucS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "6500342557",
+      "itemId": "14308859614"
+    },
+    {
+      "id": "charger-boltik-50w-cc",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "볼틱 초고속 충전기 C타입 50W + C to C 60W 케이블, 화이트, 1개",
+      "brand": "볼틱",
+      "price": 11400,
+      "priceText": "11,400원",
+      "unitPrice": "1개 · 1개당 11,400원",
+      "reviews": 1109,
+      "fit": "노트북·태블릿을 빠르게 충전하는 볼틱 C타입 50W 충전기 + C to C 60W 케이블 세트예요.",
+      "con": "단점: 50W라 고출력 노트북 충전에는 부족할 수 있음 · 패스: 65W 이상 충전기를 원하면",
+      "link": "https://link.coupang.com/a/jLfaKZy94m",
+      "img": "img/charger-boltik-50w-cc.jpg",
+      "imgUrl": "https://harupick.github.io/img/charger-boltik-50w-cc.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "충전기",
+        "볼틱",
+        "50W"
+      ],
+      "band": "low",
+      "search": "볼틱 초고속 충전기 C타입 50W + C to C 케이블",
+      "meta": "리뷰 1,109개 · 1개 · 1개당 11,400원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "볼틱 50W C타입 충전기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfaKZy94m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "9285126968",
+      "itemId": "27494113833"
     }
   ]
 }

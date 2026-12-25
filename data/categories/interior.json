@@ -14,9 +14,9 @@
       "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
       "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
     ],
-    "count": 39
+    "count": 43
   },
-  "count": 39,
+  "count": 43,
   "order": [
     "candle-comet",
     "moodlight-hp",
@@ -56,7 +56,11 @@
     "stool-katz-folding-xl-10",
     "shelf-harukkom-open-2tier-white",
     "paint-noroo-pantone-egret-4l",
-    "bedpad-dejari-snug-yellow"
+    "bedpad-dejari-snug-yellow",
+    "tablemat-alljun-pvc-60x60",
+    "tablemat-clean-thermal-70x130",
+    "candle-cocodor-tealight-50",
+    "balloon-lifegraphy-stick-200"
   ],
   "items": [
     {
@@ -2250,6 +2254,242 @@
       ],
       "productId": "6372462774",
       "itemId": "14902512014"
+    },
+    {
+      "id": "tablemat-alljun-pvc-60x60",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "올준 사무실 책상 방수 PVC 매트, 투명, 60cm x 60cm x 2mm, 2개",
+      "brand": "올준",
+      "price": 18230,
+      "priceText": "18,230원",
+      "unitPrice": "60×60cm×2 · 2mm · 1개당 9,115원",
+      "reviews": 12832,
+      "fit": "책상과 식탁을 긁힘과 물기에서 지키는 올준 방수 PVC 매트 60×60 2개예요.",
+      "con": "단점: 60×60cm라 큰 책상은 한 장으로 안 덮임 · 패스: 90cm 이상 대형을 원하면",
+      "link": "https://link.coupang.com/a/jLdD3osFQO",
+      "img": "img/tablemat-alljun-pvc-60x60.jpg",
+      "imgUrl": "https://harupick.github.io/img/tablemat-alljun-pvc-60x60.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "테이블매트",
+        "PVC",
+        "방수"
+      ],
+      "band": "low",
+      "search": "올준 사무실 책상 방수 PVC 매트 60x60 2개",
+      "meta": "리뷰 12,832개 · 60×60cm×2 · 2mm · 1개당 9,115원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "올준 방수 PVC 책상 매트 60x60 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdD3osFQO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "7458004302",
+      "itemId": "29202981285"
+    },
+    {
+      "id": "tablemat-clean-thermal-70x130",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "쾌청 식탁 유리대용 테이블 매트 모서리 라운딩, 투명, 70cm x 130cm x 2mm, 2개",
+      "brand": "쾌청",
+      "price": 54410,
+      "priceText": "54,410원",
+      "unitPrice": "70×130cm×2 · 2mm · 1개당 27,205원",
+      "reviews": 10226,
+      "fit": "식탁 위 유리를 대신해 더러움을 닦아 내는 쾌청 테이블 매트 70×130 2개예요.",
+      "con": "단점: 70×130cm 규격이라 식탁 크기를 재 봐야 함 · 패스: 작은 원형 식탁을 원하면",
+      "link": "https://link.coupang.com/a/jLdEWCt1C9",
+      "img": "img/tablemat-clean-thermal-70x130.jpg",
+      "imgUrl": "https://harupick.github.io/img/tablemat-clean-thermal-70x130.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "테이블매트",
+        "식탁매트",
+        "70×130"
+      ],
+      "band": "mid",
+      "search": "쾌청 식탁 유리대용 테이블 매트 70cm x 130cm 2개",
+      "meta": "리뷰 10,226개 · 70×130cm×2 · 2mm · 1개당 27,205원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "쾌청 식탁 유리대용 테이블 매트 70x130 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdEWCt1C9",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8539935433",
+      "itemId": "29321405267"
+    },
+    {
+      "id": "candle-cocodor-tealight-50",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코코도르 티라이트, 안티타바코, 10g, 50개",
+      "brand": "코코도르",
+      "price": 9810,
+      "priceText": "9,810원",
+      "unitPrice": "10g × 50개 · 10g당 196원",
+      "reviews": 17243,
+      "fit": "향으로 냄새를 잡는 코코도르 티라이트 안티타바코 50개예요.",
+      "con": "단점: 50개 대량이라 화재 주의와 보관 공간이 필요함 · 패스: 디퓨저를 원하면",
+      "link": "https://link.coupang.com/a/jLfnB8lenc",
+      "img": "img/candle-cocodor-tealight-50.jpg",
+      "imgUrl": "https://harupick.github.io/img/candle-cocodor-tealight-50.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "티라이트",
+        "코코도르",
+        "50개"
+      ],
+      "band": "low",
+      "search": "코코도르 티라이트 안티타바코 10g 50개",
+      "meta": "리뷰 17,243개 · 10g × 50개 · 10g당 196원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코코도르 티라이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfnB8lenc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9402706909",
+      "itemId": "28336259530"
+    },
+    {
+      "id": "balloon-lifegraphy-stick-200",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "라이프그래피 막대풍선, 랜덤 발송, 200개",
+      "brand": "라이프그래피",
+      "price": 10300,
+      "priceText": "10,300원",
+      "unitPrice": "200개 · 1개당 52원",
+      "reviews": 2553,
+      "fit": "생일·행사 장식을 풍성하게 채우는 라이프그래피 막대풍선 200개 묶음이에요.",
+      "con": "단점: 랜덤 색상이라 원하는 색만 모으기 어려움 · 패스: 지정 색상 풍선을 원하면",
+      "link": "https://link.coupang.com/a/jLfoqo2QzA",
+      "img": "img/balloon-lifegraphy-stick-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/balloon-lifegraphy-stick-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "막대풍선",
+        "라이프그래피",
+        "200개"
+      ],
+      "band": "low",
+      "search": "라이프그래피 막대풍선 200개",
+      "meta": "리뷰 2,553개 · 200개 · 1개당 52원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "라이프그래피 막대풍선",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfoqo2QzA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7440305311",
+      "itemId": "20065429717"
     }
   ]
 }

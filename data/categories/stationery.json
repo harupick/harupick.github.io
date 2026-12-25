@@ -14,9 +14,9 @@
       "용도·심 굵기 — 볼펜 0.7mm·0.38mm, 샤프 0.5mm, 연필깎이 5단 조절 등 필기 용도에 맞는지 확인.",
       "소모·보관 — 3색 볼펜은 전용 리필, 플래너 100DAYS·노트 15개는 쓸 기간과 보관 부피를 확인."
     ],
-    "count": 9
+    "count": 19
   },
-  "count": 9,
+  "count": 19,
   "order": [
     "pen-jetstream-sxn150-40",
     "sharpener-deli-5step-2",
@@ -26,7 +26,17 @@
     "notebook-popofancy-campus-15",
     "file-hopeoffice-recle-40x8",
     "pen-pilot-frixion-ball-3c",
-    "planner-motemote-tenminit-2"
+    "planner-motemote-tenminit-2",
+    "eraser-hwarang-jumbo-30",
+    "pencil-tukobi-triangle-96",
+    "wirebinding-copierland-2box",
+    "stationeryset-sanrio-mymelody",
+    "pencilsharpener-pokemon-6",
+    "deskmat-kwaecheong-cnc-60x90-3",
+    "box-postoffice-2ho-5",
+    "notebook-popofancy-english-20",
+    "ink-parker-quink-57-2",
+    "pen-monami-tripis-36"
   ],
   "items": [
     {
@@ -551,6 +561,593 @@
       ],
       "productId": "1431728237",
       "itemId": "23773342702"
+    },
+    {
+      "id": "eraser-hwarang-jumbo-30",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "화랑 점보 프로 미니 지우개, White, 30세트",
+      "brand": "화랑",
+      "price": 28610,
+      "priceText": "28,610원",
+      "unitPrice": "30세트 · 1세트당 954원",
+      "reviews": 3820,
+      "fit": "깔끔하게 지워지는 화랑 점보 프로 미니 지우개를 30세트로 쟁여 두는 구성이에요.",
+      "con": "단점: 30세트 대량이라 학용품 외엔 남음 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLcCQe1vUW",
+      "img": "img/eraser-hwarang-jumbo-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/eraser-hwarang-jumbo-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "지우개",
+        "화랑",
+        "30세트"
+      ],
+      "band": "mid",
+      "search": "화랑 점보 프로 미니 지우개 30세트",
+      "meta": "리뷰 3,820개 · 30세트 · 1세트당 954원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "화랑 점보 프로 미니 지우개 30세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcCQe1vUW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "8123561544",
+      "itemId": "29197612764"
+    },
+    {
+      "id": "pencil-tukobi-triangle-96",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "투코비 코마 삼각지우개연필 HB SG-208, 혼합색상, 96개",
+      "brand": "투코비",
+      "price": 17800,
+      "priceText": "17,800원",
+      "unitPrice": "HB · 96개 · 1개당 185원",
+      "reviews": 3339,
+      "fit": "손가락이 편하게 잡히는 삼각 지우개연필 HB를 96개로 담아 둔 투코비 묶음이에요.",
+      "con": "단점: 96개라 한 학기 안에 다 쓰기 어려움 · 패스: 12~24개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLcDEGehVI",
+      "img": "img/pencil-tukobi-triangle-96.jpg",
+      "imgUrl": "https://harupick.github.io/img/pencil-tukobi-triangle-96.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "연필",
+        "삼각연필",
+        "HB"
+      ],
+      "band": "low",
+      "search": "투코비 코마 삼각지우개연필 HB 96개",
+      "meta": "리뷰 3,339개 · HB · 96개 · 1개당 185원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "투코비 삼각지우개연필 HB 96개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcDEGehVI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "1316732854",
+      "itemId": "6266629516"
+    },
+    {
+      "id": "wirebinding-copierland-2box",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "카피어랜드 3:1 더블 와이어링 100개입, 14.3mm, 골드, 2박스",
+      "brand": "카피어랜드",
+      "price": 26630,
+      "priceText": "26,630원",
+      "unitPrice": "100개입×2 · 14.3mm",
+      "reviews": 6406,
+      "fit": "제본기로 책과 자료집을 묶는 카피어랜드 3:1 더블 와이어링 100개입 2박스예요.",
+      "con": "단점: 3:1 규격 제본기가 있어야 씀 · 패스: 일반 링바인더를 원하면",
+      "link": "https://link.coupang.com/a/jLcGnKUDwi",
+      "img": "img/wirebinding-copierland-2box.jpg",
+      "imgUrl": "https://harupick.github.io/img/wirebinding-copierland-2box.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "와이어링",
+        "제본",
+        "100개입"
+      ],
+      "band": "mid",
+      "search": "카피어랜드 3:1 더블 와이어링 100개입 2박스",
+      "meta": "리뷰 6,406개 · 100개입×2 · 14.3mm · 로켓배송 · 12/25 기준",
+      "imgAlt": "카피어랜드 3:1 더블 와이어링 100개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcGnKUDwi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "149050493",
+      "itemId": "24597061691"
+    },
+    {
+      "id": "stationeryset-sanrio-mymelody",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "산리오 인기있는 문구세트 마이멜로디, 마이멜로디(핑크), 2개",
+      "brand": "산리오",
+      "price": 8000,
+      "priceText": "8,000원",
+      "unitPrice": "1세트당 4,000원 · 2개",
+      "reviews": 3122,
+      "fit": "마이멜로디 캐릭터 문구를 한 세트로 묶어 선물과 학용품으로 쓰는 산리오 문구세트예요.",
+      "con": "단점: 마이멜로디 한 캐릭터라 취향이 갈림 · 패스: 쿠로미·시나모롤을 원하면",
+      "link": "https://link.coupang.com/a/jLcHaKsdem",
+      "img": "img/stationeryset-sanrio-mymelody.jpg",
+      "imgUrl": "https://harupick.github.io/img/stationeryset-sanrio-mymelody.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "문구세트",
+        "마이멜로디",
+        "산리오"
+      ],
+      "band": "low",
+      "search": "산리오 인기있는 문구세트 마이멜로디 2개",
+      "meta": "리뷰 3,122개 · 1세트당 4,000원 · 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "산리오 마이멜로디 문구세트 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcHaKsdem",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "7327174247",
+      "itemId": "21275490351"
+    },
+    {
+      "id": "pencilsharpener-pokemon-6",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "포켓몬스터 아동 자동 연필깎이, 랜덤 발송, 6개",
+      "brand": "포켓몬스터",
+      "price": 35580,
+      "priceText": "35,580원",
+      "unitPrice": "6개 · 1개당 5,930원",
+      "reviews": 1500,
+      "fit": "포켓몬 캐릭터가 붙은 자동 연필깎이를 6개로 담은 아동용 학용품이에요.",
+      "con": "단점: 캐릭터가 랜덤 발송이라 같은 걸 못 고름 · 패스: 캐릭터 선택이 필요하면",
+      "link": "https://link.coupang.com/a/jLcHZ3mYjA",
+      "img": "img/pencilsharpener-pokemon-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/pencilsharpener-pokemon-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "연필깎이",
+        "포켓몬",
+        "아동"
+      ],
+      "band": "mid",
+      "search": "포켓몬스터 아동 자동 연필깎이 6개",
+      "meta": "리뷰 1,500개 · 6개 · 1개당 5,930원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "포켓몬스터 아동 자동 연필깎이 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcHZ3mYjA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ],
+      "productId": "57642705",
+      "itemId": "29305332202"
+    },
+    {
+      "id": "deskmat-kwaecheong-cnc-60x90-3",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "쾌청 책상 데스크 식탁 테이블 매트 CNC 엣지, 투명, 60cm x 90cm x 3mm, 3개",
+      "brand": "쾌청",
+      "price": 36550,
+      "priceText": "36,550원",
+      "unitPrice": "60x90cm × 3개 · 3mm",
+      "reviews": 5804,
+      "fit": "책상·식탁을 긁힘과 오염에서 지키는 쾌청 CNC 엣지 테이블 매트 60x90cm 3개예요.",
+      "con": "단점: 3개 묶음이라 보관할 곳이 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfcXVHgPY",
+      "img": "img/deskmat-kwaecheong-cnc-60x90-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/deskmat-kwaecheong-cnc-60x90-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "데스크매트",
+        "쾌청",
+        "60x90"
+      ],
+      "band": "mid",
+      "search": "쾌청 책상 데스크 테이블 매트 CNC 엣지 60x90 3개",
+      "meta": "리뷰 5,804개 · 60x90cm × 3개 · 3mm · 로켓배송 · 12/25 기준",
+      "imgAlt": "쾌청 CNC 데스크 매트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfcXVHgPY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "7755524802",
+      "itemId": "29257878768"
+    },
+    {
+      "id": "box-postoffice-2ho-5",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "우체국 택배박스 2호 소량 대량 이사박스 종이 박스 B골, 5개",
+      "brand": "우체국",
+      "price": 4400,
+      "priceText": "4,400원",
+      "unitPrice": "2호 × 5개 · 1개당 1,022원",
+      "reviews": 3217,
+      "fit": "소포·이사 짐을 보내는 우체국 택배박스 2호 5개 묶음이에요.",
+      "con": "단점: 2호 소형이라 큰 물건은 안 들어감 · 패스: 3~4호 대형을 원하면",
+      "link": "https://link.coupang.com/a/jLfdElonu0",
+      "img": "img/box-postoffice-2ho-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/box-postoffice-2ho-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "택배박스",
+        "우체국",
+        "5개"
+      ],
+      "band": "low",
+      "search": "우체국 택배박스 2호 5개",
+      "meta": "리뷰 3,217개 · 2호 × 5개 · 1개당 1,022원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "우체국 택배박스 2호",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfdElonu0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "6804785819",
+      "itemId": "20184604380"
+    },
+    {
+      "id": "notebook-popofancy-english-20",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "포포팬시 룰루랄라 초등 영어 노트, 그린, 20개",
+      "brand": "포포팬시",
+      "price": 16200,
+      "priceText": "16,200원",
+      "unitPrice": "20개 · 1개당 810원",
+      "reviews": 2752,
+      "fit": "아이 학원·숙제용으로 한 권씩 쓰는 포포팬시 룰루랄라 초등 영어 노트 20개예요.",
+      "con": "단점: 20개 묶음이라 1인용으로는 많음 · 패스: 2~4개만 필요하면",
+      "link": "https://link.coupang.com/a/jLfelhhrEG",
+      "img": "img/notebook-popofancy-english-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/notebook-popofancy-english-20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "영어노트",
+        "포포팬시",
+        "20개"
+      ],
+      "band": "low",
+      "search": "포포팬시 룰루랄라 초등 영어 노트 그린 20개",
+      "meta": "리뷰 2,752개 · 20개 · 1개당 810원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "포포팬시 초등 영어 노트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfelhhrEG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "7225205418",
+      "itemId": "18319756743"
+    },
+    {
+      "id": "ink-parker-quink-57-2",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "파카 병잉크 큉크 57ml, 블루블랙, 2개",
+      "brand": "파카",
+      "price": 19220,
+      "priceText": "19,220원",
+      "unitPrice": "57ml × 2개 · 1개당 9,610원",
+      "reviews": 2918,
+      "fit": "만년필에 리필해 쓰는 파카 병잉크 큉크 57ml 블루블랙 2개예요.",
+      "con": "단점: 만년필 전용이라 다른 펜에는 못 씀 · 패스: 리필 카트리지를 원하면",
+      "link": "https://link.coupang.com/a/jLfe9dPxCu",
+      "img": "img/ink-parker-quink-57-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/ink-parker-quink-57-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "만년필잉크",
+        "파카",
+        "블루블랙"
+      ],
+      "band": "low",
+      "search": "파카 병잉크 큉크 57ml 블루블랙 2개",
+      "meta": "리뷰 2,918개 · 57ml × 2개 · 1개당 9,610원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "파카 병잉크 큉크",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfe9dPxCu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "130183952",
+      "itemId": "20762380092"
+    },
+    {
+      "id": "pen-monami-tripis-36",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "모나미 트리피스 삼각 볼펜 0.7mm, 블랙, 36개",
+      "brand": "모나미",
+      "price": 7900,
+      "priceText": "7,900원",
+      "unitPrice": "36개 · 1개당 219원",
+      "reviews": 2364,
+      "fit": "필기 초보가 쓰기 좋은 삼각 그립 모나미 트리피스 볼펜 0.7mm 36개 묶음이에요.",
+      "con": "단점: 36개 대량이라 다 쓰기까지 오래 걸림 · 패스: 3~5개만 필요하면",
+      "link": "https://link.coupang.com/a/jLffQwAPv2",
+      "img": "img/pen-monami-tripis-36.jpg",
+      "imgUrl": "https://harupick.github.io/img/pen-monami-tripis-36.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "볼펜",
+        "모나미",
+        "36개"
+      ],
+      "band": "low",
+      "search": "모나미 트리피스 삼각 볼펜 0.7mm 블랙 36개",
+      "meta": "리뷰 2,364개 · 36개 · 1개당 219원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모나미 트리피스 볼펜",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLffQwAPv2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk"
+      ],
+      "productId": "5207753596",
+      "itemId": "23388158767"
     }
   ]
 }

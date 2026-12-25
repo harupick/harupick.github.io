@@ -14,9 +14,9 @@
       "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
       "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
     ],
-    "count": 32
+    "count": 37
   },
-  "count": 32,
+  "count": 37,
   "order": [
     "lantern-kometh",
     "charger-sinjimoru",
@@ -49,7 +49,12 @@
     "gloves-adidas-running",
     "bikecover-funfunny-2",
     "wristguard-zamst-wraplab-2",
-    "yogamat-tratac-tpe-reversible"
+    "yogamat-tratac-tpe-reversible",
+    "helmet-tourap-urban",
+    "kickboard-21st-kids-blue",
+    "kickboard-sdspeed-adult",
+    "fishingline-sunpine-8braid-500",
+    "sinker-triple-drop-3"
   ],
   "items": [
     {
@@ -1818,6 +1823,300 @@
       ],
       "productId": "6890690736",
       "itemId": "16541629710"
+    },
+    {
+      "id": "helmet-tourap-urban",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
+      "brand": "투랩",
+      "price": 39890,
+      "priceText": "39,890원",
+      "unitPrice": "블랙 · 1개",
+      "reviews": 3234,
+      "fit": "자전거와 전동킥보드, 인라인을 탈 때 머리를 지키는 투랩 어반 경량 헬멧이에요.",
+      "con": "단점: 어반형이라 풀페이스 대비 턱 보호가 없음 · 패스: 풀페이스 헬멧을 원하면",
+      "link": "https://link.coupang.com/a/jLcUi5jyua",
+      "img": "img/helmet-tourap-urban.jpg",
+      "imgUrl": "https://harupick.github.io/img/helmet-tourap-urban.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "헬멧",
+        "자전거",
+        "킥보드"
+      ],
+      "band": "mid",
+      "search": "투랩 어반 헬멧 자전거 전동킥보드 경량헬멧 블랙",
+      "meta": "리뷰 3,234개 · 블랙 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "투랩 어반 경량 헬멧 블랙",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcUi5jyua",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "5263281347",
+      "itemId": "21342679510"
+    },
+    {
+      "id": "kickboard-21st-kids-blue",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드, 스카이블루, 1개",
+      "brand": "21st",
+      "price": 33500,
+      "priceText": "33,500원",
+      "unitPrice": "스카이블루 · 1개",
+      "reviews": 2090,
+      "fit": "아이가 발로 차고 타는 21st 뉴 컬러 페인팅 아동용 킥보드 스카이블루예요.",
+      "con": "단점: 아동용이라 성인 체중엔 부적합 · 패스: 성인용 킥보드를 원하면",
+      "link": "https://link.coupang.com/a/jLcVaNEwsm",
+      "img": "img/kickboard-21st-kids-blue.jpg",
+      "imgUrl": "https://harupick.github.io/img/kickboard-21st-kids-blue.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "킥보드",
+        "아동용",
+        "스카이블루"
+      ],
+      "band": "mid",
+      "search": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드 스카이블루",
+      "meta": "리뷰 2,090개 · 스카이블루 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "21st 아동용 킥보드 스카이블루",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcVaNEwsm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "parents"
+      ],
+      "productId": "4326521790",
+      "itemId": "5043173412"
+    },
+    {
+      "id": "kickboard-sdspeed-adult",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "에스디스피드 성인 청소년 공용 킥보드, 화이트, 1개",
+      "brand": "에스디스피드",
+      "price": 80700,
+      "priceText": "80,700원",
+      "unitPrice": "화이트 · 1개",
+      "reviews": 1627,
+      "fit": "출퇴근과 등하굣길 가까운 거리를 발로 굴리는 에스디스피드 성인·청소년 킥보드예요.",
+      "con": "단점: 접이식 수동이라 전동 킥보드처럼 빠르진 않음 · 패스: 전동 킥보드를 원하면",
+      "link": "https://link.coupang.com/a/jLcVWY3HjM",
+      "img": "img/kickboard-sdspeed-adult.jpg",
+      "imgUrl": "https://harupick.github.io/img/kickboard-sdspeed-adult.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "킥보드",
+        "성인용",
+        "화이트"
+      ],
+      "band": "high",
+      "search": "에스디스피드 성인 청소년 공용 킥보드 화이트",
+      "meta": "리뷰 1,627개 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에스디스피드 성인 킥보드 화이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcVWY3HjM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "153506426",
+      "itemId": "442864052"
+    },
+    {
+      "id": "fishingline-sunpine-8braid-500",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "썬파인 5색 8합사 낚시줄 500M, 혼합색상, 1개",
+      "brand": "썬파인",
+      "price": 24350,
+      "priceText": "24,350원",
+      "unitPrice": "500m · 8합사 · 5색",
+      "reviews": 4166,
+      "fit": "민물과 바다 낚시에 두루 쓰는 썬파인 5색 8합사 낚시줄 500m예요.",
+      "con": "단점: 500m 대용량이라 릴 한두 개엔 남음 · 패스: 100~150m 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLcYtiVAwC",
+      "img": "img/fishingline-sunpine-8braid-500.jpg",
+      "imgUrl": "https://harupick.github.io/img/fishingline-sunpine-8braid-500.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "낚시줄",
+        "8합사",
+        "500m"
+      ],
+      "band": "mid",
+      "search": "썬파인 5색 8합사 낚시줄 500M",
+      "meta": "리뷰 4,166개 · 500m · 8합사 · 5색 · 로켓배송 · 12/25 기준",
+      "imgAlt": "썬파인 8합사 낚시줄 500M",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLcYtiVAwC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "1515025716",
+      "itemId": "2600456102"
+    },
+    {
+      "id": "sinker-triple-drop-3",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "트리플 물방울형 야광봉돌, 10개입, 3개",
+      "brand": "트리플",
+      "price": 12100,
+      "priceText": "12,100원",
+      "unitPrice": "10개입 × 3개 · 1개입당 403원",
+      "reviews": 4830,
+      "fit": "야간 낚시에 쭈꾸미·갑오징어를 노리는 트리플 물방울형 야광봉돌 10개입 3개예요.",
+      "con": "단점: 30개 대량이라 자주 안 쓰면 남음 · 패스: 소량 5개입을 원하면",
+      "link": "https://link.coupang.com/a/jLfpa7rG2e",
+      "img": "img/sinker-triple-drop-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/sinker-triple-drop-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "야광봉돌",
+        "낚시",
+        "3개"
+      ],
+      "band": "low",
+      "search": "트리플 물방울형 야광봉돌 10개입 3개",
+      "meta": "리뷰 4,830개 · 10개입 × 3개 · 1개입당 403원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "트리플 야광봉돌",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLfpa7rG2e",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping"
+      ],
+      "productId": "9039885537",
+      "itemId": "28303160776"
     }
   ]
 }

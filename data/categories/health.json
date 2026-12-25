@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 20
+    "count": 22
   },
-  "count": 20,
+  "count": 22,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -37,7 +37,9 @@
     "phosphatidylserine-drrutem",
     "protein-flymil-choco-630",
     "toothbrushsterilizer-homeplanet-uvc",
-    "massager-omron-hvf022-2"
+    "massager-omron-hvf022-2",
+    "toothbrush-bitvae-d2",
+    "toothbrushsterilizer-oa-purepro"
   ],
   "items": [
     {
@@ -1164,6 +1166,124 @@
       ],
       "productId": "267727539",
       "itemId": "29308844189"
+    },
+    {
+      "id": "toothbrush-bitvae-d2",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "비트베이 D2 음파 전동칫솔 진동칫솔 칫솔모8개 스탠드와 휴대용 케이스 포함 Bitvae Amazon베스트, 블랙+화이트, 1개",
+      "brand": "비트베이",
+      "price": 57600,
+      "priceText": "57,600원",
+      "unitPrice": "D2 · 칫솔모 8개 · 케이스 포함",
+      "reviews": 1364,
+      "fit": "음파 진동으로 양치하는 비트베이 D2 전동칫솔을 칫솔모 8개와 케이스 세트로 담았어요.",
+      "con": "단점: 교체 칫솔모를 비트베이 규격으로 맞춰야 함 · 패스: 구강세정기를 원하면",
+      "link": "https://link.coupang.com/a/jLdvcpojGC",
+      "img": "img/toothbrush-bitvae-d2.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-bitvae-d2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전동칫솔",
+        "음파",
+        "칫솔모8개"
+      ],
+      "band": "mid",
+      "search": "비트베이 D2 음파 전동칫솔 칫솔모 8개 세트",
+      "meta": "리뷰 1,364개 · D2 · 칫솔모 8개 · 케이스 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "비트베이 D2 음파 전동칫솔 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdvcpojGC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8524420896",
+      "itemId": "24694262250"
+    },
+    {
+      "id": "toothbrushsterilizer-oa-purepro",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "오아 클린이퓨어 PRO 휴대용 UV 칫솔 소독 살균기, 클라우디블루, OTS-004CB",
+      "brand": "오아",
+      "price": 21240,
+      "priceText": "21,240원",
+      "unitPrice": "OTS-004CB · 클라우디블루",
+      "reviews": 1483,
+      "fit": "칫솔을 넣고 UV로 소독하는 오아 클린이퓨어 PRO 휴대용 칫솔 살균기예요.",
+      "con": "단점: 휴대용이라 칫솔을 한두 개만 수납 · 패스: 가정용 다수 수납형을 원하면",
+      "link": "https://link.coupang.com/a/jLdv70f70e",
+      "img": "img/toothbrushsterilizer-oa-purepro.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrushsterilizer-oa-purepro.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "칫솔살균기",
+        "UV",
+        "오아"
+      ],
+      "band": "mid",
+      "search": "오아 클린이퓨어 PRO 휴대용 UV 칫솔 소독 살균기",
+      "meta": "리뷰 1,483개 · OTS-004CB · 클라우디블루 · 로켓배송 · 12/25 기준",
+      "imgAlt": "오아 클린이퓨어 PRO 휴대용 칫솔살균기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdv70f70e",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9320197885",
+      "itemId": "27623621413"
     }
   ]
 }

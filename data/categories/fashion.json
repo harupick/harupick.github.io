@@ -14,9 +14,9 @@
       "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
       "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
     ],
-    "count": 26
+    "count": 27
   },
-  "count": 26,
+  "count": 27,
   "order": [
     "socks-duballo",
     "gloves-naesongpum",
@@ -43,7 +43,8 @@
     "headband-sband",
     "socks-dubalro-sneaker-ankle-10",
     "socks-dubalro-golji-mid-10",
-    "neckwarmer-tightend-hoodie"
+    "neckwarmer-tightend-hoodie",
+    "neckwarmer-abig-cotton-3"
   ],
   "items": [
     {
@@ -1484,6 +1485,65 @@
       ],
       "productId": "153709569",
       "itemId": "450789485"
+    },
+    {
+      "id": "neckwarmer-abig-cotton-3",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "에이빅 스포츠 사계절용 자외선차단 코튼 멀티 넥워머, 화이트, 3개",
+      "brand": "에이빅",
+      "price": 13230,
+      "priceText": "13,230원",
+      "unitPrice": "화이트 · 3개 · 1개당 4,410원",
+      "reviews": 3170,
+      "fit": "자전거와 러닝할 때 목을 가리고 자외선을 막는 에이빅 코튼 멀티 넥워머 3개예요.",
+      "con": "단점: 코튼이라 땀을 많이 흘리면 마르는 속도가 느림 · 패스: 쿨링 원단을 원하면",
+      "link": "https://link.coupang.com/a/jLdFN7CusK",
+      "img": "img/neckwarmer-abig-cotton-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/neckwarmer-abig-cotton-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "넥워머",
+        "자외선차단",
+        "3개"
+      ],
+      "band": "low",
+      "search": "에이빅 스포츠 사계절 자외선차단 코튼 멀티 넥워머 화이트 3개",
+      "meta": "리뷰 3,170개 · 화이트 · 3개 · 1개당 4,410원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에이빅 코튼 멀티 넥워머 화이트 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdFN7CusK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "productId": "7123722518",
+      "itemId": "28302575311"
     }
   ]
 }

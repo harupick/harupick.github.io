@@ -17,9 +17,9 @@
       "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
       "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인."
     ],
-    "count": 38
+    "count": 41
   },
-  "count": 38,
+  "count": 41,
   "order": [
     "mc607b",
     "wl05",
@@ -58,7 +58,10 @@
     "trashbag-comet-100l-400",
     "laundrynets-catchchum-12",
     "dryingrack-itemtalk-blanket",
-    "moldremover-baekhwa-brush-300"
+    "moldremover-baekhwa-brush-300",
+    "vacuum-catchwell-cxpron",
+    "vacuum-chaison-platinum9",
+    "scrubber-comet-bubble-24"
   ],
   "items": [
     {
@@ -2244,6 +2247,183 @@
       ],
       "productId": "9489289015",
       "itemId": "28260473580"
+    },
+    {
+      "id": "vacuum-catchwell-cxpron",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "캐치웰 CX PRO 매직타워 N 무선청소기, 알리숨 화이트, CX PRO N",
+      "brand": "캐치웰",
+      "price": 269000,
+      "priceText": "269,000원",
+      "unitPrice": "CX PRO N · 화이트",
+      "reviews": 2187,
+      "fit": "원룸 바닥과 매트를 배터리로 가볍게 훑는 캐치웰 CX PRO 무선청소기예요.",
+      "con": "단점: 269,000원으로 가격대가 높고 먼지통 비움이 잦음 · 패스: 저가 핸디청소기를 원하면",
+      "link": "https://link.coupang.com/a/jLdpnATo9Q",
+      "img": "img/vacuum-catchwell-cxpron.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-catchwell-cxpron.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선청소기",
+        "캐치웰",
+        "CX PRO"
+      ],
+      "band": "high",
+      "search": "캐치웰 CX PRO 매직타워 N 무선청소기 알리숨 화이트",
+      "meta": "리뷰 2,187개 · CX PRO N · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "캐치웰 CX PRO 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdpnATo9Q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8692762432",
+      "itemId": "25238653433"
+    },
+    {
+      "id": "vacuum-chaison-platinum9",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상",
+      "brand": "차이슨",
+      "price": 143000,
+      "priceText": "143,000원",
+      "unitPrice": "플래티넘 S9 · BLDC",
+      "reviews": 1512,
+      "fit": "BLDC 모터로 흡입력을 잡은 차이슨 플래티넘 S9 무선청소기예요.",
+      "con": "단점: 143,000원대라 저가 핸디형보다 부담 · 패스: 3만원대 핸디청소기를 원하면",
+      "link": "https://link.coupang.com/a/jLdqaIUTYa",
+      "img": "img/vacuum-chaison-platinum9.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-chaison-platinum9.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선청소기",
+        "차이슨",
+        "BLDC"
+      ],
+      "band": "high",
+      "search": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC",
+      "meta": "리뷰 1,512개 · 플래티넘 S9 · BLDC · 로켓배송 · 12/25 기준",
+      "imgAlt": "차이슨 플래티넘 S9 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdqaIUTYa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7959752386",
+      "itemId": "22004400986"
+    },
+    {
+      "id": "scrubber-comet-bubble-24",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "코멧 매일쓰는 무지개 버블 수세미, 24개, 1개입",
+      "brand": "코멧",
+      "price": 14050,
+      "priceText": "14,050원",
+      "unitPrice": "24개 · 1개입당 585원",
+      "reviews": 2337,
+      "fit": "설거지와 주방 청소에 매일 쓰는 무지개 버블 수세미를 24개로 담은 코멧 구성이에요.",
+      "con": "단점: 24개 대량이라 수세미 거치 공간이 필요 · 패스: 5~10개 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdqYcNvNs",
+      "img": "img/scrubber-comet-bubble-24.jpg",
+      "imgUrl": "https://harupick.github.io/img/scrubber-comet-bubble-24.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "수세미",
+        "주방용품",
+        "24개"
+      ],
+      "band": "low",
+      "search": "코멧 매일쓰는 무지개 버블 수세미 24개",
+      "meta": "리뷰 2,337개 · 24개 · 1개입당 585원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 무지개 버블 수세미 24개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdqYcNvNs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8391342393",
+      "itemId": "24636751416"
     }
   ]
 }

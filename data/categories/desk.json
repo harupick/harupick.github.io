@@ -14,9 +14,9 @@
       "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.",
       "같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려."
     ],
-    "count": 34
+    "count": 37
   },
-  "count": 34,
+  "count": 37,
   "order": [
     "monitorstand-hp",
     "ipad-a16",
@@ -51,7 +51,10 @@
     "paintbynumber-playerbout-retro",
     "pencil-staedtler-925-15-3",
     "sticky-postit-654-10",
-    "tray-sysmax-el3-3tier"
+    "tray-sysmax-el3-3tier",
+    "laminatingfilm-hyundai-a4-250",
+    "tape-barne-bgt0180-25",
+    "calculator-modernari-retro-5"
   ],
   "items": [
     {
@@ -1909,6 +1912,184 @@
       ],
       "productId": "1973911312",
       "itemId": "3381606763"
+    },
+    {
+      "id": "laminatingfilm-hyundai-a4-250",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "현대오피스페이퍼프랜드 코팅필름, A4, 250개",
+      "brand": "현대오피스",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": "A4 · 250매 · 1매당 80원",
+      "reviews": 6209,
+      "fit": "문서와 자격증을 코팅기로 눌러 오래 보관하는 현대오피스 A4 코팅필름 250매예요.",
+      "con": "단점: A4 코팅기가 따로 있어야 함 · 패스: 일반 파일을 원하면",
+      "link": "https://link.coupang.com/a/jLdBF2nnki",
+      "img": "img/laminatingfilm-hyundai-a4-250.jpg",
+      "imgUrl": "https://harupick.github.io/img/laminatingfilm-hyundai-a4-250.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "코팅필름",
+        "A4",
+        "250매"
+      ],
+      "band": "low",
+      "search": "현대오피스 페이퍼프랜드 코팅필름 A4 250개",
+      "meta": "리뷰 6,209개 · A4 · 250매 · 1매당 80원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "현대오피스 A4 코팅필름 250매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdBF2nnki",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "5197262815",
+      "itemId": "25073732688"
+    },
+    {
+      "id": "tape-barne-bgt0180-25",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "바르네 풀테이프 BGT-0180 8.4mm x 12m, 그린, 25개",
+      "brand": "바르네",
+      "price": 37500,
+      "priceText": "37,500원",
+      "unitPrice": "8.4mm×12m · 25개 · 1개당 1,500원",
+      "reviews": 4236,
+      "fit": "종이와 사진, 택배를 붙이는 바르네 풀테이프 BGT-0180을 25개로 담은 사무용 묶음이에요.",
+      "con": "단점: 25개 대량이라 한 사람이 쓰기엔 많음 · 패스: 2~3개만 필요하면",
+      "link": "https://link.coupang.com/a/jLdCuOAsXQ",
+      "img": "img/tape-barne-bgt0180-25.jpg",
+      "imgUrl": "https://harupick.github.io/img/tape-barne-bgt0180-25.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "풀테이프",
+        "바르네",
+        "25개"
+      ],
+      "band": "mid",
+      "search": "바르네 풀테이프 BGT-0180 8.4mm 25개",
+      "meta": "리뷰 4,236개 · 8.4mm×12m · 25개 · 1개당 1,500원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바르네 풀테이프 BGT-0180 25개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdCuOAsXQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "8253484496",
+      "itemId": "23764958477"
+    },
+    {
+      "id": "calculator-modernari-retro-5",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "모더너리 레트로 기계식 계산기, 크림 화이트, 5개",
+      "brand": "모더너리",
+      "price": 20860,
+      "priceText": "20,860원",
+      "unitPrice": "5개 · 1개당 4,172원",
+      "reviews": 1077,
+      "fit": "책상 위에 두기 좋은 레트로 기계식 키 계산기를 5개로 담은 모더너리 구성이에요.",
+      "con": "단점: 5개 세트라 1개만 필요하면 남음 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jLdDiMl67g",
+      "img": "img/calculator-modernari-retro-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/calculator-modernari-retro-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "계산기",
+        "레트로",
+        "5개"
+      ],
+      "band": "mid",
+      "search": "모더너리 레트로 기계식 계산기 크림 화이트 5개",
+      "meta": "리뷰 1,077개 · 5개 · 1개당 4,172원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모더너리 레트로 기계식 계산기 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdDiMl67g",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "productId": "8775783096",
+      "itemId": "29201013389"
     }
   ]
 }

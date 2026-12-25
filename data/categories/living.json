@@ -14,9 +14,9 @@
       "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
       "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
     ],
-    "count": 37
+    "count": 38
   },
-  "count": 37,
+  "count": 38,
   "order": [
     "shower-kometh",
     "shelf-janbio",
@@ -54,7 +54,8 @@
     "foodbin-bisviva-2l-ivory-6",
     "storage-hanui-blanket-goldbrown-8",
     "tissueholder-spiderlock-shelf-2",
-    "movingbox-gwangdong-navy-10"
+    "movingbox-gwangdong-navy-10",
+    "shelf-spiderlock-smart-2"
   ],
   "items": [
     {
@@ -2100,6 +2101,65 @@
       ],
       "productId": "8192749756",
       "itemId": "29209603734"
+    },
+    {
+      "id": "shelf-spiderlock-smart-2",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "스파이더락 무타공 스마트접착 다용도 주방수납 정리선반, 실버, 2개",
+      "brand": "스파이더락",
+      "price": 24360,
+      "priceText": "24,360원",
+      "unitPrice": "2개 · 1개당 12,180원",
+      "reviews": 1401,
+      "fit": "타공 없이 붙여 양념과 컵을 올려 두는 스파이더락 스마트접착 주방 정리선반 2개예요.",
+      "con": "단점: 접착식이라 무거운 병은 올리기 어려움 · 패스: 타공 선반을 원하면",
+      "link": "https://link.coupang.com/a/jLdyr8ZaVw",
+      "img": "img/shelf-spiderlock-smart-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf-spiderlock-smart-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방수납",
+        "정리선반",
+        "무타공"
+      ],
+      "band": "mid",
+      "search": "스파이더락 무타공 스마트접착 다용도 주방수납 정리선반 2개",
+      "meta": "리뷰 1,401개 · 2개 · 1개당 12,180원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스파이더락 무타공 주방 정리선반 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdyr8ZaVw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6512233211",
+      "itemId": "29197700007"
     }
   ]
 }
