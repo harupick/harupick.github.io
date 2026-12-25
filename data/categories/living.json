@@ -1,0 +1,599 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "living",
+    "label": "욕실·수납·정리",
+    "num": "06",
+    "sub": "욕실 매트·샤워기·수납 검증템",
+    "rel": null,
+    "guide": [
+      "수압·필터 — 파워수압 필터 샤워기는 필터 소모품 교체가 필요해요.",
+      "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
+      "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
+    ],
+    "count": 10
+  },
+  "count": 10,
+  "order": [
+    "shower-kometh",
+    "shelf-janbio",
+    "bathmat-natureliving",
+    "multitap-sseazio",
+    "toothbrush-utorex-utc83uv",
+    "dryer-panasonic-ehna0j",
+    "steamiron-tefal-dt2026",
+    "pantshanger-natureliving",
+    "storagebox-comet-66l",
+    "towel-softtouch-hotel"
+  ],
+  "items": [
+    {
+      "id": "shower-kometh",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입",
+      "brand": "코멧",
+      "price": 6290,
+      "priceText": "6,290원",
+      "unitPrice": null,
+      "reviews": 100,
+      "fit": "수압이 약한 원룸 샤워기 교체를 부담 없이 해보고 싶을 때.",
+      "con": "단점: 리뷰 100개·필터 소모품 교체 필요 · 패스: 필터 없는 샤워기 선호 시",
+      "link": "https://link.coupang.com/a/jGtwKs67Ea",
+      "img": "img/shower.jpg",
+      "imgUrl": "https://harupick.github.io/img/shower.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "6천원대",
+        "수압 상승",
+        "필터 2개 포함"
+      ],
+      "band": "low",
+      "search": "코멧 홈 파워수압 필터 샤워기 본품 필터 2개입 욕실 샤워기헤드 로켓배송",
+      "meta": "리뷰 100개 · 평점 4.5 · 로켓배송 · 12/22 기준",
+      "imgAlt": "코멧 홈 파워수압 필터 샤워기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtwKs67Ea",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "shelf-janbio",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "잔비오 이동식 슬림 틈새 선반, 화이트",
+      "brand": "잔비오",
+      "price": 10990,
+      "priceText": "10,990원",
+      "unitPrice": null,
+      "reviews": 1582,
+      "fit": "세탁기·냉장고 옆 좁은 틈새를 수납 공간으로 바꾸고 싶을 때.",
+      "con": "단점: 슬림 틈새형(폭 제한)·이동식 바퀴 · 패스: 넓은 수납장 필요 시",
+      "link": "https://link.coupang.com/a/jGtxsUzdym",
+      "img": "img/shelf.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "틈새 수납",
+        "이동식",
+        "화이트"
+      ],
+      "band": "low",
+      "search": "잔비오 이동식 슬림 틈새 선반 화이트 주방 세탁실 수납장 로켓배송",
+      "meta": "리뷰 1,582개 · 슬림 틈새형 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "잔비오 이동식 슬림 틈새 선반",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtxsUzdym",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "bathmat-natureliving",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P",
+      "brand": "네이쳐리빙",
+      "price": 8910,
+      "priceText": "8,910원",
+      "unitPrice": "2장 기준 장당 약 4,455원 (8,910원÷2)",
+      "reviews": 1988,
+      "fit": "한 장 세탁하는 동안 다른 장을 까는 2장 구성이라, 샤워 후 물기 밟는 찝찝함이 줄어요.",
+      "con": "단점: 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시",
+      "link": "https://link.coupang.com/a/jGFIDC4JmS",
+      "img": "img/bathmat-natureliving.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathmat-natureliving.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "9천원대",
+        "2장 구성",
+        "미끄럼방지",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P 2장 미끄럼방지 로켓배송",
+      "meta": "리뷰 1,988개 · 60×40cm 2장 · 미끄럼방지 · 12/23 기준",
+      "imgAlt": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFIDC4JmS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/LYom97dD",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "물기싹 보들보들 장모 발매트 50x80cm"
+      },
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "multitap-sseazio",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 1p",
+      "brand": "써지오",
+      "price": 11500,
+      "priceText": "11,500원",
+      "unitPrice": "",
+      "reviews": 94817,
+      "fit": "안 쓰는 가전만 골라 끌 수 있어 대기전력 관리가 쉬운 3구 개별 스위치 멀티탭. 원룸에서 충전기·조명을 한곳에 모은 분께.",
+      "con": "단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복",
+      "link": "https://link.coupang.com/a/jGIrBwfopo",
+      "img": "img/multitap-sseazio.jpg",
+      "imgUrl": "https://harupick.github.io/img/multitap-sseazio.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "개별 스위치",
+        "3구",
+        "안전커버 포함",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "써지오 개별 멀티탭 3구 DH-2039-RT 스위치 콘센트 안전커버 원룸 대기전력",
+      "meta": "리뷰 94,817개 · 3구 개별스위치 · 3m · 로켓배송 · 12/22 기준",
+      "imgAlt": "써지오 개별 멀티탭 3구",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 9만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIrBwfopo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "toothbrush-utorex-utc83uv",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "유토렉스 UV LED 칫솔 살균기 UTC-83UV 블랙 (스탠드·벽걸이)",
+      "brand": "유토렉스",
+      "price": 49900,
+      "priceText": "49,900원",
+      "unitPrice": "스탠드·벽걸이 겸용 · UV LED + 세라믹 히팅 건조 표기",
+      "reviews": 761,
+      "fit": "욕실 선반 공간을 줄이고 칫솔을 말려 보관하고 싶을 때 보는 스탠드·벽걸이 겸용 칫솔 살균기. UV LED·세라믹 히팅 건조 표기 제품이에요.",
+      "con": "단점: 충전·청소 관리 필요, 살균 효과는 제품 표기 범위를 넘어 단정할 수 없음 · 패스: 칫솔을 자주 교체하고 통풍이 잘되면 필요성이 낮음",
+      "link": "https://link.coupang.com/a/jGIHYoVVS0",
+      "img": "img/toothbrush-utorex-utc83uv.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "스탠드·벽걸이",
+        "UV LED",
+        "히팅 건조",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "유토렉스 칫솔살균기 UTC-83UV 벽걸이 스탠드 UV LED 세라믹 히팅 건조",
+      "meta": "리뷰 761개 · 스탠드·벽걸이 · UV LED·히팅 건조 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "유토렉스 UTC-83UV 칫솔 살균기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIHYoVVS0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/hSDbwVgD",
+        "price": null,
+        "delivery": "내일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "슈틸루스터 휴대용 무선 칫솔살균기 ST-TBS100"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": []
+    },
+    {
+      "id": "dryer-panasonic-ehna0j",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "파나소닉 헤어드라이어 EH-NA0J",
+      "brand": "파나소닉",
+      "price": 229000,
+      "priceText": "229,000원",
+      "unitPrice": "나노이 · 노즐 4종",
+      "reviews": 95,
+      "fit": "긴 머리 건조 시간이 긴 사람에게 바람·온도 조절 폭이 넓어요.",
+      "con": "단점: 비싸고 본체가 커서 좁은 선반에 불편 · 패스: 짧은 머리면 기존 드라이어로 충분",
+      "link": "https://link.coupang.com/a/jIk59KsPTM",
+      "img": "img/shower.jpg",
+      "imgUrl": "https://harupick.github.io/img/shower.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "헤어드라이어",
+        "긴 머리"
+      ],
+      "band": "high",
+      "search": "파나소닉 헤어드라이어 EH-NA0J",
+      "meta": "리뷰 95개 · 12/23 기준",
+      "imgAlt": "파나소닉 헤어드라이어 EH-NA0J",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIk59KsPTM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/JVGnT48t",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "휴스톰 이오닉 플라즈마 드라이기 BLDC-SB"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": []
+    },
+    {
+      "id": "steamiron-tefal-dt2026",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "brand": "테팔",
+      "price": 41990,
+      "priceText": "41,990원",
+      "unitPrice": "핸디형 · 스팀다리미",
+      "reviews": 899,
+      "fit": "다리미판 꺼내기 귀찮은 날, 걸어둔 셔츠 주름만 빠르게 펴기 좋아요.",
+      "con": "단점: 물통이 작아 셔츠 몇 벌마다 물을 채워야 하고, 두꺼운 코트 주름은 여러 번 지나가야 함 · 패스: 정장·셔츠를 매일 각 잡아 다려야 하면 스탠드형이 나음",
+      "link": "https://link.coupang.com/a/jIcstOFA5J",
+      "img": "img/steam.jpg",
+      "imgUrl": "https://harupick.github.io/img/steam.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "핸디형",
+        "스팀다리미"
+      ],
+      "band": "mid",
+      "search": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "meta": "리뷰 899개 · 12/23 기준",
+      "imgAlt": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcstOFA5J",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/VbQzJAO1",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "테팔 오리진 핸디형 스팀다리미 DT1024K0"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": []
+    },
+    {
+      "id": "pantshanger-natureliving",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개",
+      "brand": "네이쳐리빙",
+      "price": 8910,
+      "priceText": "8,910원",
+      "unitPrice": "1개당 약 446원",
+      "reviews": 53154,
+      "fit": "바지를 집게 없이 한 벌씩 걸어 수납하는 1단 바지걸이 20개 묶음이에요.",
+      "con": "단점: 두꺼운 패딩·치마는 걸기 어려움 · 패스: 상의까지 한 번에 거는 옷걸이가 필요하면",
+      "link": "https://link.coupang.com/a/jJEsGhFrOu",
+      "img": "img/pantshanger-natureliving.jpg",
+      "imgUrl": "https://harupick.github.io/img/pantshanger-natureliving.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "20개 묶음",
+        "논슬립 코팅"
+      ],
+      "band": "low",
+      "search": "네이쳐리빙 논슬립 코팅 1단 바지걸이 그레이 20개 옷걸이",
+      "meta": "리뷰 53,154개 · 1개당 약 446원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "네이쳐리빙 논슬립 코팅 1단 바지걸이",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEsGhFrOu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "storagebox-comet-66l",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 6개",
+      "brand": "코멧",
+      "price": 37180,
+      "priceText": "37,180원",
+      "unitPrice": "1개당 약 6,197원",
+      "reviews": 18073,
+      "fit": "이불·겨울옷처럼 부피 큰 물건을 66L 통에 넣어 정리하는 와이어 리빙박스 6개 세트예요.",
+      "con": "단점: 6개가 66L라 놓을 자리와 보관 부피가 큼 · 패스: 작은 옷장·좁은 수납공간이면",
+      "link": "https://link.coupang.com/a/jJEtMe2sDI",
+      "img": "img/storagebox-comet-66l.jpg",
+      "imgUrl": "https://harupick.github.io/img/storagebox-comet-66l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "66L 대용량",
+        "6개 세트"
+      ],
+      "band": "mid",
+      "search": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L 그레이 6개 수납 정리",
+      "meta": "리뷰 18,073개 · 1개당 약 6,197원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 홈 와이어 리빙박스 66L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEtMe2sDI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "towel-softtouch-hotel",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "소프트터치 프라임 호텔수건 180g 30수 면사, 진그레이, 10개",
+      "brand": "소프트터치",
+      "price": 26500,
+      "priceText": "26,500원",
+      "unitPrice": "1개당 약 2,650원",
+      "reviews": 6038,
+      "fit": "180g·30수 면사 호텔 수건 10장 묶음으로, 손님용·세탁 여유분을 한 번에 채우기 좋아요.",
+      "con": "단점: 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
+      "link": "https://link.coupang.com/a/jJEuxekhKC",
+      "img": "img/towel-softtouch-hotel.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-softtouch-hotel.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "180g 30수",
+        "10장 세트"
+      ],
+      "band": "mid",
+      "search": "소프트터치 프라임 호텔수건 180g 30수 면사 진그레이 10개 수건",
+      "meta": "리뷰 6,038개 · 1개당 약 2,650원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "소프트터치 프라임 호텔수건 180g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEuxekhKC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    }
+  ]
+}

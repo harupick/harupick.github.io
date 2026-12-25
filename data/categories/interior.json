@@ -1,0 +1,504 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-23",
+  "category": {
+    "id": "interior",
+    "label": "침구·인테리어·조명",
+    "num": "07",
+    "sub": "무드등·이불·커튼·센서등·캔들워머까지 방 분위기",
+    "rel": null,
+    "guide": [
+      "조명 기능 — 캔들워머는 On/Off만·할로겐 전구 35W 발열, 무드등은 충전식·리모컨.",
+      "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
+      "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
+    ],
+    "count": 8
+  },
+  "count": 8,
+  "order": [
+    "candle-comet",
+    "moodlight-hp",
+    "blanket-kurua",
+    "lamp-homeplanet",
+    "blanket-geumkkaebi",
+    "sensorlight-hizn",
+    "blackoutcurtain-onthefloor",
+    "bulb-philips-hue-white"
+  ],
+  "items": [
+    {
+      "id": "candle-comet",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "코멧 캔들워머 + 캔들 + 할로겐전구 2P 세트",
+      "brand": "코멧",
+      "price": 20990,
+      "priceText": "20,990원",
+      "unitPrice": null,
+      "reviews": 3132,
+      "fit": "불·그을음 없이 향기와 은은한 조명까지 챙기는 올인원 구성.",
+      "con": "단점: On/Off만·할로겐 전구 발열 · 패스: 밝기 조절·타이머 원할 시",
+      "link": "https://link.coupang.com/a/jDmYuLVxhA",
+      "img": "img/candle.jpg",
+      "imgUrl": "https://harupick.github.io/img/candle.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "할로겐 35W 전구 2P",
+        "자취 무드템"
+      ],
+      "band": "mid",
+      "search": "코멧 캔들워머 캔들 할로겐전구 2P 블랙체리 화이트 무드등 향기",
+      "meta": "리뷰 3,132개 · 워머+향초+전구 2P 구성 · 12/22 기준",
+      "imgAlt": "코멧 캔들워머 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jDmYuLVxhA",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "상세 글",
+          "url": "https://jjs0114-pick.tistory.com/7",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/DURj0EB88w8",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "moodlight-hp",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "홈플래닛 충전식 LED 스탠드 무드등 + 리모컨 세트",
+      "brand": "홈플래닛",
+      "price": 9890,
+      "priceText": "9,890원",
+      "unitPrice": null,
+      "reviews": 3500,
+      "fit": "침대 옆·책상 위에 놓기 좋은 무선 무드등. 리모컨으로 켜고 끄기 편해요.",
+      "con": "단점: 충전식 내장 배터리·무드등 용도 · 패스: 밝은 책상 조명 필요 시",
+      "link": "https://link.coupang.com/a/jGw4ZYDJkW",
+      "img": "img/moodlight-hp.jpg",
+      "imgUrl": "https://harupick.github.io/img/moodlight-hp.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "무선 충전식",
+        "리모컨"
+      ],
+      "band": "low",
+      "search": "홈플래닛 충전식 LED 스탠드 무드등 리모컨 세트 수면등",
+      "meta": "리뷰 3,500개 · 충전식 · 리모컨 포함 · 로켓배송 · 12/22 기준",
+      "imgAlt": "홈플래닛 충전식 LED 스탠드 무드등",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw4ZYDJkW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "blanket-kurua",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "KURUA 두툼포근 극세사 겨울 이불",
+      "brand": "KURUA",
+      "price": 22100,
+      "priceText": "22,100원",
+      "unitPrice": null,
+      "reviews": 1529,
+      "fit": "보일러 온도를 낮추고 싶을 때 깔아 두기 좋은 도톰 극세사 이불.",
+      "con": "단점: 겨울용 극세사(사계절 사용 어려움) · 패스: 사계절 이불 원할 시",
+      "link": "https://link.coupang.com/a/jGw5CdBjlB",
+      "img": "img/blanket-kurua.jpg",
+      "imgUrl": "https://harupick.github.io/img/blanket-kurua.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "극세사",
+        "겨울 이불"
+      ],
+      "band": "mid",
+      "search": "KURUA 두툼포근 극세사 겨울 이불 양털이불",
+      "meta": "리뷰 1,529개 · 극세사 양면 · 로켓배송 · 12/22 기준",
+      "imgAlt": "KURUA 두툼포근 극세사 겨울 이불",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw5CdBjlB",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/18EQ2YA1",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "소하임 겨울용 극세사 차렵이불 SS"
+      },
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "lamp-homeplanet",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
+      "brand": "홈플래닛",
+      "price": 23760,
+      "priceText": "23,760원",
+      "unitPrice": null,
+      "reviews": 20500,
+      "fit": "책상 위 공부방 조명으로 쓰기 좋은 홈플래닛 LED 학습용 스탠드. 공부·독서용 밝은 스탠드가 필요한 학생·직장인에게 추천.",
+      "con": "단점: 유선 플러그형·책상 전용 스탠드 · 패스: 무선·배터리 무드등 원할 시",
+      "link": "https://link.coupang.com/a/jGKLGLl2K5",
+      "img": "img/lamp-homeplanet.jpg",
+      "imgUrl": "https://harupick.github.io/img/lamp-homeplanet.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "학습용",
+        "안티 블루라이트"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 LED 안티 블루라이트 학습용 스탠드 책상 공부 조명 독서등",
+      "meta": "리뷰 20,500개 · LED 학습용 스탠드 · 로켓배송 · 12/22 기준",
+      "imgAlt": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKLGLl2K5",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "blanket-geumkkaebi",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "금깨비 극세사 와플 무릎담요",
+      "brand": "금깨비",
+      "price": 8250,
+      "priceText": "8,250원",
+      "unitPrice": "70×100cm · 극세사 와플",
+      "reviews": 1589,
+      "fit": "사무실·차량·책상에서 무릎을 덮는 작은 와플 극세사 담요. 가볍게 들고 다닐 무릎담요가 필요할 때.",
+      "con": "단점: 무릎·어깨용 작은 크기(70×100cm) · 패스: 침대용 대형 담요 원할 시",
+      "link": "https://link.coupang.com/a/jH1KXeT5CC",
+      "img": "img/blanket-geumkkaebi.jpg",
+      "imgUrl": "https://harupick.github.io/img/blanket-geumkkaebi.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "극세사",
+        "무릎담요"
+      ],
+      "band": "low",
+      "search": "금깨비 극세사 와플 무릎담요 사무실 차량 겨울 담요",
+      "meta": "리뷰 1,589개 · 70×100cm · 극세사 와플 · 로켓배송 · 12/23 기준",
+      "imgAlt": "금깨비 극세사 와플 무릎담요",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1KXeT5CC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/ZDNJCB59",
+        "price": null,
+        "delivery": "내일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "무릎담요 밍크극세사 지그재그 95x135cm"
+      },
+      "passTags": [],
+      "situations": [
+        "desk",
+        "camping",
+        "parents"
+      ]
+    },
+    {
+      "id": "sensorlight-hizn",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "히즈엔 무선 충전식 동작 감지 센서등 자동인식 led 붙이는 조명, 웜옐로우, 1개",
+      "brand": "히즈엔",
+      "price": 8700,
+      "priceText": "8,700원",
+      "unitPrice": "USB 충전식 · 동작·조도 감지 · LED",
+      "reviews": 8189,
+      "fit": "현관·복도·옷장에 붙여 두면 사람이 지나갈 때 켜지는 충전식 LED 센서등. 전선 공사 없이 발밑 조명이 필요할 때.",
+      "con": "단점: 충전식이라 주기적 충전 필요·부착 면에 따라 접착력 차이 · 패스: 콘센트 상시 전원 조명 원할 시",
+      "link": "https://link.coupang.com/a/jH1PmR9Gkm",
+      "img": "img/sensorlight-hizn.jpg",
+      "imgUrl": "https://harupick.github.io/img/sensorlight-hizn.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "USB 충전",
+        "동작 감지"
+      ],
+      "band": "low",
+      "search": "히즈엔 무선 충전식 동작 감지 센서등 자동인식 LED 붙이는 조명 웜옐로우",
+      "meta": "리뷰 8,189개 · USB 충전식 · 동작 감지 · 웜옐로우 · 로켓배송 · 12/23 기준",
+      "imgAlt": "히즈엔 무선 충전식 동작 감지 센서등",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 8천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1PmR9Gkm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/PSOCtjtp",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "포켓몬 모션 센서 무드등 잠만보"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "blackoutcurtain-onthefloor",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P",
+      "brand": "온더플로어",
+      "price": 27550,
+      "priceText": "27,550원",
+      "unitPrice": "1장당 약 13,775원 (27,550원÷2) · 2장(2P) · 99.9% 암막 표기",
+      "reviews": 698,
+      "fit": "겨울 외풍과 햇빛을 함께 막는 방한 암막커튼 2장. 창문 바람이 신경 쓰이는 방·자취방용.",
+      "con": "단점: 커튼봉 별매·사이즈 옵션(140×170cm 등) 확인 필요 · 패스: 창문에 맞춘 맞춤 커튼 원할 시",
+      "link": "https://link.coupang.com/a/jH1RfHvHwG",
+      "img": "img/blackoutcurtain-onthefloor.jpg",
+      "imgUrl": "https://harupick.github.io/img/blackoutcurtain-onthefloor.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "2장 세트",
+        "방한 암막"
+      ],
+      "band": "mid",
+      "search": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P 아일렛 방한 커튼",
+      "meta": "리뷰 698개 · 2P · 암막 표기 · 로켓배송 · 12/23 기준",
+      "imgAlt": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1RfHvHwG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/HMpew6ej",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "소하임 온기지킴 누빔 방한커튼 200x230cm"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "bulb-philips-hue-white",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "필립스 휴 화이트 전구 9W",
+      "brand": "필립스",
+      "price": 41700,
+      "priceText": "41,700원",
+      "unitPrice": "9W · 1,100루멘",
+      "reviews": 103,
+      "fit": "기존 스탠드에 끼워 앱으로 밝기를 조절할 수 있어요.",
+      "con": "단점: 앱·브리지 설정이 필요하고 일반 전구보다 비쌈 · 패스: 벽 스위치만으로 충분하면 일반 전구",
+      "link": "https://link.coupang.com/a/jH9NpcGr2O",
+      "img": "img/moodlight-hp.jpg",
+      "imgUrl": "https://harupick.github.io/img/moodlight-hp.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "스마트 전구",
+        "조명"
+      ],
+      "band": "mid",
+      "search": "필립스 휴 화이트 전구 9W",
+      "meta": "리뷰 103개 · 12/23 기준",
+      "imgAlt": "필립스 휴 화이트 전구 9W",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9NpcGr2O",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "app"
+      ],
+      "situations": []
+    }
+  ]
+}

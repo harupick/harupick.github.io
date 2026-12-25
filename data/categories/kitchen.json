@@ -1,0 +1,849 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "kitchen",
+    "label": "주방·식기",
+    "num": "03",
+    "sub": "작은 주방에서 빛나는 아이템",
+    "rel": null,
+    "guide": [
+      "1인 용량부터 — 1인용 전기보온밥솥 CR-0155MG, 5.0L 에어프라이어 등 크기가 주방 공간에 맞는지.",
+      "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
+      "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
+    ],
+    "count": 14
+  },
+  "count": 14,
+  "order": [
+    "airfryer-oyeah",
+    "ricecooker-cuckoo",
+    "kettle-kaep1516",
+    "microwave-cuckoo",
+    "chopper-ninja",
+    "toaster-philips",
+    "coffee-dolce-genio-s",
+    "scale-homeplanet-1kg",
+    "vacuumsealer-oku",
+    "lunchbox-glasslock-1300",
+    "waterfilter-brita-marella-xl",
+    "pan-tefal-28cm",
+    "container-locknlock-bisfree",
+    "tumbler-stanley-quencher-887"
+  ],
+  "items": [
+    {
+      "id": "airfryer-oyeah",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량",
+      "brand": "OYEAH",
+      "price": 49800,
+      "priceText": "49,800원",
+      "unitPrice": null,
+      "reviews": 4401,
+      "fit": "안 열고 조리 상태를 바로 보는 5L 시각화 에어프라이어.",
+      "con": "단점: 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시",
+      "link": "https://link.coupang.com/a/jBC1s9XNT2",
+      "img": "img/airfryer.jpg",
+      "imgUrl": "https://harupick.github.io/img/airfryer.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1∼2인 가구",
+        "대용량"
+      ],
+      "band": "mid",
+      "search": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방",
+      "meta": "리뷰 4,401개 · 5.0L · 블랙 · 시각화 도어 · 12/22 기준",
+      "imgAlt": "OYEAH 에어프라이어",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBC1s9XNT2",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/dWD4fM3ZIZ4",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/hiBBor6j",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "INOXPRAN 투명 에어프라이어 5L"
+      },
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "ricecooker-cuckoo",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린",
+      "brand": "쿠쿠",
+      "price": 38000,
+      "priceText": "38,000원",
+      "unitPrice": null,
+      "reviews": 1500,
+      "fit": "즉석밥 대신 1인분만 갓 지어 먹고 싶은 자취생한테 잘 맞아요.",
+      "con": "단점: 1인용 소용량·전기보온식(압력 아님) · 패스: 2인 이상·압력밥솥 식감 선호 시",
+      "link": "https://link.coupang.com/a/jGtrEx8x6i",
+      "img": "img/ricecooker.jpg",
+      "imgUrl": "https://harupick.github.io/img/ricecooker.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "1인 가구",
+        "보온 기능",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린 자취 미니 밥솥 로켓배송",
+      "meta": "리뷰 1,500개 · 1인용 · 로켓배송 · 12/23 기준",
+      "imgAlt": "쿠쿠 전기보온 소담밥솥 1인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtrEx8x6i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/PgzCom6e",
+        "price": null,
+        "delivery": "12월 31일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "동일 모델·색상 차이",
+        "name": "쿠쿠 소담 밥솥 1인용 CR-0155MW"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "kettle-kaep1516",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "키친아트 허브 무선 전기포트 1.5L KAEP-1516NK",
+      "brand": "키친아트",
+      "price": 8900,
+      "priceText": "8,900원",
+      "unitPrice": null,
+      "reviews": 3167,
+      "fit": "컵라면·커피·차까지 한 통으로 해결하는 1인 가구 기본템.",
+      "con": "단점: 1.5L·온도 조절 기능 없음 · 패스: 보온·온도 설정 필요 시",
+      "link": "https://link.coupang.com/a/jGtssudh5U",
+      "img": "img/kettle.jpg",
+      "imgUrl": "https://harupick.github.io/img/kettle.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "8천원대",
+        "무선 분리",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "키친아트 허브 무선 전기포트 1.5L KAEP-1516NK 자취 주전자 로켓배송",
+      "meta": "리뷰 3,167개 · 1.5L · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "키친아트 허브 무선 전기포트 1.5L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtssudh5U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/5CW5c2Cb",
+        "price": null,
+        "delivery": "내일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "키친아트 허브 멀티포트 KK-2005 1.5L"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "microwave-cuckoo",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "쿠쿠 전자레인지 다이얼식 20L CMW-A201DW",
+      "brand": "쿠쿠",
+      "price": 54560,
+      "priceText": "54,560원",
+      "unitPrice": "",
+      "reviews": 52155,
+      "fit": "즉석밥·냉동식품 데우기가 대부분인 자취생에게, 버튼 없이 다이얼만 돌리면 되는 20L.",
+      "con": "단점: 표시창·자동 메뉴 없음 · 패스: 자동 해동·오븐 기능 원할 시",
+      "link": "https://link.coupang.com/a/jGFGod0CYK",
+      "img": "img/microwave-cuckoo.jpg",
+      "imgUrl": "https://harupick.github.io/img/microwave-cuckoo.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1인 가구",
+        "다이얼식",
+        "로켓배송"
+      ],
+      "band": null,
+      "search": "쿠쿠 전자레인지 다이얼식 20L CMW-A201DW 자취 1인 데우기 로켓배송",
+      "meta": "리뷰 52,155개 · 20L · 최대 700W · 9.8kg · 12/22 기준",
+      "imgAlt": "쿠쿠 전자레인지 다이얼식 20L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFGod0CYK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/loWfMHRw",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "쿠쿠 전자레인지 다이얼식 23L CMW-2310DW"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "chopper-ninja",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR",
+      "brand": "닌자",
+      "price": 50000,
+      "priceText": "50,000원",
+      "unitPrice": "",
+      "reviews": 14087,
+      "fit": "마늘·양파 같은 1인분 재료를 칼 없이 빠르게 다지는 500ml 초퍼.",
+      "con": "단점: 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시",
+      "link": "https://link.coupang.com/a/jGFHkvsgN2",
+      "img": "img/chopper-ninja.jpg",
+      "imgUrl": "https://harupick.github.io/img/chopper-ninja.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1인용",
+        "500ml",
+        "4중 칼날",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR 마늘 양파 다지기 500ml 로켓배송",
+      "meta": "리뷰 14,087개 · 500ml · 200W · 4.8점 · 12/22 기준",
+      "imgAlt": "닌자 프로페셔널 초퍼 핸드블렌더",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFHkvsgN2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "clean"
+      ],
+      "situations": []
+    },
+    {
+      "id": "toaster-philips",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "필립스 데일리 컬렉션 토스터기 HD2582/00",
+      "brand": "필립스",
+      "price": 25520,
+      "priceText": "25,520원",
+      "unitPrice": "",
+      "reviews": 26407,
+      "fit": "냉동 식빵도 해동부터 바로 굽는 8단계 2구 토스터, 아침 준비가 짧아져요.",
+      "con": "단점: 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시",
+      "link": "https://link.coupang.com/a/jGFH0mfo5I",
+      "img": "img/toaster-philips.jpg",
+      "imgUrl": "https://harupick.github.io/img/toaster-philips.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "2만원대",
+        "8단계 굽기",
+        "해동 기능",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "필립스 토스터기 데일리 컬렉션 HD2582 2구 8단계 해동 토스트 아침 로켓배송",
+      "meta": "리뷰 26,407개 · 2구 · 8단계 · 해동 기능 · 12/22 기준",
+      "imgAlt": "필립스 데일리 컬렉션 토스터기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFH0mfo5I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/Rvl8AhSw",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "에버튼하우스 토스터기 RNT-009"
+      },
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "coffee-dolce-genio-s",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트",
+      "brand": "돌체구스토",
+      "price": 66240,
+      "priceText": "66,240원",
+      "unitPrice": "본체 66,240원 · 캡슐 별매(종류별 가격 상이)",
+      "reviews": 7516,
+      "fit": "아침 커피 준비가 짧아지고 주방 공간을 적게 쓰는 소형 캡슐 커피머신. 카페 지출을 줄이고 싶은 직장인·자취생용.",
+      "con": "단점: 캡슐 비용이 계속 들고 물통·추출구 세척을 미루면 맛이 떨어짐 · 패스: 하루 한 잔도 안 마시면 본전 뽑기 어려움",
+      "link": "https://link.coupang.com/a/jGIEj86FDU",
+      "img": "img/coffee-dolce-genio-s.jpg",
+      "imgUrl": "https://harupick.github.io/img/coffee-dolce-genio-s.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "캡슐 전용",
+        "소형",
+        "로켓배송"
+      ],
+      "band": "high",
+      "search": "돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트 소형 가성비 커피",
+      "meta": "리뷰 7,516개 · 캡슐 전용 · 그라파이트 · 12/23 기준",
+      "imgAlt": "돌체구스토 지니오S 베이직 캡슐 커피머신",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIEj86FDU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "consumables",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "scale-homeplanet-1kg",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+      "brand": "홈플래닛",
+      "price": 6590,
+      "priceText": "6,590원",
+      "unitPrice": "최대 1kg · 스테인레스 · 백라이트",
+      "reviews": 44864,
+      "fit": "베이킹·다이어트 식단에서 양을 숫자로 맞출 수 있는 주방저울. 홈베이킹 입문자와 식단 관리하는 사람용.",
+      "con": "단점: 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요",
+      "link": "https://link.coupang.com/a/jGIEYuHwYu",
+      "img": "img/scale-homeplanet-1kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/scale-homeplanet-1kg.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "최대 1kg",
+        "스테인레스",
+        "백라이트",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg 베이킹 다이어트 계량",
+      "meta": "리뷰 44,864개 · 최대 1kg · 스테인레스 · 12/22 기준",
+      "imgAlt": "홈플래닛 스테인레스 디지털 주방저울 1kg",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 4.4만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIEYuHwYu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "vacuumsealer-oku",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "오쿠 무선 진공포장기 OCS-VP3000 + 비닐팩 50장 + 멀티커터기",
+      "brand": "오쿠",
+      "price": 35190,
+      "priceText": "35,190원",
+      "unitPrice": "구성: 본체 + 비닐팩 50장 + 멀티커터기 · 비닐 별매",
+      "reviews": 313,
+      "fit": "고기·채소를 나눠 얼릴 때 냉동실 공간과 냄새를 줄이는 소형 무선 진공포장기. 대용량 식재료를 나눠 쓰는 1인 가구용.",
+      "con": "단점: 전용 비닐 비용이 들고 물기 많은 재료는 밀봉이 약해질 수 있음 · 패스: 장을 자주 조금씩 보면 활용도가 낮음",
+      "link": "https://link.coupang.com/a/jGIFSQs25k",
+      "img": "img/vacuumsealer-oku.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuumsealer-oku.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "무선",
+        "비닐팩 50장 포함",
+        "멀티커터기",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "오쿠 무선 진공포장기 OCS-VP3000 비닐팩 50장 멀티커터기 가정용 진공 밀봉",
+      "meta": "리뷰 313개 · 무선 · 비닐팩 50장 포함 · 12/22 기준",
+      "imgAlt": "오쿠 무선 진공포장기 OCS-VP3000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIFSQs25k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/h9OO7T0d",
+        "price": null,
+        "delivery": "12월 30일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "라헨느 더 퀸 스마트워터 진공포장기 LHN-VC80W"
+      },
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "lunchbox-glasslock-1300",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "글라스락 플레인 보온도시락 세트 1300mL (가방·수저 포함)",
+      "brand": "글라스락",
+      "price": 31210,
+      "priceText": "31,210원",
+      "unitPrice": "",
+      "reviews": 361,
+      "fit": "전자레인지가 없는 곳에서도 따뜻한 밥을 챙겨 먹고 싶을 때 보는 보온 도시락통. 현장 근무자와 도시락 싸는 직장인용.",
+      "con": "단점: 보온 시간이 지나면 미지근해지고 세척할 부품이 많으면 매일 쓰기 번거로움 · 패스: 회사에 전자레인지가 있으면 일반 도시락통이 가벼움",
+      "link": "https://link.coupang.com/a/jGIJkCdqJE",
+      "img": "img/lunchbox-glasslock-1300.jpg",
+      "imgUrl": "https://harupick.github.io/img/lunchbox-glasslock-1300.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1300mL",
+        "가방 포함",
+        "수저 포함",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "글라스락 플레인 보온도시락 세트 1300mL 베이지 가방 수저 포함 직장인",
+      "meta": "리뷰 361개 · 1300mL · 가방·수저 포함 · 12/22 기준",
+      "imgAlt": "글라스락 플레인 보온도시락 세트 1300mL",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIJkCdqJE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "clean"
+      ],
+      "situations": []
+    },
+    {
+      "id": "waterfilter-brita-marella-xl",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "브리타 마렐라 XL 정수기",
+      "brand": "브리타",
+      "price": 29610,
+      "priceText": "29,610원",
+      "unitPrice": "필터 주전자 · XL",
+      "reviews": 23896,
+      "fit": "생수를 사 나르지 않고 마실 물을 준비하기 쉬워요.",
+      "con": "단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집",
+      "link": "https://link.coupang.com/a/jH9XVDBLFs",
+      "img": "img/waterfilter-brita-marella-xl.jpg",
+      "imgUrl": "https://harupick.github.io/img/waterfilter-brita-marella-xl.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "정수필터",
+        "1인 가구"
+      ],
+      "band": "mid",
+      "search": "브리타 마렐라 XL 정수기",
+      "meta": "리뷰 23,896개 · 12/24 기준",
+      "imgAlt": "브리타 마렐라 XL 정수기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9XVDBLFs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "consumables",
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 23,896개 · 29,610원 — 기존 9,999/32,870 표기 정정"
+    },
+    {
+      "id": "pan-tefal-28cm",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "테팔 인덕션 프라이팬 28cm",
+      "brand": "테팔",
+      "price": 56660,
+      "priceText": "56,660원",
+      "unitPrice": "28cm · 인덕션 가능",
+      "reviews": 374,
+      "fit": "계란부터 볶음까지 자주 쓰는 크기로 한 팬 해결하기 좋아요.",
+      "con": "단점: 코팅 팬은 금속 조리도구·강한 불에 수명이 짧아짐 · 패스: 스테인리스 팬 관리에 익숙하면 불필요",
+      "link": "https://link.coupang.com/a/jH91WnB5EG",
+      "img": "img/chopper-ninja.jpg",
+      "imgUrl": "https://harupick.github.io/img/chopper-ninja.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "프라이팬",
+        "인덕션"
+      ],
+      "band": "mid",
+      "search": "테팔 인덕션 프라이팬 28cm",
+      "meta": "리뷰 374개 · 12/23 기준",
+      "imgAlt": "테팔 인덕션 프라이팬 28cm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH91WnB5EG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "container-locknlock-bisfree",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "락앤락 비스프리 밀폐용기",
+      "brand": "락앤락",
+      "price": 31320,
+      "priceText": "31,320원",
+      "unitPrice": "밀폐용기 · 직사각",
+      "reviews": 178,
+      "fit": "남은 음식과 재료를 크기별로 나눠 보관하기 좋아요.",
+      "con": "단점: 뚜껑 패킹 세척을 미루면 냄새가 배임 · 패스: 배달 위주라 보관 재료가 적으면 불필요",
+      "link": "https://link.coupang.com/a/jH94fi9tUy",
+      "img": "img/lunchbox-glasslock-1300.jpg",
+      "imgUrl": "https://harupick.github.io/img/lunchbox-glasslock-1300.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "밀폐용기",
+        "보관"
+      ],
+      "band": "mid",
+      "search": "락앤락 비스프리 밀폐용기",
+      "meta": "리뷰 178개 · 12/23 기준",
+      "imgAlt": "락앤락 비스프리 밀폐용기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH94fi9tUy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/5u5i9Uig",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "맥스앤맥스 이지밀 냉동밥&국 소분 밀폐용기 세트 20종"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": []
+    },
+    {
+      "id": "tumbler-stanley-quencher-887",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "스탠리 퀜처 텀블러 887ml",
+      "brand": "스탠리",
+      "price": 48400,
+      "priceText": "48,400원",
+      "unitPrice": "887ml · 손잡이·빨대",
+      "reviews": 51582,
+      "fit": "물을 자주 채우기 귀찮을 때 책상·차에서 오래 마시기 좋아요.",
+      "con": "단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러",
+      "link": "https://link.coupang.com/a/jIb9hpf3sG",
+      "img": "img/tumbler-stanley-quencher-887.jpg",
+      "imgUrl": "https://harupick.github.io/img/tumbler-stanley-quencher-887.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "텀블러",
+        "대용량"
+      ],
+      "band": "mid",
+      "search": "스탠리 퀜처 텀블러 887ml",
+      "meta": "리뷰 51,582개 · 12/23 기준",
+      "imgAlt": "스탠리 퀜처 텀블러 887ml",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb9hpf3sG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "camping"
+      ]
+    }
+  ]
+}

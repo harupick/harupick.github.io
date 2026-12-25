@@ -1,0 +1,265 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "info",
+    "label": "절약·경제 정보",
+    "num": "13",
+    "sub": "제휴 링크 0개 · 순수 정보 글",
+    "rel": null,
+    "guide": [],
+    "count": 4
+  },
+  "count": 4,
+  "order": [
+    "info-heating",
+    "info-standby",
+    "info-export",
+    "info-tax"
+  ],
+  "items": [
+    {
+      "id": "info-heating",
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "name": "겨울 난방비 줄이는 보일러 설정법 | 실내 20도 기준",
+      "brand": null,
+      "price": null,
+      "priceText": "제휴 링크 0개 · 무료 가이드",
+      "unitPrice": null,
+      "reviews": null,
+      "fit": null,
+      "con": null,
+      "link": "https://jjs0114-pick.blogspot.com/2026/12/blog-post.html",
+      "img": "img/heating.jpg",
+      "imgUrl": "https://harupick.github.io/img/heating.jpg",
+      "updatedAt": null,
+      "tags": [],
+      "band": null,
+      "search": "겨울 난방비 보일러 설정법 실내 20도 가스비 절약",
+      "meta": "",
+      "links": [
+        {
+          "label": "구글 블로거",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/blog-post.html"
+        },
+        {
+          "label": "티스토리",
+          "url": "https://jjs0114-pick.tistory.com/12"
+        }
+      ],
+      "imgAlt": "겨울 난방비 보일러 설정법",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "순수 정보"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "구글 블로거",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/blog-post.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "티스토리",
+          "url": "https://jjs0114-pick.tistory.com/12",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "winter"
+      ]
+    },
+    {
+      "id": "info-standby",
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "name": "전기세 아끼는 대기전력 차단과 가전 사용 습관",
+      "brand": null,
+      "price": null,
+      "priceText": "제휴 링크 0개 · 무료 가이드",
+      "unitPrice": null,
+      "reviews": null,
+      "fit": null,
+      "con": null,
+      "link": "https://jjs0114-pick.blogspot.com/2026/12/blog-post_22.html",
+      "img": "img/standby.jpg",
+      "imgUrl": "https://harupick.github.io/img/standby.jpg",
+      "updatedAt": null,
+      "tags": [],
+      "band": null,
+      "search": "전기세 대기전력 차단 가전 사용 습관 멀티탭 요금",
+      "meta": "",
+      "links": [
+        {
+          "label": "구글 블로거",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/blog-post_22.html"
+        },
+        {
+          "label": "티스토리",
+          "url": "https://jjs0114-pick.tistory.com/13"
+        }
+      ],
+      "imgAlt": "전기세 대기전력 차단",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "순수 정보"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "구글 블로거",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/blog-post_22.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "티스토리",
+          "url": "https://jjs0114-pick.tistory.com/13",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "cleaning",
+        "winter"
+      ]
+    },
+    {
+      "id": "info-export",
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "name": "12월 1∼20일 수출 789억 달러 역대 최대 vs 소매판매 -2.7%",
+      "brand": null,
+      "price": null,
+      "priceText": "제휴 링크 0개 · 경제 브리프",
+      "unitPrice": null,
+      "reviews": null,
+      "fit": null,
+      "con": null,
+      "link": "https://jjs0114-pick.blogspot.com/2026/12/12-120-789-498-4.html",
+      "img": "img/export.jpg",
+      "imgUrl": "https://harupick.github.io/img/export.jpg",
+      "updatedAt": null,
+      "tags": [],
+      "band": null,
+      "search": "12월 수출 789억 달러 반도체 소매판매 내수 경제",
+      "meta": "관세청·KOSIS 발표 기준",
+      "links": [
+        {
+          "label": "심층 글",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/12-120-789-498-4.html"
+        },
+        {
+          "label": "쇼츠",
+          "url": "https://youtube.com/shorts/N2DM0w67GPE"
+        }
+      ],
+      "imgAlt": "12월 수출 789억 달러",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "경제 이슈"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "심층 글",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/12-120-789-498-4.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/N2DM0w67GPE",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "digital"
+      ]
+    },
+    {
+      "id": "info-tax",
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "name": "연말정산 13월의 월급 — 12월 31일 전 필수 체크",
+      "brand": null,
+      "price": null,
+      "priceText": "제휴 링크 0개 · 연말 체크",
+      "unitPrice": null,
+      "reviews": null,
+      "fit": null,
+      "con": null,
+      "link": "https://jjs0114-pick.blogspot.com/2026/12/13-12-31-2026.html",
+      "img": "img/tax.jpg",
+      "imgUrl": "https://harupick.github.io/img/tax.jpg",
+      "updatedAt": null,
+      "tags": [],
+      "band": null,
+      "search": "연말정산 13월의 월급 연금저축 IRP 월세 혼인세액공제 환급",
+      "meta": "연금저축·IRP · 월세 · 혼인세액공제",
+      "links": [
+        {
+          "label": "글 보기",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/13-12-31-2026.html"
+        },
+        {
+          "label": "쇼츠",
+          "url": "https://youtube.com/shorts/yp3J7_jPAe0"
+        }
+      ],
+      "imgAlt": "연말정산 13월의 월급",
+      "badges": [
+        {
+          "class": "p-pill info",
+          "text": "절약·세금"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "글 보기",
+          "url": "https://jjs0114-pick.blogspot.com/2026/12/13-12-31-2026.html",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/yp3J7_jPAe0",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [],
+      "priceClass": "info-txt",
+      "detailPage": false,
+      "toss": null,
+      "relatedCats": [
+        "daily"
+      ]
+    }
+  ]
+}

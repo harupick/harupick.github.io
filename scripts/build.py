@@ -33,9 +33,11 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -123,6 +125,49 @@ def canonical_json(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
 
 
+CACHE_DIRNAME = ".build-cache"
+MANIFEST_VERSION = 1
+CATALOG_INDEX_SCHEMA = "harupick.catalog-index"
+CATALOG_CATEGORY_SCHEMA = "harupick.category"
+CATALOG_VERSION = 1
+
+
+def _sha(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def product_hash(p: dict) -> str:
+    return _sha(json.dumps(p, sort_keys=True, ensure_ascii=False, separators=(",", ":")))
+
+
+def load_manifest(root: Path) -> dict | None:
+    path = root / CACHE_DIRNAME / "build-manifest.json"
+    if not path.is_file():
+        return None
+    try:
+        m = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    if not isinstance(m, dict) or m.get("version") != MANIFEST_VERSION:
+        return None
+    return m
+
+
+def save_manifest(root: Path, manifest: dict) -> None:
+    path = root / CACHE_DIRNAME / "build-manifest.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def detail_link_map_hash(data: dict, root: Path, p_ids: set[str] | None = None) -> str:
+    ids = p_ids if p_ids is not None else p_page_ids(root)
+    pairs = sorted(
+        (p["link"], p["id"]) for p in data["products"]
+        if p.get("kind") == "ad" and p.get("detailPage") and p["id"] in ids
+    )
+    return _sha(json.dumps(pairs, ensure_ascii=False))
+
+
 def toss_active(p: dict) -> dict | None:
     t = p.get("toss")
     if isinstance(t, dict) and t.get("url"):
@@ -175,11 +220,16 @@ def price_trends(hist: dict) -> dict:
 # ---------------------------------------------------------------------------
 # card rendering
 # ---------------------------------------------------------------------------
-def detail_ids(root: Path, data: dict) -> set[str]:
+def p_page_ids(root: Path) -> set[str]:
+    return {f.stem for f in (root / "p").glob("*.html") if f.name != "index.html"}
+
+
+def detail_ids(root: Path, data: dict, p_ids: set[str] | None = None) -> set[str]:
     """detailPage=true 이고 p/{id}.html 가 실제로 있는 상품 ID."""
+    ids = p_ids if p_ids is not None else p_page_ids(root)
     out = set()
     for p in data["products"]:
-        if p.get("detailPage") and (root / "p" / f"{p['id']}.html").is_file():
+        if p.get("detailPage") and p.get("id") in ids:
             out.add(p["id"])
     return out
 
@@ -391,11 +441,72 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
     return "\n".join(out)
 
 
-def render_shelves(data: dict, root: Path, trends: dict) -> str:
+def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcounts: dict,
+                         detail: set[str], trends: dict) -> str:
+    """카테고리 선반 1개 HTML (기존 render_shelves 루프 본문 그대로)."""
+    cid = cat["id"]
+    grid_cls = "p-grid doc" if cid == "info" else "p-grid shop"
+    lines = []
+    lines.append(f'    <!-- Shelf {cat.get("num") or i + 1}: {cat["label"]} -->')
+    lines.append(f'    <section class="shelf" data-shelf="{esc_attr(cid)}">')
+    lines.append('      <div class="shelf-head">')
+    lines.append("        <div>")
+    lines.append(
+        f'          <div class="shelf-title-row"><span class="shelf-num">{esc_text(cat.get("num") or f"{i + 1:02d}")}</span><h2>{esc_text(cat["label"])}</h2></div>'
+    )
+    if cat.get("sub"):
+        lines.append(f'          <p class="shelf-sub">{esc_text(cat["sub"])}</p>')
+    rel = cat.get("rel")
+    if rel and rel.get("target"):
+        lines.append(
+            f'          <p class="shelf-rel">관련 정보 글: <button type="button" class="rel-link" data-open="{esc_attr(rel["target"])}">{esc_text(rel.get("label") or "")}</button></p>'
+        )
+    lines.append("        </div>")
+    lines.append(
+        f'        <button class="more-btn" type="button" data-more="{esc_attr(cid)}">전체 {dcounts.get(cid, 0)} →</button>'
+    )
+    lines.append("      </div>")
+    guide = cat.get("guide") or []
+    if guide:
+        lines.append('      <details class="shelf-guide">')
+        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>')
+        lines.append("        <ol>")
+        for g in guide:
+            lines.append(f"          <li>{esc_text(g)}</li>")
+        lines.append("        </ol>")
+        lines.append("      </details>")
+    lines.append("")
+    lines.append(f'      <div class="{grid_cls}">')
+    for p in items:
+        lines.append(render_card(p, cats, dcounts, detail, trends))
+    lines.append("      </div>")
+    lines.append("    </section>")
+    return "\n".join(lines)
+
+
+def shelf_fingerprint(cat: dict, items: list[dict], dcounts: dict, detail: set[str], trends: dict,
+                      hashes: dict | None = None) -> str:
+    """선반 1개를 다시 그려야 하는지 판단하는 지문(카테고리 메타·상품 해시·상세링크 유무·가격추이·개수)."""
+    rel_counts = {}
+    for p in items:
+        for rc in (p.get("relatedCats") or []):
+            rel_counts[rc] = dcounts.get(rc, 0)
+    payload = {
+        "cat": cat,
+        "own": dcounts.get(cat["id"], 0),
+        "rel": rel_counts,
+        "items": [(hashes or {}).get(p["id"]) or product_hash(p) for p in items],
+        "detail": [p["id"] in detail for p in items],
+        "trends": [trends.get(p["id"]) for p in items],
+    }
+    return _sha(json.dumps(payload, sort_keys=True, ensure_ascii=False, separators=(",", ":")))
+
+
+def render_shelves(data: dict, root: Path, trends: dict, cache: dict | None = None) -> str:
+    """cache 가 주어지면 지문이 같고 캐시 파일이 있는 카테고리 선반은 재렌더 없이 재사용(증분)."""
     cats = {c["id"]: c["label"] for c in data["categories"]}
     dcounts = category_counts(data)
-    detail = detail_ids(root, data)
-
+    detail = cache.get("detail") if cache is not None and cache.get("detail") is not None else detail_ids(root, data)
     by_cat: dict[str, list[dict]] = {c["id"]: [] for c in data["categories"]}
     for p in data["products"] + data["info"]:
         by_cat[p["cat"]].append(p)
@@ -404,42 +515,26 @@ def render_shelves(data: dict, root: Path, trends: dict) -> str:
     for i, cat in enumerate(data["categories"]):
         cid = cat["id"]
         items = by_cat[cid]
-        grid_cls = "p-grid doc" if cid == "info" else "p-grid shop"
+        section = None
+        if cache is not None:
+            fp = shelf_fingerprint(cat, items, dcounts, detail, trends, hashes=cache.get("hashes"))
+            cache.setdefault("fingerprints", {})[cid] = fp
+            old_fp = (cache.get("old") or {}).get(cid)
+            cache_file = cache["dir"] / f"{cid}.html"
+            if (not cache.get("full")) and old_fp == fp and cache_file.is_file():
+                cached = cache_file.read_text(encoding="utf-8")
+                if cached.startswith("    <!-- Shelf") and cached.rstrip().endswith("</section>"):
+                    section = cached
+                    cache.setdefault("reused", []).append(cid)
+            if section is None:
+                section = render_shelf_section(i, cat, items, cats, dcounts, detail, trends)
+                cache.setdefault("dirty", []).append(cid)
+                cache["dir"].mkdir(parents=True, exist_ok=True)
+                cache_file.write_text(section, encoding="utf-8")
+        else:
+            section = render_shelf_section(i, cat, items, cats, dcounts, detail, trends)
         lines.append("")
-        lines.append(f'    <!-- Shelf {cat.get("num") or i + 1}: {cat["label"]} -->')
-        lines.append(f'    <section class="shelf" data-shelf="{esc_attr(cid)}">')
-        lines.append('      <div class="shelf-head">')
-        lines.append("        <div>")
-        lines.append(
-            f'          <div class="shelf-title-row"><span class="shelf-num">{esc_text(cat.get("num") or f"{i + 1:02d}")}</span><h2>{esc_text(cat["label"])}</h2></div>'
-        )
-        if cat.get("sub"):
-            lines.append(f'          <p class="shelf-sub">{esc_text(cat["sub"])}</p>')
-        rel = cat.get("rel")
-        if rel and rel.get("target"):
-            lines.append(
-                f'          <p class="shelf-rel">관련 정보 글: <button type="button" class="rel-link" data-open="{esc_attr(rel["target"])}">{esc_text(rel.get("label") or "")}</button></p>'
-            )
-        lines.append("        </div>")
-        lines.append(
-            f'        <button class="more-btn" type="button" data-more="{esc_attr(cid)}">전체 {dcounts.get(cid, 0)} →</button>'
-        )
-        lines.append("      </div>")
-        guide = cat.get("guide") or []
-        if guide:
-            lines.append('      <details class="shelf-guide">')
-            lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-t">이 카테고리 고르는 기준 3줄</span></summary>')
-            lines.append("        <ol>")
-            for g in guide:
-                lines.append(f"          <li>{esc_text(g)}</li>")
-            lines.append("        </ol>")
-            lines.append("      </details>")
-        lines.append("")
-        lines.append(f'      <div class="{grid_cls}">')
-        for p in items:
-            lines.append(render_card(p, cats, dcounts, detail, trends))
-        lines.append("      </div>")
-        lines.append("    </section>")
+        lines.append(section)
     lines.append("  </div>")
     return "\n".join(lines)
 
@@ -521,11 +616,13 @@ def render_jsonld(data: dict) -> str:
 def replace_block(html: str, name: str, content: str) -> str:
     start_tag = f"<!-- BUILD:{name}_START -->"
     end_tag = f"<!-- BUILD:{name}_END -->"
-    pattern = re.compile(re.escape(start_tag) + r".*?" + re.escape(end_tag), re.S)
-    matches = pattern.findall(html)
-    if len(matches) != 1:
-        raise BuildError(f"marker block {name} must appear exactly once (found {len(matches)})")
-    return pattern.sub(lambda m: f"{start_tag}\n{content}\n{end_tag}", html, count=1)
+    s_at = html.find(start_tag)
+    if s_at == -1 or html.find(start_tag, s_at + 1) != -1:
+        raise BuildError(f"marker block {name} must appear exactly once (found {0 if s_at == -1 else 2})")
+    e_at = html.find(end_tag, s_at + len(start_tag))
+    if e_at == -1 or html.find(end_tag, e_at + 1) != -1:
+        raise BuildError(f"marker block {name} end tag must appear exactly once")
+    return html[:s_at] + start_tag + "\n" + content + "\n" + end_tag + html[e_at + len(end_tag):]
 
 
 def render_disclosures(data: dict) -> tuple[str, str]:
@@ -566,13 +663,13 @@ def render_meta(data: dict) -> tuple[str, str]:
     )
 
 
-def render_index(html: str, data: dict, root: Path) -> str:
+def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = None, jsonld: str | None = None) -> str:
     counts = compute_counts(data)
     dcounts = category_counts(data)
     trends = price_trends(load_price_history(root))
 
-    html = replace_block(html, "JSONLD", render_jsonld(data))
-    html = replace_block(html, "PRODUCTS", render_shelves(data, root, trends))
+    html = replace_block(html, "JSONLD", render_jsonld(data) if jsonld is None else jsonld)
+    html = replace_block(html, "PRODUCTS", render_shelves(data, root, trends, cache=shelf_cache))
     top, footer = render_disclosures(data)
     html = replace_block(html, "TOP_DISCLOSURE", top)
     html = replace_block(html, "FOOTER_DISCLOSURE", footer)
@@ -604,8 +701,9 @@ def render_index(html: str, data: dict, root: Path) -> str:
 # ---------------------------------------------------------------------------
 # sitemap.xml
 # ---------------------------------------------------------------------------
-def render_sitemap(data: dict, root: Path) -> str:
+def render_sitemap(data: dict, root: Path, p_ids: set[str] | None = None) -> str:
     lastmod = data.get("updatedAt") or ""
+    ids = p_ids if p_ids is not None else p_page_ids(root)
     entries: list[tuple[str, str, str, str]] = [
         ("daily", "1.0", f"{SITE}/", ""),
         ("daily", "0.8", f"{SITE}/en/", ""),
@@ -621,14 +719,14 @@ def render_sitemap(data: dict, root: Path) -> str:
 
     listed = set()
     for p in data["products"]:
-        if p.get("detailPage") and (root / "p" / f"{p['id']}.html").is_file():
+        if p.get("detailPage") and p["id"] in ids:
             entries.append(("monthly", "0.7", f"{SITE}/p/{p['id']}.html", ""))
             listed.add(f"{p['id']}.html")
-    for f in sorted((root / "p").glob("*.html")):
-        if f.name == "index.html" or f.name in listed:
+    for stem in sorted(ids):
+        if f"{stem}.html" in listed:
             continue
         # 실제 파일이 있으면(예: detailPage 플래그 누락) sitemap 에는 포함한다. validate 가 매핑 오류를 잡는다.
-        entries.append(("monthly", "0.7", f"{SITE}/p/{f.name}", ""))
+        entries.append(("monthly", "0.7", f"{SITE}/p/{stem}.html", ""))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for freq, priority, loc, _ in entries:
@@ -783,16 +881,118 @@ def apply_detail_page(src: str, p: dict | None) -> str:
     return src
 
 
-def compute_detail_updates(data: dict, root: Path) -> dict[Path, str]:
+def compute_detail_updates(data: dict, root: Path, only_ids: set[str] | None = None) -> dict[Path, str]:
+    """only_ids 가 주어지면 그 상품의 /p/{id}.html 만 읽어 갱신(증분). None 이면 전체."""
     by_id = {p["id"]: p for p in data["products"]}
     updates: dict[Path, str] = {}
-    for f in sorted((root / "p").glob("*.html")):
-        if f.name == "index.html":
-            continue
+    if only_ids is None:
+        files = [f for f in sorted((root / "p").glob("*.html")) if f.name != "index.html"]
+    else:
+        files = [root / "p" / f"{pid}.html" for pid in sorted(only_ids) if (root / "p" / f"{pid}.html").is_file()]
+    for f in files:
         src = f.read_text(encoding="utf-8")
         new = apply_detail_page(src, by_id.get(f.stem))
         if new != src:
             updates[f] = new
+    return updates
+
+
+# ---------------------------------------------------------------------------
+# 카테고리별 JSON 분할 (data/catalog-index.json + data/categories/{cat}.json)
+#   — 같은 로직이 work/perf-engine-20261225/split_catalog.py 에도 있다(프로토타입).
+# ---------------------------------------------------------------------------
+def catalog_index_item(p: dict) -> dict:
+    kind = p.get("kind", "ad")
+    is_ad = kind == "ad"
+    toss = p.get("toss") if isinstance(p.get("toss"), dict) else None
+    return {
+        "id": p.get("id"),
+        "title": p.get("name"),
+        "price": p.get("price") if is_ad else None,
+        "reviews": p.get("reviews") if is_ad else None,
+        "cat": p.get("cat"),
+        "catLabel": p.get("catLabel"),
+        "kind": kind,
+        "sit": list(p.get("situations") or []) if is_ad else [],
+        "con": p.get("con") if is_ad else None,
+        "coupangUrl": p.get("link") if is_ad else None,
+        "tossUrl": (toss.get("url") if toss and isinstance(toss.get("url"), str) and toss.get("url") else None) if is_ad else None,
+        "thumb": p.get("imgUrl"),
+        "checkedDate": p.get("updatedAt") if is_ad else None,
+    }
+
+
+def catalog_category_obj(data: dict, c: dict, items: list[dict]) -> dict:
+    dates = [p.get("updatedAt") for p in items if isinstance(p.get("updatedAt"), str)]
+    return {
+        "schema": CATALOG_CATEGORY_SCHEMA,
+        "version": CATALOG_VERSION,
+        "site": data.get("site"),
+        "updatedAt": max(dates) if dates else data.get("updatedAt"),
+        "category": {
+            "id": c.get("id"), "label": c.get("label"), "num": c.get("num"), "sub": c.get("sub"),
+            "rel": c.get("rel"), "guide": c.get("guide") or [], "count": c.get("count"),
+        },
+        "count": len(items),
+        "order": [p["id"] for p in items],
+        "items": items,
+    }
+
+
+def split_catalog(data: dict, only_cats: set[str] | None = None) -> tuple[dict, dict[str, dict]]:
+    cats = data.get("categories") or []
+    by_cat: dict[str, list[dict]] = {c["id"]: [] for c in cats}
+    for it in data.get("products", []) + data.get("info", []):
+        if it.get("cat") in by_cat:
+            by_cat[it["cat"]].append(it)
+    index = {
+        "schema": CATALOG_INDEX_SCHEMA,
+        "version": CATALOG_VERSION,
+        "site": data.get("site"),
+        "updatedAt": data.get("updatedAt"),
+        "counts": {
+            "products": len(data.get("products", [])),
+            "info": len(data.get("info", [])),
+            "categories": len(cats),
+        },
+        "categories": [
+            {"id": c["id"], "label": c.get("label"), "num": c.get("num"), "sub": c.get("sub"), "count": c.get("count")}
+            for c in cats
+        ],
+        "items": [catalog_index_item(p) for p in data.get("products", [])]
+                 + [catalog_index_item(p) for p in data.get("info", [])],
+    }
+    categories: dict[str, dict] = {}
+    for c in cats:
+        cid = c["id"]
+        if only_cats is not None and cid not in only_cats:
+            continue
+        categories[cid] = catalog_category_obj(data, c, by_cat[cid])
+    return index, categories
+
+
+def compute_catalog_updates(data: dict, root: Path, changed_ids: set[str] | None = None,
+                            changed_cats: set[str] | None = None) -> dict[Path, str]:
+    """changed_ids/changed_cats 가 주어지면 바뀐 파일만 계산(증분). None 이면 전체."""
+    updates: dict[Path, str] = {}
+    f = root / "data" / "catalog-index.json"
+    need_index = changed_ids is None or bool(changed_ids) or not f.is_file()
+    only_cats = changed_cats
+    if changed_cats is not None and len(changed_cats) < len(data.get("categories") or []):
+        # 파일이 아직 없는 카테고리는 포함
+        missing = {c["id"] for c in data["categories"] if not (root / "data" / "categories" / f"{c['id']}.json").is_file()}
+        only_cats = set(changed_cats) | missing
+    if need_index or only_cats is not None:
+        index, categories = split_catalog(data, only_cats=only_cats)
+        if need_index:
+            txt = canonical_json(index)
+            if not f.is_file() or f.read_text(encoding="utf-8") != txt:
+                updates[f] = txt
+        for cid, cat in categories.items():
+            cf = root / "data" / "categories" / f"{cid}.json"
+            ctxt = canonical_json(cat)
+            if not cf.is_file() or cf.read_text(encoding="utf-8") != ctxt:
+                updates[cf] = ctxt
     return updates
 
 
@@ -820,6 +1020,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
 
     guide_updates = compute_guide_updates(data, root)
     detail_updates = compute_detail_updates(data, root)
+    catalog_updates = compute_catalog_updates(data, root)
 
     changed: list[str] = []
     if raw_before != synced_text:
@@ -841,6 +1042,11 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     for f, new in detail_updates.items():
         changed.append(str(f.relative_to(root)))
         if not check:
+            f.write_text(new, encoding="utf-8")
+    for f, new in catalog_updates.items():
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(new, encoding="utf-8")
 
     counts = compute_counts(data)
@@ -875,12 +1081,140 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     return 0
 
 
+def build_incremental(root: Path = ROOT, full: bool = False) -> int:
+    """증분 빌드: 바뀐 상품의 /p/{id}.html · 바뀐 카테고리 선반 · 바뀐 카테고리 JSON 만 재생성.
+
+    - .build-cache/build-manifest.json : 상품별 해시 + 카테고리 선반 지문 + 상세링크 맵 해시
+    - .build-cache/shelves/{cat}.html  : 카테고리 선반 HTML 캐시 (지문이 같으면 재사용)
+    - 매니페스트가 없거나 --full 이면 전체 재빌드(부트스트랩) 후 매니페스트 생성.
+    - --check 는 기존 전체 비교 build(root, check=True) 를 그대로 사용한다(무결성 우선).
+    """
+    t0 = time.perf_counter()
+    data = load_data(root)
+    DATA_PATH = root / "data" / "products.json"
+    raw_before = DATA_PATH.read_text(encoding="utf-8")
+    data = sync_counts(data)
+    synced_text = canonical_json(data)
+
+    manifest = None if full else load_manifest(root)
+    bootstrap = manifest is None
+    prev_products = (manifest or {}).get("products") or {}
+    new_hashes = {p["id"]: product_hash(p) for p in data["products"] + data["info"]}
+    added_ids = sorted(set(new_hashes) - set(prev_products))
+    removed_ids = sorted(set(prev_products) - set(new_hashes))
+    changed_ids = sorted(i for i in new_hashes if prev_products.get(i) != new_hashes[i])
+    changed_set = set(changed_ids)
+    by_id = {p["id"]: p for p in data["products"]}
+
+    changed: list[str] = []
+    if raw_before != synced_text:
+        changed.append("data/products.json (counts sync)")
+        DATA_PATH.write_text(synced_text, encoding="utf-8")
+
+    p_ids = p_page_ids(root)
+    detail_set = detail_ids(root, data, p_ids)
+    index_path = root / "index.html"
+    index_before = index_path.read_text(encoding="utf-8")
+    shelf_cache = {
+        "dir": root / CACHE_DIRNAME / "shelves",
+        "old": (manifest or {}).get("shelves") or {},
+        "full": bootstrap,
+        "hashes": new_hashes,
+        "detail": detail_set,
+    }
+    jsonld_path = root / CACHE_DIRNAME / "jsonld.html"
+    jsonld = None
+    if (not bootstrap) and not changed_ids and jsonld_path.is_file():
+        jsonld = jsonld_path.read_text(encoding="utf-8")   # 상품 변경 0 → JSON-LD 재사용
+    index_after = render_index(index_before, data, root, shelf_cache=shelf_cache, jsonld=jsonld)
+    if jsonld is None:
+        jsonld_path.parent.mkdir(parents=True, exist_ok=True)
+        jsonld_path.write_text(render_jsonld(data), encoding="utf-8")
+    if index_before != index_after:
+        changed.append("index.html")
+        index_path.write_text(index_after, encoding="utf-8")
+
+    sitemap_path = root / "sitemap.xml"
+    sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
+    sitemap_after = render_sitemap(data, root, p_ids=p_ids)
+    if sitemap_before != sitemap_after:
+        changed.append("sitemap.xml")
+        sitemap_path.write_text(sitemap_after, encoding="utf-8")
+
+    dmap_hash = detail_link_map_hash(data, root, p_ids=p_ids)
+    if bootstrap or (manifest or {}).get("detail_map_hash") != dmap_hash:
+        guide_updates = compute_guide_updates(data, root)
+    else:
+        guide_updates = {}
+    for f, new in guide_updates.items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    if bootstrap:
+        detail_updates = compute_detail_updates(data, root, only_ids=None)
+        p_scanned = len(p_ids)
+    else:
+        p_targets = {pid for pid in changed_set if pid in by_id and by_id[pid].get("detailPage")}
+        detail_updates = compute_detail_updates(data, root, only_ids=p_targets)
+        p_scanned = len(p_targets)
+    for f, new in detail_updates.items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    if bootstrap or removed_ids:
+        catalog_updates = compute_catalog_updates(data, root)
+    else:
+        changed_cats = set()
+        for pid in changed_ids:
+            p = by_id.get(pid)
+            if p is not None:
+                changed_cats.add(p["cat"])
+        catalog_updates = compute_catalog_updates(data, root, changed_ids=changed_set, changed_cats=changed_cats)
+    for f, new in catalog_updates.items():
+        changed.append(str(f.relative_to(root)))
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(new, encoding="utf-8")
+
+    save_manifest(root, {
+        "version": MANIFEST_VERSION,
+        "savedAt": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "updatedAt": data.get("updatedAt"),
+        "products": new_hashes,
+        "shelves": shelf_cache.get("fingerprints") or {},
+        "detail_map_hash": dmap_hash,
+    })
+
+    elapsed_ms = (time.perf_counter() - t0) * 1000
+    counts = compute_counts(data)
+    detail = detail_set
+    summary = (
+        f"cards={counts['total']} (products={counts['products']}, info={counts['info']}), "
+        f"categories={counts['categories']}, detail_links_home={len(detail)}, updatedAt={data.get('updatedAt')}"
+    )
+    mode = "full" if bootstrap else "incremental"
+    print(f"built({mode}): " + summary)
+    print(
+        f"  changed_ids={len(changed_ids)} (added {len(added_ids)}, removed {len(removed_ids)}) · "
+        f"shelves dirty={len(shelf_cache.get('dirty', []))}/{len(data['categories'])} "
+        f"(reused {len(shelf_cache.get('reused', []))}) · p_pages={p_scanned} (updated {len(detail_updates)}) · "
+        f"guide_files={len(guide_updates)} · catalog_files={len(catalog_updates)} · {elapsed_ms:.0f} ms"
+    )
+    for c in changed:
+        print("  updated " + c)
+    if not changed:
+        print("no changes")
+    return 0
+
+
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="하루픽 정적 사이트 빌더 (data/products.json → index.html·sitemap.xml·guide 링크)")
-    ap.add_argument("--check", action="store_true", help="재생성 결과와 현재 파일이 다르면 exit 1")
+    ap = argparse.ArgumentParser(description="하루픽 정적 사이트 빌더 (data/products.json → index.html·sitemap.xml·guide 링크·카탈로그 분할)")
+    ap.add_argument("--check", action="store_true", help="전체 재생성 결과와 현재 파일이 다르면 exit 1 (증분 캐시 무시)")
+    ap.add_argument("--full", action="store_true", help="증분 캐시를 무시하고 전체 재빌드")
     args = ap.parse_args(argv)
     try:
-        return build(ROOT, check=args.check)
+        if args.check:
+            return build(ROOT, check=True)
+        return build_incremental(ROOT, full=args.full)
     except BuildError as e:
         print(f"build error: {e}", file=sys.stderr)
         return 2

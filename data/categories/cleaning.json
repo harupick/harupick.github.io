@@ -1,0 +1,481 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-22",
+  "category": {
+    "id": "cleaning",
+    "label": "청소·세탁",
+    "num": "01",
+    "sub": "청소기·스팀다리미·제습기·로봇청소기·무선청소기 실속 비교",
+    "rel": {
+      "target": "info-standby",
+      "label": "전기세 아끼는 대기전력 차단과 가전 습관 →"
+    },
+    "guide": [
+      "먼저 흡입력(Pa)과 무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
+      "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
+      "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 제습기는 물통 비움과 컴프레서 소음을 확인."
+    ],
+    "count": 7
+  },
+  "count": 7,
+  "order": [
+    "mc607b",
+    "wl05",
+    "steam-mw801",
+    "dehumidifier-duplex",
+    "robot-teendow",
+    "vacuum-mihol-m22",
+    "dryrack-comet"
+  ],
+  "items": [
+    {
+      "id": "mc607b",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈플래닛 2IN1 유선 청소기 MC607B",
+      "brand": "홈플래닛",
+      "price": 21990,
+      "priceText": "21,990원",
+      "unitPrice": "월 전기세 약 600원 (하루 10분·30일·600W 기준)",
+      "reviews": 22005,
+      "fit": "원룸 메인 바닥 청소용으로 배터리 걱정 없이 쓰기 좋아요.",
+      "con": "단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시",
+      "link": "https://link.coupang.com/a/jGlZI1kTQG",
+      "img": "img/vacuum.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세",
+      "meta": "리뷰 22,005개 · 13,000Pa · 2kg · 코드 4m · 12/22 기준",
+      "imgAlt": "홈플래닛 MC607B",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGlZI1kTQG",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "비교표",
+          "url": "https://jjs0114-pick.tistory.com/14",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/jLljLUpCaLQ",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/P913kLU2",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "장안 2in1 유선 핸디·스틱 청소기 JVC-2060O"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "wl05",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈플래닛 무선 핸디 청소기 WL05",
+      "brand": "홈플래닛",
+      "price": 27990,
+      "priceText": "27,990원",
+      "unitPrice": "월 전기세 약 40원 (월 8회 충전·5W 기준)",
+      "reviews": 7735,
+      "fit": "책상·소파 부스러기·차량 틈새용 초경량 보조 청소기.",
+      "con": "단점: 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용",
+      "link": "https://link.coupang.com/a/jGl2m8wvT2",
+      "img": "img/vacuum.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 무선 핸디 청소기 WL05 6000Pa 초경량 로켓배송 부스러기",
+      "meta": "리뷰 7,735개 · 6,000Pa · 0.65kg · 최대 20분 · 12/22 기준",
+      "imgAlt": "홈플래닛 WL05",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGl2m8wvT2",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "비교표",
+          "url": "https://jjs0114-pick.tistory.com/14",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/jLljLUpCaLQ",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/jRRiuHie",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "너츠 휴대용 무선 진공청소기 NV-02"
+      },
+      "passTags": [],
+      "situations": [
+        "desk",
+        "camping"
+      ]
+    },
+    {
+      "id": "steam-mw801",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "brand": "홈플래닛",
+      "price": 26990,
+      "priceText": "26,990원",
+      "unitPrice": null,
+      "reviews": 53810,
+      "fit": "셔츠·자켓을 세탁소 없이 집에서 스팀 관리하고 싶을 때 좋아요.",
+      "con": "단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시",
+      "link": "https://link.coupang.com/a/jGtnYTEtwa",
+      "img": "img/steam.jpg",
+      "imgUrl": "https://harupick.github.io/img/steam.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "핸디+스탠드",
+        "리뷰 5만+"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801 셔츠 의류 스팀 관리 로켓배송",
+      "meta": "리뷰 53,810개 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtnYTEtwa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/N8b5C6oz",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "휴비딕 휴대용 퀵 스팀다리미 HSI-3"
+      },
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "dehumidifier-duplex",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "듀플렉스 제습기 11L, D11",
+      "brand": "듀플렉스",
+      "price": 118000,
+      "priceText": "118,000원",
+      "unitPrice": null,
+      "reviews": 2204,
+      "fit": "장마철·실내 빨래 건조가 고민인 원룸의 메인 제습기로 무난해요.",
+      "con": "단점: 물통 비움 필요·컴프레서 소음 · 패스: 침실 무소음 선호 시",
+      "link": "https://link.coupang.com/a/jGtx3fSdJQ",
+      "img": "img/dehumidifier.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "11L 대용량",
+        "빨래건조"
+      ],
+      "band": "high",
+      "search": "듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송",
+      "meta": "리뷰 2,204개 · 11L 대용량 · 로켓배송 · 12/22 기준",
+      "imgAlt": "듀플렉스 제습기 11L D11",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtx3fSdJQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/LXylAcDb",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "퓨어코치 제습기 3L DH2200"
+      },
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "robot-teendow",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "brand": "틴도우",
+      "price": 124060,
+      "priceText": "124,060원",
+      "unitPrice": null,
+      "reviews": 3808,
+      "fit": "매일 바닥만이라도 자동으로 돌리고 싶은 원룸·1인 가구 입문기.",
+      "con": "단점: 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시",
+      "link": "https://link.coupang.com/a/jGttfekGuy",
+      "img": "img/robotvac.jpg",
+      "imgUrl": "https://harupick.github.io/img/robotvac.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "물걸레+진공",
+        "자동충전",
+        "입문용"
+      ],
+      "band": "high",
+      "search": "틴도우 스마트 물걸레 로봇청소기 BR151 자동충전 1년보증 원룸 로켓배송",
+      "meta": "리뷰 3,808개 · 자동충전 · 1년보증 · 로켓배송 · 12/22 기준",
+      "imgAlt": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGttfekGuy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/768wqL2n",
+        "price": null,
+        "delivery": "12월 29일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "에코백스 디봇 X8 프로 옴니"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "vacuum-mihol-m22",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "미홀 M22 무선청소기 화이트에디션",
+      "brand": "미홀",
+      "price": 141550,
+      "priceText": "141,550원",
+      "unitPrice": "본체 1.5kg · 최대 50분 · 충전 5시간 · 물걸레 키트 별매",
+      "reviews": 180,
+      "fit": "1.5kg 초경량으로 원룸에서 매일 들고 돌리기 부담이 적은 무선 청소기.",
+      "con": "단점: 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시",
+      "link": "https://link.coupang.com/a/jGFJF9yADI",
+      "img": "img/vacuum-mihol-m22.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-mihol-m22.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1.5kg",
+        "무선",
+        "BLDC",
+        "로켓배송"
+      ],
+      "band": "high",
+      "search": "미홀 M22 무선청소기 화이트에디션 1.5kg BLDC 22000Pa 원룸 로켓배송",
+      "meta": "리뷰 180개 · 22,000Pa · 1.5kg · 최대 50분 · 12/22 기준",
+      "imgAlt": "미홀 M22 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFJF9yADI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/LcpHeIc9",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "휴스톰 싸이클론 무선 청소기 HV-1000"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "dryrack-comet",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "코멧 홈 접이식 대형 빨래건조대",
+      "brand": "코멧",
+      "price": 15210,
+      "priceText": "15,210원",
+      "unitPrice": "펼친 크기 약 1240×520×1070mm · 접이식 2단",
+      "reviews": 23881,
+      "fit": "실내 건조 공간을 늘리고 안 쓸 때는 접어 두는 대형 빨래건조대. 제습기와 같이 실내 건조를 하는 자취생용.",
+      "con": "단점: 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음",
+      "link": "https://link.coupang.com/a/jGIDAA7miy",
+      "img": "img/dryrack-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryrack-comet.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "접이식",
+        "대형",
+        "하단 보조 선반",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "코멧 홈 접이식 대형 빨래건조대 그레이 실내 건조 이불 건조대",
+      "meta": "리뷰 23,881개 · 대형 · 접이식 2단 · 12/22 기준",
+      "imgAlt": "코멧 홈 접이식 대형 빨래건조대",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2.3만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIDAA7miy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    }
+  ]
+}

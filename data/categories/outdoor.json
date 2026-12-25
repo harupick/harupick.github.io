@@ -1,0 +1,648 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "outdoor",
+    "label": "차량·캠핑·아웃도어",
+    "num": "08",
+    "sub": "캠핑 랜턴·의자·차량 에어건·무선충전 거치대",
+    "rel": null,
+    "guide": [
+      "전원 방식 — 캠핑 랜턴은 충전식, 차량 충전기는 시거잭 전용(차량에서만 사용).",
+      "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
+      "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
+    ],
+    "count": 11
+  },
+  "count": 11,
+  "order": [
+    "lantern-kometh",
+    "charger-sinjimoru",
+    "airgun-freelabel",
+    "campchair-comet",
+    "carmount-sinjimoru",
+    "airpump-xiaomi-2",
+    "camptable-naturehike",
+    "cooler-coleman-28l",
+    "sleepingbag-vinson",
+    "firewood-comet",
+    "coolbag-apdm"
+  ],
+  "items": [
+    {
+      "id": "lantern-kometh",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "코멧 걸어서 사용하는 충전식 LED 감성 캠핑 랜턴",
+      "brand": "코멧",
+      "price": 7990,
+      "priceText": "7,990원",
+      "unitPrice": null,
+      "reviews": 2663,
+      "fit": "캠핑·차박·정전 대비용으로 하나쯤 두기 좋은 가성비 랜턴.",
+      "con": "단점: 충전식 소형(감성 조명 용도) · 패스: 대형·장시간 주광 필요 시",
+      "link": "https://link.coupang.com/a/jGw6hnGI1Y",
+      "img": "img/lantern-kometh.jpg",
+      "imgUrl": "https://harupick.github.io/img/lantern-kometh.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "7천원대",
+        "충전식"
+      ],
+      "band": "low",
+      "search": "코멧 충전식 LED 감성 캠핑 랜턴 카키",
+      "meta": "리뷰 2,663개 · 충전식 · 카키 · 로켓배송 · 12/22 기준",
+      "imgAlt": "코멧 충전식 LED 감성 캠핑 랜턴",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw6hnGI1Y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "charger-sinjimoru",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기, CCR_1PD",
+      "brand": "신지모루",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": null,
+      "reviews": 1391,
+      "fit": "운전 중 휴대폰·태블릿을 빠르게 충전하는 51W 듀얼포트 시거잭.",
+      "con": "단점: 시거잭 전용(차량에서만 사용) · 패스: 집·사무실 멀티 충전기 필요 시",
+      "link": "https://link.coupang.com/a/jGw6U25cgS",
+      "img": "img/charger-sinjimoru.jpg",
+      "imgUrl": "https://harupick.github.io/img/charger-sinjimoru.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "51W",
+        "PPS·PD 3.0"
+      ],
+      "band": "low",
+      "search": "신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기",
+      "meta": "리뷰 1,391개 · 51W 듀얼포트 · 로켓배송 · 12/22 기준",
+      "imgAlt": "신지모루 51W 차량용 시거잭 초고속 충전기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw6U25cgS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/DgHmx5Nv",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "48W PD3.0 LED 2포트 차량용충전기 + CtoC 케이블"
+      },
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "airgun-freelabel",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "프리라벨 무선 차량용 진공 청소기 에어건 LS-3000",
+      "brand": "프리라벨",
+      "price": 26900,
+      "priceText": "26,900원",
+      "unitPrice": null,
+      "reviews": 9483,
+      "fit": "차량 먼지·낙엽·눈을 바람으로 불어내고 틈새는 흡입하는 2in1 무선 에어건. 세차·캠핑 준비가 잦은 차주에게 추천.",
+      "con": "단점: 흡입력은 본격 청소기 수준 아님 · 패스: 강력 진공·물걸레 청소 원할 시",
+      "link": "https://link.coupang.com/a/jGKHrHuuHI",
+      "img": "img/airgun-freelabel.jpg",
+      "imgUrl": "https://harupick.github.io/img/airgun-freelabel.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "에어건",
+        "2in1"
+      ],
+      "band": "mid",
+      "search": "프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 차량 청소기 캠핑 눈 낙엽 송풍기",
+      "meta": "리뷰 9,483개 · 흡입·송풍 2in1 · 블랙 · 로켓배송 · 12/22 기준",
+      "imgAlt": "프리라벨 무선 차량용 진공 청소기 에어건",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 9천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKHrHuuHI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "campchair-comet",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 + 수납가방 2개",
+      "brand": "코멧",
+      "price": 27990,
+      "priceText": "27,990원",
+      "unitPrice": "1개당 약 13,995원 (27,990원÷2)",
+      "reviews": 13591,
+      "fit": "캠핑·차박·피크닉에서 둘이 앉기 좋은 넓은 와이드 의자 2개 세트. 캠핑 입문자·가족 단위 캠퍼에게 추천.",
+      "con": "단점: 접었을 때 부피가 큼·무게감 있음 · 패스: 백패킹용 경량 의자 원할 시",
+      "link": "https://link.coupang.com/a/jGKIBSh4km",
+      "img": "img/campchair-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/campchair-comet.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "와이드 2개 세트",
+        "컵홀더"
+      ],
+      "band": "mid",
+      "search": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 수납가방 세트 캠핑의자 차박 피크닉",
+      "meta": "리뷰 13,591개 · 의자 2개+수납가방 2개 · 로켓배송 · 12/22 기준",
+      "imgAlt": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 세트",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.3만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKIBSh4km",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "carmount-sinjimoru",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "신지모루 25W Qi2.2 아이스쿨 초고속 펠티어 냉각 쿨링 M 에어쿨러 터보 맥세이프 차량용 무선충전 거치대, 블랙",
+      "brand": "신지모루",
+      "price": 28900,
+      "priceText": "28,900원",
+      "unitPrice": null,
+      "reviews": 2485,
+      "fit": "맥세이프로 휴대폰을 고정하고 충전 중 발열은 펠티어 쿨링으로 다스리는 차량용 거치대. 운전 중 무선충전을 같이 원하는 맥세이프 폰 사용자에게 추천.",
+      "con": "단점: 맥세이프 호환 케이스·무선충전 지원 필요 · 패스: 맥세이프 미지원 폰·케이스 사용 시",
+      "link": "https://link.coupang.com/a/jGKJqbx4Hk",
+      "img": "img/carmount-sinjimoru.jpg",
+      "imgUrl": "https://harupick.github.io/img/carmount-sinjimoru.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "25W Qi2.2",
+        "맥세이프"
+      ],
+      "band": "mid",
+      "search": "신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대 25W Qi2.2 펠티어 쿨링 에어쿨러",
+      "meta": "리뷰 2,485개 · 25W Qi2.2 · 펠티어 냉각 · 블랙 · 로켓배송 · 12/23 기준",
+      "imgAlt": "신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKJqbx4Hk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/TyjsyyO6",
+        "price": null,
+        "delivery": "모레 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "HL Mando 맥세이프 차량용 무선충전 거치대 MD-M22W"
+      },
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "airpump-xiaomi-2",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "샤오미 에어펌프 2",
+      "brand": "샤오미",
+      "price": 39180,
+      "priceText": "39,180원",
+      "unitPrice": "휴대용 · 충전식",
+      "reviews": 55,
+      "fit": "타이어 공기압을 주유소 가지 않고 채울 수 있어요.",
+      "con": "단점: 소음이 크고 충전 상태를 미리 확인해야 함 · 패스: 차량 운행이 드물면 불필요",
+      "link": "https://link.coupang.com/a/jH9QSFKLPV",
+      "img": "img/carmount-sinjimoru.jpg",
+      "imgUrl": "https://harupick.github.io/img/carmount-sinjimoru.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "에어펌프",
+        "차량"
+      ],
+      "band": "mid",
+      "search": "샤오미 에어펌프 2",
+      "meta": "리뷰 55개 · 12/23 기준",
+      "imgAlt": "샤오미 에어펌프 2",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9QSFKLPV",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "camptable-naturehike",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "네이처하이크 접이식 테이블",
+      "brand": "네이처하이크",
+      "price": 30000,
+      "priceText": "30,000원",
+      "unitPrice": "접이식 · 롤테이블",
+      "reviews": 0,
+      "fit": "캠핑·베란다에서 작은 작업대를 빠르게 펼 수 있어요.",
+      "con": "단점: 무거운 냄비를 올리면 흔들릴 수 있음 · 패스: 캠핑을 연 1회 이하로 가면 보관만 차지",
+      "link": "https://link.coupang.com/a/jH9T95Cf6q",
+      "img": "img/campchair-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/campchair-comet.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "캠핑 테이블",
+        "접이식"
+      ],
+      "band": "mid",
+      "search": "네이처하이크 접이식 테이블",
+      "meta": "12/23 기준",
+      "imgAlt": "네이처하이크 접이식 테이블",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9T95Cf6q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "cooler-coleman-28l",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "콜맨 하드쿨러 28L",
+      "brand": "콜맨",
+      "price": 79910,
+      "priceText": "79,910원",
+      "unitPrice": "",
+      "reviews": 84,
+      "fit": "음료와 식재료를 차에 싣고 이동하기 좋아요.",
+      "con": "단점: 부피가 커서 원룸 보관 공간을 많이 차지함 · 패스: 보관 공간 없으면 소프트쿨러",
+      "link": "https://link.coupang.com/a/jH9V4haxK8",
+      "img": "img/campchair-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/campchair-comet.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "쿨러",
+        "차박"
+      ],
+      "band": "mid",
+      "search": "콜맨 하드쿨러 28L",
+      "meta": "리뷰 84개 · 12/23 기준",
+      "imgAlt": "콜맨 하드쿨러 28L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9V4haxK8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ]
+    },
+    {
+      "id": "sleepingbag-vinson",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "빈슨메시프 레아 머미형 캠핑 침낭, 그린, 4개",
+      "brand": "빈슨메시프",
+      "price": 63000,
+      "priceText": "63,000원",
+      "unitPrice": "1개당 약 15,750원",
+      "reviews": 7189,
+      "fit": "머미형 캠핑 침낭 4개가 한 묶음이라 가족·단체 캠핑에서 인원수만큼 챙기기 좋아요.",
+      "con": "단점: 4개 묶음이라 1개만 필요해도 4개 구매 · 패스: 1인 캠핑·계절별 침낭을 따로 고르려면",
+      "link": "https://link.coupang.com/a/jJEvmJyZTE",
+      "img": "img/sleepingbag-vinson.jpg",
+      "imgUrl": "https://harupick.github.io/img/sleepingbag-vinson.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "4개 묶음",
+        "머미형"
+      ],
+      "band": "mid",
+      "search": "빈슨메시프 레아 머미형 캠핑 침낭 그린 4개",
+      "meta": "리뷰 7,189개 · 4개 묶음 · 1개당 약 15,750원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "빈슨메시프 레아 머미형 캠핑 침낭",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEvmJyZTE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "firewood-comet",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "코멧 3중 방습 국산 참나무 장작, 10kg, 1개",
+      "brand": "코멧",
+      "price": 10390,
+      "priceText": "10,390원",
+      "unitPrice": "100g당 약 104원",
+      "reviews": 25574,
+      "fit": "국산 참나무 장작 10kg을 3중 방습 포장으로 담아 캠핑 화로·벽난로용으로 쓰기 좋아요.",
+      "con": "단점: 10kg이라 무겁고 피우면 재·연기 정리가 필요 · 패스: 연기 없는 실내 난방을 찾으면",
+      "link": "https://link.coupang.com/a/jJEv9KSILc",
+      "img": "img/firewood-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/firewood-comet.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "국산 참나무",
+        "10kg"
+      ],
+      "band": "low",
+      "search": "코멧 3중 방습 국산 참나무 장작 10kg 캠핑 화로",
+      "meta": "리뷰 25,574개 · 10kg · 100g당 약 104원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 3중 방습 국산 참나무 장작",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEv9KSILc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "coolbag-apdm",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "에이피디엠 심플스타일 보냉백, 레드, 3개",
+      "brand": "에이피디엠",
+      "price": 15360,
+      "priceText": "15,360원",
+      "unitPrice": "3개 묶음",
+      "reviews": 5266,
+      "fit": "장보기·나들이 음식을 담는 심플스타일 보냉백 3개 묶음이에요.",
+      "con": "단점: 3개 묶음이라 1개만 필요하면 남음 · 패스: 보냉 시간이 긴 쿨러백이 필요하면",
+      "link": "https://link.coupang.com/a/jJEwVrFzyu",
+      "img": "img/coolbag-apdm.jpg",
+      "imgUrl": "https://harupick.github.io/img/coolbag-apdm.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "3개 묶음",
+        "보냉백"
+      ],
+      "band": "low",
+      "search": "에이피디엠 심플스타일 보냉백 레드 3개",
+      "meta": "리뷰 5,266개 · 3개 묶음 · 로켓배송 · 12/24 기준",
+      "imgAlt": "에이피디엠 심플스타일 보냉백",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEwVrFzyu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ]
+    }
+  ]
+}

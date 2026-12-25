@@ -1,0 +1,815 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "digital",
+    "label": "디지털·PC·주변기기",
+    "num": "04",
+    "sub": "키보드·거치대·클립 이어폰·충전기·보조배터리 비교",
+    "rel": null,
+    "guide": [
+      "연결 방식 — 유선 풀배열(108키) 기계식 키보드와 무선·텐키리스 선호를 구분.",
+      "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
+      "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
+    ],
+    "count": 14
+  },
+  "count": 14,
+  "order": [
+    "keyboard-aula",
+    "laptopstand-jabatap",
+    "smartplug-tapo-p110m",
+    "earphone-xiaomi-clip",
+    "charger-gan65-goodvalue",
+    "powerbank-spidy-10000",
+    "microsd-sandisk-256",
+    "usbhub-ugreen-cm478",
+    "charger-anker-nano3-30w",
+    "cable-belkin-usbc-2m",
+    "powerbank-xiaomi-20000",
+    "usb-samsung-fitplus-128",
+    "speaker-pleigo-bs15",
+    "watch-galaxy8-l330n"
+  ],
+  "items": [
+    {
+      "id": "keyboard-aula",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축",
+      "brand": "AULA",
+      "price": 54870,
+      "priceText": "54,870원",
+      "unitPrice": null,
+      "reviews": 4708,
+      "fit": "첫 기계식 키보드를 5만원대로 한글 각인 그대로 쓰고 싶을 때.",
+      "con": "단점: 유선·풀배열(108키)로 책상 폭 차지 · 패스: 무선·텐키리스 선호 시",
+      "link": "https://link.coupang.com/a/jGtuv3op9E",
+      "img": "img/keyboard.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "한글 자판",
+        "풀배열",
+        "가성비 입문"
+      ],
+      "band": null,
+      "search": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송",
+      "meta": "리뷰 4,708개 · 풀배열 108키 · 로켓배송 · 12/22 기준",
+      "imgAlt": "AULA 독거미 한글 유선 기계식 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtuv3op9E",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "laptopstand-jabatap",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대",
+      "brand": "자바탭",
+      "price": 13800,
+      "priceText": "13,800원",
+      "unitPrice": null,
+      "reviews": 733,
+      "fit": "노트북·태블릿을 눈높이로 올리고 360도로 돌려 쓰는 메탈 거치대.",
+      "con": "단점: 눈높이 거치 시 노트북 자판 치기 불편 · 패스: 자판 그대로 쓰는 받침 원할 시",
+      "link": "https://link.coupang.com/a/jGw8hebODc",
+      "img": "img/laptopstand-jabatap.jpg",
+      "imgUrl": "https://harupick.github.io/img/laptopstand-jabatap.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "360도 회전",
+        "메탈"
+      ],
+      "band": "low",
+      "search": "자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대",
+      "meta": "리뷰 733개 · 360도 회전 · 메탈 · 로켓배송 · 12/22 기준",
+      "imgAlt": "자바탭 360도 회전 노트북 메탈 거치대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw8hebODc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/NnAT3iwz",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "스마트폰 태블릿 스탠드 거치대 블랙"
+      },
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "smartplug-tapo-p110m",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "타포 스마트 에너지 모니터링 미니 Wi-Fi 플러그 16A, Tapo P110M, 1개",
+      "brand": "타포",
+      "price": 15400,
+      "priceText": "15,400원",
+      "unitPrice": "최대 16A·3,680W · 실시간 전력량 확인",
+      "reviews": 5095,
+      "fit": "가전별 전기 사용량을 숫자로 보고 싶을 때 쓰는 전력 측정형 스마트 플러그. 전기세 계산기 콘텐츠와 같이 보기 좋아요.",
+      "con": "단점: 앱 연결·와이파이 설정 번거로움, 공유기에서 멀면 끊길 수 있음 · 패스: 앱 설정을 싫어하면 일반 멀티탭이 나음",
+      "link": "https://link.coupang.com/a/jGIBYyR8sm",
+      "img": "img/smartplug-tapo-p110m.jpg",
+      "imgUrl": "https://harupick.github.io/img/smartplug-tapo-p110m.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "전력량 측정",
+        "16A",
+        "Matter",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "타포 Tapo P110M 스마트 플러그 전력 측정 16A 3680W 에너지 모니터링 와이파이",
+      "meta": "리뷰 5,095개 · 16A·3,680W · 전력량 모니터링 · 로켓배송 · 12/22 기준",
+      "imgAlt": "타포 Tapo P110M 스마트 플러그",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIBYyR8sm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "app"
+      ],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "earphone-xiaomi-clip",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "샤오미 클립 이어폰 M2529E1",
+      "brand": "샤오미",
+      "price": 167800,
+      "priceText": "167,800원",
+      "unitPrice": "한쪽 5.5g · 클립형 오픈이어 · 최대 9시간(케이스 포함 38시간)",
+      "reviews": null,
+      "fit": "귀를 막지 않는 클립형으로 운동·통화에 편한 한쪽 5.5g 오픈 이어폰.",
+      "con": "단점: 오픈형이라 소음 차단 어려움·시끄러운 곳 통화 품질 · 패스: 노이즈캔슬링 원할 시",
+      "link": "https://link.coupang.com/a/jGFLWfyF2G",
+      "img": "img/earphone-xiaomi-clip.jpg",
+      "imgUrl": "https://harupick.github.io/img/earphone-xiaomi-clip.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "클립형",
+        "5.5g",
+        "IP57",
+        "신규 등록"
+      ],
+      "band": "high",
+      "search": "샤오미 클립 이어폰 M2529E1 오픈형 블루투스 클립형 5.5g 로켓배송",
+      "meta": "신규 등록(리뷰 0개) · 블랙 · M2529E1 · IP57 · 최대 9시간 · 12/23 기준",
+      "imgAlt": "샤오미 클립 이어폰",
+      "badges": [
+        {
+          "class": "p-pill newhot",
+          "text": "신규 등록 · 리뷰 0"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFLWfyF2G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/hdTEHX2d",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "프리미엄 C타입 오픈형 유선 이어폰 PR-ER100"
+      },
+      "passTags": [
+        "noise"
+      ],
+      "situations": []
+    },
+    {
+      "id": "charger-gan65-goodvalue",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기, 화이트",
+      "brand": "굿밸류",
+      "price": 16900,
+      "priceText": "16,900원",
+      "unitPrice": "GaN 65W · USB-C 3포트 · 접지형 플러그",
+      "reviews": 1155,
+      "fit": "노트북·태블릿·폰을 한 대로 65W까지 충전하는 GaN 3포트 충전기. 책상 위 충전기를 하나로 줄이고 싶은 분께 추천.",
+      "con": "단점: 3포트 동시 사용 시 출력이 나뉘고 케이블 별매 · 패스: 단일 기기 100W 이상 초고속 원할 시",
+      "link": "https://link.coupang.com/a/jH1DAsQOLA",
+      "img": "img/charger-gan65-goodvalue.jpg",
+      "imgUrl": "https://harupick.github.io/img/charger-gan65-goodvalue.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "GaN 65W",
+        "3포트"
+      ],
+      "band": "low",
+      "search": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기 화이트 USB-C PD PPS 접지 노트북 충전기",
+      "meta": "리뷰 1,155개 · GaN 65W · 3포트 · 로켓배송 · 12/23 기준",
+      "imgAlt": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1DAsQOLA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/1LAVYLq5",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "팬택 65W 3포트 초고속 충전기 + 100W 케이블"
+      },
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "powerbank-spidy-10000",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh + C타입 케이블, SPE-B2PA10DPQ, 블랙",
+      "brand": "스피디",
+      "price": 12990,
+      "priceText": "12,990원",
+      "unitPrice": "10,000mAh · PD 20W · C타입 케이블 포함",
+      "reviews": 5768,
+      "fit": "가방에 넣고 다니기 좋은 슬림 10,000mAh 보조배터리. C타입 케이블이 함께 들어 있어 출근·등교용으로 간편해요.",
+      "con": "단점: 10,000mAh는 폰 1~2회 충전 분량 · 패스: 노트북 충전 가능한 20,000mAh 이상 원할 시",
+      "link": "https://link.coupang.com/a/jH1N1CRodg",
+      "img": "img/powerbank-spidy-10000.jpg",
+      "imgUrl": "https://harupick.github.io/img/powerbank-spidy-10000.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "10,000mAh",
+        "PD 20W"
+      ],
+      "band": "low",
+      "search": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh C타입 케이블 SPE-B2PA10DPQ 블랙",
+      "meta": "리뷰 5,768개 · 10,000mAh · PD 20W · C타입 케이블 포함 · 로켓배송 · 12/23 기준",
+      "imgAlt": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1N1CRodg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "microsd-sandisk-256",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "샌디스크 microSD 256GB",
+      "brand": "샌디스크",
+      "price": 70540,
+      "priceText": "70,540원",
+      "unitPrice": "256GB · GB당 약 276원",
+      "reviews": 3907,
+      "fit": "카메라·휴대용 기기 저장 공간을 늘리기 쉬워요.",
+      "con": "단점: 기기 호환 속도를 안 보면 제 속도가 안 남 · 패스: 저장 공간이 이미 남으면 불필요",
+      "link": "https://link.coupang.com/a/jH9F5hl4KW",
+      "img": "img/scale-homeplanet-1kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/scale-homeplanet-1kg.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "microSD",
+        "256GB"
+      ],
+      "band": "mid",
+      "search": "샌디스크 microSD 256GB",
+      "meta": "리뷰 3,907개 · 12/23 기준",
+      "imgAlt": "샌디스크 microSD 256GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9F5hl4KW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "usbhub-ugreen-cm478",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "유그린 USB 허브 CM478",
+      "brand": "유그린",
+      "price": 64700,
+      "priceText": "64,700원",
+      "unitPrice": "USB-C 허브 · 5-in-1",
+      "reviews": 0,
+      "fit": "노트북 포트가 부족할 때 연결 기기를 한 번에 늘려요.",
+      "con": "단점: 전원 필요한 기기를 여러 개 꽂으면 불안정할 수 있음 · 패스: 포트 하나로 충분하면 불필요",
+      "link": "https://link.coupang.com/a/jH9I7TwpuS",
+      "img": "img/smartplug-tapo-p110m.jpg",
+      "imgUrl": "https://harupick.github.io/img/smartplug-tapo-p110m.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "USB 허브",
+        "노트북"
+      ],
+      "band": "mid",
+      "search": "유그린 USB 허브 CM478",
+      "meta": "12/23 기준",
+      "imgAlt": "유그린 USB 허브 CM478",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9I7TwpuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "charger-anker-nano3-30w",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "앤커 나노3 충전기 30W",
+      "brand": "앤커",
+      "price": 23900,
+      "priceText": "23,900원",
+      "unitPrice": "30W · USB-C",
+      "reviews": 413,
+      "fit": "휴대폰·태블릿 충전기를 작게 들고 다니기 좋아요.",
+      "con": "단점: 노트북까지 충전하려면 출력이 부족할 수 있음 · 패스: 이미 65W 이상 충전기가 있으면 중복",
+      "link": "https://link.coupang.com/a/jIb3a9hrl6",
+      "img": "img/charger-gan65-goodvalue.jpg",
+      "imgUrl": "https://harupick.github.io/img/charger-gan65-goodvalue.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "고속충전기",
+        "30W"
+      ],
+      "band": "low",
+      "search": "앤커 나노3 충전기 30W",
+      "meta": "리뷰 413개 · 12/23 기준",
+      "imgAlt": "앤커 나노3 충전기 30W",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb3a9hrl6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/DHjdpjok",
+        "price": null,
+        "delivery": "모레 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "티커브 PD 30W 1포트 충전기 + 45W 케이블"
+      },
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "cable-belkin-usbc-2m",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "벨킨 USB-C 케이블 2m 2개",
+      "brand": "벨킨",
+      "price": 18900,
+      "priceText": "18,900원",
+      "unitPrice": "2m · 2개 · 개당 9,450원",
+      "reviews": 1432,
+      "fit": "침대·책상에서 길게 닿는 케이블이 필요할 때 좋아요.",
+      "con": "단점: 길어서 휴대할 때 엉키기 쉬움 · 패스: 짧은 케이블로 충분하면 불필요",
+      "link": "https://link.coupang.com/a/jIb4op6uSP",
+      "img": "img/charger-sinjimoru.jpg",
+      "imgUrl": "https://harupick.github.io/img/charger-sinjimoru.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "USB-C 케이블",
+        "2개"
+      ],
+      "band": "low",
+      "search": "벨킨 USB-C 케이블 2m 2개",
+      "meta": "리뷰 1,432개 · 12/23 기준",
+      "imgAlt": "벨킨 USB-C 케이블 2m 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb4op6uSP",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/rCM9cIlq",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "팬택 파스텔 초고속 45W C to C 케이블 세트 2m 3개입"
+      },
+      "passTags": [],
+      "situations": [
+        "desk",
+        "camping"
+      ]
+    },
+    {
+      "id": "powerbank-xiaomi-20000",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "샤오미 보조배터리 20000mAh",
+      "brand": "샤오미",
+      "price": 37600,
+      "priceText": "37,600원",
+      "unitPrice": "20,000mAh · 대용량",
+      "reviews": 0,
+      "fit": "여행·장거리 이동에서 여러 번 충전하기 좋아요.",
+      "con": "단점: 무겁고 완충까지 시간이 오래 걸림 · 패스: 가볍게 들고 다닐 거면 10,000mAh",
+      "link": "https://link.coupang.com/a/jIca3zGR4u",
+      "img": "img/powerbank-spidy-10000.jpg",
+      "imgUrl": "https://harupick.github.io/img/powerbank-spidy-10000.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "보조배터리",
+        "20000mAh"
+      ],
+      "band": "mid",
+      "search": "샤오미 보조배터리 20000mAh",
+      "meta": "12/23 기준",
+      "imgAlt": "샤오미 보조배터리 20000mAh",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIca3zGR4u",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "usb-samsung-fitplus-128",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 USB FIT Plus 128GB",
+      "brand": "삼성전자",
+      "price": 52770,
+      "priceText": "52,770원",
+      "unitPrice": "128GB · GB당 약 412원",
+      "reviews": 7541,
+      "fit": "노트북에 꽂아 둔 채 파일 저장 공간을 늘리기 좋아요.",
+      "con": "단점: 작아서 잃어버리기 쉽고 발열이 있을 수 있음 · 패스: 클라우드만으로 충분하면 불필요",
+      "link": "https://link.coupang.com/a/jIccHUdUiW",
+      "img": "img/usb-samsung-fitplus-128.jpg",
+      "imgUrl": "https://harupick.github.io/img/usb-samsung-fitplus-128.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "USB 메모리",
+        "128GB"
+      ],
+      "band": "mid",
+      "search": "삼성전자 USB FIT Plus 128GB",
+      "meta": "리뷰 7,541개 · 12/23 기준",
+      "imgAlt": "삼성전자 USB FIT Plus 128GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIccHUdUiW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "speaker-pleigo-bs15",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "PLEIGO LED 패브릭 블루투스 스피커, BS15, 블랙",
+      "brand": "PLEIGO",
+      "price": 11200,
+      "priceText": "11,200원",
+      "unitPrice": "LED 패브릭 · 블루투스",
+      "reviews": 5208,
+      "fit": "LED 불빛이 들어오는 패브릭 블루투스 스피커로, 책상·침실 분위기용으로 부담 없는 가격이에요.",
+      "con": "단점: 소형 블루투스 스피커라 저음·최대 음량에 한계 · 패스: 큰 소리·고음질을 원하면",
+      "link": "https://link.coupang.com/a/jJEJLq47J6",
+      "img": "img/speaker-pleigo-bs15.jpg",
+      "imgUrl": "https://harupick.github.io/img/speaker-pleigo-bs15.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "LED 패브릭",
+        "블루투스"
+      ],
+      "band": "low",
+      "search": "PLEIGO LED 패브릭 블루투스 스피커 BS15 블랙",
+      "meta": "리뷰 5,208개 · 로켓배송 · 12/24 기준",
+      "imgAlt": "PLEIGO LED 패브릭 블루투스 스피커 BS15",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEJLq47J6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk",
+        "camping"
+      ]
+    },
+    {
+      "id": "watch-galaxy8-l330n",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "삼성전자 갤럭시워치 8 SM-L330N, 실버, 44mm, 블루투스",
+      "brand": "삼성전자",
+      "price": 385580,
+      "priceText": "385,580원",
+      "unitPrice": "44mm · 블루투스 · 실버",
+      "reviews": 9520,
+      "fit": "44mm 실버 갤럭시워치 8 블루투스 모델로, 손목에서 알림·운동 기록을 보는 스마트워치예요.",
+      "con": "단점: 블루투스 모델이라 스마트폰과 가까이 있어야 하고 앱 설정·충전이 필요 · 패스: 단독 통화가 필요하면 LTE 모델",
+      "link": "https://link.coupang.com/a/jJEKumTBWC",
+      "img": "img/watch-galaxy8-l330n.jpg",
+      "imgUrl": "https://harupick.github.io/img/watch-galaxy8-l330n.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "44mm",
+        "블루투스"
+      ],
+      "band": "high",
+      "search": "삼성전자 갤럭시워치 8 SM-L330N 실버 44mm 블루투스",
+      "meta": "리뷰 9,520개 · 44mm · 블루투스 · 로켓배송 · 12/24 기준",
+      "imgAlt": "삼성전자 갤럭시워치 8 SM-L330N",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEKumTBWC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "app"
+      ],
+      "situations": [
+        "desk"
+      ]
+    }
+  ]
+}

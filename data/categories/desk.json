@@ -1,0 +1,681 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-23",
+  "category": {
+    "id": "desk",
+    "label": "사무·공부·책상템",
+    "num": "05",
+    "sub": "모니터 받침대·조명·장패드·태블릿까지 책상 위 아이템",
+    "rel": null,
+    "guide": [
+      "모니터 눈높이 — 받침대 높이 단계(3단)와 무단계·모니터암 선호 여부.",
+      "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.",
+      "같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려."
+    ],
+    "count": 12
+  },
+  "count": 12,
+  "order": [
+    "monitorstand-hp",
+    "ipad-a16",
+    "mouse-logitech-m331",
+    "monitorarm-nb-f80",
+    "monitorlight-homeplanet",
+    "deskmat-leto",
+    "keyboard-logitech-k380s",
+    "webcam-logitech-c920",
+    "footrest-fellowes",
+    "headset-logitech-h390",
+    "labelprinter-brother-ptp300bt",
+    "printer-canon-ts3490"
+  ],
+  "items": [
+    {
+      "id": "monitorstand-hp",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "홈플래닛 3단 높이조절 모니터 받침대",
+      "brand": "홈플래닛",
+      "price": 12010,
+      "priceText": "12,010원",
+      "unitPrice": null,
+      "reviews": 2423,
+      "fit": "모니터 시선을 올리고 아래 공간을 수납으로 쓰는 3단 받침대.",
+      "con": "단점: 3단 높이만 조절(무단계 아님) · 패스: 무단계·모니터암 선호 시",
+      "link": "https://link.coupang.com/a/jGw7BgIcjA",
+      "img": "img/monitorstand-hp.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorstand-hp.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "3단 높이조절",
+        "화이트"
+      ],
+      "band": "low",
+      "search": "홈플래닛 3단 높이조절 모니터 받침대 책상 정리",
+      "meta": "리뷰 2,423개 · 3단 높이조절 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "홈플래닛 3단 높이조절 모니터 받침대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw7BgIcjA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "ipad-a16",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "애플 아이패드 A16 128GB Wi-Fi",
+      "brand": "애플",
+      "price": 693500,
+      "priceText": "693,500원",
+      "unitPrice": "",
+      "reviews": 9690,
+      "fit": "강의·독서 중심 아이폰 사용자용 128GB 태블릿. 펜슬·키보드 별매라 총비용 상승.",
+      "con": "단점: 펜슬·키보드 별매로 총비용 급등 · 패스: 문서 작업 중심이면 노트북과 총비용 비교",
+      "link": "https://link.coupang.com/a/jGFMBWdpjo",
+      "img": "img/ipad-a16.jpg",
+      "imgUrl": "https://harupick.github.io/img/ipad-a16.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "128GB",
+        "Wi-Fi",
+        "펜슬·키보드 별매"
+      ],
+      "band": "high",
+      "search": "Apple 애플 아이패드 A16 128GB Wi-Fi 실버 11세대 태블릿 공부 강의 로켓배송",
+      "meta": "리뷰 9,690개 · 128GB · Wi-Fi · 실버 · 12/22 기준",
+      "imgAlt": "애플 아이패드 A16 128GB",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFMBWdpjo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "mouse-logitech-m331",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "로지텍 무소음 무선 마우스 M331 블랙",
+      "brand": "로지텍",
+      "price": 24870,
+      "priceText": "24,870원",
+      "unitPrice": "무소음 클릭 · 1,000dpi · 무선",
+      "reviews": 27472,
+      "fit": "키보드와 같이 책상 위 선을 줄이고 밤에 클릭 소리가 적은 저소음 무선 마우스. 노트북 거치대와 키보드를 이미 쓰는 재택근무자용.",
+      "con": "단점: 배터리·충전 관리 필요, 손이 큰 사람에겐 작을 수 있고 1,000dpi로 감도가 낮은 편 · 패스: 게임용 고성능 마우스가 필요하면 맞지 않음",
+      "link": "https://link.coupang.com/a/jGIGx09HPw",
+      "img": "img/mouse-logitech-m331.jpg",
+      "imgUrl": "https://harupick.github.io/img/mouse-logitech-m331.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "무소음 클릭",
+        "1,000dpi",
+        "무선",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "로지텍 무소음 무선 마우스 M331 블랙 저소음 1000dpi 재택 사무용",
+      "meta": "리뷰 27,472개 · 무소음 · 1,000dpi · 12/22 기준",
+      "imgAlt": "로지텍 무소음 무선 마우스 M331",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2.7만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIGx09HPw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "monitorarm-nb-f80",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "노스바유 싱글 모니터암 NB F80 화이트",
+      "brand": "노스바유",
+      "price": 29000,
+      "priceText": "29,000원",
+      "unitPrice": "최대 9kg · 최대 32인치 · 가스스프링",
+      "reviews": 8315,
+      "fit": "모니터 받침대보다 책상 공간을 비우고 높이를 세밀하게 맞추는 싱글 모니터암. 책상이 좁은 원룸 작업 공간용.",
+      "con": "단점: 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함",
+      "link": "https://link.coupang.com/a/jGIHcG4lxc",
+      "img": "img/monitorarm-nb-f80.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorarm-nb-f80.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "싱글",
+        "가스스프링",
+        "최대 9kg",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "노스바유 싱글 모니터암 NB F80 화이트 가스스프링 베사 책상 정리",
+      "meta": "리뷰 8,315개 · 최대 9kg·32인치 · 가스스프링 · 12/22 기준",
+      "imgAlt": "노스바유 싱글 모니터암 NB F80",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIHcG4lxc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ]
+    },
+    {
+      "id": "monitorlight-homeplanet",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "홈플래닛 LED 모니터 조명 터치식 스크린바, 블랙",
+      "brand": "홈플래닛",
+      "price": 16730,
+      "priceText": "16,730원",
+      "unitPrice": "터치식 · 모니터 상단 거치형 LED 스크린바",
+      "reviews": 832,
+      "fit": "모니터 위에 얹어 책상 면만 밝히는 LED 스크린바. 책상 공간을 덜 쓰는 조명이 필요한 재택·공부 책상용.",
+      "con": "단점: 모니터 상단 거치형이라 두꺼운 베젤·후면 구조에 따라 걸이 제한 · 패스: 책상에 세우는 스탠드형 조명 원할 시",
+      "link": "https://link.coupang.com/a/jH1JBHFgPc",
+      "img": "img/monitorlight-homeplanet.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorlight-homeplanet.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "터치식",
+        "모니터 상단 거치"
+      ],
+      "band": "low",
+      "search": "홈플래닛 LED 모니터 조명 터치식 스크린바 블랙 모니터 라이트바 데스크 조명",
+      "meta": "리뷰 832개 · 터치식 · 모니터 거치형 · 로켓배송 · 12/23 기준",
+      "imgAlt": "홈플래닛 LED 모니터 조명 터치식 스크린바",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1JBHFgPc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "deskmat-leto",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "레토 짱구는 못말려 대형 마우스 장패드, 파자마, 2개",
+      "brand": "레토",
+      "price": 14800,
+      "priceText": "14,800원",
+      "unitPrice": "1장당 약 7,400원 (14,800원÷2)",
+      "reviews": 5221,
+      "fit": "책상 위 키보드·마우스를 한 장에 덮는 짱구 장패드 2개 세트. 책상 매트를 새로 깔고 싶을 때.",
+      "con": "단점: 캐릭터 무늬·780×300mm 사이즈 · 패스: 단색·900mm 이상 대형 장패드 원할 시",
+      "link": "https://link.coupang.com/a/jH1LPc2KAu",
+      "img": "img/deskmat-leto.jpg",
+      "imgUrl": "https://harupick.github.io/img/deskmat-leto.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "2개 세트",
+        "780×300mm"
+      ],
+      "band": "low",
+      "search": "레토 짱구는 못말려 대형 마우스 장패드 파자마 2개 장패드 책상 매트",
+      "meta": "리뷰 5,221개 · 780×300mm · 2개 세트 · 로켓배송 · 12/23 기준",
+      "imgAlt": "레토 짱구는 못말려 대형 마우스 장패드",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1LPc2KAu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "keyboard-logitech-k380s",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "로지텍 K380S 키보드",
+      "brand": "로지텍",
+      "price": 35600,
+      "priceText": "35,600원",
+      "unitPrice": "블루투스 · 텐키리스",
+      "reviews": 8068,
+      "fit": "태블릿과 노트북을 번갈아 쓰는 책상에 공간을 적게 차지해요.",
+      "con": "단점: 숫자패드 없고 키 간격이 좁음 · 패스: 숫자 입력 많으면 풀배열",
+      "link": "https://link.coupang.com/a/jH9uoPnodM",
+      "img": "img/keyboard.jpg",
+      "imgUrl": "https://harupick.github.io/img/keyboard.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "무선 키보드",
+        "멀티페어링"
+      ],
+      "band": "mid",
+      "search": "로지텍 K380S 키보드",
+      "meta": "리뷰 8,068개 · 12/23 기준",
+      "imgAlt": "로지텍 K380S 키보드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9uoPnodM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "webcam-logitech-c920",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "로지텍 C920 웹캠",
+      "brand": "로지텍",
+      "price": 142690,
+      "priceText": "142,690원",
+      "unitPrice": "HD Pro · 모니터 거치",
+      "reviews": 712,
+      "fit": "재택 회의가 잦으면 노트북 내장 카메라보다 안정적이에요.",
+      "con": "단점: 모니터 위 거치라 각도 조절 폭이 제한됨 · 패스: 회의가 거의 없으면 불필요",
+      "link": "https://link.coupang.com/a/jH9wvII80i",
+      "img": "img/monitorstand-hp.jpg",
+      "imgUrl": "https://harupick.github.io/img/monitorstand-hp.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "웹캠",
+        "재택회의"
+      ],
+      "band": "high",
+      "search": "로지텍 C920 웹캠",
+      "meta": "리뷰 712개 · 12/23 기준",
+      "imgAlt": "로지텍 C920 웹캠",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9wvII80i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "footrest-fellowes",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "펠로우즈 발 받침대",
+      "brand": "펠로우즈",
+      "price": 18200,
+      "priceText": "18,200원",
+      "unitPrice": "발 높이 조절",
+      "reviews": 37,
+      "fit": "오래 앉을 때 발 위치와 다리 각도를 바꾸기 쉬워요.",
+      "con": "단점: 책상 아래가 좁으면 발 뻗을 때 걸림 · 패스: 본체·서랍이 꽉 찬 책상",
+      "link": "https://link.coupang.com/a/jH9yWvyW6M",
+      "img": "img/seatcushion.jpg",
+      "imgUrl": "https://harupick.github.io/img/seatcushion.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "풋레스트",
+        "책상템"
+      ],
+      "band": "low",
+      "search": "펠로우즈 발 받침대",
+      "meta": "리뷰 37개 · 12/23 기준",
+      "imgAlt": "펠로우즈 발 받침대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH9yWvyW6M",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "headset-logitech-h390",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "로지텍 H390 헤드셋",
+      "brand": "로지텍",
+      "price": 38690,
+      "priceText": "38,690원",
+      "unitPrice": "USB · 마이크 일체형",
+      "reviews": 195,
+      "fit": "회의·강의에서 마이크 위치가 고정돼 목소리가 일정해요.",
+      "con": "단점: 유선이라 자리에서 움직이면 선이 걸림 · 패스: 무선 이어폰으로 회의가 충분하면 불필요",
+      "link": "https://link.coupang.com/a/jIb6dAeL24",
+      "img": "img/earphone-xiaomi-clip.jpg",
+      "imgUrl": "https://harupick.github.io/img/earphone-xiaomi-clip.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "헤드셋",
+        "회의용"
+      ],
+      "band": "mid",
+      "search": "로지텍 H390 헤드셋",
+      "meta": "리뷰 195개 · 12/23 기준",
+      "imgAlt": "로지텍 H390 헤드셋",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb6dAeL24",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "labelprinter-brother-ptp300bt",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "브라더 PT-P300BT 라벨프린터",
+      "brand": "브라더",
+      "price": 79000,
+      "priceText": "79,000원",
+      "unitPrice": "블루투스 · 앱 편집",
+      "reviews": 854,
+      "fit": "수납·케이블·서류에 라벨을 붙여 찾기 쉽게 만들어요.",
+      "con": "단점: 라벨 테이프 소모품 비용이 계속 듦 · 패스: 손글씨 라벨로 충분하면 불필요",
+      "link": "https://link.coupang.com/a/jIb7J5WV7k",
+      "img": "img/shelf.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "라벨프린터",
+        "정리"
+      ],
+      "band": "mid",
+      "search": "브라더 PT-P300BT 라벨프린터",
+      "meta": "리뷰 854개 · 12/23 기준",
+      "imgAlt": "브라더 PT-P300BT 라벨프린터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIb7J5WV7k",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "consumables",
+        "app"
+      ],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "printer-canon-ts3490",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "캐논 PIXMA TS3490 복합기",
+      "brand": "캐논",
+      "price": 84900,
+      "priceText": "84,900원",
+      "unitPrice": "인쇄·스캔·복사",
+      "reviews": 2344,
+      "fit": "집에서 문서 출력과 스캔을 가끔 할 때 한 대로 해결해요.",
+      "con": "단점: 잉크 비용과 노즐 막힘 관리가 필요 · 패스: 출력이 거의 없으면 편의점 출력이 쌈",
+      "link": "https://link.coupang.com/a/jIcfwZWYiy",
+      "img": "img/shelf.jpg",
+      "imgUrl": "https://harupick.github.io/img/shelf.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "복합기",
+        "프린터"
+      ],
+      "band": "mid",
+      "search": "캐논 PIXMA TS3490 복합기",
+      "meta": "리뷰 2,344개 · 12/23 기준",
+      "imgAlt": "캐논 PIXMA TS3490 복합기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcfwZWYiy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "consumables",
+        "clean"
+      ],
+      "situations": [
+        "desk"
+      ]
+    }
+  ]
+}

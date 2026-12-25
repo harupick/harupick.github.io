@@ -1,0 +1,581 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-23",
+  "category": {
+    "id": "winter",
+    "label": "난방·계절가전",
+    "num": "02",
+    "sub": "보일러 부담 덜어 주는 난방·가습·공기청정 보조템",
+    "rel": {
+      "target": "info-heating",
+      "label": "겨울 난방비 줄이는 보일러 설정법 →"
+    },
+    "guide": [
+      "소비전력(W)과 덥히는 범위 — 800W 석영관 히터는 보조 난방, 150W 전기요·20W 전기방석은 국소 난방.",
+      "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
+      "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기는 물때 주기 세척이 필요해요."
+    ],
+    "count": 9
+  },
+  "count": 9,
+  "order": [
+    "heater-seh",
+    "mat-hanil",
+    "humidifier-rd210",
+    "mat-hanil101",
+    "heater-ab992ph",
+    "airpurifier-samsung",
+    "heater-nico-nkh1001s",
+    "heater-hanil-hef1000ue",
+    "hygrometer-bruma-bt11"
+  ],
+  "items": [
+    {
+      "id": "heater-seh",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "신일 전기 석영관 히터 SEH-W800S 화이트",
+      "brand": "신일",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": null,
+      "reviews": 10517,
+      "fit": "방 전체 말고 책상 밑·발밑만 빠르게 데울 때 딱이에요.",
+      "con": "단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시",
+      "link": "https://link.coupang.com/a/jCGfIYb5mC",
+      "img": "img/heater.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "원룸 보조난방",
+        "컴팩트"
+      ],
+      "band": "low",
+      "search": "신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸",
+      "meta": "리뷰 10,517개 · 800W · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "신일 석영관 히터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCGfIYb5mC",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "상세 글",
+          "url": "https://jjs0114-pick.tistory.com/4",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/nseb39-xfw8",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/9oUKQcnf",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "컴프라이프 석영관 히터 ZL-23FH"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ]
+    },
+    {
+      "id": "mat-hanil",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
+      "brand": "한일의료기",
+      "price": 27900,
+      "priceText": "27,900원",
+      "unitPrice": null,
+      "reviews": 81551,
+      "fit": "보일러 온도 1∼2도 낮추고 이불 속만 따뜻하게 유지하기 좋아요.",
+      "con": "단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시",
+      "link": "https://link.coupang.com/a/jBC0DIlj4K",
+      "img": "img/mat.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "난방비 절약",
+        "침대용"
+      ],
+      "band": "mid",
+      "search": "한일의료기 탄소열선 전기요 HL-D205 겨울 침구 난방비",
+      "meta": "리뷰 81,551개 · 탄소열선 · 150W · 1인용(M) · 12/22 기준",
+      "imgAlt": "한일의료기 전기요",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBC0DIlj4K",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/W13q0Ei_7LM",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/LGoreYYi",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "부강의료기 카본 탄소매트 헤링본 대형 135x180cm"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "humidifier-rd210",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "홈플래닛 초음파 가습기 4L RD210",
+      "brand": "홈플래닛",
+      "price": 23690,
+      "priceText": "23,690원",
+      "unitPrice": null,
+      "reviews": 52301,
+      "fit": "물 자주 안 갈아도 되는 겨울 밤 원룸용 대용량 가습기.",
+      "con": "단점: 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시",
+      "link": "https://link.coupang.com/a/jBCZPsyiKP",
+      "img": "img/humidifier.jpg",
+      "imgUrl": "https://harupick.github.io/img/humidifier.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "건조함 해결",
+        "대용량"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 초음파 가습기 4L RD210 건조 원룸 침실",
+      "meta": "리뷰 52,301개 · 4L 대용량 · 최대 16시간 · 12/22 기준",
+      "imgAlt": "홈플래닛 가습기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBCZPsyiKP",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/aYMKLatBipU",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/JuYQJNCb",
+        "price": null,
+        "delivery": "내일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "한경희 저소음 무드등 초음파 가습기 4L"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "mat-hanil101",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
+      "brand": "한일의료기",
+      "price": 14850,
+      "priceText": "14,850원",
+      "unitPrice": null,
+      "reviews": 8033,
+      "fit": "사무실 의자·책상 앞 앉는 자리가 시릴 때 큰 전기장판 대신 딱이에요.",
+      "con": "단점: 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시",
+      "link": "https://link.coupang.com/a/jCQUKYKgXk",
+      "img": "img/seatcushion.jpg",
+      "imgUrl": "https://harupick.github.io/img/seatcushion.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "20W 저전력",
+        "황토",
+        "1인용"
+      ],
+      "band": "low",
+      "search": "한일의료기 탄소열선 전기방석 HL-100(20) 황토 45x45 사무실 의자 좌식 겨울 20W",
+      "meta": "리뷰 8,033개 · 20W · 황토 · 의자·좌식용 · 12/23 기준",
+      "imgAlt": "한일의료기 탄소열선 전기방석",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCQUKYKgXk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ]
+    },
+    {
+      "id": "heater-ab992ph",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "에어보나 판넬식 접이식 파티션 히터 AB-992PH",
+      "brand": "에어보나",
+      "price": 37800,
+      "priceText": "37,800원",
+      "unitPrice": null,
+      "reviews": 2296,
+      "fit": "바람 소리 없이 책상 밑 찬공기만 막고 싶은 사무실·재택용.",
+      "con": "단점: 165W 보조용·책상 밑 한정 · 패스: 방 전체 빠른 난방 시",
+      "link": "https://link.coupang.com/a/jCQWrYUpa0",
+      "img": "img/partition.jpg",
+      "imgUrl": "https://harupick.github.io/img/partition.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "저소음·무풍",
+        "책상 밑 발난로",
+        "KC 인증"
+      ],
+      "band": "mid",
+      "search": "에어보나 판넬식 접이식 파티션 히터 AB-992PH 책상 밑 발난로 165W",
+      "meta": "리뷰 2,296개 · 165W · 3단계 온도 · 3시간 자동 차단 · 12/23 기준",
+      "imgAlt": "에어보나 판넬식 접이식 파티션 히터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCQWrYUpa0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "airpurifier-samsung",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)",
+      "brand": "삼성전자",
+      "price": 190000,
+      "priceText": "190,000원",
+      "unitPrice": null,
+      "reviews": 1897,
+      "fit": "원룸·거실 겸용으로 브랜드 공기청정기를 20만원 안팎에 들일 때.",
+      "con": "단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시",
+      "link": "https://link.coupang.com/a/jGttS5TRwy",
+      "img": "img/airpurifier.jpg",
+      "imgUrl": "https://harupick.github.io/img/airpurifier.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "19만원대",
+        "33.1㎡",
+        "로켓배송"
+      ],
+      "band": "high",
+      "search": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD 그레이지 어스브라운 로켓배송",
+      "meta": "리뷰 1,897개 · 33.1㎡ · 그레이지+어스브라운 · 로켓배송 · 12/23 기준",
+      "imgAlt": "삼성전자 블루스카이 3100 공기청정기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGttS5TRwy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/jGKa5wRr",
+        "price": null,
+        "delivery": "1월 16일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "동일 모델·색상 차이",
+        "name": "삼성 블루스카이 3100 AP70F03102RVD"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "heater-nico-nkh1001s",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "니코 컨벡션 히터 NKH-1001S",
+      "brand": "니코",
+      "price": 19800,
+      "priceText": "19,800원",
+      "unitPrice": "2,000W · 하루 4시간×30일 = 월 240kWh (누진 구간에 따라 전기요금 급증 가능)",
+      "reviews": 192,
+      "fit": "바람 없이 조용히 데우는 2,000W 컨벡션 히터, 짧게 쓰는 보조 난방용.",
+      "con": "단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시",
+      "link": "https://link.coupang.com/a/jGFKnP41Nk",
+      "img": "img/heater-nico-nkh1001s.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-nico-nkh1001s.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "2,000W",
+        "무풍 난방",
+        "침실 보조",
+        "전기세 주의"
+      ],
+      "band": "low",
+      "search": "니코 컨벡션 히터 NKH-1001S 2000W 무풍 침실 보조 난방 전기세",
+      "meta": "리뷰 192개 · 2,000W · 3단 온도조절 · 12/22 기준",
+      "imgAlt": "니코 컨벡션 히터 NKH-1001S",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFKnP41Nk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/pPKPlKtu",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "500W 전기 라디에이터 TOR-MINI"
+      },
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "heater-hanil-hef1000ue",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한일 PTC 미니 온풍기 HEF-1000UE",
+      "brand": "한일",
+      "price": 48000,
+      "priceText": "48,000원~",
+      "unitPrice": "1,000W · 하루 4시간×30일 = 월 120kWh (누진 구간에 따라 실제 요금 차이)",
+      "reviews": 479,
+      "fit": "1,000W로 전기 부담을 낮춘 책상·침대 옆 개인 난방용 미니 온풍기.",
+      "con": "단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 · 패스: 방 전체 난방 원할 시",
+      "link": "https://link.coupang.com/a/jGFK1v5uYS",
+      "img": "img/heater-hanil-hef1000ue.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-hanil-hef1000ue.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1,000W",
+        "PTC",
+        "타이머",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "한일 PTC 미니 온풍기 HEF-1000UE 1000W 책상 침대 옆 개인 난방 로켓배송",
+      "meta": "리뷰 479개 · 1,000W · PTC · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "한일 PTC 미니 온풍기 HEF-1000UE",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFK1v5uYS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "var",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/zMy1P7f",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "name": "한일 PTC 미니 온풍기 HEF-1000UE 화이트"
+      },
+      "passTags": [],
+      "situations": [
+        "desk"
+      ]
+    },
+    {
+      "id": "hygrometer-bruma-bt11",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "브루마 온습도계 BT11 + 건전지",
+      "brand": "브루마",
+      "price": 7110,
+      "priceText": "7,110원",
+      "unitPrice": "",
+      "reviews": 2428,
+      "fit": "가습기·제습기를 감이 아니라 숫자로 켜고 끌 수 있게 해 주는 실내 온습도계. 겨울 건조함과 여름 습기를 같이 관리하는 원룸용.",
+      "con": "단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음",
+      "link": "https://link.coupang.com/a/jGICUJOkk8",
+      "img": "img/hygrometer-bruma-bt11.jpg",
+      "imgUrl": "https://harupick.github.io/img/hygrometer-bruma-bt11.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "온습도 표시",
+        "건전지 포함",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "브루마 온습도계 BT11 건전지 디지털 실내 습도계 온도계 원룸 건조함",
+      "meta": "리뷰 2,428개 · 디지털 · 건전지 포함 · 12/22 기준",
+      "imgAlt": "브루마 온습도계 BT11",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGICUJOkk8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    }
+  ]
+}

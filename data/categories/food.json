@@ -1,0 +1,482 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "food",
+    "label": "식품·생수·간편식",
+    "num": "11",
+    "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
+    "rel": null,
+    "guide": [
+      "단위가격으로 비교 — 생수 100ml당 약 28원, 즉석밥 1개당 약 1,115원, 견과 1봉당 약 529원.",
+      "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
+      "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
+    ],
+    "count": 8
+  },
+  "count": 8,
+  "order": [
+    "water-suksu",
+    "rice-hetbahn",
+    "nuts-ugorabbit",
+    "cupbap-ottogi",
+    "chicken-hatsal",
+    "ramen-ottogi-jin",
+    "barleytea-haneul-15l",
+    "milk-seoul-23l"
+  ],
+  "items": [
+    {
+      "id": "water-suksu",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "석수 무라벨 생수 2L × 24개",
+      "brand": "석수",
+      "price": 13520,
+      "priceText": "13,520원",
+      "unitPrice": "100ml당 약 28원",
+      "reviews": 89354,
+      "fit": "생수 한 박스 떼어 두고 마시기 좋은 2L×24병 무라벨 구성.",
+      "con": "단점: 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시",
+      "link": "https://link.coupang.com/a/jGxatMb1lk",
+      "img": "img/water-suksu.jpg",
+      "imgUrl": "https://harupick.github.io/img/water-suksu.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "무라벨",
+        "24병"
+      ],
+      "band": "low",
+      "search": "석수 무라벨 생수 2L 24개 생수 대용량",
+      "meta": "리뷰 89,354개 · 2L×24개 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "석수 무라벨 생수 2L 24개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 8.9만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGxatMb1lk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/JELxmA63",
+        "price": null,
+        "delivery": "베스트판매자 · 12/30 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "풀무원 생수 500ml×20개"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping"
+      ]
+    },
+    {
+      "id": "rice-hetbahn",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "햇반 현미·흑미·보리 잡곡밥 210g × 24개",
+      "brand": "햇반",
+      "price": 26770,
+      "priceText": "26,770원",
+      "unitPrice": "1개당 약 1,115원 (26,770원÷24)",
+      "reviews": 104459,
+      "fit": "즉석밥 한 그릇을 1,100원대로. 자취·캠핑 비상식량으로 쌓아 두기 좋아요.",
+      "con": "단점: 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시",
+      "link": "https://link.coupang.com/a/jGxa6lSjQG",
+      "img": "img/rice-hetbahn.jpg",
+      "imgUrl": "https://harupick.github.io/img/rice-hetbahn.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "잡곡밥",
+        "24개"
+      ],
+      "band": "mid",
+      "search": "햇반 현미 흑미 보리 잡곡밥 210g 24개 즉석밥",
+      "meta": "리뷰 104,459개 · 210g×24개 · 로켓배송 · 12/22 기준",
+      "imgAlt": "햇반 현미 흑미 보리 잡곡밥 210g 24개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 10만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGxa6lSjQG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ]
+    },
+    {
+      "id": "nuts-ugorabbit",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "우고래빗 밸런스 하루견과 20g × 100개",
+      "brand": "우고래빗",
+      "price": 52900,
+      "priceText": "52,900원",
+      "unitPrice": "1봉당 약 529원",
+      "reviews": 3364,
+      "fit": "하루 한 봉 편하게 집어 먹는 견과, 100봉이라 아침 챙기기 편해요.",
+      "con": "단점: 20g 소포장·100봉 5만원대 일괄 지출 · 패스: 소량 맛보기 선호 시",
+      "link": "https://link.coupang.com/a/jGxbIRvn2W",
+      "img": "img/nuts-ugorabbit.jpg",
+      "imgUrl": "https://harupick.github.io/img/nuts-ugorabbit.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "100봉 대용량",
+        "하루견과"
+      ],
+      "band": null,
+      "search": "우고래빗 밸런스 하루견과 20g 100개 견과류",
+      "meta": "리뷰 3,364개 · 20g×100봉 · 로켓배송 · 12/22 기준",
+      "imgAlt": "우고래빗 밸런스 하루견과 20g 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGxbIRvn2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": []
+    },
+    {
+      "id": "cupbap-ottogi",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 컵밥 20% UP 계란국포함 인기 10종 1세트 (2.6kg)",
+      "brand": "오뚜기",
+      "price": 32680,
+      "priceText": "32,680원",
+      "unitPrice": "100g당 약 1,257원 · 1개당 약 3,268원 (32,680원÷10)",
+      "reviews": 3191,
+      "fit": "톡톡김치알밥·참치마요 등 컵밥 10종을 한 박스에 모은 간편식 세트. 간편하게 한 끼를 해결할 비상식량이 필요한 자취생에게 추천.",
+      "con": "단점: 10종 세트라 취향과 다른 맛이 섞일 수 있음 · 패스: 특정 맛만 골라 먹고 싶을 시",
+      "link": "https://link.coupang.com/a/jGKNZ64ks8",
+      "img": "img/cupbap-ottogi.jpg",
+      "imgUrl": "https://harupick.github.io/img/cupbap-ottogi.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "10종 세트",
+        "20% UP"
+      ],
+      "band": "mid",
+      "search": "오뚜기 컵밥 계란국 포함 인기 10종 세트 2.6kg 간편식 비상식량",
+      "meta": "리뷰 3,191개 · 10종 1세트 · 2.6kg · 로켓배송 · 12/22 기준",
+      "imgAlt": "오뚜기 컵밥 계란국 포함 인기 10종 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKNZ64ks8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "chicken-hatsal",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "햇살닭 소스 통살 닭가슴살 맛보기 10종, 100g × 50개",
+      "brand": "햇살닭",
+      "price": 65900,
+      "priceText": "65,900원",
+      "unitPrice": "100g당 약 1,318원 (1개당 1,318원 · 65,900원÷50)",
+      "reviews": 15607,
+      "fit": "10가지 소스맛 통살 닭가슴살을 100g씩 50팩 쟁여 두는 단백질 간편식. 단백질 식단을 꾸준히 챙겨 먹을 사람에게 추천.",
+      "con": "단점: 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시",
+      "link": "https://link.coupang.com/a/jGKOWk6MJE",
+      "img": "img/chicken-hatsal.jpg",
+      "imgUrl": "https://harupick.github.io/img/chicken-hatsal.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "10종 혼합",
+        "50팩",
+        "무료배송"
+      ],
+      "band": null,
+      "search": "햇살닭 소스 통살 닭가슴살 맛보기 10종 50개 100g 단백질 간편식",
+      "meta": "리뷰 15,607개 · 100g×50개(10종) · 무료배송 · 12/22 기준",
+      "imgAlt": "햇살닭 소스 통살 닭가슴살 맛보기 10종 50개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKOWk6MJE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": []
+    },
+    {
+      "id": "ramen-ottogi-jin",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 진라면 매운맛 120g, 75개",
+      "brand": "오뚜기",
+      "price": 39400,
+      "priceText": "39,400원",
+      "unitPrice": "100g당 약 438원",
+      "reviews": 595235,
+      "fit": "진라면 매운맛 120g 75개 묶음으로, 매운 라면을 자주 끓여 먹는 자취·원룸에 좋아요.",
+      "con": "단점: 75개 대용량이라 보관 공간과 소비 기간이 길어짐 · 패스: 다양한 라면을 섞어 먹고 싶으면",
+      "link": "https://link.coupang.com/a/jJEGCobwUS",
+      "img": "img/ramen-ottogi-jin.jpg",
+      "imgUrl": "https://harupick.github.io/img/ramen-ottogi-jin.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "75개 대용량",
+        "매운맛"
+      ],
+      "band": "mid",
+      "search": "오뚜기 진라면 매운맛 120g 75개",
+      "meta": "리뷰 595,235개 · 1개당 약 525원 · 100g당 약 438원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "오뚜기 진라면 매운맛",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEGCobwUS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ]
+    },
+    {
+      "id": "barleytea-haneul-15l",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "하늘보리, 1.5L, 72개",
+      "brand": "하늘보리",
+      "price": 80730,
+      "priceText": "80,730원",
+      "unitPrice": "100ml당 약 75원",
+      "reviews": 326790,
+      "fit": "1.5L 하늘보리 72병 세트로, 물 대신 보리차를 자주 마시는 집에 좋아요.",
+      "con": "단점: 72병이면 약 108L로 무겁고 보관 공간이 필요 · 패스: 소량씩 자주 사고 싶으면",
+      "link": "https://link.coupang.com/a/jJEHnNT5Vs",
+      "img": "img/barleytea-haneul-15l.jpg",
+      "imgUrl": "https://harupick.github.io/img/barleytea-haneul-15l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "1.5L×72병",
+        "보리차"
+      ],
+      "band": "mid",
+      "search": "하늘보리 1.5L 72개 보리차",
+      "meta": "리뷰 326,790개 · 1.5L×72병 · 100ml당 약 75원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "하늘보리 1.5L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEHnNT5Vs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "milk-seoul-23l",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "서울우유 1급A우유, 2.3L, 3개",
+      "brand": "서울우유",
+      "price": 18710,
+      "priceText": "18,710원",
+      "unitPrice": "100ml당 약 271원",
+      "reviews": 1707592,
+      "fit": "서울우유 1급A우유 2.3L 3개 묶음으로, 우유를 자주 마시는 가정에 좋아요.",
+      "con": "단점: 신선식품이라 냉장 보관·유통기한 확인이 필요하고 가격 변동 가능 · 패스: 자주 소량 구매하는 편이면",
+      "link": "https://link.coupang.com/a/jJEI0yvPsO",
+      "img": "img/milk-seoul-23l.jpg",
+      "imgUrl": "https://harupick.github.io/img/milk-seoul-23l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2.3L×3개",
+        "신선식품"
+      ],
+      "band": "low",
+      "search": "서울우유 1급A우유 2.3L 3개",
+      "meta": "리뷰 1,707,592개 · 2.3L×3개 · 100ml당 약 271원 · 신선식품·가격 변동 가능 · 로켓배송 · 12/24 기준",
+      "imgAlt": "서울우유 1급A우유 2.3L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEI0yvPsO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    }
+  ]
+}

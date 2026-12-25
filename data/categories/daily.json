@@ -1,0 +1,516 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "daily",
+    "label": "생필품·세제·화장지",
+    "num": "10",
+    "sub": "대용량 세제·주방세제·화장지·물티슈 재구매템",
+    "rel": null,
+    "guide": [
+      "단위가격 우선 — 물티슈 1매 약 25원, 세제 1L당 약 1,786원, 화장지 1롤당 약 466원.",
+      "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
+      "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
+    ],
+    "count": 8
+  },
+  "count": 8,
+  "order": [
+    "wipes-magicbright",
+    "detergent-touch",
+    "tissue-jalpul",
+    "dishsoap-pongpong",
+    "softener-downy",
+    "tissue-kleenex-deco",
+    "kitchentowel-comet-150",
+    "drain-punklin-2l"
+  ],
+  "items": [
+    {
+      "id": "wipes-magicbright",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 80매 × 10개",
+      "brand": "매직브라이트",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": "1매당 약 25원",
+      "reviews": 7621,
+      "fit": "자취방 물티슈를 한 번에 떼어 쓰기 좋은 대용량 10팩 구성.",
+      "con": "단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시",
+      "link": "https://link.coupang.com/a/jGtv8LApuS",
+      "img": "img/wipes.jpg",
+      "imgUrl": "https://harupick.github.io/img/wipes.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "대용량 10팩",
+        "도톰 엠보싱",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송",
+      "meta": "리뷰 7,621개 · 60g · 로켓배송 · 12/22 기준",
+      "imgAlt": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 7천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtv8LApuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/7oJA7iR8",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "베베앙 시그니처 물티슈 캡형 100매 10팩"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ]
+    },
+    {
+      "id": "detergent-touch",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "터치 라이트 고농축 실내건조 세탁세제 에이프릴, 2.5L × 4개",
+      "brand": "터치",
+      "price": 17860,
+      "priceText": "17,860원",
+      "unitPrice": "1L당 약 1,786원",
+      "reviews": 2306,
+      "fit": "실내 건조 냄새 걱정을 줄이고 10L 대용량으로 오래 쓰고 싶은 자취방용.",
+      "con": "단점: 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시",
+      "link": "https://link.coupang.com/a/jGw2t6Okwe",
+      "img": "img/detergent-touch.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-touch.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "실내건조",
+        "고농축"
+      ],
+      "band": "low",
+      "search": "터치 라이트 고농축 실내건조 세탁세제 에이프릴 2.5L 4개 대용량 빨래세제",
+      "meta": "리뷰 2,306개 · 2.5L×4개(총 10L) · 로켓배송 · 12/22 기준",
+      "imgAlt": "터치 라이트 고농축 실내건조 세탁세제",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "대용량"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw2t6Okwe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/PHkR9Gzc",
+        "price": null,
+        "delivery": "오늘출발 · 모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "리퀴드 고농축 라벤더 세탁세제 2.5L×4개"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "tissue-jalpul",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "잘풀리는집 두툼이화장지 3겹 30m, 30롤",
+      "brand": "잘풀리는집",
+      "price": 14480,
+      "priceText": "14,480원",
+      "unitPrice": "1롤당 약 483원",
+      "reviews": 2490,
+      "fit": "한 번에 30롤 사두고 오래 쓰는 자취 필수템. 롤당 가격이 부담 없어요.",
+      "con": "단점: 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시",
+      "link": "https://link.coupang.com/a/jGw1CViesK",
+      "img": "img/tissue-jalpul.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-jalpul.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "3겹",
+        "30롤"
+      ],
+      "band": "low",
+      "search": "잘풀리는집 두툼이화장지 3겹 30m 30롤 휴지 대용량",
+      "meta": "리뷰 2,490개 · 30m×30롤 · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "잘풀리는집 두툼이화장지 3겹 30m 30롤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw1CViesK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/3TPNCcGw",
+        "price": null,
+        "delivery": "베스트판매자 · 12/30 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "한예지 가든 플라워 화장지 3겹 30m 30롤 2팩"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "dishsoap-pongpong",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개",
+      "brand": "퐁퐁",
+      "price": 5950,
+      "priceText": "5,950원",
+      "unitPrice": "100ml당 약 248원 (1L당 약 2,480원)",
+      "reviews": 75775,
+      "fit": "기름기 많은 설거지부터 베이킹소다로 닦아내는 주방세제 리필 2개 묶음. 주방세제를 자주 사는 자취·가정에 추천.",
+      "con": "단점: 리필형(용기 별도)·민트향 호불호 · 패스: 무향·저자극 세제 원할 시",
+      "link": "https://link.coupang.com/a/jGKMpS0wKW",
+      "img": "img/dishsoap-pongpong.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-pongpong.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "베이킹소다",
+        "리필 2개"
+      ],
+      "band": "low",
+      "search": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개 설거지 세제",
+      "meta": "리뷰 75,775개 · 1.2L×2개(총 2.4L) · 로켓배송 · 12/22 기준",
+      "imgAlt": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 7.5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKMpS0wKW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/hH12bBO3",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "수뜰리에 고농축 주방세제 레몬버베나향 2.5L×4개"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "softener-downy",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+      "brand": "다우니",
+      "price": 22060,
+      "priceText": "22,060원",
+      "unitPrice": "100ml당 약 538원 (1L당 약 5,380원)",
+      "reviews": 60835,
+      "fit": "4.1L 한 통으로 오래 쓰는 다우니 호텔 컬렉션 고농축 섬유유연제. 빨래 양이 많은 집에서 대용량 유연제를 찾는 분께 추천.",
+      "con": "단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시",
+      "link": "https://link.coupang.com/a/jGKNhWaOoC",
+      "img": "img/softener-downy.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "4.1L 대용량",
+        "미스티크"
+      ],
+      "band": "mid",
+      "search": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필 4.1L 대용량",
+      "meta": "리뷰 60,835개 · 4.1L · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 6만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKNhWaOoC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/PWTk0Rcf",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "수뜰리에 고농축 소프트 섬유유연제 코튼블랑향 2.5L×8개"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": []
+    },
+    {
+      "id": "tissue-kleenex-deco",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
+      "brand": "크리넥스",
+      "price": 31900,
+      "priceText": "31,900원",
+      "unitPrice": "10m당 약 201원",
+      "reviews": 335619,
+      "fit": "3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.",
+      "con": "단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면",
+      "link": "https://link.coupang.com/a/jJEEonmncG",
+      "img": "img/tissue-kleenex-deco.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-kleenex-deco.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "3겹",
+        "48롤 대용량"
+      ],
+      "band": "mid",
+      "search": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 33m 24개입 2개 화장지",
+      "meta": "리뷰 335,619개 · 10m당 약 201원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "크리넥스 데코앤소프트 3겹 화장지",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEEonmncG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "kitchentowel-comet-150",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 6개",
+      "brand": "코멧",
+      "price": 32480,
+      "priceText": "32,480원",
+      "unitPrice": "1m당 약 21원",
+      "reviews": 251513,
+      "fit": "천연펄프 2겹 키친타월 150매 8롤 6묶음, 총 48롤 대용량이에요.",
+      "con": "단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면",
+      "link": "https://link.coupang.com/a/jJEFa7LmJo",
+      "img": "img/kitchentowel-comet-150.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-comet-150.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2겹",
+        "48롤 대용량"
+      ],
+      "band": "mid",
+      "search": "코멧 깨끗한 천연펄프 2겹 키친타월 150매 8롤 6개",
+      "meta": "리뷰 251,513개 · 1m당 약 21원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 천연펄프 2겹 키친타월",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEFa7LmJo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ]
+    },
+    {
+      "id": "drain-punklin-2l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "펑크린 배수구세정제, 2L, 6개",
+      "brand": "펑크린",
+      "price": 21420,
+      "priceText": "21,420원",
+      "unitPrice": "100ml당 약 179원",
+      "reviews": 113627,
+      "fit": "싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.",
+      "con": "단점: 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면",
+      "link": "https://link.coupang.com/a/jJEFUgyffw",
+      "img": "img/drain-punklin-2l.jpg",
+      "imgUrl": "https://harupick.github.io/img/drain-punklin-2l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2L×6개",
+        "배수구세정제"
+      ],
+      "band": "mid",
+      "search": "펑크린 배수구세정제 2L 6개 배수구 뚫기",
+      "meta": "리뷰 113,627개 · 100ml당 약 179원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "펑크린 배수구세정제 2L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEFUgyffw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ]
+    }
+  ]
+}

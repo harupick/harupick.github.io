@@ -1,0 +1,2177 @@
+{
+  "schema": "harupick.catalog-index",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "counts": {
+    "products": 120,
+    "info": 4,
+    "categories": 13
+  },
+  "categories": [
+    {
+      "id": "cleaning",
+      "label": "청소·세탁",
+      "num": "01",
+      "sub": "청소기·스팀다리미·제습기·로봇청소기·무선청소기 실속 비교",
+      "count": 7
+    },
+    {
+      "id": "winter",
+      "label": "난방·계절가전",
+      "num": "02",
+      "sub": "보일러 부담 덜어 주는 난방·가습·공기청정 보조템",
+      "count": 9
+    },
+    {
+      "id": "kitchen",
+      "label": "주방·식기",
+      "num": "03",
+      "sub": "작은 주방에서 빛나는 아이템",
+      "count": 14
+    },
+    {
+      "id": "digital",
+      "label": "디지털·PC·주변기기",
+      "num": "04",
+      "sub": "키보드·거치대·클립 이어폰·충전기·보조배터리 비교",
+      "count": 14
+    },
+    {
+      "id": "desk",
+      "label": "사무·공부·책상템",
+      "num": "05",
+      "sub": "모니터 받침대·조명·장패드·태블릿까지 책상 위 아이템",
+      "count": 12
+    },
+    {
+      "id": "living",
+      "label": "욕실·수납·정리",
+      "num": "06",
+      "sub": "욕실 매트·샤워기·수납 검증템",
+      "count": 10
+    },
+    {
+      "id": "interior",
+      "label": "침구·인테리어·조명",
+      "num": "07",
+      "sub": "무드등·이불·커튼·센서등·캔들워머까지 방 분위기",
+      "count": 8
+    },
+    {
+      "id": "outdoor",
+      "label": "차량·캠핑·아웃도어",
+      "num": "08",
+      "sub": "캠핑 랜턴·의자·차량 에어건·무선충전 거치대",
+      "count": 11
+    },
+    {
+      "id": "fashion",
+      "label": "방한·패션잡화",
+      "num": "09",
+      "sub": "겨울 양말·장갑·발열내의·머플러·패딩조끼 가성비",
+      "count": 9
+    },
+    {
+      "id": "daily",
+      "label": "생필품·세제·화장지",
+      "num": "10",
+      "sub": "대용량 세제·주방세제·화장지·물티슈 재구매템",
+      "count": 8
+    },
+    {
+      "id": "food",
+      "label": "식품·생수·간편식",
+      "num": "11",
+      "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
+      "count": 8
+    },
+    {
+      "id": "health",
+      "label": "건강·영양제·마사지",
+      "num": "12",
+      "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
+      "count": 10
+    },
+    {
+      "id": "info",
+      "label": "절약·경제 정보",
+      "num": "13",
+      "sub": "제휴 링크 0개 · 순수 정보 글",
+      "count": 4
+    }
+  ],
+  "items": [
+    {
+      "id": "mc607b",
+      "title": "홈플래닛 2IN1 유선 청소기 MC607B",
+      "price": 21990,
+      "reviews": 22005,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGlZI1kTQG",
+      "tossUrl": "https://toss.shopping/_m/P913kLU2",
+      "thumb": "https://harupick.github.io/img/vacuum.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "wl05",
+      "title": "홈플래닛 무선 핸디 청소기 WL05",
+      "price": 27990,
+      "reviews": 7735,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "camping"
+      ],
+      "con": "단점: 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용",
+      "coupangUrl": "https://link.coupang.com/a/jGl2m8wvT2",
+      "tossUrl": "https://toss.shopping/_m/jRRiuHie",
+      "thumb": "https://harupick.github.io/img/vacuum.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "steam-mw801",
+      "title": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "price": 26990,
+      "reviews": 53810,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtnYTEtwa",
+      "tossUrl": "https://toss.shopping/_m/N8b5C6oz",
+      "thumb": "https://harupick.github.io/img/steam.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "dehumidifier-duplex",
+      "title": "듀플렉스 제습기 11L, D11",
+      "price": 118000,
+      "reviews": 2204,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 물통 비움 필요·컴프레서 소음 · 패스: 침실 무소음 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtx3fSdJQ",
+      "tossUrl": "https://toss.shopping/_m/LXylAcDb",
+      "thumb": "https://harupick.github.io/img/dehumidifier.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "robot-teendow",
+      "title": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "price": 124060,
+      "reviews": 3808,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGttfekGuy",
+      "tossUrl": "https://toss.shopping/_m/768wqL2n",
+      "thumb": "https://harupick.github.io/img/robotvac.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "vacuum-mihol-m22",
+      "title": "미홀 M22 무선청소기 화이트에디션",
+      "price": 141550,
+      "reviews": 180,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFJF9yADI",
+      "tossUrl": "https://toss.shopping/_m/LcpHeIc9",
+      "thumb": "https://harupick.github.io/img/vacuum-mihol-m22.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "dryrack-comet",
+      "title": "코멧 홈 접이식 대형 빨래건조대",
+      "price": 15210,
+      "reviews": 23881,
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음",
+      "coupangUrl": "https://link.coupang.com/a/jGIDAA7miy",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/dryrack-comet.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "heater-seh",
+      "title": "신일 전기 석영관 히터 SEH-W800S 화이트",
+      "price": 19900,
+      "reviews": 10517,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시",
+      "coupangUrl": "https://link.coupang.com/a/jCGfIYb5mC",
+      "tossUrl": "https://toss.shopping/_m/9oUKQcnf",
+      "thumb": "https://harupick.github.io/img/heater.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "mat-hanil",
+      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
+      "price": 27900,
+      "reviews": 81551,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시",
+      "coupangUrl": "https://link.coupang.com/a/jBC0DIlj4K",
+      "tossUrl": "https://toss.shopping/_m/LGoreYYi",
+      "thumb": "https://harupick.github.io/img/mat.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "humidifier-rd210",
+      "title": "홈플래닛 초음파 가습기 4L RD210",
+      "price": 23690,
+      "reviews": 52301,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jBCZPsyiKP",
+      "tossUrl": "https://toss.shopping/_m/JuYQJNCb",
+      "thumb": "https://harupick.github.io/img/humidifier.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "mat-hanil101",
+      "title": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
+      "price": 14850,
+      "reviews": 8033,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시",
+      "coupangUrl": "https://link.coupang.com/a/jCQUKYKgXk",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/seatcushion.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "heater-ab992ph",
+      "title": "에어보나 판넬식 접이식 파티션 히터 AB-992PH",
+      "price": 37800,
+      "reviews": 2296,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 165W 보조용·책상 밑 한정 · 패스: 방 전체 빠른 난방 시",
+      "coupangUrl": "https://link.coupang.com/a/jCQWrYUpa0",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/partition.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "airpurifier-samsung",
+      "title": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)",
+      "price": 190000,
+      "reviews": 1897,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시",
+      "coupangUrl": "https://link.coupang.com/a/jGttS5TRwy",
+      "tossUrl": "https://toss.shopping/_m/jGKa5wRr",
+      "thumb": "https://harupick.github.io/img/airpurifier.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "heater-nico-nkh1001s",
+      "title": "니코 컨벡션 히터 NKH-1001S",
+      "price": 19800,
+      "reviews": 192,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFKnP41Nk",
+      "tossUrl": "https://toss.shopping/_m/pPKPlKtu",
+      "thumb": "https://harupick.github.io/img/heater-nico-nkh1001s.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "heater-hanil-hef1000ue",
+      "title": "한일 PTC 미니 온풍기 HEF-1000UE",
+      "price": 48000,
+      "reviews": 479,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 · 패스: 방 전체 난방 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFK1v5uYS",
+      "tossUrl": "https://toss.shopping/_m/zMy1P7f",
+      "thumb": "https://harupick.github.io/img/heater-hanil-hef1000ue.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "hygrometer-bruma-bt11",
+      "title": "브루마 온습도계 BT11 + 건전지",
+      "price": 7110,
+      "reviews": 2428,
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음",
+      "coupangUrl": "https://link.coupang.com/a/jGICUJOkk8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/hygrometer-bruma-bt11.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "airfryer-oyeah",
+      "title": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량",
+      "price": 49800,
+      "reviews": 4401,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jBC1s9XNT2",
+      "tossUrl": "https://toss.shopping/_m/hiBBor6j",
+      "thumb": "https://harupick.github.io/img/airfryer.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "ricecooker-cuckoo",
+      "title": "쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린",
+      "price": 38000,
+      "reviews": 1500,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 1인용 소용량·전기보온식(압력 아님) · 패스: 2인 이상·압력밥솥 식감 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtrEx8x6i",
+      "tossUrl": "https://toss.shopping/_m/PgzCom6e",
+      "thumb": "https://harupick.github.io/img/ricecooker.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "kettle-kaep1516",
+      "title": "키친아트 허브 무선 전기포트 1.5L KAEP-1516NK",
+      "price": 8900,
+      "reviews": 3167,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 1.5L·온도 조절 기능 없음 · 패스: 보온·온도 설정 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtssudh5U",
+      "tossUrl": "https://toss.shopping/_m/5CW5c2Cb",
+      "thumb": "https://harupick.github.io/img/kettle.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "microwave-cuckoo",
+      "title": "쿠쿠 전자레인지 다이얼식 20L CMW-A201DW",
+      "price": 54560,
+      "reviews": 52155,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 표시창·자동 메뉴 없음 · 패스: 자동 해동·오븐 기능 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFGod0CYK",
+      "tossUrl": "https://toss.shopping/_m/loWfMHRw",
+      "thumb": "https://harupick.github.io/img/microwave-cuckoo.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "chopper-ninja",
+      "title": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR",
+      "price": 50000,
+      "reviews": 14087,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFHkvsgN2",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/chopper-ninja.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "toaster-philips",
+      "title": "필립스 데일리 컬렉션 토스터기 HD2582/00",
+      "price": 25520,
+      "reviews": 26407,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFH0mfo5I",
+      "tossUrl": "https://toss.shopping/_m/Rvl8AhSw",
+      "thumb": "https://harupick.github.io/img/toaster-philips.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "coffee-dolce-genio-s",
+      "title": "돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트",
+      "price": 66240,
+      "reviews": 7516,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 캡슐 비용이 계속 들고 물통·추출구 세척을 미루면 맛이 떨어짐 · 패스: 하루 한 잔도 안 마시면 본전 뽑기 어려움",
+      "coupangUrl": "https://link.coupang.com/a/jGIEj86FDU",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/coffee-dolce-genio-s.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "scale-homeplanet-1kg",
+      "title": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+      "price": 6590,
+      "reviews": 44864,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jGIEYuHwYu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/scale-homeplanet-1kg.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "vacuumsealer-oku",
+      "title": "오쿠 무선 진공포장기 OCS-VP3000 + 비닐팩 50장 + 멀티커터기",
+      "price": 35190,
+      "reviews": 313,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 전용 비닐 비용이 들고 물기 많은 재료는 밀봉이 약해질 수 있음 · 패스: 장을 자주 조금씩 보면 활용도가 낮음",
+      "coupangUrl": "https://link.coupang.com/a/jGIFSQs25k",
+      "tossUrl": "https://toss.shopping/_m/h9OO7T0d",
+      "thumb": "https://harupick.github.io/img/vacuumsealer-oku.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "lunchbox-glasslock-1300",
+      "title": "글라스락 플레인 보온도시락 세트 1300mL (가방·수저 포함)",
+      "price": 31210,
+      "reviews": 361,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 보온 시간이 지나면 미지근해지고 세척할 부품이 많으면 매일 쓰기 번거로움 · 패스: 회사에 전자레인지가 있으면 일반 도시락통이 가벼움",
+      "coupangUrl": "https://link.coupang.com/a/jGIJkCdqJE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/lunchbox-glasslock-1300.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "waterfilter-brita-marella-xl",
+      "title": "브리타 마렐라 XL 정수기",
+      "price": 29610,
+      "reviews": 23896,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집",
+      "coupangUrl": "https://link.coupang.com/a/jH9XVDBLFs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/waterfilter-brita-marella-xl.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "pan-tefal-28cm",
+      "title": "테팔 인덕션 프라이팬 28cm",
+      "price": 56660,
+      "reviews": 374,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 코팅 팬은 금속 조리도구·강한 불에 수명이 짧아짐 · 패스: 스테인리스 팬 관리에 익숙하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jH91WnB5EG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/chopper-ninja.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "container-locknlock-bisfree",
+      "title": "락앤락 비스프리 밀폐용기",
+      "price": 31320,
+      "reviews": 178,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 뚜껑 패킹 세척을 미루면 냄새가 배임 · 패스: 배달 위주라 보관 재료가 적으면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jH94fi9tUy",
+      "tossUrl": "https://toss.shopping/_m/5u5i9Uig",
+      "thumb": "https://harupick.github.io/img/lunchbox-glasslock-1300.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "tumbler-stanley-quencher-887",
+      "title": "스탠리 퀜처 텀블러 887ml",
+      "price": 48400,
+      "reviews": 51582,
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "camping"
+      ],
+      "con": "단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러",
+      "coupangUrl": "https://link.coupang.com/a/jIb9hpf3sG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tumbler-stanley-quencher-887.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "keyboard-aula",
+      "title": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축",
+      "price": 54870,
+      "reviews": 4708,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 유선·풀배열(108키)로 책상 폭 차지 · 패스: 무선·텐키리스 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtuv3op9E",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/keyboard.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "laptopstand-jabatap",
+      "title": "자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대",
+      "price": 13800,
+      "reviews": 733,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 눈높이 거치 시 노트북 자판 치기 불편 · 패스: 자판 그대로 쓰는 받침 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw8hebODc",
+      "tossUrl": "https://toss.shopping/_m/NnAT3iwz",
+      "thumb": "https://harupick.github.io/img/laptopstand-jabatap.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "smartplug-tapo-p110m",
+      "title": "타포 스마트 에너지 모니터링 미니 Wi-Fi 플러그 16A, Tapo P110M, 1개",
+      "price": 15400,
+      "reviews": 5095,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 앱 연결·와이파이 설정 번거로움, 공유기에서 멀면 끊길 수 있음 · 패스: 앱 설정을 싫어하면 일반 멀티탭이 나음",
+      "coupangUrl": "https://link.coupang.com/a/jGIBYyR8sm",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/smartplug-tapo-p110m.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "earphone-xiaomi-clip",
+      "title": "샤오미 클립 이어폰 M2529E1",
+      "price": 167800,
+      "reviews": null,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 오픈형이라 소음 차단 어려움·시끄러운 곳 통화 품질 · 패스: 노이즈캔슬링 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFLWfyF2G",
+      "tossUrl": "https://toss.shopping/_m/hdTEHX2d",
+      "thumb": "https://harupick.github.io/img/earphone-xiaomi-clip.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "charger-gan65-goodvalue",
+      "title": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기, 화이트",
+      "price": 16900,
+      "reviews": 1155,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 3포트 동시 사용 시 출력이 나뉘고 케이블 별매 · 패스: 단일 기기 100W 이상 초고속 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1DAsQOLA",
+      "tossUrl": "https://toss.shopping/_m/1LAVYLq5",
+      "thumb": "https://harupick.github.io/img/charger-gan65-goodvalue.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "powerbank-spidy-10000",
+      "title": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh + C타입 케이블, SPE-B2PA10DPQ, 블랙",
+      "price": 12990,
+      "reviews": 5768,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 10,000mAh는 폰 1~2회 충전 분량 · 패스: 노트북 충전 가능한 20,000mAh 이상 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1N1CRodg",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/powerbank-spidy-10000.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "microsd-sandisk-256",
+      "title": "샌디스크 microSD 256GB",
+      "price": 70540,
+      "reviews": 3907,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 기기 호환 속도를 안 보면 제 속도가 안 남 · 패스: 저장 공간이 이미 남으면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jH9F5hl4KW",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/scale-homeplanet-1kg.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "usbhub-ugreen-cm478",
+      "title": "유그린 USB 허브 CM478",
+      "price": 64700,
+      "reviews": 0,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 전원 필요한 기기를 여러 개 꽂으면 불안정할 수 있음 · 패스: 포트 하나로 충분하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jH9I7TwpuS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/smartplug-tapo-p110m.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "charger-anker-nano3-30w",
+      "title": "앤커 나노3 충전기 30W",
+      "price": 23900,
+      "reviews": 413,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 노트북까지 충전하려면 출력이 부족할 수 있음 · 패스: 이미 65W 이상 충전기가 있으면 중복",
+      "coupangUrl": "https://link.coupang.com/a/jIb3a9hrl6",
+      "tossUrl": "https://toss.shopping/_m/DHjdpjok",
+      "thumb": "https://harupick.github.io/img/charger-gan65-goodvalue.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "cable-belkin-usbc-2m",
+      "title": "벨킨 USB-C 케이블 2m 2개",
+      "price": 18900,
+      "reviews": 1432,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "camping"
+      ],
+      "con": "단점: 길어서 휴대할 때 엉키기 쉬움 · 패스: 짧은 케이블로 충분하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jIb4op6uSP",
+      "tossUrl": "https://toss.shopping/_m/rCM9cIlq",
+      "thumb": "https://harupick.github.io/img/charger-sinjimoru.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "powerbank-xiaomi-20000",
+      "title": "샤오미 보조배터리 20000mAh",
+      "price": 37600,
+      "reviews": 0,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 무겁고 완충까지 시간이 오래 걸림 · 패스: 가볍게 들고 다닐 거면 10,000mAh",
+      "coupangUrl": "https://link.coupang.com/a/jIca3zGR4u",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/powerbank-spidy-10000.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "usb-samsung-fitplus-128",
+      "title": "삼성전자 USB FIT Plus 128GB",
+      "price": 52770,
+      "reviews": 7541,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 작아서 잃어버리기 쉽고 발열이 있을 수 있음 · 패스: 클라우드만으로 충분하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jIccHUdUiW",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/usb-samsung-fitplus-128.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "monitorstand-hp",
+      "title": "홈플래닛 3단 높이조절 모니터 받침대",
+      "price": 12010,
+      "reviews": 2423,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 3단 높이만 조절(무단계 아님) · 패스: 무단계·모니터암 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw7BgIcjA",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/monitorstand-hp.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "ipad-a16",
+      "title": "애플 아이패드 A16 128GB Wi-Fi",
+      "price": 693500,
+      "reviews": 9690,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 펜슬·키보드 별매로 총비용 급등 · 패스: 문서 작업 중심이면 노트북과 총비용 비교",
+      "coupangUrl": "https://link.coupang.com/a/jGFMBWdpjo",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/ipad-a16.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "mouse-logitech-m331",
+      "title": "로지텍 무소음 무선 마우스 M331 블랙",
+      "price": 24870,
+      "reviews": 27472,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 배터리·충전 관리 필요, 손이 큰 사람에겐 작을 수 있고 1,000dpi로 감도가 낮은 편 · 패스: 게임용 고성능 마우스가 필요하면 맞지 않음",
+      "coupangUrl": "https://link.coupang.com/a/jGIGx09HPw",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mouse-logitech-m331.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "monitorarm-nb-f80",
+      "title": "노스바유 싱글 모니터암 NB F80 화이트",
+      "price": 29000,
+      "reviews": 8315,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함",
+      "coupangUrl": "https://link.coupang.com/a/jGIHcG4lxc",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/monitorarm-nb-f80.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "monitorlight-homeplanet",
+      "title": "홈플래닛 LED 모니터 조명 터치식 스크린바, 블랙",
+      "price": 16730,
+      "reviews": 832,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 모니터 상단 거치형이라 두꺼운 베젤·후면 구조에 따라 걸이 제한 · 패스: 책상에 세우는 스탠드형 조명 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1JBHFgPc",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/monitorlight-homeplanet.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "deskmat-leto",
+      "title": "레토 짱구는 못말려 대형 마우스 장패드, 파자마, 2개",
+      "price": 14800,
+      "reviews": 5221,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 캐릭터 무늬·780×300mm 사이즈 · 패스: 단색·900mm 이상 대형 장패드 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1LPc2KAu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/deskmat-leto.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "keyboard-logitech-k380s",
+      "title": "로지텍 K380S 키보드",
+      "price": 35600,
+      "reviews": 8068,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 숫자패드 없고 키 간격이 좁음 · 패스: 숫자 입력 많으면 풀배열",
+      "coupangUrl": "https://link.coupang.com/a/jH9uoPnodM",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/keyboard.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "webcam-logitech-c920",
+      "title": "로지텍 C920 웹캠",
+      "price": 142690,
+      "reviews": 712,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 모니터 위 거치라 각도 조절 폭이 제한됨 · 패스: 회의가 거의 없으면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jH9wvII80i",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/monitorstand-hp.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "footrest-fellowes",
+      "title": "펠로우즈 발 받침대",
+      "price": 18200,
+      "reviews": 37,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 책상 아래가 좁으면 발 뻗을 때 걸림 · 패스: 본체·서랍이 꽉 찬 책상",
+      "coupangUrl": "https://link.coupang.com/a/jH9yWvyW6M",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/seatcushion.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "headset-logitech-h390",
+      "title": "로지텍 H390 헤드셋",
+      "price": 38690,
+      "reviews": 195,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 유선이라 자리에서 움직이면 선이 걸림 · 패스: 무선 이어폰으로 회의가 충분하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jIb6dAeL24",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/earphone-xiaomi-clip.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "labelprinter-brother-ptp300bt",
+      "title": "브라더 PT-P300BT 라벨프린터",
+      "price": 79000,
+      "reviews": 854,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 라벨 테이프 소모품 비용이 계속 듦 · 패스: 손글씨 라벨로 충분하면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jIb7J5WV7k",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shelf.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "printer-canon-ts3490",
+      "title": "캐논 PIXMA TS3490 복합기",
+      "price": 84900,
+      "reviews": 2344,
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 잉크 비용과 노즐 막힘 관리가 필요 · 패스: 출력이 거의 없으면 편의점 출력이 쌈",
+      "coupangUrl": "https://link.coupang.com/a/jIcfwZWYiy",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shelf.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "shower-kometh",
+      "title": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입",
+      "price": 6290,
+      "reviews": 100,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 리뷰 100개·필터 소모품 교체 필요 · 패스: 필터 없는 샤워기 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtwKs67Ea",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shower.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "shelf-janbio",
+      "title": "잔비오 이동식 슬림 틈새 선반, 화이트",
+      "price": 10990,
+      "reviews": 1582,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 슬림 틈새형(폭 제한)·이동식 바퀴 · 패스: 넓은 수납장 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtxsUzdym",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/shelf.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "bathmat-natureliving",
+      "title": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P",
+      "price": 8910,
+      "reviews": 1988,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGFIDC4JmS",
+      "tossUrl": "https://toss.shopping/_m/LYom97dD",
+      "thumb": "https://harupick.github.io/img/bathmat-natureliving.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "multitap-sseazio",
+      "title": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 1p",
+      "price": 11500,
+      "reviews": 94817,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복",
+      "coupangUrl": "https://link.coupang.com/a/jGIrBwfopo",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/multitap-sseazio.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "toothbrush-utorex-utc83uv",
+      "title": "유토렉스 UV LED 칫솔 살균기 UTC-83UV 블랙 (스탠드·벽걸이)",
+      "price": 49900,
+      "reviews": 761,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 충전·청소 관리 필요, 살균 효과는 제품 표기 범위를 넘어 단정할 수 없음 · 패스: 칫솔을 자주 교체하고 통풍이 잘되면 필요성이 낮음",
+      "coupangUrl": "https://link.coupang.com/a/jGIHYoVVS0",
+      "tossUrl": "https://toss.shopping/_m/hSDbwVgD",
+      "thumb": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "dryer-panasonic-ehna0j",
+      "title": "파나소닉 헤어드라이어 EH-NA0J",
+      "price": 229000,
+      "reviews": 95,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 비싸고 본체가 커서 좁은 선반에 불편 · 패스: 짧은 머리면 기존 드라이어로 충분",
+      "coupangUrl": "https://link.coupang.com/a/jIk59KsPTM",
+      "tossUrl": "https://toss.shopping/_m/JVGnT48t",
+      "thumb": "https://harupick.github.io/img/shower.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "steamiron-tefal-dt2026",
+      "title": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "price": 41990,
+      "reviews": 899,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 물통이 작아 셔츠 몇 벌마다 물을 채워야 하고, 두꺼운 코트 주름은 여러 번 지나가야 함 · 패스: 정장·셔츠를 매일 각 잡아 다려야 하면 스탠드형이 나음",
+      "coupangUrl": "https://link.coupang.com/a/jIcstOFA5J",
+      "tossUrl": "https://toss.shopping/_m/VbQzJAO1",
+      "thumb": "https://harupick.github.io/img/steam.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "candle-comet",
+      "title": "코멧 캔들워머 + 캔들 + 할로겐전구 2P 세트",
+      "price": 20990,
+      "reviews": 3132,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: On/Off만·할로겐 전구 발열 · 패스: 밝기 조절·타이머 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jDmYuLVxhA",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/candle.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "moodlight-hp",
+      "title": "홈플래닛 충전식 LED 스탠드 무드등 + 리모컨 세트",
+      "price": 9890,
+      "reviews": 3500,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 충전식 내장 배터리·무드등 용도 · 패스: 밝은 책상 조명 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw4ZYDJkW",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/moodlight-hp.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "blanket-kurua",
+      "title": "KURUA 두툼포근 극세사 겨울 이불",
+      "price": 22100,
+      "reviews": 1529,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 겨울용 극세사(사계절 사용 어려움) · 패스: 사계절 이불 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw5CdBjlB",
+      "tossUrl": "https://toss.shopping/_m/18EQ2YA1",
+      "thumb": "https://harupick.github.io/img/blanket-kurua.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "lamp-homeplanet",
+      "title": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
+      "price": 23760,
+      "reviews": 20500,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 유선 플러그형·책상 전용 스탠드 · 패스: 무선·배터리 무드등 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKLGLl2K5",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/lamp-homeplanet.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "blanket-geumkkaebi",
+      "title": "금깨비 극세사 와플 무릎담요",
+      "price": 8250,
+      "reviews": 1589,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "camping",
+        "parents"
+      ],
+      "con": "단점: 무릎·어깨용 작은 크기(70×100cm) · 패스: 침대용 대형 담요 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1KXeT5CC",
+      "tossUrl": "https://toss.shopping/_m/ZDNJCB59",
+      "thumb": "https://harupick.github.io/img/blanket-geumkkaebi.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "sensorlight-hizn",
+      "title": "히즈엔 무선 충전식 동작 감지 센서등 자동인식 led 붙이는 조명, 웜옐로우, 1개",
+      "price": 8700,
+      "reviews": 8189,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 충전식이라 주기적 충전 필요·부착 면에 따라 접착력 차이 · 패스: 콘센트 상시 전원 조명 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1PmR9Gkm",
+      "tossUrl": "https://toss.shopping/_m/PSOCtjtp",
+      "thumb": "https://harupick.github.io/img/sensorlight-hizn.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "blackoutcurtain-onthefloor",
+      "title": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P",
+      "price": 27550,
+      "reviews": 698,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 커튼봉 별매·사이즈 옵션(140×170cm 등) 확인 필요 · 패스: 창문에 맞춘 맞춤 커튼 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1RfHvHwG",
+      "tossUrl": "https://toss.shopping/_m/HMpew6ej",
+      "thumb": "https://harupick.github.io/img/blackoutcurtain-onthefloor.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "bulb-philips-hue-white",
+      "title": "필립스 휴 화이트 전구 9W",
+      "price": 41700,
+      "reviews": 103,
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 앱·브리지 설정이 필요하고 일반 전구보다 비쌈 · 패스: 벽 스위치만으로 충분하면 일반 전구",
+      "coupangUrl": "https://link.coupang.com/a/jH9NpcGr2O",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/moodlight-hp.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "lantern-kometh",
+      "title": "코멧 걸어서 사용하는 충전식 LED 감성 캠핑 랜턴",
+      "price": 7990,
+      "reviews": 2663,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 충전식 소형(감성 조명 용도) · 패스: 대형·장시간 주광 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw6hnGI1Y",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/lantern-kometh.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "charger-sinjimoru",
+      "title": "신지모루 51W 퀄컴 듀얼포트 PPS PD 3.0 차량용 시거잭 초고속 충전기, CCR_1PD",
+      "price": 9900,
+      "reviews": 1391,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 시거잭 전용(차량에서만 사용) · 패스: 집·사무실 멀티 충전기 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw6U25cgS",
+      "tossUrl": "https://toss.shopping/_m/DgHmx5Nv",
+      "thumb": "https://harupick.github.io/img/charger-sinjimoru.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "airgun-freelabel",
+      "title": "프리라벨 무선 차량용 진공 청소기 에어건 LS-3000",
+      "price": 26900,
+      "reviews": 9483,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 흡입력은 본격 청소기 수준 아님 · 패스: 강력 진공·물걸레 청소 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKHrHuuHI",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/airgun-freelabel.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "campchair-comet",
+      "title": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 + 수납가방 2개",
+      "price": 27990,
+      "reviews": 13591,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 접었을 때 부피가 큼·무게감 있음 · 패스: 백패킹용 경량 의자 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKIBSh4km",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/campchair-comet.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "carmount-sinjimoru",
+      "title": "신지모루 25W Qi2.2 아이스쿨 초고속 펠티어 냉각 쿨링 M 에어쿨러 터보 맥세이프 차량용 무선충전 거치대, 블랙",
+      "price": 28900,
+      "reviews": 2485,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 맥세이프 호환 케이스·무선충전 지원 필요 · 패스: 맥세이프 미지원 폰·케이스 사용 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKJqbx4Hk",
+      "tossUrl": "https://toss.shopping/_m/TyjsyyO6",
+      "thumb": "https://harupick.github.io/img/carmount-sinjimoru.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "airpump-xiaomi-2",
+      "title": "샤오미 에어펌프 2",
+      "price": 39180,
+      "reviews": 55,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 소음이 크고 충전 상태를 미리 확인해야 함 · 패스: 차량 운행이 드물면 불필요",
+      "coupangUrl": "https://link.coupang.com/a/jH9QSFKLPV",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/carmount-sinjimoru.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "camptable-naturehike",
+      "title": "네이처하이크 접이식 테이블",
+      "price": 30000,
+      "reviews": 0,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 무거운 냄비를 올리면 흔들릴 수 있음 · 패스: 캠핑을 연 1회 이하로 가면 보관만 차지",
+      "coupangUrl": "https://link.coupang.com/a/jH9T95Cf6q",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/campchair-comet.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "cooler-coleman-28l",
+      "title": "콜맨 하드쿨러 28L",
+      "price": 79910,
+      "reviews": 84,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 부피가 커서 원룸 보관 공간을 많이 차지함 · 패스: 보관 공간 없으면 소프트쿨러",
+      "coupangUrl": "https://link.coupang.com/a/jH9V4haxK8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/campchair-comet.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "socks-duballo",
+      "title": "두발로 남성용 2중 파일 등산 양말 10켤레",
+      "price": 12900,
+      "reviews": 17977,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 두꺼운 파일(구두·실내화엔 부피) · 패스: 얇은 정장용 양말 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw81NxxJs",
+      "tossUrl": "https://toss.shopping/_m/ZGSi8csz",
+      "thumb": "https://harupick.github.io/img/socks-duballo.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "gloves-naesongpum",
+      "title": "내손품 naespor 스마트폰 터치 기모 방한장갑 2개",
+      "price": 5800,
+      "reviews": 204,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 리뷰 204개·터치 겸용 기모(방한 한계) · 패스: 방수·고방한 장갑 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw9F7wEzA",
+      "tossUrl": "https://toss.shopping/_m/XDM16oJ6",
+      "thumb": "https://harupick.github.io/img/gloves-naesongpum.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "balaclava-leolex",
+      "title": "레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 밀착형 후드 넥워머, 2개, 블랙",
+      "price": 15900,
+      "reviews": 1303,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 밀착형이라 안경 김서림·얼굴형 따라 압박감 · 패스: 넉넉한 목도리형 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKKbU6v0K",
+      "tossUrl": "https://toss.shopping/_m/j4GK5rjz",
+      "thumb": "https://harupick.github.io/img/balaclava-leolex.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "vest-topboy",
+      "title": "TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 (TC010)",
+      "price": 23700,
+      "reviews": 10257,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 얇은 충전재(한겨울 단독 착용 한계) · 패스: 두꺼운 방한 조끼 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKKRZaZVc",
+      "tossUrl": "https://toss.shopping/_m/5blCsh4t",
+      "thumb": "https://harupick.github.io/img/vest-topboy.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "inner-armodes-ar34",
+      "title": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
+      "price": 15930,
+      "reviews": 444,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 상의 단품 3매·하의 미포함 · 패스: 상하 세트 내복 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1R3rQ2TI",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/inner-armodes-ar34.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "muffler-withers",
+      "title": "위더스 플레인 체크 머플러 2종 세트",
+      "price": 4990,
+      "reviews": 746,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 얇은 플레인·체크 2종 구성·두께와 길이는 판매 페이지 확인 필요 · 패스: 도톰한 방한 목도리 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1Z5OkC2S",
+      "tossUrl": "https://toss.shopping/_m/T0xD4dtk",
+      "thumb": "https://harupick.github.io/img/muffler-withers.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "wipes-magicbright",
+      "title": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 80매 × 10개",
+      "price": 19900,
+      "reviews": 7621,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시",
+      "coupangUrl": "https://link.coupang.com/a/jGtv8LApuS",
+      "tossUrl": "https://toss.shopping/_m/7oJA7iR8",
+      "thumb": "https://harupick.github.io/img/wipes.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "detergent-touch",
+      "title": "터치 라이트 고농축 실내건조 세탁세제 에이프릴, 2.5L × 4개",
+      "price": 17860,
+      "reviews": 2306,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw2t6Okwe",
+      "tossUrl": "https://toss.shopping/_m/PHkR9Gzc",
+      "thumb": "https://harupick.github.io/img/detergent-touch.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "tissue-jalpul",
+      "title": "잘풀리는집 두툼이화장지 3겹 30m, 30롤",
+      "price": 14480,
+      "reviews": 2490,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw1CViesK",
+      "tossUrl": "https://toss.shopping/_m/3TPNCcGw",
+      "thumb": "https://harupick.github.io/img/tissue-jalpul.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "dishsoap-pongpong",
+      "title": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개",
+      "price": 5950,
+      "reviews": 75775,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 리필형(용기 별도)·민트향 호불호 · 패스: 무향·저자극 세제 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKMpS0wKW",
+      "tossUrl": "https://toss.shopping/_m/hH12bBO3",
+      "thumb": "https://harupick.github.io/img/dishsoap-pongpong.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "softener-downy",
+      "title": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+      "price": 22060,
+      "reviews": 60835,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKNhWaOoC",
+      "tossUrl": "https://toss.shopping/_m/PWTk0Rcf",
+      "thumb": "https://harupick.github.io/img/softener-downy.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "water-suksu",
+      "title": "석수 무라벨 생수 2L × 24개",
+      "price": 13520,
+      "reviews": 89354,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGxatMb1lk",
+      "tossUrl": "https://toss.shopping/_m/JELxmA63",
+      "thumb": "https://harupick.github.io/img/water-suksu.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "rice-hetbahn",
+      "title": "햇반 현미·흑미·보리 잡곡밥 210g × 24개",
+      "price": 26770,
+      "reviews": 104459,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGxa6lSjQG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/rice-hetbahn.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "nuts-ugorabbit",
+      "title": "우고래빗 밸런스 하루견과 20g × 100개",
+      "price": 52900,
+      "reviews": 3364,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 20g 소포장·100봉 5만원대 일괄 지출 · 패스: 소량 맛보기 선호 시",
+      "coupangUrl": "https://link.coupang.com/a/jGxbIRvn2W",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/nuts-ugorabbit.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "cupbap-ottogi",
+      "title": "오뚜기 컵밥 20% UP 계란국포함 인기 10종 1세트 (2.6kg)",
+      "price": 32680,
+      "reviews": 3191,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 10종 세트라 취향과 다른 맛이 섞일 수 있음 · 패스: 특정 맛만 골라 먹고 싶을 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKNZ64ks8",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/cupbap-ottogi.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "chicken-hatsal",
+      "title": "햇살닭 소스 통살 닭가슴살 맛보기 10종, 100g × 50개",
+      "price": 65900,
+      "reviews": 15607,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGKOWk6MJE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/chicken-hatsal.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "massager-zepa",
+      "title": "제스파 플러스 목어깨 등 허리 마사지기, ZP187",
+      "price": 39800,
+      "reviews": 18473,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "desk"
+      ],
+      "con": "단점: 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw3ncP6Ye",
+      "tossUrl": "https://toss.shopping/_m/bI0dXpVc",
+      "thumb": "https://harupick.github.io/img/massager-zepa.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "lactofit-plus",
+      "title": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p",
+      "price": 23520,
+      "reviews": 9449,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 200포 대량(매일 1포 200일 분량) · 패스: 소량 체험분만 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jGw37AyhJQ",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/lactofit-plus.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "bpmonitor-rosemax-mj701f",
+      "title": "[유준통상] 녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
+      "price": 33000,
+      "reviews": null,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음",
+      "coupangUrl": "https://link.coupang.com/a/jGIJ1ivUUS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/bpmonitor-rosemax-mj701f.jpg",
+      "checkedDate": "2026-12-22"
+    },
+    {
+      "id": "heater-lzen-lzhb100",
+      "title": "르젠 충전식 온수 찜질기, LZHB-100, GRAY",
+      "price": 25210,
+      "reviews": 5260,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 450W 충전식(10분 충전·약 2시간 사용)이라 하루 종일 켜 두기 어려움 · 패스: 즉시 켜서 오래 쓰는 전기찜질기 원할 시",
+      "coupangUrl": "https://link.coupang.com/a/jH1Xlbqgmq",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/heater-lzen-lzhb100.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "toothbrush-philips-hx4031",
+      "title": "필립스 소닉케어 3100 HX4031/21",
+      "price": 54900,
+      "reviews": 13341,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔",
+      "coupangUrl": "https://link.coupang.com/a/jH85NpjYDQ",
+      "tossUrl": "https://toss.shopping/_m/zSo8eUU7",
+      "thumb": "https://harupick.github.io/img/toothbrush-philips-hx4031.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "waterflosser-aquapick-aq207",
+      "title": "아쿠아픽 구강세정기 AQ-207",
+      "price": 64900,
+      "reviews": 578,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 좁은 세면대에서 물이 튀고 물통 세척 필요 · 패스: 교정·잇몸 치료 중이면 치과 확인 먼저",
+      "coupangUrl": "https://link.coupang.com/a/jH87TKRp80",
+      "tossUrl": "https://toss.shopping/_m/P3wYnm8e",
+      "thumb": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "toothbrush-oralb-pro1000",
+      "title": "오랄비 전동칫솔 Pro 1000",
+      "price": 49500,
+      "reviews": 4348,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [],
+      "con": "단점: 칫솔모 교체비와 진동 소음이 있음 · 패스: 조용한 음파식이 좋으면 다른 모델",
+      "coupangUrl": "https://link.coupang.com/a/jIcg5MSJau",
+      "tossUrl": "https://toss.shopping/_m/1D6Zb7V2",
+      "thumb": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "pantshanger-natureliving",
+      "title": "네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개",
+      "price": 8910,
+      "reviews": 53154,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 두꺼운 패딩·치마는 걸기 어려움 · 패스: 상의까지 한 번에 거는 옷걸이가 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jJEsGhFrOu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/pantshanger-natureliving.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "storagebox-comet-66l",
+      "title": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 6개",
+      "price": 37180,
+      "reviews": 18073,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 6개가 66L라 놓을 자리와 보관 부피가 큼 · 패스: 작은 옷장·좁은 수납공간이면",
+      "coupangUrl": "https://link.coupang.com/a/jJEtMe2sDI",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/storagebox-comet-66l.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "towel-softtouch-hotel",
+      "title": "소프트터치 프라임 호텔수건 180g 30수 면사, 진그레이, 10개",
+      "price": 26500,
+      "reviews": 6038,
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEuxekhKC",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/towel-softtouch-hotel.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "sleepingbag-vinson",
+      "title": "빈슨메시프 레아 머미형 캠핑 침낭, 그린, 4개",
+      "price": 63000,
+      "reviews": 7189,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 4개 묶음이라 1개만 필요해도 4개 구매 · 패스: 1인 캠핑·계절별 침낭을 따로 고르려면",
+      "coupangUrl": "https://link.coupang.com/a/jJEvmJyZTE",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/sleepingbag-vinson.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "firewood-comet",
+      "title": "코멧 3중 방습 국산 참나무 장작, 10kg, 1개",
+      "price": 10390,
+      "reviews": 25574,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping"
+      ],
+      "con": "단점: 10kg이라 무겁고 피우면 재·연기 정리가 필요 · 패스: 연기 없는 실내 난방을 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEv9KSILc",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/firewood-comet.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "coolbag-apdm",
+      "title": "에이피디엠 심플스타일 보냉백, 레드, 3개",
+      "price": 15360,
+      "reviews": 5266,
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "studio"
+      ],
+      "con": "단점: 3개 묶음이라 1개만 필요하면 남음 · 패스: 보냉 시간이 긴 쿨러백이 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jJEwVrFzyu",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/coolbag-apdm.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "muffler-susda",
+      "title": "수스다 베이직 파시미나 소프트 머플러",
+      "price": 5400,
+      "reviews": 2884,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 얇은 소재라 한겨울 방한은 부족할 수 있음 · 패스: 두꺼운 기모 머플러를 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJExGNyHTM",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/muffler-susda.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "neckwarmer-incon",
+      "title": "인콘트로 이중 후드 넥 워머, 블랙, 1개",
+      "price": 9900,
+      "reviews": 2441,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "camping",
+        "parents"
+      ],
+      "con": "단점: 후드형이라 모자·헬멧과 겹치면 답답할 수 있음 · 패스: 얇은 목만 감싸는 형태가 좋으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEyrtzQXY",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/neckwarmer-incon.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "gloves-zeco-zmg1605",
+      "title": "제코 파워터치 방한 장갑 ZMG1605, 네이비, 1개",
+      "price": 5930,
+      "reviews": 1397,
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 한 켤레 구성이라 여분이 필요하면 추가 구매 · 패스: 방수·고방한 기능이 필요하면",
+      "coupangUrl": "https://link.coupang.com/a/jJEzc4Whum",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/gloves-zeco-zmg1605.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "massager-hyuplus-c11",
+      "title": "휴플러스 프리미엄 커브건 C11 마사지기, CORDZERO-C11, 네이비",
+      "price": 85000,
+      "reviews": 1125,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "parents"
+      ],
+      "con": "단점: 무선 충전식이라 사용 시간 제한과 모터 소음이 있음 · 패스: 조용한 온열 마사지기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEA5DxX0S",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/massager-hyuplus-c11.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "mask-kleenex-kf80",
+      "title": "크리넥스 입체형 라이트핏 마스크 대형 KF80, 1개입, 40개, 블랙",
+      "price": 15950,
+      "reviews": 18022,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 1회용이라 40개를 다 쓰면 재구매 필요 · 패스: 세탁해서 다시 쓰는 마스크를 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJECP6I5FQ",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/mask-kleenex-kf80.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "vitc-chongkundang-1000",
+      "title": "종근당건강 프리미엄 비타C 1000플러스, 100정, 4개",
+      "price": 34740,
+      "reviews": 30023,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 총 400정 대용량이라 보관·소비 기간이 길어짐 · 패스: 짧게 체험할 소량 제품을 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEDBj4djw",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/vitc-chongkundang-1000.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "tissue-kleenex-deco",
+      "title": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
+      "price": 31900,
+      "reviews": 335619,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEEonmncG",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tissue-kleenex-deco.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "kitchentowel-comet-150",
+      "title": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 6개",
+      "price": 32480,
+      "reviews": 251513,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면",
+      "coupangUrl": "https://link.coupang.com/a/jJEFa7LmJo",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/kitchentowel-comet-150.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "drain-punklin-2l",
+      "title": "펑크린 배수구세정제, 2L, 6개",
+      "price": 21420,
+      "reviews": 113627,
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEFUgyffw",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/drain-punklin-2l.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "ramen-ottogi-jin",
+      "title": "오뚜기 진라면 매운맛 120g, 75개",
+      "price": 39400,
+      "reviews": 595235,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "camping"
+      ],
+      "con": "단점: 75개 대용량이라 보관 공간과 소비 기간이 길어짐 · 패스: 다양한 라면을 섞어 먹고 싶으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEGCobwUS",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/ramen-ottogi-jin.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "barleytea-haneul-15l",
+      "title": "하늘보리, 1.5L, 72개",
+      "price": 80730,
+      "reviews": 326790,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 72병이면 약 108L로 무겁고 보관 공간이 필요 · 패스: 소량씩 자주 사고 싶으면",
+      "coupangUrl": "https://link.coupang.com/a/jJEHnNT5Vs",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/barleytea-haneul-15l.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "milk-seoul-23l",
+      "title": "서울우유 1급A우유, 2.3L, 3개",
+      "price": 18710,
+      "reviews": 1707592,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 신선식품이라 냉장 보관·유통기한 확인이 필요하고 가격 변동 가능 · 패스: 자주 소량 구매하는 편이면",
+      "coupangUrl": "https://link.coupang.com/a/jJEI0yvPsO",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/milk-seoul-23l.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "speaker-pleigo-bs15",
+      "title": "PLEIGO LED 패브릭 블루투스 스피커, BS15, 블랙",
+      "price": 11200,
+      "reviews": 5208,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk",
+        "camping"
+      ],
+      "con": "단점: 소형 블루투스 스피커라 저음·최대 음량에 한계 · 패스: 큰 소리·고음질을 원하면",
+      "coupangUrl": "https://link.coupang.com/a/jJEJLq47J6",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/speaker-pleigo-bs15.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "watch-galaxy8-l330n",
+      "title": "삼성전자 갤럭시워치 8 SM-L330N, 실버, 44mm, 블루투스",
+      "price": 385580,
+      "reviews": 9520,
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "sit": [
+        "desk"
+      ],
+      "con": "단점: 블루투스 모델이라 스마트폰과 가까이 있어야 하고 앱 설정·충전이 필요 · 패스: 단독 통화가 필요하면 LTE 모델",
+      "coupangUrl": "https://link.coupang.com/a/jJEKumTBWC",
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/watch-galaxy8-l330n.jpg",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "info-heating",
+      "title": "겨울 난방비 줄이는 보일러 설정법 | 실내 20도 기준",
+      "price": null,
+      "reviews": null,
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "sit": [],
+      "con": null,
+      "coupangUrl": null,
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/heating.jpg",
+      "checkedDate": null
+    },
+    {
+      "id": "info-standby",
+      "title": "전기세 아끼는 대기전력 차단과 가전 사용 습관",
+      "price": null,
+      "reviews": null,
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "sit": [],
+      "con": null,
+      "coupangUrl": null,
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/standby.jpg",
+      "checkedDate": null
+    },
+    {
+      "id": "info-export",
+      "title": "12월 1∼20일 수출 789억 달러 역대 최대 vs 소매판매 -2.7%",
+      "price": null,
+      "reviews": null,
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "sit": [],
+      "con": null,
+      "coupangUrl": null,
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/export.jpg",
+      "checkedDate": null
+    },
+    {
+      "id": "info-tax",
+      "title": "연말정산 13월의 월급 — 12월 31일 전 필수 체크",
+      "price": null,
+      "reviews": null,
+      "cat": "info",
+      "catLabel": "절약·경제 정보",
+      "kind": "info",
+      "sit": [],
+      "con": null,
+      "coupangUrl": null,
+      "tossUrl": null,
+      "thumb": "https://harupick.github.io/img/tax.jpg",
+      "checkedDate": null
+    }
+  ]
+}

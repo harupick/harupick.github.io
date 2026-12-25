@@ -1,0 +1,606 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-24",
+  "category": {
+    "id": "health",
+    "label": "건강·영양제·마사지",
+    "num": "12",
+    "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
+    "rel": null,
+    "guide": [
+      "부위·용도 — 제스파 마사지기는 목·어깨·허리 부분용, 전신 안마의자와 구분.",
+      "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
+      "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
+    ],
+    "count": 10
+  },
+  "count": 10,
+  "order": [
+    "massager-zepa",
+    "lactofit-plus",
+    "bpmonitor-rosemax-mj701f",
+    "heater-lzen-lzhb100",
+    "toothbrush-philips-hx4031",
+    "waterflosser-aquapick-aq207",
+    "toothbrush-oralb-pro1000",
+    "massager-hyuplus-c11",
+    "mask-kleenex-kf80",
+    "vitc-chongkundang-1000"
+  ],
+  "items": [
+    {
+      "id": "massager-zepa",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "제스파 플러스 목어깨 등 허리 마사지기, ZP187",
+      "brand": "제스파",
+      "price": 39800,
+      "priceText": "39,800원~",
+      "unitPrice": null,
+      "reviews": 18473,
+      "fit": "부모님 선물이나 재택 피로 풀기용으로 리뷰 1.8만 개가 쌓인 스테디셀러.",
+      "con": "단점: 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시",
+      "link": "https://link.coupang.com/a/jGw3ncP6Ye",
+      "img": "img/massager-zepa.jpg",
+      "imgUrl": "https://harupick.github.io/img/massager-zepa.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "목·어깨·허리",
+        "온열"
+      ],
+      "band": "mid",
+      "search": "제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물",
+      "meta": "리뷰 18,473개 · 옵션 3종 · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "제스파 플러스 목어깨 등 허리 마사지기",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 1.8만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw3ncP6Ye",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/bI0dXpVc",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "나무팩토리 다기능 전동 마사지기 BH-0629"
+      },
+      "passTags": [],
+      "situations": [
+        "parents",
+        "desk"
+      ]
+    },
+    {
+      "id": "lactofit-plus",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p",
+      "brand": "종근당건강",
+      "price": 23520,
+      "priceText": "23,520원",
+      "unitPrice": "1포당 약 118원",
+      "reviews": 9449,
+      "fit": "매일 한 포씩 200일 분량. 유산균 입문용으로 가격 부담이 적어요.",
+      "con": "단점: 200포 대량(매일 1포 200일 분량) · 패스: 소량 체험분만 원할 시",
+      "link": "https://link.coupang.com/a/jGw37AyhJQ",
+      "img": "img/lactofit-plus.jpg",
+      "imgUrl": "https://harupick.github.io/img/lactofit-plus.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "200포",
+        "유산균"
+      ],
+      "band": "mid",
+      "search": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p 유산균",
+      "meta": "리뷰 9,449개 · 2g×200포 · 로켓배송 · 12/22 기준",
+      "imgAlt": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw37AyhJQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "bpmonitor-rosemax-mj701f",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "[유준통상] 녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
+      "brand": "녹십자 로즈맥스",
+      "price": 33000,
+      "priceText": "33,000원",
+      "unitPrice": "팔뚝형 · 커프 24~36cm · 120회 저장",
+      "reviews": null,
+      "fit": "집에서 팔뚝형으로 혈압을 재고 기록을 남기기 좋은 가정용 자동 전자 혈압계. 명절 부모님 선물 후보로 보는 제품이에요. 의료기기 허가 정보는 판매 페이지에서 확인하세요.",
+      "con": "단점: 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음",
+      "link": "https://link.coupang.com/a/jGIJ1ivUUS",
+      "img": "img/bpmonitor-rosemax-mj701f.jpg",
+      "imgUrl": "https://harupick.github.io/img/bpmonitor-rosemax-mj701f.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "팔뚝형",
+        "120회 저장",
+        "부정맥 측정",
+        "가정용"
+      ],
+      "band": "mid",
+      "search": "녹십자 로즈맥스 자동 전자 혈압계 MJ701f 가정용 팔뚝형 부모님 선물 혈압측정",
+      "meta": "팔뚝형 · 커프 24~36cm · 120회 저장 · 의료기기 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIJ1ivUUS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "heater-lzen-lzhb100",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "르젠 충전식 온수 찜질기, LZHB-100, GRAY",
+      "brand": "르젠",
+      "price": 25210,
+      "priceText": "25,210원",
+      "unitPrice": "450W 충전식 · 10분 충전 · 약 2시간 사용",
+      "reviews": 5260,
+      "fit": "전기 없이 물을 채워 충전한 뒤 허리·배·어깨에 붙이는 온수 찜질기. 콘센트 먼 곳에서 쓸 찜질팩이 필요할 때.",
+      "con": "단점: 450W 충전식(10분 충전·약 2시간 사용)이라 하루 종일 켜 두기 어려움 · 패스: 즉시 켜서 오래 쓰는 전기찜질기 원할 시",
+      "link": "https://link.coupang.com/a/jH1Xlbqgmq",
+      "img": "img/heater-lzen-lzhb100.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-lzen-lzhb100.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "충전식 온수팩",
+        "벨크로"
+      ],
+      "band": "mid",
+      "search": "르젠 충전식 온수 찜질기 LZHB-100 GRAY 온수팩 찜질기 어깨 허리 복부",
+      "meta": "리뷰 5,260개 · 450W 충전식 · 10분 충전·2시간 사용 · 로켓배송 · 12/23 기준",
+      "imgAlt": "르젠 충전식 온수 찜질기 LZHB-100",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH1Xlbqgmq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "parents"
+      ]
+    },
+    {
+      "id": "toothbrush-philips-hx4031",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "필립스 소닉케어 3100 HX4031/21",
+      "brand": "필립스",
+      "price": 54900,
+      "priceText": "54,900원",
+      "unitPrice": "압력 알림 · 강도 조절",
+      "reviews": 13341,
+      "fit": "전동칫솔 처음 쓰는 사람이 압력 알림 보며 익히기 좋아요.",
+      "con": "단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔",
+      "link": "https://link.coupang.com/a/jH85NpjYDQ",
+      "img": "img/toothbrush-philips-hx4031.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-philips-hx4031.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "전동칫솔",
+        "입문용"
+      ],
+      "band": "mid",
+      "search": "필립스 소닉케어 3100 HX4031/21",
+      "meta": "리뷰 13,341개 · 12/24 기준",
+      "imgAlt": "필립스 소닉케어 3100 HX4031/21",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH85NpjYDQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/zSo8eUU7",
+        "price": null,
+        "delivery": "모레 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "휴비딕 음파 전동 칫솔 HTB-W5"
+      },
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [],
+      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 13,341개 · 54,900원 — 기존 9,999 표기 정정"
+    },
+    {
+      "id": "waterflosser-aquapick-aq207",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "아쿠아픽 구강세정기 AQ-207",
+      "brand": "아쿠아픽",
+      "price": 64900,
+      "priceText": "64,900원",
+      "unitPrice": "코드리스 · 물통 분리",
+      "reviews": 578,
+      "fit": "치실 습관이 안 붙는 날 물줄기로 헹구기 좋아요.",
+      "con": "단점: 좁은 세면대에서 물이 튀고 물통 세척 필요 · 패스: 교정·잇몸 치료 중이면 치과 확인 먼저",
+      "link": "https://link.coupang.com/a/jH87TKRp80",
+      "img": "img/toothbrush-utorex-utc83uv.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "구강세정기",
+        "코드리스"
+      ],
+      "band": "mid",
+      "search": "아쿠아픽 구강세정기 AQ-207",
+      "meta": "리뷰 578개 · 12/23 기준",
+      "imgAlt": "아쿠아픽 구강세정기 AQ-207",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jH87TKRp80",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/P3wYnm8e",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "아쿠아픽 코드리스 구강세정기 AQ-205"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": []
+    },
+    {
+      "id": "toothbrush-oralb-pro1000",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "오랄비 전동칫솔 Pro 1000",
+      "brand": "오랄비",
+      "price": 49500,
+      "priceText": "49,500원",
+      "unitPrice": "회전식 · 압력 센서",
+      "reviews": 4348,
+      "fit": "회전식 전동칫솔을 처음 써보는 사람에게 익숙한 방식이에요.",
+      "con": "단점: 칫솔모 교체비와 진동 소음이 있음 · 패스: 조용한 음파식이 좋으면 다른 모델",
+      "link": "https://link.coupang.com/a/jIcg5MSJau",
+      "img": "img/toothbrush-utorex-utc83uv.jpg",
+      "imgUrl": "https://harupick.github.io/img/toothbrush-utorex-utc83uv.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "전동칫솔",
+        "회전식"
+      ],
+      "band": "mid",
+      "search": "오랄비 전동칫솔 Pro 1000",
+      "meta": "리뷰 4,348개 · 12/23 기준",
+      "imgAlt": "오랄비 전동칫솔 Pro 1000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcg5MSJau",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/1D6Zb7V2",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "name": "오랄비 전동칫솔 Pro1000 화이트"
+      },
+      "passTags": [
+        "consumables",
+        "noise"
+      ],
+      "situations": []
+    },
+    {
+      "id": "massager-hyuplus-c11",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "휴플러스 프리미엄 커브건 C11 마사지기, CORDZERO-C11, 네이비",
+      "brand": "휴플러스",
+      "price": 85000,
+      "priceText": "85,000원",
+      "unitPrice": "무선 커브건 · 네이비",
+      "reviews": 1125,
+      "fit": "손에 잡기 쉬운 커브형 무선 마사지기로, 목·어깨·허리를 집에서 풀 때 쓰기 좋아요.",
+      "con": "단점: 무선 충전식이라 사용 시간 제한과 모터 소음이 있음 · 패스: 조용한 온열 마사지기를 찾으면",
+      "link": "https://link.coupang.com/a/jJEA5DxX0S",
+      "img": "img/massager-hyuplus-c11.jpg",
+      "imgUrl": "https://harupick.github.io/img/massager-hyuplus-c11.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "무선 커브건",
+        "마사지기"
+      ],
+      "band": "mid",
+      "search": "휴플러스 프리미엄 커브건 C11 마사지기 CORDZERO-C11 네이비",
+      "meta": "리뷰 1,125개 · 로켓배송 · 12/24 기준",
+      "imgAlt": "휴플러스 프리미엄 커브건 C11 마사지기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEA5DxX0S",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "parents"
+      ]
+    },
+    {
+      "id": "mask-kleenex-kf80",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "크리넥스 입체형 라이트핏 마스크 대형 KF80, 1개입, 40개, 블랙",
+      "brand": "크리넥스",
+      "price": 15950,
+      "priceText": "15,950원",
+      "unitPrice": "1개당 약 399원",
+      "reviews": 18022,
+      "fit": "입체형 라이트핏 KF80 마스크 대형 40개입으로, 겨울철 외출·출퇴근용으로 챙기기 좋아요.",
+      "con": "단점: 1회용이라 40개를 다 쓰면 재구매 필요 · 패스: 세탁해서 다시 쓰는 마스크를 찾으면",
+      "link": "https://link.coupang.com/a/jJECP6I5FQ",
+      "img": "img/mask-kleenex-kf80.jpg",
+      "imgUrl": "https://harupick.github.io/img/mask-kleenex-kf80.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "KF80",
+        "40개입"
+      ],
+      "band": "low",
+      "search": "크리넥스 입체형 라이트핏 마스크 대형 KF80 블랙 40개",
+      "meta": "리뷰 18,022개 · 1개당 약 399원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "크리넥스 라이트핏 마스크 대형 KF80",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJECP6I5FQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ]
+    },
+    {
+      "id": "vitc-chongkundang-1000",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "종근당건강 프리미엄 비타C 1000플러스, 100정, 4개",
+      "brand": "종근당건강",
+      "price": 34740,
+      "priceText": "34,740원",
+      "unitPrice": "1정당 약 87원",
+      "reviews": 30023,
+      "fit": "비타C 1000플러스 100정 4개 묶음, 총 400정 대용량이에요.",
+      "con": "단점: 총 400정 대용량이라 보관·소비 기간이 길어짐 · 패스: 짧게 체험할 소량 제품을 찾으면",
+      "link": "https://link.coupang.com/a/jJEDBj4djw",
+      "img": "img/vitc-chongkundang-1000.jpg",
+      "imgUrl": "https://harupick.github.io/img/vitc-chongkundang-1000.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "400정 대용량",
+        "비타민C"
+      ],
+      "band": "mid",
+      "search": "종근당건강 프리미엄 비타C 1000플러스 100정 4개 비타민",
+      "meta": "리뷰 30,023개 · 1정당 약 87원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "종근당건강 프리미엄 비타C 1000플러스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEDBj4djw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents"
+      ]
+    }
+  ]
+}
