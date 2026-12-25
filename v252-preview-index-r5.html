@@ -4419,6 +4419,7 @@ html[data-theme="dark"] .site-head { background: rgba(14,14,16,.97); }
 
 
 
+
 /* ============================================================================
    v25.2 — 15초 자동 넘김 · 2px 진행 바 · 일시정지 · A|B VS 실사진 · 한줄 결론
            · 컴팩트 슬림화(PC 솔로 ~360-390px / 모바일 1화면) · A/B 배지 · 아쉬운 점 2줄
@@ -4463,6 +4464,8 @@ html[data-theme="dark"] .hero-pause:hover { background: #1E1E22; border-color: v
   .hero-pause:active { transform: translateY(-50%) scale(.94); }
 }
 @media (min-width: 960px) { .hero-pause { top: auto; bottom: 11px; right: 90px; } }
+
+.hero-slide { align-content: start; }
 
 /* 3) A|B 나란히 VS 실사진 (.hero-media.hero-vs) */
 .hero-media.hero-vs {
@@ -4586,7 +4589,7 @@ html[data-theme="dark"] .hero-pause:hover { background: #1E1E22; border-color: v
   .v13-showcase .hero-slide { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .v13-showcase .hero-copy,
   .v13-showcase.is-solo .hero-copy,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 8px 20px; gap: 4px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 6px 20px; gap: 3px; }
   .v13-showcase .hero-kicker,
   .v13-showcase.is-solo .hero-kicker,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-kicker { font-size: 9.5px; }
@@ -4663,6 +4666,24 @@ html.font-lg .hero-cons .hd-con { font-size: 12px; }
 @media (max-width: 768px) {
   .to-top { bottom: calc(78px + env(safe-area-inset-bottom)); right: 10px; }
   body.has-compare .to-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
+}
+
+/* 10) v25.2 높이 예약 — 61장 전수 실측 최대 자연높이 (CLS 0 · 들썩임 0) */
+@media (max-width: 520px) { #heroTrack { min-height: 704px; } html.font-lg #heroTrack { min-height: 792px; } }
+@media (min-width: 521px) and (max-width: 640px) { #heroTrack { min-height: 744px; } html.font-lg #heroTrack { min-height: 812px; } }
+@media (min-width: 641px) and (max-width: 759px) { #heroTrack { min-height: 764px; } html.font-lg #heroTrack { min-height: 858px; } }
+@media (min-width: 760px) and (max-width: 959px) { #heroTrack { min-height: 794px; } html.font-lg #heroTrack { min-height: 832px; } }
+@media (min-width: 960px) {
+  #heroTrack { min-height: 484px; }
+  html.font-lg #heroTrack { min-height: 700px; }
+  .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 330px; }
+  html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 334px; }
+}
+@media (min-width: 1100px) {
+  #heroTrack { min-height: 444px; }
+  html.font-lg #heroTrack { min-height: 556px; }
+  .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 330px; }
+  html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 334px; }
 }
 </style>
 </head>
