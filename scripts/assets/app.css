@@ -3951,6 +3951,7 @@ html[data-theme="dark"] .site-head { background: rgba(14,14,16,.97); }
 
 
 
+
 /* ============================================================================
    v25.2 — 15초 자동 넘김 · 2px 진행 바 · 일시정지 · A|B VS 실사진 · 한줄 결론
            · 컴팩트 슬림화(PC 솔로 ~360-390px / 모바일 1화면) · A/B 배지 · 아쉬운 점 2줄
@@ -4109,33 +4110,79 @@ html[data-theme="dark"] .hero-pause:hover { background: #1E1E22; border-color: v
   .hero-dots { padding: 4px 0 0; }
 }
 
-/* 8) PC(≥960) 컴팩트 슬림화 — 솔로 전체 높이 ~360-390px */
+/* 8) PC(≥960) 컴팩트 슬림화 — 솔로 #heroSection 전체 ~360-390px */
 @media (min-width: 960px) {
-  .v13-showcase .hero-copy { padding: 12px 20px 10px; gap: 5px; }
-  .v13-showcase .hero-kicker { font-size: 10px; }
-  .v13-showcase .hero h2 { font-size: 21px; line-height: 1.18; letter-spacing: -.04em; }
-  .v13-showcase .hero-verdict { font-size: 11.5px; padding: 3px 9px 3px 4px; }
-  .v13-showcase .hero-pros { padding: 5px 9px 6px; gap: 2px; }
-  .v13-showcase .hero-pros-badge { height: 18px; padding: 0 7px; font-size: 10px; }
-  .v13-showcase .hp-fit { font-size: 11.5px; line-height: 1.3; }
-  .v13-showcase .hero-compare.hero-diff { margin-top: 0; border-radius: 7px; }
-  .v13-showcase .hero-diff-row .hd-k { padding: 2px 7px; font-size: 9.5px; }
-  .v13-showcase .hero-diff-row .hd-cell { padding: 2px 8px; font-size: 10px; line-height: 1.36; }
-  .v13-showcase .hero-diff-row .hd-cell strong { font-size: 12px; }
-  .v13-showcase .hd-head .hd-cell { padding: 2px 8px; font-size: 9.5px; }
-  .v13-showcase .hd-win-tag { height: 14px; padding: 0 4px; font-size: 8px; margin-left: 3px; vertical-align: 1px; }
-  .v13-showcase .hero-cons { font-size: 10.5px; padding-top: 0; }
-  .v13-showcase .hero .btn-row { gap: 6px; margin-top: 0; }
-  .v13-showcase .hero .btn { min-height: 32px; font-size: 11px; }
-  .v13-showcase .hero-dots { padding: 4px 0 0; }
-  .v13-showcase .hero-media.hero-vs { padding: 40px 12px 12px; gap: 10px; }
-  /* 솔로(할인 카드 없음): 좌 비교 정보 50% · 우 A|B 사진 50% */
-  .v13-showcase.is-solo .hero-slide,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-slide { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hero-head { padding-bottom: 5px; }
+  .hero-head-title { font-size: 15px; }
+  #heroDots { min-height: 18px; }
+  .v13-showcase .hero-dots { padding: 2px 0 0; }
+  .v13-showcase .hero-slide { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .v13-showcase .hero-copy,
   .v13-showcase.is-solo .hero-copy,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 12px 24px 10px; }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-copy { padding: 8px 20px; gap: 4px; }
+  .v13-showcase .hero-kicker,
+  .v13-showcase.is-solo .hero-kicker,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-kicker { font-size: 9.5px; }
+  .v13-showcase .hero h2,
+  .v13-showcase.is-solo .hero h2,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero h2 { font-size: 19px; line-height: 1.16; letter-spacing: -.04em; }
+  .v13-showcase .hero-verdict,
+  .v13-showcase.is-solo .hero-verdict,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-verdict { font-size: 11px; padding: 2px 8px 2px 4px; }
+  .v13-showcase .hero-verdict .hv-k { height: 16px; padding: 0 5px; font-size: 9.5px; }
+  .v13-showcase .hero-pros,
+  .v13-showcase.is-solo .hero-pros,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros { padding: 4px 8px; gap: 2px; border-radius: 8px; }
+  .v13-showcase .hero-pros-badge,
+  .v13-showcase.is-solo .hero-pros-badge,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros-badge { height: 16px; padding: 0 6px; font-size: 9.5px; }
+  .v13-showcase .hero-pros .hp-side,
+  .v13-showcase.is-solo .hero-pros .hp-side,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-pros .hp-side { width: 18px; height: 18px; font-size: 10px; border-radius: 5px; }
+  .v13-showcase .hp-fit,
+  .v13-showcase.is-solo .hp-fit,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hp-fit { font-size: 11px; line-height: 1.28; }
+  .v13-showcase .hero-compare.hero-diff,
+  .v13-showcase.is-solo .hero-compare.hero-diff,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-compare.hero-diff { margin-top: 0; border-radius: 7px; }
+  .v13-showcase .hero-diff-row .hd-k,
+  .v13-showcase.is-solo .hero-diff-row .hd-k,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-k { padding: 1px 6px; font-size: 9px; }
+  .v13-showcase .hero-diff-row .hd-cell,
+  .v13-showcase.is-solo .hero-diff-row .hd-cell,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell { padding: 1px 7px; font-size: 9.5px; line-height: 1.3; }
+  .v13-showcase .hero-diff-row .hd-cell strong,
+  .v13-showcase.is-solo .hero-diff-row .hd-cell strong,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-diff-row .hd-cell strong { font-size: 11.5px; }
+  .v13-showcase .hd-head .hd-cell,
+  .v13-showcase.is-solo .hd-head .hd-cell,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hd-head .hd-cell { padding: 1px 7px; font-size: 9px; }
+  .v13-showcase .hd-win-tag,
+  .v13-showcase.is-solo .hd-win-tag,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hd-win-tag { height: 13px; padding: 0 4px; font-size: 7.5px; margin-left: 3px; vertical-align: 1px; }
+  .v13-showcase .hero-cons,
+  .v13-showcase.is-solo .hero-cons,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons { font-size: 10px; padding-top: 0; }
+  .v13-showcase .hero-cons .hd-con,
+  .v13-showcase.is-solo .hero-cons .hd-con,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons .hd-con { font-size: 10px; line-height: 1.3; }
+  .v13-showcase .hero-cons .hc-k,
+  .v13-showcase.is-solo .hero-cons .hc-k,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons .hc-k { height: 15px; padding: 0 4px; font-size: 9px; }
+  .v13-showcase .hero-cons .hc-side,
+  .v13-showcase.is-solo .hero-cons .hc-side,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-cons .hc-side { width: 13px; height: 13px; font-size: 8px; margin-top: 2px; }
+  .v13-showcase .hero .btn-row,
   .v13-showcase.is-solo .hero .btn-row,
-  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn-row { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; margin-top: 0; }
+  .v13-showcase .hero .btn,
+  .v13-showcase.is-solo .hero .btn,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn { min-height: 28px; font-size: 10.5px; padding: 0 5px; border-radius: 8px; }
+  .v13-showcase .hero-media.hero-vs,
+  .v13-showcase.is-solo .hero-media.hero-vs,
+  .v13-showcase:has(> #v12DealCard[hidden]) .hero-media.hero-vs { padding: 36px 12px 12px; gap: 10px; }
+  .v13-showcase .hero-vs-cap { padding: 3px 2px 4px; margin-top: 3px; }
+  .v13-showcase .vs-side { width: 15px; height: 15px; font-size: 9px; }
 }
 
 /* 글자 크게 모드 보정 */
