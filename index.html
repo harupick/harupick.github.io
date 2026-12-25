@@ -27,6 +27,18 @@
 <link rel="alternate" hreflang="x-default" href="https://harupick.github.io/">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#141414">
+<script>
+(function(){
+  /* v17: 라이트/다크 테마 초기 적용 — localStorage.hp_theme === "dark" 이면 즉시 data-theme 부여 (흰 화면 번쩍임 0) */
+  try {
+    if(localStorage.getItem("hp_theme") === "dark"){
+      document.documentElement.setAttribute("data-theme", "dark");
+      var tm = document.querySelector('meta[name=theme-color]');
+      if(tm) tm.setAttribute("content", "#0E0E10");
+    }
+  } catch(e){}
+})();
+</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="하루픽">
@@ -6854,20 +6866,8 @@
     .cat-nav { justify-content: space-between; gap: 0; overflow-x: visible; padding-left: 2px; padding-right: 2px; margin-left: 0; margin-right: 0; }
   }
 
-  /* ============ v10: 초심플 홈 (헤더 꿀팁 노트 · 단일 버튼 · 베스트 탭) ============ */
-  .head-guide {
-    display: inline-flex; align-items: center; justify-content: center; height: 30px; padding: 0 11px;
-    border-radius: 4px; border: 1px solid var(--ink); background: #fff; color: var(--ink);
-    font-size: 11.5px; font-weight: 700; letter-spacing: -.02em; text-decoration: none;
-    white-space: nowrap; flex-shrink: 0; transition: background .15s, color .15s, border-color .15s;
-  }
-  .head-guide:hover { background: var(--ink); color: #fff; }
-  @media (max-width: 520px) {
-    .head-guide { height: 32px; padding: 0 9px; font-size: 11px; }
-  }
-  @media (max-width: 380px) {
-    .head-guide { padding: 0 8px; }
-  }
+  /* ============ v10: 초심플 홈 (헤더 다크모드 버튼 · 단일 버튼 · 베스트 탭) ============ */
+  /* v17: 헤더 .head-guide(꿀팁 노트)는 cat-nav 우측 .cat-guide 로 이동 — 스타일은 v17 블록에서 정의 */
 
   /* home-mode: 홈에서는 초심플 본문·법정 고지·푸터만 (필터바·선반·채널·앱바 숨김) */
   body.home-mode #filterBar,
@@ -7312,6 +7312,332 @@
     .v13-top10 .v12-rank-rev { font-size: 10px; }
   }
 
+  /* ==========================================================================
+     v17 — 한글 히어로 · 라이트/다크 테마 · 헤더 다크모드 버튼 · cat-nav 꿀팁 노트 · 3초 맞춤 픽 체험 모달
+     (외부 라이브러리 0 · 지어낸 데이터 0 · 기본 라이트 100% 보존)
+     ========================================================================== */
+
+  /* 1) 헤더 라이트/다크 원탭 버튼 (#headerThemeBtn) — 예전 꿀팁 노트 자리(찜 버튼 왼쪽) */
+  .head-theme {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 32px; height: 30px; padding: 0; flex: 0 0 auto;
+    border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--ink);
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .head-theme:hover { border-color: var(--ink); }
+  .head-theme:active { transform: scale(.96); }
+  .head-theme .ht-ico { width: 16px; height: 16px; display: block; }
+  .head-theme .ht-sun { display: none; }
+  html[data-theme="dark"] .head-theme .ht-moon { display: none; }
+  html[data-theme="dark"] .head-theme .ht-sun { display: block; }
+  @media (max-width: 560px) { .head-theme { width: 30px; height: 30px; } }
+
+  /* 2) cat-nav 우측 꿀팁 노트 (추천순 바로 아래 줄 · 모바일 좌 전체 메뉴 / 우 꿀팁 노트) */
+  .cat-guide {
+    margin-left: auto; align-self: center; flex: 0 0 auto;
+    display: inline-flex; align-items: center; justify-content: center;
+    height: 28px; padding: 0 10px; border: 1px solid var(--ink); border-radius: 999px;
+    background: transparent; color: var(--ink);
+    font-size: 11.5px; font-weight: 700; letter-spacing: -.02em; text-decoration: none; white-space: nowrap;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .cat-guide:hover { background: var(--ink); color: #fff; }
+  html[data-theme="dark"] .cat-guide:hover { color: #0E0E10; }
+  @media (max-width: 560px) {
+    .cat-guide { height: 30px; padding: 0 10px; font-size: 11.5px; }
+  }
+  @media (max-width: 380px) { .cat-guide { padding: 0 8px; font-size: 11px; } }
+
+  /* 3) 히어로 한글 카피 (#homeView .v12-title) — 모바일 2줄(.v12-title-br) / 데스크톱 1줄 */
+  .v13-hero-band .v12-title { letter-spacing: -.03em; }
+  @media (max-width: 640px) {
+    .v13-hero-band .v12-title { font-size: 29px; letter-spacing: -.03em; line-height: 1.2; }
+  }
+
+  /* 4) 네이티브 다크모드 — html[data-theme="dark"] (기본 라이트 100% 보존 · localStorage.hp_theme) */
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --canvas: #0E0E10;
+    --surface: #161618;
+    --surface-soft: #1E1E22;
+    --ink: #F5F5F7;
+    --ink-2: #D6D6DC;
+    --sub: #A1A1AA;
+    --muted: #7E7E88;
+    --line: #2A2A30;
+    --line-strong: #3A3A42;
+    --accent: #7AA2F7;
+    --accent-ink: #93C5FD;
+    --accent-soft: #18233A;
+    --green: #5FBF8F;
+    --green-soft: #13241C;
+    --rose: #E08585;
+    --rose-soft: #2A1717;
+    --shadow-sm: none;
+    --shadow-md: 0 10px 28px rgba(0,0,0,.45);
+    --shadow-lg: 0 24px 56px rgba(0,0,0,.6);
+  }
+  html[data-theme="dark"], html[data-theme="dark"] body { background: #0E0E10; color: var(--ink); }
+  html[data-theme="dark"] .site-head { background: rgba(14,14,16,.97); }
+  html[data-theme="dark"] #mobileBottomNav { background: rgba(14,14,16,.97); border-top-color: #2A2A30; }
+  html[data-theme="dark"] .mbn-item.active { color: #F5F5F7; }
+  html[data-theme="dark"] .top-disclosure { background: #161618; color: var(--sub); }
+
+  /* 입력·셀렉트·칩·카드 표면 (흰색 고정 → 딥 차콜) */
+  html[data-theme="dark"] .lang-switch,
+  html[data-theme="dark"] .saved-pill,
+  html[data-theme="dark"] .head-theme,
+  html[data-theme="dark"] .hero-close,
+  html[data-theme="dark"] .hero-arrow,
+  html[data-theme="dark"] .hero-badge,
+  html[data-theme="dark"] .v12-chip,
+  html[data-theme="dark"] .v13-hero-band .v12-chip,
+  html[data-theme="dark"] .v12-all-btn,
+  html[data-theme="dark"] .v13-hero-band .v12-actions .v12-all-btn,
+  html[data-theme="dark"] .chip,
+  html[data-theme="dark"] .fchip,
+  html[data-theme="dark"] .cat-tile,
+  html[data-theme="dark"] .btn,
+  html[data-theme="dark"] .store-btn,
+  html[data-theme="dark"] .finder-toggle,
+  html[data-theme="dark"] .fr-card,
+  html[data-theme="dark"] .fr-reset,
+  html[data-theme="dark"] .rs-chip,
+  html[data-theme="dark"] .rs-clear,
+  html[data-theme="dark"] .rel-chip,
+  html[data-theme="dark"] .foot-viewmode,
+  html[data-theme="dark"] .modal-close,
+  html[data-theme="dark"] .dm-save,
+  html[data-theme="dark"] .dm-share,
+  html[data-theme="dark"] .cmp-add,
+  html[data-theme="dark"] .cmp-link.ghost,
+  html[data-theme="dark"] .cmp-copy,
+  html[data-theme="dark"] .ob-chip,
+  html[data-theme="dark"] .ob-prev,
+  html[data-theme="dark"] .f-opt,
+  html[data-theme="dark"] .qs-kw,
+  html[data-theme="dark"] .qs-input,
+  html[data-theme="dark"] .qs-recent-chip,
+  html[data-theme="dark"] .qs-fchip,
+  html[data-theme="dark"] .p-pill,
+  html[data-theme="dark"] .p-pill.q-rank-delta,
+  html[data-theme="dark"] .rank-badge,
+  html[data-theme="dark"] .heart,
+  html[data-theme="dark"] .hc-item,
+  html[data-theme="dark"] .tool-dock,
+  html[data-theme="dark"] .dock-btn,
+  html[data-theme="dark"] .search-input,
+  html[data-theme="dark"] .sort-sel,
+  html[data-theme="dark"] #searchSuggest,
+  html[data-theme="dark"] .ss-item,
+  html[data-theme="dark"] .ss-thumb,
+  html[data-theme="dark"] .to-top {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+  html[data-theme="dark"] .v12-home.v13-hero-band { background: #141416; border-color: #2A2A30; }
+  html[data-theme="dark"] .search-input,
+  html[data-theme="dark"] .sort-sel,
+  html[data-theme="dark"] .qs-input,
+  html[data-theme="dark"] .qs-kw,
+  html[data-theme="dark"] .head-theme,
+  html[data-theme="dark"] .to-top,
+  html[data-theme="dark"] .modal-close {
+    background: #1E1E22; border-color: var(--line-strong);
+  }
+  html[data-theme="dark"] .search-input:focus { background: #1E1E22; border-color: var(--ink); }
+  html[data-theme="dark"] .search-clear { background: #2A2A30; color: var(--ink); }
+  html[data-theme="dark"] .search-clear:hover { background: #3A3A42; }
+  html[data-theme="dark"] .qs-input { border-color: var(--line-strong); }
+  html[data-theme="dark"] .qs-input:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(122,162,247,.18); }
+  html[data-theme="dark"] .qs-fchip:hover { border-color: var(--ink); }
+  html[data-theme="dark"] .p-pill { border-color: var(--line-strong); }
+  html[data-theme="dark"] .heart, html[data-theme="dark"] .hero-arrow, html[data-theme="dark"] .hero-badge { background: rgba(22,22,24,.92); }
+  html[data-theme="dark"] .hero-arrow:hover { background: #1E1E22; border-color: var(--ink); }
+  html[data-theme="dark"] .to-top { box-shadow: 0 4px 12px rgba(0,0,0,.4); }
+  html[data-theme="dark"] .modal-backdrop { background: rgba(0,0,0,.62); }
+  html[data-theme="dark"] .toast { background: #2A2A30; color: #F5F5F7; }
+  html[data-theme="dark"] .compare-bar { background: rgba(10,10,12,.97); }
+  html[data-theme="dark"] .cb-go { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .cb-go:hover { background: #D6D6DC; }
+  html[data-theme="dark"] .toast { border: 1px solid var(--line-strong); }
+
+  /* 이미지 썸네일 타일 */
+  html[data-theme="dark"] .hero-media,
+  html[data-theme="dark"] .p-thumb,
+  html[data-theme="dark"] .dm-media,
+  html[data-theme="dark"] .cmp-prod img,
+  html[data-theme="dark"] .qs-thumb,
+  html[data-theme="dark"] .fr-top img,
+  html[data-theme="dark"] .rs-chip img,
+  html[data-theme="dark"] .cat-tile img,
+  html[data-theme="dark"] .v12-deal-media,
+  html[data-theme="dark"] .v12-rank-thumb,
+  html[data-theme="dark"] .fty-card-thumb {
+    background: #1B1B1F;
+  }
+
+  /* 단점(패스) 브라운 박스 · 추천 그린 */
+  html[data-theme="dark"] .p-con,
+  html[data-theme="dark"] .dm-con {
+    background: #201A12; border-color: #3A2E1E; color: #E5B98A;
+  }
+  html[data-theme="dark"] .dm-con-line + .dm-con-line { border-top-color: #3A2E1E; }
+  html[data-theme="dark"] .dm-pill.pass, html[data-theme="dark"] .dm-pill.weak,
+  html[data-theme="dark"] .dm-con-weak .dm-pill-txt,
+  html[data-theme="dark"] .hero-pill.pass,
+  html[data-theme="dark"] .qs-item-con,
+  html[data-theme="dark"] .cmp-con,
+  html[data-theme="dark"] .fr-con,
+  html[data-theme="dark"] .p-trend.up { color: #E5B98A; }
+  html[data-theme="dark"] .p-award.rev { color: #E5B98A; background: #241C12; border-color: #3B2E1C; }
+  html[data-theme="dark"] .p-award.price { color: #8FD3B0; border-color: #2E4D3E; }
+  html[data-theme="dark"] .hero-pill.rec, html[data-theme="dark"] .dm-pill.rec { color: var(--green); }
+
+  /* 고정 다크/화이트 반전 요소 (배경 var(--ink) → 밝아진 배경 + 짙은 글자) */
+  html[data-theme="dark"] .btn.primary { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .btn.primary:hover { background: #D6D6DC; border-color: #D6D6DC; color: #0E0E10; }
+  html[data-theme="dark"] .chip.active { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .chip.active .chip-n { color: #0E0E10; opacity: .7; }
+  html[data-theme="dark"] .fchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .f-opt.active { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .p-pill.hot, html[data-theme="dark"] .p-pill.pick { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .p-pill.info { background: #2F6B4F; border-color: #2F6B4F; color: #fff; }
+  html[data-theme="dark"] .p-pill.newhot { background: #A94848; border-color: #A94848; color: #fff; }
+  html[data-theme="dark"] .heart.saved { background: #B95050; border-color: #B95050; color: #fff; }
+  html[data-theme="dark"] .rank-badge.top1 { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .cat-all { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .cat-all:hover { background: #D6D6DC; }
+  html[data-theme="dark"] .ob-action { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .ob-action:hover { background: #D6D6DC; color: #0E0E10; }
+  html[data-theme="dark"] .ob-next { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .ob-next:hover { background: #D6D6DC; }
+  html[data-theme="dark"] .v12-actions .guide-start { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .v12-actions .guide-start:hover { background: #D6D6DC; border-color: #D6D6DC; color: #0E0E10; }
+  html[data-theme="dark"] .v12-actions .guide-start .gs-sub { color: rgba(14,14,16,.68); }
+  html[data-theme="dark"] .v12-actions .guide-start:hover .gs-sub { color: rgba(14,14,16,.82); }
+  html[data-theme="dark"] .empty button { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .store-badge { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .cmp-link { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .cmp-badge.shared, html[data-theme="dark"] .cmp-badge.example { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .qs-fchip.active { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .qs-badge.is-deal { background: var(--ink); border-color: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .v12-rank-delta.is-new { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .p-pill.q-rank-delta.is-new { border-color: var(--ink); background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .foot-viewmode:hover { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .see-all:hover { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .v12-deal-badge { background: var(--accent-ink); color: #0E0E10; }
+  html[data-theme="dark"] .calc-go { background: var(--ink); color: #0E0E10; }
+  html[data-theme="dark"] .calc-go:hover { background: #D6D6DC; }
+  html[data-theme="dark"] .c-dot { background: #3A3A42; }
+  html[data-theme="dark"] .c-dot:hover { background-color: #5A5A64; }
+  html[data-theme="dark"] .c-dot.active { background-color: var(--ink); }
+  html[data-theme="dark"] .v15-live-dot { background: #7AA2F7; box-shadow: 0 0 0 3px rgba(122,162,247,.16); }
+  html[data-theme="dark"] .channels { background: #161618; border: 1px solid var(--line); }
+  html[data-theme="dark"] .channels p { color: #A1A1AA; }
+  html[data-theme="dark"] .channels .btn.primary { background: #fff; border-color: #fff; color: #0E0E10; }
+  html[data-theme="dark"] .channels .btn.primary:hover { background: #E4E4E8; }
+  html[data-theme="dark"] .promo-winter { background: #161618 !important; border-color: #2A2A30 !important; color: #F5F5F7 !important; }
+  html[data-theme="dark"] .promo-winter .promo-title { color: #F5F5F7; }
+  html[data-theme="dark"] .promo-winter .promo-desc { color: #A1A1AA !important; }
+  html[data-theme="dark"] .foot-tile { border-color: var(--line); }
+  html[data-theme="dark"] .foot-tile:hover { border-color: var(--ink); }
+  html[data-theme="dark"] .foot-tile:hover .ft-arrow { color: var(--ink); }
+  html[data-theme="dark"] .disclosure, html[data-theme="dark"] .disclosure-title, html[data-theme="dark"] .disclosure strong { color: #A1A1AA; }
+  html[data-theme="dark"] .p-card:hover { border-color: var(--ink); box-shadow: none; }
+  html[data-theme="dark"] .v12-rank:hover { border-color: var(--ink); box-shadow: none; }
+  html[data-theme="dark"] .qs-item:hover, html[data-theme="dark"] .qs-item:focus-visible,
+  html[data-theme="dark"] .menu-row:hover, html[data-theme="dark"] .menu-tool:hover,
+  html[data-theme="dark"] .cat-sit:hover, html[data-theme="dark"] .cat-item:hover { background: var(--canvas); }
+  html[data-theme="dark"] .app-banner, html[data-theme="dark"] .cb-thumbs img, html[data-theme="dark"] .cb-more { border-color: #2A2A30; }
+  html[data-theme="dark"] .cmp-total { border-color: #2E4D3E; }
+  html[data-theme="dark"] .cmp-total-main b { color: var(--green); }
+  html[data-theme="dark"] .p-unit { border-color: var(--line-strong); }
+  html[data-theme="dark"] .dm-save.saved { border-color: var(--rose); background: var(--rose-soft); color: var(--rose); }
+  html[data-theme="dark"] .saved-pill.has-saved { border-color: var(--rose); background: var(--rose-soft); color: var(--rose); }
+
+  /* 5) 3초 맞춤 픽 체험 모달 (#finderTryModal) — 실제 217종 실시간 필터 */
+  .fty-sheet { max-width: 620px; padding: 0; display: flex; flex-direction: column; max-height: 92vh; overflow: hidden; }
+  .fty-head { padding: 20px 56px 13px 20px; border-bottom: 1px solid var(--line); background: var(--surface); }
+  .fty-kicker { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: var(--accent-ink); }
+  .fty-title { margin: 3px 0 0; font-size: 21px; font-weight: 800; letter-spacing: -.035em; color: var(--ink); }
+  .fty-sub { margin: 5px 0 0; font-size: 12px; line-height: 1.55; color: var(--sub); }
+  .fty-bars { display: flex; gap: 4px; margin-top: 12px; }
+  .fty-bars i { flex: 1 1 0; height: 3px; border-radius: 2px; background: var(--line); }
+  .fty-bars i.on { background: var(--ink); }
+  .fty-body { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 15px 20px 20px; }
+  .fty-step { display: none; }
+  .fty-step.active { display: block; }
+  .fty-q { display: flex; align-items: baseline; gap: 8px; margin: 0 0 12px; font-size: 16px; font-weight: 800; letter-spacing: -.03em; line-height: 1.35; color: var(--ink); }
+  .fty-q .fty-num { flex: 0 0 auto; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+  .fty-q small { font-size: 11.5px; font-weight: 600; color: var(--sub); letter-spacing: -.01em; }
+  .fty-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .fty-opt { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 58px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); font-family: inherit; text-align: left; cursor: pointer; transition: border-color .15s, background .15s, color .15s, transform .06s; }
+  .fty-opt:hover { border-color: var(--ink); }
+  .fty-opt:active { transform: scale(.985); }
+  .fty-opt-wide { grid-column: 1 / -1; min-height: 50px; flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; }
+  .fty-opt-name { font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; line-height: 1.3; color: var(--ink); }
+  .fty-opt-sub { font-size: 11px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; }
+  .fty-opt[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); }
+  .fty-opt[aria-pressed="true"] .fty-opt-name { color: #fff; }
+  .fty-opt[aria-pressed="true"] .fty-opt-sub { color: rgba(255,255,255,.72); }
+  html[data-theme="dark"] .fty-opt[aria-pressed="true"] .fty-opt-name { color: #0E0E10; }
+  html[data-theme="dark"] .fty-opt[aria-pressed="true"] .fty-opt-sub { color: rgba(14,14,16,.68); }
+  .fty-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 14px; }
+  .fty-back { height: 42px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--sub); font-family: inherit; font-size: 12.5px; font-weight: 700; }
+  .fty-back:hover { border-color: var(--ink); color: var(--ink); }
+  .fty-next { height: 42px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 8px; background: var(--ink); color: #fff; font-family: inherit; font-size: 12.5px; font-weight: 800; }
+  html[data-theme="dark"] .fty-next { color: #0E0E10; }
+  .fty-next:hover { opacity: .9; }
+  .fty-result-note { margin: 0 0 10px; font-size: 12px; line-height: 1.55; color: var(--sub); }
+  .fty-result-note b { color: var(--ink); font-weight: 800; }
+  .fty-results { display: flex; flex-direction: column; gap: 8px; }
+  .fty-card { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 12px; align-items: start; width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font-family: inherit; text-align: left; cursor: pointer; transition: border-color .15s, background .15s; }
+  .fty-card:hover { border-color: var(--ink); }
+  .fty-card:active { transform: scale(.995); }
+  .fty-card-thumb { position: relative; display: block; width: 74px; height: 74px; border-radius: 9px; overflow: hidden; background: #F2F2EF; }
+  .fty-card-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fty-rank { position: absolute; left: 5px; top: 5px; display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 5px; background: var(--ink); color: #0E0E10; font-size: 11px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+  .fty-card-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .fty-card-name { font-size: 13.5px; font-weight: 800; letter-spacing: -.025em; line-height: 1.36; color: var(--ink); overflow-wrap: anywhere; }
+  .fty-card-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 7px; }
+  .fty-card-price b { font-size: 16px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .fty-card-rev { font-size: 11px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .fty-card-flag { display: inline-flex; align-items: center; height: 18px; padding: 0 6px; border-radius: 4px; background: var(--accent-soft); color: var(--accent-ink); font-size: 10px; font-weight: 800; white-space: nowrap; }
+  .fty-card-line { display: block; margin: 1px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--sub); overflow-wrap: anywhere; }
+  .fty-card-line b { display: inline-block; margin-right: 5px; padding: 1px 5px; border-radius: 3px; font-size: 10px; font-weight: 800; letter-spacing: .01em; vertical-align: 1px; }
+  .fty-reason b { background: var(--accent-soft); color: var(--accent-ink); }
+  .fty-weak b { background: #FAF6EE; color: #7A4A1E; border: 1px solid #EFE6D6; }
+  html[data-theme="dark"] .fty-weak b { background: #201A12; color: #E5B98A; border-color: #3A2E1E; }
+  .fty-weak { color: #7A4A1E; }
+  html[data-theme="dark"] .fty-weak { color: #E5B98A; }
+  .fty-result-actions { display: flex; flex-direction: column; gap: 7px; margin-top: 14px; }
+  .fty-all-link { height: 46px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 8px; background: var(--ink); color: #fff; font-family: inherit; font-size: 13px; font-weight: 800; letter-spacing: -.02em; }
+  html[data-theme="dark"] .fty-all-link { color: #0E0E10; }
+  .fty-all-link:hover { opacity: .9; }
+  .fty-all-link[hidden] { display: none; }
+  .fty-retry { height: 42px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--sub); font-family: inherit; font-size: 12.5px; font-weight: 700; }
+  .fty-retry:hover { border-color: var(--ink); color: var(--ink); }
+  @media (max-width: 380px) {
+    .fty-head { padding: 16px 50px 11px 14px; }
+    .fty-body { padding: 13px 14px 16px; }
+    .fty-opt { padding: 10px 11px; }
+    .fty-opt-name { font-size: 13px; }
+    .fty-card { grid-template-columns: 64px minmax(0, 1fr); gap: 10px; padding: 10px; }
+    .fty-card-thumb { width: 64px; height: 64px; }
+  }
+
+  /* 6) 전체 메뉴 화면 테마 2칸 세그먼트 토글 (라이트 | 다크) */
+  .menu-theme-row { cursor: default; }
+  .menu-theme-row:hover { background: none; }
+  .theme-seg { display: inline-flex; flex: 0 0 auto; margin-left: 8px; padding: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--canvas); }
+  .theme-seg-btn { height: 28px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: var(--sub); font-family: inherit; font-size: 11.5px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; }
+  .theme-seg-btn:hover { color: var(--ink); }
+  .theme-seg-btn.active { background: var(--ink); color: #fff; box-shadow: none; }
+  html[data-theme="dark"] .theme-seg-btn.active { color: #0E0E10; }
+  .theme-seg-btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  html[data-theme="dark"] .theme-seg-btn[aria-pressed="true"] { color: #0E0E10; }
 </style>
 </head>
 <body class="home-mode">
@@ -7327,7 +7653,7 @@
         </span>
       </a>
       <div class="head-actions">
-        <a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>
+        <button class="head-theme" id="headerThemeBtn" type="button" aria-label="다크모드로 전환" aria-pressed="false" title="다크모드로 전환"><svg class="ht-ico ht-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="ht-ico ht-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
         <button class="saved-pill" id="savedNavBtn" type="button"><svg class="ico ico-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg> <span class="saved-label">찜</span> <b id="savedCnt">0</b></button>
       </div>
     </div>
@@ -7349,6 +7675,7 @@
       <button class="nav-tab active" type="button" data-tab="home">홈</button>
       <a class="nav-tab nav-all-link" href="/all/">제품 전체 보기</a>
       <button class="nav-tab nav-pass-tab" type="button" data-menu-pass>조건 설정</button>
+      <a class="cat-guide" id="catGuideBtn" href="/guide/">꿀팁 노트</a>
     </nav>
   </div>
 </header>
@@ -7422,7 +7749,7 @@
     <section class="v12-home v13-hero-band" aria-label="하루픽 소개">
       <div class="v12-hero v13-hero">
         <p class="v12-kicker" id="v12Today">12월 25일 (금) · 하루픽 셀렉션</p>
-        <h1 class="v12-title" lang="en">Less regret,<br class="v12-title-br"> Better pick.</h1>
+        <h1 class="v12-title" lang="ko">후회는 덜고,<br class="v12-title-br"> 선택은 또렷하게.</h1>
         <p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 고른 오늘의 셀렉션</span></p>
         <div class="v12-chips" id="v12Chips" role="group" aria-label="인기 주제">
           <a class="v12-chip" href="/guide/winter-heating-cost.html">전기세 아끼기</a>
@@ -7431,7 +7758,7 @@
         </div>
         <div class="v12-actions">
           <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
-          <button class="v12-all-btn" id="tryNowBtn" type="button" data-goto-best>바로 사용해보기 →</button>
+          <button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">바로 사용해보기 →</button>
         </div>
       </div>
     </section>
@@ -12542,10 +12869,27 @@
               <span class="mr-arrow" aria-hidden="true">→</span>
             </button>
           </li>
+          <li id="menuThemeLi">
+            <div class="menu-row menu-theme-row">
+              <span class="mr-name">화면 테마</span>
+              <span class="mr-desc" id="menuThemeDesc">라이트</span>
+              <span class="theme-seg" role="group" aria-label="화면 테마 선택">
+                <button class="theme-seg-btn active" type="button" data-theme-set="light" aria-pressed="true">라이트</button>
+                <button class="theme-seg-btn" type="button" data-theme-set="dark" aria-pressed="false">다크</button>
+              </span>
+            </div>
+          </li>
           <li id="menuInstallLi">
             <button class="menu-row" id="menuInstallBtn" type="button" data-menu-install>
               <span class="mr-name">앱으로 설치하기</span>
               <span class="mr-desc">홈 화면에 추가</span>
+              <span class="mr-arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+          <li id="menuShareLi">
+            <button class="menu-row" id="menuShareBtn" type="button" data-menu-share>
+              <span class="mr-name">하루픽 공유하기</span>
+              <span class="mr-desc">링크 복사 · 카톡·SNS</span>
               <span class="mr-arrow" aria-hidden="true">→</span>
             </button>
           </li>
@@ -12694,6 +13038,61 @@
         <button class="calc-go" id="calcOpen" type="button">이 상품 보기 →</button>
       </div>
       <p class="calc-note">1kWh당 약 200원 기준이며 누진 구간과 사용 환경에 따라 달라질 수 있어요. 카드에 소비전력(W)이 적힌 상품만 계산합니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- v17: 3초 맞춤 픽 체험 모달 (#tryNowBtn → #finderTryModal) — 실제 217종 실시간 필터 · 3단계 -->
+<div class="modal" id="finderTryModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="sheet fty-sheet" role="dialog" aria-modal="true" aria-labelledby="ftyTitle">
+    <button class="modal-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="fty-head">
+      <span class="fty-kicker">3초 맞춤 픽</span>
+      <h2 class="fty-title" id="ftyTitle">3초 맞춤 픽</h2>
+      <p class="fty-sub">세 가지만 고르면 실제 <!--BUILD:COUNT:products-->217<!--/BUILD:COUNT:products-->종 중 지금 상황에 맞는 상품 3개를 골라 드려요.</p>
+      <div class="fty-bars" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fty-body">
+      <section class="fty-step active" data-fty-step="1" aria-label="1단계 어디에 쓰실 거예요?">
+        <h3 class="fty-q"><span class="fty-num">1/3</span>어디에 쓰실 거예요?</h3>
+        <div class="fty-opts" role="group" aria-label="어디에 쓰실 거예요?">
+          <button class="fty-opt" type="button" data-fty-sit="studio" aria-pressed="false"><span class="fty-opt-name">원룸·자취</span><span class="fty-opt-sub" data-fty-sit-count="studio"></span></button>
+          <button class="fty-opt" type="button" data-fty-sit="desk" aria-pressed="false"><span class="fty-opt-name">책상·사무실</span><span class="fty-opt-sub" data-fty-sit-count="desk"></span></button>
+          <button class="fty-opt" type="button" data-fty-sit="camping" aria-pressed="false"><span class="fty-opt-name">캠핑·차박</span><span class="fty-opt-sub" data-fty-sit-count="camping"></span></button>
+          <button class="fty-opt" type="button" data-fty-sit="parents" aria-pressed="false"><span class="fty-opt-name">부모님 선물</span><span class="fty-opt-sub" data-fty-sit-count="parents"></span></button>
+          <button class="fty-opt fty-opt-wide" type="button" data-fty-sit="any" aria-pressed="false"><span class="fty-opt-name">상관없어요</span><span class="fty-opt-sub" data-fty-sit-count="any"></span></button>
+        </div>
+      </section>
+      <section class="fty-step" data-fty-step="2" aria-label="2단계 이 단점은 싫어요! (제외할 조건)">
+        <h3 class="fty-q"><span class="fty-num">2/3</span>이 단점은 싫어요! <small>(제외할 조건)</small></h3>
+        <div class="fty-opts" id="ftyPassOpts" role="group" aria-label="제외할 조건"></div>
+        <div class="fty-nav">
+          <button class="fty-back" type="button" data-fty-back>← 이전</button>
+          <button class="fty-next" type="button" data-fty-next>다음 →</button>
+        </div>
+      </section>
+      <section class="fty-step" data-fty-step="3" aria-label="3단계 예산은 어느 정도?">
+        <h3 class="fty-q"><span class="fty-num">3/3</span>예산은 어느 정도?</h3>
+        <div class="fty-opts" role="group" aria-label="예산">
+          <button class="fty-opt" type="button" data-fty-budget="low3" aria-pressed="false"><span class="fty-opt-name">3만 원 이하</span><span class="fty-opt-sub" data-fty-budget-count="low3"></span></button>
+          <button class="fty-opt" type="button" data-fty-budget="mid10" aria-pressed="false"><span class="fty-opt-name">3~10만 원</span><span class="fty-opt-sub" data-fty-budget-count="mid10"></span></button>
+          <button class="fty-opt" type="button" data-fty-budget="high10" aria-pressed="false"><span class="fty-opt-name">10만 원 이상</span><span class="fty-opt-sub" data-fty-budget-count="high10"></span></button>
+          <button class="fty-opt fty-opt-wide" type="button" data-fty-budget="any" aria-pressed="false"><span class="fty-opt-name">전체</span><span class="fty-opt-sub" data-fty-budget-count="any"></span></button>
+        </div>
+        <div class="fty-nav">
+          <button class="fty-back" type="button" data-fty-back>← 이전</button>
+        </div>
+      </section>
+      <section class="fty-step" data-fty-step="4" aria-label="3초 맞춤 픽 추천 결과">
+        <h3 class="fty-q"><span class="fty-num">결과</span>딱 맞는 추천 TOP 3</h3>
+        <p class="fty-result-note" id="ftyResultNote" aria-live="polite"></p>
+        <div class="fty-results" id="ftyResults"></div>
+        <div class="fty-result-actions">
+          <button class="fty-all-link" id="ftyShowAll" type="button">같은 조건으로 전체 보기 →</button>
+          <button class="fty-retry" id="ftyRetry" type="button">다시 고르기</button>
+        </div>
+      </section>
     </div>
   </div>
 </div>
@@ -12908,6 +13307,7 @@
 
   let activeTab = "home";
   let activeChip = "all";
+  let budgetSel = null;   // v17: 3초 맞춤 픽 → 같은 조건으로 전체 보기 (low3 | mid10 | high10 | null)
   let activeGroup = null;
   let bestMode = false;
   let currentDetailId = null;
@@ -13493,7 +13893,7 @@
 
   /* ---------- Filter / tabs / chips / sort ---------- */
   function isHomeMode(){
-    return activeTab === "home" && !activeGroup && !bestMode && activeChip === "all" && !q.value.trim() && sitSel.size === 0 && passSel.size === 0;
+    return activeTab === "home" && !activeGroup && !bestMode && activeChip === "all" && !q.value.trim() && sitSel.size === 0 && passSel.size === 0 && !budgetSel;
   }
   function cardMatches(c){
     if(activeTab === "saved"){ if(!isSaved(c.dataset.id)) return false; }
@@ -13503,7 +13903,7 @@
       const ok = activeChip === "info" ? c.dataset.cat === "info" : c.dataset.band === activeChip;
       if(!ok) return false;
     }
-    if(sitSel.size || passSel.size){
+    if(sitSel.size || passSel.size || budgetSel){
       if(c.dataset.kind !== "ad") return false;
       if(sitSel.size){
         const sits = (c.dataset.sit || "").split(",").filter(Boolean);
@@ -13513,6 +13913,7 @@
         const pts = (c.dataset.pass || "").split(",").filter(Boolean);
         if(pts.some(t => passSel.has(t))) return false;
       }
+      if(budgetSel && !ftyBudgetOk(numAttr(c.dataset.price), budgetSel)) return false;
     }
     const kw = q.value.trim().toLowerCase();
     if(kw){
@@ -13531,6 +13932,7 @@
     if(activeChip !== "all") parts.push(CHIP_LABEL[activeChip]);
     if(sitSel.size) parts.push("상황: " + Array.from(sitSel).map(x => SIT_LABEL[x] || x).join("·"));
     if(passSel.size) parts.push("제외: " + Array.from(passSel).map(x => PASS_LABEL[x] || x).join("·"));
+    if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));
     const kw = q.value.trim();
     if(kw) parts.push('"' + kw + '" 검색');
     if(sortSel.value !== "recommended" && !bestMode) parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
@@ -13558,7 +13960,7 @@
     syncFchips();
     const kw = q.value.trim();
     const homeMode = isHomeMode();
-    const showBest = bestMode && !kw && activeChip === "all" && sitSel.size === 0 && passSel.size === 0;
+    const showBest = bestMode && !kw && activeChip === "all" && sitSel.size === 0 && passSel.size === 0 && !budgetSel;
     document.body.classList.toggle("home-mode", homeMode);
     hero.classList.toggle("hidden", !homeMode);
     homeView.classList.toggle("hidden", !homeMode);
@@ -13597,6 +13999,7 @@
     if(activeChip !== "all") parts.push(CHIP_LABEL[activeChip]);
     if(sitSel.size) parts.push("상황: " + Array.from(sitSel).map(x => SIT_LABEL[x] || x).join("·"));
     if(passSel.size) parts.push("제외: " + Array.from(passSel).map(x => PASS_LABEL[x] || x).join("·"));
+    if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));
     if(kw) parts.push('"' + kw + '" 검색');
     if(sortSel.value !== "recommended") parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
     if(resultCount) resultCount.textContent = "조건 충족 " + visible + "개 · 전체 " + cards.length + "개";
@@ -13636,7 +14039,7 @@
   }
   function setTab(tab){
     bestMode = false; activeGroup = null;
-    if(tab === "home"){ activeChip = "all"; sitSel.clear(); passSel.clear(); setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
+    if(tab === "home"){ activeChip = "all"; sitSel.clear(); passSel.clear(); budgetSel = null; setChipUI(); q.value = ""; sortSel.value = "recommended"; applySort(); }
     activeTab = tab;
     setNav();
     applyFilter();
@@ -13646,7 +14049,7 @@
   function gotoCategory(key){
     if(!CAT_NAME[key]) return;
     bestMode = false; activeGroup = null; activeTab = key; activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
@@ -13660,14 +14063,14 @@
   }
   function goBest(){
     bestMode = true; activeGroup = null; activeTab = "all"; activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI(); q.value = ""; sortSel.value = "reviews";
     applySort(); setNav(); applyFilter(); scrollToBest();
   }
   function setGroup(key){
     if(!GROUPS.some(g => g.key === key)) return;
     bestMode = false; activeGroup = key; activeTab = "all"; activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
@@ -13701,7 +14104,7 @@
   function gotoSitChip(key){
     if(!SIT_LABEL[key]) return;
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
-    sitSel.clear(); passSel.clear(); sitSel.add(key);
+    sitSel.clear(); passSel.clear(); budgetSel = null; sitSel.add(key);
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
   }
@@ -13769,7 +14172,7 @@
     activeGroup = null;
     activeTab = "all";
     activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI();
     q.value = "";
     sortSel.value = mode;
@@ -13780,7 +14183,7 @@
   }
   function resetAll(){
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -13979,7 +14382,7 @@
   /* v12: 오늘의 맞대결은 홈 본문에 상시 표시 — 메뉴/튜토리얼의 '맞대결 보기'는 홈 전환 후 해당 섹션으로 스크롤 */
   function openHero(){
     bestMode = false; activeGroup = null; activeTab = "home"; activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
     requestAnimationFrame(() => scrollToHero());
@@ -13989,7 +14392,7 @@
   }
   function showPassFilter(){
     bestMode = false; activeGroup = null; activeTab = "all"; activeChip = "all";
-    sitSel.clear(); passSel.clear();
+    sitSel.clear(); passSel.clear(); budgetSel = null;
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter();
     requestAnimationFrame(() => scrollToPassFilter());
@@ -15106,6 +15509,276 @@
     });
   }
 
+  /* ============ v17: 라이트/다크 테마 (#headerThemeBtn · #menuModal 2칸 토글 · localStorage.hp_theme) ============ */
+  const THEME_KEY = "hp_theme";
+  function currentTheme(){ return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
+  function syncThemeUI(){
+    const dark = currentTheme() === "dark";
+    const label = dark ? "라이트모드로 전환" : "다크모드로 전환";
+    const btn = $("#headerThemeBtn");
+    if(btn){
+      btn.setAttribute("aria-label", label);
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+      btn.setAttribute("title", label);
+    }
+    $$("[data-theme-set]").forEach(b => {
+      const on = b.getAttribute("data-theme-set") === (dark ? "dark" : "light");
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    const desc = $("#menuThemeDesc");
+    if(desc) desc.textContent = dark ? "다크" : "라이트";
+  }
+  function setTheme(mode, persist){
+    const dark = mode === "dark";
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    const meta = document.querySelector('meta[name=theme-color]');
+    if(meta) meta.setAttribute("content", dark ? "#0E0E10" : "#141414");
+    if(persist !== false) store.set(THEME_KEY, dark ? "dark" : "light");
+    syncThemeUI();
+    if(persist !== false) showToast(dark ? "다크모드로 전환했어요" : "라이트모드로 전환했어요");
+  }
+  function toggleTheme(){ setTheme(currentTheme() === "dark" ? "light" : "dark"); }
+  function initTheme(){
+    setTheme(store.get(THEME_KEY) === "dark" ? "dark" : "light", false);
+    const btn = $("#headerThemeBtn");
+    if(btn) btn.addEventListener("click", toggleTheme);
+    $$("[data-theme-set]").forEach(b => b.addEventListener("click", () => {
+      const m = b.getAttribute("data-theme-set");
+      if(m !== currentTheme()) setTheme(m); else syncThemeUI();
+    }));
+  }
+
+  /* ============ v17: 하루픽 공유하기 (#menuShareBtn · navigator.share → 미지원/PC는 링크 복사 + 토스트) ============ */
+  function shareHarupick(){
+    const url = "https://harupick.github.io/";
+    const payload = { title: "하루픽 셀렉트샵", text: "후회는 덜고, 선택은 또렷하게. 단점까지 고른 오늘의 셀렉션", url: url };
+    const copyFallback = () => {
+      const done = ok => showToast(ok ? "링크를 복사했어요!" : url);
+      if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(() => done(true), () => done(fallbackCopy(url)));
+        return;
+      }
+      done(fallbackCopy(url));
+    };
+    if(navigator.share){
+      navigator.share(payload).then(() => {}, err => {
+        if(err && err.name === "AbortError") return;
+        copyFallback();
+      });
+      return;
+    }
+    copyFallback();
+  }
+  function initShare(){
+    const b = $("#menuShareBtn");
+    if(b) b.addEventListener("click", shareHarupick);
+  }
+
+  /* ============ v17: 3초 맞춤 픽 체험기 (#finderTryModal · 실제 217종 실시간 필터) ============ */
+  const finderTryModal = $("#finderTryModal");
+  const ftySteps = finderTryModal ? $$(".fty-step", finderTryModal) : [];
+  const FTY_SIT_LABEL = { studio: "원룸·자취", desk: "책상·사무실", camping: "캠핑·차박", parents: "부모님 선물", any: "상황 무관" };
+  const FTY_PASS_LABEL = { space: "자리 차지 싫어요", consumables: "소모품비 싫어요", clean: "세척·관리 싫어요", noise: "소음 싫어요", app: "앱 설정 싫어요" };
+  const FTY_BUDGET_LABEL = { low3: "3만 원 이하", mid10: "3~10만 원", high10: "10만 원 이상", any: "예산 전체" };
+  function ftyBudgetOk(price, key){
+    if(key === "any") return true;
+    if(price === null) return false;
+    if(key === "low3") return price <= 30000;
+    if(key === "mid10") return price > 30000 && price <= 100000;
+    if(key === "high10") return price > 100000;
+    return true;
+  }
+  let ftyState = { sit: "any", passes: new Set(), budget: "any" };
+  let ftyStep = 1;
+
+  function ftyAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }
+  function ftySitCount(key){
+    const list = ftyAdCards();
+    if(key === "any") return list.length;
+    return list.filter(c => (c.dataset.sit || "").split(",").indexOf(key) !== -1).length;
+  }
+  function ftyBudgetCount(key){ return ftyAdCards().filter(c => ftyBudgetOk(numAttr(c.dataset.price), key)).length; }
+  function ftyPassTokens(){
+    const counts = new Map();
+    ftyAdCards().forEach(c => (c.dataset.pass || "").split(",").filter(Boolean).forEach(t => counts.set(t, (counts.get(t) || 0) + 1)));
+    return Array.from(counts.entries()).sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0])).slice(0, 5);
+  }
+  function ftyFillCounts(){
+    if(!finderTryModal) return;
+    $$("[data-fty-sit-count]", finderTryModal).forEach(el => { el.textContent = ftySitCount(el.getAttribute("data-fty-sit-count")) + "종"; });
+    $$("[data-fty-budget-count]", finderTryModal).forEach(el => { el.textContent = ftyBudgetCount(el.getAttribute("data-fty-budget-count")) + "종"; });
+  }
+  function buildFtyPassOpts(){
+    const box = $("#ftyPassOpts");
+    if(!box) return;
+    const total = ftyAdCards().length;
+    box.innerHTML = ftyPassTokens().map(([tok, n]) =>
+      '<button class="fty-opt" type="button" data-fty-pass="' + esc(tok) + '" aria-pressed="false"><span class="fty-opt-name">' + esc(FTY_PASS_LABEL[tok] || tok) + '</span><span class="fty-opt-sub">' + n + '종 해당</span></button>'
+    ).join("") + '<button class="fty-opt fty-opt-wide" type="button" data-fty-pass="none" aria-pressed="false"><span class="fty-opt-name">다 괜찮아요</span><span class="fty-opt-sub">' + total + '종 그대로</span></button>';
+  }
+  function syncFtyUI(){
+    if(!finderTryModal) return;
+    $$("[data-fty-sit]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-sit") === ftyState.sit && ftyStep > 1) ? "true" : "false"));
+    $$("[data-fty-pass]", finderTryModal).forEach(b => {
+      const k = b.getAttribute("data-fty-pass");
+      b.setAttribute("aria-pressed", k === "none" ? ((ftyState.passes.size === 0 && ftyStep > 2) ? "true" : "false") : (ftyState.passes.has(k) ? "true" : "false"));
+    });
+    $$("[data-fty-budget]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-budget") === ftyState.budget && ftyStep > 3) ? "true" : "false"));
+  }
+  function ftyMatch(c, st, relax){
+    const r = relax || [];
+    if(r.indexOf("sit") === -1 && st.sit !== "any"){
+      const sits = (c.dataset.sit || "").split(",").filter(Boolean);
+      if(sits.indexOf(st.sit) === -1) return false;
+    }
+    if(r.indexOf("pass") === -1 && st.passes.size){
+      const pts = (c.dataset.pass || "").split(",").filter(Boolean);
+      if(pts.some(t => st.passes.has(t))) return false;
+    }
+    if(r.indexOf("budget") === -1 && !ftyBudgetOk(numAttr(c.dataset.price), st.budget)) return false;
+    return true;
+  }
+  function ftyRank(list, st){
+    const scored = list.slice().sort((a, b) => {
+      const ra = numAttr(a.dataset.reviews) || 0, rb = numAttr(b.dataset.reviews) || 0;
+      if(rb !== ra) return rb - ra;
+      const pa = numAttr(a.dataset.price), pb = numAttr(b.dataset.price);
+      return (pa === null ? Infinity : pa) - (pb === null ? Infinity : pb);
+    });
+    const out = [], used = new Set();
+    for(const c of scored){ if(out.length >= 3) break; if(used.has(c.dataset.cat)) continue; used.add(c.dataset.cat); out.push(c); }
+    for(const c of scored){ if(out.length >= 3) break; if(out.indexOf(c) === -1) out.push(c); }
+    return out;
+  }
+  function ftyCardHtml(c, i, relaxed){
+    const id = c.dataset.id;
+    const img = c.querySelector(".p-thumb img");
+    const title = c.querySelector(".p-title");
+    const priceEl = c.querySelector(".p-price");
+    const rev = numAttr(c.dataset.reviews);
+    const con = c.dataset.con || "";
+    const cm = con.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
+    const weak = cm ? cm[1] : con.replace(/^단점:\s*/, "");
+    const fit = c.querySelector(".p-fit");
+    const reason = (fit && fit.textContent.trim()) ? fit.textContent.trim() : ((ftyState.sit !== "any" ? (FTY_SIT_LABEL[ftyState.sit] || ftyState.sit) + " 조건에 맞는 상품" : "리뷰 기준 상위 상품"));
+    return '<button class="fty-card' + (relaxed ? " is-relaxed" : "") + '" type="button" data-fty-open="' + esc(id) + '">'
+      + '<span class="fty-card-thumb"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="' + esc(img ? img.alt : "") + '" loading="lazy"><span class="fty-rank">' + (i + 1) + '</span></span>'
+      + '<span class="fty-card-body">'
+      + '<span class="fty-card-name">' + esc(title ? title.textContent : id) + '</span>'
+      + '<span class="fty-card-price"><b>' + esc(priceEl ? priceEl.textContent : (c.dataset.price || "") + "원") + '</b>'
+      + (rev !== null ? '<span class="fty-card-rev">리뷰 ' + commaNum(rev) + '개</span>' : "")
+      + (relaxed ? '<span class="fty-card-flag">가까운 상품</span>' : "")
+      + '</span>'
+      + '<span class="fty-card-line fty-reason"><b>추천 이유</b>' + esc(reason) + '</span>'
+      + '<span class="fty-card-line fty-weak"><b>단점</b>' + esc(weak) + '</span>'
+      + '</span></button>';
+  }
+  function renderFtyResult(){
+    if(!finderTryModal) return;
+    const all = ftyAdCards();
+    const st = ftyState;
+    const strict = all.filter(c => ftyMatch(c, st, null));
+    const strictRanked = ftyRank(strict, st);
+    let items = [], note = "";
+    if(strict.length >= 3){
+      items = strictRanked.map(c => ({ c: c, relaxed: false }));
+      note = "고른 조건에 맞는 <b>" + strict.length + "종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.";
+    } else {
+      const levels = [
+        { relax: ["budget"], label: "예산 조건을 빼고" },
+        { relax: ["budget", "pass"], label: "예산·제외 조건을 빼고" },
+        { relax: ["budget", "pass", "sit"], label: "조건을 모두 빼고" }
+      ];
+      let chosen = null, pool = null;
+      for(const L of levels){
+        const r = all.filter(c => ftyMatch(c, st, L.relax));
+        if(r.length >= 3){ chosen = L; pool = r; break; }
+      }
+      if(!chosen){ chosen = levels[2]; pool = all; }
+      items = strictRanked.map(c => ({ c: c, relaxed: false }));
+      const have = new Set(items.map(it => it.c.dataset.id));
+      const rest = ftyRank(pool.filter(c => !have.has(c.dataset.id)), st);
+      for(const c of rest){ if(items.length >= 3) break; items.push({ c: c, relaxed: true }); }
+      if(strict.length === 0) note = "고른 조건에 딱 맞는 상품이 없어서 <b>" + chosen.label + "</b> 가장 가까운 상품 3개를 골랐어요.";
+      else note = "고른 조건에 딱 맞는 상품이 <b>" + strict.length + "종</b>이라 <b>" + chosen.label + "</b> 가까운 상품도 함께 골랐어요.";
+    }
+    const noteEl = $("#ftyResultNote");
+    if(noteEl) noteEl.innerHTML = note;
+    const box = $("#ftyResults");
+    if(box) box.innerHTML = items.map((it, i) => ftyCardHtml(it.c, i, it.relaxed)).join("");
+    const allBtn = $("#ftyShowAll");
+    if(allBtn){
+      if(strict.length > 0){
+        allBtn.hidden = false;
+        allBtn.textContent = "같은 조건으로 전체 " + strict.length + "종 보기 →";
+      } else {
+        allBtn.hidden = true;
+      }
+    }
+  }
+  function ftyGo(n){
+    if(!finderTryModal) return;
+    ftyStep = Math.max(1, Math.min(4, n));
+    ftySteps.forEach(s => s.classList.toggle("active", Number(s.getAttribute("data-fty-step")) === ftyStep));
+    $$(".fty-bars i", finderTryModal).forEach((b, i) => b.classList.toggle("on", i < Math.min(ftyStep, 3)));
+    if(ftyStep === 4) renderFtyResult();
+    syncFtyUI();
+    const body = finderTryModal.querySelector(".fty-body");
+    if(body) body.scrollTop = 0;
+  }
+  function ftyReset(){
+    ftyState = { sit: "any", passes: new Set(), budget: "any" };
+    ftyGo(1);
+  }
+  function openFinderTry(){
+    if(!finderTryModal) return;
+    ftyReset();
+    openModal(finderTryModal);
+  }
+  function ftyShowAll(){
+    const st = ftyState;
+    closeModal(finderTryModal);
+    bestMode = false; activeGroup = null; activeTab = "all"; activeChip = "all";
+    sitSel.clear(); passSel.clear(); budgetSel = null;
+    if(st.sit !== "any") sitSel.add(st.sit);
+    st.passes.forEach(p => passSel.add(p));
+    if(st.budget !== "any") budgetSel = st.budget;
+    setChipUI(); q.value = ""; sortSel.value = "recommended";
+    applySort(); setNav(); applyFilter(); scrollToResults();
+  }
+  function initFinderTry(){
+    if(!finderTryModal) return;
+    ftyFillCounts();
+    buildFtyPassOpts();
+    const btn = $("#tryNowBtn");
+    if(btn) btn.addEventListener("click", openFinderTry);
+    finderTryModal.addEventListener("click", e => {
+      const sit = e.target.closest("[data-fty-sit]");
+      if(sit){ ftyState.sit = sit.getAttribute("data-fty-sit"); ftyGo(2); return; }
+      const pass = e.target.closest("[data-fty-pass]");
+      if(pass){
+        const tok = pass.getAttribute("data-fty-pass");
+        if(tok === "none"){ ftyState.passes.clear(); syncFtyUI(); ftyGo(3); return; }
+        if(ftyState.passes.has(tok)) ftyState.passes.delete(tok); else ftyState.passes.add(tok);
+        syncFtyUI(); return;
+      }
+      const bud = e.target.closest("[data-fty-budget]");
+      if(bud){ ftyState.budget = bud.getAttribute("data-fty-budget"); ftyGo(4); return; }
+      if(e.target.closest("[data-fty-next]")){ ftyGo(3); return; }
+      if(e.target.closest("[data-fty-back]")){ ftyGo(Math.max(1, ftyStep - 1)); return; }
+      if(e.target.closest("#ftyRetry")){ ftyReset(); return; }
+      if(e.target.closest("#ftyShowAll")){ ftyShowAll(); return; }
+      const open = e.target.closest("[data-fty-open]");
+      if(open){
+        const fid = open.getAttribute("data-fty-open");
+        closeModal(finderTryModal);
+        openDetail(fid);
+        return;
+      }
+    });
+  }
+
   applyCategoryAwards();
   buildCatGrid();
   buildCatSheet();
@@ -15133,6 +15806,9 @@
   initBottomNav();
   warmDealData();
   initViewMode();
+  initTheme();
+  initShare();
+  initFinderTry();
   renderRecent();
   const cmpParamIds = readCmpParam();
   if(cmpParamIds.length) openCompareModal(cmpParamIds);

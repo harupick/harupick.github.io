@@ -583,15 +583,19 @@ def check_site(rep: Report, data: dict):
             rep.err("home diet: header .head-actions not found")
         else:
             actions_html = actions_m.group(1)
-            guide_btn = '<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>'
-            if guide_btn not in actions_html:
-                rep.err("home diet: header right must carry the 꿀팁 노트 → /guide/ button")
+            theme_btn = '<button class="head-theme" id="headerThemeBtn" type="button" aria-label="다크모드로 전환" aria-pressed="false" title="다크모드로 전환">'
+            if theme_btn not in actions_html:
+                rep.err("v17_header: header right must carry the 라이트/다크 toggle (#headerThemeBtn) where 꿀팁 노트 used to be")
             if 'id="savedNavBtn"' not in actions_html or 'id="savedCnt"' not in actions_html:
                 rep.err("home diet: header right must keep the ♡ saved button (#savedNavBtn/#savedCnt)")
-            if "<a " in actions_html.replace(guide_btn, ""):
-                rep.err("home diet: header .head-actions must only carry 꿀팁 노트 + 찜 buttons")
-            if actions_html.count("<button") != 1:
-                rep.err("home diet: header .head-actions must render exactly one button (찜)")
+            if "<a " in actions_html or 'id="headGuideBtn"' in actions_html:
+                rep.err("v17_header: header .head-actions must not carry the 꿀팁 노트 link anymore (moved to .cat-nav right end)")
+            if actions_html.count("<button") != 2:
+                rep.err(f"home diet: header .head-actions must render exactly 2 buttons (다크모드 #headerThemeBtn + 찜), found {actions_html.count('<button')}")
+            if actions_html.find('id="headerThemeBtn"') > actions_html.find('id="savedNavBtn"'):
+                rep.err("v17_header: #headerThemeBtn must sit immediately left of the 찜 button (#savedNavBtn)")
+            if 'class="ht-ico ht-moon"' not in actions_html or 'class="ht-ico ht-sun"' not in actions_html:
+                rep.err("v17_header: #headerThemeBtn must carry the moon (light) + sun (dark) 1.6px monochrome SVG icons")
         if 'href="#disclosure"' in head_html:
             rep.err("home diet: old 제휴 고지 header link must be removed")
     foot_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
@@ -618,13 +622,15 @@ def check_site(rep: Report, data: dict):
     else:
         hv_html = hv_m.group(1)
         products_n = len(data["products"])
-        # ① 1줄 정체성 헤드라인(매거진 영문 카피 'Less regret, Better pick.') + 날짜 kicker
-        hero_h1 = '<h1 class="v12-title" lang="en">Less regret,<br class="v12-title-br"> Better pick.</h1>'
+        # ① 1줄 정체성 헤드라인(v17 순한글 카피 '후회는 덜고, 선택은 또렷하게.' · lang="ko") + 날짜 kicker
+        hero_h1 = '<h1 class="v12-title" lang="ko">후회는 덜고,<br class="v12-title-br"> 선택은 또렷하게.</h1>'
         if hero_h1 not in hv_html:
-            rep.err("home_diet: #homeView must carry the identity headline 'Less regret, Better pick.' (.v12-title · lang=en · .v12-title-br)")
+            rep.err("home_diet: #homeView must carry the Korean identity headline '후회는 덜고, 선택은 또렷하게.' (.v12-title · lang=ko · .v12-title-br)")
         h1_m = re.search(r'<h1 class="v12-title"[^>]*>(.*?)</h1>', hv_html, re.S)
-        if not h1_m or re.sub(r'<[^>]+>', '', h1_m.group(1)) != 'Less regret, Better pick.':
-            rep.err("home_diet: #homeView H1 text must read exactly 'Less regret, Better pick.'")
+        if not h1_m or re.sub(r'<[^>]+>', '', h1_m.group(1)) != '후회는 덜고, 선택은 또렷하게.':
+            rep.err("home_diet: #homeView H1 text must read exactly '후회는 덜고, 선택은 또렷하게.'")
+        if 'Less regret' in index_text or 'lang="en"' in hv_html:
+            rep.err("v17_hero: old English hero copy 'Less regret, Better pick.' / lang=en must be replaced by the Korean headline")
         if 'id="v12Today"' not in hv_html:
             rep.err("home_diet: #homeView must keep the date kicker #v12Today")
         # ② 실시간 신뢰 1줄 고정 (매거진 서브 카피 · 할인 링크 0 · '단점까지 고른 오늘의 셀렉션')
@@ -720,7 +726,7 @@ def check_site(rep: Report, data: dict):
         # '원룸 필수템' 클릭 → gotoSitChip('studio') → 상황 필터 studio 활성 + #shelvesView 표시
         if 'function gotoSitChip(key){' not in index_text or 'const sitChip = e.target.closest("[data-sit-chip]");' not in index_text:
             rep.err("home_diet: '원룸 필수템' data-sit-chip must be wired to gotoSitChip() (studio 상황 필터 + #shelvesView)")
-        for need in ('sitSel.clear(); passSel.clear(); sitSel.add(key);',
+        for need in ('sitSel.clear(); passSel.clear(); budgetSel = null; sitSel.add(key);',
                      'applySort(); setNav(); applyFilter(); scrollToResults();',
                      'data-sit="studio" aria-pressed="false">원룸·자취</button>'):
             if need not in index_text:
@@ -740,13 +746,15 @@ def check_site(rep: Report, data: dict):
         for gone in ("is-mini", "사용법 다시 보기", "syncGuideStart"):
             if gone in index_text:
                 rep.err(f"home_diet: permanent large dark CTA violated — '{gone}' must be removed completely")
-        # ④-2 서브 버튼 = '바로 사용해보기 →' (#tryNowBtn · data-goto-best → goBest() → #bestView 베스트 TOP 10 · 구 /all/ 링크 제거)
-        if '<button class="v12-all-btn" id="tryNowBtn" type="button" data-goto-best>바로 사용해보기 →</button>' not in hv_html:
-            rep.err("home_diet: #homeView sub button must be <button class=\"v12-all-btn\" id=\"tryNowBtn\" type=\"button\" data-goto-best>바로 사용해보기 →</button>")
+        # ④-2 서브 버튼 = '바로 사용해보기 →' (#tryNowBtn → #finderTryModal 3초 맞춤 픽 체험 모달 · v17)
+        if '<button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">바로 사용해보기 →</button>' not in hv_html:
+            rep.err("home_diet: #homeView sub button must be <button class=\"v12-all-btn\" id=\"tryNowBtn\" type=\"button\" aria-haspopup=\"dialog\" aria-controls=\"finderTryModal\">바로 사용해보기 →</button>")
         if f'제품 전체 보기 ({products_n}종)' in hv_html or 'class="v12-all-btn" href="/all/"' in hv_html:
             rep.err("home_diet: old #homeView sub button '제품 전체 보기 (N종) →' (/all/) must be removed (제품 전체 보기 lives in cat-nav only)")
         if 'else if(goto.hasAttribute("data-goto-best")){ goBest(); }' not in index_text:
-            rep.err("home_diet: #tryNowBtn data-goto-best must be wired to goBest()")
+            rep.err("home_diet: goBest() handler (data-goto-best) hook must stay in index.html")
+        if 'if(btn) btn.addEventListener("click", openFinderTry);' not in index_text:
+            rep.err("v17_finder: #tryNowBtn must open #finderTryModal via openFinderTry()")
         if ('class="v12-home v13-hero-band"' not in hv_html or 'class="v12-hero v13-hero"' not in hv_html
                 or 'class="v12-chips"' not in hv_html or 'class="v12-actions"' not in hv_html):
             rep.err("home_diet: #homeView must keep the v13 layout hooks (.v12-home.v13-hero-band/.v12-hero.v13-hero/.v12-chips/.v12-actions)")
@@ -821,9 +829,8 @@ def check_site(rep: Report, data: dict):
         top10_m = re.search(r'<section class="v12-top10 v13-top10" id="v12Top10".*?</section>', hv_html, re.S)
         if top10_m and 'data-goto-best' in top10_m.group(0):
             rep.err("home_diet: #v12Top10 header must not carry data-goto-best (duplicate of #tryNowBtn)")
-        if (hv_html.count('data-goto-best') != 1
-                or '<button class="v12-all-btn" id="tryNowBtn" type="button" data-goto-best>바로 사용해보기 →</button>' not in hv_html):
-            rep.err("home_diet: data-goto-best must live only on #tryNowBtn in #homeView")
+        if hv_html.count('data-goto-best') != 0:
+            rep.err("v17_finder: #tryNowBtn no longer jumps to #bestView — data-goto-best must be removed from #homeView")
         for need in ('.v13-top10 .v12-top10-grid {', 'grid-template-rows: repeat(5, auto);', 'grid-auto-flow: column;',
                      '.v13-top10 .v12-rank:hover { border-color: #141414;'):
             if need not in index_text:
@@ -1125,9 +1132,16 @@ def check_site(rep: Report, data: dict):
         if '.nav-tab.nav-pass-tab {' not in index_text:
             rep.err("nav_min: .nav-tab.nav-pass-tab CSS hook missing")
         for gone in ('data-group="appliance"', 'data-group="daily"', 'data-tab="info"', 'data-tab="saved"',
-                     'href="/guide/"', "꿀팁 노트", 'id="navBest"', ">베스트</button>", 'navBest'):
+                     'id="navBest"', ">베스트</button>", 'navBest', 'nav-guide-link', 'id="headGuideBtn"'):
             if gone in nav_html:
                 rep.err(f"nav_min: removed top-nav item still present in .cat-nav: {gone}")
+        # v17: 꿀팁 노트는 cat-nav 줄 우측 끝(.cat-guide · #catGuideBtn → /guide/) — 추천순(검색 줄) 바로 아래 줄
+        if '<a class="cat-guide" id="catGuideBtn" href="/guide/">꿀팁 노트</a>' not in nav_html:
+            rep.err("v17_header: .cat-nav must carry the 꿀팁 노트 link (#catGuideBtn → /guide/) at its right end")
+        elif nav_html.find('data-menu-pass') > nav_html.find('class="cat-guide"'):
+            rep.err("v17_header: 꿀팁 노트 (.cat-guide) must come after the 4 tabs (right end of .cat-nav)")
+        if nav_html.count('꿀팁 노트') != 1:
+            rep.err(f"v17_header: 꿀팁 노트 must appear exactly once in .cat-nav (found {nav_html.count('꿀팁 노트')})")
     # v15 모바일 하단 고정 바 #mobileBottomNav — 3칸 균등(검색 · 홈 · 카테고리) + 모바일 상단 cat-nav 은 '전체 메뉴' 1개만
     mb_m = re.search(r'<nav class="mobile-bottom-nav" id="mobileBottomNav"[^>]*>(.*?)</nav>', index_text, re.S)
     if not mb_m:
@@ -1402,8 +1416,12 @@ def check_site(rep: Report, data: dict):
     cat_keys = sorted(c["id"] for c in data["categories"])
     if sorted(dom_cats.keys()) != cat_keys:
         rep.err(f"v15_1_cat: CATS keys must cover all data categories: dom={sorted(dom_cats.keys())} data={cat_keys}")
-    if not re.search(r'<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>.*?<button class="saved-pill" id="savedNavBtn"', index_text, re.S):
-        rep.err("nav_min: header right order must be 꿀팁 노트 button → 찜 button")
+    if not re.search(r'<div class="head-actions">\s*<button class="head-theme" id="headerThemeBtn"[^>]*>.*?</button>\s*<button class="saved-pill" id="savedNavBtn"', index_text, re.S):
+        rep.err("v17_header: header right order must be #headerThemeBtn (라이트/다크) → 찜 (#savedNavBtn)")
+    if 'id="headGuideBtn"' in index_text or 'class="head-guide"' in index_text:
+        rep.err("v17_header: old header 꿀팁 노트 (.head-guide/#headGuideBtn) must be removed (moved into .cat-nav)")
+    if 'class="cat-guide" id="catGuideBtn"' not in index_text or 'margin-left: auto; align-self: center; flex: 0 0 auto;' not in index_text:
+        rep.err("v17_header: .cat-guide right-aligned CSS hook missing")
     rep.ok("onboard_tour: #guideStartBtn = permanent large dark CTA (하루픽이 처음이신가요? / 고민 줄이는 법, 30초면 충분해요 → · "
            "no .is-mini / no '사용법 다시 보기' · hp_onboard_done stored) + "
            "#onboardModal 4 steps in plain beginner words (1/4 고민될 땐, 딱 2개만 비교해요 · 2/4 싫은 건 먼저 빼고 보세요 · "
@@ -1899,8 +1917,8 @@ def check_pwa(rep: Report):
                  '<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">'):
         if need not in head:
             rep.err(f"pwa: index.html <head> missing: {need}")
-    if idx.count('name="theme-color"') != 1:
-        rep.err(f"pwa: index.html must carry exactly one theme-color meta (found {idx.count('name=\"theme-color\"')})")
+    if idx.count('<meta name="theme-color"') != 1:
+        rep.err(f"pwa: index.html must carry exactly one theme-color meta (found {idx.count('<meta name=\"theme-color\"')})")
     for need in ("navigator.serviceWorker.register('/sw.js')",
                  '"beforeinstallprompt"', "display-mode: standalone",
                  'id="menuInstallBtn"', 'id="menuInstallLi"', 'data-menu-install',
@@ -1919,6 +1937,138 @@ def check_pwa(rep: Report):
     rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v1) · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
+
+def check_v17(rep: Report):
+    """v17 — 한글 히어로 · 라이트/다크 테마 · 헤더 다크모드 버튼 · cat-nav 꿀팁 노트 · 공유하기 · 3초 맞춤 픽 체험 모달."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    head_m = re.search(r"<head>(.*?)</head>", idx, re.S)
+    head = head_m.group(1) if head_m else ""
+
+    # 1) 한글 히어로 + 신뢰선
+    for need in ('<h1 class="v12-title" lang="ko">후회는 덜고,<br class="v12-title-br"> 선택은 또렷하게.</h1>',
+                 '<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 고른 오늘의 셀렉션</span></p>',
+                 'text-wrap: balance;'):
+        if need not in idx:
+            rep.err(f"v17_hero: missing: {need}")
+    if 'Less regret' in idx:
+        rep.err("v17_hero: old English headline 'Less regret' still present")
+
+    # 2) 라이트/다크 테마 (hp_theme · head 초기 스크립트 FOUC 0 · 다크 변수 · 헤더 원탭 + 메뉴 2칸 토글 동기화)
+    for need in ('localStorage.getItem("hp_theme") === "dark"',
+                 "setAttribute(\"data-theme\", \"dark\")",
+                 "meta[name=theme-color]",
+                 'if(tm) tm.setAttribute("content", "#0E0E10")',
+                 'html[data-theme="dark"] {', 'color-scheme: dark;',
+                 '--canvas: #0E0E10;', '--surface: #161618;', '--surface-soft: #1E1E22;',
+                 '--line: #2A2A30;', '--ink: #F5F5F7;', '--sub: #A1A1AA;',
+                 '--accent: #7AA2F7;', '--accent-ink: #93C5FD;',
+                 'const THEME_KEY = "hp_theme";', 'function currentTheme(){', 'function setTheme(mode, persist){',
+                 'function toggleTheme(){', 'function syncThemeUI(){', 'function initTheme(){',
+                 'store.set(THEME_KEY, dark ? "dark" : "light")',
+                 'setTheme(store.get(THEME_KEY) === "dark" ? "dark" : "light", false);',
+                 'const label = dark ? "라이트모드로 전환" : "다크모드로 전환";',
+                 'btn.setAttribute("aria-label", label);',
+                 'meta.setAttribute("content", dark ? "#0E0E10" : "#141414");',
+                 'if(btn) btn.addEventListener("click", toggleTheme);',
+                 '$$("[data-theme-set]").forEach(b => b.addEventListener("click", () => {',
+                 'id="menuThemeLi"', '>화면 테마</span>', 'id="menuThemeDesc"',
+                 'data-theme-set="light" aria-pressed="true">라이트</button>',
+                 'data-theme-set="dark" aria-pressed="false">다크</button>',
+                 '.head-theme .ht-sun { display: none; }',
+                 'html[data-theme="dark"] .head-theme .ht-moon { display: none; }',
+                 'html[data-theme="dark"] .head-theme .ht-sun { display: block; }',
+                 'id="headerThemeBtn"'):
+        if need not in idx:
+            rep.err(f"v17_theme: missing: {need}")
+    hm = re.search(r'<header class="site-head">.*?</header>', idx, re.S)
+    if not hm or 'id="headerThemeBtn"' not in hm.group(0):
+        rep.err("v17_theme: #headerThemeBtn must live in header.site-head .head-actions")
+    if 'localStorage.getItem("hp_theme") === "dark"' not in head:
+        rep.err("v17_theme: <head> must apply hp_theme=dark before first paint (FOUC 0)")
+
+    # 3) 하루픽 공유하기 (#menuModal · navigator.share → 미지원/PC 링크 복사 + 토스트)
+    for need in ('id="menuShareLi"', 'id="menuShareBtn"', 'data-menu-share', '>하루픽 공유하기</span>',
+                 '>링크 복사 · 카톡·SNS</span>',
+                 'function shareHarupick(){', 'if(navigator.share){', 'navigator.share(payload)',
+                 'title: "하루픽 셀렉트샵"',
+                 'text: "후회는 덜고, 선택은 또렷하게. 단점까지 고른 오늘의 셀렉션"',
+                 'const url = "https://harupick.github.io/";', 'url: url',
+                 'err && err.name === "AbortError"',
+                 '"링크를 복사했어요!"', 'if(b) b.addEventListener("click", shareHarupick);',
+                 'function initShare(){'):
+        if need not in idx:
+            rep.err(f"v17_share: missing: {need}")
+    mm = re.search(r'<div class="modal" id="menuModal".*?(?=<!-- v15\.1: 카테고리 시트)', idx, re.S)
+    if not mm:
+        rep.err("v17_share: #menuModal block not found")
+    else:
+        mm_html = mm.group(0)
+        if mm_html.find('id="menuShareBtn"') < mm_html.find('id="menuInstallBtn"'):
+            rep.err("v17_share: 하루픽 공유하기 row must come after 앱으로 설치하기 row")
+        if mm_html.find('id="menuThemeLi"') > mm_html.find('id="menuInstallLi"'):
+            rep.err("v17_theme: 화면 테마 row must come before 앱으로 설치하기 row")
+
+    # 4) 3초 맞춤 픽 체험 모달 (#finderTryModal · 3단계 + 결과 · 실제 cards 실시간 필터)
+    fm = re.search(r'<div class="modal" id="finderTryModal".*?(?=<div class="modal" id="onboardModal")', idx, re.S)
+    if not fm:
+        rep.err("v17_finder: #finderTryModal block not found (before #onboardModal)")
+    else:
+        fty = fm.group(0)
+        for need in ('id="ftyTitle"', '>3초 맞춤 픽</h2>',
+                     'data-fty-step="1"', '<span class="fty-num">1/3</span>어디에 쓰실 거예요?',
+                     'data-fty-step="2"', '<span class="fty-num">2/3</span>이 단점은 싫어요!', '<small>(제외할 조건)</small>',
+                     'data-fty-step="3"', '<span class="fty-num">3/3</span>예산은 어느 정도?',
+                     'data-fty-step="4"', 'id="ftyResultNote"', 'id="ftyResults"',
+                     'id="ftyShowAll"', 'id="ftyRetry"', '>다시 고르기</button>',
+                     'id="ftyPassOpts"', 'role="dialog"', 'aria-modal="true"',
+                     'data-close', 'data-fty-back', 'data-fty-next',
+                     'data-fty-sit="studio"', '>원룸·자취</span>', 'data-fty-sit-count="studio"',
+                     'data-fty-sit="desk"', '>책상·사무실</span>', 'data-fty-sit="camping"', '>캠핑·차박</span>',
+                     'data-fty-sit="parents"', '>부모님 선물</span>', 'data-fty-sit="any"', '>상관없어요</span>',
+                     'data-fty-budget="low3"', '>3만 원 이하</span>', 'data-fty-budget="mid10"', '>3~10만 원</span>',
+                     'data-fty-budget="high10"', '>10만 원 이상</span>', 'data-fty-budget="any"', '>전체</span>',
+                     'data-fty-budget-count="low3"', 'data-fty-budget-count="any"'):
+            if need not in fty:
+                rep.err(f"v17_finder: #finderTryModal markup missing: {need}")
+        if '<!--BUILD:COUNT:products-->' not in fty:
+            rep.err("v17_finder: #finderTryModal must carry the BUILD:COUNT:products token")
+    for need in ('function ftyAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }',
+                 'function ftyPassTokens(){', 'function buildFtyPassOpts(){',
+                 'FTY_PASS_LABEL = { space: "자리 차지 싫어요", consumables: "소모품비 싫어요", clean: "세척·관리 싫어요", noise: "소음 싫어요", app: "앱 설정 싫어요" }',
+                 'function ftyBudgetOk(price, key){',
+                 'if(key === "low3") return price <= 30000;',
+                 'if(key === "mid10") return price > 30000 && price <= 100000;',
+                 'if(key === "high10") return price > 100000;',
+                 'function ftyMatch(c, st, relax){', 'function ftyRank(list, st){',
+                 'function ftyCardHtml(c, i, relaxed){', 'function renderFtyResult(){',
+                 'function openFinderTry(){', 'function ftyReset(){', 'function ftyShowAll(){', 'function initFinderTry(){',
+                 'if(btn) btn.addEventListener("click", openFinderTry);',
+                 'data-fty-open="', "openDetail(fid);", 'closeModal(finderTryModal);',
+                 '고른 조건에 맞는 <b>', '종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.',
+                 '가장 가까운 상품 3개를 골랐어요.', '가까운 상품도 함께 골랐어요.',
+                 '같은 조건으로 전체 " + strict.length + "종 보기 →"',
+                 '>추천 이유</b>', '>단점</b>', '"리뷰 " + commaNum(rev) + "개"',
+                 'initTheme();', 'initShare();', 'initFinderTry();',
+                 'let budgetSel = null;',
+                 'if(budgetSel && !ftyBudgetOk(numAttr(c.dataset.price), budgetSel)) return false;',
+                 'if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));',
+                 'function ftySitCount(key){', 'function ftyBudgetCount(key){'):
+        if need not in idx:
+            rep.err(f"v17_finder: JS hook missing: {need}")
+    if idx.count("sitSel.clear(); passSel.clear(); budgetSel = null;") < 10:
+        rep.err("v17_finder: budgetSel must be cleared wherever sitSel/passSel are reset (incl. ftyShowAll)")
+    for banned in ("가짜 추천", "가짜 리뷰", "가짜 데이터"):
+        if banned in idx:
+            rep.err(f"v17_finder: fake-data wording must never appear: {banned}")
+
+    rep.ok("v17: 한글 히어로 '후회는 덜고, 선택은 또렷하게.'(lang=ko · 모바일 2줄 .v12-title-br · text-wrap balance) + "
+           "라이트/다크 네이티브 테마(localStorage.hp_theme · head 즉시 적용 FOUC 0 · html[data-theme=dark] 딥 차콜 #0E0E10/#161618/#1E1E22/#2A2A30/#F5F5F7/#A1A1AA/#7AA2F7/#93C5FD · "
+           "#headerThemeBtn 달/해 원탭 ↔ #menuModal 2칸 라이트|다크 실시간 동기화 · meta theme-color #0E0E10↔#141414) + "
+           "헤더 우측 #headerThemeBtn(찜 왼쪽) + cat-nav 우측 꿀팁 노트(#catGuideBtn → /guide/ · 추천순 바로 아래 줄) + "
+           "하루픽 공유하기(#menuShareBtn · navigator.share title/text/url → 미지원·PC는 링크 복사 + '링크를 복사했어요!' 토스트) + "
+           "3초 맞춤 픽 체험 모달(#finderTryModal · 1/3 어디에 → 2/3 싫은 단점(data-pass 상위 5 자동 + 다 괜찮아요) → 3/3 예산 → TOP 3 실 cards 실시간 필터 + 추천 이유 + 단점 + 같은 조건 전체 N종 보기 → budgetSel 필터 뷰 직행 + 다시 고르기 · ESC/×/배경 닫힘)")
+
+
 def main() -> int:
     rep = Report()
     try:
@@ -1929,6 +2079,7 @@ def main() -> int:
     check_products(rep, data)
     check_site(rep, data)
     check_pwa(rep)
+    check_v17(rep)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")
