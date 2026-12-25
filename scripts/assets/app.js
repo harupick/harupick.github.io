@@ -472,6 +472,14 @@
     return esc(s);
   }
   function heroCmpVal(pair){ return pair.a + "," + pair.b; }
+  function heroPriceVal(c){
+    const v = numAttr(c.dataset.price);
+    if(v !== null) return v;
+    const el = c.querySelector(".p-price");
+    const n = el ? parseInt(el.textContent.replace(/[^\d]/g, ""), 10) : NaN;
+    return isNaN(n) ? null : n;
+  }
+  function heroRevVal(c){ return numAttr(c.dataset.reviews); }
   function heroSlideMarkup(pair, idx, todayIdx, info){
     const a = cardById.get(pair.a), b = cardById.get(pair.b);
     if(!heroCardOk(a) || !heroCardOk(b)) return "";
@@ -481,21 +489,30 @@
     const ia = a.querySelector(".p-thumb img"), ib = b.querySelector(".p-thumb img");
     const alt = (ia ? ia.alt : "") + " vs " + (ib ? ib.alt : "") + " 비교";
     const kicker = isToday ? esc(info.iso.replace(/-/g, ".")) : "지난 맞대결";
-    const pills = isToday
-      ? '<div class="hero-pills"><span class="hero-pill rec">' + ICON.check + ' <span>이런 분은 ' + esc(pair.shortA) + ' · ' + esc(pair.fitA || '') + '</span></span><span class="hero-pill pass">' + ICON.minus + ' <span>이런 분은 ' + esc(pair.shortB) + ' · ' + esc(pair.fitB || '') + '</span></span></div>'
-      : '';
+    const pa = heroPriceVal(a), pb = heroPriceVal(b), ra = heroRevVal(a), rb = heroRevVal(b);
+    const wpA = pa !== null && pb !== null && pa < pb, wpB = pa !== null && pb !== null && pb < pa;
+    const wrA = ra !== null && rb !== null && ra > rb, wrB = ra !== null && rb !== null && rb > ra;
+    const revA = ra !== null ? commaNum(ra) + "개" : "—";
+    const revB = rb !== null ? commaNum(rb) + "개" : "—";
+    const wt = '<span class="hd-win-tag">우세</span>';
+    const conA = heroConText(a), conB = heroConText(b);
+    const t0 = (pair.tags && pair.tags[0]) || pair.shortA, t1 = (pair.tags && pair.tags[1]) || pair.shortB;
     return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '지난 맞대결 ' + (idx + 1) + ' / ' + n) + '">'
       + '<div class="hero-copy">'
       + '<span class="hero-kicker">' + kicker + '</span>'
       + '<h2>' + esc(pair.head) + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
-      + '<p class="hero-lead">' + esc(pair.lead || '') + '</p>'
-      + '<div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">'
-      + '<div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · ' + esc(pair.tags[0]) + '</span><span class="hd-cell hd-b" role="columnheader">B · ' + esc(pair.tags[1]) + '</span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>' + esc(heroPriceText(a)) + '</strong> <small>' + esc(heroRevText(a)) + '</small></span><span class="hd-cell hd-b" role="cell"><strong>' + esc(heroPriceText(b)) + '</strong> <small>' + esc(heroRevText(b)) + '</small></span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">단점</span><span class="hd-cell hd-a" role="cell"><span class="hd-con">' + esc(heroConText(a)) + '</span></span><span class="hd-cell hd-b" role="cell"><span class="hd-con">' + esc(heroConText(b)) + '</span></span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">특징·유지비</span><span class="hd-cell hd-a" role="cell">' + esc(heroSpecLine(a)) + '</span><span class="hd-cell hd-b" role="cell">' + esc(heroSpecLine(b)) + '</span></div>'
+      + '<div class="hero-pros" role="group" aria-label="이런 분께 딱!">'
+      + '<span class="hero-pros-badge">이런 분께 딱!</span>'
+      + '<div class="hero-pros-row"><span class="hp-who">A · ' + esc(pair.shortA) + '</span><span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
+      + '<div class="hero-pros-row"><span class="hp-who">B · ' + esc(pair.shortB) + '</span><span class="hp-fit">' + esc(pair.fitB || '') + '</span></div>'
       + '</div>'
-      + pills
+      + '<div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">'
+      + '<div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · ' + esc(t0) + '</span><span class="hd-cell hd-b" role="columnheader">B · ' + esc(t1) + '</span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a' + (wpA ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(a)) + (wpA ? wt : '') + '</strong></span><span class="hd-cell hd-b' + (wpB ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(b)) + (wpB ? wt : '') + '</strong></span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a' + (wrA ? ' hd-win' : '') + '" role="cell"><strong>' + revA + (wrA ? wt : '') + '</strong></span><span class="hd-cell hd-b' + (wrB ? ' hd-win' : '') + '" role="cell"><strong>' + revB + (wrB ? wt : '') + '</strong></span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">' + esc(heroSpecLine(a)) + '</span><span class="hd-cell hd-b" role="cell">' + esc(heroSpecLine(b)) + '</span></div>'
+      + '</div>'
+      + '<p class="hero-cons" role="note" aria-label="아쉬운 점" title="A · ' + esc(conA) + ' / B · ' + esc(conB) + '"><span class="hc-k">아쉬운 점</span> <span class="hd-con">A · ' + esc(conA) + '</span> <span class="hd-con">B · ' + esc(conB) + '</span></p>'
       + '<div class="btn-row hero-btns">'
       + '<button class="btn" type="button" data-open="' + esc(pair.a) + '">A 자세히 보기</button>'
       + '<button class="btn" type="button" data-open="' + esc(pair.b) + '">B 자세히 보기</button>'
@@ -2678,11 +2695,39 @@
     });
   }
 
-  /* ============ v17: 라이트/다크 테마 (#headerThemeBtn · #menuModal 2칸 토글 · localStorage.hp_theme) ============ */
+  /* ============ v17/v25: 취향 배경 테마(5종+시즌 자동) · 포인트 컬러(5종+시즌 자동) · 라이트/다크 ============ */
   const THEME_KEY = "hp_theme";
+  const BG_KEY = "hp_bg_theme";
+  const ACCENT_KEY = "hp_accent";
+  const BG_PREV_KEY = "hp_bg_prev";
+  const BG_LABEL = { auto: "시즌 자동", white: "화이트", paper: "웜 페이퍼", sage: "세이지", blue: "클라우드", dark: "다크 차콜", xmas: "크리스마스" };
+  const ACCENT_LABEL = { auto: "시즌 자동", black: "클래식 블랙", coral: "코랄", emerald: "에메랄드", royal: "로얄 블루", violet: "바이올렛", xmas: "베리 레드", seollal: "딥 버건디", spring: "소프트 코랄", summer: "로얄 블루", autumn: "번트 앰버" };
+  const SEASON_BG = { xmas: "xmas", seollal: "paper", spring: "white", summer: "blue", autumn: "paper", base: "white" };
+  const SEASON_AC = { xmas: "xmas", seollal: "seollal", spring: "spring", summer: "summer", autumn: "autumn", base: "black" };
+  function kstSeason(){
+    const k = new Date(Date.now() + 9 * 3600 * 1000), m = k.getUTCMonth() + 1, d = k.getUTCDate();
+    if(m === 12 && d >= 20 && d <= 26) return "xmas";
+    if((m === 1 && d >= 20) || (m === 2 && d <= 10)) return "seollal";
+    if(m >= 3 && m <= 5) return "spring";
+    if(m >= 6 && m <= 8) return "summer";
+    if(m >= 9 && m <= 11) return "autumn";
+    return "base";
+  }
+  function themePrefs(){
+    let bg = store.get(BG_KEY), ac = store.get(ACCENT_KEY) || "auto";
+    if(bg === null) bg = store.get(THEME_KEY) === "dark" ? "dark" : "auto";
+    if(["auto", "white", "paper", "sage", "blue", "dark"].indexOf(bg) < 0) bg = "auto";
+    if(["auto", "black", "coral", "emerald", "royal", "violet"].indexOf(ac) < 0) ac = "auto";
+    return { bg: bg, ac: ac };
+  }
+  function resolvedTheme(){
+    const p = themePrefs(), season = kstSeason();
+    return { bg: p.bg === "auto" ? SEASON_BG[season] : p.bg, ac: p.ac === "auto" ? SEASON_AC[season] : p.ac,
+             season: season, bgPref: p.bg, acPref: p.ac };
+  }
   function currentTheme(){ return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
   function syncThemeUI(){
-    const dark = currentTheme() === "dark";
+    const r = resolvedTheme(), dark = r.bg === "dark";
     const label = dark ? "라이트모드로 전환" : "다크모드로 전환";
     const btn = $("#headerThemeBtn");
     if(btn){
@@ -2690,31 +2735,84 @@
       btn.setAttribute("aria-pressed", dark ? "true" : "false");
       btn.setAttribute("title", label);
     }
-    $$("[data-theme-set]").forEach(b => {
-      const on = b.getAttribute("data-theme-set") === (dark ? "dark" : "light");
+    $$("[data-bg-set]").forEach(b => {
+      const on = b.getAttribute("data-bg-set") === r.bgPref;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    $$("[data-accent-set]").forEach(b => {
+      const on = b.getAttribute("data-accent-set") === r.acPref;
       b.classList.toggle("active", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
     const desc = $("#menuThemeDesc");
-    if(desc) desc.textContent = dark ? "다크" : "라이트";
+    if(desc) desc.textContent = r.bgPref === "auto" ? ("시즌 자동 · " + BG_LABEL[r.bg]) : BG_LABEL[r.bg];
+    const adesc = $("#menuAccentDesc");
+    if(adesc) adesc.textContent = r.acPref === "auto" ? ("시즌 자동 · " + ACCENT_LABEL[r.ac]) : ACCENT_LABEL[r.ac];
+    const badge = $("#seasonBadge");
+    if(badge) badge.hidden = r.bg !== "xmas";
+  }
+  function applyThemeAttrs(r){
+    const de = document.documentElement;
+    de.setAttribute("data-theme", r.bg === "dark" ? "dark" : "light");
+    de.setAttribute("data-bg-theme", r.bg);
+    de.setAttribute("data-accent", r.ac);
+    de.setAttribute("data-season", r.season);
+    const meta = document.querySelector('meta[name=theme-color]');
+    if(meta) meta.setAttribute("content", r.bg === "dark" ? "#0E0E10" : "#141414");
+  }
+  function setBgTheme(pref, persist){
+    if(pref === "dark"){
+      const cur = themePrefs().bg;
+      if(cur !== "dark") store.set(BG_PREV_KEY, cur);
+    } else if(pref !== "auto"){
+      store.set(BG_PREV_KEY, pref);
+    }
+    store.set(BG_KEY, pref);
+    applyThemeAttrs(resolvedTheme());
+    syncThemeUI();
+    if(persist !== false){
+      const r = resolvedTheme();
+      const msg = pref === "dark" ? "다크 차콜 배경으로 바꿨어요"
+        : (pref === "auto" ? "시즌 자동 배경으로 바꿨어요" : BG_LABEL[r.bg] + " 배경으로 바꿨어요");
+      store.set(THEME_KEY, pref === "dark" ? "dark" : "light");
+      showToast(msg);
+    }
+  }
+  function setAccentTheme(pref, persist){
+    store.set(ACCENT_KEY, pref);
+    applyThemeAttrs(resolvedTheme());
+    syncThemeUI();
+    if(persist !== false){
+      const r = resolvedTheme();
+      showToast(pref === "auto" ? "시즌 자동 포인트로 바꿨어요" : ACCENT_LABEL[r.ac] + " 포인트로 바꿨어요");
+    }
   }
   function setTheme(mode, persist){
-    const dark = mode === "dark";
-    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
-    const meta = document.querySelector('meta[name=theme-color]');
-    if(meta) meta.setAttribute("content", dark ? "#0E0E10" : "#141414");
-    if(persist !== false) store.set(THEME_KEY, dark ? "dark" : "light");
-    syncThemeUI();
-    if(persist !== false) showToast(dark ? "다크모드로 전환했어요" : "라이트모드로 전환했어요");
+    if(mode === "dark") setBgTheme("dark", persist !== false);
+    else if(mode === "light"){
+      const prev = store.get(BG_PREV_KEY);
+      setBgTheme((prev && prev !== "dark") ? prev : "white", persist !== false);
+    } else setBgTheme(mode, persist !== false);
   }
-  function toggleTheme(){ setTheme(currentTheme() === "dark" ? "light" : "dark"); }
+  function toggleTheme(){
+    if(currentTheme() === "dark"){
+      const prev = store.get(BG_PREV_KEY);
+      setBgTheme((prev && prev !== "dark") ? prev : "white", true);
+    } else setBgTheme("dark", true);
+  }
   function initTheme(){
-    setTheme(store.get(THEME_KEY) === "dark" ? "dark" : "light", false);
+    applyThemeAttrs(resolvedTheme());
+    syncThemeUI();
     const btn = $("#headerThemeBtn");
     if(btn) btn.addEventListener("click", toggleTheme);
-    $$("[data-theme-set]").forEach(b => b.addEventListener("click", () => {
-      const m = b.getAttribute("data-theme-set");
-      if(m !== currentTheme()) setTheme(m); else syncThemeUI();
+    $$("[data-bg-set]").forEach(b => b.addEventListener("click", () => {
+      const v = b.getAttribute("data-bg-set");
+      if(v !== themePrefs().bg) setBgTheme(v, true); else syncThemeUI();
+    }));
+    $$("[data-accent-set]").forEach(b => b.addEventListener("click", () => {
+      const v = b.getAttribute("data-accent-set");
+      if(v !== themePrefs().ac) setAccentTheme(v, true); else syncThemeUI();
     }));
   }
 

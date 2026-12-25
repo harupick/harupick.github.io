@@ -1198,72 +1198,142 @@ def hero_spec_text(p: dict) -> str:
     return " · ".join(parts[:3]) or "—"
 
 
-def hero_pool(data: dict) -> list[dict]:
-    prods = [p for p in data.get("products", []) if p.get("kind") == "ad" and p.get("link")]
-    by_id = {p["id"]: p for p in prods}
-    cat_label = {c["id"]: c["label"] for c in data.get("categories", [])}
-    pool: list[dict] = []
-    seen: set = set()
+HERO_SYN = [
+    (r"로봇\s*청소기", "로봇청소기"), (r"핸디.*청소기", "핸디청소기"),
+    (r"(유선|2IN1)\s*청소기", "유선청소기"), (r"무선\s*청소기", "무선청소기"),
+    (r"스프레이\s*맙|밀대\s*청소기", "밀대청소기"),
+    (r"전기\s*요|전기장판|전기매트|탄소매트|온돌마루|전기방석", "전기요"),
+    (r"전자\s*레인지", "전자레인지"), (r"화장지|롤화장지|두루마리", "화장지"),
+    (r"키친타[월올]", "키친타월"), (r"핸드\s*솝|핸드워시", "핸드솝"),
+    (r"배수구\s*세정제", "배수구세정제"), (r"주방\s*세제", "주방세제"),
+    (r"섬유\s*유연제", "섬유유연제"), (r"세탁\s*세제|액상세제", "세탁세제"),
+    (r"식기세척기.*세제", "식기세척기세제"), (r"모니터\s*받침대|모니터암", "모니터암"),
+    (r"모니터\s*조명|스크린바", "모니터조명"), (r"무선\s*마우스|무선마우스", "마우스"),
+    (r"보조\s*배터리", "보조배터리"), (r"물\s*티슈", "물티슈"),
+    (r"배변\s*패드", "배변패드"), (r"고양이.*(?:간식|스낵|캔|짜먹)", "고양이간식"),
+    (r"캡슐\s*커피", "캡슐커피"), (r"즉석밥|오뚜기밥|햇반", "즉석밥"),
+    (r"프라이팬|후라이팬", "프라이팬"),
+]
+HERO_BAD_TOK = ("키보드", "풋샴푸", "발을씻자", "장패드")
 
-    def add(a, b, kind, head, tags, lead=None, key=None):
-        if a["id"] == b["id"]:
-            return False
-        k = tuple(sorted((a["id"], b["id"])))
-        if k in seen:
-            return False
-        seen.add(k)
-        sa, sb = hero_short_name(a), hero_short_name(b)
-        if sa == sb:  # 같은 브랜드·품목이면 스펙 토큰으로 구분 (예: 1.5L vs 0.6L)
-            ta = _hero_spec_token(a.get("name") or "", sa)
-            tb = _hero_spec_token(b.get("name") or "", sb + ta)
-            if ta:
-                sa = (sa + " " + ta)[:26]
-            if tb:
-                sb = (sb + " " + tb)[:26]
-        if lead is None:
-            if kind == "type":
-                lead = f"{head.rstrip(',')} 인기 2종, {sa}·{sb} 단점·가격·특징 3줄 비교."
-            else:
-                lead = f"{hero_wa(sa)} {sb}, 리뷰로 검증된 {cat_label.get(a['cat'], '')} 인기 2종을 단점·가격·특징 3줄로 비교했어요."
+
+def _hero_norm_tokens(p: dict) -> set:
+    n = (p.get("name") or "").lower()
+    for rx, rep in HERO_SYN:
+        n = re.sub(rx, rep, n)
+    n = re.sub(r"[(),/·+]", " ", n)
+    toks = set()
+    for t in n.split():
+        t = re.sub(r"^\d+|\d+$", "", t)
+        if len(t) < 2:
+            continue
+        if re.fullmatch(r"[\d.]+(ml|l|cm|mm|kg|g|w|개|매|입|롤|켤레|세트|팩|정|호|인용|x\d+)?", t):
+            continue
+        if t in ("개입", "세트", "개", "팩"):
+            continue
+        toks.add(t)
+    br = (p.get("brand") or "").lower()
+    if br:
+        toks.discard(br)
+        toks = {t for t in toks if br not in t}
+    return toks
+
+
+def _hero_type_group(p: dict):
+    n = p.get("name") or ""
+    for key, rx, ex in HERO_TYPE_GROUPS:
+        if re.search(rx, n) and not (ex and re.search(ex, n)):
+            return key
+    for noun in HERO_NOUNS:
+        if noun in n:
+            return noun
+    return None
+
+
+def hero_pool(data: dict) -> list[dict]:
+    """v25: HERO_PAIRS 전면 재선별 — 같은 카테고리 · 같은 품목 · 비슷한 가격대(2.2배 이내)
+    · 리뷰 1,000+ · 서로 다른 선택 포인트(브랜드/용량/스펙 상이)만 남긴 진짜 라이벌 쌍."""
+    import math
+    prods = [p for p in data.get("products", []) if p.get("cat") != "info"]
+    elig = [p for p in prods if (p.get("reviews") or 0) >= 1000
+            and isinstance(p.get("price"), int) and p["price"] > 0]
+    toks = {p["id"]: _hero_norm_tokens(p) for p in elig}
+    specs = {p["id"]: set(m.group(1) for m in _HERO_SPEC_RE.finditer(p.get("name") or "")) for p in elig}
+    groups: dict = {}
+    for p in elig:
+        g = _hero_type_group(p)
+        if g:
+            groups.setdefault((p["cat"], g), []).append(p)
+
+    def pair_score(a, b):
+        if not (toks[a["id"]] & toks[b["id"]]):
+            return None
+        pa, pb = a["price"], b["price"]
+        hi, lo = max(pa, pb), min(pa, pb)
+        if hi / lo > 2.2 or hi - lo > max(15000, 0.55 * lo):
+            return None
+        if a["name"] == b["name"]:
+            return None
+        if (toks[a["id"]] ^ toks[b["id"]]) & set(HERO_BAD_TOK):
+            return None
+        sc = math.log10(a["reviews"] + 1) + math.log10(b["reviews"] + 1) + 4 * (1 - (hi - lo) / hi)
+        if (a.get("brand") or "") != (b.get("brand") or ""):
+            sc += 2.5
+        if specs[a["id"]] != specs[b["id"]]:
+            sc += 1.5
+        return sc
+
+    cat_order = {c["id"]: i for i, c in enumerate(data.get("categories", []))}
+    cat_label = {c["id"]: c.get("label", "") for c in data.get("categories", [])}
+    selected = []
+    used = set()
+    for (cat, g), arr in sorted(groups.items(), key=lambda kv: (cat_order.get(kv[0][0], 99), kv[0][1])):
+        cand = []
+        for i in range(len(arr)):
+            for j in range(i + 1, len(arr)):
+                sc = pair_score(arr[i], arr[j])
+                if sc is not None:
+                    cand.append((sc, arr[i], arr[j]))
+        cand.sort(key=lambda x: (-x[0], x[1]["id"], x[2]["id"]))
+        cap = 3 if len(arr) >= 6 else 2
+        got = 0
+        for sc, a, b in cand:
+            if a["id"] in used or b["id"] in used:
+                continue
+            if hero_short_name(a) == hero_short_name(b):
+                continue
+            selected.append((sc, cat, g, a, b))
+            used.add(a["id"])
+            used.add(b["id"])
+            got += 1
+            if got >= cap:
+                break
+
+    selected.sort(key=lambda x: (-x[0], x[1], x[2], x[3]["id"]))
+    pool = []
+    for _sc, cat, g, a, b in selected:
+        noun = g.replace("·", " ").strip()
+        shortA, shortB = hero_short_name(a), hero_short_name(b)
+        lead = (f"{hero_wa(shortA)} {shortB}, 같은 {cat_label.get(cat, '')} 안 "
+                f"비슷한 가격대 {noun} 2종을 가격·리뷰·핵심 강점 3줄로 비교했어요.")
+        if len(lead) > 82:
+            lead = f"{hero_wa(shortA)} {shortB}, 비슷한 가격대 {noun} 2종을 3줄로 비교했어요."
         pool.append({
-            "kind": kind, "key": key or (kind + "-" + k[0]), "cat": a["cat"], "head": head,
-            "a": a["id"], "b": b["id"], "shortA": sa, "shortB": sb, "tags": tags,
-            "lead": lead, "fitA": hero_fit_phrase(a.get("fit") or ""),
+            "kind": "rival",
+            "key": f"rival-{cat}-{a['id']}-{b['id']}"[:120],
+            "cat": cat,
+            "head": f"{noun},",
+            "a": a["id"], "b": b["id"],
+            "shortA": shortA, "shortB": shortB,
+            "tags": [noun, noun],
+            "lead": lead,
+            "fitA": hero_fit_phrase(a.get("fit") or ""),
             "fitB": hero_fit_phrase(b.get("fit") or ""),
         })
-        return True
-
-    # 1) 카테고리 대표 쌍 — 카테고리별 상위 검증 상품 2종
-    for c in data.get("categories", []):
-        cid = c["id"]
-        if cid == "info":
-            continue
-        items = sorted([p for p in prods if p.get("cat") == cid and (p.get("reviews") or 0) >= 300],
-                       key=lambda p: (-_hero_score(p), p["id"]))
-        if len(items) >= 2:
-            add(items[0], items[1], "category", HERO_CAT_HEAD.get(cid, c.get("label", "") + ","),
-                [hero_short_name(items[0]), hero_short_name(items[1])])
-
-    # 2) 크로스 테마 쌍 (큐레이션 문구 + 자동 선택)
-    for t in HERO_THEMES:
-        A = sorted([p for p in prods if re.search(t["a"], p.get("name") or "")],
-                   key=lambda p: (-_hero_score(p), p["id"]))
-        B = sorted([p for p in prods if re.search(t["b"], p.get("name") or "")],
-                   key=lambda p: (-_hero_score(p), p["id"]))
-        if A and B:
-            add(A[0], B[0], "theme", t["head"], t["tags"], t["lead"], key="theme-" + t["key"])
-
-    # 3) 품목별 상위 2종 쌍
-    for noun, rx, excl in HERO_TYPE_GROUPS:
-        items = sorted([p for p in prods if re.search(rx, p.get("name") or "")
-                        and not (excl and re.search(excl, p.get("name") or ""))
-                        and (p.get("reviews") or 0) >= 300],
-                       key=lambda p: (-_hero_score(p), p["id"]))
-        if len(items) >= 2:
-            add(items[0], items[1], "type", noun + ",", [noun, noun], None, key="type-" + noun)
-
-    # 풀 전체가 by_id 상품만 참조하도록 보정
-    return [x for x in pool if x["a"] in by_id and x["b"] in by_id]
+    if pool:
+        idx = kst_today()["dayNum"] % len(pool)
+        pool = pool[-idx:] + pool[:-idx] if idx else pool
+    return pool
 
 
 def kst_today() -> dict:
@@ -1282,7 +1352,7 @@ _HERO_MINUS_SVG = ('<svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke
 
 
 def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
-    """오늘의 맞대결 static 슬라이드 1장 — JS heroSlideMarkup 과 같은 마크업."""
+    """오늘의 맞대결 static 슬라이드 1장 — JS heroSlideMarkup 과 같은 v25 장점 우선 템플릿."""
     prods = {p["id"]: p for p in data.get("products", [])}
     a, b = prods.get(pair["a"]), prods.get(pair["b"])
     if not a or not b:
@@ -1290,8 +1360,17 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
     la, lb = esc_text(pair["shortA"]), esc_text(pair["shortB"])
     t = pair["tags"] if len(pair.get("tags") or []) >= 2 else [pair["shortA"], pair["shortB"]]
     cmp_val = f"{pair['a']},{pair['b']}"
-    rev_a = f"리뷰 {a['reviews']:,}개" if isinstance(a.get("reviews"), int) else ""
-    rev_b = f"리뷰 {b['reviews']:,}개" if isinstance(b.get("reviews"), int) else ""
+    ra_n, rb_n = a.get("reviews") or 0, b.get("reviews") or 0
+    pa_n, pb_n = a.get("price") or 0, b.get("price") or 0
+    rev_a = f"{ra_n:,}개" if isinstance(a.get("reviews"), int) else "—"
+    rev_b = f"{rb_n:,}개" if isinstance(b.get("reviews"), int) else "—"
+    wp_a, wp_b = (" hd-win" if pa_n < pb_n else ""), (" hd-win" if pb_n < pa_n else "")
+    wr_a, wr_b = (" hd-win" if ra_n > rb_n else ""), (" hd-win" if rb_n > ra_n else "")
+    wp_a_tag = '<span class="hd-win-tag">우세</span>' if pa_n < pb_n else ""
+    wp_b_tag = '<span class="hd-win-tag">우세</span>' if pb_n < pa_n else ""
+    wr_a_tag = '<span class="hd-win-tag">우세</span>' if ra_n > rb_n else ""
+    wr_b_tag = '<span class="hd-win-tag">우세</span>' if rb_n > ra_n else ""
+    con_a, con_b = esc_text(hero_con_text(a)), esc_text(hero_con_text(b))
     alt = f"{esc_attr(a.get('imgAlt') or a['name'])} vs {esc_attr(b.get('imgAlt') or b['name'])} 비교"
     kicker = esc_text(iso.replace("-", "."))
     lines = [
@@ -1299,14 +1378,18 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         '          <div class="hero-copy">',
         f'            <span class="hero-kicker">{kicker}</span>',
         f'            <h2>{esc_text(pair["head"])}<br><span class="hl">{la}</span> vs <span class="hl">{lb}</span></h2>',
-        f'            <p class="hero-lead">{esc_text(pair["lead"])}</p>',
+        '            <div class="hero-pros" role="group" aria-label="이런 분께 딱!">',
+        '              <span class="hero-pros-badge">이런 분께 딱!</span>',
+        f'              <div class="hero-pros-row"><span class="hp-who">A · {la}</span><span class="hp-fit">{esc_text(pair["fitA"])}</span></div>',
+        f'              <div class="hero-pros-row"><span class="hp-who">B · {lb}</span><span class="hp-fit">{esc_text(pair["fitB"])}</span></div>',
+        '            </div>',
         '            <div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">',
         f'              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · {esc_text(t[0])}</span><span class="hd-cell hd-b" role="columnheader">B · {esc_text(t[1])}</span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>{esc_text(a["priceText"])}</strong> <small>{esc_text(rev_a)}</small></span><span class="hd-cell hd-b" role="cell"><strong>{esc_text(b["priceText"])}</strong> <small>{esc_text(rev_b)}</small></span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">단점</span><span class="hd-cell hd-a" role="cell"><span class="hd-con">{esc_text(hero_con_text(a))}</span></span><span class="hd-cell hd-b" role="cell"><span class="hd-con">{esc_text(hero_con_text(b))}</span></span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">특징·유지비</span><span class="hd-cell hd-a" role="cell">{esc_text(hero_spec_text(a))}</span><span class="hd-cell hd-b" role="cell">{esc_text(hero_spec_text(b))}</span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a{wp_a}" role="cell"><strong>{esc_text(a["priceText"])}{wp_a_tag}</strong></span><span class="hd-cell hd-b{wp_b}" role="cell"><strong>{esc_text(b["priceText"])}{wp_b_tag}</strong></span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a{wr_a}" role="cell"><strong>{rev_a}{wr_a_tag}</strong></span><span class="hd-cell hd-b{wr_b}" role="cell"><strong>{rev_b}{wr_b_tag}</strong></span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">{esc_text(hero_spec_text(a))}</span><span class="hd-cell hd-b" role="cell">{esc_text(hero_spec_text(b))}</span></div>',
         '            </div>',
-        f'            <div class="hero-pills"><span class="hero-pill rec">{_HERO_CHECK_SVG} <span>이런 분은 {la} · {esc_text(pair["fitA"])}</span></span><span class="hero-pill pass">{_HERO_MINUS_SVG} <span>이런 분은 {lb} · {esc_text(pair["fitB"])}</span></span></div>',
+        f'            <p class="hero-cons" role="note" aria-label="아쉬운 점" title="A · {con_a} / B · {con_b}"><span class="hc-k">아쉬운 점</span> <span class="hd-con">A · {con_a}</span> <span class="hd-con">B · {con_b}</span></p>',
         '            <div class="btn-row hero-btns">',
         f'              <button class="btn" type="button" data-open="{esc_attr(pair["a"])}">A 자세히 보기</button>',
         f'              <button class="btn" type="button" data-open="{esc_attr(pair["b"])}">B 자세히 보기</button>',

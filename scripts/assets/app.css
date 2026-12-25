@@ -3648,3 +3648,144 @@ html.font-lg .info-fb-item strong { font-size: 16px; }
 html.font-lg .info-fb-meta { font-size: 13.5px; }
 html.font-lg .info-fb-go { font-size: 14px; }
 /* v25-font-lg:auto:end */
+
+/* ==========================================================================
+   v25 (steering): 취향 배경 테마 5종 + 시즌 자동 · 포인트 컬러 5종 + 시즌 자동
+   · 오늘의 맞대결 장점 우선 템플릿 (hero-pros / hero-cons / hd-win)
+   ========================================================================== */
+html { --accent-solid: var(--accent); --accent-text: var(--accent); }
+
+/* ---- 배경 팔레트 (라이트 5종 + 시즌 크리스마스) ---- */
+html[data-bg-theme="white"] { --canvas: #FFFFFF; --surface: #FFFFFF; --bg-tint: #F7F7F5; }
+html[data-bg-theme="paper"] { --canvas: #F6F3EE; --surface: #FCFBF8; --bg-tint: #EDE7DD; }
+html[data-bg-theme="sage"]  { --canvas: #F1F5F2; --surface: #F9FBF9; --bg-tint: #E5ECE7; }
+html[data-bg-theme="blue"]  { --canvas: #F1F4F8; --surface: #F9FBFD; --bg-tint: #E4EAF2; }
+html[data-bg-theme="xmas"]  { --canvas: #F2F7F3; --surface: #FCFDFB; --bg-tint: #E2EEE5; }
+html[data-bg-theme="white"] body, html[data-bg-theme="paper"] body, html[data-bg-theme="sage"] body,
+html[data-bg-theme="blue"] body, html[data-bg-theme="xmas"] body { background: var(--canvas); }
+html[data-bg-theme="white"], html[data-bg-theme="paper"], html[data-bg-theme="sage"],
+html[data-bg-theme="blue"], html[data-bg-theme="xmas"] { background: var(--bg-tint); }
+html[data-bg-theme="paper"] .site-head, html[data-bg-theme="paper"] #mobileBottomNav { background: rgba(252,251,248,.94); }
+html[data-bg-theme="sage"] .site-head, html[data-bg-theme="sage"] #mobileBottomNav { background: rgba(249,251,249,.94); }
+html[data-bg-theme="blue"] .site-head, html[data-bg-theme="blue"] #mobileBottomNav { background: rgba(249,251,253,.94); }
+html[data-bg-theme="xmas"] .site-head, html[data-bg-theme="xmas"] #mobileBottomNav { background: rgba(252,253,251,.94); }
+
+/* ---- 포인트 컬러 팔레트 (라이트) ---- */
+html[data-theme="light"][data-accent="black"]   { --accent: #141414; --accent-ink: #2C4A6E; --accent-soft: #F2F2F0; --accent-solid: #141414; --accent-text: #141414; }
+html[data-theme="light"][data-accent="coral"]   { --accent: #E2554A; --accent-ink: #B8372E; --accent-soft: #FDECEB; --accent-solid: #BE3A30; --accent-text: #B8372E; }
+html[data-theme="light"][data-accent="emerald"] { --accent: #15805A; --accent-ink: #0F6446; --accent-soft: #E6F4EE; --accent-solid: #15805A; --accent-text: #0F6446; }
+html[data-theme="light"][data-accent="royal"]   { --accent: #2457D6; --accent-ink: #1C44AA; --accent-soft: #EBF0FC; --accent-solid: #2457D6; --accent-text: #1C44AA; }
+html[data-theme="light"][data-accent="violet"]  { --accent: #7343D6; --accent-ink: #5A32A8; --accent-soft: #F2ECFC; --accent-solid: #7343D6; --accent-text: #5A32A8; }
+html[data-theme="light"][data-accent="xmas"]    { --accent: #B4232E; --accent-ink: #8E1A24; --accent-soft: #FBECEC; --accent-solid: #B4232E; --accent-text: #9E1E28; }
+html[data-theme="light"][data-accent="seollal"] { --accent: #8C1D2F; --accent-ink: #6E1624; --accent-soft: #F8EEE6; --accent-solid: #8C1D2F; --accent-text: #7A1A29; }
+html[data-theme="light"][data-accent="spring"]  { --accent: #D94F6A; --accent-ink: #B0334D; --accent-soft: #FDEFF1; --accent-solid: #BC3550; --accent-text: #B8334E; }
+html[data-theme="light"][data-accent="summer"]  { --accent: #2457D6; --accent-ink: #1C44AA; --accent-soft: #EBF0FC; --accent-solid: #2457D6; --accent-text: #1C44AA; }
+html[data-theme="light"][data-accent="autumn"]  { --accent: #B45309; --accent-ink: #8A3F07; --accent-soft: #FBEFE2; --accent-solid: #B45309; --accent-text: #8A3F07; }
+
+/* ---- 포인트 컬러 팔레트 (다크 — 선명한 톤 + soft 투명) ---- */
+html[data-theme="dark"][data-accent="black"]   { --accent: #7AA2F7; --accent-ink: #93C5FD; --accent-soft: #18233A; --accent-solid: #2F5BD0; --accent-text: #7AA2F7; }
+html[data-theme="dark"][data-accent="coral"]   { --accent: #FF8A80; --accent-ink: #FFB3AC; --accent-soft: rgba(226,85,74,.22); --accent-solid: #BE3A30; --accent-text: #FF8A80; }
+html[data-theme="dark"][data-accent="emerald"] { --accent: #4FD1A0; --accent-ink: #8FE3C0; --accent-soft: rgba(21,128,90,.26); --accent-solid: #15805A; --accent-text: #4FD1A0; }
+html[data-theme="dark"][data-accent="royal"]   { --accent: #7AA2FF; --accent-ink: #A9C1FF; --accent-soft: rgba(36,87,214,.28); --accent-solid: #2457D6; --accent-text: #7AA2FF; }
+html[data-theme="dark"][data-accent="violet"]  { --accent: #B191FF; --accent-ink: #D0BCFF; --accent-soft: rgba(115,67,214,.28); --accent-solid: #7343D6; --accent-text: #B191FF; }
+html[data-theme="dark"][data-accent="xmas"]    { --accent: #FF8A8A; --accent-ink: #FFB3B3; --accent-soft: rgba(180,35,46,.26); --accent-solid: #B4232E; --accent-text: #FF8A8A; }
+html[data-theme="dark"][data-accent="seollal"] { --accent: #E89AA6; --accent-ink: #F5C2CA; --accent-soft: rgba(140,29,47,.30); --accent-solid: #8C1D2F; --accent-text: #E89AA6; }
+html[data-theme="dark"][data-accent="spring"]  { --accent: #FF8FA3; --accent-ink: #FFB7C3; --accent-soft: rgba(217,79,106,.24); --accent-solid: #BC3550; --accent-text: #FF8FA3; }
+html[data-theme="dark"][data-accent="summer"]  { --accent: #7AA2FF; --accent-ink: #A9C1FF; --accent-soft: rgba(36,87,214,.28); --accent-solid: #2457D6; --accent-text: #7AA2FF; }
+html[data-theme="dark"][data-accent="autumn"]  { --accent: #F0A85A; --accent-ink: #FFC98F; --accent-soft: rgba(180,83,9,.26); --accent-solid: #B45309; --accent-text: #F0A85A; }
+
+/* ---- 포인트 컬러 적용: 흰 글자 올라가는 채움은 --accent-solid(대비 4.5:1+) ---- */
+.btn.primary, .channels .btn.primary, .p-pill.pick, .rank-badge.top1, .cb-go,
+.cmp-link, .cmp-badge.example, .calc-go { background: var(--accent-solid); border-color: var(--accent-solid); }
+.chip.active, .qs-fchip.active, .finder-tab.active { background: var(--accent-solid); border-color: var(--accent-solid); color: #FFFFFF; }
+.chip.active .chip-n { background: rgba(255,255,255,.18); color: #FFFFFF; opacity: 1; }
+html[data-theme="dark"] .chip.active, html[data-theme="dark"] .qs-fchip.active,
+html[data-theme="dark"] .rank-badge.top1 { background: var(--accent-solid); border-color: var(--accent-solid); color: #FFFFFF; }
+html[data-theme="dark"] .chip.active .chip-n { color: #FFFFFF; opacity: .8; }
+html[data-theme="light"] .nav-tab.active, html[data-theme="light"] .hero-kicker, html[data-theme="light"] .hc-tag,
+html[data-theme="light"] .sec-kicker, html[data-theme="light"] .shelf-num, html[data-theme="light"] .more-btn,
+html[data-theme="light"] .quick-view, html[data-theme="light"] .disclosure-title, html[data-theme="light"] .cmp-kicker,
+html[data-theme="light"] .rel-link, html[data-theme="light"] .sg-k, html[data-theme="light"] .ft-state,
+html[data-theme="light"] .hero h2 .hl, html[data-theme="light"] .ls-live { color: var(--accent-text); }
+html[data-theme="light"] .mbn-item.active { color: var(--accent-text); }
+html[data-theme="dark"] .mbn-item.active { color: var(--accent); }
+.theme-seg { border-color: var(--accent-solid); }
+.theme-seg-btn.active, .theme-seg-btn[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--accent-solid); position: relative; z-index: 1; }
+.p-card.deep-target, .p-card.hp-hash-target { box-shadow: 0 0 0 3px var(--accent-soft), 0 18px 40px rgba(20,20,20,.16); }
+.hero-pros-badge, .hd-win-tag, .season-badge { color: #FFFFFF; }
+
+/* ---- 전체 메뉴: 배경 테마 · 포인트 컬러 스와치 (48px+ 터치) ---- */
+.menu-bg-row { flex-wrap: wrap; row-gap: 8px; }
+.menu-bg-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; width: 100%; }
+.bg-swatches { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; width: 100%; }
+.bg-swatch {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  min-height: 58px; padding: 6px 2px 5px; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--surface); color: var(--ink-2); font-family: inherit; cursor: pointer;
+  transition: border-color .15s, box-shadow .15s, transform .12s;
+}
+.bg-swatch:hover { border-color: var(--line-strong); }
+.bg-swatch:active { transform: scale(.97); }
+.bg-swatch.active, .bg-swatch[aria-pressed="true"] { border-color: var(--accent-solid); box-shadow: 0 0 0 2px var(--accent-soft), inset 0 0 0 1px var(--accent-solid); color: var(--ink); }
+.bg-swatch:focus-visible { outline: 2px solid var(--accent-solid); outline-offset: 2px; }
+.bg-sw-dot { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 999px; border: 1px solid var(--line-strong); font-size: 12px; line-height: 1; flex: 0 0 auto; }
+.bg-sw-label { display: block; font-size: 9.5px; font-weight: 700; line-height: 1.15; letter-spacing: -.03em; white-space: nowrap; }
+.bg-sw-white { background: #FFFFFF; }
+.bg-sw-paper { background: #F6F3EE; border-color: #DCCFBC; }
+.bg-sw-sage  { background: #DCE9DF; border-color: #B9CFC0; }
+.bg-sw-blue  { background: #DEE7F4; border-color: #B8C8E2; }
+.bg-sw-dark  { background: #141417; border-color: #3A3A42; }
+.bg-sw-auto  { background: conic-gradient(from 210deg, #14532D, #B4232E, #2457D6, #F1F5F2, #14532D); color: #FFFFFF; text-shadow: 0 1px 2px rgba(0,0,0,.4); font-size: 11px; }
+.bg-ac-auto  { background: conic-gradient(from 210deg, #141414, #E2554A, #15805A, #2457D6, #7343D6, #141414); color: #FFFFFF; text-shadow: 0 1px 2px rgba(0,0,0,.4); font-size: 11px; }
+.bg-ac-black   { background: #141414; border-color: #141414; }
+.bg-ac-coral   { background: #E2554A; border-color: #C23F35; }
+.bg-ac-emerald { background: #15805A; border-color: #0E6446; }
+.bg-ac-royal   { background: #2457D6; border-color: #1B46B0; }
+.bg-ac-violet  { background: #7343D6; border-color: #5C33B4; }
+html[data-theme="dark"] .bg-swatch { background: var(--surface-soft); }
+html[data-theme="dark"] .bg-sw-white { background: #FFFFFF; }
+html[data-theme="dark"] .bg-swatch.active, html[data-theme="dark"] .bg-swatch[aria-pressed="true"] { background: var(--surface); }
+
+/* ---- 시즌 배지 (크리스마스 에디션) ---- */
+.season-badge {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 999px;
+  background: #14532D; color: #FFFFFF; font-size: 10px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(20,83,45,.22);
+}
+
+/* ---- 오늘의 맞대결 v25: 장점 우선 템플릿 ---- */
+.hero-pros {
+  display: flex; flex-direction: column; gap: 7px; width: 100%; max-width: 470px; padding: 12px 14px 13px;
+  border-radius: 14px; background: var(--accent-soft); border: 1px solid var(--line);
+}
+.hero-pros-badge {
+  display: inline-flex; align-self: flex-start; align-items: center; height: 22px; padding: 0 9px;
+  border-radius: 999px; background: var(--accent-solid); font-size: 11px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap;
+}
+.hero-pros-row { display: flex; align-items: baseline; gap: 8px; line-height: 1.48; }
+.hp-who { flex: 0 0 auto; max-width: 42%; font-size: 11.5px; font-weight: 800; letter-spacing: -.02em; color: var(--accent-text, var(--accent)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hp-fit { flex: 1 1 auto; min-width: 0; font-size: 14px; font-weight: 700; letter-spacing: -.025em; color: var(--ink); }
+.hero-diff .hd-cell.hd-win strong { color: var(--ink); }
+.hd-win-tag {
+  display: inline-flex; align-items: center; height: 17px; margin-left: 5px; padding: 0 5px; border-radius: 5px;
+  background: var(--accent-solid); font-size: 9px; font-weight: 800; letter-spacing: -.01em; vertical-align: 2px; white-space: nowrap;
+}
+.hero-cons {
+  display: flex; align-items: center; gap: 6px; width: 100%; max-width: 470px; margin: 0; padding: 2px 2px 0;
+  font-size: 12px; line-height: 1.5; color: var(--sub); white-space: nowrap; overflow: hidden;
+}
+.hero-cons .hc-k { flex: 0 0 auto; display: inline-flex; align-items: center; height: 19px; padding: 0 6px; border-radius: 5px; background: var(--surface-soft); border: 1px solid var(--line); font-size: 10.5px; font-weight: 700; color: var(--sub); }
+.hero-cons .hd-con { min-width: 0; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
+@media (max-width: 480px) {
+  .hp-fit { font-size: 13px; }
+  .hero-cons { font-size: 11.5px; }
+}
+/* 글자 크게 모드 보정 */
+html.font-lg .bg-swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html.font-lg .bg-swatch { min-height: 62px; }
+html.font-lg .bg-sw-label { font-size: 11.5px; }
+html.font-lg .hp-who { font-size: 13px; }
+html.font-lg .hp-fit { font-size: 15.5px; }
+html.font-lg .hero-cons { font-size: 13px; }
+html.font-lg .hero-pros-badge { font-size: 12.5px; height: 24px; }
+html.font-lg .hd-win-tag { font-size: 10px; height: 19px; }

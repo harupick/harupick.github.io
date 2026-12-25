@@ -2146,7 +2146,7 @@ def check_v17(rep: Report):
     if 'Less regret' in idx:
         rep.err("v17_hero: old English headline 'Less regret' still present")
 
-    # 2) 라이트/다크 테마 (hp_theme · head 초기 스크립트 FOUC 0 · 다크 변수 · 헤더 원탭 + 메뉴 2칸 토글 동기화)
+    # 2) 라이트/다크 + 취향 배경/포인트/시즌 자동 테마 (hp_theme · hp_bg_theme · hp_accent · head 초기 스크립트 FOUC 0)
     for need in ('localStorage.getItem("hp_theme") === "dark"',
                  "setAttribute(\"data-theme\", \"dark\")",
                  "meta[name=theme-color]",
@@ -2157,16 +2157,23 @@ def check_v17(rep: Report):
                  '--accent: #7AA2F7;', '--accent-ink: #93C5FD;',
                  'const THEME_KEY = "hp_theme";', 'function currentTheme(){', 'function setTheme(mode, persist){',
                  'function toggleTheme(){', 'function syncThemeUI(){', 'function initTheme(){',
-                 'store.set(THEME_KEY, dark ? "dark" : "light")',
-                 'setTheme(store.get(THEME_KEY) === "dark" ? "dark" : "light", false);',
+                 'const BG_KEY = "hp_bg_theme";', 'const ACCENT_KEY = "hp_accent";',
+                 'function kstSeason(){', 'function resolvedTheme(){', 'function setBgTheme(pref, persist){',
+                 'function setAccentTheme(pref, persist){', 'applyThemeAttrs(resolvedTheme());',
+                 'store.set(THEME_KEY, pref === "dark" ? "dark" : "light");',
                  'const label = dark ? "라이트모드로 전환" : "다크모드로 전환";',
                  'btn.setAttribute("aria-label", label);',
-                 'meta.setAttribute("content", dark ? "#0E0E10" : "#141414");',
+                 'meta.setAttribute("content", r.bg === "dark" ? "#0E0E10" : "#141414");',
                  'if(btn) btn.addEventListener("click", toggleTheme);',
-                 '$$("[data-theme-set]").forEach(b => b.addEventListener("click", () => {',
-                 'id="menuThemeLi"', '>화면 테마</span>', 'id="menuThemeDesc"',
-                 'data-theme-set="light" aria-pressed="true">라이트</button>',
-                 'data-theme-set="dark" aria-pressed="false">다크</button>',
+                 '$$("[data-bg-set]").forEach(b => b.addEventListener("click", () => {',
+                 '$$("[data-accent-set]").forEach(b => b.addEventListener("click", () => {',
+                 'id="menuThemeLi"', '>배경 테마</span>', 'id="menuThemeDesc"',
+                 'id="menuAccentLi"', '>포인트 컬러</span>', 'id="menuAccentDesc"',
+                 'data-bg-set="auto"', 'data-bg-set="white"', 'data-bg-set="paper"', 'data-bg-set="sage"',
+                 'data-bg-set="blue"', 'data-bg-set="dark"',
+                 'data-accent-set="auto"', 'data-accent-set="black"', 'data-accent-set="coral"',
+                 'data-accent-set="emerald"', 'data-accent-set="royal"', 'data-accent-set="violet"',
+                 '>시즌 자동</span></button>',
                  '.head-theme .ht-sun { display: none; }',
                  'html[data-theme="dark"] .head-theme .ht-moon { display: none; }',
                  'html[data-theme="dark"] .head-theme .ht-sun { display: block; }',
@@ -2610,8 +2617,9 @@ def check_v20(rep: Report, data: dict):
     # 7) 오늘의 맞대결 — 실시간 가격·리뷰·단점 3줄 비교 + 4버튼 + 품절/삭제 건너뛰기
     for need in ('function heroRevText(c){', 'function heroConText(c){', 'function heroSpecLine(c){',
                  'function heroCardOk(c){', 'function heroPairOk(pair){',
-                 'hero-diff-row hd-head', 'role="rowheader">가격</span>', 'role="rowheader">단점</span>',
-                 'role="rowheader">특징·유지비</span>', 'hd-con',
+                 'hero-diff-row hd-head', 'role="rowheader">가격</span>', 'role="rowheader">리뷰</span>',
+                 'role="rowheader">핵심 강점</span>', 'hd-con', 'hero-pros', 'hero-pros-badge',
+                 '이런 분께 딱!', 'hero-cons', '아쉬운 점', 'hd-win-tag',
                  'data-open="\' + esc(pair.a) + \'">A 자세히 보기</button>',
                  'data-open="\' + esc(pair.b) + \'">B 자세히 보기</button>',
                  'data-hero-save="\' + esc(cmpVal) + \'">둘 다 찜하기</button>',
@@ -2770,11 +2778,24 @@ def check_v23(rep: Report, data: dict):
                         rep.err(f"v23_hero: pair {p.get('key')} missing field {f}")
                 if len(p.get("tags") or []) != 2:
                     rep.err(f"v23_hero: pair {p.get('key')} must carry 2 tags")
-            kinds = [p.get("kind") for p in pool]
-            if kinds.count("category") != 17:
-                rep.err(f"v23_hero: expected 17 category pairs (found {kinds.count('category')})")
-            if kinds.count("theme") < 7:
-                rep.err(f"v23_hero: expected 7+ curated theme pairs (found {kinds.count('theme')})")
+            # v25: 전면 재선별 — 같은 카테고리 · 비슷한 가격대(2.2배 이내) · 리뷰 1,000+ · 서로 다른 선택 포인트 · 중복 상품 0
+            seen_pid = set()
+            for p in pool:
+                pa, pb = by_id.get(p["a"]), by_id.get(p["b"])
+                if not pa or not pb:
+                    continue
+                if pa.get("cat") != pb.get("cat"):
+                    rep.err(f"v25_hero: pair {p.get('key')} must be same category ({pa.get('cat')} vs {pb.get('cat')})")
+                pa_n, pb_n = pa.get("price") or 0, pb.get("price") or 0
+                if not pa_n or not pb_n or max(pa_n, pb_n) / min(pa_n, pb_n) > 2.2:
+                    rep.err(f"v25_hero: pair {p.get('key')} price gap too wide ({pa_n} vs {pb_n})")
+                if min(pa.get("reviews") or 0, pb.get("reviews") or 0) < 1000:
+                    rep.err(f"v25_hero: pair {p.get('key')} must have 1,000+ reviews each")
+                if pa["id"] in seen_pid or pb["id"] in seen_pid:
+                    rep.err(f"v25_hero: product reused across pairs ({p['a']} / {p['b']})")
+                seen_pid.update((pa["id"], pb["id"]))
+                if p.get("shortA") == p.get("shortB"):
+                    rep.err(f"v25_hero: pair {p.get('key')} short names must differ")
             # 30일 이상 매일 안 겹침: 풀 크기 = 30+
             if len(pool) < 30:
                 rep.err("v23_hero: pool too small to avoid repeats for a month")
@@ -2861,12 +2882,12 @@ def check_v23(rep: Report, data: dict):
         rep.err("v23_qa: duplicate '베스트 상품 TOP 10' header must be renamed in #bestView")
     if "순위 10분마다 갱신 · 가격은 카드 기준일" not in idx:
         rep.err("v23_qa: TOP10 meta must clarify '순위 10분마다 갱신 · 가격은 카드 기준일'")
-    if "이런 분은 " not in idx:
-        rep.err("v23_qa: hero pills must read '이런 분은 A / 이런 분은 B'")
+    if "이런 분께 딱!" not in idx:
+        rep.err("v25_qa: hero pros must read '이런 분께 딱!'")
 
     cat_summary = ", ".join(f"{c['id']} {c['count']}" for c in data["categories"] if c["id"] != "info")
     rep.ok(f"v23 (Wave7-I+88 · 전기세 계산기 · 맞대결 엔진 · 토리 QA): products={products_n}+info={info_n}={products_n + info_n} · "
-           f"카테고리 18 · 2026-12-25 스냅샷 893종 · 맞대결 풀 66쌍(카테고리 17+테마 9+품목 40) · "
+           f"카테고리 18 · 2026-12-25 스냅샷 893종 · 맞대결 풀 v25 전면 재선별(같은 카테고리·같은 품목·가격 2.2배 이내·리뷰 1,000+·중복 0) · "
            f"계산기 W 자동 추출 + 평균 31종 + 2026 한전(슈퍼유저 736.2·기금 2.7%) · 토리 QA 수정 23건 · 카테고리별 = {cat_summary}")
 
 
@@ -3017,7 +3038,11 @@ def check_v25(rep: Report, data: dict):
     if mm_m:
         mm = mm_m.group(0)
         for need in ('>가 보통</button>', '>가+ 크게</button>', 'data-font-set="normal"', 'data-font-set="lg"',
-                     '>화면 테마</span>', 'data-theme-set="light"', 'data-theme-set="dark"',
+                     '>배경 테마</span>', 'data-bg-set="auto"', 'data-bg-set="white"', 'data-bg-set="paper"',
+                     'data-bg-set="sage"', 'data-bg-set="blue"', 'data-bg-set="dark"',
+                     '>포인트 컬러</span>', 'data-accent-set="auto"', 'data-accent-set="black"',
+                     'data-accent-set="coral"', 'data-accent-set="emerald"', 'data-accent-set="royal"',
+                     'data-accent-set="violet"', '시즌 자동',
                      '>하루픽 공유하기</span>', '>앱으로 설치하기</span>', 'sheet-close-btn'):
             if need not in mm:
                 rep.err(f"v25_menu: #menuModal missing: {need}")
@@ -3078,15 +3103,38 @@ def check_v25(rep: Report, data: dict):
     bad_tag = re.search(r'<span class="tag[^"]*">[^<]+</span><span class="tag', html)
     if bad_tag:
         rep.err("v25_qa: tag badges must be separated by a space in static cards")
-    if '<strong>24,870원</strong><small>' in html or '</strong><small>' in js:
-        rep.err("v25_qa: hero price/review text must be separated by a space")
-    if '</strong> <small>' not in html or '</strong> <small>' not in js:
-        rep.err("v25_qa: hero price/review spacing fix missing")
+    if 'hero-pros-row"><span class="hp-who">A · ' not in html or 'hero-pros-row"><span class="hp-who">A · ' not in js:
+        rep.err("v25_hero: pros-first template (hero-pros-row) missing in static slide / JS renderer")
+    if 'hero-cons' not in html or 'hero-cons' not in js:
+        rep.err("v25_hero: compact '아쉬운 점' hero-cons line missing")
 
     # 7) v24.1 해시 딥링크 보존 (기존 check_v24 와 별개로 v25 회귀 확인)
     for need in ('function goHash(', 'revealHashTarget', 'hp-hash-target', 'IDCAT'):
         if need not in js:
             rep.err(f"v25_hash: deep-link hook missing: {need}")
+
+    # 8) (steering) 취향 배경 테마 5종 + 시즌 자동 · 포인트 컬러 5종 + 시즌 자동 · 장점 우선 맞대결 전체 적용
+    for need in ('localStorage.getItem("hp_bg_theme")', 'localStorage.getItem("hp_accent")',
+                 'html[data-bg-theme="white"] { --canvas: #FFFFFF; --surface: #FFFFFF; --bg-tint: #F7F7F5; }',
+                 'html[data-bg-theme="paper"] { --canvas: #F6F3EE; --surface: #FCFBF8; --bg-tint: #EDE7DD; }',
+                 'html[data-bg-theme="sage"]  { --canvas: #F1F5F2; --surface: #F9FBF9; --bg-tint: #E5ECE7; }',
+                 'html[data-bg-theme="blue"]  { --canvas: #F1F4F8; --surface: #F9FBFD; --bg-tint: #E4EAF2; }',
+                 'html[data-theme="light"][data-accent="coral"]   { --accent: #E2554A;',
+                 'html[data-theme="light"][data-accent="emerald"] { --accent: #15805A;',
+                 'html[data-theme="light"][data-accent="royal"]   { --accent: #2457D6;',
+                 'html[data-theme="light"][data-accent="violet"]  { --accent: #7343D6;',
+                 'id="seasonBadge"', '크리스마스 에디션', 'data-season'):
+        if need not in html and need not in css:
+            rep.err(f"v25_theme: missing palette/season hook: {need}")
+    for need in ('function kstSeason(){', 'm === 12 && d >= 20 && d <= 26', '"xmas"', '"seollal"', '"spring"', '"summer"', '"autumn"',
+                 'const BG_KEY = "hp_bg_theme";', 'const ACCENT_KEY = "hp_accent";',
+                 'data-bg-set', 'data-accent-set', 'hp_bg_prev'):
+        if need not in js:
+            rep.err(f"v25_theme: app.js hook missing: {need}")
+    for need in ('.bg-swatch', '.bg-swatches', '.season-badge', '.hero-pros', '.hero-cons', '.hd-win-tag',
+                 'grid-template-columns: repeat(6, minmax(0, 1fr))', 'min-height: 58px'):
+        if need not in css:
+            rep.err(f"v25_theme: app.css missing: {need}")
 
     rep.ok(f"v25 (Wave8-J+9-K · 도구 4종 · 2×4 메뉴 · 전 연령 접근성 · 쿠팡 위젯 · QA 2회차): products={products_n}+info={info_n}={products_n + info_n} · "
            f"2026-12-25 스냅샷 {len(snap)}종 · 1개 값 계산기/최근 본 상품(hp_recent 10)/.ics(VALARM)/가격 SVG 차트 · "
