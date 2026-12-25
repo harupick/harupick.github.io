@@ -41,7 +41,7 @@
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 초보자용 쉬운 말 4단계(고민될 땐, 딱 2개만 비교해요 → 싫은 건 먼저 빼고 보세요 → 한눈에 보고 편한 곳에서 사세요 → 돈 아끼는 도구도 같이 써요) ·
      단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
-     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(v15: 검색·홈·카테고리 → 검색 시트 #searchSheet(최근 검색 hp_recent_searches · 추천 키워드 · 즉시 필터 · 실시간 결과 20건) · 카테고리 #menuModal 드로어 · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거 · v14 레이더/비교함 제거) + 헤더 꿀팁 노트 ·
+     건너뛰기/이전/다음/알겠어요, 시작하기 · 어려운 말(스펙·패스 조건·제외 필터·맞대결·카테고리) 0 · 클릭으로만 열림(자동 팝업 0) · cat-nav 4탭(☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter() · 베스트 탭 제거 · #navBest JS null-guarded) + 모바일 하단 고정 바 #mobileBottomNav 3칸(v15: 검색·홈·카테고리 → 검색 시트 #searchSheet(최근 검색 hp_recent_searches · 추천 키워드 · 즉시 필터 · 실시간 결과 20건) · 카테고리 #catSheet 쇼핑 시트 · ≤768px repeat(3,1fr) fixed bottom 0 · safe-area · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거 · v14 레이더/비교함 제거) + 헤더 꿀팁 노트 ·
      메뉴 드로어 빠른 이동 알짜 4종(오늘의 맞대결·조건 설정·전기세 계산·가격 할인 알림, 중복 3종 제거) · 문구 통일: 조건 빼기/패스 필터 → 조건 설정
  15. v11 즉시 검색 드롭다운(#q → #searchSuggest · .search-row 바로 아래 · SS_MAX=6 · 썸네일+상품명+가격+리뷰+'단점:' 1줄 ·
      Enter=전체 선반 검색, Escape/바깥 클릭/#qClear 닫힘, 클릭 시 /p/ 상세 또는 #detailModal data-open) · price-history 실데이터 할인 시그널(할인율 % 최대 상품 · 리뷰 1,000+ 우선 · 배지 'N원 할인 · N%')
@@ -1074,8 +1074,10 @@ def check_site(rep: Report, data: dict):
         rep.err(f"onboard_tour: must render exactly 4 .ob-step sections (found {len(re.findall(r'class=.ob-step', index_text))})")
     if 'guideStartBtn.addEventListener("click", openOnboard)' not in index_text:
         rep.err("onboard_tour: #guideStartBtn click must open the tour")
-    if len(re.findall(r"openOnboard\(", index_text)) != 1 or len(re.findall(r"\bopenOnboard\b", index_text)) != 2:
-        rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn (no auto popup)")
+    if len(re.findall(r"openOnboard\(", index_text)) != 2 or len(re.findall(r"\bopenOnboard\b", index_text)) != 3:
+        rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn + #menuModal '30초 안내 보기' (no auto popup)")
+    if 'const mo = e.target.closest("[data-menu-onboard]");' not in index_text or 'if(mo){ e.preventDefault(); const mm = mo.closest(".modal"); if(mm) closeModal(mm); openOnboard(); return; }' not in index_text:
+        rep.err("onboard_tour: #menuModal '30초 안내 보기' (data-menu-onboard) must close the menu and open the tour")
     if 'if(act === "hero"){ closeModal(onboardModal); openHero(); }' not in index_text:
         rep.err("onboard_tour: step 1 '둘 중 뭐가 좋을지 보기' must jump to the home hero (#heroSection)")
     if 'if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }' not in index_text:
@@ -1125,7 +1127,7 @@ def check_site(rep: Report, data: dict):
             rep.err(f"nav_min: #mobileBottomNav must carry exactly 3 items (found {mb_html.count('class=\"mbn-item')})")
         for need in ('id="mbnSearch"', 'data-mbn="search"', 'aria-controls="searchSheet"', '<span>검색</span>',
                      'id="mbnHome"', 'data-mbn="home"', '<span>홈</span>',
-                     'id="mbnCategories"', 'data-mbn="categories"', 'aria-controls="menuModal"', '<span>카테고리</span>'):
+                     'id="mbnCategories"', 'data-mbn="categories"', 'aria-controls="catSheet"', '<span>카테고리</span>'):
             if need not in mb_html:
                 rep.err(f"nav_min: #mobileBottomNav v15 item missing: {need}")
         mb_idx = [mb_html.find(x) for x in ('data-mbn="search"', 'data-mbn="home"', 'data-mbn="categories"')]
@@ -1139,7 +1141,7 @@ def check_site(rep: Report, data: dict):
                      '$$(".modal.open").forEach(m => closeModalNow(m));',
                      'setTab("home");',
                      'window.scrollTo({ top: 0, behavior: "smooth" });',
-                     'openMenu();'):
+                     'openModal(catSheet);', 'buildCatSheet();'):
             if need not in index_text:
                 rep.err(f"nav_min: #mobileBottomNav v15 JS wiring missing: {need}")
         for gone in ('id="mbnDeals"', 'id="mbnCompare"', 'id="mbnCompareBadge"', 'data-mbn="deals"', 'data-mbn="compare"',
@@ -1245,7 +1247,7 @@ def check_site(rep: Report, data: dict):
            "필터 전체/토스 비교/할인 확인/리뷰 1만+ · 실시간 결과 최대 20건: 썸네일+상품명+현재가+리뷰+단점 1줄+쿠팡/쿠팡+토스/할인 배지 · "
            "항목 탭 → 최근 검색어 저장 + 시트 닫고 openDetail() · 0건 정직 안내 + 추천 키워드 재노출 · ESC/닫기/배경 탭 닫힘 · "
            "price-history.json 공유 fetch 1회(할인 실데이터 연동)) · "
-           "#mbnCategories → #menuModal 전체 카테고리 드로어 바로 열기 · #mbnHome → 모달 닫고 setTab('home') + 맨 위 · "
+           "#mbnCategories → #catSheet 카테고리 시트(상황 4칩 + 분야별 2열 타일 · 실카운트) 바로 열기 · #mbnHome → 모달 닫고 setTab('home') + 맨 위 · "
            "문구 통일: 조건 빼기/패스 필터 → 조건 설정")
     # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn)    # v13.1 모바일 맨 하단 'PC 버전으로 보기' (#viewModeBtn) — viewport width=1280 ↔ device-width · localStorage.hp_view_mode
     for need in ('<meta name="viewport" id="viewportMeta" content="width=device-width,initial-scale=1,viewport-fit=cover">',
@@ -1273,22 +1275,122 @@ def check_site(rep: Report, data: dict):
         rep.err("nav_min: every 'b === navBest' comparison must be guarded with 'navBest &&'")
     if 'id="menuBody"' not in index_text:
         rep.err("nav_min: menu drawer body (#menuBody) missing")
-    # 전체 메뉴 드로어 '빠른 이동' = 알짜 4종만 (헤더/상단 바와 중복 3종 제거: 찜 비교·전체 상품 한눈에·꿀팁 노트)
-    ml_m = re.search(r'<div class="menu-links"[^>]*>(.*?)</div>', index_text, re.S)
-    if not ml_m:
-        rep.err("nav_min: menu drawer quick-link row (.menu-links) not found")
+    # v15.1: 상단 전체 메뉴(#menuModal) = 도구 · 안내 · 소식 허브 (카테고리 목록 완전 제거 · 중복 0)
+    mm_m = re.search(r'<div class="modal" id="menuModal".*?(?=<!-- v15\.1: 카테고리 시트)', index_text, re.S)
+    if not mm_m:
+        rep.err("v15_1_menu: #menuModal block (before #catSheet) not found")
     else:
-        ml_html = ml_m.group(1)
-        if ml_html.count('class="menu-link"') != 4:
-            rep.err(f"nav_min: .menu-links must carry exactly 4 quick links (found {ml_html.count('class=.menu-link')})")
-        for need in ('data-menu-hero>오늘의 맞대결</button>', 'data-menu-pass>조건 설정</button>',
-                     'data-menu-calc>전기세 계산</button>',
-                     '<a class="menu-link" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>'):
-            if need not in ml_html:
-                rep.err(f"nav_min: menu drawer quick link missing: {need}")
-        for dup in ('data-menu-compare', 'href="/all/"', 'href="/guide/"', '찜 비교', '전체 상품 한눈에', '꿀팁 노트'):
-            if dup in ml_html:
-                rep.err(f"nav_min: duplicate quick link still present in .menu-links: {dup}")
+        mm_html = mm_m.group(0)
+        for need in ('id="menuTitle"', '>전체 메뉴</h2>', 'id="menuBody"',
+                     '>빠른 도구</h3>', 'id="menuToolsT"',
+                     '>처음 오셨나요?</h3>', 'id="menuStartT"',
+                     '>하루픽 소식 · 문의</h3>', 'id="menuNewsT"',
+                     'href="/all/"', '>제품 전체 보기</span>',
+                     'data-menu-pass', '>조건 설정</span>',
+                     'data-menu-calc', '>전기세 계산</span>',
+                     'href="/guide/"', '>꿀팁 노트</span>',
+                     'data-menu-onboard', '>30초 안내 보기</span>',
+                     'data-menu-hero', '>오늘의 맞대결</span>',
+                     'href="https://t.me/harupick_deals"', '>텔레그램 할인 알림</span>',
+                     'href="https://litt.ly/harupick_note"', '>전체 채널 모음 (리틀리)</span>',
+                     'href="https://forms.gle/VxDvQ4DoahFLjwPcA"', '>고객센터 · 오류 제보</span>',
+                     'id="menuViewModeBtn"', 'data-menu-viewmode', 'data-close'):
+            if need not in mm_html:
+                rep.err(f"v15_1_menu: #menuModal markup missing: {need}")
+        # 카테고리 목록 중복 0 — 카테고리 타일·상황 칩·분류 그리드가 전체 메뉴에 없어야 함
+        for dup in ('data-goto-cat', 'data-sit-chip', 'cat-item', 'cat-sit', 'cat-list', 'cat-sit-grid',
+                    'id="catListGrid"', 'id="catSitGrid"', 'id="catSheet"', 'menu-tile', 'menu-grid',
+                    'buildMenuBoard', '상황별 빠른 선택', '카테고리별 보기', '전체 카테고리 메뉴판',
+                    'class="menu-links"', 'data-goto-tab'):
+            if dup in mm_html:
+                rep.err(f"v15_1_menu: category list must be removed from #menuModal (found: {dup})")
+        # 실제 카테고리 라벨(13개)이 전체 메뉴에 남아있지 않음
+        for cat in data["categories"]:
+            if cat["label"] in mm_html:
+                rep.err(f"v15_1_menu: category label must not appear in #menuModal: {cat['label']}")
+        for w in ("최저가", "가격 하락", "역대 최저", "땡처리", "가격 오류", "안 사면 후회"):
+            if w in mm_html:
+                rep.err(f"v15_1_menu: forbidden word '{w}' must never appear in #menuModal")
+    # v15.1: 카테고리 시트 (#catSheet) — 하단 바 '카테고리' 전용 쇼핑 탐색 시트 (상황 4칩 + 분야별 2열 타일 · 실카운트)
+    cs_m = re.search(r'<div class="modal" id="catSheet".*?(?=<div class="modal" id="detailModal")', index_text, re.S)
+    if not cs_m:
+        rep.err("v15_1_cat: #catSheet block not found")
+    else:
+        cs_html = cs_m.group(0)
+        for need in ('id="catSheetTitle"', '>카테고리</h2>', 'role="dialog"', 'aria-modal="true"',
+                     'aria-labelledby="catSheetTitle"', 'data-close',
+                     '>상황별 빠른 선택</h3>', 'id="catSitGrid"',
+                     'data-sit-chip="studio"', '>원룸·자취</span>', 'data-sit-count="studio"',
+                     'data-sit-chip="desk"', '>책상·사무실</span>', 'data-sit-count="desk"',
+                     'data-sit-chip="camping"', '>캠핑·차박</span>', 'data-sit-count="camping"',
+                     'data-sit-chip="parents"', '>부모님 선물</span>', 'data-sit-count="parents"',
+                     '>카테고리별 보기</h3>', 'id="catListGrid"',
+                     '<a class="cat-all" href="/all/">', '한눈에 보기',
+                     '<!--BUILD:COUNT:products-->'):
+            if need not in cs_html:
+                rep.err(f"v15_1_cat: #catSheet markup missing: {need}")
+        if cs_html.count('class="cat-sit"') != 4:
+            rep.err(f"v15_1_cat: #catSheet must carry exactly 4 situation chips (found {cs_html.count('class=.cat-sit')})")
+        sit_order = [cs_html.find(f'data-sit-chip="{k}"') for k in ("studio", "desk", "camping", "parents")]
+        if -1 in sit_order or sit_order != sorted(sit_order):
+            rep.err("v15_1_cat: situation chips must be ordered 원룸·자취 → 책상·사무실 → 캠핑·차박 → 부모님 선물")
+        # 개수 하드코딩 0 (CTA 의 BUILD:COUNT 토큰 제외) — 모든 개수는 DOM data-cat/data-sit 에서 실시간 계산
+        cs_no_token = re.sub(r'<!--BUILD:COUNT:products-->.*?<!--/BUILD:COUNT:products-->', '', cs_html)
+        if re.search(r'\d+\s*종', cs_no_token):
+            rep.err("v15_1_cat: #catSheet counts must be computed live from DOM data (hardcoded 'N종' found)")
+        for w in ("최저가", "가격 하락", "역대 최저", "땡처리", "가격 오류", "안 사면 후회"):
+            if w in cs_html:
+                rep.err(f"v15_1_cat: forbidden word '{w}' must never appear in #catSheet")
+    for need in ('const catSheet = $("#catSheet");',
+                 'function countBySit(key){',
+                 'function catSheetTile(cat){',
+                 'function buildCatSheet(){',
+                 'const n = countByCat(cat.key);',
+                 'const live = CATS.filter(c => countByCat(c.key) > 0);',
+                 'countBySit(el.dataset.sitCount)',
+                 'el.textContent = n + "종";',
+                 'const catOpen = !!(catSheet && catSheet.classList.contains("open"));',
+                 'if(m === searchSheet || m === menuModal || m === catSheet) updateBottomNav();',
+                 'function openCategoryDrawer(){',
+                 'if(!catSheet) return;',
+                 'buildCatSheet();',
+                 'openModal(catSheet);',
+                 'const catBtn = e.target.closest("[data-goto-cat]");',
+                 'gotoCategory(catBtn.dataset.gotoCat);',
+                 'const sitChip = e.target.closest("[data-sit-chip]");',
+                 'gotoSitChip(sitChip.dataset.sitChip);',
+                 'data-menu-onboard', 'openOnboard();',
+                 'data-menu-viewmode', 'function toggleViewMode()',
+                 'buildCatSheet();\n  updateChipCounts();'):
+        if need not in index_text:
+            rep.err(f"v15_1_cat: #catSheet JS wiring missing: {need}")
+    # 실카운트 검증: #shelvesView 카드 DOM data-cat/data-sit 직접 집계 ↔ data/products.json 대조
+    dom_cats = {}
+    dom_sits = {}
+    for tag in re.findall(r'<article class="p-card"[^>]*>', index_text):
+        mc = re.search(r'data-cat="([^"]+)"', tag)
+        if mc:
+            dom_cats[mc.group(1)] = dom_cats.get(mc.group(1), 0) + 1
+        ms = re.search(r'data-sit="([^"]*)"', tag)
+        if ms:
+            for s in [x for x in ms.group(1).split(",") if x]:
+                dom_sits[s] = dom_sits.get(s, 0) + 1
+    exp_cats = builder.category_counts(data)
+    exp_sits = {}
+    for prod in data["products"]:
+        for s in (prod.get("situations") or []):
+            exp_sits[s] = exp_sits.get(s, 0) + 1
+    if dom_cats != exp_cats:
+        rep.err(f"v15_1_cat: DOM data-cat counts {dom_cats} != data/products.json category counts {exp_cats}")
+    for k in ("studio", "desk", "camping", "parents"):
+        if dom_sits.get(k, 0) != exp_sits.get(k, 0) or dom_sits.get(k, 0) <= 0:
+            rep.err(f"v15_1_cat: DOM data-sit count mismatch for '{k}': dom={dom_sits.get(k, 0)} data={exp_sits.get(k, 0)}")
+    live_cat_n = sum(1 for v in dom_cats.values() if v > 0)
+    if not (12 <= live_cat_n <= 13):
+        rep.err(f"v15_1_cat: expected 12~13 live categories in #catSheet (DOM has {live_cat_n})")
+    cat_keys = sorted(c["id"] for c in data["categories"])
+    if sorted(dom_cats.keys()) != cat_keys:
+        rep.err(f"v15_1_cat: CATS keys must cover all data categories: dom={sorted(dom_cats.keys())} data={cat_keys}")
     if not re.search(r'<a class="head-guide" id="headGuideBtn" href="/guide/">꿀팁 노트</a>.*?<button class="saved-pill" id="savedNavBtn"', index_text, re.S):
         rep.err("nav_min: header right order must be 꿀팁 노트 button → 찜 button")
     rep.ok("onboard_tour: #guideStartBtn = permanent large dark CTA (하루픽이 처음이신가요? / 고민 줄이는 법, 30초면 충분해요 → · "
@@ -1298,10 +1400,14 @@ def check_site(rep: Report, data: dict):
            "hero/filter/calc deep actions → openHero/showPassFilter/openCalcModal, /all/, /guide/ 꿀팁 노트, telegram '할인 알림 받기' chip, "
            "skip/prev/next/'알겠어요, 시작하기') · click-only (no auto popup); "
            "nav_min: cat-nav = 4 tabs (☰ 전체 메뉴·홈·제품 전체 보기·조건 설정 → showPassFilter · 베스트 탭 제거 · #navBest JS null-guarded) + "
-           "#mobileBottomNav 3칸 고정 바(v15: 검색·홈·카테고리 · 검색 시트 #searchSheet · 카테고리 #menuModal · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
+           "#mobileBottomNav 3칸 고정 바(v15: 검색·홈·카테고리 → 카테고리 #catSheet · 검색 시트 #searchSheet · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
            "footer .foot-links #viewModeBtn('PC 버전으로 보기' ↔ '모바일 버전으로 보기' · viewport width=1280 ↔ device-width · localStorage.hp_view_mode 즉시 적용) + header 꿀팁 노트 button + "
-           "menu drawer keeps 13 categories with 4 quick links only (오늘의 맞대결·조건 설정·전기세 계산·가격 할인 알림) "
-           "+ duplicates (찜 비교·전체 상품 한눈에·꿀팁 노트) removed")
+           "v15.1: #menuModal = 도구·안내·소식 허브 (빠른 도구 2×2: 제품 전체 보기·조건 설정·전기세 계산·꿀팁 노트 / "
+           "처음 오셨나요?: 30초 안내 보기·오늘의 맞대결 / 하루픽 소식·문의: 텔레그램·리틀리·고객센터·PC↔모바일 토글) · "
+           "카테고리 목록 0 (타일·상황 칩·카테고리 라벨 0) · "
+           "#catSheet = 쇼핑 탐색 전용 시트 (상황별 빠른 선택 4칩 원룸·자취/책상·사무실/캠핑·차박/부모님 선물 → gotoSitChip + "
+           "분야별 2열 타일 13개 아이콘·이름·N종·→ → gotoCategory + 하단 고정 CTA 전체 120종 /all/ · ESC/×/배경 닫힘) · "
+           "실카운트 = DOM data-cat/data-sit 실시간 계산 (하드코딩 0)")
 
     # v15: 베스트 상품 TOP 10 실시간 랭킹 엔진(실데이터 + KST 정각 순환) + 베스트 탭 동기화 + Shared element 전환 보호
     for need in (
