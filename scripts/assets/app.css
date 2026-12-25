@@ -3841,8 +3841,6 @@ html.font-lg .hd-win-tag { font-size: 10px; height: 19px; }
   .v13-showcase:has(> #v12DealCard[hidden]) .hero .btn { min-height: 34px; font-size: 11.5px; }
   .v13-showcase.is-solo .hero-dots,
   .v13-showcase:has(> #v12DealCard[hidden]) .hero-dots { padding: 6px 0 0; }
-  #heroTrack { min-height: 444px; }
-  #heroDots { min-height: 25px; }
 }
 
 /* 2) 크리스마스 에디션 — html[data-season="xmas"] 일 때만 (다른 시즌·테마 간섭 0) */
@@ -3928,6 +3926,25 @@ html[data-theme="dark"][data-season="xmas"] .v13-hero-band .v12-actions .v12-all
   .rs-chip img { width: 34px; height: 34px; border-radius: 8px; }
   .rs-chip-txt { justify-content: center; }
   .rs-note { font-size: 10px; }
+}
+
+/* 슬라이드 확장(5초 자동 넘김 포함) 시에도 카드 높이 변동 0 — 전 브레이크포인트 최대 슬라이드 높이 예약 */
+#heroDots { min-height: 25px; }
+@media (max-width: 520px) { #heroTrack { min-height: 865px; } html.font-lg #heroTrack { min-height: 910px; } }
+@media (min-width: 521px) and (max-width: 640px) { #heroTrack { min-height: 925px; } html.font-lg #heroTrack { min-height: 970px; } }
+@media (min-width: 641px) and (max-width: 759px) { #heroTrack { min-height: 992px; } html.font-lg #heroTrack { min-height: 1040px; } }
+@media (min-width: 760px) and (max-width: 959px) { #heroTrack { min-height: 732px; } html.font-lg #heroTrack { min-height: 786px; } }
+@media (min-width: 960px) {
+  #heroTrack { min-height: 740px; }
+  html.font-lg #heroTrack { min-height: 840px; }
+  .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 444px; }
+  html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 460px; }
+}
+@media (min-width: 1100px) {
+  #heroTrack { min-height: 658px; }
+  html.font-lg #heroTrack { min-height: 742px; }
+  .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 444px; }
+  html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 460px; }
 }
 
 /* 4) 고정 헤더 떨림 방지 (삼성 인터넷 backdrop-filter 합성 흔들림 차단) */
