@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "beauty",
     "label": "뷰티·헤어·바디",
@@ -14,9 +14,9 @@
       "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
       "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
     ],
-    "count": 71
+    "count": 76
   },
-  "count": 71,
+  "count": 76,
   "order": [
     "hairdye-miseenscene-hellobubble-4",
     "shampoo-kerasys-perfume-980x15",
@@ -88,7 +88,12 @@
     "gel-nail-yuki-color-2",
     "suncream-cellfusion-toning-50",
     "sunstick-kimjm-aloe-uv-20",
-    "mask-drg-red-blemish-10-2"
+    "mask-drg-red-blemish-10-2",
+    "cleanser-roundlab-dokdo-200x15",
+    "foamcleanser-pulmedison-deepred-510x30",
+    "shampoo-koondal-honey-macadamia-500x25",
+    "serum-dano-aqua-500x4",
+    "handsoup-ikekkeut-lemon-45l-2"
   ],
   "items": [
     {
@@ -4373,6 +4378,320 @@
       "productId": "6842222561",
       "itemId": "16523461251",
       "code": "758"
+    },
+    {
+      "id": "cleanser-roundlab-dokdo-200x15",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "라운드랩 1025 독도 클렌저, 200ml, 15개",
+      "brand": "라운드랩",
+      "price": 175200,
+      "priceText": "175,200원",
+      "unitPrice": "200ml×15 · 10ml당 584원",
+      "reviews": 38733,
+      "fit": "순한 세정에 쓰는 라운드랩 1025 독도 클렌저 200ml를 15개로 담은 구성이에요.",
+      "con": "단점: 15개 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM2pjuwZae",
+      "img": "img/cleanser-roundlab-dokdo-200x15.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleanser-roundlab-dokdo-200x15.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "라운드랩",
+        "독도클렌저",
+        "1025",
+        "200ml×15"
+      ],
+      "band": "high",
+      "search": "라운드랩 1025 독도 클렌저 200ml 15개",
+      "meta": "리뷰 38,733개 · 200ml×15 · 10ml당 584원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "라운드랩 1025 독도 클렌저 15개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2pjuwZae",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "973",
+      "productId": "1556632809",
+      "itemId": "29194167758"
+    },
+    {
+      "id": "foamcleanser-pulmedison-deepred-510x30",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "폴메디슨 딥레드 대용량 올인원 폼클렌징, 510ml, 30개",
+      "brand": "폴메디슨",
+      "price": 213000,
+      "priceText": "213,000원",
+      "unitPrice": "510ml×30 · 10ml당 139원",
+      "reviews": 19055,
+      "fit": "세안할 때 거품으로 한 번에 씻어 내는 폴메디슨 딥레드 대용량 올인원 폼클렌징 510ml 30개 구성이에요.",
+      "con": "단점: 30개 대용량이라 보관 공간이 큼 · 패스: 한두 개만 사려면",
+      "link": "https://link.coupang.com/a/jM2p2gfctM",
+      "img": "img/foamcleanser-pulmedison-deepred-510x30.jpg",
+      "imgUrl": "https://harupick.github.io/img/foamcleanser-pulmedison-deepred-510x30.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "폴메디슨",
+        "폼클렌징",
+        "딥레드",
+        "510ml×30"
+      ],
+      "band": "high",
+      "search": "폴메디슨 딥레드 대용량 올인원 폼클렌징 510ml 30개",
+      "meta": "리뷰 19,055개 · 510ml×30 · 10ml당 139원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "폴메디슨 딥레드 폼클렌징 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2p2gfctM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "974",
+      "productId": "7331685877",
+      "itemId": "29469589886"
+    },
+    {
+      "id": "shampoo-koondal-honey-macadamia-500x25",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "쿤달 허니 앤드 마카다미아 네이처 샴푸 일랑일랑향, 500ml, 25개",
+      "brand": "쿤달",
+      "price": 176750,
+      "priceText": "176,750원",
+      "unitPrice": "500ml×25 · 100ml당 1,414원",
+      "reviews": 12537,
+      "fit": "일랑일랑 향이 은은하게 남는 쿤달 허니 앤드 마카다미아 네이처 샴푸 500ml를 25개로 담은 구성이에요.",
+      "con": "단점: 25개 대용량이라 보관 공간이 큼 · 패스: 한두 병만 사려면",
+      "link": "https://link.coupang.com/a/jM2qK8zlsa",
+      "img": "img/shampoo-koondal-honey-macadamia-500x25.jpg",
+      "imgUrl": "https://harupick.github.io/img/shampoo-koondal-honey-macadamia-500x25.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쿤달",
+        "샴푸",
+        "허니앤마카다미아",
+        "25개"
+      ],
+      "band": "high",
+      "search": "쿤달 허니 앤드 마카다미아 네이처 샴푸 일랑일랑향 500ml 25개",
+      "meta": "리뷰 12,537개 · 500ml×25 · 100ml당 1,414원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쿤달 허니 앤드 마카다미아 샴푸 25개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2qK8zlsa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "975",
+      "productId": "340242540",
+      "itemId": "29197760265"
+    },
+    {
+      "id": "serum-dano-aqua-500x4",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "다노클리닉 AS 아쿠아 세럼, 500ml, 4개",
+      "brand": "다노클리닉",
+      "price": 78200,
+      "priceText": "78,200원",
+      "unitPrice": "500ml×4 · 10ml당 391원",
+      "reviews": 12187,
+      "fit": "건조한 두피와 모발에 수분을 채우는 다노클리닉 AS 아쿠아 세럼 500ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개라 다 쓰기 전에 유통기한을 확인해야 함 · 패스: 한 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jM2rmTvfae",
+      "img": "img/serum-dano-aqua-500x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/serum-dano-aqua-500x4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "다노클리닉",
+        "아쿠아세럼",
+        "헤어",
+        "500ml×4"
+      ],
+      "band": "high",
+      "search": "다노클리닉 AS 아쿠아 세럼 500ml 4개",
+      "meta": "리뷰 12,187개 · 500ml×4 · 10ml당 391원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "다노클리닉 AS 아쿠아 세럼 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2rmTvfae",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "976",
+      "productId": "5837855919",
+      "itemId": "29194130958"
+    },
+    {
+      "id": "handsoup-ikekkeut-lemon-45l-2",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "아이깨끗해 향균 폼 핸드솝 레몬향, 4.5L, 2개",
+      "brand": "아이깨끗해",
+      "price": 47320,
+      "priceText": "47,320원",
+      "unitPrice": "4.5L×2 · 100ml당 526원",
+      "reviews": 15052,
+      "fit": "향균 폼 타입으로 손을 씻는 아이깨끗해 핸드솝 레몬향 4.5L를 두 개로 담은 대용량 구성이에요.",
+      "con": "단점: 4.5L 대용량이라 디스펜서에 덜어 써야 함 · 패스: 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jM2scU0nQG",
+      "img": "img/handsoup-ikekkeut-lemon-45l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/handsoup-ikekkeut-lemon-45l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "아이깨끗해",
+        "핸드솝",
+        "레몬향",
+        "4.5L×2"
+      ],
+      "band": "mid",
+      "search": "아이깨끗해 향균 폼 핸드솝 레몬향 4.5L 2개",
+      "meta": "리뷰 15,052개 · 4.5L×2 · 100ml당 526원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "아이깨끗해 향균 폼 핸드솝 4.5L 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2scU0nQG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "977",
+      "productId": "7660098870",
+      "itemId": "26371780435"
     }
   ]
 }

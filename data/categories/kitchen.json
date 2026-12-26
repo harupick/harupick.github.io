@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "kitchen",
     "label": "주방·식기",
@@ -14,9 +14,9 @@
       "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
       "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
     ],
-    "count": 105
+    "count": 109
   },
-  "count": 105,
+  "count": 109,
   "order": [
     "airfryer-oyeah",
     "ricecooker-cuckoo",
@@ -122,7 +122,11 @@
     "cutlery-tramontina-wood-steak-8",
     "grinder-maristar-morino-150-2",
     "container-locknlock-interlock-1l-8",
-    "icetray-honsul-8hole-3"
+    "icetray-honsul-8hole-3",
+    "capsule-starbucks-colombia-dolce-12x5",
+    "capsule-illy-decaf-18",
+    "babysteamer-pugi-multi-set",
+    "coffeemachine-dolce-genios-starbucks"
   ],
   "items": [
     {
@@ -6352,6 +6356,254 @@
       "productId": "8395992494",
       "itemId": "28969681417",
       "code": "782"
+    },
+    {
+      "id": "capsule-starbucks-colombia-dolce-12x5",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "스타벅스 돌체구스토 싱글오리진 콜롬비아 에스프레소 캡슐커피, 5.5g, 12개입, 5개",
+      "brand": "스타벅스",
+      "price": 39520,
+      "priceText": "39,520원",
+      "unitPrice": "12개입×5 · 1캡슐당 659원",
+      "reviews": 13390,
+      "fit": "돌체구스토 머신에 넣어 마시는 스타벅스 싱글오리진 콜롬비아 에스프레소 캡슐커피 12개입 다섯 박스예요.",
+      "con": "단점: 돌체구스토 머신 전용 캡슐임 · 패스: 네스프레소 머신을 쓰면",
+      "link": "https://link.coupang.com/a/jM2sSm0zwO",
+      "img": "img/capsule-starbucks-colombia-dolce-12x5.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-starbucks-colombia-dolce-12x5.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "스타벅스",
+        "돌체구스토",
+        "콜롬비아",
+        "캡슐커피"
+      ],
+      "band": "mid",
+      "search": "스타벅스 돌체구스토 싱글오리진 콜롬비아 캡슐커피 12개입 5개",
+      "meta": "리뷰 13,390개 · 12개입×5 · 1캡슐당 659원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "스타벅스 돌체구스토 콜롬비아 캡슐커피 5박스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2sSm0zwO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "978",
+      "productId": "8174686870",
+      "itemId": "5050767781"
+    },
+    {
+      "id": "capsule-illy-decaf-18",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "일리 디카페이나토 파드 캡슐커피, 7g, 18개입, 1개",
+      "brand": "일리",
+      "price": 10220,
+      "priceText": "10,220원",
+      "unitPrice": "18개입 · 1캡슐당 568원",
+      "reviews": 13037,
+      "fit": "카페인을 뺀 일리 디카페이나토 파드 캡슐커피 18개입 한 팩이에요.",
+      "con": "단점: 일리 호환 머신이 필요함 · 패스: 원두 커피를 원하면",
+      "link": "https://link.coupang.com/a/jM2txDRfs4",
+      "img": "img/capsule-illy-decaf-18.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-illy-decaf-18.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "일리",
+        "디카페인",
+        "캡슐커피",
+        "18개입"
+      ],
+      "band": "low",
+      "search": "일리 디카페이나토 파드 캡슐커피 18개입",
+      "meta": "리뷰 13,037개 · 18개입 · 1캡슐당 568원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "일리 디카페이나토 캡슐커피 18개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2txDRfs4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "979",
+      "productId": "9245990536",
+      "itemId": "24271565942"
+    },
+    {
+      "id": "babysteamer-pugi-multi-set",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "퍼기 이유식 멀티 찜기 세트, 800ml + 550ml, 2개, 드라이로즈 + 토프브라운",
+      "brand": "퍼기",
+      "price": 23610,
+      "priceText": "23,610원",
+      "unitPrice": "800ml+550ml · 2개",
+      "reviews": 12657,
+      "fit": "이유식 재료를 두 용량으로 쪄 내는 퍼기 이유식 멀티 찜기 세트 800ml+550ml 두 개 구성이에요.",
+      "con": "단점: 이유식용 사이즈라 성인 요리엔 작음 · 패스: 큰 찜기를 원하면",
+      "link": "https://link.coupang.com/a/jM2ucpmLiS",
+      "img": "img/babysteamer-pugi-multi-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/babysteamer-pugi-multi-set.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "퍼기",
+        "이유식찜기",
+        "멀티찜기",
+        "2개"
+      ],
+      "band": "mid",
+      "search": "퍼기 이유식 멀티 찜기 세트 800ml 550ml",
+      "meta": "리뷰 12,657개 · 800ml+550ml · 2개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "퍼기 이유식 멀티 찜기 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2ucpmLiS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "980",
+      "productId": "8589892312",
+      "itemId": "22409916072"
+    },
+    {
+      "id": "coffeemachine-dolce-genios-starbucks",
+      "cat": "kitchen",
+      "catLabel": "주방·식기",
+      "kind": "ad",
+      "name": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩, 1161, 쉐어블랙",
+      "brand": "돌체구스토",
+      "price": 107000,
+      "priceText": "107,000원",
+      "unitPrice": "지니오S · 쉐어블랙",
+      "reviews": 5744,
+      "fit": "작은 크기로 캡슐 커피를 내리는 돌체구스토 지니오S 커피머신 스타벅스 앳홈 팩 쉐어블랙이에요.",
+      "con": "단점: 전용 캡슐을 따로 사야 함 · 패스: 원두 커피머신을 원하면",
+      "link": "https://link.coupang.com/a/jM2uQfA4dM",
+      "img": "img/coffeemachine-dolce-genios-starbucks.jpg",
+      "imgUrl": "https://harupick.github.io/img/coffeemachine-dolce-genios-starbucks.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "돌체구스토",
+        "지니오S",
+        "커피머신",
+        "스타벅스"
+      ],
+      "band": "high",
+      "search": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩",
+      "meta": "리뷰 5,744개 · 지니오S · 쉐어블랙 · 로켓배송 · 12/26 기준",
+      "imgAlt": "돌체구스토 지니오S 커피머신",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2uQfA4dM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "981",
+      "productId": "7496138686",
+      "itemId": "19612344877"
     }
   ]
 }

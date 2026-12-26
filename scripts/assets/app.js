@@ -887,10 +887,10 @@
     }
     $$("#catSitGrid [data-sit-count]").forEach(el => {
       const n = countBySit(el.dataset.sitCount);
-      el.textContent = n + "종";
+      el.textContent = commaNum(n) + "종";
       const btn = el.closest(".cat-sit");
       const nameEl = btn ? btn.querySelector(".cs-name") : null;
-      if(btn && nameEl) btn.setAttribute("aria-label", nameEl.textContent + " " + n + "종 바로 모아 보기");
+      if(btn && nameEl) btn.setAttribute("aria-label", nameEl.textContent + " " + commaNum(n) + "종 바로 모아 보기");
     });
   }
 
@@ -1061,7 +1061,7 @@
     }
     if(homeMode){
       emptyBox.classList.add("hidden");
-      if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";
+      if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종";
       if(activeSummary) activeSummary.textContent = "홈 큐레이션";
       return;
     }
@@ -1091,7 +1091,7 @@
     if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));
     if(kw) parts.push('"' + kw + '" 검색');
     if(sortSel.value !== "recommended") parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
-    if(resultCount) resultCount.textContent = "총 " + visible + "건";
+    if(resultCount) resultCount.textContent = "총 " + commaNum(visible) + "건";
     if(activeSummary) activeSummary.textContent = parts.length ? parts.join(" · ") : "전체 상품";
   }
   function setNav(){
@@ -1811,15 +1811,15 @@
   /* ---------- v11: 0.1초 즉시 검색 드롭다운 (#q → #searchSuggest, 최대 6개) ---------- */
   const SS_MAX = 6;
   let SS_INDEX = null;
-  /* ---------- v26: 고정 상품번호(#001~#893) 검색 도우미 — 042 / 42 / #042 / 번호 42 · 쿠팡 더 찾아보기 ---------- */
-  function padCode(n){ return ("00" + String(n)).slice(-3); }
+  /* ---------- v26: 고정 상품번호(#001~#1,000) 검색 도우미 — 042 / 42 / #042 / 번호 42 · 쿠팡 더 찾아보기 ---------- */
+  function padCode(n){ const s = String(n); return s.length >= 3 ? s : ("000" + s).slice(-3); }
   function parseCodeQuery(raw){
     const s = String(raw == null ? "" : raw).trim();
     if(!s) return null;
-    const m = /^#?\s*(?:번호\s*)?0*(\d{1,3})\s*번?$/.exec(s);
+    const m = /^#?\s*(?:번호\s*)?0*(\d{1,4})\s*번?$/.exec(s);
     if(!m) return null;
     const n = Number(m[1]);
-    if(!(n >= 1 && n <= 999)) return null;
+    if(!(n >= 1 && n <= 1000)) return null;
     return padCode(n);
   }
   function cardByCode(code){
@@ -1882,11 +1882,14 @@
       const price = document.createElement("span"); price.className = "ss-price"; price.textContent = it.price;
       meta.appendChild(price);
       if(it.reviews){ const rev = document.createElement("span"); rev.className = "ss-rev"; rev.textContent = "리뷰 " + it.reviews + "개"; meta.appendChild(rev); }
-      const con = document.createElement("span"); con.className = "ss-con";
-      const conB = document.createElement("b"); conB.textContent = "단점:";
-      con.appendChild(conB);
+      /* v26.3: 장점(그린) 1줄 → 아쉬운 점(회색) 1줄 (기존 빨간 단점: 단독 라벨 제거) */
+      const pro = document.createElement("span"); pro.className = "ss-pro";
+      const proB = document.createElement("b"); proB.textContent = "장점"; pro.appendChild(proB);
+      pro.appendChild(document.createTextNode(" " + (it.pro || "정보 없음")));
+      const con = document.createElement("span"); con.className = "ss-weak";
+      const conB = document.createElement("b"); conB.textContent = "아쉬운 점"; con.appendChild(conB);
       con.appendChild(document.createTextNode(" " + (it.con || "정보 없음")));
-      body.appendChild(name); body.appendChild(meta); body.appendChild(con);
+      body.appendChild(name); body.appendChild(meta); body.appendChild(pro); body.appendChild(con);
       row.appendChild(img); row.appendChild(body);
       frag.appendChild(row);
     });
@@ -1921,6 +1924,8 @@
       const priceEl = c.querySelector(".p-price");
       const metaEl = c.querySelector(".p-meta");
       const conRaw = (c.dataset.con || "").replace(/^단점:\s*/, "").split(" · ")[0] || "";
+      const fitEl = c.querySelector(".p-fit");
+      const proRaw = fitEl ? fitEl.textContent.trim() : "";
       const rm = (metaEl ? metaEl.textContent : "").match(/리뷰\s*([\d,]+)/);
       const detail = c.querySelector("a.p-detail");
       const title = titleEl ? titleEl.textContent.trim() : "";
@@ -1930,6 +1935,7 @@
         title: title,
         price: priceEl ? priceEl.textContent.trim() : "",
         reviews: rm ? rm[1] : "",
+        pro: proRaw,
         con: conRaw,
         img: img ? img.getAttribute("src") : "",
         href: detail ? detail.getAttribute("href") : "",
@@ -2041,6 +2047,8 @@
       const img = el.querySelector(".p-thumb img");
       const priceEl = el.querySelector(".p-price");
       const catEl = el.querySelector(".p-cat");
+      const fitEl = el.querySelector(".p-fit");
+      const proRaw = fitEl ? fitEl.textContent.trim() : "";
       const conRaw = (el.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
       const title = titleEl ? titleEl.textContent.trim() : "";
       const priceTxt = priceEl ? priceEl.textContent.trim() : "";
@@ -2050,14 +2058,15 @@
       const aria = title + " " + wonComma(it.was) + "에서 " + wonComma(it.now) + " · " + badgeTxt + " 상세 보기";
       /* v13.3: 1등 카드(할인율 % 최대) = '오늘 최대 할인' + '검증 N종 중 할인 1위' · 2~3등 카드 = '오늘 확인된 할인' */
       const dealTag = idx === 0 ? "오늘 최대 할인" : "오늘 확인된 할인";
-      const dealRank = idx === 0 ? '<span class="v12-deal-rank">검증 ' + DEAL_TOTAL + '종 중 할인 1위</span>' : "";
+      const dealRank = idx === 0 ? '<span class="v12-deal-rank">검증 ' + commaNum(DEAL_TOTAL) + '종 중 할인 1위</span>' : "";
       return '<a class="v12-deal-card" href="' + esc(href || "#") + '" data-deal-id="' + esc(it.id) + '"' + (href ? "" : ' role="button"') + ' aria-label="' + esc(aria) + '">'
         + '<span class="v12-deal-media"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="' + esc(title) + '" width="720" height="450" loading="lazy"></span>'
         + '<span class="v12-deal-body">'
         + '<span class="v12-deal-eyebrow"><span class="v12-deal-tag">' + dealTag + '</span><span class="v12-deal-cat">' + esc(catEl ? catEl.textContent.trim() : "") + '</span>' + dealRank + '</span>'
         + '<strong class="v12-deal-name">' + esc(title) + '</strong>'
         + '<span class="v12-deal-prices"><s class="v12-deal-was">' + esc(wonComma(it.was)) + '</s><strong class="v12-deal-now">' + esc(nowTxt) + '</strong><span class="v12-deal-badge">' + esc(badgeTxt) + '</span></span>'
-        + '<span class="v12-deal-con"><b>단점:</b> ' + esc(conRaw || "정보 없음") + '</span>'
+        + '<span class="v12-deal-pro"><b>장점</b> ' + esc(proRaw || "정보 없음") + '</span>'
+        + '<span class="v12-deal-con"><b>아쉬운 점</b> ' + esc(conRaw || "정보 없음") + '</span>'
         + '<span class="v12-deal-more">상세 보기 →</span>'
         + '</span></a>';
     };
@@ -2824,7 +2833,7 @@
     const note = $("#calcPickNote");
     if(note){
       if(q) note.textContent = "검색 결과 " + list.length + "개" + (list.length > LIMIT ? " · 상위 " + LIMIT + "개 표시" : (list.length ? " · 모두 표시" : " · 다른 검색어(예: 전기요)를 입력해 보세요"));
-      else note.textContent = "하루픽 상품 " + calcCatalogItems().length + "종(소비전력 W 자동 추출) + 품목별 평균 레퍼런스 " + CALC_REFS.length + "종 · 점선 버튼은 평균치예요. 검색으로 좁혀 보세요.";
+      else note.textContent = "하루픽 상품 " + commaNum(calcCatalogItems().length) + "종(소비전력 W 자동 추출) + 품목별 평균 레퍼런스 " + CALC_REFS.length + "종 · 점선 버튼은 평균치예요. 검색으로 좁혀 보세요.";
     }
   }
   function calcFillCompare(){
@@ -3474,75 +3483,135 @@
     if(b) b.addEventListener("click", shareHarupick);
   }
 
-  /* ============ v17/v26.2.1: 3초 맞춤 픽 (#finderTryModal · 실제 893종 실시간 필터 · 3단계 + 결과) ============ */
+  /* ============ v17/v26.3: 3초 맞춤 픽 (#finderTryModal · 실제 1,000종 실시간 필터 · 3단계 + 결과) ============ */
   const finderTryModal = $("#finderTryModal");
   let ftySteps = [];
-  const FTY_SIT_LABEL = { studio: "원룸·자취", desk: "책상·사무실", camping: "캠핑·차박", parents: "부모님 선물", any: "상황 무관" };
-  const FTY_PASS_LABEL = { space: "자리 차지 싫어요", consumables: "소모품비 싫어요", clean: "세척·관리 싫어요", noise: "소음 싫어요", app: "앱 설정 싫어요" };
-  const FTY_BUDGET_LABEL = { low3: "3만 원 이하", mid10: "3~10만 원", high10: "10만 원 이상", any: "예산 전체" };
-  const FTY_SIT_OPTS = [["studio", "원룸·자취"], ["desk", "책상·사무실"], ["camping", "캠핑·차박"], ["parents", "부모님 선물"]];
-  const FTY_BUDGET_OPTS = [["low3", "3만 원 이하"], ["mid10", "3~10만 원"], ["high10", "10만 원 이상"]];
+  /* v26.3(steering): 1/3 카테고리(기본 8 + 펼침 9 = 17개 전부) → 2/3 원하는 장점 → 3/3 예산 7구간 → 결과 */
+  const FTY_CAT_SHORT = {
+    cleaning: "청소·세탁", winter: "난방·계절가전", kitchen: "주방·식기", digital: "디지털·PC",
+    desk: "사무·공부", living: "욕실·수납", interior: "침구·인테리어", outdoor: "차량·캠핑",
+    fashion: "방한·패션", daily: "생필품·세제·화장지", food: "식품·생수·간편식", health: "건강·영양제",
+    appliance: "생활가전", beauty: "뷰티·헤어·바디", pet: "반려동물", stationery: "문구·오피스",
+    sports: "스포츠·홈트"
+  };
+  const FTY_CAT_TOP = ["food", "kitchen", "cleaning", "winter", "digital", "daily", "pet", "beauty"];
+  const FTY_CAT_MORE = ["interior", "outdoor", "living", "desk", "stationery", "appliance", "fashion", "sports", "health"];
+  const FTY_PRO_LABEL = {
+    value: "가성비", review: "리뷰 검증(1만+)", bulk: "대용량·오래 씀", quiet: "조용함",
+    easy: "관리·세척 편함", portability: "간편·휴대성", lowpower: "저전력·절약", any: "상관없어요"
+  };
+  const FTY_PRO_OPTS = [
+    ["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["quiet", "조용함"],
+    ["easy", "관리·세척 편함"], ["portability", "간편·휴대성"], ["lowpower", "저전력·절약"]
+  ];
+  const FTY_PRO_SUB = {
+    value: "2만 원 이하·실속", review: "리뷰 1만개 이상", bulk: "묶음·대용량", quiet: "저소음·정숙",
+    easy: "세척·분리 편함", portability: "무선·미니·휴대", lowpower: "전력·절약 문구"
+  };
+  const FTY_BUDGET_LABEL = {
+    b1: "1만 원 이하", b3: "1~3만 원", b5: "3~5만 원", b10: "5~10만 원", b30: "10~30만 원", b30p: "30만 원 이상", any: "예산 전체",
+    low3: "3만 원 이하", mid10: "3~10만 원", high10: "10만 원 이상"
+  };
+  const FTY_BUDGET_OPTS = [
+    ["b1", "1만 원 이하"], ["b3", "1~3만 원"], ["b5", "3~5만 원"], ["b10", "5~10만 원"],
+    ["b30", "10~30만 원"], ["b30p", "30만 원 이상"]
+  ];
   function ftyBudgetOk(price, key){
     if(key === "any") return true;
     if(price === null) return false;
+    if(key === "b1") return price <= 10000;
+    if(key === "b3") return price > 10000 && price <= 30000;
+    if(key === "b5") return price > 30000 && price <= 50000;
+    if(key === "b10") return price > 50000 && price <= 100000;
+    if(key === "b30") return price > 100000 && price <= 300000;
+    if(key === "b30p") return price > 300000;
     if(key === "low3") return price <= 30000;
     if(key === "mid10") return price > 30000 && price <= 100000;
     if(key === "high10") return price > 100000;
     return true;
   }
-  let ftyState = { sit: "any", passes: new Set(), budget: "any" };
+  let ftyState = { cat: "any", pro: "any", budget: "any" };
   let ftyStep = 1;
+  let ftyCatExpanded = false;
 
   function ftyAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }
-  function ftySitCount(key){
+  function ftyCatCount(key){
     const list = ftyAdCards();
     if(key === "any") return list.length;
-    return list.filter(c => (c.dataset.sit || "").split(",").indexOf(key) !== -1).length;
+    return list.filter(c => c.dataset.cat === key).length;
   }
   function ftyBudgetCount(key){ return ftyAdCards().filter(c => ftyBudgetOk(numAttr(c.dataset.price), key)).length; }
-  function ftyPassTokens(){
-    const counts = new Map();
-    ftyAdCards().forEach(c => Object.keys(FTY_PASS_LABEL).forEach(t => { if(passCardHit(c, t)) counts.set(t, (counts.get(t) || 0) + 1); }));
-    return Array.from(counts.entries()).sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0])).slice(0, 5);
+  /* v26.3: '원하는 장점' — 실제 상품 데이터(title·fit·unitPrice·tags·reviews·price)만으로 규칙 매칭(허위 생성 0) */
+  function ftyProHit(c, key){
+    if(key === "any") return true;
+    const titleEl = c.querySelector(".p-title"), fitEl = c.querySelector(".p-fit"), tagEl = c.querySelector(".p-tags");
+    const pos = ((titleEl ? titleEl.textContent : "") + " " + (fitEl ? fitEl.textContent : "") + " " + (c.dataset.unit || "") + " " + (tagEl ? tagEl.textContent : ""));
+    const price = numAttr(c.dataset.price);
+    const rev = numAttr(c.dataset.reviews) || 0;
+    if(key === "value") return (price !== null && price <= 20000) || /가성비|실속|알뜰|저렴|1\+1/.test(pos);
+    if(key === "review") return rev >= 10000;
+    if(key === "bulk") return /대용량|묶음|세트|박스|대량|리필|오래|총\s*\d|\d+\s*(개입|롤|매|팩|병|봉|캡슐|정)|[x×]\s*\d+|\d+\s*[x×]/.test(pos);
+    if(key === "quiet") return /저소음|무소음|조용|정숙|소음 ?없/.test(pos);
+    if(key === "easy") return /간편|쉽게|쉬운|세척|분리|자동|원터치|물세척|통세척|손빨래|탈착|분리형|회전/.test(pos);
+    if(key === "portability") return /휴대|가벼|무선|미니|포켓|핸디|캠핑|차박|접이|슬림|소형|포터블/.test(pos) || (c.dataset.sit || "").indexOf("camping") !== -1;
+    if(key === "lowpower") return /저전력|절약|전기세|소비전력|대기전력|에너지|인버터|절수|전력/.test(pos);
+    return true;
   }
+  function ftyProCount(key){ return ftyAdCards().filter(c => ftyProHit(c, key)).length; }
   function ftyFillCounts(){
     if(!finderTryModal) return;
-    $$("[data-fty-sit-count]", finderTryModal).forEach(el => { el.textContent = ftySitCount(el.getAttribute("data-fty-sit-count")) + "종"; });
-    $$("[data-fty-budget-count]", finderTryModal).forEach(el => { el.textContent = ftyBudgetCount(el.getAttribute("data-fty-budget-count")) + "종"; });
+    $$("[data-fty-cat-count]", finderTryModal).forEach(el => { el.textContent = commaNum(ftyCatCount(el.getAttribute("data-fty-cat-count"))) + "종"; });
+    $$("[data-fty-pro-count]", finderTryModal).forEach(el => {
+      const k = el.getAttribute("data-fty-pro-count");
+      el.textContent = (k === "any") ? commaNum(ftyAdCards().length) + "종" : (ftyProSub(k) ? FTY_PRO_SUB[k] + " · " : "") + commaNum(ftyProCount(k)) + "종";
+    });
+    $$("[data-fty-budget-count]", finderTryModal).forEach(el => { el.textContent = commaNum(ftyBudgetCount(el.getAttribute("data-fty-budget-count"))) + "종"; });
   }
-  function buildFtyPassOpts(){
-    const box = $("#ftyPassOpts");
-    if(!box) return;
-    const total = ftyAdCards().length;
-    box.innerHTML = ftyPassTokens().map(([tok, n]) =>
-      '<button class="fty-opt" type="button" data-fty-pass="' + esc(tok) + '" aria-pressed="false"><span class="fty-opt-name">' + esc(FTY_PASS_LABEL[tok] || tok) + '</span><span class="fty-opt-sub">' + n + '종 해당</span></button>'
-    ).join("") + '<button class="fty-opt fty-opt-wide" type="button" data-fty-pass="none" aria-pressed="false"><span class="fty-opt-name">다 괜찮아요</span><span class="fty-opt-sub">' + total + '종 그대로</span></button>';
+  function ftyProSub(k){ return !!FTY_PRO_SUB[k]; }
+  function syncFtyCatMore(){
+    if(!finderTryModal) return;
+    $$("[data-fty-cat-more]", finderTryModal).forEach(el => { el.hidden = !ftyCatExpanded; });
+    const btn = $("#ftyCatMore", finderTryModal);
+    if(btn){
+      btn.setAttribute("aria-expanded", ftyCatExpanded ? "true" : "false");
+      btn.innerHTML = ftyCatExpanded
+        ? '카테고리 접기 <span aria-hidden="true">▴</span>'
+        : '다른 카테고리 더 보기 (' + FTY_CAT_MORE.length + '개) <span aria-hidden="true">▾</span>';
+    }
   }
-  /* v26.2.1: 단계 마크업은 JS 생성(index.html 슬림 유지) — 1/3 어디에 → 2/3 싫은 단점 → 3/3 예산 → 결과 */
+  /* v26.3: 단계 마크업은 JS 생성(index.html 슬림 유지) — 1/3 어디에(카테고리 17) → 2/3 원하는 장점 → 3/3 예산 7구간 → 결과 */
   function buildFtySteps(){
     const body = $("#ftyBody");
     if(!body) return;
-    const opt = (attr, o) => '<button class="fty-opt" type="button" data-' + attr + '="' + o[0] + '" aria-pressed="false"><span class="fty-opt-name">' + o[1] + '</span><span class="fty-opt-sub" data-' + attr + '-count="' + o[0] + '"></span></button>';
+    const catOpt = (key, more) => '<button class="fty-opt fty-cat-opt" type="button" data-fty-cat="' + key + '" aria-pressed="false"' + (more ? ' data-fty-cat-more hidden' : '') + '>'
+      + '<span class="fty-opt-ico" aria-hidden="true">' + (CAT_ICON[key] || "") + '</span>'
+      + '<span class="fty-cat-txt"><span class="fty-opt-name">' + esc(FTY_CAT_SHORT[key] || key) + '</span><span class="fty-opt-sub" data-fty-cat-count="' + key + '"></span></span></button>';
     body.innerHTML =
-      '<section class="fty-step active" data-fty-step="1" aria-label="1단계 어디에 쓰실 거예요?">'
-      + '<div class="fty-stephead"><span class="fty-num">1/3</span><h3 class="fty-q">어디에 쓰실 거예요?</h3></div>'
+      '<section class="fty-step active" data-fty-step="1" aria-label="1단계 어디에 쓰세요?">'
+      + '<div class="fty-stephead"><span class="fty-num">1/3</span><h3 class="fty-q">어디에 쓰세요?</h3></div>'
       + '<p class="fty-hint">하나만 누르면 바로 다음으로 넘어가요.</p>'
-      + '<div class="fty-opts" role="group" aria-label="어디에 쓰실 거예요?">'
-      + FTY_SIT_OPTS.map(o => opt("fty-sit", o)).join("")
-      + '<button class="fty-opt fty-opt-wide" type="button" data-fty-sit="any" aria-pressed="false"><span class="fty-opt-name">상관없어요</span><span class="fty-opt-sub" data-fty-sit-count="any"></span></button>'
-      + '</div></section>'
-      + '<section class="fty-step" data-fty-step="2" aria-label="2단계 이 단점은 싫어요! (제외할 조건)">'
-      + '<div class="fty-stephead"><span class="fty-num">2/3</span><h3 class="fty-q">이 단점은 싫어요!</h3></div>'
-      + '<p class="fty-hint">여러 개 골라도 되고, 없으면 ‘다 괜찮아요’를 누르세요.</p>'
-      + '<div class="fty-opts" id="ftyPassOpts" role="group" aria-label="제외할 조건"></div>'
-      + '<div class="fty-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button><button class="fty-next" type="button" data-fty-next>다음 →</button></div>'
+      + '<div class="fty-opts" role="group" aria-label="어디에 쓰세요?">'
+      + '<button class="fty-opt fty-opt-wide fty-any-opt" type="button" data-fty-cat="any" aria-pressed="false"><span class="fty-opt-name">\u2728 전체 상관없어요</span><span class="fty-opt-sub" data-fty-cat-count="any"></span></button>'
+      + FTY_CAT_TOP.map(k => catOpt(k, false)).join("")
+      + FTY_CAT_MORE.map(k => catOpt(k, true)).join("")
+      + '</div>'
+      + '<button class="fty-more-btn" id="ftyCatMore" type="button" aria-expanded="false" aria-controls="ftyCatGrid">다른 카테고리 더 보기 (9개) <span aria-hidden="true">▾</span></button>'
       + '</section>'
-      + '<section class="fty-step" data-fty-step="3" aria-label="3단계 예산은 어느 정도?">'
-      + '<div class="fty-stephead"><span class="fty-num">3/3</span><h3 class="fty-q">예산은 어느 정도?</h3></div>'
+      + '<section class="fty-step" data-fty-step="2" aria-label="2단계 어떤 장점이 제일 중요하세요?">'
+      + '<div class="fty-stephead"><span class="fty-num">2/3</span><h3 class="fty-q">어떤 장점이 제일 중요하세요?</h3></div>'
+      + '<p class="fty-hint">하나만 누르면 바로 다음으로 넘어가요.</p>'
+      + '<div class="fty-opts" role="group" aria-label="원하는 장점">'
+      + FTY_PRO_OPTS.map(o => '<button class="fty-opt fty-pro-opt" type="button" data-fty-pro="' + o[0] + '" aria-pressed="false"><span class="fty-opt-name">' + o[1] + '</span><span class="fty-opt-sub" data-fty-pro-count="' + o[0] + '"></span></button>').join("")
+      + '<button class="fty-opt fty-opt-wide fty-any-opt" type="button" data-fty-pro="any" aria-pressed="false"><span class="fty-opt-name">\u2728 상관없어요</span><span class="fty-opt-sub" data-fty-pro-count="any"></span></button>'
+      + '</div>'
+      + '<div class="fty-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button></div>'
+      + '</section>'
+      + '<section class="fty-step" data-fty-step="3" aria-label="3단계 예산은 얼마 정도세요?">'
+      + '<div class="fty-stephead"><span class="fty-num">3/3</span><h3 class="fty-q">예산은 얼마 정도세요?</h3></div>'
       + '<p class="fty-hint">하나만 누르면 바로 추천 결과를 보여 드려요.</p>'
       + '<div class="fty-opts" role="group" aria-label="예산">'
-      + FTY_BUDGET_OPTS.map(o => opt("fty-budget", o)).join("")
-      + '<button class="fty-opt fty-opt-wide" type="button" data-fty-budget="any" aria-pressed="false"><span class="fty-opt-name">전체</span><span class="fty-opt-sub" data-fty-budget-count="any"></span></button>'
+      + FTY_BUDGET_OPTS.map(o => '<button class="fty-opt fty-budget-opt" type="button" data-fty-budget="' + o[0] + '" aria-pressed="false"><span class="fty-opt-name">' + o[1] + '</span><span class="fty-opt-sub" data-fty-budget-count="' + o[0] + '"></span></button>').join("")
+      + '<button class="fty-opt fty-opt-wide fty-any-opt" type="button" data-fty-budget="any" aria-pressed="false"><span class="fty-opt-name">\u2728 상관없어요</span><span class="fty-opt-sub" data-fty-budget-count="any"></span></button>'
       + '</div>'
       + '<div class="fty-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button></div>'
       + '</section>'
@@ -3553,14 +3622,12 @@
       + '<div class="fty-result-actions"><button class="fty-all-link" id="ftyShowAll" type="button">같은 조건으로 전체 보기 →</button><button class="fty-retry" id="ftyRetry" type="button">다시 고르기</button></div>'
       + '</section>';
     ftySteps = $$(".fty-step", body);
+    syncFtyCatMore();
   }
   function syncFtyUI(){
     if(!finderTryModal) return;
-    $$("[data-fty-sit]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-sit") === ftyState.sit && ftyStep > 1) ? "true" : "false"));
-    $$("[data-fty-pass]", finderTryModal).forEach(b => {
-      const k = b.getAttribute("data-fty-pass");
-      b.setAttribute("aria-pressed", k === "none" ? ((ftyState.passes.size === 0 && ftyStep > 2) ? "true" : "false") : (ftyState.passes.has(k) ? "true" : "false"));
-    });
+    $$("[data-fty-cat]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-cat") === ftyState.cat && ftyStep > 1) ? "true" : "false"));
+    $$("[data-fty-pro]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-pro") === ftyState.pro && ftyStep > 2) ? "true" : "false"));
     $$("[data-fty-budget]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-budget") === ftyState.budget && ftyStep > 3) ? "true" : "false"));
     $$(".fty-seg", finderTryModal).forEach((s, i) => {
       s.classList.toggle("is-on", ftyStep === 4 || i < ftyStep);
@@ -3574,15 +3641,8 @@
   }
   function ftyMatch(c, st, relax){
     const r = relax || [];
-    if(r.indexOf("sit") === -1 && st.sit !== "any"){
-      const sits = (c.dataset.sit || "").split(",").filter(Boolean);
-      if(sits.indexOf(st.sit) === -1) return false;
-    }
-    if(r.indexOf("pass") === -1 && st.passes.size){
-      const pts = (c.dataset.pass || "").split(",").filter(Boolean);
-      if(pts.some(t => st.passes.has(t))) return false;
-      if(Array.from(st.passes).some(k => passTextHit(c, k))) return false;
-    }
+    if(r.indexOf("cat") === -1 && st.cat !== "any" && c.dataset.cat !== st.cat) return false;
+    if(r.indexOf("pro") === -1 && st.pro !== "any" && !ftyProHit(c, st.pro)) return false;
     if(r.indexOf("budget") === -1 && !ftyBudgetOk(numAttr(c.dataset.price), st.budget)) return false;
     return true;
   }
@@ -3611,7 +3671,8 @@
     const cm = con.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
     const weak = cm ? cm[1] : con.replace(/^단점:\s*/, "");
     const fit = c.querySelector(".p-fit");
-    const reason = (fit && fit.textContent.trim()) ? fit.textContent.trim() : ((ftyState.sit !== "any" ? (FTY_SIT_LABEL[ftyState.sit] || ftyState.sit) + " 조건에 맞는 상품" : "리뷰 기준 상위 상품"));
+    const catShort = FTY_CAT_SHORT[c.dataset.cat] || "";
+    const reason = (fit && fit.textContent.trim()) ? fit.textContent.trim() : ((ftyState.cat !== "any" ? (FTY_CAT_SHORT[ftyState.cat] || ftyState.cat) + " 카테고리 상품" : "리뷰 기준 상위 상품"));
     const dateTxt = chkEl ? chkEl.textContent.replace(/^가격·리뷰\s*/, "").trim() : "";
     const buy = c.querySelector('.btn-row a[data-store="coupang"], .btn-row a.primary, .btn-row a[href*="coupang.com"]');
     const buyHref = buy ? buy.getAttribute("href") : "";
@@ -3639,12 +3700,20 @@
     let items = [], note = "";
     if(strict.length >= 3){
       items = strictRanked.map(c => ({ c: c, relaxed: false }));
-      note = "고른 조건에 맞는 <b>" + strict.length + "종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.";
+      note = "고른 조건에 맞는 <b>" + commaNum(strict.length) + "종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.";
+    } else if(strict.length === 0){
+      /* v26.3(steering): 0건 막다른 길 방지 — 같은 카테고리(선택 시) 리뷰 많은 TOP 3 + 정직한 안내 1줄 */
+      const pool = st.cat === "any" ? all : all.filter(c => c.dataset.cat === st.cat);
+      const top = ftyRank(pool.length ? pool : all, st);
+      items = top.map(c => ({ c: c, relaxed: true }));
+      note = st.cat === "any"
+        ? "딱 맞는 조건이 없어 리뷰 많은 3종을 보여드려요."
+        : "딱 맞는 조건이 없어 같은 카테고리 리뷰 많은 3종을 보여드려요.";
     } else {
       const levels = [
         { relax: ["budget"], label: "예산 조건을 빼고" },
-        { relax: ["budget", "pass"], label: "예산·제외 조건을 빼고" },
-        { relax: ["budget", "pass", "sit"], label: "조건을 모두 빼고" }
+        { relax: ["budget", "pro"], label: "예산·장점 조건을 빼고" },
+        { relax: ["budget", "pro", "cat"], label: "조건을 모두 빼고" }
       ];
       let chosen = null, pool = null;
       for(const L of levels){
@@ -3656,8 +3725,7 @@
       const have = new Set(items.map(it => it.c.dataset.id));
       const rest = ftyRank(pool.filter(c => !have.has(c.dataset.id)), st);
       for(const c of rest){ if(items.length >= 3) break; items.push({ c: c, relaxed: true }); }
-      if(strict.length === 0) note = "고른 조건에 딱 맞는 상품이 없어서 <b>" + chosen.label + "</b> 가장 가까운 상품 3개를 골랐어요.";
-      else note = "고른 조건에 딱 맞는 상품이 <b>" + strict.length + "종</b>이라 <b>" + chosen.label + "</b> 가까운 상품도 함께 골랐어요.";
+      note = "고른 조건에 딱 맞는 상품이 <b>" + commaNum(strict.length) + "종</b>이라 <b>" + chosen.label + "</b> 가까운 상품도 함께 골랐어요.";
     }
     const noteEl = $("#ftyResultNote");
     if(noteEl) noteEl.innerHTML = note;
@@ -3667,7 +3735,7 @@
     if(allBtn){
       if(strict.length > 0){
         allBtn.hidden = false;
-        allBtn.textContent = "같은 조건으로 전체 " + strict.length + "종 보기 →";
+        allBtn.textContent = "같은 조건으로 전체 " + commaNum(strict.length) + "종 보기 →";
       } else {
         allBtn.hidden = true;
       }
@@ -3675,7 +3743,7 @@
     if(!ftyTrkDone){
       ftyTrkDone = true;
       hpTrk("finder_complete", {
-        sit: st.sit, budget: st.budget, pass_count: st.passes ? st.passes.size : 0,
+        cat: st.cat, pro: st.pro, budget: st.budget,
         result_count: items.length, top_product_id: items[0] ? items[0].c.dataset.id : ""
       });
     }
@@ -3691,22 +3759,43 @@
     if(body) body.scrollTop = 0;
   }
   function ftyReset(){
-    ftyState = { sit: "any", passes: new Set(), budget: "any" };
+    ftyState = { cat: "any", pro: "any", budget: "any" };
+    ftyCatExpanded = false;
+    syncFtyCatMore();
     ftyGo(1);
+  }
+  let ftyCountTimer = 0, ftyCountTicks = 0, ftyCountLast = -1;
+  /* v26.3: 샤드 지연 로드 중에도 종수·결과가 실제 1,000종으로 따라오도록 — 열면 prefetchAll + 400ms 폴링(전 선반 로드되면 종료) */
+  function ftyWatchCounts(){
+    if(ftyCountTimer) return;
+    ftyCountLast = ftyAdCards().length;
+    ftyCountTicks = 0;
+    ftyCountTimer = setInterval(() => {
+      ftyCountTicks++;
+      const n = ftyAdCards().length;
+      const sl = window.__hpSlim;
+      if(n !== ftyCountLast){
+        ftyCountLast = n;
+        ftyFillCounts();
+        if(ftyStep === 4) renderFtyResult();
+      }
+      if((sl && sl.loaded && sl.loaded.size >= 17) || ftyCountTicks > 40){ clearInterval(ftyCountTimer); ftyCountTimer = 0; }
+    }, 400);
   }
   function openFinderTry(){
     if(!finderTryModal) return;
     ftyTrkDone = false;
     ftyReset();
+    ftyFillCounts();
+    try{ if(window.__hpSlim && window.__hpSlim.prefetchAll) window.__hpSlim.prefetchAll(); }catch(e){}
+    ftyWatchCounts();
     openModal(finderTryModal);
   }
   function ftyShowAll(){
     const st = ftyState;
     closeModal(finderTryModal);
-    bestMode = false; activeGroup = null; activeTab = "all"; activeChip = "all";
+    bestMode = false; activeGroup = null; activeTab = st.cat === "any" ? "all" : st.cat; activeChip = "all";
     sitSel.clear(); passSel.clear(); budgetSel = null;
-    if(st.sit !== "any") sitSel.add(st.sit);
-    st.passes.forEach(p => passSel.add(p));
     if(st.budget !== "any") budgetSel = st.budget;
     setChipUI(); q.value = ""; sortSel.value = "recommended";
     applySort(); setNav(); applyFilter(); scrollToResults();
@@ -3715,7 +3804,6 @@
     if(!finderTryModal) return;
     buildFtySteps();
     ftyFillCounts();
-    buildFtyPassOpts();
     const btn = $("#tryNowBtn");
     if(btn) btn.addEventListener("click", openFinderTry);
     const heroPick = $("#heroPickBtn");
@@ -3723,18 +3811,13 @@
     finderTryModal.addEventListener("click", e => {
       const seg = e.target.closest("[data-fty-seg]");
       if(seg){ const n = Number(seg.getAttribute("data-fty-seg")); if(n && n < ftyStep) ftyGo(n); return; }
-      const sit = e.target.closest("[data-fty-sit]");
-      if(sit){ ftyState.sit = sit.getAttribute("data-fty-sit"); ftyGo(2); return; }
-      const pass = e.target.closest("[data-fty-pass]");
-      if(pass){
-        const tok = pass.getAttribute("data-fty-pass");
-        if(tok === "none"){ ftyState.passes.clear(); syncFtyUI(); ftyGo(3); return; }
-        if(ftyState.passes.has(tok)) ftyState.passes.delete(tok); else ftyState.passes.add(tok);
-        syncFtyUI(); return;
-      }
+      if(e.target.closest("#ftyCatMore")){ ftyCatExpanded = !ftyCatExpanded; syncFtyCatMore(); return; }
+      const cat = e.target.closest("[data-fty-cat]");
+      if(cat){ ftyState.cat = cat.getAttribute("data-fty-cat"); ftyGo(2); return; }
+      const pro = e.target.closest("[data-fty-pro]");
+      if(pro){ ftyState.pro = pro.getAttribute("data-fty-pro"); ftyGo(3); return; }
       const bud = e.target.closest("[data-fty-budget]");
       if(bud){ ftyState.budget = bud.getAttribute("data-fty-budget"); ftyGo(4); return; }
-      if(e.target.closest("[data-fty-next]")){ ftyGo(3); return; }
       if(e.target.closest("[data-fty-back]")){ ftyGo(Math.max(1, ftyStep - 1)); return; }
       if(e.target.closest("#ftyRetry")){ ftyReset(); return; }
       if(e.target.closest("#ftyShowAll")){ ftyShowAll(); return; }
@@ -4414,7 +4497,7 @@
     const kw = String(raw).trim().slice(0, 60);
     if(!kw) return false;
     const codeRaw = kw.replace(/^#\s*/, "").replace(/^번호\s*/, "");
-    if(/^\d{1,3}$/.test(codeRaw)){
+    if(/^\d{1,4}$/.test(codeRaw)){
       const code = padCode(Number(codeRaw));
       fetch("data/product-codes.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => {
         const id = j && j.codes && j.codes[code];

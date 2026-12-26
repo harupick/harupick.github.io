@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "fashion",
     "label": "방한·패션잡화",
@@ -14,9 +14,9 @@
       "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
       "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
     ],
-    "count": 30
+    "count": 37
   },
-  "count": 30,
+  "count": 37,
   "order": [
     "socks-duballo",
     "gloves-naesongpum",
@@ -47,7 +47,14 @@
     "neckwarmer-abig-cotton-3",
     "insole-northbike-memoryfoam-2pair",
     "slipper-dodopartner-signal-black",
-    "thermal-maronfive-heattouch-set"
+    "thermal-maronfive-heattouch-set",
+    "socks-sakpiens-golgi-mid-8",
+    "sneakers-lemouton-mate-merino",
+    "sneakers-fila-oakmont-tr-1jm00801e",
+    "sneakers-snrd-running-sn192",
+    "shoes-kitchenwaterproof-ab01",
+    "insole-sowave-arch-cushion",
+    "clog-crocs-bayaband-navy-205089"
   ],
   "items": [
     {
@@ -1754,6 +1761,440 @@
       "productId": "318079991",
       "itemId": "1015319529",
       "code": "885"
+    },
+    {
+      "id": "socks-sakpiens-golgi-mid-8",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "삭피엔스 여성용 발목이 가늘어 보이는 골지 중목 양말 8켤레 세트",
+      "brand": "삭피엔스",
+      "price": 12900,
+      "priceText": "12,900원",
+      "unitPrice": "8켤레 · 1켤레당 1,613원",
+      "reviews": 18751,
+      "fit": "발목이 가늘어 보이게 골지 짜임으로 만든 삭피엔스 여성용 중목 양말 8켤레 세트예요.",
+      "con": "단점: 8켤레 세트라 색 선택지가 좁음 · 패스: 다른 색을 원하면",
+      "link": "https://link.coupang.com/a/jM1mjSOBhc",
+      "img": "img/socks-sakpiens-golgi-mid-8.jpg",
+      "imgUrl": "https://harupick.github.io/img/socks-sakpiens-golgi-mid-8.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "삭피엔스",
+        "양말",
+        "골지 중목",
+        "8켤레"
+      ],
+      "band": "low",
+      "search": "삭피엔스 여성 골지 중목 양말 8켤레",
+      "meta": "리뷰 18,751개 · 8켤레 · 1켤레당 1,613원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "삭피엔스 골지 중목 양말 8켤레",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1mjSOBhc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "905",
+      "productId": "2269709378",
+      "itemId": "3892163123"
+    },
+    {
+      "id": "sneakers-lemouton-mate-merino",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "르무통 메이트 발 편한 메리노울 운동화",
+      "brand": "르무통",
+      "price": 111900,
+      "priceText": "111,900원",
+      "unitPrice": "메리노울 · 1켤레",
+      "reviews": 27249,
+      "fit": "메리노울 소재로 발을 편하게 감싸는 르무통 메이트 운동화예요.",
+      "con": "단점: 양모 소재라 세탁에 주의가 필요 · 패스: 가벼운 합성 소재를 원하면",
+      "link": "https://link.coupang.com/a/jM1nZ2j1ps",
+      "img": "img/sneakers-lemouton-mate-merino.jpg",
+      "imgUrl": "https://harupick.github.io/img/sneakers-lemouton-mate-merino.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "르무통",
+        "운동화",
+        "메리노울",
+        "발편한"
+      ],
+      "band": "high",
+      "search": "르무통 메이트 메리노울 운동화",
+      "meta": "리뷰 27,249개 · 메리노울 · 1켤레 · 로켓배송 · 12/26 기준",
+      "imgAlt": "르무통 메이트 메리노울 운동화",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1nZ2j1ps",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "906",
+      "productId": "6902113163",
+      "itemId": "16604123806"
+    },
+    {
+      "id": "sneakers-fila-oakmont-tr-1jm00801e",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "휠라 오크먼트 TR 운동화 1JM00801E",
+      "brand": "휠라",
+      "price": 51480,
+      "priceText": "51,480원",
+      "unitPrice": "1JM00801E · 1켤레",
+      "reviews": 22181,
+      "fit": "복고풍 러닝화 디자인으로 데일리로 신기 좋은 휠라 오크먼트 TR 운동화 1JM00801E예요.",
+      "con": "단점: 사이즈별 재고 확인이 필요 · 패스: 더 가벼운 런닝화를 원하면",
+      "link": "https://link.coupang.com/a/jM1oAUFMtM",
+      "img": "img/sneakers-fila-oakmont-tr-1jm00801e.jpg",
+      "imgUrl": "https://harupick.github.io/img/sneakers-fila-oakmont-tr-1jm00801e.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "휠라",
+        "운동화",
+        "오크먼트",
+        "1JM00801E"
+      ],
+      "band": "mid",
+      "search": "휠라 오크먼트 TR 운동화 1JM00801E",
+      "meta": "리뷰 22,181개 · 1JM00801E · 1켤레 · 로켓배송 · 12/26 기준",
+      "imgAlt": "휠라 오크먼트 TR 운동화",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1oAUFMtM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "907",
+      "productId": "1343373066",
+      "itemId": "13227919502"
+    },
+    {
+      "id": "sneakers-snrd-running-sn192",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "SNRD 런닝화 SN192",
+      "brand": "SNRD",
+      "price": 18900,
+      "priceText": "18,900원",
+      "unitPrice": "SN192 · 1켤레",
+      "reviews": 19373,
+      "fit": "가볍게 신고 뛰기 좋은 SNRD 런닝화 SN192 한 켤레이에요.",
+      "con": "단점: 가성비 라인이라 쿠션감은 보통 · 패스: 쿠션이 두꺼운 런닝화를 원하면",
+      "link": "https://link.coupang.com/a/jM1pop3xCK",
+      "img": "img/sneakers-snrd-running-sn192.jpg",
+      "imgUrl": "https://harupick.github.io/img/sneakers-snrd-running-sn192.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "SNRD",
+        "런닝화",
+        "운동화",
+        "SN192"
+      ],
+      "band": "low",
+      "search": "SNRD 런닝화 SN192",
+      "meta": "리뷰 19,373개 · SN192 · 1켤레 · 로켓배송 · 12/26 기준",
+      "imgAlt": "SNRD 런닝화 SN192",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1pop3xCK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "908",
+      "productId": "140376536",
+      "itemId": "409052873"
+    },
+    {
+      "id": "shoes-kitchenwaterproof-ab01",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "논슬립 멀티 방수 주방화 AB-01",
+      "brand": "논슬립 멀티",
+      "price": 9010,
+      "priceText": "9,010원",
+      "unitPrice": "AB-01 · 1켤레",
+      "reviews": 24604,
+      "fit": "물이 튀는 주방에서 미끄러지지 않게 신는 논슬립 멀티 방수 주방화 AB-01이에요.",
+      "con": "단점: 실내에서 쓰기 좋은 작업화라 외출용은 아님 · 패스: 일반 슬리퍼를 원하면",
+      "link": "https://link.coupang.com/a/jM1qfiY17s",
+      "img": "img/shoes-kitchenwaterproof-ab01.jpg",
+      "imgUrl": "https://harupick.github.io/img/shoes-kitchenwaterproof-ab01.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "주방화",
+        "방수",
+        "미끄럼방지",
+        "AB-01"
+      ],
+      "band": "low",
+      "search": "논슬립 멀티 방수 주방화 AB-01",
+      "meta": "리뷰 24,604개 · AB-01 · 1켤레 · 로켓배송 · 12/26 기준",
+      "imgAlt": "논슬립 멀티 방수 주방화 AB-01",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1qfiY17s",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "909",
+      "productId": "322493622",
+      "itemId": "1033061853"
+    },
+    {
+      "id": "insole-sowave-arch-cushion",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "소웨이브 인체공학 신발깔창 발편한 푹신한 아치 쿠션 구름깔창",
+      "brand": "소웨이브",
+      "price": 9800,
+      "priceText": "9,800원",
+      "unitPrice": "1세트 · 9,800원",
+      "reviews": 37287,
+      "fit": "발바닥 아치를 받쳐 주는 푹신한 쿠션으로 만든 소웨이브 인체공학 구름깔창 한 세트예요.",
+      "con": "단점: 신발 앞코가 좁으면 깔창이 겹칠 수 있음 · 패스: 얇은 깔창을 원하면",
+      "link": "https://link.coupang.com/a/jM1rATfj0C",
+      "img": "img/insole-sowave-arch-cushion.jpg",
+      "imgUrl": "https://harupick.github.io/img/insole-sowave-arch-cushion.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "소웨이브",
+        "깔창",
+        "아치쿠션",
+        "인체공학"
+      ],
+      "band": "low",
+      "search": "소웨이브 인체공학 아치 쿠션 구름깔창",
+      "meta": "리뷰 37,287개 · 1세트 · 9,800원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "소웨이브 인체공학 아치 쿠션 깔창",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1rATfj0C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "910",
+      "productId": "7428330754",
+      "itemId": "19287207143"
+    },
+    {
+      "id": "clog-crocs-bayaband-navy-205089",
+      "cat": "fashion",
+      "catLabel": "방한·패션잡화",
+      "kind": "ad",
+      "name": "크록스 공용 바야밴드 콜로그 네이비페퍼 (205089_4CC)",
+      "brand": "크록스",
+      "price": 34950,
+      "priceText": "34,950원",
+      "unitPrice": "205089 · 네이비페퍼",
+      "reviews": 17540,
+      "fit": "가벼운 소재에 밴드가 달린 크록스 공용 바야밴드 클로그 네이비페퍼 색상이에요.",
+      "con": "단점: 발이 넓으면 사이즈를 키워야 함 · 패스: 끈 있는 슬라이드를 원하면",
+      "link": "https://link.coupang.com/a/jM2zFz8BFc",
+      "img": "img/clog-crocs-bayaband-navy-205089.jpg",
+      "imgUrl": "https://harupick.github.io/img/clog-crocs-bayaband-navy-205089.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "크록스",
+        "바야밴드",
+        "클로그",
+        "네이비페퍼"
+      ],
+      "band": "mid",
+      "search": "크록스 바야밴드 클로그 네이비페퍼 205089",
+      "meta": "리뷰 17,540개 · 205089 · 네이비페퍼 · 로켓배송 · 12/26 기준",
+      "imgAlt": "크록스 바야밴드 클로그 네이비페퍼",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2zFz8BFc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "982",
+      "productId": "1366252118",
+      "itemId": "2398338617"
     }
   ]
 }

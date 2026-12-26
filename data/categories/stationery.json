@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "stationery",
     "label": "문구·오피스",
@@ -14,9 +14,9 @@
       "용도·심 굵기 — 볼펜 0.7mm·0.38mm, 샤프 0.5mm, 연필깎이 5단 조절 등 필기 용도에 맞는지 확인.",
       "소모·보관 — 3색 볼펜은 전용 리필, 플래너 100DAYS·노트 15개는 쓸 기간과 보관 부피를 확인."
     ],
-    "count": 41
+    "count": 48
   },
-  "count": 41,
+  "count": 48,
   "order": [
     "pen-jetstream-sxn150-40",
     "sharpener-deli-5step-2",
@@ -58,7 +58,14 @@
     "clipboard-peanuts-snoopy-a4-2",
     "piggybank-popofancy-happypig-mint-3",
     "notepad-disney-reporter-40p-3",
-    "painting-kit-wongrid-lemon-splash"
+    "painting-kit-wongrid-lemon-splash",
+    "pen-jetstream-3color-sxe3-6",
+    "coloredpencil-dongapms-72",
+    "clearfile-maidas-index-a4-100",
+    "marker-monami-namepen-fine-black-60",
+    "clip-hwashin-double-large-10set",
+    "coloredpencil-pororo-sharp-24-2",
+    "oppbag-hyerimbongtu-400"
   ],
   "items": [
     {
@@ -2534,6 +2541,442 @@
       "productId": "9098453107",
       "itemId": "26718094298",
       "code": "882"
+    },
+    {
+      "id": "pen-jetstream-3color-sxe3-6",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "제트스트림 3색 볼펜 0.5mm SXE3-404-05, 화이트, 6개",
+      "brand": "제트스트림",
+      "price": 21130,
+      "priceText": "21,130원",
+      "unitPrice": "SXE3-404-05 · 3색 · 6개",
+      "reviews": 5015,
+      "fit": "검정·빨강·파랑을 한 자루에 담은 제트스트림 3색 볼펜 SXE3-404-05를 6개로 담은 구성이에요.",
+      "con": "단점: 6개라 다 쓰기 전에 잉크 마름을 신경 써야 함 · 패스: 한 자루만 필요하면",
+      "link": "https://link.coupang.com/a/jM1NA1JFnM",
+      "img": "img/pen-jetstream-3color-sxe3-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/pen-jetstream-3color-sxe3-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "제트스트림",
+        "3색볼펜",
+        "0.5mm",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "제트스트림 3색 볼펜 0.5mm SXE3-404-05 6개",
+      "meta": "리뷰 5,015개 · SXE3-404-05 · 3색 · 6개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "제트스트림 3색 볼펜 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1NA1JFnM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "930",
+      "productId": "6787529255",
+      "itemId": "20065165216"
+    },
+    {
+      "id": "coloredpencil-dongapms-72",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "동아피엠에스 전문가용 고급 색연필, 72색, 1개",
+      "brand": "동아피엠에스",
+      "price": 19040,
+      "priceText": "19,040원",
+      "unitPrice": "72색 · 1세트",
+      "reviews": 2275,
+      "fit": "72색을 고루 담아 그림과 채색에 쓰는 동아피엠에스 전문가용 고급 색연필 한 세트예요.",
+      "con": "단점: 72색 케이스라 보관 공간이 필요 · 패스: 24색이면 충분하면",
+      "link": "https://link.coupang.com/a/jM1Opy405c",
+      "img": "img/coloredpencil-dongapms-72.jpg",
+      "imgUrl": "https://harupick.github.io/img/coloredpencil-dongapms-72.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "동아피엠에스",
+        "색연필",
+        "72색",
+        "미술"
+      ],
+      "band": "low",
+      "search": "동아피엠에스 전문가용 고급 색연필 72색",
+      "meta": "리뷰 2,275개 · 72색 · 1세트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "동아피엠에스 고급 색연필 72색",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Opy405c",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "931",
+      "productId": "8222739740",
+      "itemId": "27303726016"
+    },
+    {
+      "id": "clearfile-maidas-index-a4-100",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "마이다스 클리어화일 인덱스 A4 100매, 연두색, 1개",
+      "brand": "마이다스",
+      "price": 5610,
+      "priceText": "5,610원",
+      "unitPrice": "100매 · 1장당 56원",
+      "reviews": 1535,
+      "fit": "서류를 분류해 끼워 두는 마이다스 클리어화일 인덱스 A4 100매 연두색이에요.",
+      "con": "단점: A4 전용이라 다른 규격 서류엔 안 맞음 · 패스: 다른 색 화일을 원하면",
+      "link": "https://link.coupang.com/a/jM1PbSIPLw",
+      "img": "img/clearfile-maidas-index-a4-100.jpg",
+      "imgUrl": "https://harupick.github.io/img/clearfile-maidas-index-a4-100.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "마이다스",
+        "클리어화일",
+        "인덱스",
+        "A4"
+      ],
+      "band": "low",
+      "search": "마이다스 클리어화일 인덱스 A4 100매 연두색",
+      "meta": "리뷰 1,535개 · 100매 · 1장당 56원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "마이다스 클리어화일 인덱스 A4 100매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1PbSIPLw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "932",
+      "productId": "330342594",
+      "itemId": "19849393438"
+    },
+    {
+      "id": "marker-monami-namepen-fine-black-60",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "모나미 중간글씨용 네임펜 Fine, 흑색, 60개",
+      "brand": "모나미",
+      "price": 30190,
+      "priceText": "30,190원",
+      "unitPrice": "흑색 · 60개 · 1개당 503원",
+      "reviews": 17710,
+      "fit": "이름 쓰기와 라벨링에 두루 쓰는 모나미 중간글씨용 네임펜 Fine 흑색을 60개로 담은 구성이에요.",
+      "con": "단점: 60개 대용량이라 다 쓰기 전에 마를 수 있음 · 패스: 몇 자루만 필요하면",
+      "link": "https://link.coupang.com/a/jM1PVxAnYW",
+      "img": "img/marker-monami-namepen-fine-black-60.jpg",
+      "imgUrl": "https://harupick.github.io/img/marker-monami-namepen-fine-black-60.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "모나미",
+        "네임펜",
+        "Fine",
+        "60개"
+      ],
+      "band": "mid",
+      "search": "모나미 중간글씨용 네임펜 Fine 흑색 60개",
+      "meta": "리뷰 17,710개 · 흑색 · 60개 · 1개당 503원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "모나미 네임펜 Fine 흑색 60개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1PVxAnYW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "933",
+      "productId": "58056703",
+      "itemId": "19810336006"
+    },
+    {
+      "id": "clip-hwashin-double-large-10set",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "화신 더블클립, 특대 2호, 2개입, 10세트",
+      "brand": "화신",
+      "price": 35900,
+      "priceText": "35,900원",
+      "unitPrice": "10세트 · 1세트당 3,590원",
+      "reviews": 2893,
+      "fit": "서류를 두껍게 묶는 화신 더블클립 특대 2호 2개입을 열 세트로 담은 구성이에요.",
+      "con": "단점: 특대형이라 얇은 서류엔 클 수 있음 · 패스: 일반 크기를 원하면",
+      "link": "https://link.coupang.com/a/jM1Q5b1pJc",
+      "img": "img/clip-hwashin-double-large-10set.jpg",
+      "imgUrl": "https://harupick.github.io/img/clip-hwashin-double-large-10set.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "화신",
+        "더블클립",
+        "특대",
+        "10세트"
+      ],
+      "band": "mid",
+      "search": "화신 더블클립 특대 2호 10세트",
+      "meta": "리뷰 2,893개 · 10세트 · 1세트당 3,590원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "화신 더블클립 특대 10세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Q5b1pJc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "934",
+      "productId": "8008999106",
+      "itemId": "29200638503"
+    },
+    {
+      "id": "coloredpencil-pororo-sharp-24-2",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "지구화학 뽀롱뽀롱뽀로로 샤프식 색연필, 24색, 2개",
+      "brand": "지구화학",
+      "price": 11750,
+      "priceText": "11,750원",
+      "unitPrice": "24색×2 · 1세트당 5,875원",
+      "reviews": 3864,
+      "fit": "깎지 않아도 되는 샤프식으로 아이가 쓰기 좋은 뽀롱뽀롱뽀로로 색연필 24색을 두 세트로 담은 구성이에요.",
+      "con": "단점: 24색이라 어른 그림용으론 색이 적음 · 패스: 많은 색을 원하면",
+      "link": "https://link.coupang.com/a/jM1Sy2SqIe",
+      "img": "img/coloredpencil-pororo-sharp-24-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/coloredpencil-pororo-sharp-24-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "지구화학",
+        "뽀로로",
+        "색연필",
+        "24색×2"
+      ],
+      "band": "low",
+      "search": "뽀롱뽀롱뽀로로 샤프식 색연필 24색 2개",
+      "meta": "리뷰 3,864개 · 24색×2 · 1세트당 5,875원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "뽀롱뽀롱뽀로로 샤프식 색연필 24색 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Sy2SqIe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "desk"
+      ],
+      "code": "935",
+      "productId": "7265906161",
+      "itemId": "19307629058"
+    },
+    {
+      "id": "oppbag-hyerimbongtu-400",
+      "cat": "stationery",
+      "catLabel": "문구·오피스",
+      "kind": "ad",
+      "name": "혜림봉투 접착식 투명 OPP 봉투, 400개",
+      "brand": "혜림봉투",
+      "price": 5170,
+      "priceText": "5,170원",
+      "unitPrice": "400개 · 10개당 129원",
+      "reviews": 3335,
+      "fit": "소품과 상품을 담아 포장하는 혜림봉투 접착식 투명 OPP 봉투를 400개로 담은 구성이에요.",
+      "con": "단점: 400개라 보관 공간이 필요 · 패스: 소량만 쓰려면",
+      "link": "https://link.coupang.com/a/jM2Cq7OKmy",
+      "img": "img/oppbag-hyerimbongtu-400.jpg",
+      "imgUrl": "https://harupick.github.io/img/oppbag-hyerimbongtu-400.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "혜림봉투",
+        "OPP봉투",
+        "포장용",
+        "400개"
+      ],
+      "band": "low",
+      "search": "혜림봉투 접착식 투명 OPP 봉투 400개",
+      "meta": "리뷰 3,335개 · 400개 · 10개당 129원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "혜림봉투 접착식 투명 OPP 봉투 400개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2Cq7OKmy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "986",
+      "productId": "9328148830",
+      "itemId": "27653304184"
     }
   ]
 }

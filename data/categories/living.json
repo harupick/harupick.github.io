@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "living",
     "label": "욕실·수납·정리",
@@ -14,9 +14,9 @@
       "설치 폭 — 이동식 틈새 선반은 슬림 폭(바퀴 이동식)이라 놓을 자리 폭을 먼저 재세요.",
       "리뷰 수 확인 — 리뷰 100개 안팎 제품은 표본이 적다는 점을 감안하고 비교."
     ],
-    "count": 51
+    "count": 57
   },
-  "count": 51,
+  "count": 57,
   "order": [
     "shower-kometh",
     "shelf-janbio",
@@ -68,7 +68,13 @@
     "livingbox-iris-oca-clear-20",
     "shelf-comet-door-hanging-3tier-2",
     "towelbar-spiderlock-steel-2",
-    "basket-isopum-damda-foldable-pink"
+    "basket-isopum-damda-foldable-pink",
+    "gloves-rubberlab-wrist-gray-l-75",
+    "lenssolution-renu-fresh-500x6",
+    "floorpad-3m-scotch-sp845-6",
+    "towel-habiti-daily-150g-green-10",
+    "showerfilter-puresum-perfume-lavender-4",
+    "floss-sistema-sponge-40m-30"
   ],
   "items": [
     {
@@ -2991,6 +2997,381 @@
       "productId": "1310053378",
       "itemId": "2326622107",
       "code": "846"
+    },
+    {
+      "id": "gloves-rubberlab-wrist-gray-l-75",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "러버랩 팔목라인 고무장갑, 그레이, 대(L), 75개",
+      "brand": "러버랩",
+      "price": 157000,
+      "priceText": "157,000원",
+      "unitPrice": "대(L) · 75개 · 1켤레당 2,093원",
+      "reviews": 42405,
+      "fit": "설거지와 청소할 때 손목까지 덮어 주는 러버랩 팔목라인 고무장갑 그레이 대(L) 75개 구성이에요.",
+      "con": "단점: 75개 대용량이라 보관 공간이 큼 · 패스: 몇 켤레만 필요하면",
+      "link": "https://link.coupang.com/a/jM1YWjddgi",
+      "img": "img/gloves-rubberlab-wrist-gray-l-75.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-rubberlab-wrist-gray-l-75.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "러버랩",
+        "고무장갑",
+        "팔목라인",
+        "75개"
+      ],
+      "band": "high",
+      "search": "러버랩 팔목라인 고무장갑 그레이 대 75개",
+      "meta": "리뷰 42,405개 · 대(L) · 75개 · 1켤레당 2,093원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "러버랩 팔목라인 고무장갑 75개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1YWjddgi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "943",
+      "productId": "8447773662",
+      "itemId": "29199182168"
+    },
+    {
+      "id": "lenssolution-renu-fresh-500x6",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "리뉴 후레쉬 렌즈 세정액, 500ml, 6개",
+      "brand": "리뉴",
+      "price": 27530,
+      "priceText": "27,530원",
+      "unitPrice": "500ml×6 · 10ml당 92원",
+      "reviews": 97988,
+      "fit": "소프트 렌즈를 헹구고 보관하는 리뉴 후레쉬 렌즈 세정액 500ml를 6개로 담은 구성이에요.",
+      "con": "단점: 개봉 후 정해진 기간 안에 써야 함 · 패스: 한 병만 사려면",
+      "link": "https://link.coupang.com/a/jM1ZESP9u8",
+      "img": "img/lenssolution-renu-fresh-500x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/lenssolution-renu-fresh-500x6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "리뉴",
+        "렌즈세정액",
+        "후레쉬",
+        "500ml×6"
+      ],
+      "band": "mid",
+      "search": "리뉴 후레쉬 렌즈 세정액 500ml 6개",
+      "meta": "리뷰 97,988개 · 500ml×6 · 10ml당 92원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "리뉴 후레쉬 렌즈 세정액 6병",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1ZESP9u8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "944",
+      "productId": "8399679547",
+      "itemId": "21718552324"
+    },
+    {
+      "id": "floorpad-3m-scotch-sp845-6",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "스카치 마루보호패드 대용량 SP845, 베이지, 6개",
+      "brand": "스카치",
+      "price": 31320,
+      "priceText": "31,320원",
+      "unitPrice": "SP845 · 베이지 · 6개",
+      "reviews": 2392,
+      "fit": "의자와 가구 다리 밑에 붙여 마루 긁힘을 막는 스카치 마루보호패드 대용량 SP845를 6개로 담은 구성이에요.",
+      "con": "단점: 6개라 다 쓰기 전에 접착력이 떨어질 수 있음 · 패스: 한 개만 필요하면",
+      "link": "https://link.coupang.com/a/jM10PUlGBo",
+      "img": "img/floorpad-3m-scotch-sp845-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/floorpad-3m-scotch-sp845-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "스카치",
+        "마루보호패드",
+        "가구보호",
+        "6개"
+      ],
+      "band": "mid",
+      "search": "스카치 마루보호패드 대용량 SP845 6개",
+      "meta": "리뷰 2,392개 · SP845 · 베이지 · 6개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "스카치 마루보호패드 SP845 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM10PUlGBo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "945",
+      "productId": "6816352778",
+      "itemId": "29198495876"
+    },
+    {
+      "id": "towel-habiti-daily-150g-green-10",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "하비티 건조가 빠른 데일리 수건 150g 30수 면사, 그린, 10개",
+      "brand": "하비티",
+      "price": 18900,
+      "priceText": "18,900원",
+      "unitPrice": "150g×10 · 1개당 1,890원",
+      "reviews": 4458,
+      "fit": "건조가 빠른 150g 30수 면사로 만든 하비티 데일리 수건 그린 색 10개 구성이에요.",
+      "con": "단점: 한 가지 색상이라 선택지가 좁음 · 패스: 도톰한 호텔 수건을 원하면",
+      "link": "https://link.coupang.com/a/jM11GDhsbI",
+      "img": "img/towel-habiti-daily-150g-green-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/towel-habiti-daily-150g-green-10.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "하비티",
+        "수건",
+        "150g",
+        "10개"
+      ],
+      "band": "low",
+      "search": "하비티 건조가 빠른 데일리 수건 150g 그린 10개",
+      "meta": "리뷰 4,458개 · 150g×10 · 1개당 1,890원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "하비티 데일리 수건 150g 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM11GDhsbI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "946",
+      "productId": "7645574215",
+      "itemId": "22215454867"
+    },
+    {
+      "id": "showerfilter-puresum-perfume-lavender-4",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "퓨어썸 퍼퓸 비밀 샤워기필터, 4개, 라벤더블로썸",
+      "brand": "퓨어썸",
+      "price": 45000,
+      "priceText": "45,000원",
+      "unitPrice": "4개 · 1개당 11,250원",
+      "reviews": 2451,
+      "fit": "샤워기 헤드에 끼워 누린 냄새와 잔류물을 걸러 주는 퓨어썸 퍼퓸 비밀 샤워기필터 라벤더블로썸 4개 구성이에요.",
+      "con": "단점: 필터를 주기적으로 갈아 끼워야 함 · 패스: 필터 없는 샤워기를 원하면",
+      "link": "https://link.coupang.com/a/jM12plc2wu",
+      "img": "img/showerfilter-puresum-perfume-lavender-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/showerfilter-puresum-perfume-lavender-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "퓨어썸",
+        "샤워기필터",
+        "퍼퓸",
+        "라벤더"
+      ],
+      "band": "mid",
+      "search": "퓨어썸 퍼퓸 비밀 샤워기필터 4개 라벤더블로썸",
+      "meta": "리뷰 2,451개 · 4개 · 1개당 11,250원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "퓨어썸 퍼퓸 샤워기필터 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM12plc2wu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "947",
+      "productId": "9030852484",
+      "itemId": "27803707468"
+    },
+    {
+      "id": "floss-sistema-sponge-40m-30",
+      "cat": "living",
+      "catLabel": "욕실·수납·정리",
+      "kind": "ad",
+      "name": "시스테마 스펀지 치실 랜덤발송, 40m, 1개입, 30개",
+      "brand": "시스테마",
+      "price": 49700,
+      "priceText": "49,700원",
+      "unitPrice": "40m×30 · 1개입당 1,657원",
+      "reviews": 22851,
+      "fit": "이 사이를 스펀지처럼 부드럽게 훑어 내는 시스테마 스펀지 치실 40m를 30개로 담은 구성이에요.",
+      "con": "단점: 색상이 랜덤 발송이라 고를 수 없음 · 패스: 색상을 지정하고 싶으면",
+      "link": "https://link.coupang.com/a/jM3kppdkl2",
+      "img": "img/floss-sistema-sponge-40m-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/floss-sistema-sponge-40m-30.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "시스테마",
+        "스펀지치실",
+        "치실",
+        "30개"
+      ],
+      "band": "mid",
+      "search": "시스테마 스펀지 치실 40m 30개",
+      "meta": "리뷰 22,851개 · 40m×30 · 1개입당 1,657원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "시스테마 스펀지 치실 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3kppdkl2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "992",
+      "productId": "23816",
+      "itemId": "19026708609"
     }
   ]
 }

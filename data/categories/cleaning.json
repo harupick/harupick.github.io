@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "cleaning",
     "label": "청소·세탁",
@@ -17,9 +17,9 @@
       "쓰는 곳이 메인인지 보조인지 — 원룸 바닥 전체는 유선, 소파·책상 부스러기는 무선 핸디.",
       "관리 부담까지 비교 — 로봇청소기는 먼지통·걸레를 직접 비우고, 스팀다리미는 물통 비움과 무게를 확인."
     ],
-    "count": 38
+    "count": 52
   },
-  "count": 38,
+  "count": 52,
   "order": [
     "mc607b",
     "wl05",
@@ -58,7 +58,21 @@
     "dryrack-hanssem-yangnalkae",
     "cleantissue-yuhanclorox-fresh-75x4",
     "dryrack-panmulsan-stainless-foldable",
-    "mop-rubbermaid-reveal-spray-set"
+    "mop-rubbermaid-reveal-spray-set",
+    "dishsoap-pigeonpure-grapefruit-12l-2",
+    "dishwashercapsule-naturepong-steamwash-30x2",
+    "bathroomcleaner-homestar-pinkpower-750x3",
+    "bathroomcleaner-pigeon-muttae-500x4",
+    "dishsoap-safe-mineral-refill-1l-3",
+    "draincleaner-homestar-foam-120x3",
+    "sodiumpercarbonate-crio-1kg-6",
+    "cleaner-homestar-bleach-floralpine-750x6",
+    "bottlecleaner-bnb-foam-550x12",
+    "cleaner-homestar-bleach-herbalcitrus-750x4",
+    "dishsoap-method-lemonmint-1l-3",
+    "drainsinkcleaner-apis-sinkclean-15g-20",
+    "dishsoap-naturepong-steamwash4x-refill-lemon-1l-10",
+    "sodiumpercarbonate-tamsa-bucket-5kg-4"
   ],
   "items": [
     {
@@ -2312,6 +2326,884 @@
       "productId": "21614346",
       "itemId": "29194736557",
       "code": "856"
+    },
+    {
+      "id": "dishsoap-pigeonpure-grapefruit-12l-2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "피죤퓨어 뽀드득 주방세제 자몽향, 2개, 1.2L",
+      "brand": "피죤퓨어",
+      "price": 4670,
+      "priceText": "4,670원",
+      "unitPrice": "1.2L×2 · 100ml당 195원",
+      "reviews": 10683,
+      "fit": "자몽향으로 설거지 후 냄새를 잡아 주는 피죤퓨어 뽀드득 주방세제 1.2L 두 개 구성이에요.",
+      "con": "단점: 1.2L 두 병이라 자주 쓰면 금방 떨어짐 · 패스: 리필 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jM05l6BAmi",
+      "img": "img/dishsoap-pigeonpure-grapefruit-12l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-pigeonpure-grapefruit-12l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤퓨어",
+        "주방세제",
+        "자몽향",
+        "1.2L×2"
+      ],
+      "band": "low",
+      "search": "피죤퓨어 뽀드득 주방세제 자몽향 1.2L 2개",
+      "meta": "리뷰 10,683개 · 1.2L×2 · 100ml당 195원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤퓨어 뽀드득 주방세제 2병",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM05l6BAmi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "924",
+      "productId": "8418121007",
+      "itemId": "25735925708"
+    },
+    {
+      "id": "dishwashercapsule-naturepong-steamwash-30x2",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "자연퐁 스팀워시 3X 식기세척기용 캡슐 세제 30입, 300g, 2세트",
+      "brand": "자연퐁",
+      "price": 19700,
+      "priceText": "19,700원",
+      "unitPrice": "30입×2 · 1입당 328원",
+      "reviews": 3622,
+      "fit": "식기세척기에 한 알씩 넣어 쓰는 자연퐁 스팀워시 3X 캡슐 세제 30입을 두 세트로 담은 구성이에요.",
+      "con": "단점: 식기세척기 전용이라 손설거지엔 안 맞음 · 패스: 일반 주방세제를 원하면",
+      "link": "https://link.coupang.com/a/jM1HEEpxjo",
+      "img": "img/dishwashercapsule-naturepong-steamwash-30x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishwashercapsule-naturepong-steamwash-30x2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "자연퐁",
+        "식기세척기",
+        "캡슐세제",
+        "30입×2"
+      ],
+      "band": "low",
+      "search": "자연퐁 스팀워시 3X 식기세척기 캡슐 세제 30입 2세트",
+      "meta": "리뷰 3,622개 · 30입×2 · 1입당 328원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "자연퐁 스팀워시 3X 식기세척기 캡슐 세제 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1HEEpxjo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "925",
+      "productId": "8089909967",
+      "itemId": "23083788149"
+    },
+    {
+      "id": "bathroomcleaner-homestar-pinkpower-750x3",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 3개",
+      "brand": "홈스타",
+      "price": 16780,
+      "priceText": "16,780원",
+      "unitPrice": "750ml×3 · 100ml당 746원",
+      "reviews": 25828,
+      "fit": "욕실의 찌든때와 물때를 닦아내는 홈스타 핑크파워 욕실 클리너 750ml 세 개 구성이에요.",
+      "con": "단점: 냄새가 있어 환기와 장갑이 필요 · 패스: 순한 세정제를 원하면",
+      "link": "https://link.coupang.com/a/jM1Ir6D4Nw",
+      "img": "img/bathroomcleaner-homestar-pinkpower-750x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathroomcleaner-homestar-pinkpower-750x3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "핑크파워",
+        "욕실클리너",
+        "750ml×3"
+      ],
+      "band": "low",
+      "search": "홈스타 핑크파워 욕실 찌든때 클리너 750ml 3개",
+      "meta": "리뷰 25,828개 · 750ml×3 · 100ml당 746원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 핑크파워 욕실 클리너 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Ir6D4Nw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "926",
+      "productId": "8165713116",
+      "itemId": "22203096930"
+    },
+    {
+      "id": "bathroomcleaner-pigeon-muttae-500x4",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "피죤 무때제로 욕실용 세정제, 4개, 500ml",
+      "brand": "피죤",
+      "price": 10900,
+      "priceText": "10,900원",
+      "unitPrice": "500ml×4 · 100ml당 545원",
+      "reviews": 22609,
+      "fit": "욕실 물때와 때를 뿌려 닦아내는 피죤 무때제로 욕실용 세정제 500ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "link": "https://link.coupang.com/a/jM1KYp8wAm",
+      "img": "img/bathroomcleaner-pigeon-muttae-500x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathroomcleaner-pigeon-muttae-500x4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤",
+        "무때제로",
+        "욕실세정제",
+        "500ml×4"
+      ],
+      "band": "low",
+      "search": "피죤 무때제로 욕실용 세정제 500ml 4개",
+      "meta": "리뷰 22,609개 · 500ml×4 · 100ml당 545원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤 무때제로 욕실용 세정제 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1KYp8wAm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "927",
+      "productId": "5314158952",
+      "itemId": "28565865973"
+    },
+    {
+      "id": "dishsoap-safe-mineral-refill-1l-3",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "세이프 천연미네랄 주방세제 오리지널 리필, 1L, 3개",
+      "brand": "세이프",
+      "price": 14280,
+      "priceText": "14,280원",
+      "unitPrice": "1L×3 · 100ml당 476원",
+      "reviews": 19033,
+      "fit": "천연 미네랄 성분으로 만든 세이프 주방세제 오리지널 리필 1L를 세 개로 담은 구성이에요.",
+      "con": "단점: 리필형이라 빈 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM1LGZfM0i",
+      "img": "img/dishsoap-safe-mineral-refill-1l-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-safe-mineral-refill-1l-3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "세이프",
+        "주방세제",
+        "천연미네랄",
+        "리필"
+      ],
+      "band": "low",
+      "search": "세이프 천연미네랄 주방세제 오리지널 리필 1L 3개",
+      "meta": "리뷰 19,033개 · 1L×3 · 100ml당 476원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "세이프 천연미네랄 주방세제 리필 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1LGZfM0i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "928",
+      "productId": "53667649",
+      "itemId": "21401502455"
+    },
+    {
+      "id": "draincleaner-homestar-foam-120x3",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 보글보글 발포 배수구 세정제, 120g, 3개",
+      "brand": "홈스타",
+      "price": 10390,
+      "priceText": "10,390원",
+      "unitPrice": "120g×3 · 1개당 3,463원",
+      "reviews": 5638,
+      "fit": "배수구에 부어 거품으로 막힌 곳을 뚫어 주는 홈스타 보글보글 발포 배수구 세정제 120g 세 개 구성이에요.",
+      "con": "단점: 관이 심하게 막혔으면 여러 개가 필요 · 패스: 뚫어뻥을 원하면",
+      "link": "https://link.coupang.com/a/jM1MvtcH1M",
+      "img": "img/draincleaner-homestar-foam-120x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/draincleaner-homestar-foam-120x3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "배수구세정제",
+        "발포",
+        "120g×3"
+      ],
+      "band": "low",
+      "search": "홈스타 보글보글 발포 배수구 세정제 120g 3개",
+      "meta": "리뷰 5,638개 · 120g×3 · 1개당 3,463원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 보글보글 발포 배수구 세정제 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1MvtcH1M",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "929",
+      "productId": "8489158331",
+      "itemId": "6574912449"
+    },
+    {
+      "id": "sodiumpercarbonate-crio-1kg-6",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "크리오 생활물가 과탄산소다 다목적 세정제, 1kg, 6개",
+      "brand": "크리오",
+      "price": 33000,
+      "priceText": "33,000원",
+      "unitPrice": "1kg×6 · 100g당 550원",
+      "reviews": 3355,
+      "fit": "빨래와 주방·욕실 세정에 두루 쓰는 크리오 과탄산소다 다목적 세정제 1kg을 6개로 담은 구성이에요.",
+      "con": "단점: 6kg 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM2BNXgDKu",
+      "img": "img/sodiumpercarbonate-crio-1kg-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/sodiumpercarbonate-crio-1kg-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "크리오",
+        "과탄산소다",
+        "세정제",
+        "1kg×6"
+      ],
+      "band": "mid",
+      "search": "크리오 과탄산소다 다목적 세정제 1kg 6개",
+      "meta": "리뷰 3,355개 · 1kg×6 · 100g당 550원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "크리오 과탄산소다 다목적 세정제 6통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2BNXgDKu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "985",
+      "productId": "7737152984",
+      "itemId": "21351360252"
+    },
+    {
+      "id": "cleaner-homestar-bleach-floralpine-750x6",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 락스와 세제 후로랄파인, 750ml, 6개",
+      "brand": "홈스타",
+      "price": 14040,
+      "priceText": "14,040원",
+      "unitPrice": "750ml×6 · 100ml당 312원",
+      "reviews": 69813,
+      "fit": "락스와 세제를 한 번에 섞어 욕실과 바닥을 닦는 홈스타 락스와 세제 후로랄파인 750ml를 6개로 담은 구성이에요.",
+      "con": "단점: 6개 대용량이라 환기하며 써야 함 · 패스: 한두 개만 필요하면",
+      "link": "https://link.coupang.com/a/jM3d9fBKwe",
+      "img": "img/cleaner-homestar-bleach-floralpine-750x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleaner-homestar-bleach-floralpine-750x6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "락스와세제",
+        "후로랄파인",
+        "750ml×6"
+      ],
+      "band": "low",
+      "search": "홈스타 락스와 세제 후로랄파인 750ml 6개",
+      "meta": "리뷰 69,813개 · 750ml×6 · 100ml당 312원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 락스와 세제 후로랄파인 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3d9fBKwe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "988",
+      "productId": "1257264889",
+      "itemId": "95931653"
+    },
+    {
+      "id": "bottlecleaner-bnb-foam-550x12",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "비앤비 젖병세정제 거품형, 550ml, 12개",
+      "brand": "비앤비",
+      "price": 53100,
+      "priceText": "53,100원",
+      "unitPrice": "550ml×12 · 100ml당 805원",
+      "reviews": 17432,
+      "fit": "젖병과 아기 식기를 거품으로 헹궈 내는 비앤비 젖병세정제 거품형 550ml를 12개로 담은 구성이에요.",
+      "con": "단점: 12개 대용량이라 보관 공간이 필요 · 패스: 한 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jM3mqrCIWO",
+      "img": "img/bottlecleaner-bnb-foam-550x12.jpg",
+      "imgUrl": "https://harupick.github.io/img/bottlecleaner-bnb-foam-550x12.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "비앤비",
+        "젖병세정제",
+        "거품형",
+        "550ml×12"
+      ],
+      "band": "mid",
+      "search": "비앤비 젖병세정제 거품형 550ml 12개",
+      "meta": "리뷰 17,432개 · 550ml×12 · 100ml당 805원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "비앤비 젖병세정제 거품형 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3mqrCIWO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "993",
+      "productId": "6062676977",
+      "itemId": "29237595722"
+    },
+    {
+      "id": "cleaner-homestar-bleach-herbalcitrus-750x4",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 락스와 세제 허벌시트러스, 750ml, 4개",
+      "brand": "홈스타",
+      "price": 10390,
+      "priceText": "10,390원",
+      "unitPrice": "750ml×4 · 100ml당 346원",
+      "reviews": 15708,
+      "fit": "락스와 세제를 한 번에 섞어 욕실과 바닥을 닦는 홈스타 락스와 세제 허벌시트러스 750ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "link": "https://link.coupang.com/a/jM2ZbH5uCa",
+      "img": "img/cleaner-homestar-bleach-herbalcitrus-750x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleaner-homestar-bleach-herbalcitrus-750x4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "락스와세제",
+        "허벌시트러스",
+        "750ml×4"
+      ],
+      "band": "low",
+      "search": "홈스타 락스와 세제 허벌시트러스 750ml 4개",
+      "meta": "리뷰 15,708개 · 750ml×4 · 100ml당 346원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 락스와 세제 허벌시트러스 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2ZbH5uCa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "994",
+      "productId": "26405",
+      "itemId": "62217000"
+    },
+    {
+      "id": "dishsoap-method-lemonmint-1l-3",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "메소드 레몬민트 주방용 합성세제, 1L, 3개",
+      "brand": "메소드",
+      "price": 15340,
+      "priceText": "15,340원",
+      "unitPrice": "1L×3 · 100ml당 511원",
+      "reviews": 8860,
+      "fit": "레몬민트 향으로 기름기를 씻어 주는 메소드 주방용 합성세제 1L를 세 개로 담은 구성이에요.",
+      "con": "단점: 1L 세 병이라 리필 주기가 짧음 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jM21kVlSlo",
+      "img": "img/dishsoap-method-lemonmint-1l-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-method-lemonmint-1l-3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "메소드",
+        "주방세제",
+        "레몬민트",
+        "1L×3"
+      ],
+      "band": "low",
+      "search": "메소드 레몬민트 주방세제 1L 3개",
+      "meta": "리뷰 8,860개 · 1L×3 · 100ml당 511원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "메소드 레몬민트 주방세제 1L 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM21kVlSlo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "997",
+      "productId": "8653856",
+      "itemId": "188139756"
+    },
+    {
+      "id": "drainsinkcleaner-apis-sinkclean-15g-20",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "아피스 씽크크린 세정제, 15g, 20개",
+      "brand": "아피스",
+      "price": 8820,
+      "priceText": "8,820원",
+      "unitPrice": "15g×20 · 1개당 441원",
+      "reviews": 5513,
+      "fit": "싱크대 배수구에 한 포씩 부어 막힘과 냄새를 잡는 아피스 씽크크린 세정제 15g을 20개로 담은 구성이에요.",
+      "con": "단점: 20포라 습기 없이 보관해야 함 · 패스: 한두 포만 필요하면",
+      "link": "https://link.coupang.com/a/jM24VUGxFI",
+      "img": "img/drainsinkcleaner-apis-sinkclean-15g-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/drainsinkcleaner-apis-sinkclean-15g-20.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "아피스",
+        "씽크크린",
+        "배수구세정제",
+        "15g×20"
+      ],
+      "band": "low",
+      "search": "아피스 씽크크린 세정제 15g 20개",
+      "meta": "리뷰 5,513개 · 15g×20 · 1개당 441원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "아피스 씽크크린 세정제 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM24VUGxFI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "998",
+      "productId": "5999452209",
+      "itemId": "10854971106"
+    },
+    {
+      "id": "dishsoap-naturepong-steamwash4x-refill-lemon-1l-10",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "자연퐁 스팀워시 4X 주방세제 레몬향 리필형, 1L, 10개",
+      "brand": "자연퐁",
+      "price": 47500,
+      "priceText": "47,500원",
+      "unitPrice": "1L×10 · 100ml당 475원",
+      "reviews": 5492,
+      "fit": "레몬향으로 기름기를 씻어 내는 자연퐁 스팀워시 4X 주방세제 리필형 1L를 10개로 담은 구성이에요.",
+      "con": "단점: 리필형이라 빈 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM257cjGKq",
+      "img": "img/dishsoap-naturepong-steamwash4x-refill-lemon-1l-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-naturepong-steamwash4x-refill-lemon-1l-10.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "자연퐁",
+        "스팀워시4X",
+        "주방세제",
+        "1L×10"
+      ],
+      "band": "mid",
+      "search": "자연퐁 스팀워시 4X 주방세제 레몬향 리필 1L 10개",
+      "meta": "리뷰 5,492개 · 1L×10 · 100ml당 475원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "자연퐁 스팀워시 4X 주방세제 리필 1L 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM257cjGKq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "999",
+      "productId": "6490648727",
+      "itemId": "29192749511"
+    },
+    {
+      "id": "sodiumpercarbonate-tamsa-bucket-5kg-4",
+      "cat": "cleaning",
+      "catLabel": "청소·세탁",
+      "kind": "ad",
+      "name": "탐사 과탄산소다 버킷, 5kg, 4개",
+      "brand": "탐사",
+      "price": 42390,
+      "priceText": "42,390원",
+      "unitPrice": "5kg×4 · 100g당 212원",
+      "reviews": 3640,
+      "fit": "빨래와 주방·욕실 세정에 두루 쓰는 탐사 과탄산소다 버킷 5kg을 4개로 담은 구성이에요.",
+      "con": "단점: 20kg 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM267WeDgy",
+      "img": "img/sodiumpercarbonate-tamsa-bucket-5kg-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/sodiumpercarbonate-tamsa-bucket-5kg-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "탐사",
+        "과탄산소다",
+        "세정제",
+        "5kg×4"
+      ],
+      "band": "mid",
+      "search": "탐사 과탄산소다 버킷 5kg 4개",
+      "meta": "리뷰 3,640개 · 5kg×4 · 100g당 212원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "탐사 과탄산소다 버킷 5kg 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM267WeDgy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1000",
+      "productId": "7329972893",
+      "itemId": "19918332913"
     }
   ]
 }

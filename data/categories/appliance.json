@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "appliance",
     "label": "생활가전·헤어케어",
@@ -14,9 +14,9 @@
       "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
       "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
     ],
-    "count": 31
+    "count": 41
   },
-  "count": 31,
+  "count": 41,
   "order": [
     "lintremover-philips-gc026",
     "nosetrimmer-panasonic-ergn30",
@@ -48,7 +48,17 @@
     "induction-cuchen-ih-black-3400-3",
     "oven-mydear-3in1-multicooker-23l",
     "oven-mydear-conventional-35l",
-    "brushhead-oa-cleanisoft-micro-4"
+    "brushhead-oa-cleanisoft-micro-4",
+    "ricecooker-cuckoo-egg-6-cr0675fw",
+    "ricecooker-cuchen-brain-ih-6",
+    "battery-duracell-d-2x20",
+    "battery-panasonic-aaa-8x50",
+    "multitap-hyundai-server-4-hdsval-gn43t",
+    "multitap-beongae-3-switch-5m",
+    "multitapbox-marketplan-woodwhite-10",
+    "steamer-philips-travel-sth3010",
+    "kettle-cuckoo-steel-ckc170tw",
+    "battery-duracell-cr2032-4"
   ],
   "items": [
     {
@@ -1915,6 +1925,628 @@
       "productId": "4847970517",
       "itemId": "28371914413",
       "code": "813"
+    },
+    {
+      "id": "ricecooker-cuckoo-egg-6-cr0675fw",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "쿠쿠 전기보온 에그밥솥 6인용, CR-0675FW",
+      "brand": "쿠쿠",
+      "price": 64900,
+      "priceText": "64,900원",
+      "unitPrice": "6인용 · CR-0675FW",
+      "reviews": 22164,
+      "fit": "작은 주방에도 놓기 좋은 6인용 쿠쿠 전기보온 에그밥솥 CR-0675FW예요.",
+      "con": "단점: 압력밥솥이 아니라 보온 위주 · 패스: IH 압력밥솥을 원하면",
+      "link": "https://link.coupang.com/a/jM1smXJNCK",
+      "img": "img/ricecooker-cuckoo-egg-6-cr0675fw.jpg",
+      "imgUrl": "https://harupick.github.io/img/ricecooker-cuckoo-egg-6-cr0675fw.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쿠쿠",
+        "밥솥",
+        "전기보온",
+        "6인용"
+      ],
+      "band": "mid",
+      "search": "쿠쿠 전기보온 에그밥솥 6인용 CR-0675FW",
+      "meta": "리뷰 22,164개 · 6인용 · CR-0675FW · 로켓배송 · 12/26 기준",
+      "imgAlt": "쿠쿠 전기보온 에그밥솥 6인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1smXJNCK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "911",
+      "productId": "1868813621",
+      "itemId": "3176343489"
+    },
+    {
+      "id": "ricecooker-cuchen-brain-ih-6",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "쿠첸 브레인 IH 전기압력밥솥 6인용, CRH-TWK0670W, WHITE",
+      "brand": "쿠첸",
+      "price": 162820,
+      "priceText": "162,820원",
+      "unitPrice": "6인용 · CRH-TWK0670W · 화이트",
+      "reviews": 3627,
+      "fit": "IH 가열로 밥맛을 살리는 쿠첸 브레인 IH 전기압력밥솥 6인용 화이트예요.",
+      "con": "단점: 16만 원대라 부담이 있는 가격 · 패스: 기본 보온밥솥이면 충분하면",
+      "link": "https://link.coupang.com/a/jM1tenAwh2",
+      "img": "img/ricecooker-cuchen-brain-ih-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/ricecooker-cuchen-brain-ih-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쿠첸",
+        "IH압력밥솥",
+        "6인용",
+        "화이트"
+      ],
+      "band": "high",
+      "search": "쿠첸 브레인 IH 전기압력밥솥 6인용 CRH-TWK0670W",
+      "meta": "리뷰 3,627개 · 6인용 · CRH-TWK0670W · 화이트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쿠첸 브레인 IH 전기압력밥솥 6인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1tenAwh2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "912",
+      "productId": "8519963591",
+      "itemId": "20575541462"
+    },
+    {
+      "id": "battery-duracell-d-2x20",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "듀라셀 알카라인 D형 건전지, 2개입, 20개",
+      "brand": "듀라셀",
+      "price": 97680,
+      "priceText": "97,680원",
+      "unitPrice": "2개입×20 · 1개당 2,442원",
+      "reviews": 19547,
+      "fit": "대용량 D형 기기에 쓰는 듀라셀 알카라인 건전지를 2개입 20팩, 40개로 담은 구성이에요.",
+      "con": "단점: 40개라 다 쓰기 전에 보관 기간을 확인해야 함 · 패스: 몇 개만 필요하면",
+      "link": "https://link.coupang.com/a/jM1t3Ys76y",
+      "img": "img/battery-duracell-d-2x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/battery-duracell-d-2x20.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "듀라셀",
+        "D형",
+        "건전지",
+        "40개"
+      ],
+      "band": "high",
+      "search": "듀라셀 알카라인 D형 건전지 2개입 20개",
+      "meta": "리뷰 19,547개 · 2개입×20 · 1개당 2,442원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "듀라셀 알카라인 D형 건전지 40개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1t3Ys76y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "913",
+      "productId": "1518173187",
+      "itemId": "29194060281"
+    },
+    {
+      "id": "battery-panasonic-aaa-8x50",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "파나소닉 알카라인 AAA 건전지, 8개입, 50개",
+      "brand": "파나소닉",
+      "price": 165500,
+      "priceText": "165,500원",
+      "unitPrice": "8개입×50 · 1개당 414원",
+      "reviews": 12001,
+      "fit": "리모컨과 장난감에 두루 쓰는 파나소닉 알카라인 AAA 건전지를 8개입 50팩으로 담은 구성이에요.",
+      "con": "단점: 400개 대용량이라 보관 공간이 필요 · 패스: 소량만 사려면",
+      "link": "https://link.coupang.com/a/jM1u8m9fHw",
+      "img": "img/battery-panasonic-aaa-8x50.jpg",
+      "imgUrl": "https://harupick.github.io/img/battery-panasonic-aaa-8x50.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "파나소닉",
+        "AAA",
+        "건전지",
+        "400개"
+      ],
+      "band": "high",
+      "search": "파나소닉 알카라인 AAA 건전지 8개입 50개",
+      "meta": "리뷰 12,001개 · 8개입×50 · 1개당 414원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "파나소닉 알카라인 AAA 건전지 400개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1u8m9fHw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "914",
+      "productId": "8403698174",
+      "itemId": "29205709706"
+    },
+    {
+      "id": "multitap-hyundai-server-4-hdsval-gn43t",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "현대일렉트릭 서버탭 고용량 멀티탭 4구 HDSVAL-GN43T, 3m, 티타늄그레이, 1개",
+      "brand": "현대일렉트릭",
+      "price": 34760,
+      "priceText": "34,760원",
+      "unitPrice": "4구 · 3m · 티타늄그레이",
+      "reviews": 7896,
+      "fit": "고용량 기기를 여럿 꽂아 쓰는 현대일렉트릭 서버탭 멀티탭 4구 3m 티타늄그레이예요.",
+      "con": "단점: 3m 케이블이라 놓을 자리가 필요 · 패스: 짧은 케이블을 원하면",
+      "link": "https://link.coupang.com/a/jM1vUqs0WG",
+      "img": "img/multitap-hyundai-server-4-hdsval-gn43t.jpg",
+      "imgUrl": "https://harupick.github.io/img/multitap-hyundai-server-4-hdsval-gn43t.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "현대일렉트릭",
+        "멀티탭",
+        "서버탭",
+        "4구"
+      ],
+      "band": "mid",
+      "search": "현대일렉트릭 서버탭 고용량 멀티탭 4구 3m",
+      "meta": "리뷰 7,896개 · 4구 · 3m · 티타늄그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "현대일렉트릭 서버탭 멀티탭 4구",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1vUqs0WG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "915",
+      "productId": "4575564641",
+      "itemId": "5598529041"
+    },
+    {
+      "id": "multitap-beongae-3-switch-5m",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "번개표 개별스위치 멀티탭 3구 WI-MC21633V, 5m, 화이트, 1개",
+      "brand": "번개표",
+      "price": 19660,
+      "priceText": "19,660원",
+      "unitPrice": "3구 · 5m · 화이트",
+      "reviews": 45537,
+      "fit": "구멍마다 스위치로 따로 끌 수 있는 번개표 개별스위치 멀티탭 3구 5m 화이트예요.",
+      "con": "단점: 5m 케이블이 바닥에 길게 늘어짐 · 패스: 짧은 멀티탭을 원하면",
+      "link": "https://link.coupang.com/a/jM1wHbSrDM",
+      "img": "img/multitap-beongae-3-switch-5m.jpg",
+      "imgUrl": "https://harupick.github.io/img/multitap-beongae-3-switch-5m.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "번개표",
+        "멀티탭",
+        "개별스위치",
+        "5m"
+      ],
+      "band": "low",
+      "search": "번개표 개별스위치 멀티탭 3구 5m WI-MC21633V",
+      "meta": "리뷰 45,537개 · 3구 · 5m · 화이트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "번개표 개별스위치 멀티탭 3구",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1wHbSrDM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "916",
+      "productId": "218273168",
+      "itemId": "24098257544"
+    },
+    {
+      "id": "multitapbox-marketplan-woodwhite-10",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "마켓플랜 심플 멀티탭 정리함, 10개, 우드화이트",
+      "brand": "마켓플랜",
+      "price": 40370,
+      "priceText": "40,370원",
+      "unitPrice": "10개 · 1개당 4,037원",
+      "reviews": 8714,
+      "fit": "멀티탭과 케이블을 상자 안에 숨겨 정리하는 마켓플랜 심플 멀티탭 정리함을 10개로 담은 구성이에요.",
+      "con": "단점: 10개라 다 쓰기 전에 보관 공간이 필요 · 패스: 한두 개만 필요하면",
+      "link": "https://link.coupang.com/a/jM1xu6lvpc",
+      "img": "img/multitapbox-marketplan-woodwhite-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/multitapbox-marketplan-woodwhite-10.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "마켓플랜",
+        "멀티탭정리함",
+        "수납함",
+        "우드화이트"
+      ],
+      "band": "mid",
+      "search": "마켓플랜 심플 멀티탭 정리함 10개 우드화이트",
+      "meta": "리뷰 8,714개 · 10개 · 1개당 4,037원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "마켓플랜 심플 멀티탭 정리함 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1xu6lvpc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "917",
+      "productId": "8531198231",
+      "itemId": "28530575148"
+    },
+    {
+      "id": "steamer-philips-travel-sth3010",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "필립스 접이식 여행용 핸디형 스팀다리미 3000 시리즈, STH3010/30, 라일락 + 민트",
+      "brand": "필립스",
+      "price": 38710,
+      "priceText": "38,710원",
+      "unitPrice": "STH3010/30 · 라일락+민트",
+      "reviews": 3876,
+      "fit": "접이식이라 여행 가방에도 넣어 가는 필립스 핸디형 스팀다리미 3000 시리즈 STH3010/30이에요.",
+      "con": "단점: 핸디형이라 한 번에 다리는 양이 적음 · 패스: 일반 스팀다리미를 원하면",
+      "link": "https://link.coupang.com/a/jM1yHdOD6W",
+      "img": "img/steamer-philips-travel-sth3010.jpg",
+      "imgUrl": "https://harupick.github.io/img/steamer-philips-travel-sth3010.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "필립스",
+        "스팀다리미",
+        "핸디형",
+        "여행용"
+      ],
+      "band": "mid",
+      "search": "필립스 접이식 여행용 핸디 스팀다리미 3000 STH3010/30",
+      "meta": "리뷰 3,876개 · STH3010/30 · 라일락+민트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "필립스 접이식 여행용 스팀다리미 3000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1yHdOD6W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "918",
+      "productId": "8259269054",
+      "itemId": "26375238769"
+    },
+    {
+      "id": "kettle-cuckoo-steel-ckc170tw",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "쿠쿠 스테인리스 전기주전자, CK-C170TW",
+      "brand": "쿠쿠",
+      "price": 40900,
+      "priceText": "40,900원",
+      "unitPrice": "CK-C170TW · 스테인리스 · 1개",
+      "reviews": 2028,
+      "fit": "스테인리스 내통으로 물을 끓이는 쿠쿠 전기주전자 CK-C170TW예요.",
+      "con": "단점: 코드가 있어 콘센트 자리가 필요함 · 패스: 무선 포트를 원하면",
+      "link": "https://link.coupang.com/a/jM2Ab9Vz5w",
+      "img": "img/kettle-cuckoo-steel-ckc170tw.jpg",
+      "imgUrl": "https://harupick.github.io/img/kettle-cuckoo-steel-ckc170tw.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쿠쿠",
+        "전기주전자",
+        "스테인리스",
+        "CK-C170TW"
+      ],
+      "band": "mid",
+      "search": "쿠쿠 스테인리스 전기주전자 CK-C170TW",
+      "meta": "리뷰 2,028개 · CK-C170TW · 스테인리스 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쿠쿠 스테인리스 전기주전자",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2Ab9Vz5w",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "983",
+      "productId": "6612363209",
+      "itemId": "14999616783"
+    },
+    {
+      "id": "battery-duracell-cr2032-4",
+      "cat": "appliance",
+      "catLabel": "생활가전·헤어케어",
+      "kind": "ad",
+      "name": "듀라셀 쓴맛코팅 리튬 코인 건전지 CR2032, 4개입, 1개",
+      "brand": "듀라셀",
+      "price": 4400,
+      "priceText": "4,400원",
+      "unitPrice": "4개입 · 1개당 1,100원",
+      "reviews": 34293,
+      "fit": "체중계나 리모컨처럼 작은 기기에 넣는 듀라셀 쓴맛코팅 리튬 코인 건전지 CR2032 4개입 한 팩이에요.",
+      "con": "단점: 한 팩이라 여러 기기를 바꾸려면 부족 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jM3hLCRIAK",
+      "img": "img/battery-duracell-cr2032-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/battery-duracell-cr2032-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "듀라셀",
+        "CR2032",
+        "코인건전지",
+        "4개입"
+      ],
+      "band": "low",
+      "search": "듀라셀 CR2032 코인 건전지 4개입",
+      "meta": "리뷰 34,293개 · 4개입 · 1개당 1,100원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "듀라셀 CR2032 코인 건전지 4개입",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3hLCRIAK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "990",
+      "productId": "6825492637",
+      "itemId": "16269201835"
     }
   ]
 }

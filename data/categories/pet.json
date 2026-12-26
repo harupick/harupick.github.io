@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "pet",
     "label": "반려동물",
@@ -14,9 +14,9 @@
       "중량·단위가격 — 사료 1.2~5kg, 껌 60g×10개·1kg, 배변패드 50매×2의 1g·1매당 가격을 비교.",
       "기능·보관 — 뼈/관절·장건강 기능성 사료는 성분을, 간식 120개·24캔은 보관 공간을 확인."
     ],
-    "count": 56
+    "count": 61
   },
-  "count": 56,
+  "count": 61,
   "order": [
     "puppypad-tamsa-50x2",
     "catsnack-temptations-mixup-75x5",
@@ -73,7 +73,12 @@
     "cattreat-dongwon-newtro-stick-3",
     "dogfood-bonapeti-eye-1kg",
     "dogtreat-thinkyourdoggy-dingo-s-15p",
-    "dogdiaper-bansehsang-male-s-50"
+    "dogdiaper-bansehsang-male-s-50",
+    "dogfood-anf-sixfree-indoor-9kg",
+    "dogtreat-daengdaengstar-dental-300x2",
+    "catcan-dongwon-newtro-pojjatun-96",
+    "catgum-harim-bobiyak-yanggaeng",
+    "cattreat-goodbalance-hairball-12g-2"
   ],
   "items": [
     {
@@ -3478,6 +3483,317 @@
       "productId": "9523779093",
       "itemId": "21258155680",
       "code": "770"
+    },
+    {
+      "id": "dogfood-anf-sixfree-indoor-9kg",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "ANF 식스프리플러스 인도어 독 건식사료, 소+연어, 9.2kg, 1개",
+      "brand": "ANF",
+      "price": 80940,
+      "priceText": "80,940원",
+      "unitPrice": "9.2kg · 100g당 880원",
+      "reviews": 32662,
+      "fit": "실내 생활이 많은 강아지를 위한 ANF 식스프리플러스 인도어 독 건식사료 소+연어 9.2kg이에요.",
+      "con": "단점: 9.2kg 큰 포장이라 보관 공간이 필요 · 패스: 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jM2ig2FvmC",
+      "img": "img/dogfood-anf-sixfree-indoor-9kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogfood-anf-sixfree-indoor-9kg.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "ANF",
+        "강아지사료",
+        "식스프리",
+        "9.2kg"
+      ],
+      "band": "high",
+      "search": "ANF 식스프리플러스 인도어 독 건식사료 소 연어 9.2kg",
+      "meta": "리뷰 32,662개 · 9.2kg · 100g당 880원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "ANF 식스프리플러스 인도어 독 사료",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2ig2FvmC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "964",
+      "productId": "8181555076",
+      "itemId": "28321473389"
+    },
+    {
+      "id": "dogtreat-daengdaengstar-dental-300x2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "댕댕스타 강아지 덴탈프랜즈 간식, 혼합맛(밀크/치즈), 300g, 2개",
+      "brand": "댕댕스타",
+      "price": 8600,
+      "priceText": "8,600원",
+      "unitPrice": "300g×2 · 10g당 143원",
+      "reviews": 8971,
+      "fit": "양치 대신 씹어 주는 댕댕스타 강아지 덴탈프랜즈 간식 밀크·치즈 혼합맛 300g 두 개 구성이에요.",
+      "con": "단점: 600g이라 습기를 막아 보관해야 함 · 패스: 한 봉만 사려면",
+      "link": "https://link.coupang.com/a/jM2iWloL2y",
+      "img": "img/dogtreat-daengdaengstar-dental-300x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dogtreat-daengdaengstar-dental-300x2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "댕댕스타",
+        "강아지간식",
+        "덴탈",
+        "300g×2"
+      ],
+      "band": "low",
+      "search": "댕댕스타 강아지 덴탈프랜즈 간식 300g 2개",
+      "meta": "리뷰 8,971개 · 300g×2 · 10g당 143원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "댕댕스타 강아지 덴탈프랜즈 간식 2봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2iWloL2y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "965",
+      "productId": "6346043058",
+      "itemId": "13334440693"
+    },
+    {
+      "id": "catcan-dongwon-newtro-pojjatun-96",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "동원뉴트리플랜 고양이 뽀짜툰 건강 프로젝트 간식캔, 장&유리너리, 160g, 96개",
+      "brand": "동원",
+      "price": 82440,
+      "priceText": "82,440원",
+      "unitPrice": "160g×96 · 10g당 54원",
+      "reviews": 8375,
+      "fit": "장 건강과 요로 케어를 내세운 동원 뉴트리플랜 뽀짜툰 간식캔 160g을 96개로 담은 구성이에요.",
+      "con": "단점: 96개 대용량이라 보관 공간이 큼 · 패스: 몇 개만 사려면",
+      "link": "https://link.coupang.com/a/jM2jRj1TsO",
+      "img": "img/catcan-dongwon-newtro-pojjatun-96.jpg",
+      "imgUrl": "https://harupick.github.io/img/catcan-dongwon-newtro-pojjatun-96.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "동원",
+        "뽀짜툰",
+        "고양이캔",
+        "96개"
+      ],
+      "band": "high",
+      "search": "동원 뉴트리플랜 뽀짜툰 고양이 간식캔 160g 96개",
+      "meta": "리뷰 8,375개 · 160g×96 · 10g당 54원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "동원 뽀짜툰 고양이 간식캔 96개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2jRj1TsO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "966",
+      "productId": "5353421958",
+      "itemId": "28331667756"
+    },
+    {
+      "id": "catgum-harim-bobiyak-yanggaeng",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "하림펫푸드밥이보약 캣 하루양갱, 걱정없는 유리너리, 224g, 1개",
+      "brand": "하림펫푸드",
+      "price": 10800,
+      "priceText": "10,800원",
+      "unitPrice": "224g · 1박스",
+      "reviews": 5997,
+      "fit": "고양이 요로 건강을 생각한 하림펫푸드 밥이보약 캣 하루양갱 유리너리 224g 한 박스예요.",
+      "con": "단점: 1박스라 자주 먹이면 금방 떨어짐 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jM2kA6bRoy",
+      "img": "img/catgum-harim-bobiyak-yanggaeng.jpg",
+      "imgUrl": "https://harupick.github.io/img/catgum-harim-bobiyak-yanggaeng.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "하림펫푸드",
+        "밥이보약",
+        "하루양갱",
+        "유리너리"
+      ],
+      "band": "low",
+      "search": "하림펫푸드 밥이보약 캣 하루양갱 유리너리 224g",
+      "meta": "리뷰 5,997개 · 224g · 1박스 · 로켓배송 · 12/26 기준",
+      "imgAlt": "하림펫푸드 밥이보약 캣 하루양갱",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2kA6bRoy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "967",
+      "productId": "6467835002",
+      "itemId": "16373760015"
+    },
+    {
+      "id": "cattreat-goodbalance-hairball-12g-2",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "굿밸런스 고양이 건강라인 헤어볼 플러스 짜먹는 간식, 혼합맛(연어/닭고기/참치), 12g, 2세트",
+      "brand": "굿밸런스",
+      "price": 23600,
+      "priceText": "23,600원",
+      "unitPrice": "12g×2세트 · 1세트당 11,800원",
+      "reviews": 7300,
+      "fit": "헤어볼 관리를 돕는 굿밸런스 고양이 헤어볼 플러스 짜먹는 간식 연어·닭고기·참치 혼합맛 두 세트예요.",
+      "con": "단점: 짜먹이는 간식이라 사료 대용은 아님 · 패스: 건사료를 찾는다면",
+      "link": "https://link.coupang.com/a/jM2liW9VVl",
+      "img": "img/cattreat-goodbalance-hairball-12g-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/cattreat-goodbalance-hairball-12g-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "굿밸런스",
+        "고양이간식",
+        "헤어볼",
+        "짜먹는"
+      ],
+      "band": "mid",
+      "search": "굿밸런스 고양이 헤어볼 플러스 짜먹는 간식 2세트",
+      "meta": "리뷰 7,300개 · 12g×2세트 · 1세트당 11,800원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "굿밸런스 고양이 헤어볼 플러스 간식 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2liW9VVl",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "968",
+      "productId": "1923973190",
+      "itemId": "19790306807"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "desk",
     "label": "사무·공부·책상템",
@@ -14,9 +14,9 @@
       "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리 확보.",
       "같이 쓰는 데스크템 — 충전식·리모컨 무드등, 165W 책상 밑 히터까지 함께 고려."
     ],
-    "count": 44
+    "count": 51
   },
-  "count": 44,
+  "count": 51,
   "order": [
     "monitorstand-hp",
     "ipad-a16",
@@ -61,7 +61,14 @@
     "paper-hivbright-a4-80g-5000",
     "tapedispenser-jaljalrio-petit-skyblue-2",
     "stickerremover-vtech-marker-5",
-    "correctiontape-deli-macaronblue-10"
+    "correctiontape-deli-macaronblue-10",
+    "footrest-duoback-easyfoot-2step",
+    "labelprinter-bauato-sticopop",
+    "booklight-iriver-clip-icl100",
+    "paper-hansolcopy-a4-80g-5000",
+    "label-bluemato-rect2-f-50",
+    "calculator-casio-mx120b",
+    "pencil-staedtler-925-25-07"
   ],
   "items": [
     {
@@ -2556,6 +2563,442 @@
       "productId": "6608331490",
       "itemId": "20064038639",
       "code": "879"
+    },
+    {
+      "id": "footrest-duoback-easyfoot-2step",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "듀오백 이지풋 2단 각도조절 책상 발받침대, 그레이",
+      "brand": "듀오백",
+      "price": 41300,
+      "priceText": "41,300원",
+      "unitPrice": "2단 각도조절 · 그레이",
+      "reviews": 1247,
+      "fit": "책상 밑에 두고 다리 각도를 2단으로 조절하는 듀오백 이지풋 책상 발받침대 그레이예요.",
+      "con": "단점: 책상 밑 자리를 차지함 · 패스: 낮은 받침대를 원하면",
+      "link": "https://link.coupang.com/a/jM1S2eIP3A",
+      "img": "img/footrest-duoback-easyfoot-2step.jpg",
+      "imgUrl": "https://harupick.github.io/img/footrest-duoback-easyfoot-2step.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "듀오백",
+        "발받침대",
+        "이지풋",
+        "2단"
+      ],
+      "band": "mid",
+      "search": "듀오백 이지풋 2단 각도조절 책상 발받침대",
+      "meta": "리뷰 1,247개 · 2단 각도조절 · 그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "듀오백 이지풋 2단 책상 발받침대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1S2eIP3A",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "936",
+      "productId": "111326847",
+      "itemId": "27097883610"
+    },
+    {
+      "id": "labelprinter-bauato-sticopop",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "바우아토 스티코팝 멀티 라벨 네임스티커 무선 블루투스 미니 감열식 라벨 프린터, 화이트, 1개",
+      "brand": "바우아토",
+      "price": 32000,
+      "priceText": "32,000원",
+      "unitPrice": "무선 블루투스 · 화이트",
+      "reviews": 1983,
+      "fit": "블루투스로 연결해 이름 라벨을 뽑는 바우아토 스티코팝 미니 감열식 라벨 프린터 화이트예요.",
+      "con": "단점: 전용 라벨지를 따로 사서 끼워야 함 · 패스: 손으로 쓰는 라벨을 원하면",
+      "link": "https://link.coupang.com/a/jM1T2qwowK",
+      "img": "img/labelprinter-bauato-sticopop.jpg",
+      "imgUrl": "https://harupick.github.io/img/labelprinter-bauato-sticopop.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "바우아토",
+        "라벨프린터",
+        "네임스티커",
+        "블루투스"
+      ],
+      "band": "mid",
+      "search": "바우아토 스티코팝 멀티 라벨 프린터",
+      "meta": "리뷰 1,983개 · 무선 블루투스 · 화이트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "바우아토 스티코팝 미니 라벨 프린터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1T2qwowK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "app"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "937",
+      "productId": "8973908721",
+      "itemId": "26266475658"
+    },
+    {
+      "id": "booklight-iriver-clip-icl100",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100, 화이트",
+      "brand": "아이리버",
+      "price": 8730,
+      "priceText": "8,730원",
+      "unitPrice": "ICL-100 · 화이트",
+      "reviews": 1094,
+      "fit": "책이나 침대 머리에 집어 어둠을 밝히는 아이리버 클립 LED 북라이트 ICL-100 화이트예요.",
+      "con": "단점: 밝기가 은은해 넓은 곳은 어두움 · 패스: 밝은 스탠드 조명을 원하면",
+      "link": "https://link.coupang.com/a/jM1UUBpm7o",
+      "img": "img/booklight-iriver-clip-icl100.jpg",
+      "imgUrl": "https://harupick.github.io/img/booklight-iriver-clip-icl100.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "아이리버",
+        "북라이트",
+        "LED",
+        "클립형"
+      ],
+      "band": "low",
+      "search": "아이리버 클립 LED 북라이트 ICL-100",
+      "meta": "리뷰 1,094개 · ICL-100 · 화이트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "아이리버 클립 LED 북라이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1UUBpm7o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "938",
+      "productId": "8835019810",
+      "itemId": "25745756031"
+    },
+    {
+      "id": "paper-hansolcopy-a4-80g-5000",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "한솔카피 복사용지 80g, A4, 5000매",
+      "brand": "한솔카피",
+      "price": 37810,
+      "priceText": "37,810원",
+      "unitPrice": "A4 80g · 5,000매 · 10매당 76원",
+      "reviews": 5208,
+      "fit": "출력과 복사에 쓰는 한솔카피 A4 복사용지 80g을 5,000매로 담은 구성이에요.",
+      "con": "단점: 5,000매 한 박스라 보관 공간이 큼 · 패스: 소량 묶음을 원하면",
+      "link": "https://link.coupang.com/a/jM1VydFzi0",
+      "img": "img/paper-hansolcopy-a4-80g-5000.jpg",
+      "imgUrl": "https://harupick.github.io/img/paper-hansolcopy-a4-80g-5000.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "한솔카피",
+        "복사용지",
+        "A4",
+        "5000매"
+      ],
+      "band": "mid",
+      "search": "한솔카피 복사용지 A4 80g 5000매",
+      "meta": "리뷰 5,208개 · A4 80g · 5,000매 · 10매당 76원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "한솔카피 A4 복사용지 5000매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1VydFzi0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "939",
+      "productId": "3891857",
+      "itemId": "19037365"
+    },
+    {
+      "id": "label-bluemato-rect2-f-50",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "블루마토 PP 사각 라벨2 스티커 견출지, F, 10개입, 50개",
+      "brand": "블루마토",
+      "price": 35200,
+      "priceText": "35,200원",
+      "unitPrice": "10개입×50 · 1매당 70원",
+      "reviews": 1200,
+      "fit": "서류 정리에 붙여 쓰는 블루마토 PP 사각 라벨2 견출지 F형 10개입을 50개로 담은 구성이에요.",
+      "con": "단점: 50개 묶음이라 자주 쓰지 않으면 남음 · 패스: 한 팩만 쓰려면",
+      "link": "https://link.coupang.com/a/jM1WhiAFa0",
+      "img": "img/label-bluemato-rect2-f-50.jpg",
+      "imgUrl": "https://harupick.github.io/img/label-bluemato-rect2-f-50.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "블루마토",
+        "라벨스티커",
+        "견출지",
+        "50개"
+      ],
+      "band": "mid",
+      "search": "블루마토 PP 사각 라벨2 스티커 견출지 F 50개",
+      "meta": "리뷰 1,200개 · 10개입×50 · 1매당 70원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "블루마토 PP 라벨 스티커 견출지 50개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1WhiAFa0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "consumables"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "940",
+      "productId": "36964032",
+      "itemId": "29202172316"
+    },
+    {
+      "id": "calculator-casio-mx120b",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "카시오 12단 계산기 MX-120B, 혼합 색상, 1개",
+      "brand": "카시오",
+      "price": 10100,
+      "priceText": "10,100원",
+      "unitPrice": "12단 · MX-120B · 1개",
+      "reviews": 1567,
+      "fit": "자리수가 많은 금액도 한 번에 계산하는 카시오 12단 계산기 MX-120B예요.",
+      "con": "단점: 크기가 있어 파우치 보관이 필요 · 패스: 작은 휴대용 계산기를 원하면",
+      "link": "https://link.coupang.com/a/jM1Xhm4aHI",
+      "img": "img/calculator-casio-mx120b.jpg",
+      "imgUrl": "https://harupick.github.io/img/calculator-casio-mx120b.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "카시오",
+        "계산기",
+        "12단",
+        "MX-120B"
+      ],
+      "band": "low",
+      "search": "카시오 12단 계산기 MX-120B",
+      "meta": "리뷰 1,567개 · 12단 · MX-120B · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "카시오 12단 계산기 MX-120B",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Xhm4aHI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "941",
+      "productId": "5314541138",
+      "itemId": "7711051978"
+    },
+    {
+      "id": "pencil-staedtler-925-25-07",
+      "cat": "desk",
+      "catLabel": "사무·공부·책상템",
+      "kind": "ad",
+      "name": "[스테들러]925 25 실버샤프, 0.7mm, 1개",
+      "brand": "스테들러",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "925 25 · 0.7mm",
+      "reviews": 2394,
+      "fit": "금속 바디로 단단하게 쓰는 스테들러 925 25 실버 샤프 0.7mm예요.",
+      "con": "단점: 0.7mm라 가는 필기에는 굵음 · 패스: 0.5mm 샤프를 원하면",
+      "link": "https://link.coupang.com/a/jM1X6XpFbU",
+      "img": "img/pencil-staedtler-925-25-07.jpg",
+      "imgUrl": "https://harupick.github.io/img/pencil-staedtler-925-25-07.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "스테들러",
+        "샤프",
+        "0.7mm",
+        "925 25"
+      ],
+      "band": "low",
+      "search": "스테들러 925 25 실버샤프 0.7mm",
+      "meta": "리뷰 2,394개 · 925 25 · 0.7mm · 로켓배송 · 12/26 기준",
+      "imgAlt": "스테들러 925 25 실버샤프",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1X6XpFbU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "942",
+      "productId": "7524787844",
+      "itemId": "19743688588"
     }
   ]
 }

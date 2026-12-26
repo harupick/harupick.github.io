@@ -95,6 +95,13 @@ def esc_attr(value) -> str:
     return esc_text(value).replace('"', "&quot;")
 
 
+def fmt_count(v) -> str:
+    """v26.3: 화면용 개수 표기 — 1,000종처럼 천 단위 쉼표."""
+    if isinstance(v, int) and not isinstance(v, bool):
+        return f"{v:,}"
+    return str(v)
+
+
 # ---------------------------------------------------------------------------
 # data helpers
 # ---------------------------------------------------------------------------
@@ -145,7 +152,7 @@ def canonical_json(obj) -> str:
 
 
 # ---------------------------------------------------------------------------
-# v26: 고정 상품번호(#001~#893) — data/product-codes.json 원장
+# v26: 고정 상품번호(#001~#1,000) — data/product-codes.json 원장
 #   · 번호는 상품 id 에 영구 고정된다(기존 상품 번호는 절대 바뀌지 않음) · 신규 상품만 맨 뒤에 append
 #   · products.json 각 상품에 code 필드를 채워 카드(data-code)·샤드·검색·딥링크가 같은 번호를 쓴다
 # ---------------------------------------------------------------------------
@@ -188,7 +195,7 @@ def sync_product_codes(root: Path, data: dict) -> dict[str, str]:
 def product_codes_obj(data: dict) -> dict:
     """data/product-codes.json 본문 — codes(번호→id) + byId(id→번호)."""
     by_code = {p["code"]: p["id"] for p in data["products"] if p.get("code")}
-    codes = {k: by_code[k] for k in sorted(by_code)}
+    codes = {k: by_code[k] for k in sorted(by_code, key=lambda x: int(x))}
     return {
         "schema": PRODUCT_CODES_SCHEMA,
         "version": 1,
@@ -767,7 +774,7 @@ def render_jsonld(data: dict) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 비교 상품 {counts['products']}종",
+                "name": f"하루픽 비교 상품 {fmt_count(counts['products'])}종",
                 "numberOfItems": counts["products"],
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -836,7 +843,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {counts['products']}종)",
+                "name": f"하루픽 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {fmt_count(counts['products'])}종)",
                 "numberOfItems": len(items),
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -857,12 +864,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
 def slim_meta_obj(data: dict, root: Path, trends: dict, top10_ids: list[str]) -> dict:
     """#hpSlimMeta — 클라이언트 렌더러가 쓰는 작은 메타(개수·라벨·추세·상세 id·TOP10·맞대결 쌍 카테고리)."""
     cats = {c["id"]: c["label"] for c in data["categories"]}
-    by_id = {p["id"]: p for p in data["products"]}
-    pcat: dict[str, str] = {}
-    for pair in hero_pool(data):
-        for pid in (pair["a"], pair["b"]):
-            if pid in by_id:
-                pcat[pid] = by_id[pid]["cat"]
+    # v26.3: 맞대결 쌍 pcat 는 idcat(IDCAT)으로 대체 가능해 제거 (-5.5KB · index 250KB 유지)
     # v24.1: 해시 딥링크(#{id}) — 카드가 아직 DOM 에 없을 때 id→카테고리 샤드를 찾기 위한 경량 맵
     #        (카테고리별 id 를 콤마로 이은 문자열 → JSON 크기 최소)
     idcat: dict[str, str] = {}
@@ -876,7 +878,6 @@ def slim_meta_obj(data: dict, root: Path, trends: dict, top10_ids: list[str]) ->
         "trends": {k: v for k, v in trends.items() if v},
         "detail": sorted(detail_ids(root, data)),
         "top10": top10_ids,
-        "pcat": pcat,
         "idcat": idcat,
     }
 
@@ -1095,8 +1096,9 @@ def render_disclosures(data: dict) -> tuple[str, str]:
 def render_meta(data: dict) -> tuple[str, str]:
     counts = compute_counts(data)
     copy = data.get("copy") or {}
-    md = (copy.get("metaDescription") or "").format(**counts)
-    og = (copy.get("ogDescription") or "").format(**counts)
+    fcounts = {k: fmt_count(v) for k, v in counts.items()}
+    md = (copy.get("metaDescription") or "").format(**fcounts)
+    og = (copy.get("ogDescription") or "").format(**fcounts)
     return (
         f'<meta name="description" content="{esc_attr(md)}">',
         f'<meta property="og:description" content="{esc_attr(og)}">',
@@ -1937,6 +1939,7 @@ HERO_CON_SHORT = {
     "monitorstand-imhome-simplec": "높이 조절이 아예 없어 시선 맞추기 어려움 · 9,990원",
     "heater-homeplanet-ptc-tower-dq2133r": "PTC 온풍기라 팬 소리 있고 방 전체 난방엔 부족 · 34,990원",
     "heater-haanheeh-p5000m": "48,900원으로 13,910원 비쌈 · 타워형이라 놓을 자리 차지",
+    "electricblanket-perffier-carbon-single": "리뷰 1,217개로 적은 편 · 싱글 100×180cm",
 }
 # <<< v25.5 HERO_CON_SHORT
 
@@ -2274,7 +2277,7 @@ def render_hero_blocks(html: str, data: dict) -> str:
     info = kst_today()
     n = len(pool)
     # v26: 히어로 데이터 경량화 — 화면·검증에서 쓰지 않는 'lead' 필드는 payload 에서 뺀다
-    pairs_out = [{k: v for k, v in pr.items() if k != "lead"} for pr in pool]
+    pairs_out = [{k: v for k, v in pr.items() if k not in ("lead", "kind")} for pr in pool]
     payload = {"date": info["iso"], "dayNum": info["dayNum"], "count": n, "pairs": pairs_out}
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     if "<!-- BUILD:HERO_DATA_START -->" in html:
@@ -2337,7 +2340,7 @@ def apply_count_placeholders(html: str, counts: dict) -> str:
         key = m.group(1)
         if key not in counts:
             raise BuildError(f"unknown count token: {key}")
-        return f"<!--BUILD:COUNT:{key}-->{counts[key]}<!--/BUILD:COUNT:{key}-->"
+        return f"<!--BUILD:COUNT:{key}-->{fmt_count(counts[key])}<!--/BUILD:COUNT:{key}-->"
 
     return re.sub(r"<!--BUILD:COUNT:([a-z]+)-->.*?<!--/BUILD:COUNT:\1-->", repl, html, flags=re.S)
 
@@ -2383,7 +2386,7 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
         key = m.group(1)
         if key not in counts:
             raise BuildError(f"unknown count token: {key}")
-        return f"<!--BUILD:COUNT:{key}-->{counts[key]}<!--/BUILD:COUNT:{key}-->"
+        return f"<!--BUILD:COUNT:{key}-->{fmt_count(counts[key])}<!--/BUILD:COUNT:{key}-->"
 
     html = re.sub(r"<!--BUILD:COUNT:([a-z]+)-->.*?<!--/BUILD:COUNT:\1-->", count_repl, html, flags=re.S)
 

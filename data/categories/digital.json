@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "digital",
     "label": "디지털·PC·주변기기",
@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 68
+    "count": 72
   },
-  "count": 68,
+  "count": 72,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -85,7 +85,11 @@
     "earcase-skinplayer-ng-airpodspro3",
     "cable-itslife-pd-ctype-short-2",
     "keyboard-inote-bluetooth-k608rb",
-    "mouse-redbean-dual-receiver-a37r"
+    "mouse-redbean-dual-receiver-a37r",
+    "speaker-creative-pebble2-mf1680",
+    "earbuds-boace-open-ear-m75",
+    "lanadapter-nextu-next2200gu3",
+    "usbhub-boco-4port-qg220"
   ],
   "items": [
     {
@@ -4050,6 +4054,254 @@
       "productId": "196821795",
       "itemId": "567076328",
       "code": "790"
+    },
+    {
+      "id": "speaker-creative-pebble2-mf1680",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "크리에이티브 PEBBLE 2.0 스피커, MF1680, 블랙",
+      "brand": "크리에이티브",
+      "price": 18900,
+      "priceText": "18,900원",
+      "unitPrice": "MF1680 · 블랙 · 2채널",
+      "reviews": 5742,
+      "fit": "책상 위에 작게 놓기 좋은 크리에이티브 PEBBLE 2.0 스피커 MF1680 블랙이에요.",
+      "con": "단점: 작은 사이즈라 저음은 가벼움 · 패스: 우퍼 있는 스피커를 원하면",
+      "link": "https://link.coupang.com/a/jM2mKTpsl2",
+      "img": "img/speaker-creative-pebble2-mf1680.jpg",
+      "imgUrl": "https://harupick.github.io/img/speaker-creative-pebble2-mf1680.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "크리에이티브",
+        "PEBBLE 2.0",
+        "스피커",
+        "블랙"
+      ],
+      "band": "low",
+      "search": "크리에이티브 PEBBLE 2.0 스피커 MF1680",
+      "meta": "리뷰 5,742개 · MF1680 · 블랙 · 2채널 · 로켓배송 · 12/26 기준",
+      "imgAlt": "크리에이티브 PEBBLE 2.0 스피커",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2mKTpsl2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "969",
+      "productId": "1916471525",
+      "itemId": "3253817621"
+    },
+    {
+      "id": "earbuds-boace-open-ear-m75",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "BOACE 무선 이어폰 초경량 귀걸이형 HI-FI 5.4 고음질 블루투스 이어폰 러닝 운동, 블랙, M75",
+      "brand": "BOACE",
+      "price": 15800,
+      "priceText": "15,800원",
+      "unitPrice": "M75 · 블랙 · 1개",
+      "reviews": 1685,
+      "fit": "귀를 막지 않는 귀걸이형으로 가볍게 운동할 때 쓰기 좋은 BOACE 무선 이어폰 M75 블랙이에요.",
+      "con": "단점: 귀걸이형이라 소음 차단은 약함 · 패스: 노이즈 캔슬링을 원하면",
+      "link": "https://link.coupang.com/a/jM2neOFGvI",
+      "img": "img/earbuds-boace-open-ear-m75.jpg",
+      "imgUrl": "https://harupick.github.io/img/earbuds-boace-open-ear-m75.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "BOACE",
+        "무선이어폰",
+        "귀걸이형",
+        "블루투스"
+      ],
+      "band": "low",
+      "search": "BOACE 무선 이어폰 귀걸이형 M75 블랙",
+      "meta": "리뷰 1,685개 · M75 · 블랙 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "BOACE 무선 귀걸이형 이어폰 M75",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2neOFGvI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "970",
+      "productId": "8192873587",
+      "itemId": "23452917064"
+    },
+    {
+      "id": "lanadapter-nextu-next2200gu3",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "넥스트유 USB3.0 기가비트 유선랜카드, NEXT-2200GU3, 1개",
+      "brand": "넥스트유",
+      "price": 9600,
+      "priceText": "9,600원",
+      "unitPrice": "NEXT-2200GU3 · 1개",
+      "reviews": 1509,
+      "fit": "USB 포트에 꽂아 유선 인터넷을 쓰게 하는 넥스트유 USB3.0 기가비트 유선랜카드 NEXT-2200GU3예요.",
+      "con": "단점: USB 포트 하나를 차지함 · 패스: 무선 와이파이로 충분하면",
+      "link": "https://link.coupang.com/a/jM2nUtldRY",
+      "img": "img/lanadapter-nextu-next2200gu3.jpg",
+      "imgUrl": "https://harupick.github.io/img/lanadapter-nextu-next2200gu3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "넥스트유",
+        "유선랜카드",
+        "USB3.0",
+        "기가비트"
+      ],
+      "band": "low",
+      "search": "넥스트유 USB3.0 기가비트 유선랜카드 NEXT-2200GU3",
+      "meta": "리뷰 1,509개 · NEXT-2200GU3 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "넥스트유 USB3.0 유선랜카드",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2nUtldRY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "971",
+      "productId": "71680470",
+      "itemId": "239014011"
+    },
+    {
+      "id": "usbhub-boco-4port-qg220",
+      "cat": "digital",
+      "catLabel": "디지털·PC·주변기기",
+      "kind": "ad",
+      "name": "보코 4포트 USB 멀티탭 2구 QG-220, 2m, 화이트, 1개",
+      "brand": "보코",
+      "price": 20900,
+      "priceText": "20,900원",
+      "unitPrice": "4포트 · 2m · 화이트",
+      "reviews": 1257,
+      "fit": "USB 기기를 여러 대 꽂아 충전하는 보코 4포트 USB 멀티탭 2구 QG-220 화이트예요.",
+      "con": "단점: 고속 충전 규격은 기기마다 확인이 필요 · 패스: PD 충전기를 원하면",
+      "link": "https://link.coupang.com/a/jM2ow9TGY8",
+      "img": "img/usbhub-boco-4port-qg220.jpg",
+      "imgUrl": "https://harupick.github.io/img/usbhub-boco-4port-qg220.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "보코",
+        "USB멀티탭",
+        "4포트",
+        "2m"
+      ],
+      "band": "mid",
+      "search": "보코 4포트 USB 멀티탭 2구 QG-220 2m",
+      "meta": "리뷰 1,257개 · 4포트 · 2m · 화이트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "보코 4포트 USB 멀티탭 QG-220",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2ow9TGY8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "desk",
+        "studio"
+      ],
+      "code": "972",
+      "productId": "7142243779",
+      "itemId": "20896424227"
     }
   ]
 }

@@ -540,8 +540,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     rafId = 0;
     if (!ready) return;
     var list = filterItems();
-    els.shownCount.textContent = String(list.length);
-    els.totalCount.textContent = String(items.length);
+    els.shownCount.textContent = Number(list.length).toLocaleString('ko-KR');
+    els.totalCount.textContent = Number(items.length).toLocaleString('ko-KR');
     var none = list.length === 0;
     els.emptyMsg.classList.toggle("hidden", !none);
     var isList = state.view === "list";
@@ -606,7 +606,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     var counts = {};
     items.forEach(function(it){ counts[it.cat] = (counts[it.cat] || 0) + 1; });
     var seen = {};
-    var opts = ['<option value="all">전체 카테고리 (' + items.length + '종)</option>'];
+    var opts = ['<option value="all">전체 카테고리 (' + Number(items.length).toLocaleString('ko-KR') + '종)</option>'];
     (cats || []).forEach(function(c){
       if (!c || !c.id || c.id === "info") return;
       var n = counts[c.id] || 0;
@@ -676,7 +676,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     buildCategories((data && data.categories) || []);
     els.tossCount.textContent = String(items.filter(function(it){ return it.toss; }).length);
     els.detailCount.textContent = String(items.filter(function(it){ return it.detail; }).length);
-    els.totalCount.textContent = String(items.length);
+    els.totalCount.textContent = Number(items.length).toLocaleString('ko-KR');
     var upd = data && data.updatedAt ? String(data.updatedAt) : "";
     if (upd){
       var a = $("#lastUpdated"), b = $("#lastUpdated2");

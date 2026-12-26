@@ -962,7 +962,7 @@ def check_site(rep: Report, data: dict):
                      'dealBox.setAttribute("data-count", String(picks.length));',
                      'if(!drops.length) return;', 'data-deal-id', 'initV11Deal();',
                      'dealBox.hidden = false;',
-                     'esc(wonComma(it.was))', "<b>단점:</b> ' + esc(",
+                     'esc(wonComma(it.was))', 'v12-deal-pro"><b>장점</b> \' + esc(', 'v12-deal-con"><b>아쉬운 점</b> \' + esc(',
                      'esc(href || "#")'):
             if need not in index_text:
                 rep.err(f"v12_deal: required hook missing in index.html: {need}")
@@ -974,7 +974,7 @@ def check_site(rep: Report, data: dict):
                      'const dealCardHtml = (it, idx) => {',
                      # v13.3: 1등 카드(할인율 % 최대) = '오늘 최대 할인' + '검증 120종 중 할인 1위' · 2~3등 카드 = '오늘 확인된 할인'
                      'const dealTag = idx === 0 ? "오늘 최대 할인" : "오늘 확인된 할인";',
-                     'const dealRank = idx === 0 ? \'<span class="v12-deal-rank">검증 \' + DEAL_TOTAL + \'종 중 할인 1위</span>\' : "";',
+                     'const dealRank = idx === 0 ? \'<span class="v12-deal-rank">검증 \' + commaNum(DEAL_TOTAL) + \'종 중 할인 1위</span>\' : "";',
                      'const DEAL_TOTAL = cards.filter(c => c.dataset.kind === "ad").length;',
                      '<span class="v12-deal-tag">\' + dealTag + \'</span>',
                      "'</span>' + dealRank + '</span>'",
@@ -1011,7 +1011,7 @@ def check_site(rep: Report, data: dict):
                      'closeSuggest(); closeHeroSuggest(); applyFilter(); q.focus();',
                      'if(searchSuggest && !searchSuggest.hidden && !e.target.closest(".search-row")) closeSuggest();',
                      'if(searchSuggest && !searchSuggest.hidden){ closeSuggest(); return; }',
-                     'ss-item', 'ss-thumb', 'ss-price', 'ss-rev', 'ss-con', '단점:',
+                     'ss-item', 'ss-thumb', 'ss-price', 'ss-rev', 'ss-pro', 'ss-weak', 'ss-weak b', '아쉬운 점', 'pro.appendChild(proB)',
                      'row.dataset.open = it.id', 'c.querySelector("a.p-detail")'):
             if need not in index_text:
                 rep.err(f"v11_search: required search-suggest hook missing in index.html: {need}")
@@ -1024,11 +1024,11 @@ def check_site(rep: Report, data: dict):
                "2 buttons (#guideStartBtn 영구 대형 다크 + '3초 맞춤 픽 →' #tryNowBtn → #finderTryModal · desktop row / mobile column) + "
                "2-col showcase .v13-showcase (5fr 7fr · gap 24px · stretch): left #v12DealCard(1등 '오늘 최대 할인' + '검증 120종 중 할인 1위' + 2~3등 '오늘 확인된 할인' TOP 3 · hidden until real drops · 1건=1장) / right #heroSection "
                "(hidden deal 시 hero grid-column 1 / -1) + #v12Top10 2-col×5-row ranking board (header '전체 120종 보기 →' /all/) · 오늘의 픽 3종 없음 · --container 1200px")
-        rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/단점: 1줄), "
+        rep.ok("v11_search: #q typing → #searchSuggest instant dropdown (SS_MAX=6 · thumb/name/price/reviews/장점 그린 1줄 → 아쉬운 점 회색 1줄), "
                "Enter = full shelf search, Escape/outside click/#qClear close, click → /p/ detail or #detailModal data-open")
         rep.ok("v12_deal: initV11Deal() fetches data/price-history.json, compares latest vs previous date, "
                "picks highest 할인율 % = (이전가−현재가)/이전가×100 (리뷰 1,000건 이상 우선 · 동률 시 리뷰 많은 순 · 금액 큰 순), "
-               "renders #v12DealCard TOP 3 (하락 1건=1장 · 2건=2장 · 3건+=상위 3장 · 카드마다 실사진·취소선 이전가·현재가·'N원 할인 · N%' 배지·단점 1줄·클릭 /p/ 또는 상세 모달 · 가짜 할인 0) "
+               "renders #v12DealCard TOP 3 (하락 1건=1장 · 2건=2장 · 3건+=상위 3장 · 카드마다 실사진·취소선 이전가·현재가·'N원 할인 · N%' 배지·장점 1줄→아쉬운 점 1줄·클릭 /p/ 또는 상세 모달 · 가짜 할인 0) "
                "(0 drops = #v12DealCard hidden 유지 · 중복 노출 0 · 링크/칩/신뢰선 할인 배지 0)")
 
     best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', index_text, re.S)
@@ -1508,7 +1508,7 @@ def check_site(rep: Report, data: dict):
                  'const n = countByCat(cat.key);',
                  'const live = CATS.filter(c => countByCat(c.key) > 0);',
                  'countBySit(el.dataset.sitCount)',
-                 'el.textContent = n + "종";',
+                 'el.textContent = commaNum(n) + "종";',
                  'const catOpen = !!(catSheet && catSheet.classList.contains("open"));',
                  'if(m === searchSheet || m === menuModal || m === catSheet) updateBottomNav();',
                  'function openCategoryDrawer(){',
@@ -1914,7 +1914,7 @@ def check_site(rep: Report, data: dict):
                 by_id_all = {p["id"]: p for p in data["products"]}
                 if prod_list.get("numberOfItems") != len(top10_expected) or len(els) != len(top10_expected):
                     rep.err(f"JSON-LD #products count mismatch: {len(els)} vs TOP10 {len(top10_expected)}")
-                if f"전체 {len(data['products'])}종" not in str(prod_list.get("name") or ""):
+                if f"전체 {len(data['products']):,}종" not in str(prod_list.get("name") or ""):
                     rep.err("JSON-LD #products name must carry '전체 N종'")
                 if "리뷰·가격 데이터 기반 참고 TOP 10" not in str(prod_list.get("name") or ""):
                     rep.err("JSON-LD #products name must read '리뷰·가격 데이터 기반 참고 TOP 10' (v25.4)")
@@ -2110,7 +2110,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.2.1", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.3", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2147,7 +2147,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.2.1 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.3 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2242,40 +2242,49 @@ def check_v17(rep: Report):
         if 'class="fty-step' in (ROOT / "index.html").read_text(encoding="utf-8"):
             rep.err("v17_finder: step markup must be generated by JS buildFtySteps() (index.html keeps the slim shell only)")
     for need in ('function ftyAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }',
-                 'function ftyPassTokens(){', 'function buildFtyPassOpts(){', 'function buildFtySteps(){',
-                 'FTY_PASS_LABEL = { space: "자리 차지 싫어요", consumables: "소모품비 싫어요", clean: "세척·관리 싫어요", noise: "소음 싫어요", app: "앱 설정 싫어요" }',
-                 'FTY_SIT_OPTS = [["studio", "원룸·자취"], ["desk", "책상·사무실"], ["camping", "캠핑·차박"], ["parents", "부모님 선물"]]',
-                 'FTY_BUDGET_OPTS = [["low3", "3만 원 이하"], ["mid10", "3~10만 원"], ["high10", "10만 원 이상"]]',
-                 'data-fty-step="1"', '<span class="fty-num">1/3</span><h3 class="fty-q">어디에 쓰실 거예요?</h3>',
-                 'data-fty-step="2"', '<span class="fty-num">2/3</span><h3 class="fty-q">이 단점은 싫어요!</h3>',
-                 'data-fty-step="3"', '<span class="fty-num">3/3</span><h3 class="fty-q">예산은 어느 정도?</h3>',
+                 'function buildFtySteps(){', 'function syncFtyCatMore(){', 'function ftyFillCounts(){',
+                 'FTY_CAT_TOP = ["food", "kitchen", "cleaning", "winter", "digital", "daily", "pet", "beauty"]',
+                 'FTY_CAT_MORE = ["interior", "outdoor", "living", "desk", "stationery", "appliance", "fashion", "sports", "health"]',
+                 'FTY_PRO_LABEL = {', '"value", "가성비"', '"review", "리뷰 검증(1만+)"', '"bulk", "대용량·오래 씀"', '"quiet", "조용함"',
+                 '"easy", "관리·세척 편함"', '"portability", "간편·휴대성"', '"lowpower", "저전력·절약"',
+                 'FTY_BUDGET_OPTS = [', '"b1", "1만 원 이하"', '"b3", "1~3만 원"', '"b5", "3~5만 원"', '"b10", "5~10만 원"',
+                 '"b30", "10~30만 원"', '"b30p", "30만 원 이상"',
+                 'data-fty-step="1"', '<span class="fty-num">1/3</span><h3 class="fty-q">어디에 쓰세요?</h3>',
+                 'data-fty-step="2"', '<span class="fty-num">2/3</span><h3 class="fty-q">어떤 장점이 제일 중요하세요?</h3>',
+                 'data-fty-step="3"', '<span class="fty-num">3/3</span><h3 class="fty-q">예산은 얼마 정도세요?</h3>',
                  'data-fty-step="4"', 'id="ftyResultNote"', 'id="ftyResults"', 'id="ftyShowAll"', 'id="ftyRetry"',
-                 '>다시 고르기</button>', 'id="ftyPassOpts"', 'data-fty-back', 'data-fty-next',
-                 'opt("fty-sit", o)', 'FTY_SIT_OPTS.map(o => opt("fty-sit", o))', '>원룸·자취<', 'data-fty-sit-count=', '>책상·사무실<', '>캠핑·차박<', '>부모님 선물<', '>상관없어요<',
-                 'opt("fty-budget", o)', 'FTY_BUDGET_OPTS.map(o => opt("fty-budget", o))', '"low3", "3만 원 이하"', '"mid10", "3~10만 원"', '"high10", "10만 원 이상"', '>전체<',
-                 'data-fty-budget-count=', 'data-fty-seg', '.fty-seg', 'is-done',
+                 '>다시 고르기</button>', 'data-fty-back',
+                 'data-fty-cat="any"', 'u2728 전체 상관없어요', 'data-fty-cat-more hidden', 'id="ftyCatMore"',
+                 '다른 카테고리 더 보기 (', '카테고리 접기', 'FTY_CAT_TOP.map(k => catOpt(k, false))', 'FTY_CAT_MORE.map(k => catOpt(k, true))',
+                 'data-fty-cat="', 'data-fty-cat-count=', 'data-fty-pro="', 'data-fty-pro-count=', 'data-fty-budget="', 'data-fty-budget-count=',
+                 'FTY_PRO_OPTS.map(', 'u2728 상관없어요',
+                 'data-fty-seg', '.fty-seg', 'is-done',
                  'function ftyBudgetOk(price, key){',
-                 'if(key === "low3") return price <= 30000;',
-                 'if(key === "mid10") return price > 30000 && price <= 100000;',
-                 'if(key === "high10") return price > 100000;',
-                 'function ftyMatch(c, st, relax){', 'function ftyRank(list, st){',
+                 'if(key === "b1") return price <= 10000;',
+                 'if(key === "b3") return price > 10000 && price <= 30000;',
+                 'if(key === "b5") return price > 30000 && price <= 50000;',
+                 'if(key === "b10") return price > 50000 && price <= 100000;',
+                 'if(key === "b30") return price > 100000 && price <= 300000;',
+                 'if(key === "b30p") return price > 300000;',
+                 'function ftyProHit(c, key){', 'function ftyMatch(c, st, relax){', 'function ftyRank(list, st){',
                  'function ftyCardHtml(c, i, relaxed){', 'function renderFtyResult(){',
                  'function openFinderTry(){', 'function ftyReset(){', 'function ftyShowAll(){', 'function initFinderTry(){',
                  'if(btn) btn.addEventListener("click", openFinderTry);',
                  'data-fty-open="', 'data-fty-buy="', 'openDetail(fid);', 'closeModal(finderTryModal);',
                  '고른 조건에 맞는 <b>', '종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.',
-                 '가장 가까운 상품 3개를 골랐어요.', '가까운 상품도 함께 골랐어요.',
-                 '같은 조건으로 전체 " + strict.length + "종 보기 →"',
+                 '딱 맞는 조건이 없어 같은 카테고리 리뷰 많은 3종을 보여드려요.',
+                 '가까운 상품도 함께 골랐어요.',
+                 '같은 조건으로 전체 " + commaNum(strict.length) + "종 보기 →',
                  'fty-reason"><b>장점</b>', 'fty-weak"><b>아쉬운 점</b>', 'fty-code', 'fty-card-date', '쿠팡에서 보기 →', '자세히 보기',
                  '"리뷰 " + commaNum(rev) + "개"',
                  'initTheme();', 'initShare();', 'initFinderTry();',
                  'let budgetSel = null;',
                  'if(budgetSel && !ftyBudgetOk(numAttr(c.dataset.price), budgetSel)) return false;',
                  'if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));',
-                 'function ftySitCount(key){', 'function ftyBudgetCount(key){'):
+                 'function ftyCatCount(key){', 'function ftyProCount(key){', 'function ftyBudgetCount(key){'):
         if need not in idx:
             rep.err(f"v17_finder: JS hook missing: {need}")
-    for gone in ('>추천 이유</b>', '>단점</b>', 'fty-card-line fty-weak"><b>단점'):
+    for gone in ('>추천 이유</b>', '>단점</b>', 'fty-card-line fty-weak"><b>단점', 'conB.textContent = "단점:"', '<b>단점:</b>'):
         if gone in idx:
             rep.err(f"v17_finder: old finder wording must be removed: {gone}")
     if idx.count("sitSel.clear(); passSel.clear(); budgetSel = null;") < 10:
@@ -2289,7 +2298,7 @@ def check_v17(rep: Report):
            "#headerThemeBtn 달/해 원탭 ↔ #menuModal 2칸 라이트|다크 실시간 동기화 · meta theme-color #0E0E10↔#141414) + "
            "헤더 우측 #headerThemeBtn(찜 왼쪽) + cat-nav 우측 꿀팁 노트(#catGuideBtn → /guide/ · 추천순 바로 아래 줄) + "
            "하루픽 공유하기(#menuShareBtn · 모바일 isMobileShare()+navigator.share title/text/url → 미지원/PC는 링크 복사 + '링크를 복사했어요!' 토스트) + "
-           "3초 맞춤 픽 체험 모달(#finderTryModal · 1/3 어디에 → 2/3 싫은 단점(data-pass 상위 5 자동 + 다 괜찮아요) → 3/3 예산 → TOP 3 실 cards 실시간 필터 + 추천 이유 + 단점 + 같은 조건 전체 N종 보기 → budgetSel 필터 뷰 직행 + 다시 고르기 · ESC/×/배경 닫힘)")
+           "3초 맞춤 픽 체험 모달(#finderTryModal v26.3 · 1/3 카테고리 17(기본 8 + 펼침 9 + 전체 상관없어요) → 2/3 원하는 장점 8(규칙 매칭) → 3/3 예산 7구간 → 0건이면 같은 카테고리 리뷰 상위 TOP 3 정직 안내 + TOP 3 실 cards 실시간 필터 + 장점/아쉬운 점 + 같은 조건 전체 N종 보기 → budgetSel 필터 뷰 직행 + 다시 고르기 · ESC/×/배경 닫힘)")
 
 
 def check_v18(rep: Report, data: dict):
@@ -2299,11 +2308,11 @@ def check_v18(rep: Report, data: dict):
     info_n = len(data["info"])
 
     # 1) 상품 수 통일 — 광고 상품 635종 (v21에서 460→635 · 정보 4편과 섞인 221/217 표기 제거)
-    if products_n != 893 or info_n != 4:
-        rep.err(f"v18_count: expected 893 products + 4 info (found {products_n} + {info_n})")
-    for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종</span>',
-                 'if(resultCount) resultCount.textContent = "전체 " + adCards().length + "종";',
-                 'if(resultCount) resultCount.textContent = "총 " + visible + "건";',
+    if products_n != 1000 or info_n != 4:
+        rep.err(f"v18_count: expected 1000 products + 4 info (found {products_n} + {info_n})")
+    for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n:,}<!--/BUILD:COUNT:products-->종</span>',
+                 'if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종";',
+                 'if(resultCount) resultCount.textContent = "총 " + commaNum(visible) + "건";',
                  'function adCards(){ return cards.filter(c => c.dataset.kind === "ad"); }',
                  'count = cards.filter(c => c.dataset.kind === "ad" && (key === "all" || chipPriceOk(numAttr(c.dataset.price), key))).length;',
                  'if(key === "info") count = cards.filter(c => c.dataset.cat === "info").length;'):
@@ -2334,8 +2343,6 @@ def check_v18(rep: Report, data: dict):
                  'function passTextHit(c, key){',
                  'function passCardHit(c, key){',
                  'if(Array.from(passSel).some(k => passTextHit(c, k))) return false;',
-                 'if(Array.from(st.passes).some(k => passTextHit(c, k))) return false;',
-                 'if(passCardHit(c, t)) counts.set(t, (counts.get(t) || 0) + 1);',
                  'noise: /소음|소리가|소리 ?나|시끄러/,'):
         if need not in idx:
             rep.err(f"v18_pass: missing pass text-match hook: {need}")
@@ -2385,12 +2392,16 @@ def check_v18(rep: Report, data: dict):
         elif p.get("cat") != want or p.get("catLabel") != label.get(want):
             rep.err(f"v18_cat: {pid} must be cat={want} (found {p.get('cat')!r} / {p.get('catLabel')!r})")
 
-    # 8) 2026-12-25 가격 스냅샷 301종
+    # 8) v26.3 가격 스냅샷 — 실제 관측(asOf) 기준: 12/25 = 기존 893 + 12/25 관측 신규 30 = 923 · 12/26 = 12/26 관측 신규 50
     try:
         ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
         snap = ph.get("history", {}).get("2026-12-25", {})
-        if len(snap) != products_n:
-            rep.err(f"v18_price_history: 2026-12-25 snapshot must have {products_n} entries (found {len(snap)})")
+        snap26 = ph.get("history", {}).get("2026-12-26", {})
+        base_ids = {p["id"] for p in data["products"] if p.get("code") and int(p["code"]) <= 893}
+        if len(snap) != 923 or not base_ids <= set(snap):
+            rep.err(f"v18_price_history: 2026-12-25 snapshot must keep 893 baseline + 30 new observed 12/25 = 923 entries (found {len(snap)})")
+        if len(snap26) != 50 or not set(snap26) <= {p["id"] for p in data["products"] if int(p["code"]) >= 894}:
+            rep.err(f"v18_price_history: 2026-12-26 snapshot must hold only 50 newly observed 12/26 products (found {len(snap26)})")
     except Exception as e:
         rep.err(f"v18_price_history: cannot read price-history.json: {e}")
 
@@ -2411,9 +2422,9 @@ def check_v19(rep: Report, data: dict):
     cats = data["categories"]
 
     # 1) 635종 + info 4편 + 쇼핑 카테고리 17개(+ info = 18) — v21에서 460→635
-    if products_n != 893 or info_n != 4:
-        rep.err(f"v19_count: expected 893 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 893, "info": 4, "total": 897, "categories": 18}:
+    if products_n != 1000 or info_n != 4:
+        rep.err(f"v19_count: expected 1000 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 1000, "info": 4, "total": 1004, "categories": 18}:
         rep.err(f"v19_count: unexpected counts {data.get('counts')}")
     want_new = {"appliance": "생활가전·헤어케어", "beauty": "뷰티·헤어·바디", "pet": "반려동물",
                 "stationery": "문구·오피스", "sports": "스포츠·레저·홈트"}
@@ -2677,33 +2688,35 @@ def check_v21(rep: Report, data: dict):
     cats = data["categories"]
 
     # 1) 635종 + info 4편 = 639 · counts/categories 18 유지
-    if products_n != 893 or info_n != 4:
-        rep.err(f"v21_count: expected 893 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 893, "info": 4, "total": 897, "categories": 18}:
+    if products_n != 1000 or info_n != 4:
+        rep.err(f"v21_count: expected 1000 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 1000, "info": 4, "total": 1004, "categories": 18}:
         rep.err(f"v21_count: unexpected counts {data.get('counts')}")
     if len(cats) != 18 or cats[-1]["id"] != "info":
         rep.err(f"v21_cat: categories must stay 18 entries ending with info (found {len(cats)})")
-    if sum(c.get("count", 0) for c in cats if c["id"] != "info") != 893:
-        rep.err("v21_cat: shopping category counts must sum to 893")
+    if sum(c.get("count", 0) for c in cats if c["id"] != "info") != 1000:
+        rep.err("v21_cat: shopping category counts must sum to 1000")
     if any(not c.get("count") for c in cats if c["id"] != "info"):
         rep.err("v21_cat: every shopping category must have count > 0")
 
     # 2) 신규 175종 detailPage=false → detailPage true 60 / false 575
     dp_true = sum(1 for p in data["products"] if p.get("detailPage"))
-    if dp_true != 60 or products_n - dp_true != 833:
-        rep.err(f"v21_detail: expected detailPage true 60 / false 833 (found {dp_true} / {products_n - dp_true})")
+    if dp_true != 60 or products_n - dp_true != 940:
+        rep.err(f"v21_detail: expected detailPage true 60 / false 940 (found {dp_true} / {products_n - dp_true})")
 
-    # 3) 2026-12-25 가격 스냅샷 635종 (products id 집합과 일치)
+    # 3) v26.3 가격 스냅샷 — 실제 관측(asOf) 기준: 12/25 893 + 신규 12/25 관측 30 = 923 · 12/26 신규 12/26 관측 50
     ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
     snap = ph.get("history", {}).get("2026-12-25", {})
-    if len(snap) != 893:
-        rep.err(f"v21_price_history: 2026-12-25 snapshot must have 893 entries (found {len(snap)})")
-    if set(snap) != {p["id"] for p in data["products"]}:
-        rep.err("v21_price_history: 2026-12-25 snapshot ids must match products ids")
+    snap26 = ph.get("history", {}).get("2026-12-26", {})
+    base_ids = {p["id"] for p in data["products"] if p.get("code") and int(p["code"]) <= 893}
+    if len(snap) != 923 or not base_ids <= set(snap):
+        rep.err(f"v21_price_history: 2026-12-25 snapshot must have 893 baseline + 30 = 923 entries (found {len(snap)})")
+    if len(snap26) != 50:
+        rep.err(f"v21_price_history: 2026-12-26 snapshot must have 50 real-observed entries (found {len(snap26)})")
 
     # 4) index.html — v24 슬림: 정적 TOP 10 + 샤드 713 = 897 카드 · 카운트 토큰 · 메타/JSON-LD
-    if "<!--BUILD:COUNT:products-->893<!--/BUILD:COUNT:products-->" not in idx:
-        rep.err("v21_index: index.html products count token must read 893")
+    if "<!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->" not in idx:
+        rep.err("v21_index: index.html products count token must read 1,000")
     shards_v21 = load_category_shards()
     shard_items_v21 = [it for obj in shards_v21.values() for it in (obj.get("items") or [])]
     idx_html_v21 = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -2712,17 +2725,17 @@ def check_v21(rep: Report, data: dict):
         sum(1 for it in shard_items_v21 if it.get("kind", "ad") == "ad" and it.get("id") not in static_ids_v21)
     info_cards = len(re.findall(r'<article class="p-card"[^>]*data-kind="info"', idx_html_v21)) + \
         sum(1 for it in shard_items_v21 if it.get("kind", "ad") != "ad" and it.get("id") not in static_ids_v21)
-    if ad_cards != 893 or info_cards != 4:
-        rep.err(f"v21_index: expected 893 ad + 4 info cards (static + shard) (found {ad_cards} + {info_cards})")
-    if f"전체 {products_n}종" not in idx:
-        rep.err("v21_index: JSON-LD '전체 893종' missing")
+    if ad_cards != 1000 or info_cards != 4:
+        rep.err(f"v21_index: expected 1000 ad + 4 info cards (static + shard) (found {ad_cards} + {info_cards})")
+    if f"전체 {products_n:,}종" not in idx:
+        rep.err("v21_index: JSON-LD '전체 1,000종' missing")
     if '"numberOfItems": 10' not in idx:
         rep.err("v21_index: JSON-LD numberOfItems (TOP 10) missing")
 
     # 5) 카테고리별 카운트 요약
     cat_summary = ", ".join(f"{c['id']} {c['count']}" for c in cats if c["id"] != "info")
     rep.ok(f"v21 (Wave5-G+Wave6-H): products={products_n} + info={info_n} = total {products_n + info_n} · categories 18 유지 · "
-           f"detailPage true 60 / false 833 · 2026-12-25 스냅샷 {len(snap)}종 · index 카드 893+4 · "
+           f"detailPage true 60 / false 940 · 2026-12-25 스냅샷 {len(snap)}종(12/26 {len(snap26)}종) · index 카드 1,000+4 · "
            f"카테고리별 = {cat_summary}")
 
 
@@ -2735,28 +2748,29 @@ def check_v23(rep: Report, data: dict):
     by_id = {p["id"]: p for p in prods}
 
     # 1) 893종 + info 4편 = 897 · categories 18
-    if products_n != 893 or info_n != 4:
-        rep.err(f"v23_count: expected 893 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 893, "info": 4, "total": 897, "categories": 18}:
+    if products_n != 1000 or info_n != 4:
+        rep.err(f"v23_count: expected 1000 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 1000, "info": 4, "total": 1004, "categories": 18}:
         rep.err(f"v23_count: unexpected counts {data.get('counts')}")
     if len(data["categories"]) != 18:
         rep.err("v23_cat: categories must stay 18")
     ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
     snap = ph.get("history", {}).get("2026-12-25", {})
-    if len(snap) != 893 or set(snap) != set(by_id):
-        rep.err(f"v23_price_history: 2026-12-25 snapshot must have 893 entries (found {len(snap)})")
+    base_ids = {p["id"] for p in prods if p.get("code") and int(p["code"]) <= 893}
+    if len(snap) != 923 or not base_ids <= set(snap):
+        rep.err(f"v23_price_history: 2026-12-25 snapshot must have 893 baseline + 30 = 923 entries (found {len(snap)})")
 
     # 2) Wave7-I +88종 detailPage=false · index 카드 893
     if sum(1 for p in prods if p.get("detailPage")) != 60:
         rep.err("v23_detail: detailPage true must stay 60")
-    if "<!--BUILD:COUNT:products-->893<!--/BUILD:COUNT:products-->" not in idx:
-        rep.err("v23_index: products count token must read 893")
+    if "<!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->" not in idx:
+        rep.err("v23_index: products count token must read 1,000")
     idx_html_v23 = (ROOT / "index.html").read_text(encoding="utf-8")
     static_ids_v23 = set(re.findall(r'<article class="p-card"[^>]*data-id="([^"]+)"', idx_html_v23))
     shard_ad_v23 = sum(1 for obj in load_category_shards().values() for it in (obj.get("items") or [])
                        if it.get("kind", "ad") == "ad" and it.get("id") not in static_ids_v23)
-    if len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx_html_v23)) + shard_ad_v23 != 893:
-        rep.err("v23_index: expected 893 ad cards (static TOP10 + shard)")
+    if len(re.findall(r'<article class="p-card"[^>]*data-kind="ad"', idx_html_v23)) + shard_ad_v23 != 1000:
+        rep.err("v23_index: expected 1000 ad cards (static TOP10 + shard)")
 
     # 3) 오늘의 맞대결 자동 매칭 엔진 — heroPairsData 30쌍+ 풀 · static 오늘 슬라이드 일치 · 실제 단점
     m = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', idx, re.S)
@@ -3022,23 +3036,24 @@ def check_v25(rep: Report, data: dict):
     products_n, info_n = len(data["products"]), len(data["info"])
 
     # 1) 893종 + info 4 = 897 · categories 18 · 2026-12-25 스냅샷 893 · detailPage true 60 / false 833
-    if products_n != 893 or info_n != 4:
-        rep.err(f"v25_count: expected 893 products + 4 info (found {products_n} + {info_n})")
-    if data.get("counts") != {"products": 893, "info": 4, "total": 897, "categories": 18}:
+    if products_n != 1000 or info_n != 4:
+        rep.err(f"v25_count: expected 1000 products + 4 info (found {products_n} + {info_n})")
+    if data.get("counts") != {"products": 1000, "info": 4, "total": 1004, "categories": 18}:
         rep.err(f"v25_count: unexpected counts {data.get('counts')}")
     if len(data["categories"]) != 18 or data["categories"][-1]["id"] != "info":
         rep.err("v25_cat: categories must stay 18 entries ending with info")
     ph = json.loads((ROOT / "data/price-history.json").read_text(encoding="utf-8"))
     snap = ph.get("history", {}).get("2026-12-25", {})
-    if len(snap) != 893 or set(snap) != {p["id"] for p in data["products"]}:
-        rep.err(f"v25_price_history: 2026-12-25 snapshot must carry 893 entries matching products (found {len(snap)})")
+    base_ids = {p["id"] for p in data["products"] if p.get("code") and int(p["code"]) <= 893}
+    if len(snap) != 923 or not base_ids <= set(snap):
+        rep.err(f"v25_price_history: 2026-12-25 snapshot must carry 893 baseline + 30 = 923 entries (found {len(snap)})")
     dp_true = sum(1 for p in data["products"] if p.get("detailPage"))
-    if dp_true != 60 or products_n - dp_true != 833:
-        rep.err(f"v25_detail: detailPage true 60 / false 833 expected (found {dp_true} / {products_n - dp_true})")
-    if "<!--BUILD:COUNT:products-->893<!--/BUILD:COUNT:products-->" not in html:
-        rep.err("v25_index: products count token must read 893")
-    if "실제 893종" not in html or "하루픽 893종" not in html:
-        rep.err("v25_index: comment copy must read 893종")
+    if dp_true != 60 or products_n - dp_true != 940:
+        rep.err(f"v25_detail: detailPage true 60 / false 940 expected (found {dp_true} / {products_n - dp_true})")
+    if "<!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->" not in html:
+        rep.err("v25_index: products count token must read 1,000")
+    if "실제 1,000종" not in html or "하루픽 1,000종" not in html:
+        rep.err("v25_index: comment copy must read 1,000종")
 
     # 2) 신규 도구 4종 — 마크업 + JS 훅
     for need in ('id="unitCalcModal"', 'id="ucProductSel"', 'id="ucTotal"', 'id="ucQty"', 'id="ucUnit"', 'id="ucDaily"',
@@ -3228,8 +3243,8 @@ def check_v252(rep: Report, data: dict):
     else:
         hp = json.loads(m.group(1).replace("\\u003c", "<"))
         pool = hp.get("pairs") or []
-        if len(pool) != 61:
-            rep.err(f"v252_verdict: expected 61 pairs (found {len(pool)})")
+        if len(pool) != 68:
+            rep.err(f"v252_verdict: expected 68 pairs (found {len(pool)})")
         bad = [p.get("key") for p in pool if not (p.get("verdict") or "").strip() or len(p.get("verdict") or "") > 30
                or "None" in (p.get("verdict") or "")]
         if bad:
@@ -3277,13 +3292,13 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.2.1", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.3", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
             rep.err(f"v252_sw: sw.js missing: {need}")
 
-    rep.ok("v25.2 (15초 자동 넘김+진행바+❚❚/▶ · A|B 나란히 VS 실사진 · 한줄 결론 61/61 · hpFadeIn 0건 · 첫 프레임 히어로(heroSection ~30KB) · "
+    rep.ok("v25.2 (15초 자동 넘김+진행바+❚❚/▶ · A|B 나란히 VS 실사진 · 한줄 결론 68/68 · hpFadeIn 0건 · 첫 프레임 히어로(heroSection ~30KB) · "
            "해시 자산 보존(.asset-history.json: css 9 + js 8 + 신규) · sw 문서 network-first cache:'no-cache')")
 
 
@@ -3306,8 +3321,8 @@ def check_v255(rep: Report, data: dict):
     else:
         hp = json.loads(m.group(1).replace("\\u003c", "<"))
         pool = hp.get("pairs") or []
-        if len(pool) != 61:
-            rep.err(f"v255_cons: expected 61 hero pairs (found {len(pool)})")
+        if len(pool) != 68:
+            rep.err(f"v255_cons: expected 68 hero pairs (found {len(pool)})")
         empty, same, norm_same = [], [], []
         for pr in pool:
             ca, cb = (pr.get("conA") or "").strip(), (pr.get("conB") or "").strip()
@@ -3479,9 +3494,9 @@ def check_v26(rep: Report, data: dict):
         rep.err(f"v26_codes: codes count {len(codes)} != products {products_n}")
     if len(set(codes.values())) != len(codes):
         rep.err("v26_codes: duplicate product ids in codes map")
-    want_codes = [f"{i:03d}" for i in range(1, products_n + 1)]
-    if sorted(codes.keys()) != want_codes:
-        rep.err(f"v26_codes: codes must be 001~{products_n:03d} without gaps")
+    want_codes = [f"{i:03d}" for i in range(1, 1000)] + ["1000"][:max(0, products_n - 999)]
+    if sorted(codes.keys(), key=lambda x: int(x)) != [f"{i:03d}" if i < 1000 else "1000" for i in range(1, products_n + 1)]:
+        rep.err(f"v26_codes: codes must be 001~{products_n} without gaps")
     if set(codes.values()) != set(by_id):
         rep.err("v26_codes: codes ids != products.json ids")
     if {v: k for k, v in codes.items()} != byid:
@@ -3577,7 +3592,7 @@ def check_v26(rep: Report, data: dict):
             rep.err(f"v26_pdetail: p/{pf.stem}.html .hp-prodline must appear exactly once")
 
     # 6) 통합 검색 — 상품번호 질의(042/42/#042/번호 42) · 상품번호 우선 정렬 · 쿠팡 더 찾아보기 · 딥링크 ?code=
-    for need in ('function parseCodeQuery(raw){', '/^#?\\s*(?:번호\\s*)?0*(\\d{1,3})\\s*번?$/', 'function padCode(n){',
+    for need in ('function parseCodeQuery(raw){', '/^#?\\s*(?:번호\\s*)?0*(\\d{1,4})\\s*번?$/', 'function padCode(n){',
                  'function cardByCode(code){', 'const codeQ = parseCodeQuery(kw);', 'c.dataset.code', 'ssListFor(',
                  'codeHit', 'is-code', 'function coupangSearchUrl(kw){', 'AFFSRP?pageKey=', '&lptag=AF9494671',
                  'function initCodeDeepLink(){', 'sp.get("code") || sp.get("no")', 'data/product-codes.json',
@@ -3666,8 +3681,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.2.1';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.2.1")
+    if "const CACHE_NAME = 'harupick-pwa-v26.3';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.3")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3759,9 +3774,9 @@ def check_v26(rep: Report, data: dict):
         rep.err("v262_top10: TOP 10 cards must carry 확인일('가격·리뷰 M/D 기준')")
 
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
-           f"고정 상품번호 001~{products_n:03d} 893/893(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
-           "통합 검색(#qHero·#q → 하루픽 893종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.2 · '직전 10분' 잔존 문구 0")
+           f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
+           "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.3 · '직전 10분' 잔존 문구 0")
 
 
 def main() -> int:

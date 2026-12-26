@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "sports",
     "label": "스포츠·레저·홈트",
@@ -14,9 +14,9 @@
       "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
       "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
     ],
-    "count": 31
+    "count": 37
   },
-  "count": 31,
+  "count": 37,
   "order": [
     "facemask-blackyak-cool-3",
     "socks-puma-cushion-10sets",
@@ -48,7 +48,13 @@
     "yogamat-melkin-tpe-8mm-3",
     "elbowpad-zerotohero-type2-grey",
     "glove-prospecs-power-warm-3",
-    "inlineskate-wheelus-ace2-combo"
+    "inlineskate-wheelus-ace2-combo",
+    "socks-nike-crew-sx7664-3",
+    "socks-mizuno-play-cushion-10",
+    "badminton-smash-carbon-68g-6",
+    "protein-shake-cellox-lactofree-72",
+    "sneakers-lecaf-torino-le4r001",
+    "yogashirt-nokjok-amber-short"
   ],
   "items": [
     {
@@ -1912,6 +1918,379 @@
       "productId": "120383485",
       "itemId": "358299559",
       "code": "805"
+    },
+    {
+      "id": "socks-nike-crew-sx7664-3",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "나이키 장목 양말 SX7664-100 3켤레",
+      "brand": "나이키",
+      "price": 17200,
+      "priceText": "17,200원",
+      "unitPrice": "3켤레 · 1켤레당 5,733원",
+      "reviews": 27930,
+      "fit": "운동할 때 발목까지 올라오는 나이키 장목 양말 SX7664-100을 3켤레로 담은 구성이에요.",
+      "con": "단점: 3켤레라 자주 빨아야 함 · 패스: 다량을 원하면",
+      "link": "https://link.coupang.com/a/jM1zuAsBz2",
+      "img": "img/socks-nike-crew-sx7664-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/socks-nike-crew-sx7664-3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "나이키",
+        "양말",
+        "장목",
+        "3켤레"
+      ],
+      "band": "low",
+      "search": "나이키 장목 양말 SX7664-100 3켤레",
+      "meta": "리뷰 27,930개 · 3켤레 · 1켤레당 5,733원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "나이키 장목 양말 3켤레",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1zuAsBz2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "919",
+      "productId": "8500417206",
+      "itemId": "29084837620"
+    },
+    {
+      "id": "socks-mizuno-play-cushion-10",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "미즈노 남녀공용 플레이 더블 쿠션 미드, 블랙, 10개",
+      "brand": "미즈노",
+      "price": 31500,
+      "priceText": "31,500원",
+      "unitPrice": "10켤레 · 1켤레당 3,150원",
+      "reviews": 11897,
+      "fit": "쿠션이 들어가 운동할 때 발바닥을 받쳐 주는 미즈노 플레이 더블 쿠션 미드 양말 10켤레예요.",
+      "con": "단점: 10켤레라 보관 공간을 차지함 · 패스: 몇 켤레만 필요하면",
+      "link": "https://link.coupang.com/a/jM1AlnOtJk",
+      "img": "img/socks-mizuno-play-cushion-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/socks-mizuno-play-cushion-10.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "미즈노",
+        "양말",
+        "쿠션",
+        "10켤레"
+      ],
+      "band": "mid",
+      "search": "미즈노 플레이 더블 쿠션 미드 양말 10개",
+      "meta": "리뷰 11,897개 · 10켤레 · 1켤레당 3,150원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "미즈노 플레이 더블 쿠션 미드 양말 10켤레",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1AlnOtJk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "920",
+      "productId": "6643644946",
+      "itemId": "29196675161"
+    },
+    {
+      "id": "badminton-smash-carbon-68g-6",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "스맥스코리아 풀카본 초경량 배드민턴 라켓 68g, 테세우스 블랙, 6개",
+      "brand": "스맥스코리아",
+      "price": 190500,
+      "priceText": "190,500원",
+      "unitPrice": "68g · 6개 · 1개당 31,750원",
+      "reviews": 2946,
+      "fit": "68g 풀카본으로 가볍게 휘두르는 스맥스코리아 테세우스 배드민턴 라켓을 6개로 담은 구성이에요.",
+      "con": "단점: 6개 묶음이라 동호회·가족용에 맞음 · 패스: 한 자루만 필요하면",
+      "link": "https://link.coupang.com/a/jM1C40auCO",
+      "img": "img/badminton-smash-carbon-68g-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/badminton-smash-carbon-68g-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "스맥스코리아",
+        "배드민턴",
+        "라켓",
+        "풀카본"
+      ],
+      "band": "high",
+      "search": "스맥스코리아 풀카본 배드민턴 라켓 68g 테세우스 6개",
+      "meta": "리뷰 2,946개 · 68g · 6개 · 1개당 31,750원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "스맥스코리아 풀카본 배드민턴 라켓 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1C40auCO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "code": "921",
+      "productId": "7635131931",
+      "itemId": "29611772318"
+    },
+    {
+      "id": "protein-shake-cellox-lactofree-72",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "셀렉스 프로틴 락토프리 음료, 190ml, 72개",
+      "brand": "셀렉스",
+      "price": 75810,
+      "priceText": "75,810원",
+      "unitPrice": "190ml×72 · 10ml당 55원",
+      "reviews": 2352,
+      "fit": "유당 부담을 줄인 락토프리 프로틴 음료 셀렉스를 190ml 72개로 담아 운동 후 챙기기 좋아요.",
+      "con": "단점: 72개 대용량이라 보관 공간이 큼 · 패스: 몇 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jM1DFVroE8",
+      "img": "img/protein-shake-cellox-lactofree-72.jpg",
+      "imgUrl": "https://harupick.github.io/img/protein-shake-cellox-lactofree-72.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "셀렉스",
+        "프로틴",
+        "락토프리",
+        "190ml×72"
+      ],
+      "band": "high",
+      "search": "셀렉스 프로틴 락토프리 190ml 72개",
+      "meta": "리뷰 2,352개 · 190ml×72 · 10ml당 55원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "셀렉스 프로틴 락토프리 72개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1DFVroE8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "922",
+      "productId": "8725170517",
+      "itemId": "25384290088"
+    },
+    {
+      "id": "sneakers-lecaf-torino-le4r001",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "르까프 토리노 런닝화 LE4R001",
+      "brand": "르까프",
+      "price": 31900,
+      "priceText": "31,900원",
+      "unitPrice": "LE4R001 · 1켤레",
+      "reviews": 1975,
+      "fit": "가볍게 달리기 좋은 르까프 토리노 런닝화 LE4R001 한 켤레이에요.",
+      "con": "단점: 발볼이 넓으면 사이즈를 확인해야 함 · 패스: 쿠션형 런닝화를 원하면",
+      "link": "https://link.coupang.com/a/jM1Ez036c0",
+      "img": "img/sneakers-lecaf-torino-le4r001.jpg",
+      "imgUrl": "https://harupick.github.io/img/sneakers-lecaf-torino-le4r001.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "르까프",
+        "런닝화",
+        "운동화",
+        "LE4R001"
+      ],
+      "band": "mid",
+      "search": "르까프 토리노 런닝화 LE4R001",
+      "meta": "리뷰 1,975개 · LE4R001 · 1켤레 · 로켓배송 · 12/26 기준",
+      "imgAlt": "르까프 토리노 런닝화",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Ez036c0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "923",
+      "productId": "8049046707",
+      "itemId": "22493446388"
+    },
+    {
+      "id": "yogashirt-nokjok-amber-short",
+      "cat": "sports",
+      "catLabel": "스포츠·레저·홈트",
+      "kind": "ad",
+      "name": "녹족 여성용 엠버 요가 필라테스 반팔 티셔츠",
+      "brand": "녹족",
+      "price": 11900,
+      "priceText": "11,900원",
+      "unitPrice": "반팔 · 1개",
+      "reviews": 1531,
+      "fit": "요가와 필라테스할 때 입기 좋은 녹족 여성용 엠버 반팔 티셔츠예요.",
+      "con": "단점: 한 가지 디자인이라 색 선택지가 좁음 · 패스: 긴팔을 원하면",
+      "link": "https://link.coupang.com/a/jM2A8vcVC8",
+      "img": "img/yogashirt-nokjok-amber-short.jpg",
+      "imgUrl": "https://harupick.github.io/img/yogashirt-nokjok-amber-short.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "녹족",
+        "요가복",
+        "필라테스",
+        "반팔티"
+      ],
+      "band": "low",
+      "search": "녹족 여성용 엠버 요가 필라테스 반팔 티셔츠",
+      "meta": "리뷰 1,531개 · 반팔 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "녹족 엠버 요가 반팔 티셔츠",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2A8vcVC8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "984",
+      "productId": "4387301566",
+      "itemId": "5195697463"
     }
   ]
 }

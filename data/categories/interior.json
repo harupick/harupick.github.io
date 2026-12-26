@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "interior",
     "label": "침구·인테리어·조명",
@@ -14,9 +14,9 @@
       "전원·소모 — 할로겐 전구 2P 구성, 무드등 내장 배터리 충전 방식을 확인.",
       "계절성 — 겨울용 극세사 이불은 사계절 이불과 구분해서 고르기."
     ],
-    "count": 53
+    "count": 59
   },
-  "count": 53,
+  "count": 59,
   "order": [
     "candle-comet",
     "moodlight-hp",
@@ -70,7 +70,13 @@
     "topper-lapomme-nordic-fleece-gray",
     "duvetcover-lapomme-nordic-hotel-beige",
     "bodypillow-jouni-momodog-long-blue",
-    "ceilinglight-laiton-led-50w"
+    "ceilinglight-laiton-led-50w",
+    "heatseat-dinus-star-2p-navy",
+    "pillowcover-aftersix-band-pigment",
+    "duvetinsert-amante-seasonal-white",
+    "duvetcover-bountiful-hotel-pink",
+    "mattresscover-bodrae-cotton",
+    "duvet-matilla-dessert"
   ],
   "items": [
     {
@@ -3144,6 +3150,378 @@
       "productId": "6658614353",
       "itemId": "15279226351",
       "code": "872"
+    },
+    {
+      "id": "heatseat-dinus-star-2p-navy",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "디누스 별 2인용 극세사 전기방석 JH2018A, 네이비, 45 x 87 cm",
+      "brand": "디누스",
+      "price": 25900,
+      "priceText": "25,900원",
+      "unitPrice": "JH2018A · 2인용 45×87cm",
+      "reviews": 9535,
+      "fit": "소파나 침대에 깔아 2명이 앉는 디누스 별 극세사 전기방석 JH2018A 네이비예요.",
+      "con": "단점: 전원 코드에 연결해 써야 함 · 패스: 무선 방석을 원하면",
+      "link": "https://link.coupang.com/a/jM18ZxY4T6",
+      "img": "img/heatseat-dinus-star-2p-navy.jpg",
+      "imgUrl": "https://harupick.github.io/img/heatseat-dinus-star-2p-navy.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "디누스",
+        "전기방석",
+        "극세사",
+        "2인용"
+      ],
+      "band": "mid",
+      "search": "디누스 별 2인용 극세사 전기방석 JH2018A",
+      "meta": "리뷰 9,535개 · JH2018A · 2인용 45×87cm · 로켓배송 · 12/26 기준",
+      "imgAlt": "디누스 별 2인용 극세사 전기방석",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM18ZxY4T6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "953",
+      "productId": "7412675093",
+      "itemId": "19210556370"
+    },
+    {
+      "id": "pillowcover-aftersix-band-pigment",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버",
+      "brand": "애프터식스",
+      "price": 15920,
+      "priceText": "15,920원",
+      "unitPrice": "밴드형 · 2개 · 1개당 7,960원",
+      "reviews": 6522,
+      "fit": "밴드형이라 베개를 끼우고 빼기 편한 애프터식스 패밀리 피그먼트 순면 베개커버예요.",
+      "con": "단점: 베개 솜은 따로 있어야 함 · 패스: 세트를 원하면",
+      "link": "https://link.coupang.com/a/jM19JHTvtk",
+      "img": "img/pillowcover-aftersix-band-pigment.jpg",
+      "imgUrl": "https://harupick.github.io/img/pillowcover-aftersix-band-pigment.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "애프터식스",
+        "베개커버",
+        "밴드형",
+        "순면"
+      ],
+      "band": "low",
+      "search": "애프터식스 패밀리 밴드형 누빔 베개커버",
+      "meta": "리뷰 6,522개 · 밴드형 · 2개 · 1개당 7,960원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "애프터식스 패밀리 밴드형 베개커버",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM19JHTvtk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "954",
+      "productId": "9814808700",
+      "itemId": "29394689716"
+    },
+    {
+      "id": "duvetinsert-amante-seasonal-white",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "아망떼 깨끗하고 폭신한 간절기 이불솜, 화이트",
+      "brand": "아망떼",
+      "price": 28420,
+      "priceText": "28,420원",
+      "unitPrice": "간절기용 · 화이트 · 1개",
+      "reviews": 2165,
+      "fit": "봄가을에 켜기 좋은 폭신한 아망떼 간절기 이불솜 화이트예요.",
+      "con": "단점: 한겨울엔 두께가 부족함 · 패스: 겨울용 이불솜을 원하면",
+      "link": "https://link.coupang.com/a/jM2aBLloe4",
+      "img": "img/duvetinsert-amante-seasonal-white.jpg",
+      "imgUrl": "https://harupick.github.io/img/duvetinsert-amante-seasonal-white.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "아망떼",
+        "이불솜",
+        "간절기",
+        "화이트"
+      ],
+      "band": "mid",
+      "search": "아망떼 간절기 이불솜 화이트",
+      "meta": "리뷰 2,165개 · 간절기용 · 화이트 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "아망떼 간절기 이불솜",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2aBLloe4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "955",
+      "productId": "27653965",
+      "itemId": "106780822"
+    },
+    {
+      "id": "duvetcover-bountiful-hotel-pink",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "바운티풀 프리미엄 코마사 사틴면 호텔 이불커버, 핑크, 1개",
+      "brand": "바운티풀",
+      "price": 38310,
+      "priceText": "38,310원",
+      "unitPrice": "핑크 · 1개",
+      "reviews": 2874,
+      "fit": "코마사 사틴면으로 호텔 같은 촉감을 낸 바운티풀 프리미엄 이불커버 핑크예요.",
+      "con": "단점: 이불솜은 따로 있어야 함 · 패스: 세트를 원하면",
+      "link": "https://link.coupang.com/a/jM2bmnZHJk",
+      "img": "img/duvetcover-bountiful-hotel-pink.jpg",
+      "imgUrl": "https://harupick.github.io/img/duvetcover-bountiful-hotel-pink.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "바운티풀",
+        "이불커버",
+        "호텔",
+        "핑크"
+      ],
+      "band": "mid",
+      "search": "바운티풀 프리미엄 코마사 사틴면 호텔 이불커버 핑크",
+      "meta": "리뷰 2,874개 · 핑크 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "바운티풀 호텔 이불커버 핑크",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2bmnZHJk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "956",
+      "productId": "6823122292",
+      "itemId": "939175773"
+    },
+    {
+      "id": "mattresscover-bodrae-cotton",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "보드래 순면 매트리스 커버",
+      "brand": "보드래",
+      "price": 17760,
+      "priceText": "17,760원",
+      "unitPrice": "순면 · 1개",
+      "reviews": 11682,
+      "fit": "매트리스에 씌워 먼지와 오염을 막는 보드래 순면 매트리스 커버예요.",
+      "con": "단점: 매트리스 사이즈와 두께를 확인해야 함 · 패스: 방수 커버를 원하면",
+      "link": "https://link.coupang.com/a/jM2b5yja4y",
+      "img": "img/mattresscover-bodrae-cotton.jpg",
+      "imgUrl": "https://harupick.github.io/img/mattresscover-bodrae-cotton.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "보드래",
+        "매트리스커버",
+        "순면",
+        "침구"
+      ],
+      "band": "low",
+      "search": "보드래 순면 매트리스 커버",
+      "meta": "리뷰 11,682개 · 순면 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "보드래 순면 매트리스 커버",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2b5yja4y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "957",
+      "productId": "140089652",
+      "itemId": "408407686"
+    },
+    {
+      "id": "duvet-matilla-dessert",
+      "cat": "interior",
+      "catLabel": "침구·인테리어·조명",
+      "kind": "ad",
+      "name": "마틸라 디저트 차렵이불",
+      "brand": "마틸라",
+      "price": 34910,
+      "priceText": "34,910원",
+      "unitPrice": "차렵이불 · 1개",
+      "reviews": 5472,
+      "fit": "가볍게 덮기 좋은 마틸라 디저트 차렵이불 한 채예요.",
+      "con": "단점: 사이즈와 색상을 주문 전에 확인해야 함 · 패스: 이불세트를 원하면",
+      "link": "https://link.coupang.com/a/jM2cM6SQAm",
+      "img": "img/duvet-matilla-dessert.jpg",
+      "imgUrl": "https://harupick.github.io/img/duvet-matilla-dessert.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "마틸라",
+        "차렵이불",
+        "디저트",
+        "침구"
+      ],
+      "band": "mid",
+      "search": "마틸라 디저트 차렵이불",
+      "meta": "리뷰 5,472개 · 차렵이불 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "마틸라 디저트 차렵이불",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2cM6SQAm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "958",
+      "productId": "1316647608",
+      "itemId": "3297172147"
     }
   ]
 }

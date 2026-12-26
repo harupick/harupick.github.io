@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "winter",
     "label": "난방·계절가전",
@@ -17,9 +17,9 @@
       "놓는 공간 기준 — 침대는 전기요, 의자는 전기방석, 책상 밑은 165W 접이식 파티션 히터.",
       "안전·편의 기능 — 3시간 자동 차단·타이머 유무, 초음파 가습기·제습기는 물통 비움과 주기 세척이 필요해요."
     ],
-    "count": 30
+    "count": 37
   },
-  "count": 30,
+  "count": 37,
   "order": [
     "dehumidifier-duplex",
     "heater-seh",
@@ -50,7 +50,14 @@
     "doorseal-saenghwaldohagi-5blade-6m",
     "heatingtent-comet-onetouch",
     "electricblanket-shinil-seb-h110cp",
-    "heater-haanheeh-p5000m"
+    "heater-haanheeh-p5000m",
+    "hotpack-chungseong-large-160g-30",
+    "hotpack-myhot-bowondae-160g-40",
+    "bubblewrap-ppoksuni-3layer",
+    "doorseal-tamsa-home-5blade-6m-2",
+    "wallpaper-comet-silk-foam-pearlwhite",
+    "humidifier-haanhee-hd700m",
+    "electricblanket-perffier-carbon-single"
   ],
   "items": [
     {
@@ -1857,6 +1864,442 @@
       "productId": "7645346287",
       "itemId": "20327250097",
       "code": "833"
+    },
+    {
+      "id": "hotpack-chungseong-large-160g-30",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "충성 포켓용 핫팩 대형 160g, 30개",
+      "brand": "충성",
+      "price": 15810,
+      "priceText": "15,810원",
+      "unitPrice": "160g×30 · 1개당 527원",
+      "reviews": 21643,
+      "fit": "160g 대형 사이즈로 오래 데우는 충성 포켓용 핫팩을 30개로 담은 구성이에요.",
+      "con": "단점: 30개라 수납 공간을 차지함 · 패스: 소량만 필요하면",
+      "link": "https://link.coupang.com/a/jM1eeAl5W0",
+      "img": "img/hotpack-chungseong-large-160g-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-chungseong-large-160g-30.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "충성",
+        "핫팩",
+        "대형",
+        "160g×30"
+      ],
+      "band": "low",
+      "search": "충성 포켓용 핫팩 대형 160g 30개",
+      "meta": "리뷰 21,643개 · 160g×30 · 1개당 527원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "충성 포켓용 핫팩 160g 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1eeAl5W0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "898",
+      "productId": "9831242547",
+      "itemId": "29589282375"
+    },
+    {
+      "id": "hotpack-myhot-bowondae-160g-40",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "마이핫 보온대 160g, 40개",
+      "brand": "마이핫",
+      "price": 27200,
+      "priceText": "27,200원",
+      "unitPrice": "160g×40 · 1개당 680원",
+      "reviews": 20151,
+      "fit": "160g 대용량으로 오래 데우는 마이핫 보온대 핫팩을 40개로 담은 구성이에요.",
+      "con": "단점: 40개라 수납 공간을 차지함 · 패스: 10~20개만 필요하면",
+      "link": "https://link.coupang.com/a/jM1eOr3EWq",
+      "img": "img/hotpack-myhot-bowondae-160g-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-myhot-bowondae-160g-40.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "마이핫",
+        "보온대",
+        "핫팩",
+        "160g×40"
+      ],
+      "band": "mid",
+      "search": "마이핫 보온대 160g 40개",
+      "meta": "리뷰 20,151개 · 160g×40 · 1개당 680원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "마이핫 보온대 160g 40개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1eOr3EWq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "899",
+      "productId": "143905596",
+      "itemId": "24373917947"
+    },
+    {
+      "id": "bubblewrap-ppoksuni-3layer",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
+      "brand": "뽁순이",
+      "price": 5900,
+      "priceText": "5,900원",
+      "unitPrice": "3중 단열 · 1롤",
+      "reviews": 14053,
+      "fit": "창문에 붙여 바깥 냉기를 막는 뽁순이 3중 뽁뽁이 단열에어캡 한 롤이에요.",
+      "con": "단점: 창문 크기를 재서 재단해야 함 · 패스: 시트형 단열재를 원하면",
+      "link": "https://link.coupang.com/a/jM1gRH1UrJ",
+      "img": "img/bubblewrap-ppoksuni-3layer.jpg",
+      "imgUrl": "https://harupick.github.io/img/bubblewrap-ppoksuni-3layer.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "뽁순이",
+        "뽁뽁이",
+        "단열에어캡",
+        "3중"
+      ],
+      "band": "low",
+      "search": "뽁순이 3중 뽁뽁이 단열에어캡",
+      "meta": "리뷰 14,053개 · 3중 단열 · 1롤 · 로켓배송 · 12/26 기준",
+      "imgAlt": "뽁순이 3중 뽁뽁이 단열에어캡",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1gRH1UrJ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "900",
+      "productId": "34357682",
+      "itemId": "23804515536"
+    },
+    {
+      "id": "doorseal-tamsa-home-5blade-6m-2",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "탐사 홈 5중날 투명 문풍지 6M, 2개",
+      "brand": "탐사 홈",
+      "price": 6190,
+      "priceText": "6,190원",
+      "unitPrice": "6m×2 · 1개당 3,095원",
+      "reviews": 10643,
+      "fit": "문틈으로 드는 찬 바람을 막는 탐사 홈 5중날 투명 문풍지 6m를 두 개로 담은 구성이에요.",
+      "con": "단점: 접착면이 깨끗해야 잘 붙음 · 패스: 우레탄형 문풍지를 원하면",
+      "link": "https://link.coupang.com/a/jM1hwzpQlw",
+      "img": "img/doorseal-tamsa-home-5blade-6m-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorseal-tamsa-home-5blade-6m-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "탐사 홈",
+        "문풍지",
+        "5중날",
+        "6m×2"
+      ],
+      "band": "low",
+      "search": "탐사 홈 5중날 투명 문풍지 6M 2개",
+      "meta": "리뷰 10,643개 · 6m×2 · 1개당 3,095원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "탐사 홈 5중날 투명 문풍지 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1hwzpQlw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "901",
+      "productId": "4699157334",
+      "itemId": "5915842842"
+    },
+    {
+      "id": "wallpaper-comet-silk-foam-pearlwhite",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "코멧 국내생산 쉽게붙이는 접착식 실크 단열 폼 벽지, 펄 화이트",
+      "brand": "코멧",
+      "price": 23490,
+      "priceText": "23,490원",
+      "unitPrice": "실크 폼 · 펄 화이트 · 1개",
+      "reviews": 10070,
+      "fit": "벽면에 붙여 결로와 냉기를 막는 코멧 국내 생산 접착식 실크 단열 폼 벽지 펄 화이트예요.",
+      "con": "단점: 붙일 면적을 재서 필요한 양을 확인해야 함 · 패스: 도배용 벽지를 찾는다면",
+      "link": "https://link.coupang.com/a/jM1irgVSiy",
+      "img": "img/wallpaper-comet-silk-foam-pearlwhite.jpg",
+      "imgUrl": "https://harupick.github.io/img/wallpaper-comet-silk-foam-pearlwhite.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "코멧",
+        "단열벽지",
+        "실크벽지",
+        "펄 화이트"
+      ],
+      "band": "mid",
+      "search": "코멧 접착식 실크 단열 폼 벽지 펄 화이트",
+      "meta": "리뷰 10,070개 · 실크 폼 · 펄 화이트 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "코멧 접착식 실크 단열 폼 벽지",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1irgVSiy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "902",
+      "productId": "6974256693",
+      "itemId": "24575419590"
+    },
+    {
+      "id": "humidifier-haanhee-hd700m",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기, HAAN-HD700M, 핑크 그레이",
+      "brand": "한경희생활과학",
+      "price": 26900,
+      "priceText": "26,900원",
+      "unitPrice": "HAAN-HD700M · 핑크 그레이",
+      "reviews": 4691,
+      "fit": "물멍 무드등이 함께 들어가 침실 분위기를 살려 주는 한경희생활과학 초저소음 초음파 가습기 HAAN-HD700M이에요.",
+      "con": "단점: 물통을 매일 비우고 닦아야 함 · 패스: 대용량 가습기를 원하면",
+      "link": "https://link.coupang.com/a/jM1jhdFmc8",
+      "img": "img/humidifier-haanhee-hd700m.jpg",
+      "imgUrl": "https://harupick.github.io/img/humidifier-haanhee-hd700m.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "한경희",
+        "가습기",
+        "무드등",
+        "초음파"
+      ],
+      "band": "mid",
+      "search": "한경희 초저소음 물멍 무드등 초음파 가습기 HAAN-HD700M",
+      "meta": "리뷰 4,691개 · HAAN-HD700M · 핑크 그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "한경희 물멍 무드등 초음파 가습기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1jhdFmc8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "903",
+      "productId": "8412923623",
+      "itemId": "29353715152"
+    },
+    {
+      "id": "electricblanket-perffier-carbon-single",
+      "cat": "winter",
+      "catLabel": "난방·계절가전",
+      "kind": "ad",
+      "name": "PERFFIER 고급 탄소열선 전기요 1인용/2인용 절전형 침대 전기매트 8단 정밀온도조절 자동꺼짐 타이머 과열방지 이중안전보호 세탁기 울코스 가능, 싱글(100*180cm), 그레이",
+      "brand": "PERFFIER",
+      "price": 44900,
+      "priceText": "44,900원",
+      "unitPrice": "싱글 100×180cm · 그레이",
+      "reviews": 1217,
+      "fit": "탄소열선에 8단 온도조절과 자동 꺼짐을 넣은 PERFFIER 전기요 싱글(100×180cm) 그레이예요.",
+      "con": "단점: 싱글 사이즈라 큰 침대엔 작음 · 패스: 더블을 원하면",
+      "link": "https://link.coupang.com/a/jM1kFEnMKy",
+      "img": "img/electricblanket-perffier-carbon-single.jpg",
+      "imgUrl": "https://harupick.github.io/img/electricblanket-perffier-carbon-single.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "PERFFIER",
+        "전기요",
+        "탄소열선",
+        "싱글"
+      ],
+      "band": "mid",
+      "search": "PERFFIER 탄소열선 전기요 싱글 100 180",
+      "meta": "리뷰 1,217개 · 싱글 100×180cm · 그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "PERFFIER 탄소열선 전기요 싱글",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1kFEnMKy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "904",
+      "productId": "9700558167",
+      "itemId": "29018264069"
     }
   ]
 }

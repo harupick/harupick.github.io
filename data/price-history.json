@@ -4,11 +4,12 @@
   "currency": "KRW",
   "site": "https://harupick.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-25T14:31:55+09:00",
+  "updatedAt": "2026-12-26T15:43:22+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "history": {
     "2026-12-23": {
@@ -4467,7 +4468,480 @@
       "carfilter-filterforyou-blue-cfub005": {
         "price": 5500,
         "reviews": 9588
+      },
+      "painpatch-shinshin-pap-cool-5x20": {
+        "price": 46800,
+        "reviews": 86571
+      },
+      "spotpatch-madeca-medipatch-51x6": {
+        "price": 20500,
+        "reviews": 12172
+      },
+      "dressing-medifoam-thick-3x4": {
+        "price": 20600,
+        "reviews": 11889
+      },
+      "sneakers-lemouton-mate-merino": {
+        "price": 111900,
+        "reviews": 27249
+      },
+      "battery-duracell-d-2x20": {
+        "price": 97680,
+        "reviews": 19547
+      },
+      "multitapbox-marketplan-woodwhite-10": {
+        "price": 40370,
+        "reviews": 8714
+      },
+      "steamer-philips-travel-sth3010": {
+        "price": 38710,
+        "reviews": 3876
+      },
+      "protein-shake-cellox-lactofree-72": {
+        "price": 75810,
+        "reviews": 2352
+      },
+      "sneakers-lecaf-torino-le4r001": {
+        "price": 31900,
+        "reviews": 1975
+      },
+      "dishsoap-pigeonpure-grapefruit-12l-2": {
+        "price": 4670,
+        "reviews": 10683
+      },
+      "bathroomcleaner-pigeon-muttae-500x4": {
+        "price": 10900,
+        "reviews": 22609
+      },
+      "pen-jetstream-3color-sxe3-6": {
+        "price": 21130,
+        "reviews": 5015
+      },
+      "clearfile-maidas-index-a4-100": {
+        "price": 5610,
+        "reviews": 1535
+      },
+      "marker-monami-namepen-fine-black-60": {
+        "price": 30190,
+        "reviews": 17710
+      },
+      "clip-hwashin-double-large-10set": {
+        "price": 35900,
+        "reviews": 2893
+      },
+      "pencil-staedtler-925-25-07": {
+        "price": 9900,
+        "reviews": 2394
+      },
+      "showerfilter-puresum-perfume-lavender-4": {
+        "price": 45000,
+        "reviews": 2451
+      },
+      "softener-pigeon-violetgarden-23l-2": {
+        "price": 7200,
+        "reviews": 19271
+      },
+      "bleach-shisler-oxygen-liquid-2l-2": {
+        "price": 12500,
+        "reviews": 15234
+      },
+      "softener-downy-deodor-lemongrass-26l": {
+        "price": 13170,
+        "reviews": 40426
+      },
+      "mattresscover-bodrae-cotton": {
+        "price": 17760,
+        "reviews": 11682
+      },
+      "sunvisor-gmg-motors-stonic": {
+        "price": 10510,
+        "reviews": 2576
+      },
+      "dogfood-anf-sixfree-indoor-9kg": {
+        "price": 80940,
+        "reviews": 32662
+      },
+      "catcan-dongwon-newtro-pojjatun-96": {
+        "price": 82440,
+        "reviews": 8375
+      },
+      "speaker-creative-pebble2-mf1680": {
+        "price": 18900,
+        "reviews": 5742
+      },
+      "lanadapter-nextu-next2200gu3": {
+        "price": 9600,
+        "reviews": 1509
+      },
+      "cleanser-roundlab-dokdo-200x15": {
+        "price": 175200,
+        "reviews": 38733
+      },
+      "cleaner-homestar-bleach-floralpine-750x6": {
+        "price": 14040,
+        "reviews": 69813
+      },
+      "softener-pigeon-deodor-oceanfresh-6l": {
+        "price": 20150,
+        "reviews": 28046
+      },
+      "bottlecleaner-bnb-foam-550x12": {
+        "price": 53100,
+        "reviews": 17432
+      }
+    },
+    "2026-01-18": {
+      "clog-crocs-bayaband-navy-205089": {
+        "price": 34950,
+        "reviews": 17540
+      }
+    },
+    "2026-09-11": {
+      "sneakers-fila-oakmont-tr-1jm00801e": {
+        "price": 51480,
+        "reviews": 22181
+      }
+    },
+    "2026-09-16": {
+      "sneakers-snrd-running-sn192": {
+        "price": 18900,
+        "reviews": 19373
+      }
+    },
+    "2026-09-18": {
+      "socks-sakpiens-golgi-mid-8": {
+        "price": 12900,
+        "reviews": 18751
+      }
+    },
+    "2026-09-19": {
+      "shoes-kitchenwaterproof-ab01": {
+        "price": 9010,
+        "reviews": 24604
+      }
+    },
+    "2026-10-29": {
+      "softener-sharpflower-cotton-babypowder-31l-6": {
+        "price": 24650,
+        "reviews": 15051
+      }
+    },
+    "2026-11-06": {
+      "dishsoap-naturepong-steamwash4x-refill-lemon-1l-10": {
+        "price": 47500,
+        "reviews": 5492
+      }
+    },
+    "2026-11-20": {
+      "softener-sharpflower-herbbouquet-lotus-55l-4": {
+        "price": 57800,
+        "reviews": 15138
+      }
+    },
+    "2026-12-01": {
+      "oppbag-hyerimbongtu-400": {
+        "price": 5170,
+        "reviews": 3335
+      }
+    },
+    "2026-12-02": {
+      "yogashirt-nokjok-amber-short": {
+        "price": 11900,
+        "reviews": 1531
+      }
+    },
+    "2026-12-04": {
+      "pillowcover-aftersix-band-pigment": {
+        "price": 15920,
+        "reviews": 6522
+      }
+    },
+    "2026-12-05": {
+      "usbhub-boco-4port-qg220": {
+        "price": 20900,
+        "reviews": 1257
+      }
+    },
+    "2026-12-12": {
+      "socks-nike-crew-sx7664-3": {
+        "price": 17200,
+        "reviews": 27930
+      },
+      "capsule-illy-decaf-18": {
+        "price": 10220,
+        "reviews": 13037
+      }
+    },
+    "2026-12-13": {
+      "carfilter-bullsone-carbon-8-2": {
+        "price": 38820,
+        "reviews": 6319
+      }
+    },
+    "2026-12-14": {
+      "floorpad-3m-scotch-sp845-6": {
+        "price": 31320,
+        "reviews": 2392
+      },
+      "serum-dano-aqua-500x4": {
+        "price": 78200,
+        "reviews": 12187
+      }
+    },
+    "2026-12-15": {
+      "tirecoat-bullsone-deep-600x3": {
+        "price": 11200,
+        "reviews": 2702
+      },
+      "floss-sistema-sponge-40m-30": {
+        "price": 49700,
+        "reviews": 22851
+      }
+    },
+    "2026-12-17": {
+      "label-bluemato-rect2-f-50": {
+        "price": 35200,
+        "reviews": 1200
+      }
+    },
+    "2026-12-18": {
+      "insole-sowave-arch-cushion": {
+        "price": 9800,
+        "reviews": 37287
+      },
+      "jerrycan-toolid-khaki-20l": {
+        "price": 22900,
+        "reviews": 1635
+      },
+      "catgum-harim-bobiyak-yanggaeng": {
+        "price": 10800,
+        "reviews": 5997
+      }
+    },
+    "2026-12-19": {
+      "socks-mizuno-play-cushion-10": {
+        "price": 31500,
+        "reviews": 11897
+      },
+      "carmat-maetun-coil-sportage-nq5": {
+        "price": 13410,
+        "reviews": 1738
+      }
+    },
+    "2026-12-20": {
+      "battery-panasonic-aaa-8x50": {
+        "price": 165500,
+        "reviews": 12001
+      }
+    },
+    "2026-12-21": {
+      "duvetinsert-amante-seasonal-white": {
+        "price": 28420,
+        "reviews": 2165
+      }
+    },
+    "2026-12-26": {
+      "heatpad-zispa-cozy-sjh610z1l2": {
+        "price": 37800,
+        "reviews": 3444
+      },
+      "hotpack-chungseong-large-160g-30": {
+        "price": 15810,
+        "reviews": 21643
+      },
+      "hotpack-myhot-bowondae-160g-40": {
+        "price": 27200,
+        "reviews": 20151
+      },
+      "bubblewrap-ppoksuni-3layer": {
+        "price": 5900,
+        "reviews": 14053
+      },
+      "doorseal-tamsa-home-5blade-6m-2": {
+        "price": 6190,
+        "reviews": 10643
+      },
+      "wallpaper-comet-silk-foam-pearlwhite": {
+        "price": 23490,
+        "reviews": 10070
+      },
+      "humidifier-haanhee-hd700m": {
+        "price": 26900,
+        "reviews": 4691
+      },
+      "electricblanket-perffier-carbon-single": {
+        "price": 44900,
+        "reviews": 1217
+      },
+      "ricecooker-cuckoo-egg-6-cr0675fw": {
+        "price": 64900,
+        "reviews": 22164
+      },
+      "ricecooker-cuchen-brain-ih-6": {
+        "price": 162820,
+        "reviews": 3627
+      },
+      "multitap-hyundai-server-4-hdsval-gn43t": {
+        "price": 34760,
+        "reviews": 7896
+      },
+      "multitap-beongae-3-switch-5m": {
+        "price": 19660,
+        "reviews": 45537
+      },
+      "badminton-smash-carbon-68g-6": {
+        "price": 190500,
+        "reviews": 2946
+      },
+      "dishwashercapsule-naturepong-steamwash-30x2": {
+        "price": 19700,
+        "reviews": 3622
+      },
+      "bathroomcleaner-homestar-pinkpower-750x3": {
+        "price": 16780,
+        "reviews": 25828
+      },
+      "dishsoap-safe-mineral-refill-1l-3": {
+        "price": 14280,
+        "reviews": 19033
+      },
+      "draincleaner-homestar-foam-120x3": {
+        "price": 10390,
+        "reviews": 5638
+      },
+      "coloredpencil-dongapms-72": {
+        "price": 19040,
+        "reviews": 2275
+      },
+      "coloredpencil-pororo-sharp-24-2": {
+        "price": 11750,
+        "reviews": 3864
+      },
+      "footrest-duoback-easyfoot-2step": {
+        "price": 41300,
+        "reviews": 1247
+      },
+      "labelprinter-bauato-sticopop": {
+        "price": 32000,
+        "reviews": 1983
+      },
+      "booklight-iriver-clip-icl100": {
+        "price": 8730,
+        "reviews": 1094
+      },
+      "paper-hansolcopy-a4-80g-5000": {
+        "price": 37810,
+        "reviews": 5208
+      },
+      "calculator-casio-mx120b": {
+        "price": 10100,
+        "reviews": 1567
+      },
+      "gloves-rubberlab-wrist-gray-l-75": {
+        "price": 157000,
+        "reviews": 42405
+      },
+      "lenssolution-renu-fresh-500x6": {
+        "price": 27530,
+        "reviews": 97988
+      },
+      "towel-habiti-daily-150g-green-10": {
+        "price": 18900,
+        "reviews": 4458
+      },
+      "detergent-pigeon-moracella-indoor-23l": {
+        "price": 15900,
+        "reviews": 19855
+      },
+      "detergent-beat-dustmite-drum-3l-4": {
+        "price": 31500,
+        "reviews": 37999
+      },
+      "heatseat-dinus-star-2p-navy": {
+        "price": 25900,
+        "reviews": 9535
+      },
+      "duvetcover-bountiful-hotel-pink": {
+        "price": 38310,
+        "reviews": 2874
+      },
+      "duvet-matilla-dessert": {
+        "price": 34910,
+        "reviews": 5472
+      },
+      "dogtreat-daengdaengstar-dental-300x2": {
+        "price": 8600,
+        "reviews": 8971
+      },
+      "cattreat-goodbalance-hairball-12g-2": {
+        "price": 23600,
+        "reviews": 7300
+      },
+      "earbuds-boace-open-ear-m75": {
+        "price": 15800,
+        "reviews": 1685
+      },
+      "foamcleanser-pulmedison-deepred-510x30": {
+        "price": 213000,
+        "reviews": 19055
+      },
+      "shampoo-koondal-honey-macadamia-500x25": {
+        "price": 176750,
+        "reviews": 12537
+      },
+      "handsoup-ikekkeut-lemon-45l-2": {
+        "price": 47320,
+        "reviews": 15052
+      },
+      "capsule-starbucks-colombia-dolce-12x5": {
+        "price": 39520,
+        "reviews": 13390
+      },
+      "babysteamer-pugi-multi-set": {
+        "price": 23610,
+        "reviews": 12657
+      },
+      "coffeemachine-dolce-genios-starbucks": {
+        "price": 107000,
+        "reviews": 5744
+      },
+      "kettle-cuckoo-steel-ckc170tw": {
+        "price": 40900,
+        "reviews": 2028
+      },
+      "sodiumpercarbonate-crio-1kg-6": {
+        "price": 33000,
+        "reviews": 3355
+      },
+      "capsule-shisler-ultraactive-lily-100x2": {
+        "price": 16900,
+        "reviews": 11765
+      },
+      "detergent-acts-powergel-floral-14l": {
+        "price": 27190,
+        "reviews": 35451
+      },
+      "battery-duracell-cr2032-4": {
+        "price": 4400,
+        "reviews": 34293
+      },
+      "cleaner-homestar-bleach-herbalcitrus-750x4": {
+        "price": 10390,
+        "reviews": 15708
+      },
+      "dishsoap-method-lemonmint-1l-3": {
+        "price": 15340,
+        "reviews": 8860
+      },
+      "drainsinkcleaner-apis-sinkclean-15g-20": {
+        "price": 8820,
+        "reviews": 5513
+      },
+      "sodiumpercarbonate-tamsa-bucket-5kg-4": {
+        "price": 42390,
+        "reviews": 3640
       }
     }
-  }
+  },
+  "note": "v26.3(2026-12-26): 실제 관측일(priceObserved.asOf) 기준 적재 — 12/26 스냅샷은 12/26 관측 신규 50종만, 12/25 스냅샷은 기존 893종 유지 + 12/25 관측 신규 30종 append. 기록 기간(12/23~) 이전 관측 27종은 해당 관측일 키에만 기록(dates 미포함). 날짜만 바꾼 가짜 스냅샷 없음."
 }

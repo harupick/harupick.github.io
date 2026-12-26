@@ -400,11 +400,11 @@
     // 홈 모드(선반 숨김)에서는 IO 가 안 뜨므로 오늘의 맞대결 카테고리만 먼저 받고, 나머지는 유휴 시간에 채운다
     if(typeof isHomeMode === "function" && isHomeMode()){
       try {
-        if(typeof HERO_PAIRS !== "undefined" && typeof kstToday === "function" && META.pcat){
+        if(typeof HERO_PAIRS !== "undefined" && typeof kstToday === "function"){
           var pinfo = kstToday(), pn = HERO_PAIRS.length;
           if(pn){
             var tp = HERO_PAIRS[((pinfo.dayNum % pn) + pn) % pn];
-            [tp.a, tp.b].forEach(function(id){ var pc = META.pcat[id]; if(pc) ensureShelf(pc); });
+            [tp.a, tp.b].forEach(function(id){ var pc = IDCAT[id]; if(pc) ensureShelf(pc); });
           }
         }
       } catch(err){}

@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 28
+    "count": 32
   },
-  "count": 28,
+  "count": 32,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -45,7 +45,11 @@
     "sleepband-withsleep-40-n01-5",
     "dressing-medifoam-liquid-3",
     "spotpatch-acnes-perfect-120x4",
-    "toothbrush-philips-sonicare-3100-hx4039"
+    "toothbrush-philips-sonicare-3100-hx4039",
+    "painpatch-shinshin-pap-cool-5x20",
+    "spotpatch-madeca-medipatch-51x6",
+    "dressing-medifoam-thick-3x4",
+    "heatpad-zispa-cozy-sjh610z1l2"
   ],
   "items": [
     {
@@ -1674,6 +1678,255 @@
       "productId": "6136644207",
       "itemId": "27677699655",
       "code": "823"
+    },
+    {
+      "id": "painpatch-shinshin-pap-cool-5x20",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "신신제약 신신파프 쿨 파스, 5개입, 20개",
+      "brand": "신신제약",
+      "price": 46800,
+      "priceText": "46,800원",
+      "unitPrice": "5개입×20 · 1개당 468원",
+      "reviews": 86571,
+      "fit": "뻐근한 어깨와 허리에 붙여 시원하게 진정시키는 신신제약 신신파프 쿨 파스를 5개입 20봉으로 담은 구성이에요.",
+      "con": "단점: 100매 대용량이라 보관 공간이 필요 · 패스: 몇 장만 필요하면",
+      "link": "https://link.coupang.com/a/jM07WgxL1U",
+      "img": "img/painpatch-shinshin-pap-cool-5x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/painpatch-shinshin-pap-cool-5x20.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "신신제약",
+        "신신파프",
+        "쿨파스",
+        "5개입×20"
+      ],
+      "band": "mid",
+      "search": "신신제약 신신파프 쿨파스 5개입 20개",
+      "meta": "리뷰 86,571개 · 5개입×20 · 1개당 468원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "신신제약 신신파프 쿨 파스 20봉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM07WgxL1U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "894",
+      "productId": "129851186",
+      "itemId": "18173929028"
+    },
+    {
+      "id": "spotpatch-madeca-medipatch-51x6",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "마데카메디패치 스팟패치, 6개, 51개입",
+      "brand": "마데카메디패치",
+      "price": 20500,
+      "priceText": "20,500원",
+      "unitPrice": "51개입×6 · 1개당 67원",
+      "reviews": 12172,
+      "fit": "트러블 부위에 붙여 흔적을 가려 주는 마데카메디패치 스팟패치를 51개입 여섯 팩으로 담은 구성이에요.",
+      "con": "단점: 6팩 306개라 마르지 않게 보관해야 함 · 패스: 한 팩만 쓰려면",
+      "link": "https://link.coupang.com/a/jM09BY1MmO",
+      "img": "img/spotpatch-madeca-medipatch-51x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/spotpatch-madeca-medipatch-51x6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "마데카",
+        "스팟패치",
+        "51개입×6",
+        "트러블케어"
+      ],
+      "band": "mid",
+      "search": "마데카메디패치 스팟패치 51개입 6개",
+      "meta": "리뷰 12,172개 · 51개입×6 · 1개당 67원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "마데카메디패치 스팟패치 6팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM09BY1MmO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "895",
+      "productId": "4570544108",
+      "itemId": "27153277552"
+    },
+    {
+      "id": "dressing-medifoam-thick-3x4",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "메디폼 도톰한 습윤드레싱 3매입, 4개",
+      "brand": "메디폼",
+      "price": 20600,
+      "priceText": "20,600원",
+      "unitPrice": "3매입×4 · 1개당 5,150원",
+      "reviews": 11889,
+      "fit": "상처를 촉촉하게 덮어 보호하는 메디폼 도톰한 습윤드레싱 3매입을 네 팩으로 담은 구성이에요.",
+      "con": "단점: 상처 크기에 맞게 재단해야 함 · 패스: 밴드형을 원하면",
+      "link": "https://link.coupang.com/a/jM1awjs87g",
+      "img": "img/dressing-medifoam-thick-3x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/dressing-medifoam-thick-3x4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "메디폼",
+        "습윤드레싱",
+        "3매입×4",
+        "상처보호"
+      ],
+      "band": "mid",
+      "search": "메디폼 도톰한 습윤드레싱 3매입 4개",
+      "meta": "리뷰 11,889개 · 3매입×4 · 1개당 5,150원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "메디폼 도톰한 습윤드레싱 4팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1awjs87g",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "896",
+      "productId": "7417770854",
+      "itemId": "18038379329"
+    },
+    {
+      "id": "heatpad-zispa-cozy-sjh610z1l2",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "제스파 코지 전기 온열 찜질기, SJH610Z1L2, 그린",
+      "brand": "제스파",
+      "price": 37800,
+      "priceText": "37,800원",
+      "unitPrice": "SJH610Z1L2 · 그린 · 1개",
+      "reviews": 3444,
+      "fit": "집에서 허리나 배를 따뜻하게 데우는 제스파 코지 전기 온열 찜질기 그린 색상이에요.",
+      "con": "단점: 전원에 연결해 써야 함 · 패스: 무선 찜질기를 원하면",
+      "link": "https://link.coupang.com/a/jM1cbtBGIm",
+      "img": "img/heatpad-zispa-cozy-sjh610z1l2.jpg",
+      "imgUrl": "https://harupick.github.io/img/heatpad-zispa-cozy-sjh610z1l2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "제스파",
+        "온열찜질기",
+        "전기찜질기",
+        "그린"
+      ],
+      "band": "mid",
+      "search": "제스파 코지 전기 온열 찜질기 SJH610Z1L2",
+      "meta": "리뷰 3,444개 · SJH610Z1L2 · 그린 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "제스파 코지 전기 온열 찜질기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1cbtBGIm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "897",
+      "productId": "5623849873",
+      "itemId": "357234553"
     }
   ]
 }

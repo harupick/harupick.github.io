@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "daily",
     "label": "생필품·세제·화장지",
@@ -14,9 +14,9 @@
       "보관 공간 — 세제 2.5L×4개(10L), 화장지 30롤 대용량의 보관 부피 고려.",
       "소량 구매와 비교 — 휴대용·낱개 구매가 더 나은 상황인지 확인."
     ],
-    "count": 51
+    "count": 61
   },
-  "count": 51,
+  "count": 61,
   "order": [
     "wipes-magicbright",
     "detergent-touch",
@@ -68,7 +68,17 @@
     "woolwash-woolshampoo-original-3l-2",
     "softener-pigeon-regular-yellowmimosa-refill-4",
     "detergent-atosafe-dustmite-25l-4",
-    "softener-snuggle-huggablecotton-4l"
+    "softener-snuggle-huggablecotton-4l",
+    "detergent-pigeon-moracella-indoor-23l",
+    "softener-pigeon-violetgarden-23l-2",
+    "bleach-shisler-oxygen-liquid-2l-2",
+    "softener-downy-deodor-lemongrass-26l",
+    "detergent-beat-dustmite-drum-3l-4",
+    "capsule-shisler-ultraactive-lily-100x2",
+    "detergent-acts-powergel-floral-14l",
+    "softener-pigeon-deodor-oceanfresh-6l",
+    "softener-sharpflower-herbbouquet-lotus-55l-4",
+    "softener-sharpflower-cotton-babypowder-31l-6"
   ],
   "items": [
     {
@@ -3083,6 +3093,633 @@
       "productId": "1703093047",
       "itemId": "2898314993",
       "code": "862"
+    },
+    {
+      "id": "detergent-pigeon-moracella-indoor-23l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+      "brand": "피지",
+      "price": 15900,
+      "priceText": "15,900원",
+      "unitPrice": "2.3L · 100ml당 691원",
+      "reviews": 19855,
+      "fit": "실내에서 말려도 빨래 쉰내를 잡아 주는 피지 모락셀라 세탁세제 코튼향 리필 2.3L예요.",
+      "con": "단점: 리필형이라 빈 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM1428vhXU",
+      "img": "img/detergent-pigeon-moracella-indoor-23l.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-pigeon-moracella-indoor-23l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피지",
+        "모락셀라",
+        "실내건조",
+        "리필"
+      ],
+      "band": "low",
+      "search": "피지 모락셀라 실내건조 세탁세제 코튼향 리필 2.3L",
+      "meta": "리뷰 19,855개 · 2.3L · 100ml당 691원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피지 모락셀라 실내건조 세탁세제 리필",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1428vhXU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "948",
+      "productId": "8542806480",
+      "itemId": "24734972615"
+    },
+    {
+      "id": "softener-pigeon-violetgarden-23l-2",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필, 2.3L, 2개",
+      "brand": "피죤",
+      "price": 7200,
+      "priceText": "7,200원",
+      "unitPrice": "2.3L×2 · 100ml당 157원",
+      "reviews": 19271,
+      "fit": "바이올렛 가든 향으로 냄새를 잡아 주는 피죤 강력탈취 섬유유연제 리필 2.3L 두 개 구성이에요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM15tTcp0m",
+      "img": "img/softener-pigeon-violetgarden-23l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-violetgarden-23l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤",
+        "섬유유연제",
+        "바이올렛가든",
+        "리필"
+      ],
+      "band": "low",
+      "search": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필 2.3L 2개",
+      "meta": "리뷰 19,271개 · 2.3L×2 · 100ml당 157원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM15tTcp0m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "949",
+      "productId": "9334798614",
+      "itemId": "19291932074"
+    },
+    {
+      "id": "bleach-shisler-oxygen-liquid-2l-2",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "쉬슬러 산소 액체형 표백제, 2L, 1개입, 2개",
+      "brand": "쉬슬러",
+      "price": 12500,
+      "priceText": "12,500원",
+      "unitPrice": "2L×2 · 100ml당 313원",
+      "reviews": 15234,
+      "fit": "흰 옷과 얼룩을 산소 작용으로 지우는 쉬슬러 산소 액체형 표백제 2L 두 개 구성이에요.",
+      "con": "단점: 2L 두 통이라 보관 공간이 필요 · 패스: 한 통만 원하면",
+      "link": "https://link.coupang.com/a/jM16hfnxtc",
+      "img": "img/bleach-shisler-oxygen-liquid-2l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-shisler-oxygen-liquid-2l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쉬슬러",
+        "표백제",
+        "산소계",
+        "2L×2"
+      ],
+      "band": "low",
+      "search": "쉬슬러 산소 액체형 표백제 2L 2개",
+      "meta": "리뷰 15,234개 · 2L×2 · 100ml당 313원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쉬슬러 산소 액체형 표백제 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM16hfnxtc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "950",
+      "productId": "48600359",
+      "itemId": "171809567"
+    },
+    {
+      "id": "softener-downy-deodor-lemongrass-26l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "다우니 탈취파워 고농축 섬유유연제 레몬그라스와 라일락 리필, 2.6L, 1개",
+      "brand": "다우니",
+      "price": 13170,
+      "priceText": "13,170원",
+      "unitPrice": "2.6L · 100ml당 507원",
+      "reviews": 40426,
+      "fit": "레몬그라스와 라일락 향으로 냄새를 잡는 다우니 탈취파워 고농축 섬유유연제 리필 2.6L예요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM17gjRTs4",
+      "img": "img/softener-downy-deodor-lemongrass-26l.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy-deodor-lemongrass-26l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "다우니",
+        "탈취파워",
+        "섬유유연제",
+        "리필"
+      ],
+      "band": "low",
+      "search": "다우니 탈취파워 고농축 섬유유연제 레몬그라스 리필 2.6L",
+      "meta": "리뷰 40,426개 · 2.6L · 100ml당 507원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "다우니 탈취파워 섬유유연제 리필 2.6L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM17gjRTs4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "951",
+      "productId": "6851224056",
+      "itemId": "16321763547"
+    },
+    {
+      "id": "detergent-beat-dustmite-drum-3l-4",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "비트 진드기 액체세제 드럼용 본품, 3L, 1개입, 4개",
+      "brand": "비트",
+      "price": 31500,
+      "priceText": "31,500원",
+      "unitPrice": "3L×4 · 100ml당 263원",
+      "reviews": 37999,
+      "fit": "집먼지 진드기 제거를 내세운 비트 액체세제 드럼용 본품 3L를 4개로 담은 구성이에요.",
+      "con": "단점: 드럼 세탁기 전용이라 통돌이엔 맞지 않음 · 패스: 통돌이용을 원하면",
+      "link": "https://link.coupang.com/a/jM179zNhuu",
+      "img": "img/detergent-beat-dustmite-drum-3l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-beat-dustmite-drum-3l-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "비트",
+        "액체세제",
+        "드럼용",
+        "3L×4"
+      ],
+      "band": "mid",
+      "search": "비트 진드기 액체세제 드럼용 3L 4개",
+      "meta": "리뷰 37,999개 · 3L×4 · 100ml당 263원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "비트 진드기 액체세제 드럼용 4통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM179zNhuu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "952",
+      "productId": "159696",
+      "itemId": "20609129385"
+    },
+    {
+      "id": "capsule-shisler-ultraactive-lily-100x2",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "쉬슬러 울트라 액티브 초고농축 캡슐세제 릴리향, 100개입, 2개",
+      "brand": "쉬슬러",
+      "price": 16900,
+      "priceText": "16,900원",
+      "unitPrice": "100개입×2 · 1개입당 85원",
+      "reviews": 11765,
+      "fit": "한 통에 한 알씩 넣어 쓰는 쉬슬러 울트라 액티브 초고농축 캡슐세제 릴리향 100개입 두 통 구성이에요.",
+      "con": "단점: 200개입 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM2C52EbFQ",
+      "img": "img/capsule-shisler-ultraactive-lily-100x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-shisler-ultraactive-lily-100x2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쉬슬러",
+        "캡슐세제",
+        "릴리향",
+        "100개입"
+      ],
+      "band": "low",
+      "search": "쉬슬러 울트라 액티브 캡슐세제 릴리향 100개입 2개",
+      "meta": "리뷰 11,765개 · 100개입×2 · 1개입당 85원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쉬슬러 울트라 액티브 캡슐세제 100개입 2통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2C52EbFQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "987",
+      "productId": "9116099134",
+      "itemId": "26820347221"
+    },
+    {
+      "id": "detergent-acts-powergel-floral-14l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "액츠 파워젤 액상세제 플로럴향 본품, 14L, 1개입, 1개",
+      "brand": "액츠",
+      "price": 27190,
+      "priceText": "27,190원",
+      "unitPrice": "14L · 100ml당 194원",
+      "reviews": 35451,
+      "fit": "빨래를 한 번에 대용량으로 돌리는 액츠 파워젤 액상세제 플로럴향 본품 14L 한 통이에요.",
+      "con": "단점: 14L 통이라 옮기고 보관하기 부담 · 패스: 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jM3fn6bpXU",
+      "img": "img/detergent-acts-powergel-floral-14l.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-acts-powergel-floral-14l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "액츠",
+        "액상세제",
+        "플로럴향",
+        "14L"
+      ],
+      "band": "mid",
+      "search": "액츠 파워젤 액상세제 플로럴향 14L",
+      "meta": "리뷰 35,451개 · 14L · 100ml당 194원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "액츠 파워젤 액상세제 플로럴향 14L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3fn6bpXU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "989",
+      "productId": "4898878822",
+      "itemId": "19657294862"
+    },
+    {
+      "id": "softener-pigeon-deodor-oceanfresh-6l",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "피죤 고농축 강력탈취 오리지널 섬유유연제 오션 후레쉬향 본품, 6L, 1개",
+      "brand": "피죤",
+      "price": 20150,
+      "priceText": "20,150원",
+      "unitPrice": "6L · 100ml당 336원",
+      "reviews": 28046,
+      "fit": "오션 후레쉬향으로 냄새를 잡아 주는 피죤 고농축 강력탈취 섬유유연제 오리지널 본품 6L 한 통이에요.",
+      "con": "단점: 6L 통이라 옮기고 보관하기 부담 · 패스: 리필 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jM3jep16Jw",
+      "img": "img/softener-pigeon-deodor-oceanfresh-6l.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-deodor-oceanfresh-6l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤",
+        "섬유유연제",
+        "오션후레쉬",
+        "6L"
+      ],
+      "band": "mid",
+      "search": "피죤 고농축 강력탈취 섬유유연제 오션 후레쉬향 6L",
+      "meta": "리뷰 28,046개 · 6L · 100ml당 336원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤 고농축 강력탈취 섬유유연제 오션 후레쉬향 6L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3jep16Jw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "991",
+      "productId": "8090467307",
+      "itemId": "22848096707"
+    },
+    {
+      "id": "softener-sharpflower-herbbouquet-lotus-55l-4",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "샤프란꽃담초 허브부케가르니 섬유유연제 연꽃 앤 유칼립투스 본품, 5.5L, 4개",
+      "brand": "샤프란",
+      "price": 57800,
+      "priceText": "57,800원",
+      "unitPrice": "5.5L×4 · 100ml당 263원",
+      "reviews": 15138,
+      "fit": "연꽃과 유칼립투스 향이 은은하게 남는 샤프란꽃담초 허브부케가르니 섬유유연제 본품 5.5L를 4개로 담은 구성이에요.",
+      "con": "단점: 5.5L 네 통이라 보관 공간이 큼 · 패스: 한 통만 쓰려면",
+      "link": "https://link.coupang.com/a/jM3nUYzwQK",
+      "img": "img/softener-sharpflower-herbbouquet-lotus-55l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-sharpflower-herbbouquet-lotus-55l-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "샤프란",
+        "꽃담초",
+        "섬유유연제",
+        "5.5L×4"
+      ],
+      "band": "mid",
+      "search": "샤프란꽃담초 허브부케가르니 섬유유연제 연꽃 앤 유칼립투스 5.5L 4개",
+      "meta": "리뷰 15,138개 · 5.5L×4 · 100ml당 263원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "샤프란꽃담초 허브부케가르니 섬유유연제 5.5L 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3nUYzwQK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "995",
+      "productId": "1708593575",
+      "itemId": "18290842913"
+    },
+    {
+      "id": "softener-sharpflower-cotton-babypowder-31l-6",
+      "cat": "daily",
+      "catLabel": "생필품·세제·화장지",
+      "kind": "ad",
+      "name": "샤프란 섬유유연제 코튼 베이비파우더 본품, 3.1L, 6개",
+      "brand": "샤프란",
+      "price": 24650,
+      "priceText": "24,650원",
+      "unitPrice": "3.1L×6 · 100ml당 133원",
+      "reviews": 15051,
+      "fit": "코튼 베이비파우더 향이 은은하게 남는 샤프란 섬유유연제 본품 3.1L를 6개로 담은 구성이에요.",
+      "con": "단점: 6개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "link": "https://link.coupang.com/a/jM3phC0FTE",
+      "img": "img/softener-sharpflower-cotton-babypowder-31l-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-sharpflower-cotton-babypowder-31l-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "샤프란",
+        "섬유유연제",
+        "베이비파우더",
+        "3.1L×6"
+      ],
+      "band": "mid",
+      "search": "샤프란 섬유유연제 코튼 베이비파우더 3.1L 6개",
+      "meta": "리뷰 15,051개 · 3.1L×6 · 100ml당 133원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "샤프란 섬유유연제 코튼 베이비파우더 3.1L 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3phC0FTE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "996",
+      "productId": "8049883644",
+      "itemId": "21296978291"
     }
   ]
 }

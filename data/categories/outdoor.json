@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": {
     "id": "outdoor",
     "label": "차량·캠핑·아웃도어",
@@ -14,9 +14,9 @@
       "용도 — 감성 조명 소형 랜턴인지, 대형·장시간 주광이 필요한지.",
       "출력 — 차량 충전기는 51W 듀얼포트 PPS·PD 3.0 지원 여부."
     ],
-    "count": 53
+    "count": 58
   },
-  "count": 53,
+  "count": 58,
   "order": [
     "lantern-kometh",
     "charger-sinjimoru",
@@ -70,7 +70,12 @@
     "wiper-daboni-hybrid-2p",
     "glasscoating-glossbro-rainshield-4",
     "antifreeze-bullsone-ready-1l-15",
-    "carfilter-filterforyou-blue-cfub005"
+    "carfilter-filterforyou-blue-cfub005",
+    "carfilter-bullsone-carbon-8-2",
+    "tirecoat-bullsone-deep-600x3",
+    "jerrycan-toolid-khaki-20l",
+    "sunvisor-gmg-motors-stonic",
+    "carmat-maetun-coil-sportage-nq5"
   ],
   "items": [
     {
@@ -3135,6 +3140,316 @@
       "productId": "8350706623",
       "itemId": "21495503154",
       "code": "893"
+    },
+    {
+      "id": "carfilter-bullsone-carbon-8-2",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "불스원 활성탄 에어컨 필터 2p, 8번, 2개",
+      "brand": "불스원",
+      "price": 38820,
+      "priceText": "38,820원",
+      "unitPrice": "8번 · 2p×2 · 1개당 19,410원",
+      "reviews": 6319,
+      "fit": "차량 에어컨 바람의 냄새를 잡아 주는 불스원 활성탄 에어컨 필터 8번 두 세트예요.",
+      "con": "단점: 차종·연식에 맞는 필터 번호를 확인해야 함 · 패스: 다른 호환 번호를 원하면",
+      "link": "https://link.coupang.com/a/jM2dNhBwYu",
+      "img": "img/carfilter-bullsone-carbon-8-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/carfilter-bullsone-carbon-8-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "불스원",
+        "에어컨필터",
+        "활성탄",
+        "8번"
+      ],
+      "band": "mid",
+      "search": "불스원 활성탄 에어컨 필터 8번 2개",
+      "meta": "리뷰 6,319개 · 8번 · 2p×2 · 1개당 19,410원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "불스원 활성탄 에어컨 필터 2p 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2dNhBwYu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "code": "959",
+      "productId": "7749076910",
+      "itemId": "29199055086"
+    },
+    {
+      "id": "tirecoat-bullsone-deep-600x3",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "불스원 발수코팅 딥 타이어 코팅제, 600ml, 3개",
+      "brand": "불스원",
+      "price": 11200,
+      "priceText": "11,200원",
+      "unitPrice": "600ml×3 · 100ml당 622원",
+      "reviews": 2702,
+      "fit": "타이어에 광택과 발수 코팅을 입히는 불스원 딥 타이어 코팅제 600ml 세 개 구성이에요.",
+      "con": "단점: 바르는 작업이 번거로움 · 패스: 세차장 디테일링을 맡기려면",
+      "link": "https://link.coupang.com/a/jM2fjJcFfo",
+      "img": "img/tirecoat-bullsone-deep-600x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/tirecoat-bullsone-deep-600x3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "불스원",
+        "타이어코팅제",
+        "발수코팅",
+        "600ml×3"
+      ],
+      "band": "low",
+      "search": "불스원 발수코팅 딥 타이어 코팅제 600ml 3개",
+      "meta": "리뷰 2,702개 · 600ml×3 · 100ml당 622원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "불스원 딥 타이어 코팅제 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2fjJcFfo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "code": "960",
+      "productId": "7842428889",
+      "itemId": "29197644520"
+    },
+    {
+      "id": "jerrycan-toolid-khaki-20l",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "툴리드 제리캔 기름통 캠핑 등유통 휘발유 석유 연료통, 카키20L, 1개, 카키",
+      "brand": "툴리드",
+      "price": 22900,
+      "priceText": "22,900원",
+      "unitPrice": "20L · 카키 · 1개",
+      "reviews": 1635,
+      "fit": "캠핑 난로와 차량 연료를 담아 두는 툴리드 제리캔 20L 카키 색상이에요.",
+      "con": "단점: 기름이 들어가는 통이라 보관 장소를 확인해야 함 · 패스: 소용량 연료통을 원하면",
+      "link": "https://link.coupang.com/a/jM2fPgp02u",
+      "img": "img/jerrycan-toolid-khaki-20l.jpg",
+      "imgUrl": "https://harupick.github.io/img/jerrycan-toolid-khaki-20l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "툴리드",
+        "제리캔",
+        "기름통",
+        "20L"
+      ],
+      "band": "mid",
+      "search": "툴리드 제리캔 기름통 20L 카키",
+      "meta": "리뷰 1,635개 · 20L · 카키 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "툴리드 제리캔 20L 카키",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2fPgp02u",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "code": "961",
+      "productId": "8271390163",
+      "itemId": "23766219218"
+    },
+    {
+      "id": "sunvisor-gmg-motors-stonic",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "지엠지모터스 스모그 썬바이저 빗물받이 세트, 스토닉(17년~) 스모그바이저",
+      "brand": "지엠지모터스",
+      "price": 10510,
+      "priceText": "10,510원",
+      "unitPrice": "스토닉(17년~) · 1세트",
+      "reviews": 2576,
+      "fit": "기아 스토닉(17년~) 창문에 끼워 빗물과 햇빛을 막는 지엠지모터스 스모그 썬바이저 세트예요.",
+      "con": "단점: 스토닉 전용이라 다른 차종엔 안 맞음 · 패스: 다른 차종용을 찾으면",
+      "link": "https://link.coupang.com/a/jM2gMuLiTI",
+      "img": "img/sunvisor-gmg-motors-stonic.jpg",
+      "imgUrl": "https://harupick.github.io/img/sunvisor-gmg-motors-stonic.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "지엠지모터스",
+        "썬바이저",
+        "빗물받이",
+        "스토닉"
+      ],
+      "band": "low",
+      "search": "지엠지모터스 스모그 썬바이저 스토닉",
+      "meta": "리뷰 2,576개 · 스토닉(17년~) · 1세트 · 로켓배송 · 12/26 기준",
+      "imgAlt": "지엠지모터스 스모그 썬바이저 스토닉",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2gMuLiTI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "code": "962",
+      "productId": "6357662294",
+      "itemId": "23798668838"
+    },
+    {
+      "id": "carmat-maetun-coil-sportage-nq5",
+      "cat": "outdoor",
+      "catLabel": "차량·캠핑·아웃도어",
+      "kind": "ad",
+      "name": "메이튼 자동차 운전석 코일 카매트, 기아 스포티지NQ5 (21년7월~) 휘발유/디젤), 그레이",
+      "brand": "메이튼",
+      "price": 13410,
+      "priceText": "13,410원",
+      "unitPrice": "운전석 · 스포티지 NQ5 · 그레이",
+      "reviews": 1738,
+      "fit": "기아 스포티지 NQ5(21년 7월~) 운전석에 까는 메이튼 코일 카매트 그레이예요.",
+      "con": "단점: 스포티지 NQ5 전용이라 다른 차엔 안 맞음 · 패스: 범용 매트를 원하면",
+      "link": "https://link.coupang.com/a/jM2hvK8cge",
+      "img": "img/carmat-maetun-coil-sportage-nq5.jpg",
+      "imgUrl": "https://harupick.github.io/img/carmat-maetun-coil-sportage-nq5.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "메이튼",
+        "카매트",
+        "코일",
+        "스포티지NQ5"
+      ],
+      "band": "low",
+      "search": "메이튼 운전석 코일 카매트 스포티지NQ5",
+      "meta": "리뷰 1,738개 · 운전석 · 스포티지 NQ5 · 그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "메이튼 스포티지NQ5 코일 카매트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2hvK8cge",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "963",
+      "productId": "8466580836",
+      "itemId": "24497013072"
     }
   ]
 }

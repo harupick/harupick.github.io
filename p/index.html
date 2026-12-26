@@ -642,8 +642,12 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
 .pcard-price small{font-size:10px;font-weight:500;color:var(--muted);letter-spacing:0}
 .pcard-unit{font-size:10.5px;color:var(--sub);font-variant-numeric:tabular-nums;line-height:1.5;overflow-wrap:anywhere}
 .pcard-rev{font-size:10.5px;color:var(--sub);font-variant-numeric:tabular-nums}
-.pcard-fit{margin-top:4px;font-size:11.5px;line-height:1.55;color:var(--sub)}
-.pcard-con{margin-top:6px;padding:6px 8px;background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:4px;font-size:10.5px;line-height:1.5;color:var(--amber)}
+.pcard-fit{margin-top:4px;font-size:11.5px;line-height:1.55;color:var(--ink-2)}
+.pcard-tag{display:inline-block;margin-right:4px;padding:0 5px;border-radius:3px;font-size:9.5px;font-weight:800;line-height:1.55;vertical-align:1px}
+.pcard-tag.pro{background:var(--green);color:#fff}
+.pcard-con{margin-top:6px;padding:6px 8px;background:var(--surface-soft);border:1px solid var(--line);border-radius:4px;font-size:10.5px;line-height:1.5;color:var(--sub)}
+.pcard-tag.weak{background:var(--surface);border:1px solid var(--line-strong);color:var(--sub);line-height:1.4}
+html[data-theme="dark"] .pcard-tag.pro{color:#0E0E10}
 .pcard-more{margin-top:auto;padding-top:8px;font-size:10.5px;font-weight:700;color:var(--accent-ink)}
 </style>
 <!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 하루픽 웹 스트림 · 비동기 로드(CLS 영향 0) -->
@@ -694,8 +698,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">21,990원<small>12/22 기준</small></span>
     <span class="pcard-unit">월 전기세 약 600원 (하루 10분·30일·600W 기준)</span>
     <span class="pcard-rev">리뷰 22,005개</span>
-    <span class="pcard-fit">원룸 메인 바닥 청소용으로 배터리 걱정 없이 쓰기 좋아요.</span>
-    <span class="pcard-con">단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 원룸 메인 바닥 청소용으로 배터리 걱정 없이 쓰기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/wl05.html">
   <span class="pcard-thumb"><img src="../img/vacuum.jpg" alt="홈플래닛 WL05" loading="lazy"></span>
@@ -705,8 +709,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">27,990원<small>12/22 기준</small></span>
     <span class="pcard-unit">월 전기세 약 40원 (월 8회 충전·5W 기준)</span>
     <span class="pcard-rev">리뷰 7,735개</span>
-    <span class="pcard-fit">책상·소파 부스러기·차량 틈새용 초경량 보조 청소기.</span>
-    <span class="pcard-con">단점: 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 책상·소파 부스러기·차량 틈새용 초경량 보조 청소기.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용</span>
   </span>
 </a><a class="pcard" href="/p/steam-mw801.html">
   <span class="pcard-thumb"><img src="../img/steam.jpg" alt="홈플래닛 핸디형 스탠드 스팀다리미 MW-801" loading="lazy"></span>
@@ -716,8 +720,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">26,990원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 핸디+스탠드</span>
     <span class="pcard-rev">리뷰 53,810개</span>
-    <span class="pcard-fit">셔츠·자켓을 세탁소 없이 집에서 스팀 관리하고 싶을 때 좋아요.</span>
-    <span class="pcard-con">단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 셔츠·자켓을 세탁소 없이 집에서 스팀 관리하고 싶을 때 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시</span>
   </span>
 </a><a class="pcard" href="/p/robot-teendow.html">
   <span class="pcard-thumb"><img src="../img/robotvac.jpg" alt="틴도우 스마트 물걸레 로봇청소기 BR151" loading="lazy"></span>
@@ -727,8 +731,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">124,060원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 자동충전 · 1년보증</span>
     <span class="pcard-rev">리뷰 3,808개</span>
-    <span class="pcard-fit">매일 바닥만이라도 자동으로 돌리고 싶은 원룸·1인 가구 입문기.</span>
-    <span class="pcard-con">단점: 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 매일 바닥만이라도 자동으로 돌리고 싶은 원룸·1인 가구 입문기.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/vacuum-mihol-m22.html">
   <span class="pcard-thumb"><img src="../img/vacuum-mihol-m22.jpg" alt="미홀 M22 무선청소기" loading="lazy"></span>
@@ -738,8 +742,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">141,550원<small>12/22 기준</small></span>
     <span class="pcard-unit">본체 1.5kg · 최대 50분 · 충전 5시간 · 물걸레 키트 별매</span>
     <span class="pcard-rev">리뷰 180개</span>
-    <span class="pcard-fit">1.5kg 초경량으로 원룸에서 매일 들고 돌리기 부담이 적은 무선 청소기.</span>
-    <span class="pcard-con">단점: 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 1.5kg 초경량으로 원룸에서 매일 들고 돌리기 부담이 적은 무선 청소기.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/dryrack-comet.html">
   <span class="pcard-thumb"><img src="../img/dryrack-comet.jpg" alt="코멧 홈 접이식 대형 빨래건조대" loading="lazy"></span>
@@ -749,8 +753,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">15,210원<small>12/22 기준</small></span>
     <span class="pcard-unit">펼친 크기 약 1240×520×1070mm · 접이식 2단</span>
     <span class="pcard-rev">리뷰 23,881개</span>
-    <span class="pcard-fit">실내 건조 공간을 늘리고 안 쓸 때는 접어 두는 대형 빨래건조대. 제습기와 같이 실내 건조를 하는 자취생용.</span>
-    <span class="pcard-con">단점: 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 실내 건조 공간을 늘리고 안 쓸 때는 접어 두는 대형 빨래건조대. 제습기와 같이 실내 건조를 하는 자취생용.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="winter" aria-labelledby="cat-winter">
@@ -766,8 +770,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">19,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 800W</span>
     <span class="pcard-rev">리뷰 10,517개</span>
-    <span class="pcard-fit">방 전체 말고 책상 밑·발밑만 빠르게 데울 때 딱이에요.</span>
-    <span class="pcard-con">단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 방 전체 말고 책상 밑·발밑만 빠르게 데울 때 딱이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시</span>
   </span>
 </a><a class="pcard" href="/p/mat-hanil.html">
   <span class="pcard-thumb"><img src="../img/mat.jpg" alt="한일의료기 전기요" loading="lazy"></span>
@@ -777,8 +781,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">27,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 1인용(M) · 150W</span>
     <span class="pcard-rev">리뷰 81,551개</span>
-    <span class="pcard-fit">보일러 온도 1∼2도 낮추고 이불 속만 따뜻하게 유지하기 좋아요.</span>
-    <span class="pcard-con">단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 보일러 온도 1∼2도 낮추고 이불 속만 따뜻하게 유지하기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시</span>
   </span>
 </a><a class="pcard" href="/p/humidifier-rd210.html">
   <span class="pcard-thumb"><img src="../img/humidifier.jpg" alt="홈플래닛 가습기" loading="lazy"></span>
@@ -788,8 +792,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">23,690원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 4L · 최대 16시간</span>
     <span class="pcard-rev">리뷰 52,301개</span>
-    <span class="pcard-fit">물 자주 안 갈아도 되는 겨울 밤 원룸용 대용량 가습기.</span>
-    <span class="pcard-con">단점: 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 물 자주 안 갈아도 되는 겨울 밤 원룸용 대용량 가습기.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/mat-hanil101.html">
   <span class="pcard-thumb"><img src="../img/seatcushion.jpg" alt="한일의료기 탄소열선 전기방석" loading="lazy"></span>
@@ -799,8 +803,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">14,850원<small>12/23 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 20W · 45×45cm</span>
     <span class="pcard-rev">리뷰 8,033개</span>
-    <span class="pcard-fit">사무실 의자·책상 앞 앉는 자리가 시릴 때 큰 전기장판 대신 딱이에요.</span>
-    <span class="pcard-con">단점: 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 사무실 의자·책상 앞 앉는 자리가 시릴 때 큰 전기장판 대신 딱이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시</span>
   </span>
 </a><a class="pcard" href="/p/airpurifier-samsung.html">
   <span class="pcard-thumb"><img src="../img/airpurifier.jpg" alt="삼성전자 블루스카이 3100 공기청정기" loading="lazy"></span>
@@ -810,8 +814,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">190,000원<small>12/23 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 33.1㎡</span>
     <span class="pcard-rev">리뷰 1,897개</span>
-    <span class="pcard-fit">원룸·거실 겸용으로 브랜드 공기청정기를 20만원 안팎에 들일 때.</span>
-    <span class="pcard-con">단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 원룸·거실 겸용으로 브랜드 공기청정기를 20만원 안팎에 들일 때.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시</span>
   </span>
 </a><a class="pcard" href="/p/heater-nico-nkh1001s.html">
   <span class="pcard-thumb"><img src="../img/heater-nico-nkh1001s.jpg" alt="니코 컨벡션 히터 NKH-1001S" loading="lazy"></span>
@@ -821,8 +825,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">19,800원<small>12/22 기준</small></span>
     <span class="pcard-unit">2,000W · 하루 4시간×30일 = 월 240kWh (누진 구간에 따라 전기요금 급증 가능)</span>
     <span class="pcard-rev">리뷰 192개</span>
-    <span class="pcard-fit">바람 없이 조용히 데우는 2,000W 컨벡션 히터, 짧게 쓰는 보조 난방용.</span>
-    <span class="pcard-con">단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 바람 없이 조용히 데우는 2,000W 컨벡션 히터, 짧게 쓰는 보조 난방용.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/heater-hanil-hef1000ue.html">
   <span class="pcard-thumb"><img src="../img/heater-hanil-hef1000ue.jpg" alt="한일 PTC 미니 온풍기 HEF-1000UE" loading="lazy"></span>
@@ -832,8 +836,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">48,000원~<small>12/22 기준</small></span>
     <span class="pcard-unit">1,000W · 하루 4시간×30일 = 월 120kWh (누진 구간에 따라 실제 요금 차이)</span>
     <span class="pcard-rev">리뷰 479개</span>
-    <span class="pcard-fit">1,000W로 전기 부담을 낮춘 책상·침대 옆 개인 난방용 미니 온풍기.</span>
-    <span class="pcard-con">단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 부담 · 패스: 방 전체 난방 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 1,000W로 전기 부담을 낮춘 책상·침대 옆 개인 난방용 미니 온풍기.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 부담 · 패스: 방 전체 난방 원할 시</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="kitchen" aria-labelledby="cat-kitchen">
@@ -849,8 +853,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">49,800원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 5.0L</span>
     <span class="pcard-rev">리뷰 4,401개</span>
-    <span class="pcard-fit">안 열고 조리 상태를 바로 보는 5L 시각화 에어프라이어.</span>
-    <span class="pcard-con">단점: 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 안 열고 조리 상태를 바로 보는 5L 시각화 에어프라이어.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 5L 바스켓 세척·보관 공간 필요 · 패스: 1인 소용량 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/kettle-kaep1516.html">
   <span class="pcard-thumb"><img src="../img/kettle.jpg" alt="키친아트 허브 무선 전기포트 1.5L" loading="lazy"></span>
@@ -860,8 +864,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">8,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 1.5L</span>
     <span class="pcard-rev">리뷰 3,167개</span>
-    <span class="pcard-fit">컵라면·커피·차까지 한 통으로 해결하는 1인 가구 기본템.</span>
-    <span class="pcard-con">단점: 1.5L·온도 조절 기능 없음 · 패스: 보온·온도 설정 필요 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 컵라면·커피·차까지 한 통으로 해결하는 1인 가구 기본템.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 1.5L·온도 조절 기능 없음 · 패스: 보온·온도 설정 필요 시</span>
   </span>
 </a><a class="pcard" href="/p/microwave-cuckoo.html">
   <span class="pcard-thumb"><img src="../img/microwave-cuckoo.jpg" alt="쿠쿠 전자레인지 다이얼식 20L" loading="lazy"></span>
@@ -871,8 +875,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">54,560원<small>12/22 기준</small></span>
     <span class="pcard-unit">20L 기준 1L당 약 2,730원 (54,560원÷20L)</span>
     <span class="pcard-rev">리뷰 52,155개</span>
-    <span class="pcard-fit">즉석밥·냉동식품 데우기가 대부분인 자취생에게, 버튼 없이 다이얼만 돌리면 되는 20L.</span>
-    <span class="pcard-con">단점: 표시창·자동 메뉴 없음 · 패스: 자동 해동·오븐 기능 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 즉석밥·냉동식품 데우기가 대부분인 자취생에게, 버튼 없이 다이얼만 돌리면 되는 20L.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 표시창·자동 메뉴 없음 · 패스: 자동 해동·오븐 기능 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/chopper-ninja.html">
   <span class="pcard-thumb"><img src="../img/chopper-ninja.jpg" alt="닌자 프로페셔널 초퍼 핸드블렌더" loading="lazy"></span>
@@ -882,8 +886,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">50,000원<small>12/22 기준</small></span>
     <span class="pcard-unit">500ml 기준 100ml당 약 10,000원 (50,000원÷5)</span>
     <span class="pcard-rev">리뷰 14,087개</span>
-    <span class="pcard-fit">마늘·양파 같은 1인분 재료를 칼 없이 빠르게 다지는 500ml 초퍼.</span>
-    <span class="pcard-con">단점: 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 마늘·양파 같은 1인분 재료를 칼 없이 빠르게 다지는 500ml 초퍼.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/toaster-philips.html">
   <span class="pcard-thumb"><img src="../img/toaster-philips.jpg" alt="필립스 데일리 컬렉션 토스터기" loading="lazy"></span>
@@ -893,8 +897,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">25,520원<small>12/22 기준</small></span>
     <span class="pcard-unit">2구 기준 1구당 약 12,760원 (25,520원÷2)</span>
     <span class="pcard-rev">리뷰 26,407개</span>
-    <span class="pcard-fit">냉동 식빵도 해동부터 바로 굽는 8단계 2구 토스터, 아침 준비가 짧아져요.</span>
-    <span class="pcard-con">단점: 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 냉동 식빵도 해동부터 바로 굽는 8단계 2구 토스터, 아침 준비가 짧아져요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/scale-homeplanet-1kg.html">
   <span class="pcard-thumb"><img src="../img/scale-homeplanet-1kg.jpg" alt="홈플래닛 스테인레스 디지털 주방저울 1kg" loading="lazy"></span>
@@ -904,8 +908,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">6,590원<small>12/22 기준</small></span>
     <span class="pcard-unit">최대 1kg · 스테인레스 · 백라이트</span>
     <span class="pcard-rev">리뷰 44,864개</span>
-    <span class="pcard-fit">베이킹·다이어트 식단에서 양을 숫자로 맞출 수 있는 주방저울. 홈베이킹 입문자와 식단 관리하는 사람용.</span>
-    <span class="pcard-con">단점: 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 베이킹·다이어트 식단에서 양을 숫자로 맞출 수 있는 주방저울. 홈베이킹 입문자와 식단 관리하는 사람용.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요</span>
   </span>
 </a><a class="pcard" href="/p/waterfilter-brita-marella-xl.html">
   <span class="pcard-thumb"><img src="../img/waterfilter-brita-marella-xl.jpg" alt="브리타 마렐라 XL 정수기" loading="lazy"></span>
@@ -915,8 +919,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">29,610원<small>12/24 기준</small></span>
     <span class="pcard-unit">필터 주전자 · XL</span>
     <span class="pcard-rev">리뷰 23,896개</span>
-    <span class="pcard-fit">생수를 사 나르지 않고 마실 물을 준비하기 쉬워요.</span>
-    <span class="pcard-con">단점: 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 생수를 사 나르지 않고 마실 물을 준비하기 쉬워요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 필터 교체 주기를 놓치면 그냥 물통, 냉장고 공간 차지 · 패스: 이미 정수기가 있는 집</span>
   </span>
 </a><a class="pcard" href="/p/tumbler-stanley-quencher-887.html">
   <span class="pcard-thumb"><img src="../img/tumbler-stanley-quencher-887.jpg" alt="스탠리 퀜처 텀블러 887ml" loading="lazy"></span>
@@ -926,8 +930,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">48,400원<small>12/23 기준</small></span>
     <span class="pcard-unit">887ml · 손잡이·빨대</span>
     <span class="pcard-rev">리뷰 51,582개</span>
-    <span class="pcard-fit">물을 자주 채우기 귀찮을 때 책상·차에서 오래 마시기 좋아요.</span>
-    <span class="pcard-con">단점: 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 물을 자주 채우기 귀찮을 때 책상·차에서 오래 마시기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 크고 무거워 가방에 넣고 다니기 불편 · 패스: 휴대 위주면 작은 텀블러</span>
   </span>
 </a><a class="pcard" href="/p/dishsoap-pongpong.html">
   <span class="pcard-thumb"><img src="../img/dishsoap-pongpong.jpg" alt="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개" loading="lazy"></span>
@@ -937,8 +941,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">5,950원<small>12/22 기준</small></span>
     <span class="pcard-unit">100ml당 약 248원 (1L당 약 2,480원)</span>
     <span class="pcard-rev">리뷰 75,775개</span>
-    <span class="pcard-fit">기름기 많은 설거지부터 베이킹소다로 닦아내는 주방세제 리필 2개 묶음. 주방세제를 자주 사는 자취·가정에 추천.</span>
-    <span class="pcard-con">단점: 리필형(용기 별도)·민트향 호불호 · 패스: 무향·저자극 세제 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 기름기 많은 설거지부터 베이킹소다로 닦아내는 주방세제 리필 2개 묶음. 주방세제를 자주 사는 자취·가정에 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 리필형(용기 별도)·민트향 호불호 · 패스: 무향·저자극 세제 원할 시</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="digital" aria-labelledby="cat-digital">
@@ -954,8 +958,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">15,400원<small>12/22 기준</small></span>
     <span class="pcard-unit">최대 16A·3,680W · 실시간 전력량 확인</span>
     <span class="pcard-rev">리뷰 5,095개</span>
-    <span class="pcard-fit">가전별 전기 사용량을 숫자로 보고 싶을 때 쓰는 전력 측정형 스마트 플러그. 전기세 계산기 콘텐츠와 같이 보기 좋아요.</span>
-    <span class="pcard-con">단점: 앱 연결·와이파이 설정 번거로움, 공유기에서 멀면 끊길 수 있음 · 패스: 앱 설정을 싫어하면 일반 멀티탭이 나음</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 가전별 전기 사용량을 숫자로 보고 싶을 때 쓰는 전력 측정형 스마트 플러그. 전기세 계산기 콘텐츠와 같이 보기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 앱 연결·와이파이 설정 번거로움, 공유기에서 멀면 끊길 수 있음 · 패스: 앱 설정을 싫어하면 일반 멀티탭이 나음</span>
   </span>
 </a><a class="pcard" href="/p/powerbank-spidy-10000.html">
   <span class="pcard-thumb"><img src="../img/powerbank-spidy-10000.jpg" alt="스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh" loading="lazy"></span>
@@ -965,8 +969,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">12,990원<small>12/23 기준</small></span>
     <span class="pcard-unit">10,000mAh · PD 20W · C타입 케이블 포함</span>
     <span class="pcard-rev">리뷰 5,768개</span>
-    <span class="pcard-fit">가방에 넣고 다니기 좋은 슬림 10,000mAh 보조배터리. C타입 케이블이 함께 들어 있어 출근·등교용으로 간편해요.</span>
-    <span class="pcard-con">단점: 10,000mAh는 폰 1~2회 충전 분량 · 패스: 노트북 충전 가능한 20,000mAh 이상 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 가방에 넣고 다니기 좋은 슬림 10,000mAh 보조배터리. C타입 케이블이 함께 들어 있어 출근·등교용으로 간편해요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 10,000mAh는 폰 1~2회 충전 분량 · 패스: 노트북 충전 가능한 20,000mAh 이상 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/watch-galaxy8-l330n.html">
   <span class="pcard-thumb"><img src="../img/watch-galaxy8-l330n.jpg" alt="삼성전자 갤럭시워치 8 SM-L330N" loading="lazy"></span>
@@ -976,8 +980,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">385,580원<small>12/24 기준</small></span>
     <span class="pcard-unit">44mm · 블루투스 · 실버</span>
     <span class="pcard-rev">리뷰 9,520개</span>
-    <span class="pcard-fit">44mm 실버 갤럭시워치 8 블루투스 모델로, 손목에서 알림·운동 기록을 보는 스마트워치예요.</span>
-    <span class="pcard-con">단점: 블루투스 모델이라 스마트폰과 가까이 있어야 하고 앱 설정·충전이 필요 · 패스: 단독 통화가 필요하면 LTE 모델</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 44mm 실버 갤럭시워치 8 블루투스 모델로, 손목에서 알림·운동 기록을 보는 스마트워치예요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 블루투스 모델이라 스마트폰과 가까이 있어야 하고 앱 설정·충전이 필요 · 패스: 단독 통화가 필요하면 LTE 모델</span>
   </span>
 </a><a class="pcard" href="/p/multitap-sseazio.html">
   <span class="pcard-thumb"><img src="../img/multitap-sseazio.jpg" alt="써지오 개별 멀티탭 3구" loading="lazy"></span>
@@ -987,8 +991,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">11,500원<small>12/22 기준</small></span>
     <span class="pcard-unit">3구 기준 1구당 약 3,833원 (11,500원÷3)</span>
     <span class="pcard-rev">리뷰 94,817개</span>
-    <span class="pcard-fit">안 쓰는 가전만 골라 끌 수 있어 대기전력 관리가 쉬운 3구 개별 스위치 멀티탭. 원룸에서 충전기·조명을 한곳에 모은 분께.</span>
-    <span class="pcard-con">단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 안 쓰는 가전만 골라 끌 수 있어 대기전력 관리가 쉬운 3구 개별 스위치 멀티탭. 원룸에서 충전기·조명을 한곳에 모은 분께.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림 · 패스: 이미 스마트플러그로 관리 중이면 중복</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="desk" aria-labelledby="cat-desk">
@@ -1004,8 +1008,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">693,500원<small>12/22 기준</small></span>
     <span class="pcard-unit">128GB 기준 GB당 약 5,420원 (693,500원÷128) · 펜슬·키보드 별매</span>
     <span class="pcard-rev">리뷰 9,690개</span>
-    <span class="pcard-fit">강의·독서 중심 아이폰 사용자용 128GB 태블릿. 펜슬·키보드 별매라 총비용 상승.</span>
-    <span class="pcard-con">단점: 펜슬·키보드 별매로 총비용 급등 · 패스: 문서 작업 중심이면 노트북과 총비용 비교</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 강의·독서 중심 아이폰 사용자용 128GB 태블릿. 펜슬·키보드 별매라 총비용 상승.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 펜슬·키보드 별매로 총비용 급등 · 패스: 문서 작업 중심이면 노트북과 총비용 비교</span>
   </span>
 </a><a class="pcard" href="/p/mouse-logitech-m331.html">
   <span class="pcard-thumb"><img src="../img/mouse-logitech-m331.jpg" alt="로지텍 무소음 무선 마우스 M331" loading="lazy"></span>
@@ -1015,8 +1019,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">24,870원<small>12/22 기준</small></span>
     <span class="pcard-unit">무소음 클릭 · 1,000dpi · 무선</span>
     <span class="pcard-rev">리뷰 27,472개</span>
-    <span class="pcard-fit">키보드와 같이 책상 위 선을 줄이고 밤에 클릭 소리가 적은 저소음 무선 마우스. 노트북 거치대와 키보드를 이미 쓰는 재택근무자용.</span>
-    <span class="pcard-con">단점: 배터리·충전 관리 필요, 손이 큰 사람에겐 작을 수 있고 1,000dpi로 감도가 낮은 편 · 패스: 게임용 고성능 마우스가 필요하면 맞지 않음</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 키보드와 같이 책상 위 선을 줄이고 밤에 클릭 소리가 적은 저소음 무선 마우스. 노트북 거치대와 키보드를 이미 쓰는 재택근무자용.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 배터리·충전 관리 필요, 손이 큰 사람에겐 작을 수 있고 1,000dpi로 감도가 낮은 편 · 패스: 게임용 고성능 마우스가 필요하면 맞지 않음</span>
   </span>
 </a><a class="pcard" href="/p/monitorarm-nb-f80.html">
   <span class="pcard-thumb"><img src="../img/monitorarm-nb-f80.jpg" alt="노스바유 싱글 모니터암 NB F80" loading="lazy"></span>
@@ -1026,8 +1030,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">29,000원<small>12/22 기준</small></span>
     <span class="pcard-unit">최대 9kg · 최대 32인치 · 가스스프링</span>
     <span class="pcard-rev">리뷰 8,315개</span>
-    <span class="pcard-fit">모니터 받침대보다 책상 공간을 비우고 높이를 세밀하게 맞추는 싱글 모니터암. 책상이 좁은 원룸 작업 공간용.</span>
-    <span class="pcard-con">단점: 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 모니터 받침대보다 책상 공간을 비우고 높이를 세밀하게 맞추는 싱글 모니터암. 책상이 좁은 원룸 작업 공간용.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 책상 두께·모니터 무게(최대 9kg)가 맞지 않으면 설치가 어렵고 베사 규격 확인 필요 · 패스: 모니터를 자주 옮기지 않고 받침대로 충분하면 과함</span>
   </span>
 </a><a class="pcard" href="/p/keyboard-logitech-k380s.html">
   <span class="pcard-thumb"><img src="../img/keyboard.jpg" alt="로지텍 K380S 키보드" loading="lazy"></span>
@@ -1037,8 +1041,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">35,600원<small>12/23 기준</small></span>
     <span class="pcard-unit">블루투스 · 텐키리스</span>
     <span class="pcard-rev">리뷰 8,068개</span>
-    <span class="pcard-fit">태블릿과 노트북을 번갈아 쓰는 책상에 공간을 적게 차지해요.</span>
-    <span class="pcard-con">단점: 숫자패드 없고 키 간격이 좁음 · 패스: 숫자 입력 많으면 풀배열</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 태블릿과 노트북을 번갈아 쓰는 책상에 공간을 적게 차지해요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 숫자패드 없고 키 간격이 좁음 · 패스: 숫자 입력 많으면 풀배열</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="living" aria-labelledby="cat-living">
@@ -1054,8 +1058,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">8,910원<small>12/23 기준</small></span>
     <span class="pcard-unit">2장 기준 장당 약 4,455원 (8,910원÷2)</span>
     <span class="pcard-rev">리뷰 1,988개</span>
-    <span class="pcard-fit">한 장 세탁하는 동안 다른 장을 까는 2장 구성이라, 샤워 후 물기 밟는 찝찝함이 줄어요.</span>
-    <span class="pcard-con">단점: 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 한 장 세탁하는 동안 다른 장을 까는 2장 구성이라, 샤워 후 물기 밟는 찝찝함이 줄어요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/pantshanger-natureliving.html">
   <span class="pcard-thumb"><img src="../img/pantshanger-natureliving.jpg" alt="네이쳐리빙 논슬립 코팅 1단 바지걸이" loading="lazy"></span>
@@ -1065,8 +1069,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">8,910원<small>12/24 기준</small></span>
     <span class="pcard-unit">1개당 약 446원</span>
     <span class="pcard-rev">리뷰 53,154개</span>
-    <span class="pcard-fit">바지를 집게 없이 한 벌씩 걸어 수납하는 1단 바지걸이 20개 묶음이에요.</span>
-    <span class="pcard-con">단점: 두꺼운 패딩·치마는 걸기 어려움 · 패스: 상의까지 한 번에 거는 옷걸이가 필요하면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 바지를 집게 없이 한 벌씩 걸어 수납하는 1단 바지걸이 20개 묶음이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 두꺼운 패딩·치마는 걸기 어려움 · 패스: 상의까지 한 번에 거는 옷걸이가 필요하면</span>
   </span>
 </a><a class="pcard" href="/p/storagebox-comet-66l.html">
   <span class="pcard-thumb"><img src="../img/storagebox-comet-66l.jpg" alt="코멧 홈 와이어 리빙박스 66L" loading="lazy"></span>
@@ -1076,8 +1080,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">37,180원<small>12/24 기준</small></span>
     <span class="pcard-unit">1개당 약 6,197원</span>
     <span class="pcard-rev">리뷰 18,073개</span>
-    <span class="pcard-fit">이불·겨울옷처럼 부피 큰 물건을 66L 통에 넣어 정리하는 와이어 리빙박스 6개 세트예요.</span>
-    <span class="pcard-con">단점: 6개가 66L라 놓을 자리와 보관 부피가 큼 · 패스: 작은 옷장·좁은 수납공간이면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 이불·겨울옷처럼 부피 큰 물건을 66L 통에 넣어 정리하는 와이어 리빙박스 6개 세트예요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 6개가 66L라 놓을 자리와 보관 부피가 큼 · 패스: 작은 옷장·좁은 수납공간이면</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="interior" aria-labelledby="cat-interior">
@@ -1093,8 +1097,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">23,760원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · LED 학습용</span>
     <span class="pcard-rev">리뷰 20,500개</span>
-    <span class="pcard-fit">책상 위 공부방 조명으로 쓰기 좋은 홈플래닛 LED 학습용 스탠드. 공부·독서용 밝은 스탠드가 필요한 학생·직장인에게 추천.</span>
-    <span class="pcard-con">단점: 유선 플러그형·책상 전용 스탠드 · 패스: 무선·배터리 무드등 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 책상 위 공부방 조명으로 쓰기 좋은 홈플래닛 LED 학습용 스탠드. 공부·독서용 밝은 스탠드가 필요한 학생·직장인에게 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 유선 플러그형·책상 전용 스탠드 · 패스: 무선·배터리 무드등 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/sensorlight-hizn.html">
   <span class="pcard-thumb"><img src="../img/sensorlight-hizn.jpg" alt="히즈엔 무선 충전식 동작 감지 센서등" loading="lazy"></span>
@@ -1104,8 +1108,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">8,700원<small>12/23 기준</small></span>
     <span class="pcard-unit">USB 충전식 · 동작·조도 감지 · LED</span>
     <span class="pcard-rev">리뷰 8,189개</span>
-    <span class="pcard-fit">현관·복도·옷장에 붙여 두면 사람이 지나갈 때 켜지는 충전식 LED 센서등. 전선 공사 없이 발밑 조명이 필요할 때.</span>
-    <span class="pcard-con">단점: 충전식이라 주기적 충전 필요·부착 면에 따라 접착력 차이 · 패스: 콘센트 상시 전원 조명 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 현관·복도·옷장에 붙여 두면 사람이 지나갈 때 켜지는 충전식 LED 센서등. 전선 공사 없이 발밑 조명이 필요할 때.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 충전식이라 주기적 충전 필요·부착 면에 따라 접착력 차이 · 패스: 콘센트 상시 전원 조명 원할 시</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="outdoor" aria-labelledby="cat-outdoor">
@@ -1121,8 +1125,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">26,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 흡입·송풍 2in1</span>
     <span class="pcard-rev">리뷰 9,483개</span>
-    <span class="pcard-fit">차량 먼지·낙엽·눈을 바람으로 불어내고 틈새는 흡입하는 2in1 무선 에어건. 세차·캠핑 준비가 잦은 차주에게 추천.</span>
-    <span class="pcard-con">단점: 흡입력은 본격 청소기 수준 아님 · 패스: 강력 진공·물걸레 청소 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 차량 먼지·낙엽·눈을 바람으로 불어내고 틈새는 흡입하는 2in1 무선 에어건. 세차·캠핑 준비가 잦은 차주에게 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 흡입력은 본격 청소기 수준 아님 · 패스: 강력 진공·물걸레 청소 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/campchair-comet.html">
   <span class="pcard-thumb"><img src="../img/campchair-comet.jpg" alt="코멧 편안한 아웃도어 와이드 캠핑 의자 2개 세트" loading="lazy"></span>
@@ -1132,8 +1136,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">27,990원<small>12/22 기준</small></span>
     <span class="pcard-unit">1개당 약 13,995원 (27,990원÷2)</span>
     <span class="pcard-rev">리뷰 13,591개</span>
-    <span class="pcard-fit">캠핑·차박·피크닉에서 둘이 앉기 좋은 넓은 와이드 의자 2개 세트. 캠핑 입문자·가족 단위 캠퍼에게 추천.</span>
-    <span class="pcard-con">단점: 접었을 때 부피가 큼·무게감 있음 · 패스: 백패킹용 경량 의자 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 캠핑·차박·피크닉에서 둘이 앉기 좋은 넓은 와이드 의자 2개 세트. 캠핑 입문자·가족 단위 캠퍼에게 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 접었을 때 부피가 큼·무게감 있음 · 패스: 백패킹용 경량 의자 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/carmount-sinjimoru.html">
   <span class="pcard-thumb"><img src="../img/carmount-sinjimoru.jpg" alt="신지모루 아이스쿨 맥세이프 차량용 무선충전 거치대" loading="lazy"></span>
@@ -1143,8 +1147,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">28,900원<small>12/23 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 25W Qi2.2 · 펠티어 냉각</span>
     <span class="pcard-rev">리뷰 2,485개</span>
-    <span class="pcard-fit">맥세이프로 휴대폰을 고정하고 충전 중 발열은 펠티어 쿨링으로 다스리는 차량용 거치대. 운전 중 무선충전을 같이 원하는 맥세이프 폰 사용자에게 추천.</span>
-    <span class="pcard-con">단점: 맥세이프 호환 케이스·무선충전 지원 필요 · 패스: 맥세이프 미지원 폰·케이스 사용 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 맥세이프로 휴대폰을 고정하고 충전 중 발열은 펠티어 쿨링으로 다스리는 차량용 거치대. 운전 중 무선충전을 같이 원하는 맥세이프 폰 사용자에게 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 맥세이프 호환 케이스·무선충전 지원 필요 · 패스: 맥세이프 미지원 폰·케이스 사용 시</span>
   </span>
 </a><a class="pcard" href="/p/firewood-comet.html">
   <span class="pcard-thumb"><img src="../img/firewood-comet.jpg" alt="코멧 3중 방습 국산 참나무 장작" loading="lazy"></span>
@@ -1154,8 +1158,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">10,390원<small>12/24 기준</small></span>
     <span class="pcard-unit">100g당 약 104원</span>
     <span class="pcard-rev">리뷰 25,574개</span>
-    <span class="pcard-fit">국산 참나무 장작 10kg을 3중 방습 포장으로 담아 캠핑 화로·벽난로용으로 쓰기 좋아요.</span>
-    <span class="pcard-con">단점: 10kg이라 무겁고 피우면 재·연기 정리가 필요 · 패스: 연기 없는 실내 난방을 찾으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 국산 참나무 장작 10kg을 3중 방습 포장으로 담아 캠핑 화로·벽난로용으로 쓰기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 10kg이라 무겁고 피우면 재·연기 정리가 필요 · 패스: 연기 없는 실내 난방을 찾으면</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="fashion" aria-labelledby="cat-fashion">
@@ -1171,8 +1175,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">12,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">1켤레당 약 1,290원</span>
     <span class="pcard-rev">리뷰 17,977개</span>
-    <span class="pcard-fit">겨울 등산·출퇴근용 두꺼운 파일 양말을 10켤레 한 번에.</span>
-    <span class="pcard-con">단점: 두꺼운 파일(구두·실내화엔 부피) · 패스: 얇은 정장용 양말 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 겨울 등산·출퇴근용 두꺼운 파일 양말을 10켤레 한 번에.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 두꺼운 파일(구두·실내화엔 부피) · 패스: 얇은 정장용 양말 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/vest-topboy.html">
   <span class="pcard-thumb"><img src="../img/vest-topboy.jpg" alt="TOPBOY 남녀공용 초경량 U넥 패딩조끼" loading="lazy"></span>
@@ -1182,8 +1186,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">23,700원<small>12/22 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 남녀공용 S~4XL</span>
     <span class="pcard-rev">리뷰 10,257개</span>
-    <span class="pcard-fit">코트·자켓 안에 가볍게 겹쳐 입는 남녀공용 U넥 초경량 패딩조끼. 겨울 이너 조끼가 필요한 분께 추천.</span>
-    <span class="pcard-con">단점: 얇은 충전재(한겨울 단독 착용 한계) · 패스: 두꺼운 방한 조끼 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 코트·자켓 안에 가볍게 겹쳐 입는 남녀공용 U넥 초경량 패딩조끼. 겨울 이너 조끼가 필요한 분께 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 얇은 충전재(한겨울 단독 착용 한계) · 패스: 두꺼운 방한 조끼 원할 시</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="daily" aria-labelledby="cat-daily">
@@ -1199,8 +1203,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">19,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">1매당 약 25원</span>
     <span class="pcard-rev">리뷰 7,621개</span>
-    <span class="pcard-fit">자취방 물티슈를 한 번에 떼어 쓰기 좋은 대용량 10팩 구성.</span>
-    <span class="pcard-con">단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 자취방 물티슈를 한 번에 떼어 쓰기 좋은 대용량 10팩 구성.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시</span>
   </span>
 </a><a class="pcard" href="/p/detergent-touch.html">
   <span class="pcard-thumb"><img src="../img/detergent-touch.jpg" alt="터치 라이트 고농축 실내건조 세탁세제" loading="lazy"></span>
@@ -1210,8 +1214,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">17,860원<small>12/22 기준</small></span>
     <span class="pcard-unit">1L당 약 1,786원</span>
     <span class="pcard-rev">리뷰 2,306개</span>
-    <span class="pcard-fit">실내 건조 냄새 걱정을 줄이고 10L 대용량으로 오래 쓰고 싶은 자취방용.</span>
-    <span class="pcard-con">단점: 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 실내 건조 냄새 걱정을 줄이고 10L 대용량으로 오래 쓰고 싶은 자취방용.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/tissue-jalpul.html">
   <span class="pcard-thumb"><img src="../img/tissue-jalpul.jpg" alt="잘풀리는집 두툼이화장지 3겹 30m 30롤" loading="lazy"></span>
@@ -1221,8 +1225,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">14,480원<small>12/23 기준</small></span>
     <span class="pcard-unit">1롤당 약 483원</span>
     <span class="pcard-rev">리뷰 2,490개</span>
-    <span class="pcard-fit">한 번에 30롤 사두고 오래 쓰는 자취 필수템. 롤당 가격이 부담 없어요.</span>
-    <span class="pcard-con">단점: 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 한 번에 30롤 사두고 오래 쓰는 자취 필수템. 롤당 가격이 부담 없어요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/softener-downy.html">
   <span class="pcard-thumb"><img src="../img/softener-downy.jpg" alt="다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필" loading="lazy"></span>
@@ -1232,8 +1236,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">22,060원<small>12/23 기준</small></span>
     <span class="pcard-unit">100ml당 약 538원 (1L당 약 5,380원)</span>
     <span class="pcard-rev">리뷰 60,835개</span>
-    <span class="pcard-fit">4.1L 한 통으로 오래 쓰는 다우니 호텔 컬렉션 고농축 섬유유연제. 빨래 양이 많은 집에서 대용량 유연제를 찾는 분께 추천.</span>
-    <span class="pcard-con">단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 4.1L 한 통으로 오래 쓰는 다우니 호텔 컬렉션 고농축 섬유유연제. 빨래 양이 많은 집에서 대용량 유연제를 찾는 분께 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/tissue-kleenex-deco.html">
   <span class="pcard-thumb"><img src="../img/tissue-kleenex-deco.jpg" alt="크리넥스 데코앤소프트 3겹 화장지" loading="lazy"></span>
@@ -1243,8 +1247,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">31,900원<small>12/24 기준</small></span>
     <span class="pcard-unit">10m당 약 201원</span>
     <span class="pcard-rev">리뷰 335,619개</span>
-    <span class="pcard-fit">3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.</span>
-    <span class="pcard-con">단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면</span>
   </span>
 </a><a class="pcard" href="/p/kitchentowel-comet-150.html">
   <span class="pcard-thumb"><img src="../img/kitchentowel-comet-150.jpg" alt="코멧 천연펄프 2겹 키친타월" loading="lazy"></span>
@@ -1254,8 +1258,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">32,480원<small>12/24 기준</small></span>
     <span class="pcard-unit">1m당 약 21원</span>
     <span class="pcard-rev">리뷰 251,513개</span>
-    <span class="pcard-fit">천연펄프 2겹 키친타월 150매 8롤 6묶음, 총 48롤 대용량이에요.</span>
-    <span class="pcard-con">단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 천연펄프 2겹 키친타월 150매 8롤 6묶음, 총 48롤 대용량이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면</span>
   </span>
 </a><a class="pcard" href="/p/drain-punklin-2l.html">
   <span class="pcard-thumb"><img src="../img/drain-punklin-2l.jpg" alt="펑크린 배수구세정제 2L" loading="lazy"></span>
@@ -1265,8 +1269,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">21,420원<small>12/24 기준</small></span>
     <span class="pcard-unit">100ml당 약 179원</span>
     <span class="pcard-rev">리뷰 113,627개</span>
-    <span class="pcard-fit">싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.</span>
-    <span class="pcard-con">단점: 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="food" aria-labelledby="cat-food">
@@ -1282,8 +1286,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">13,520원<small>12/22 기준</small></span>
     <span class="pcard-unit">100ml당 약 28원</span>
     <span class="pcard-rev">리뷰 89,354개</span>
-    <span class="pcard-fit">생수 한 박스 떼어 두고 마시기 좋은 2L×24병 무라벨 구성.</span>
-    <span class="pcard-con">단점: 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 생수 한 박스 떼어 두고 마시기 좋은 2L×24병 무라벨 구성.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 2L×24병 약 48kg 들기·보관 부담 · 패스: 휴대용 소용량 생수 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/rice-hetbahn.html">
   <span class="pcard-thumb"><img src="../img/rice-hetbahn.jpg" alt="햇반 현미 흑미 보리 잡곡밥 210g 24개" loading="lazy"></span>
@@ -1293,8 +1297,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">26,770원<small>12/22 기준</small></span>
     <span class="pcard-unit">1개당 약 1,115원 (26,770원÷24)</span>
     <span class="pcard-rev">리뷰 104,459개</span>
-    <span class="pcard-fit">즉석밥 한 그릇을 1,100원대로. 자취·캠핑 비상식량으로 쌓아 두기 좋아요.</span>
-    <span class="pcard-con">단점: 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 즉석밥 한 그릇을 1,100원대로. 자취·캠핑 비상식량으로 쌓아 두기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시</span>
   </span>
 </a><a class="pcard" href="/p/chicken-hatsal.html">
   <span class="pcard-thumb"><img src="../img/chicken-hatsal.jpg" alt="햇살닭 소스 통살 닭가슴살 맛보기 10종 50개" loading="lazy"></span>
@@ -1304,8 +1308,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">65,900원<small>12/22 기준</small></span>
     <span class="pcard-unit">100g당 약 1,318원 (1개당 1,318원 · 65,900원÷50)</span>
     <span class="pcard-rev">리뷰 15,607개</span>
-    <span class="pcard-fit">10가지 소스맛 통살 닭가슴살을 100g씩 50팩 쟁여 두는 단백질 간편식. 단백질 식단을 꾸준히 챙겨 먹을 사람에게 추천.</span>
-    <span class="pcard-con">단점: 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 10가지 소스맛 통살 닭가슴살을 100g씩 50팩 쟁여 두는 단백질 간편식. 단백질 식단을 꾸준히 챙겨 먹을 사람에게 추천.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/ramen-ottogi-jin.html">
   <span class="pcard-thumb"><img src="../img/ramen-ottogi-jin.jpg" alt="오뚜기 진라면 매운맛" loading="lazy"></span>
@@ -1315,8 +1319,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">39,400원<small>12/24 기준</small></span>
     <span class="pcard-unit">100g당 약 438원</span>
     <span class="pcard-rev">리뷰 595,235개</span>
-    <span class="pcard-fit">진라면 매운맛 120g 75개 묶음으로, 매운 라면을 자주 끓여 먹는 자취·원룸에 좋아요.</span>
-    <span class="pcard-con">단점: 75개 대용량이라 보관 공간과 소비 기간이 길어짐 · 패스: 다양한 라면을 섞어 먹고 싶으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 진라면 매운맛 120g 75개 묶음으로, 매운 라면을 자주 끓여 먹는 자취·원룸에 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 75개 대용량이라 보관 공간과 소비 기간이 길어짐 · 패스: 다양한 라면을 섞어 먹고 싶으면</span>
   </span>
 </a><a class="pcard" href="/p/barleytea-haneul-15l.html">
   <span class="pcard-thumb"><img src="../img/barleytea-haneul-15l.jpg" alt="하늘보리 1.5L" loading="lazy"></span>
@@ -1326,8 +1330,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">80,730원<small>12/24 기준</small></span>
     <span class="pcard-unit">100ml당 약 75원</span>
     <span class="pcard-rev">리뷰 326,790개</span>
-    <span class="pcard-fit">1.5L 하늘보리 72병 세트로, 물 대신 보리차를 자주 마시는 집에 좋아요.</span>
-    <span class="pcard-con">단점: 72병이면 약 108L로 무겁고 보관 공간이 필요 · 패스: 소량씩 자주 사고 싶으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 1.5L 하늘보리 72병 세트로, 물 대신 보리차를 자주 마시는 집에 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 72병이면 약 108L로 무겁고 보관 공간이 필요 · 패스: 소량씩 자주 사고 싶으면</span>
   </span>
 </a><a class="pcard" href="/p/milk-seoul-23l.html">
   <span class="pcard-thumb"><img src="../img/milk-seoul-23l.jpg" alt="서울우유 1급A우유 2.3L" loading="lazy"></span>
@@ -1337,8 +1341,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">18,710원<small>12/24 기준</small></span>
     <span class="pcard-unit">100ml당 약 271원</span>
     <span class="pcard-rev">리뷰 1,707,592개</span>
-    <span class="pcard-fit">서울우유 1급A우유 2.3L 3개 묶음으로, 우유를 자주 마시는 가정에 좋아요.</span>
-    <span class="pcard-con">단점: 신선식품이라 냉장 보관·유통기한 확인이 필요하고 가격 변동 가능 · 패스: 자주 소량 구매하는 편이면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 서울우유 1급A우유 2.3L 3개 묶음으로, 우유를 자주 마시는 가정에 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 신선식품이라 냉장 보관·유통기한 확인이 필요하고 가격 변동 가능 · 패스: 자주 소량 구매하는 편이면</span>
   </span>
 </a></div>
 </section><section class="cat-sec" id="health" aria-labelledby="cat-health">
@@ -1354,8 +1358,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">39,800원~<small>12/23 기준</small></span>
     <span class="pcard-unit">단위가격 미표기 · 목·어깨·허리 온열</span>
     <span class="pcard-rev">리뷰 18,473개</span>
-    <span class="pcard-fit">부모님 선물이나 재택 피로 풀기용으로 리뷰 1.8만 개가 쌓인 스테디셀러.</span>
-    <span class="pcard-con">단점: 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 부모님 선물이나 재택 피로 풀기용으로 리뷰 1.8만 개가 쌓인 스테디셀러.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 옵션 3종 가격 차이·목·어깨·허리 부분용 · 패스: 전신 안마의자 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/lactofit-plus.html">
   <span class="pcard-thumb"><img src="../img/lactofit-plus.jpg" alt="종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p" loading="lazy"></span>
@@ -1365,8 +1369,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">23,520원<small>12/22 기준</small></span>
     <span class="pcard-unit">1포당 약 118원</span>
     <span class="pcard-rev">리뷰 9,449개</span>
-    <span class="pcard-fit">매일 한 포씩 200일 분량. 유산균 입문용으로 가격 부담이 적어요.</span>
-    <span class="pcard-con">단점: 200포 대량(매일 1포 200일 분량) · 패스: 소량 체험분만 원할 시</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 매일 한 포씩 200일 분량. 유산균 입문용으로 가격 부담이 적어요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 200포 대량(매일 1포 200일 분량) · 패스: 소량 체험분만 원할 시</span>
   </span>
 </a><a class="pcard" href="/p/toothbrush-philips-hx4031.html">
   <span class="pcard-thumb"><img src="../img/toothbrush-philips-hx4031.jpg" alt="필립스 소닉케어 3100 HX4031/21" loading="lazy"></span>
@@ -1376,8 +1380,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">54,900원<small>12/24 기준</small></span>
     <span class="pcard-unit">압력 알림 · 강도 조절</span>
     <span class="pcard-rev">리뷰 13,341개</span>
-    <span class="pcard-fit">전동칫솔 처음 쓰는 사람이 압력 알림 보며 익히기 좋아요.</span>
-    <span class="pcard-con">단점: 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 전동칫솔 처음 쓰는 사람이 압력 알림 보며 익히기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 칫솔모 교체비가 계속 듦 · 패스: 소모품 비용 내기 싫으면 일반 칫솔</span>
   </span>
 </a><a class="pcard" href="/p/toothbrush-oralb-pro1000.html">
   <span class="pcard-thumb"><img src="../img/toothbrush-utorex-utc83uv.jpg" alt="오랄비 전동칫솔 Pro 1000" loading="lazy"></span>
@@ -1387,8 +1391,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">49,500원<small>12/23 기준</small></span>
     <span class="pcard-unit">회전식 · 압력 센서</span>
     <span class="pcard-rev">리뷰 4,348개</span>
-    <span class="pcard-fit">회전식 전동칫솔을 처음 써보는 사람에게 익숙한 방식이에요.</span>
-    <span class="pcard-con">단점: 칫솔모 교체비와 진동 소음이 있음 · 패스: 조용한 음파식이 좋으면 다른 모델</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 회전식 전동칫솔을 처음 써보는 사람에게 익숙한 방식이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 칫솔모 교체비와 진동 소음이 있음 · 패스: 조용한 음파식이 좋으면 다른 모델</span>
   </span>
 </a><a class="pcard" href="/p/mask-kleenex-kf80.html">
   <span class="pcard-thumb"><img src="../img/mask-kleenex-kf80.jpg" alt="크리넥스 라이트핏 마스크 대형 KF80" loading="lazy"></span>
@@ -1398,8 +1402,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">15,950원<small>12/24 기준</small></span>
     <span class="pcard-unit">1개당 약 399원</span>
     <span class="pcard-rev">리뷰 18,022개</span>
-    <span class="pcard-fit">입체형 라이트핏 KF80 마스크 대형 40개입으로, 겨울철 외출·출퇴근용으로 챙기기 좋아요.</span>
-    <span class="pcard-con">단점: 1회용이라 40개를 다 쓰면 재구매 필요 · 패스: 세탁해서 다시 쓰는 마스크를 찾으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 입체형 라이트핏 KF80 마스크 대형 40개입으로, 겨울철 외출·출퇴근용으로 챙기기 좋아요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 1회용이라 40개를 다 쓰면 재구매 필요 · 패스: 세탁해서 다시 쓰는 마스크를 찾으면</span>
   </span>
 </a><a class="pcard" href="/p/vitc-chongkundang-1000.html">
   <span class="pcard-thumb"><img src="../img/vitc-chongkundang-1000.jpg" alt="종근당건강 프리미엄 비타C 1000플러스" loading="lazy"></span>
@@ -1409,8 +1413,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="pcard-price">34,740원<small>12/24 기준</small></span>
     <span class="pcard-unit">1정당 약 87원</span>
     <span class="pcard-rev">리뷰 30,023개</span>
-    <span class="pcard-fit">비타C 1000플러스 100정 4개 묶음, 총 400정 대용량이에요.</span>
-    <span class="pcard-con">단점: 총 400정 대용량이라 보관·소비 기간이 길어짐 · 패스: 짧게 체험할 소량 제품을 찾으면</span>
+    <span class="pcard-fit"><b class="pcard-tag pro">장점</b> 비타C 1000플러스 100정 4개 묶음, 총 400정 대용량이에요.</span>
+    <span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> 총 400정 대용량이라 보관·소비 기간이 길어짐 · 패스: 짧게 체험할 소량 제품을 찾으면</span>
   </span>
 </a></div>
 </section>
@@ -1418,7 +1422,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   <section class="sec" id="more" aria-labelledby="moreTitle">
     <p class="sec-kicker">MORE</p>
     <h2 id="moreTitle">전체 상품과 비교 가이드</h2>
-    <p><!--BUILD:COUNT:products-->893<!--/BUILD:COUNT:products-->종 전체를 카드로 훑어보거나, 가격·전기세·세트 합계를 비교한 심층 가이드를 함께 보세요.</p>
+    <p><!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 전체를 카드로 훑어보거나, 가격·전기세·세트 합계를 비교한 심층 가이드를 함께 보세요.</p>
     <div class="back-row">
       <a class="btn sec" href="/">하루픽 셀렉트샵 홈</a>
       <a class="btn sec" href="/guide/">비교 가이드 6편</a>
