@@ -4808,3 +4808,26 @@ html.font-lg #hp26Cats .hp26-cat-count { font-size: 12px; }
   .hp26-cat-strip { flex-wrap: wrap; overflow-x: visible; row-gap: 6px; padding: 8px 0; }
   #hp26Cats .hp26-cat { height: 34px; scroll-snap-align: none; }
 }
+
+/* ==========================================================================
+   v26.1 — PC/태블릿 '오늘의 맞대결' 비율 교정
+   · 좌우 폭: TOP 5(1160px)·아래 섹션과 끝선 100% 일치 (기존 820px 제한 해제)
+   · 데스크톱 47 : 53 황금 비율 (좌 비교 텍스트 · 우 A|B 실사진) · 우측 사진 판은 정사각(1:1)으로 세로 늘어짐 방지
+   ========================================================================== */
+#homeView .hero-wrap { width: 100%; max-width: 1160px; margin-left: auto; margin-right: auto; }
+@media (min-width: 760px) {
+  #heroSection .hero-slide { grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); }
+  #heroSection .hero-copy { padding: 30px 26px 30px 38px; gap: 10px; justify-content: center; }
+  #heroSection .hero h2 { font-size: clamp(24px, 2.4vw, 32px); }
+  #heroSection .hero-media.hero-vs { align-items: center; padding: 26px 16px 16px; }
+  #heroSection .hero-vs-img { flex: 0 0 auto; aspect-ratio: 1 / 1; width: 100%; max-height: 320px; }
+  #heroSection .hero-vs-cap { margin-top: 6px; }
+  #heroSection .hero-compare, #heroSection .hero-compare.hero-diff { max-width: 100%; }
+  #heroSection .hero .btn-row { max-width: 100%; }
+  #heroSection .hero-arrow-prev { left: 12px; }
+  #heroSection .hero-arrow-next { right: 12px; }
+}
+@media (min-width: 1100px) {
+  #heroSection .hero-copy { padding: 34px 30px 34px 44px; gap: 10px; }
+  #heroSection .hero-vs-img { max-height: 340px; }
+}
