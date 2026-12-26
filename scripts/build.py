@@ -243,6 +243,89 @@ def save_manifest(root: Path, manifest: dict) -> None:
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+# ---------------------------------------------------------------------------
+# v26.5 속도: --fast / --assets-only — 내용 해시 지문으로 자산만 바뀐 경우를 자동 감지
+# ---------------------------------------------------------------------------
+FAST_FINGERPRINT_FILES = ("data/products.json", "data/product-codes.json", "data/price-history.json",
+                          "data/catalog-index.json", "index.html", "all/index.html")
+
+
+def fast_inputs_fingerprint(root: Path) -> dict:
+    """비(非)자산 입력의 내용 SHA-256 지문 — scripts/assets/* 만 바뀐 상태인지 싸게 판별한다.
+
+    products.json·product-codes·price-history·catalog-index·index.html·all/index.html·guide/*.html·p/*.html
+    의 내용을 해시한다(파일 mtime 이 아니라 내용 기준이라 같은 초에 두 번 고쳐도 정확).
+    """
+    h = hashlib.sha256()
+    for rel in FAST_FINGERPRINT_FILES:
+        f = root / rel
+        h.update(rel.encode("utf-8") + b"\0")
+        h.update(hashlib.sha256(f.read_bytes()).digest() if f.is_file() else b"-")
+    for sub in ("guide", "p"):
+        d = root / sub
+        for f in (sorted(d.glob("*.html")) if d.is_dir() else []):
+            h.update(f"{sub}/{f.name}".encode("utf-8") + b"\0")
+            h.update(hashlib.sha256(f.read_bytes()).digest())
+    return {"sha": h.hexdigest()}
+
+
+def build_assets_only(root: Path = ROOT) -> int:
+    """v26.5 속도: scripts/assets/* 만 수정했을 때의 최단 경로(≈0.05초).
+
+    해시 자산(app.<sha8>.css|js) + .asset-history.json + index.html 의 자산 링크만 갱신한다.
+    자산을 참조하는 파일은 index.html 뿐이라(data·guide·/p/·샤드·sitemap·sw.js 는 해시 자산명을 쓰지 않음)
+    데이터 재파싱·index 재렌더를 건너뛴다 — 결과는 증분 빌드와 바이트 동일.
+    """
+    t0 = time.perf_counter()
+    bundle = compute_asset_bundle()
+    index_path = root / "index.html"
+    index_before = index_path.read_text(encoding="utf-8")
+    index_after = apply_asset_links(index_before, bundle)
+    asset_updates, stale_assets = compute_asset_updates(root, bundle)
+    changed: list[str] = []
+    for f, b in asset_updates.items():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(b)
+        changed.append(f"assets/{f.name}")
+    for f in stale_assets:
+        changed.append(f"assets/{f.name} (stale)")
+        try:
+            f.unlink()
+        except OSError:
+            pass
+    if index_before != index_after:
+        index_path.write_text(index_after, encoding="utf-8")
+        changed.append("index.html")
+    manifest = load_manifest(root)
+    if manifest is not None:
+        manifest["assets"] = {"css": bundle["css_name"], "js": bundle["js_name"]}
+        manifest["today"] = kst_today()["label"]
+        manifest["fast_inputs"] = fast_inputs_fingerprint(root)
+        manifest["savedAt"] = time.strftime("%Y-%m-%dT%H:%M:%S%z")
+        save_manifest(root, manifest)
+    elapsed_ms = (time.perf_counter() - t0) * 1000
+    print(f"built(assets-only): assets css={bundle['css_name']} js={bundle['js_name']} · {elapsed_ms:.0f} ms")
+    for c in changed:
+        print("  updated " + c)
+    if not changed:
+        print("no changes")
+    return 0
+
+
+def build_fast(root: Path = ROOT) -> int:
+    """v26.5 --fast: 입력 지문이 직전 빌드와 같으면 자산만 확인한다.
+
+    - 변경 없음 → 자산 링크·해시만 확인하고 즉시 종료(0.05초대)
+    - CSS/JS(scripts/assets/*)만 변경 → build_assets_only(0.05초대)
+    - 데이터·가이드·/p/·index 등이 바뀜 → 기존 증분 빌드(build_incremental)로 자동 라우팅
+    """
+    manifest = load_manifest(root)
+    if (manifest and manifest.get("fast_inputs") == fast_inputs_fingerprint(root)
+            and manifest.get("today") == kst_today()["label"]):
+        return build_assets_only(root)
+    return build_incremental(root)
+
+
 def detail_link_map_hash(data: dict, root: Path, p_ids: set[str] | None = None) -> str:
     ids = p_ids if p_ids is not None else p_page_ids(root)
     pairs = sorted(
@@ -2887,14 +2970,24 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     - --check 는 기존 전체 비교 build(root, check=True) 를 그대로 사용한다(무결성 우선).
     """
     t0 = time.perf_counter()
+    manifest = None if full else load_manifest(root)
     data = load_data(root)
     DATA_PATH = root / "data" / "products.json"
     raw_before = DATA_PATH.read_text(encoding="utf-8")
+    raw_sha = hashlib.sha256(raw_before.encode("utf-8")).hexdigest()
+    # v26.5 속도: 직전 빌드가 쓴 products.json 그대로이고 counts·code 변화가 없으면
+    # canonical_json(1.9MB 들여쓰기 덤프 ≈ 0.17초)을 건너뛴다 — 결과 텍스트는 100% 동일.
+    prev_counts = data.get("counts")
     data = sync_counts(data)
+    codes_before_sync = [p.get("code") for p in data["products"]]
     sync_product_codes(root, data)
-    synced_text = canonical_json(data)
+    codes_changed = any(p.get("code") != c for p, c in zip(data["products"], codes_before_sync))
+    if (manifest and manifest.get("products_json_sha") == raw_sha
+            and not codes_changed and prev_counts == data.get("counts")):
+        synced_text = raw_before
+    else:
+        synced_text = canonical_json(data)
 
-    manifest = None if full else load_manifest(root)
     bootstrap = manifest is None
     prev_products = (manifest or {}).get("products") or {}
     new_hashes = {p["id"]: product_hash(p) for p in data["products"] + data["info"]}
@@ -2991,6 +3084,9 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
         "products": new_hashes,
         "detail_map_hash": dmap_hash,
         "assets": {"css": bundle["css_name"], "js": bundle["js_name"]},
+        "products_json_sha": raw_sha if raw_before == synced_text else hashlib.sha256(synced_text.encode("utf-8")).hexdigest(),
+        "today": kst_today()["label"],
+        "fast_inputs": fast_inputs_fingerprint(root),
     })
 
     issues = slim_check_issues(root, data, top10_ids, bundle)
@@ -3027,10 +3123,18 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="하루픽 정적 사이트 빌더 (data/products.json → index.html·sitemap.xml·guide 링크·카탈로그 분할)")
     ap.add_argument("--check", action="store_true", help="전체 재생성 결과와 현재 파일이 다르면 exit 1 (증분 캐시 무시)")
     ap.add_argument("--full", action="store_true", help="증분 캐시를 무시하고 전체 재빌드")
+    ap.add_argument("--fast", action="store_true",
+                    help="v26.5 초고속: 입력 지문 동일 → 자산만 확인(변경 없으면 즉시 종료 · CSS/JS 만 바뀌면 assets-only) · 아니면 증분 빌드")
+    ap.add_argument("--assets-only", action="store_true",
+                    help="v26.5: scripts/assets/* 만 바꿨을 때 해시 자산·이력·index.html 링크만 갱신(데이터 재파싱 0)")
     args = ap.parse_args(argv)
     try:
         if args.check:
             return build(ROOT, check=True)
+        if args.assets_only:
+            return build_assets_only(ROOT)
+        if args.fast:
+            return build_fast(ROOT)
         return build_incremental(ROOT, full=args.full)
     except BuildError as e:
         print(f"build error: {e}", file=sys.stderr)

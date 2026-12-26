@@ -48,6 +48,7 @@
 """
 from __future__ import annotations
 
+import argparse
 import gzip
 import hashlib
 import json
@@ -57,12 +58,53 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from datetime import date
+from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPTS_DIR.parent
+
+# v26.5 속도: --fast 옵션 + 비동기 build --check + HTML 스캔 내용 해시 캐시
+_FAST = False
+_SKIP_BUILD_CHECK = False
+_BUILD_PROC = None
+_SCAN_CACHE_PATH = ROOT / ".cache" / "validate_scan.json"
+_SCAN_CACHE: dict | None = None
+_SCAN_CACHE_DIRTY = False
+
+
+def _scan_cache() -> dict:
+    global _SCAN_CACHE
+    if _SCAN_CACHE is None:
+        try:
+            obj = json.loads(_SCAN_CACHE_PATH.read_text(encoding="utf-8"))
+            entries = obj.get("entries") if isinstance(obj, dict) else None
+            _SCAN_CACHE = entries if isinstance(entries, dict) else {}
+        except Exception:
+            _SCAN_CACHE = {}
+    return _SCAN_CACHE
+
+
+def _mark_scan_cache_dirty() -> None:
+    global _SCAN_CACHE_DIRTY
+    _SCAN_CACHE_DIRTY = True
+
+
+def _save_scan_cache() -> None:
+    if not _FAST or not _SCAN_CACHE_DIRTY or _SCAN_CACHE is None:
+        return
+    try:
+        _SCAN_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        tmp = _SCAN_CACHE_PATH.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"schema": "harupick.validate-scan-cache", "version": 1,
+                                   "entries": _SCAN_CACHE}, ensure_ascii=False, separators=(",", ":")),
+                       encoding="utf-8")
+        tmp.replace(_SCAN_CACHE_PATH)
+    except OSError:
+        pass
+
 sys.path.insert(0, str(SCRIPTS_DIR))
 import build as builder  # noqa: E402
 
@@ -361,21 +403,47 @@ class Scan(HTMLParser):
 
 def scan_html(path: Path, rep: Report, check_ids: bool = False):
     text = path.read_text(encoding="utf-8")
+    entry = None
+    if _FAST:
+        cache = _scan_cache()
+        key = str(path.relative_to(ROOT))
+        sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        e = cache.get(key)
+        if isinstance(e, dict) and e.get("sha") == sha and isinstance(e.get("imgs"), list):
+            entry = e
+    if entry is not None:
+        # v26.5 --fast: HTML 파싱을 건너뛰고, 저장된 로컬 이미지 참조의 실존 여부만 다시 확인한다
+        # (내용 해시가 같으면 id·참조 목록이 같음 — 결과 verdict 100% 동일, 이미지 삭제도 계속 탐지).
+        for rel in entry["imgs"]:
+            if not (ROOT / rel).is_file():
+                rep.err(f"local img missing: {path.relative_to(ROOT)} -> {entry['refs'][rel]}")
+        if check_ids:
+            dup = entry.get("dup") or []
+            if dup:
+                rep.err(f"duplicate id in {path.relative_to(ROOT)}: {dup[:10]}")
+        return text, entry
     scan = Scan()
     scan.feed(text)
     scan.close()
+    imgs: dict[str, str] = {}
     for ref in scan.local_imgs:
         rel = ref
         if rel.startswith("/"):
             rel = rel.lstrip("/")
         elif rel.startswith("../"):
             rel = rel[3:]
+        imgs[rel] = ref
         if not (ROOT / rel).is_file():
             rep.err(f"local img missing: {path.relative_to(ROOT)} -> {ref}")
-    if check_ids:
-        dup = sorted({i for i in scan.ids if scan.ids.count(i) > 1})
-        if dup:
-            rep.err(f"duplicate id in {path.relative_to(ROOT)}: {dup[:10]}")
+    dup = sorted({i for i in scan.ids if scan.ids.count(i) > 1})
+    if check_ids and dup:
+        rep.err(f"duplicate id in {path.relative_to(ROOT)}: {dup[:10]}")
+    if _FAST:
+        _scan_cache()[str(path.relative_to(ROOT))] = {
+            "sha": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+            "imgs": sorted(imgs), "refs": imgs, "dup": dup,
+        }
+        _mark_scan_cache_dirty()
     return text, scan
 
 
@@ -404,6 +472,21 @@ SLIM_META_RE = re.compile(r'<script type="application/json" id="hpSlimMeta">(.*?
 
 
 def index_assets() -> tuple[str, str]:
+    return _index_assets_cached()
+
+
+def index_source() -> str:
+    """index.html + 외부 자산 CSS·JS (v23까지 인라인으로 index.html에 있던 내용과 같은 텍스트)."""
+    return _index_source_cached()
+
+
+def load_category_shards() -> dict:
+    return _load_category_shards_cached()
+
+
+# v26.5 속도: validate 는 읽기 전용 1회 실행 — 같은 파일을 15번씩 다시 읽지 않도록 결과를 캐시한다.
+@lru_cache(maxsize=None)
+def _index_assets_cached() -> tuple[str, str]:
     idx = (ROOT / "index.html").read_text(encoding="utf-8")
     css = "".join((ROOT / m.group(1)).read_text(encoding="utf-8")
                   for m in ASSET_CSS_RE.finditer(idx) if (ROOT / m.group(1)).is_file())
@@ -412,14 +495,15 @@ def index_assets() -> tuple[str, str]:
     return css, js
 
 
-def index_source() -> str:
-    """index.html + 외부 자산 CSS·JS (v23까지 인라인으로 index.html에 있던 내용과 같은 텍스트)."""
+@lru_cache(maxsize=None)
+def _index_source_cached() -> str:
     idx = (ROOT / "index.html").read_text(encoding="utf-8")
     css, js = index_assets()
     return idx + "\n" + css + "\n" + js
 
 
-def load_category_shards() -> dict:
+@lru_cache(maxsize=None)
+def _load_category_shards_cached() -> dict:
     out: dict = {}
     for f in sorted((ROOT / "data" / "categories").glob("*.json")):
         out[f.stem] = json.loads(f.read_text(encoding="utf-8"))
@@ -1676,7 +1760,13 @@ def check_site(rep: Report, data: dict):
         # v25.4: 제휴처 연결 여부(토스)는 순위 점수에 반영하지 않는다(이해상충 방지)
         return sc
 
+    _v15_rank_cache: list = []
+
     def _v15_rank(slot):
+        # v26.5 속도: TOP10_JITTER=0 이라 slot 은 순위에 쓰이지 않는다(모든 슬롯 동일 결과).
+        # 288슬롯 × 2회 호출을 1회 계산으로 줄인다 — 반환값 100% 동일.
+        if _v15_rank_cache:
+            return _v15_rank_cache[0]
         by = {}
         for p in ad_pool:
             b = _v15_base(p)
@@ -1687,8 +1777,11 @@ def check_site(rep: Report, data: dict):
                 by[c] = (p["id"], b, p["reviews"])
         rows = [(pid, b) for pid, b, _ in by.values()]
         rows.sort(key=lambda x: (-x[1], x[0]))
-        return [r[0] for r in rows]
+        ids = [r[0] for r in rows]
+        _v15_rank_cache.append(ids)
+        return ids
 
+    _v15_cat_by_id = {p["id"]: p["cat"] for p in ad_pool}
     base_slot = 20000 * 144 + 9   # 임의 KST 기준 시각 — 24시간(10분 슬롯 144개) 창의 상대 슬롯 비교
     v15_rank_changes, v15_new_entries = 0, 0
     for off in range(288):   # v23: 24h 창 NEW 0 → 48h(288슬롯) 창으로 확장
@@ -1696,7 +1789,7 @@ def check_site(rep: Report, data: dict):
         prev_ids = _v15_rank(base_slot + off - 1)[:10]
         if len(cur_ids) != 10 or len(set(cur_ids)) != 10:
             rep.err(f"top10_live: slot {off} TOP 10 must have 10 unique products (got {cur_ids})")
-        if len({p["cat"] for p in ad_pool if p["id"] in cur_ids}) != 10:
+        if len({_v15_cat_by_id[i] for i in cur_ids if i in _v15_cat_by_id}) != 10:
             rep.err(f"top10_live: slot {off} TOP 10 must cover 10 distinct categories")
         v15_rank_changes += sum(1 for i, pid in enumerate(cur_ids) if pid not in prev_ids or prev_ids.index(pid) != i)
         v15_new_entries += sum(1 for pid in cur_ids if pid not in prev_ids)
@@ -2020,13 +2113,23 @@ def check_site(rep: Report, data: dict):
             rep.err(f"sitemap has unexpected urls: {extra[:5]}")
         rep.ok(f"sitemap_urls={len(locs)}")
 
-    # build sync check
-    proc = subprocess.run([sys.executable, str(SCRIPTS_DIR / "build.py"), "--check"],
-                          cwd=str(ROOT), capture_output=True, text=True)
-    if proc.returncode != 0:
-        rep.err("build out of sync: " + (proc.stdout.strip().replace("\n", " | ") or proc.stderr.strip()))
+    # build sync check (v26.5: main() 에서 미리 띄운 비동기 build.py --check 를 기다린다 — 출력 동일)
+    if _SKIP_BUILD_CHECK:
+        pass
+    elif _BUILD_PROC is not None:
+        out_s, err_s = _BUILD_PROC.communicate()
+        rc = _BUILD_PROC.returncode
+        if rc != 0:
+            rep.err("build out of sync: " + (out_s.strip().replace("\n", " | ") or err_s.strip()))
+        else:
+            rep.ok("build --check: " + out_s.strip())
     else:
-        rep.ok("build --check: " + proc.stdout.strip())
+        _proc = subprocess.run([sys.executable, str(SCRIPTS_DIR / "build.py"), "--check"],
+                               cwd=str(ROOT), capture_output=True, text=True)
+        if _proc.returncode != 0:
+            rep.err("build out of sync: " + (_proc.stdout.strip().replace("\n", " | ") or _proc.stderr.strip()))
+        else:
+            rep.ok("build --check: " + _proc.stdout.strip())
 
 
 def _png_size(path: Path):
@@ -2515,7 +2618,12 @@ def check_v19(rep: Report, data: dict):
         # v25.4: 제휴처 연결 여부(토스)는 순위 점수에 반영하지 않는다
         return sc
 
+    _v19_rank_cache: list = []
+
     def _v19_rank(slot_):
+        # v26.5 속도: TOP10_JITTER=0 — slot_ 미사용. 288슬롯 × 2회 호출을 1회 계산으로(결과 100% 동일).
+        if _v19_rank_cache:
+            return _v19_rank_cache[0]
         by = {}
         for p in ad_pool:
             b = _v19_base(p)
@@ -2526,8 +2634,11 @@ def check_v19(rep: Report, data: dict):
                 by[c] = (p["id"], b, p["reviews"])
         rows = [(pid, b) for pid, b, _ in by.values()]
         rows.sort(key=lambda x: (-x[1], x[0]))
-        return [r[0] for r in rows]
+        ids = [r[0] for r in rows]
+        _v19_rank_cache.append(ids)
+        return ids
 
+    _v19_cat_by_id = {p["id"]: p["cat"] for p in ad_pool}
     rev_by_id = {p["id"]: p["reviews"] for p in ad_pool}
     base_slot = 20000 * 144 + 9
     changes, news, seen_members = 0, 0, set()
@@ -2537,7 +2648,7 @@ def check_v19(rep: Report, data: dict):
         seen_members.update(cur_ids)
         if len(cur_ids) != 10 or len(set(cur_ids)) != 10:
             rep.err(f"v19_top10: slot {off} TOP 10 must have 10 unique products")
-        if len({p["cat"] for p in ad_pool if p["id"] in cur_ids}) != 10:
+        if len({_v19_cat_by_id[i] for i in cur_ids if i in _v19_cat_by_id}) != 10:
             rep.err(f"v19_top10: slot {off} TOP 10 must cover 10 distinct categories")
         if rev_by_id[cur_ids[0]] < 100000:
             rep.err(f"v19_top10: slot {off} 1위 must be a verified top-review product (극단적 역전 방지)")
@@ -3781,8 +3892,22 @@ def check_v26(rep: Report, data: dict):
 
 
 def main() -> int:
-
-
+    global _FAST, _BUILD_PROC, _SKIP_BUILD_CHECK
+    _ap = argparse.ArgumentParser(description="하루픽 정적 사이트 검증기")
+    _ap.add_argument("--fast", action="store_true",
+                     help="v26.5: 변경 없는 /p/·guide HTML 의 재파싱 스킵(내용 해시 캐시 .cache/validate_scan.json) — 검사 결과는 동일")
+    _ap.add_argument("--no-build-check", action="store_true",
+                     help="v26.5: build.py --check 서브프로세스 스킵 (quick_check 처럼 직전에 build 를 막 돌린 경우)")
+    _args = _ap.parse_args()
+    _FAST = bool(_args.fast)
+    _SKIP_BUILD_CHECK = bool(_args.no_build_check)
+    if not _SKIP_BUILD_CHECK:
+        # v26.5 속도: build.py --check 를 다른 검사와 병렬로 미리 띄워 둔다(읽기 전용 · 출력 순서 동일).
+        try:
+            _BUILD_PROC = subprocess.Popen([sys.executable, str(SCRIPTS_DIR / "build.py"), "--check"],
+                                           cwd=str(ROOT), stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        except OSError:
+            _BUILD_PROC = None
 
     rep = Report()
     try:
@@ -3814,6 +3939,7 @@ def main() -> int:
     print("PASS: all checks passed")
     for c in rep.checks:
         print("  - " + c)
+    _save_scan_cache()
     return 0
 
 

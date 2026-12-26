@@ -3,4 +3,5 @@ __pycache__/
 .DS_Store
 
 .build-cache/
+.cache/
 scripts/verify_state.json
