@@ -6130,3 +6130,39 @@ html.font-xl .drops-name{font-size:16.5px}
 html.font-xl .drops-prices{font-size:15px}
 html.font-xl .drops-prices b{font-size:16.5px}
 html.font-xl .drops-badge,html.font-xl .drops-sub,html.font-xl .drops-note,html.font-xl .drops-chip,html.font-xl .drops-kicker{font-size:14.5px}
+
+/* ============ v26.10: 찜한 상품 가격 변동 요약 배너·배지 (#savedPriceBanner · saved 탭 전용) ============ */
+.saved-price-banner { display: flex; flex-direction: column; gap: 6px; margin: 10px 0 2px; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-sm); color: var(--ink); }
+.saved-price-banner[hidden] { display: none !important; }
+body:not(.saved-mode) .saved-price-banner { display: none !important; }
+.spa-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.spa-title { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; line-height: 1.4; color: var(--ink); word-break: keep-all; }
+.spa-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green); flex: 0 0 auto; }
+.spa-sub { margin: 0; font-size: 12.5px; line-height: 1.5; color: var(--sub); font-variant-numeric: tabular-nums; word-break: keep-all; }
+.spa-sub b { color: var(--ink); font-weight: 800; }
+.spa-badge { display: inline-flex; align-items: center; min-height: 22px; padding: 0 7px; border-radius: 6px; font-size: 12.5px; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.spa-badge.is-down { background: var(--green-soft); color: var(--green); }
+.spa-badge.is-up { background: var(--rose-soft); color: var(--rose); }
+.spa-badge.is-soldout { background: var(--surface-soft); color: var(--sub); border: 1px solid var(--line); }
+.spa-line { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin: 2px 0 0; font-size: 12.5px; line-height: 1.45; font-weight: 700; color: var(--green); font-variant-numeric: tabular-nums; word-break: keep-all; }
+.spa-line.is-up { color: var(--rose); }
+.spa-line s { color: var(--sub); font-weight: 600; text-decoration: line-through; text-decoration-thickness: 1px; }
+.spa-line b { font-weight: 800; color: inherit; }
+.spa-line .spa-arr { color: var(--sub); font-style: normal; font-weight: 600; }
+html[data-theme="dark"] .saved-price-banner { border-color: var(--line-strong); box-shadow: none; }
+html[data-theme="dark"] .spa-badge.is-soldout { border-color: var(--line-strong); }
+html.font-lg .spa-title { font-size: 15.5px; }
+html.font-lg .spa-sub, html.font-lg .spa-badge, html.font-lg .spa-line { font-size: 14px; }
+html.font-lg .saved-price-banner { padding: 14px 16px; border-radius: 16px; }
+html.font-lg .spa-badge { min-height: 26px; }
+html.font-xl .spa-title { font-size: 17px; }
+html.font-xl .spa-sub, html.font-xl .spa-badge, html.font-xl .spa-line { font-size: 15.5px; }
+html.font-xl .saved-price-banner { padding: 16px 18px; }
+html.font-xl .spa-badge { min-height: 28px; }
+@media (max-width: 640px) {
+  .saved-price-banner { margin-top: 8px; padding: 11px 12px; border-radius: 12px; }
+  .spa-head { align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .saved-price-banner * { transition: none !important; animation: none !important; }
+}

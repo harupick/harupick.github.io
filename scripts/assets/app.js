@@ -1131,10 +1131,12 @@
     if(currentDetailId) syncDetailSave();
     if(compareOpen) renderCompare();
     updateBottomNav();
+    if(typeof renderSavedPriceAlerts === "function") renderSavedPriceAlerts();
   }
   function toggleSave(id){
     if(!id) return;
-    if(isSaved(id)) store.del("save:" + id); else store.set("save:" + id, "1");
+    if(isSaved(id)){ store.del("save:" + id); clearSavedSnapshot(id); }
+    else { store.set("save:" + id, "1"); setSavedSnapshot(id); }
     updateSavedUI();
     if(activeTab === "saved") applyFilter();
   }
@@ -2531,6 +2533,7 @@
     const data = await loadDealData();
     dealDrops = new Map((data.drops || []).map(d => [d.id, d]));
     dealReviewUp = new Map((data.reviewUp || []).map(d => [d.id, d]));
+    setSavedPriceHistory(data, "load");
     renderTop10();
     if(searchSheet && searchSheet.classList.contains("open")) qsRender();
     /* v26.5: 할인 큰 순·할인 확인 조건이 이미 적용/시트 열림이면 실데이터 반영 후 다시 계산 */
@@ -2840,7 +2843,7 @@
     openCompareModal();
   });
   cbClear.addEventListener("click", () => {
-    cards.forEach(c => store.del("save:" + c.dataset.id));
+    savedIdsFromStore().forEach(id => { store.del("save:" + id); clearSavedSnapshot(id); });
     updateSavedUI();
     if(activeTab === "saved") applyFilter();
   });
@@ -2946,7 +2949,7 @@
       const ids = heroSaveAll.dataset.heroSave.split(",").map(s => s.trim()).filter(id => cardById.has(id));
       const add = ids.filter(id => !isSaved(id));
       if(add.length){
-        add.forEach(id => store.set("save:" + id, "1"));
+        add.forEach(id => { store.set("save:" + id, "1"); setSavedSnapshot(id); });
         updateSavedUI();
         showToast("둘 다 찜했어요 — 비교표에서 나란히 볼 수 있어요");
       } else {
@@ -5522,6 +5525,7 @@
     Array.from(savedPickSel).forEach(id => { if(!isSaved(id) || !cardById.has(id)) savedPickSel.delete(id); });
     const bar = $("#savedCompareBar");
     if(bar) bar.hidden = !on;
+    if(typeof renderSavedPriceAlerts === "function") renderSavedPriceAlerts();
     if(!on) return;
     $$("[data-cmp-pick]").forEach(inp => { inp.checked = savedPickSel.has(inp.dataset.cmpPick); });
     const cnt = $("#savedCompareCount"), go = $("#savedCompareGo");
@@ -5676,6 +5680,217 @@
     updateLastViewedBar();
   }
 
+  /* ============ v26.10: 찜한 상품 가격 변동 요약·배지 (#savedPriceBanner · 100% 클라이언트) ============ */
+  const SAVED_PRICE_PREFIX = "savep:";
+  const SAVED_ID_RE = /^[a-z0-9][a-z0-9-]*$/;
+  let savedPriceHistory = null;
+  let savedPriceHistoryState = "loading";
+  function savedCanonicalCards(){ return cards.filter(c => c.closest("#shelvesView") && c.dataset.clone !== "1"); }
+  function savedIdsFromStore(){
+    const out = [];
+    try {
+      for(let i = 0; i < localStorage.length; i++){
+        const k = localStorage.key(i);
+        if(!k || k.indexOf("save:") !== 0) continue;
+        const id = k.slice(5);
+        if(!SAVED_ID_RE.test(id) || localStorage.getItem(k) !== "1") continue;
+        out.push(id);
+      }
+    } catch(e){}
+    if(!out.length) savedCanonicalCards().forEach(c => { if(isSaved(c.dataset.id)) out.push(c.dataset.id); });
+    return out;
+  }
+  function getSavedSnapshot(id){
+    try {
+      const raw = store.get(SAVED_PRICE_PREFIX + id);
+      if(!raw) return null;
+      const j = JSON.parse(raw);
+      if(!j || typeof j !== "object") return null;
+      const p = Number(j.p);
+      if(!(p > 0)) return null;
+      return { p: p, d: (typeof j.d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(j.d)) ? j.d : null };
+    } catch(e){ return null; }
+  }
+  function setSavedSnapshot(id){
+    if(!id || !SAVED_ID_RE.test(id)) return;
+    const c = cardById.get(id);
+    const p = c ? numAttr(c.dataset.price) : null;
+    store.set(SAVED_PRICE_PREFIX + id, JSON.stringify({ p: (p && p > 0) ? p : null, d: kstToday().iso }));
+  }
+  function clearSavedSnapshot(id){ if(id && SAVED_ID_RE.test(id)) store.del(SAVED_PRICE_PREFIX + id); }
+  function getRecentPrice(id){
+    try {
+      const arr = JSON.parse(store.get(RECENT_KEY) || "[]");
+      if(!Array.isArray(arr)) return null;
+      for(let i = 0; i < arr.length; i++){
+        const it = arr[i];
+        if(it && typeof it === "object" && it.id === id){ const p = Number(it.p); return (p > 0) ? p : null; }
+      }
+    } catch(e){}
+    return null;
+  }
+  function savedCardSoldOut(c){
+    if(!c) return false;
+    if(c.dataset.soldout === "1" || c.classList.contains("soldout")) return true;
+    const parts = [];
+    const meta = c.querySelector(".p-meta"), con = c.querySelector(".p-con"), badges = c.querySelector(".p-badges");
+    if(meta) parts.push(meta.textContent || "");
+    if(con) parts.push(con.textContent || "");
+    if(badges) parts.push(badges.textContent || "");
+    return /일시품절|품절|판매\s*종료/.test(parts.join(" "));
+  }
+  function savedHistSeries(id){
+    const hist = savedPriceHistory && savedPriceHistory.history;
+    if(!hist || typeof hist !== "object") return [];
+    let dates = Array.isArray(savedPriceHistory.dates) ? savedPriceHistory.dates : Object.keys(hist);
+    dates = dates.filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d) && hist[d] && typeof hist[d] === "object").sort();
+    const pts = [];
+    dates.forEach(d => {
+      const rec = hist[d][id];
+      const p = rec && typeof rec === "object" ? Number(rec.price) : Number(rec);
+      if(p > 0) pts.push({ d: d, p: p });
+    });
+    return pts;
+  }
+  function savedFmtPct(pct){
+    const t = (Math.round(Math.abs(pct) * 10) / 10).toFixed(1);
+    return t.slice(-2) === ".0" ? t.slice(0, -2) : t;
+  }
+  function savedMd(d){ const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || "")); return m ? (Number(m[2]) + "/" + Number(m[3])) : ""; }
+  function savedChangeInfo(id){
+    const c = cardById.get(id) || null;
+    const soldout = savedCardSoldOut(c);
+    const snap = getSavedSnapshot(id);
+    const recentP = getRecentPrice(id);
+    const series = savedHistSeries(id);
+    const last = series.length ? series[series.length - 1] : null;
+    const prev = series.length > 1 ? series[series.length - 2] : null;
+    const cardP = c ? numAttr(c.dataset.price) : null;
+    const hasCardP = !!(cardP && cardP > 0);
+    const info = { id: id, state: "unknown", pct: 0, was: null, now: null, wasSrc: "", baseDate: null, obsDate: last ? last.d : null };
+    if(hasCardP) info.now = cardP;
+    else if(last) info.now = last.p;
+    if(soldout){ info.state = "soldout"; return info; }
+    let wasP = null, wasSrc = "", baseDate = null;
+    if(snap && snap.p){ wasP = snap.p; wasSrc = "save"; baseDate = snap.d; }
+    else if(recentP){ wasP = recentP; wasSrc = "view"; }
+    if(wasP){
+      let nowP = null;
+      if(hasCardP) nowP = cardP;
+      else if(wasSrc === "save" && last && (!baseDate || last.d >= baseDate)) nowP = last.p;
+      if(!nowP) return info;
+      info.was = wasP; info.now = nowP; info.wasSrc = wasSrc; info.baseDate = baseDate;
+      if(wasP === nowP){ info.state = "same"; return info; }
+      info.pct = (nowP - wasP) / wasP * 100;
+      info.state = info.pct < 0 ? "down" : "up";
+      return info;
+    }
+    if(prev && last && prev.p !== last.p){
+      info.was = prev.p; info.now = last.p; info.wasSrc = "obs"; info.baseDate = prev.d; info.obsDate = last.d;
+      info.pct = (last.p - prev.p) / prev.p * 100;
+      info.state = info.pct < 0 ? "down" : "up";
+    }
+    return info;
+  }
+  function savedSummary(list){
+    const s = { total: list.length, down: 0, up: 0, soldout: 0, same: 0, unknown: 0, maxDown: null, maxUp: null };
+    list.forEach(it => {
+      if(it.state === "down"){ s.down++; if(!s.maxDown || it.pct < s.maxDown.pct) s.maxDown = it; }
+      else if(it.state === "up"){ s.up++; if(!s.maxUp || it.pct > s.maxUp.pct) s.maxUp = it; }
+      else if(it.state === "soldout") s.soldout++;
+      else if(it.state === "same") s.same++;
+      else s.unknown++;
+    });
+    return s;
+  }
+  function setSavedPriceHistory(data, src){
+    try {
+      if(data && data.ok !== false && data.history && typeof data.history === "object"){
+        const base = (Array.isArray(data.dates) && data.dates.length) ? data.dates : Object.keys(data.history);
+        savedPriceHistory = { dates: base.filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort(), history: data.history };
+        savedPriceHistoryState = "ok";
+      } else if(src === "load"){ savedPriceHistoryState = "fail"; }
+      renderSavedPriceAlerts();
+    } catch(e){}
+  }
+  function clearSavedBadges(){ $$(".spa-badge, .spa-line").forEach(el => el.remove()); }
+  function renderSavedPriceBadges(infos){
+    const map = new Map(infos.map(x => [x.id, x]));
+    savedCanonicalCards().forEach(c => {
+      const id = c.dataset.id || "";
+      const info = isSaved(id) ? map.get(id) : null;
+      $$(".spa-badge, .spa-line", c).forEach(el => el.remove());
+      if(!info || (info.state !== "down" && info.state !== "up" && info.state !== "soldout")) return;
+      const holder = c.querySelector(".p-badges");
+      const priceRow = c.querySelector(".p-price-row");
+      const label = info.state === "down" ? "-" + savedFmtPct(info.pct) + "%"
+        : info.state === "up" ? "+" + savedFmtPct(info.pct) + "%" : "일시품절";
+      const srcTxt = info.wasSrc === "save" ? "찜할 때" : info.wasSrc === "view" ? "최근 본 가격" : "이전 기록";
+      const tip = info.state === "soldout" ? "일시품절된 상품이에요"
+        : (srcTxt + " " + wonComma(info.was) + "원 → 지금 " + wonComma(info.now) + "원 (" + (info.state === "down" ? "내림 " : "올림 ") + savedFmtPct(info.pct) + "%)");
+      if(holder){
+        const b = document.createElement("span");
+        b.className = "spa-badge is-" + info.state;
+        b.setAttribute("data-spa-badge", id);
+        b.textContent = label;
+        b.title = tip;
+        holder.insertBefore(b, holder.firstChild);
+      }
+      if(priceRow && info.state !== "soldout" && info.was && info.now){
+        const line = document.createElement("div");
+        line.className = "spa-line is-" + info.state;
+        line.setAttribute("data-spa-line", id);
+        line.innerHTML = '<span>' + srcTxt + ' <s>' + esc(wonComma(info.was)) + '</s></span>'
+          + '<i class="spa-arr" aria-hidden="true">→</i><b>' + esc(wonComma(info.now)) + '</b>';
+        priceRow.insertAdjacentElement("afterend", line);
+      }
+    });
+  }
+  function renderSavedPriceAlerts(){
+    const box = $("#savedPriceBanner");
+    if(activeTab !== "saved"){
+      if(box) box.hidden = true;
+      clearSavedBadges();
+      return;
+    }
+    const infos = savedIdsFromStore().map(savedChangeInfo);
+    const sum = savedSummary(infos);
+    renderSavedPriceBadges(infos);
+    if(!box) return;
+    if(!sum.total){ box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    const parts = [];
+    if(sum.down) parts.push("가격이 내려간 상품 " + sum.down + "건");
+    if(sum.up) parts.push("가격이 올라간 상품 " + sum.up + "건");
+    if(sum.soldout) parts.push("일시품절 " + sum.soldout + "건");
+    if(!parts.length) parts.push(sum.unknown && !sum.same ? "가격 기록 확인 중" : "가격 변동 없음");
+    const title = "찜한 상품 " + sum.total + "개 중 " + parts.join(" · ");
+    let sub = "";
+    const suffix = x => x.wasSrc === "save" ? " (찜할 때 가격 기준)" : x.wasSrc === "view" ? " (최근 본 가격 기준)" : " (" + savedMd(x.baseDate) + " 기록 기준)";
+    if(sum.maxDown && sum.maxDown.was && sum.maxDown.now){
+      sub = "최대 <b>-" + savedFmtPct(sum.maxDown.pct) + "%</b> 내림 · " + wonComma(sum.maxDown.was) + "원 → " + wonComma(sum.maxDown.now) + "원" + suffix(sum.maxDown);
+    } else if(sum.maxUp && sum.maxUp.was && sum.maxUp.now){
+      sub = "최대 <b>+" + savedFmtPct(sum.maxUp.pct) + "%</b> 올림 · " + wonComma(sum.maxUp.was) + "원 → " + wonComma(sum.maxUp.now) + "원" + suffix(sum.maxUp);
+    } else if(savedPriceHistoryState === "fail"){
+      sub = "가격 기록을 불러오지 못해 찜할 때 가격과 지금 가격만 비교했어요.";
+    } else if(savedPriceHistoryState === "loading"){
+      sub = "가격 기록을 불러오는 중이에요…";
+    } else if(sum.unknown){
+      sub = "가격 기록이 없는 상품 " + sum.unknown + "개는 아직 비교하지 못했어요.";
+    } else if(sum.same){
+      sub = "찜한 상품의 가격이 아직 바뀌지 않았어요.";
+    }
+    box.innerHTML =
+      '<div class="spa-head"><strong class="spa-title"><span class="spa-dot" aria-hidden="true"></span>' + esc(title) + '</strong></div>'
+      + (sub ? '<p class="spa-sub">' + sub + '</p>' : "");
+  }
+  function initSavedPriceAlerts(){
+    window.addEventListener("storage", e => {
+      const k = e && e.key;
+      if(!k || String(k).indexOf("save:") === 0 || String(k).indexOf("savep:") === 0 || k === RECENT_KEY) renderSavedPriceAlerts();
+    });
+  }
+
   buildCatGrid();
   buildCatSheet();
   updateChipCounts();
@@ -5714,6 +5929,7 @@
   initPriceChart();
   renderRecent();
   initV266();
+  initSavedPriceAlerts();
   /* ---------- v26: 상품번호 딥링크 /?code=042 (또는 ?no=42) — /p/ 있으면 이동, 없으면 카드 로드 후 상세 모달 ---------- */
   function hpMetaJson(){ try{ return JSON.parse(($("#hpSlimMeta") || {}).textContent || "{}"); }catch(e){ return {}; } }
   function initCodeDeepLink(){
@@ -6020,6 +6236,7 @@
           .then(r => r.ok ? r.json() : null)
           .then(ph => {
             if(!ph || !ph.history || typeof ph.history !== "object") return;
+            setSavedPriceHistory({ ok: true, dates: ph.dates, history: ph.history }, "live");
             const dates = Object.keys(ph.history).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d) && ph.history[d] && Object.keys(ph.history[d]).length > 0).sort();
             if(dates.length < 2) return;
             const curD = dates[dates.length - 1], prevD = dates[dates.length - 2];
