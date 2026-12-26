@@ -2594,7 +2594,7 @@ def render_cat_grid(data: dict) -> str:
         n = counts.get(cid, 0)
         num = c.get("num") or ""
         out.append(
-            f'<button class="hp26-cat" type="button" data-goto-cat="{esc_attr(cid)}" aria-label="{esc_attr(c["label"])} {n}종 모아 보기">'
+            f'<button class="hp26-cat" type="button" data-goto-cat="{esc_attr(cid)}" aria-label="{esc_attr(c["label"])} {n}종 모아보기">'
             f'<span class="hp26-cat-num">{esc_text(num)}</span>'
             f'<span class="hp26-cat-name">{esc_text(c["label"])}</span>'
             f'<span class="hp26-cat-count">{n}종</span></button>'
