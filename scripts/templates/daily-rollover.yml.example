@@ -1,0 +1,44 @@
+name: Daily Rollover & Validate
+
+on:
+  schedule:
+    # 00:05 KST (15:05 UTC previous day)
+    - cron: '5 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rollover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild and validate
+        env:
+          TZ: Asia/Seoul
+        run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+
+      - name: Commit updated files if changed
+        env:
+          TZ: Asia/Seoul
+        run: |
+          if git diff --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          TODAY=$(date +%Y-%m-%d)
+          git config user.name "harupick-bot"
+          git config user.email "harupick@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: ${TODAY} 자동 롤오버 및 빌드 동기화"
+          git push
