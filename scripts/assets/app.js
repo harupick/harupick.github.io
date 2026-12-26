@@ -752,6 +752,9 @@
       return null;
     }
     heroTodayIdx = 0;
+    const prevIdx = heroActiveIdx;
+    const prevSlideCount = track ? track.querySelectorAll(".hero-slide").length : 0;
+    const keepIdx = (heroExpanded && prevIdx > 0 && prevIdx < order.length && order.length === prevSlideCount) ? prevIdx : 0;
     if(track){
       track.innerHTML = order.map((p, i) => heroSlideMarkup(p, i, 0, info)).join("");
       track.scrollLeft = 0;
@@ -761,7 +764,7 @@
     const dots = $("#heroDots");
     if(dots){
       const dotMax = Math.min(order.length, 7);
-      dots.innerHTML = order.slice(0, dotMax).map((p, i) => '<button class="c-dot' + (i === 0 ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '지난 맞대결 ' + (i + 1) + ' / ' + order.length + ' 보기') + '"' + (i === 0 ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("")
+      dots.innerHTML = order.slice(0, dotMax).map((p, i) => '<button class="c-dot' + (i === keepIdx ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '지난 맞대결 ' + (i + 1) + ' / ' + order.length + ' 보기') + '"' + (i === keepIdx ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("")
         + (order.length > dotMax ? '<span class="hero-dots-more" aria-hidden="true">+' + (order.length - dotMax) + '</span>' : '');
     }
     const pair = order[0] || null;
@@ -772,8 +775,8 @@
     heroEl.classList.remove("hidden");
     heroEl.setAttribute("data-hero-pair", heroCmpVal(pair));
     heroEl.setAttribute("data-hero-date", info.iso);
-    heroActiveIdx = 0;
-    heroScrollTo(0, false);
+    heroActiveIdx = keepIdx;
+    heroScrollTo(keepIdx, false);
     quizRestoreAll();
     return pair;
   }
@@ -5973,6 +5976,19 @@
             if(sub) sub.innerHTML = '<b>' + esc(prevMd) + ' → ' + esc(curMd) + ' 비교</b> · 실제 인하 확인 <b>' + cappedRows.length + '종</b>';
             const cta = $(".hpd-cta", bar);
             if(cta) cta.innerHTML = '전체 ' + cappedRows.length + '건 <span aria-hidden="true">→</span>';
+            bar.setAttribute("aria-label", "가격 인하 공지 · " + prevMd + " → " + curMd + " 비교 " + cappedRows.length + "건");
+            const hpdTrack = $("#hpdTrack", bar);
+            if(hpdTrack){
+              const top5 = cappedRows.slice(0, 5);
+              hpdTrack.innerHTML = top5.map((r, i) => {
+                const diff = r[5] - r[6], pct = pctStr(diff / r[5] * 100);
+                return '<button class="hpd-slide' + (i === 0 ? ' is-on' : '') + '" type="button" data-drop-open="' + esc(r[0]) + '">'
+                  + '<span class="hpd-name">' + esc(r[3]) + '</span> '
+                  + '<span class="hpd-was"><s>' + wonComma(r[5]) + '</s></span> '
+                  + '<span class="hpd-now"><b>' + wonComma(r[6]) + '</b></span> '
+                  + '<span class="hpd-pct">-' + pct + '%</span></button>';
+              }).join("");
+            }
             buildDropRows();
             sortDropRows("pct");
             list.setAttribute("data-count", String(list.children.length));
