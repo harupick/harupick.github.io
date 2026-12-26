@@ -2133,7 +2133,7 @@ def hero_verdict(a: dict, b: dict) -> str:
                 friendly.append(x)
         joined = "·".join(friendly)
         if any(x in ("리뷰", "가성비", "가격") for x in t2):
-            return f"{joined} 좋으면 {side}"
+            return f"{joined} 좋은 건 {side}"
         return f"{joined} 원하면 {side}"
 
     if traits_a and traits_b:
