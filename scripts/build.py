@@ -2934,7 +2934,7 @@ DETAIL_CODE_CSS = (
 )
 DETAIL_PRODLINE_RE = re.compile(r'        <p class="hp-prodline">.*?</p>\n', re.S)
 DETAIL_CTA_PRIMARY_RE = re.compile(
-    r'[ \t]*<a class="btn primary" href="(?P<link>[^"]+)" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 구매하기.*?</a>\n'
+    r'[ \t]*<a class="btn primary" href="(?P<link>[^"]+)" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 현재가 확인.*?</a>\n'
 )
 
 
