@@ -6466,7 +6466,7 @@ document.addEventListener("click", (e) => {
   if(q) q.value = "";
   if(kind === "under10k"){
     budgetSel = "b1";
-    if(sortSel) sortSel.value = "recommended";
+    if(sortSel) sortSel.value = "reviews";
   } else if(kind === "rev10k"){
     sfRev = true;
     if(sortSel) sortSel.value = "reviews";
