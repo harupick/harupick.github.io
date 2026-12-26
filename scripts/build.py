@@ -2367,7 +2367,14 @@ def hero_pool(data: dict) -> list[dict]:
 
     selected.sort(key=lambda x: (-x[0], x[1], x[2], x[3]["id"]))
     pool = []
+    HERO_BAD_PAIRS = {
+        frozenset(("hygrometer-bruma-bt11", "battery-duracell-cr2032-4")),
+        frozenset(("multitap-hyundai-server-4-hdsval-gn43t", "multitapbox-marketplan-woodwhite-10")),
+        frozenset(("keyboardset-logitech-mk235", "mouse-redbean-dual-receiver-a37r")),
+    }
     for _sc, cat, g, a, b in selected:
+        if frozenset((a["id"], b["id"])) in HERO_BAD_PAIRS:
+            continue
         noun = g.replace("·", " ").strip()
         shortA, shortB = hero_short_name(a), hero_short_name(b)
         # v25.2 비교표 열 헤더 — 같은 카테고리명 금지, 브랜드(고유 짧은 이름)로 구분 (61쌍 전부 상이)
