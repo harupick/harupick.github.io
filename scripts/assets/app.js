@@ -239,7 +239,7 @@
     if(!el) return;
     el.textContent = text;
   }
-  const HOME_TOP_N = 5;   // v26: 홈 메인 '오늘의 추천 상품 TOP 5' (베스트 탭 #homeBest 는 10종 그대로)
+  const HOME_TOP_N = 10;   // v26.2: 홈 메인 '오늘의 추천 상품 TOP 10' (2줄×5칸) — 베스트 탭 #homeBest 와 같은 10종
   function renderTop10(slot){
     const s = (typeof slot === "number") ? slot : top10SlotNow();
     const board = top10BoardAt(s);
@@ -2528,8 +2528,20 @@
     });
     return true;
   }
+  /* v26.2: /#search → 홈 히어로 통합 검색창으로 부드럽게 스크롤 + 자동 포커스 (리틀리 최상단 버튼 대응 · 모바일 바로 입력) */
+  function focusHeroSearch(){
+    if(!qHero) return false;
+    const wasHome = isHomeMode();
+    if(!wasHome) setTab("home");
+    const focusNow = () => { try { qHero.focus({ preventScroll: true }); } catch(e){ try { qHero.focus(); } catch(e2){} } };
+    const scrollNow = () => { try { qHero.scrollIntoView({ behavior: "smooth", block: "center" }); } catch(e){ try { qHero.scrollIntoView(); } catch(e2){} } };
+    if(wasHome){ scrollNow(); focusNow(); }
+    else setTimeout(() => { scrollNow(); focusNow(); }, 240);
+    return true;
+  }
   function onHashChange(){
     if(location.hash === "#calc"){ openCalcModal(); return; }   /* v25.5: /#calc → 전기세 계산기 */
+    if(location.hash === "#search"){ focusHeroSearch(); return; }   /* v26.2: /#search → 검색창 포커스 */
     const id = productIdFromHash();
     if(id){
       if(currentDetailId && detailModal.classList.contains("open")) closeModal(detailModal);
@@ -2539,6 +2551,7 @@
   }
   function openFromHash(){
     if(location.hash === "#calc"){ openCalcModal(); return true; }   /* v25.5: /#calc → 전기세 계산기 */
+    if(location.hash === "#search") return focusHeroSearch();   /* v26.2: /#search → 검색창 포커스 */
     const id = productIdFromHash();
     if(id) return focusCardFromHash(id);
     return false;
@@ -2990,15 +3003,77 @@
     });
   }
 
-  /* ============ v17/v25: 취향 배경 테마(5종+시즌 자동) · 포인트 컬러(5종+시즌 자동) · 라이트/다크 ============ */
+  /* ============ v17/v25/v26.2: 화면 취향 스튜디오 — 배경 무드 14 × 포인트 컬러 14 × 카드 스타일 4 × 모서리 4 × 글꼴 3 × 보기 밀도 2 = 18,816 조합 ============ */
   const THEME_KEY = "hp_theme";
   const BG_KEY = "hp_bg_theme";
   const ACCENT_KEY = "hp_accent";
   const BG_PREV_KEY = "hp_bg_prev";
-  const BG_LABEL = { auto: "시즌 자동", white: "화이트", paper: "웜 페이퍼", sage: "세이지", blue: "클라우드", dark: "다크 차콜", xmas: "크리스마스" };
-  const ACCENT_LABEL = { auto: "시즌 자동", black: "클래식 블랙", coral: "코랄", emerald: "에메랄드", royal: "로얄 블루", violet: "바이올렛", xmas: "베리 레드", seollal: "딥 버건디", spring: "소프트 코랄", summer: "로얄 블루", autumn: "번트 앰버" };
-  const SEASON_BG = { xmas: "xmas", seollal: "paper", spring: "white", summer: "blue", autumn: "paper", base: "white" };
-  const SEASON_AC = { xmas: "xmas", seollal: "seollal", spring: "spring", summer: "summer", autumn: "autumn", base: "black" };
+  const CARD_KEY = "hp_card_style";
+  const RADIUS_KEY = "hp_radius";
+  const DENSITY_KEY = "hp_density";
+  const DARK_BG = { midnight: 1, charcoal: 1, espresso: 1, navy: 1, forest: 1 };
+  const BG_ALIAS = { dark: "charcoal", blue: "sky" };
+  const AC_ALIAS = { black: "ink", royal: "cobalt", violet: "plum" };
+  const TS_BG = [
+    { id: "white",    name: "퓨어 화이트", dot: "#FFFFFF" },
+    { id: "paper",    name: "웜 페이퍼",   dot: "#F6F3EE" },
+    { id: "ivory",    name: "아이보리",    dot: "#FAF7EF" },
+    { id: "sage",     name: "세이지",      dot: "#DCE9DF" },
+    { id: "mint",     name: "민트",        dot: "#D5F0E3" },
+    { id: "sky",      name: "스카이",      dot: "#DCE9F8" },
+    { id: "lavender", name: "라벤더",      dot: "#E4DEFA" },
+    { id: "peach",    name: "피치",        dot: "#F9DDD0" },
+    { id: "sand",     name: "샌드",        dot: "#EADFC7" },
+    { id: "midnight", name: "미드나잇",    dot: "#0E0E10" },
+    { id: "charcoal", name: "차콜",        dot: "#1F1F1F" },
+    { id: "espresso", name: "에스프레소",  dot: "#2A1E15" },
+    { id: "navy",     name: "딥 네이비",   dot: "#0F1B33" },
+    { id: "forest",   name: "포레스트",    dot: "#14261F" }
+  ];
+  const TS_AC = [
+    { id: "ink",        name: "잉크",     dot: "#141414", dotDark: "#E4E4E7" },
+    { id: "forest",     name: "포레스트", dot: "#15803D", dotDark: "#6FD3A3" },
+    { id: "coral",      name: "코랄",     dot: "#E2554A", dotDark: "#FF8E82" },
+    { id: "burgundy",   name: "버건디",   dot: "#9B1C31", dotDark: "#F08A9B" },
+    { id: "cobalt",     name: "코발트",   dot: "#2457D6", dotDark: "#7FA8FF" },
+    { id: "amber",      name: "앰버",     dot: "#B45309", dotDark: "#F2B35C" },
+    { id: "plum",       name: "플럼",     dot: "#7343D6", dotDark: "#C39BFF" },
+    { id: "teal",       name: "틸",       dot: "#0F766E", dotDark: "#4FD1D9" },
+    { id: "rose",       name: "로즈",     dot: "#D6336C", dotDark: "#FF8FB0" },
+    { id: "slate",      name: "슬레이트", dot: "#475569", dotDark: "#A5B4C8" },
+    { id: "olive",      name: "올리브",   dot: "#65731F", dotDark: "#B5C46A" },
+    { id: "indigo",     name: "인디고",   dot: "#4338CA", dotDark: "#9AA5FF" },
+    { id: "terracotta", name: "테라코타", dot: "#C2502A", dotDark: "#F09A6B" },
+    { id: "emerald",    name: "에메랄드", dot: "#15805A", dotDark: "#4FD1A0" }
+  ];
+  const TS_CARD = [
+    { id: "flat", name: "플랫" }, { id: "soft", name: "소프트" }, { id: "line", name: "라인" }, { id: "glass", name: "글래스" }
+  ];
+  const TS_RADIUS = [
+    { id: "sharp", name: "샤프" }, { id: "default", name: "기본" }, { id: "smooth", name: "부드럽게" }, { id: "round", name: "라운드" }
+  ];
+  const TS_FONT = [
+    { id: "base", name: "기본 글씨" }, { id: "lg", name: "큰 글씨" }, { id: "xl", name: "아주 큰 글씨" }
+  ];
+  const TS_DENSITY = [
+    { id: "cozy", name: "여유롭게" }, { id: "compact", name: "한눈에" }
+  ];
+  const TS_PRESETS = [
+    { id: "editorial", name: "에디토리얼", sub: "기본", bg: "white", ac: "ink", card: "soft", radius: "default", font: "base", density: "cozy" },
+    { id: "musinsa",   name: "무신사 다크", sub: "블랙·샤프", bg: "midnight", ac: "ink", card: "flat", radius: "sharp", font: "base", density: "compact" },
+    { id: "olive",     name: "올리브 세이지", sub: "차분한 그린", bg: "sage", ac: "olive", card: "soft", radius: "smooth", font: "base", density: "cozy" },
+    { id: "study",     name: "따뜻한 서재", sub: "에스프레소·앰버", bg: "espresso", ac: "amber", card: "soft", radius: "smooth", font: "lg", density: "cozy" },
+    { id: "ocean",     name: "시원한 오션", sub: "스카이·글래스", bg: "sky", ac: "cobalt", card: "glass", radius: "smooth", font: "base", density: "cozy" },
+    { id: "senior",    name: "고대비 어르신", sub: "아주 큰 글씨", bg: "white", ac: "forest", card: "line", radius: "default", font: "xl", density: "cozy" }
+  ];
+  const BG_LABEL = { auto: "시즌 자동", xmas: "크리스마스" };
+  const ACCENT_LABEL = { auto: "시즌 자동", xmas: "베리 레드", seollal: "딥 버건디", spring: "소프트 코랄", summer: "코발트", autumn: "번트 앰버" };
+  TS_BG.forEach(b => { BG_LABEL[b.id] = b.name; });
+  TS_AC.forEach(a => { ACCENT_LABEL[a.id] = a.name; });
+  const BG_PREF_LIST = ["auto"].concat(TS_BG.map(b => b.id));
+  const AC_PREF_LIST = ["auto"].concat(TS_AC.map(a => a.id));
+  const SEASON_BG = { xmas: "xmas", seollal: "paper", spring: "white", summer: "sky", autumn: "paper", base: "white" };
+  const SEASON_AC = { xmas: "xmas", seollal: "seollal", spring: "spring", summer: "summer", autumn: "autumn", base: "ink" };
   function kstSeason(){
     const k = new Date(Date.now() + 9 * 3600 * 1000), m = k.getUTCMonth() + 1, d = k.getUTCDate();
     if(m === 12 && d >= 20 && d <= 25) return "xmas";
@@ -3008,21 +3083,40 @@
     if(m >= 9 && m <= 11) return "autumn";
     return "base";
   }
+  function normBgPref(raw){
+    if(raw === null || raw === undefined || raw === "") return null;
+    const v = BG_ALIAS[raw] || raw;
+    return BG_PREF_LIST.indexOf(v) >= 0 ? v : null;
+  }
+  function normAcPref(raw){
+    if(raw === null || raw === undefined || raw === "") return null;
+    const v = AC_ALIAS[raw] || raw;
+    return AC_PREF_LIST.indexOf(v) >= 0 ? v : null;
+  }
   function themePrefs(){
-    let bg = store.get(BG_KEY), ac = store.get(ACCENT_KEY) || "auto";
-    if(bg === null) bg = store.get(THEME_KEY) === "dark" ? "dark" : "auto";
-    if(["auto", "white", "paper", "sage", "blue", "dark"].indexOf(bg) < 0) bg = "auto";
-    if(["auto", "black", "coral", "emerald", "royal", "violet"].indexOf(ac) < 0) ac = "auto";
+    let bg = normBgPref(store.get(BG_KEY));
+    if(bg === null) bg = store.get(THEME_KEY) === "dark" ? "midnight" : "auto";
+    const ac = normAcPref(store.get(ACCENT_KEY)) || "auto";
     return { bg: bg, ac: ac };
+  }
+  function stylePrefs(){
+    let card = store.get(CARD_KEY); if(["flat","soft","line","glass"].indexOf(card) < 0) card = "soft";
+    let radius = store.get(RADIUS_KEY); if(["sharp","default","smooth","round"].indexOf(radius) < 0) radius = "default";
+    let font = store.get(FONT_KEY) || "base";
+    if(font === "normal") font = "base";
+    if(["base","lg","xl"].indexOf(font) < 0) font = "base";
+    let density = store.get(DENSITY_KEY); if(["cozy","compact"].indexOf(density) < 0) density = "cozy";
+    return { card: card, radius: radius, font: font, density: density };
   }
   function resolvedTheme(){
     const p = themePrefs(), season = kstSeason();
-    return { bg: p.bg === "auto" ? SEASON_BG[season] : p.bg, ac: p.ac === "auto" ? SEASON_AC[season] : p.ac,
-             season: season, bgPref: p.bg, acPref: p.ac };
+    const bg = p.bg === "auto" ? SEASON_BG[season] : p.bg;
+    const ac = p.ac === "auto" ? SEASON_AC[season] : p.ac;
+    return { bg: bg, ac: ac, season: season, bgPref: p.bg, acPref: p.ac, dark: !!DARK_BG[bg] };
   }
   function currentTheme(){ return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
   function syncThemeUI(){
-    const r = resolvedTheme(), dark = r.bg === "dark";
+    const r = resolvedTheme(), dark = r.dark;
     const label = dark ? "라이트모드로 전환" : "다크모드로 전환";
     const btn = $("#headerThemeBtn");
     if(btn){
@@ -3046,60 +3140,73 @@
     if(adesc) adesc.textContent = r.acPref === "auto" ? ("시즌 자동 · " + ACCENT_LABEL[r.ac]) : ACCENT_LABEL[r.ac];
     const badge = $("#seasonBadge");
     if(badge) badge.hidden = r.bg !== "xmas";
+    syncStudioUI();
   }
   function applyThemeAttrs(r){
     const de = document.documentElement;
-    de.setAttribute("data-theme", r.bg === "dark" ? "dark" : "light");
+    const dark = !!DARK_BG[r.bg];
+    if(dark) de.setAttribute("data-theme", "dark"); else de.setAttribute("data-theme", "light");
     de.setAttribute("data-bg-theme", r.bg);
     de.setAttribute("data-accent", r.ac);
     de.setAttribute("data-season", r.season);
     const xpTxt = $("#xmasPillTxt");
     if(xpTxt) xpTxt.textContent = (r.season === "xmas") ? "MERRY CHRISTMAS · 연말 시즌" : "";   /* v25.5: 시즌에만 문구 주입 */
     const meta = document.querySelector('meta[name=theme-color]');
-    if(meta) meta.setAttribute("content", r.bg === "dark" ? "#0E0E10" : "#141414");
+    if(meta) meta.setAttribute("content", dark ? "#0E0E10" : "#141414");
+  }
+  function applyStyleAttrs(s){
+    const de = document.documentElement;
+    de.setAttribute("data-card-style", s.card);
+    de.setAttribute("data-radius", s.radius);
+    de.setAttribute("data-density", s.density);
+    de.setAttribute("data-font-scale", s.font);
+    if(s.font === "lg" || s.font === "xl") de.classList.add("font-lg"); else de.classList.remove("font-lg");
+    de.classList.toggle("font-xl", s.font === "xl");
   }
   function setBgTheme(pref, persist){
-    if(pref === "dark"){
+    const p = normBgPref(pref) || "auto";
+    if(DARK_BG[p]){
       const cur = themePrefs().bg;
-      if(cur !== "dark") store.set(BG_PREV_KEY, cur);
-    } else if(pref !== "auto"){
-      store.set(BG_PREV_KEY, pref);
+      if(!DARK_BG[cur]) store.set(BG_PREV_KEY, cur);
+    } else if(p !== "auto"){
+      store.set(BG_PREV_KEY, p);
     }
-    store.set(BG_KEY, pref);
-    applyThemeAttrs(resolvedTheme());
+    store.set(BG_KEY, p);
+    const r = resolvedTheme();
+    applyThemeAttrs(r);
     syncThemeUI();
     if(persist !== false){
-      const r = resolvedTheme();
-      const msg = pref === "dark" ? "다크 차콜 배경으로 바꿨어요"
-        : (pref === "auto" ? "시즌 자동 배경으로 바꿨어요" : BG_LABEL[r.bg] + " 배경으로 바꿨어요");
-      store.set(THEME_KEY, pref === "dark" ? "dark" : "light");
+      const msg = p === "auto" ? "시즌 자동 배경으로 바꿨어요" : (BG_LABEL[r.bg] + " 배경으로 바꿨어요");
+      store.set(THEME_KEY, r.dark ? "dark" : "light");
       showToast(msg);
     }
   }
   function setAccentTheme(pref, persist){
-    store.set(ACCENT_KEY, pref);
-    applyThemeAttrs(resolvedTheme());
+    const p = normAcPref(pref) || "auto";
+    store.set(ACCENT_KEY, p);
+    const r = resolvedTheme();
+    applyThemeAttrs(r);
     syncThemeUI();
     if(persist !== false){
-      const r = resolvedTheme();
-      showToast(pref === "auto" ? "시즌 자동 포인트로 바꿨어요" : ACCENT_LABEL[r.ac] + " 포인트로 바꿨어요");
+      showToast(p === "auto" ? "시즌 자동 포인트로 바꿨어요" : (ACCENT_LABEL[r.ac] + " 포인트로 바꿨어요"));
     }
   }
   function setTheme(mode, persist){
-    if(mode === "dark") setBgTheme("dark", persist !== false);
+    if(mode === "dark") setBgTheme("midnight", persist !== false);
     else if(mode === "light"){
-      const prev = store.get(BG_PREV_KEY);
-      setBgTheme((prev && prev !== "dark") ? prev : "white", persist !== false);
+      const prev = normBgPref(store.get(BG_PREV_KEY));
+      setBgTheme((prev && prev !== "auto" && !DARK_BG[prev]) ? prev : "white", persist !== false);
     } else setBgTheme(mode, persist !== false);
   }
   function toggleTheme(){
     if(currentTheme() === "dark"){
-      const prev = store.get(BG_PREV_KEY);
-      setBgTheme((prev && prev !== "dark") ? prev : "white", true);
-    } else setBgTheme("dark", true);
+      const prev = normBgPref(store.get(BG_PREV_KEY));
+      setBgTheme((prev && prev !== "auto" && !DARK_BG[prev]) ? prev : "white", true);
+    } else setBgTheme("midnight", true);
   }
   function initTheme(){
     applyThemeAttrs(resolvedTheme());
+    applyStyleAttrs(stylePrefs());
     syncThemeUI();
     const btn = $("#headerThemeBtn");
     if(btn) btn.addEventListener("click", toggleTheme);
@@ -3111,6 +3218,170 @@
       const v = b.getAttribute("data-accent-set");
       if(v !== themePrefs().ac) setAccentTheme(v, true); else syncThemeUI();
     }));
+  }
+
+  /* ---------- v26.2: 화면 취향 스튜디오 (#themeStudioSheet · 전체 메뉴 1버튼 → 모달) ---------- */
+  const themeStudioModal = $("#themeStudioSheet");
+  function tsFind(list, id){ for(let i = 0; i < list.length; i++){ if(list[i].id === id) return list[i]; } return null; }
+  function presetForState(r, s){
+    for(let i = 0; i < TS_PRESETS.length; i++){
+      const p = TS_PRESETS[i];
+      const bgOk = (r.bgPref === p.bg) || (r.bgPref === "auto" && r.bg === p.bg);
+      const acOk = (r.acPref === p.ac) || (r.acPref === "auto" && r.ac === p.ac);
+      if(bgOk && acOk && s.card === p.card && s.radius === p.radius && s.font === p.font && s.density === p.density) return p;
+    }
+    return null;
+  }
+  function syncStudioUI(){
+    const r = resolvedTheme(), s = stylePrefs();
+    const preset = presetForState(r, s);
+    const bgName = BG_LABEL[r.bg] || r.bg, acName = ACCENT_LABEL[r.ac] || r.ac;
+    const cardName = (tsFind(TS_CARD, s.card) || {}).name || s.card;
+    const radName = (tsFind(TS_RADIUS, s.radius) || {}).name || s.radius;
+    const fontName = (tsFind(TS_FONT, s.font) || {}).name || s.font;
+    const densName = (tsFind(TS_DENSITY, s.density) || {}).name || s.density;
+    /* 전체 메뉴 1줄 진입 버튼 = 프리셋 이름(또는 조합) + 색상 도트 미리보기 */
+    const desc = $("#menuStudioDesc");
+    if(desc) desc.textContent = (preset ? preset.name + " · " : "") + bgName + " · " + acName;
+    const bgDot = $("#menuStudioBgDot"), acDot = $("#menuStudioAcDot");
+    const bgDef = tsFind(TS_BG, r.bg), acDef = tsFind(TS_AC, r.ac);
+    if(bgDot) bgDot.style.background = bgDef ? bgDef.dot : (r.bg === "xmas" ? "conic-gradient(from 210deg, #14532D, #B4232E, #F1F5F2, #14532D)" : "#FFFFFF");
+    if(acDot) acDot.style.background = acDef ? (r.dark ? acDef.dotDark : acDef.dot) : "var(--accent-solid)";
+    if(!themeStudioModal) return;
+    $$("[data-tsp-bg]", themeStudioModal).forEach(b => { const on = b.getAttribute("data-tsp-bg") === r.bg; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("[data-tsp-ac]", themeStudioModal).forEach(b => { const on = b.getAttribute("data-tsp-ac") === r.ac; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("[data-tsp-card]", themeStudioModal).forEach(b => { const on = b.getAttribute("data-tsp-card") === s.card; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("[data-tsp-radius]", themeStudioModal).forEach(b => { const on = b.getAttribute("data-tsp-radius") === s.radius; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("[data-tsp-font]", themeStudioModal).forEach(b => { const on = b.getAttribute("data-tsp-font") === s.font; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("[data-tsp-density]", themeStudioModal).forEach(b => { const on = b.getAttribute("data-tsp-density") === s.density; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    $$("[data-tsp-preset]", themeStudioModal).forEach(b => { const on = !!preset && b.getAttribute("data-tsp-preset") === preset.id; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    const autoBtn = $("[data-tsp-auto]", themeStudioModal);
+    if(autoBtn) autoBtn.setAttribute("aria-pressed", (r.bgPref === "auto" && r.acPref === "auto") ? "true" : "false");
+    const combo = $("#tspCombo");
+    if(combo) combo.textContent = (preset ? preset.name + " · " : "") + bgName + " · " + acName + " · " + cardName + " · " + radName + " · " + fontName + " · " + densName;
+  }
+  function setCardStyle(v, persist){
+    if(["flat","soft","line","glass"].indexOf(v) < 0) return;
+    store.set(CARD_KEY, v);
+    applyStyleAttrs(stylePrefs());
+    syncStudioUI();
+    if(persist !== false) showToast("카드 스타일 · " + ((tsFind(TS_CARD, v) || {}).name || v));
+  }
+  function setRadiusStyle(v, persist){
+    if(["sharp","default","smooth","round"].indexOf(v) < 0) return;
+    store.set(RADIUS_KEY, v);
+    applyStyleAttrs(stylePrefs());
+    syncStudioUI();
+    if(persist !== false) showToast("모서리 둥글기 · " + ((tsFind(TS_RADIUS, v) || {}).name || v));
+  }
+  function setDensityStyle(v, persist){
+    if(["cozy","compact"].indexOf(v) < 0) return;
+    store.set(DENSITY_KEY, v);
+    applyStyleAttrs(stylePrefs());
+    syncStudioUI();
+    if(persist !== false) showToast("보기 밀도 · " + ((tsFind(TS_DENSITY, v) || {}).name || v));
+  }
+  function applyPreset(id, persist){
+    const p = tsFind(TS_PRESETS, id);
+    if(!p) return;
+    store.set(BG_KEY, p.bg);
+    store.set(ACCENT_KEY, p.ac);
+    store.set(CARD_KEY, p.card);
+    store.set(RADIUS_KEY, p.radius);
+    store.set(FONT_KEY, p.font);
+    store.set(DENSITY_KEY, p.density);
+    if(!DARK_BG[p.bg]) store.set(BG_PREV_KEY, p.bg);
+    const r = resolvedTheme();
+    store.set(THEME_KEY, r.dark ? "dark" : "light");
+    applyThemeAttrs(r);
+    applyStyleAttrs(stylePrefs());
+    syncThemeUI();
+    syncFontUI();
+    if(persist !== false) showToast("프리셋 · " + p.name + " 적용");
+  }
+  function resetThemeStudio(){
+    applyPreset("editorial", false);
+    syncStudioUI();
+    showToast("기본 화면(에디토리얼)으로 되돌렸어요");
+  }
+  function randomThemeStudio(){
+    const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+    const bg = pick(TS_BG), ac = pick(TS_AC), card = pick(TS_CARD), rad = pick(TS_RADIUS), dens = pick(TS_DENSITY);
+    const fr = Math.random();
+    const font = fr < 0.6 ? "base" : (fr < 0.88 ? "lg" : "xl");
+    store.set(BG_KEY, bg.id); store.set(ACCENT_KEY, ac.id); store.set(CARD_KEY, card.id);
+    store.set(RADIUS_KEY, rad.id); store.set(FONT_KEY, font); store.set(DENSITY_KEY, dens.id);
+    if(!DARK_BG[bg.id]) store.set(BG_PREV_KEY, bg.id);
+    const r = resolvedTheme();
+    store.set(THEME_KEY, r.dark ? "dark" : "light");
+    applyThemeAttrs(r);
+    applyStyleAttrs(stylePrefs());
+    syncThemeUI();
+    syncFontUI();
+    showToast("랜덤 조합 · " + bg.name + " · " + ac.name + " · " + card.name);
+  }
+  function tsPresetDots(p){
+    const bg = tsFind(TS_BG, p.bg), ac = tsFind(TS_AC, p.ac), dark = !!DARK_BG[p.bg];
+    return [bg ? bg.dot : "#FFFFFF", ac ? (dark ? ac.dotDark : ac.dot) : "#141414"];
+  }
+  /* 스와치·프리셋 버튼은 JS 배열(TS_* ) 하나에서 생성 — index.html 슬림 유지 + 데이터 중복 0 */
+  function buildStudioOptions(){
+    if(!themeStudioModal) return;
+    const presetsBox = $("#tspPresets", themeStudioModal);
+    if(presetsBox && !presetsBox.children.length){
+      presetsBox.innerHTML = TS_PRESETS.map(p => {
+        const dd = tsPresetDots(p);
+        return '<button class="tsp-preset" type="button" data-tsp-preset="' + p.id + '" aria-pressed="false">'
+          + '<span class="tsp-preset-dots" aria-hidden="true"><i style="background:' + dd[0] + '"></i><i style="background:' + dd[1] + '"></i></span>'
+          + '<span class="tsp-preset-name">' + p.name + '</span><span class="tsp-preset-sub">' + p.sub + '</span></button>';
+      }).join("");
+    }
+    const bgBox = $("#tspBgGrid", themeStudioModal);
+    if(bgBox && !bgBox.children.length){
+      bgBox.innerHTML = TS_BG.map(b => '<button class="tsp-sw" type="button" data-tsp-bg="' + b.id + '" aria-pressed="false" aria-label="' + b.name + ' 배경"><i class="tsp-dot tsp-dot-bg" style="--d:' + b.dot + '" aria-hidden="true"></i><span>' + b.name + '</span></button>').join("");
+    }
+    const acBox = $("#tspAcGrid", themeStudioModal);
+    if(acBox && !acBox.children.length){
+      acBox.innerHTML = TS_AC.map(a => '<button class="tsp-sw" type="button" data-tsp-ac="' + a.id + '" aria-pressed="false" aria-label="' + a.name + ' 포인트 컬러"><i class="tsp-dot tsp-dot-ac" style="--d:' + a.dot + ';--dd:' + a.dotDark + '" aria-hidden="true"></i><span>' + a.name + '</span></button>').join("");
+    }
+  }
+  function openThemeStudio(){
+    if(!themeStudioModal) return;
+    buildStudioOptions();
+    if(menuModal && menuModal.classList.contains("open")) closeModal(menuModal);
+    syncStudioUI();
+    openModal(themeStudioModal);
+  }
+  function initThemeStudio(){
+    const entry = $("#menuThemeStudioBtn");
+    if(entry) entry.addEventListener("click", openThemeStudio);
+    if(!themeStudioModal) return;
+    buildStudioOptions();
+    themeStudioModal.addEventListener("click", e => {
+      const bg = e.target.closest("[data-tsp-bg]");
+      if(bg){ setBgTheme(bg.getAttribute("data-tsp-bg"), true); return; }
+      const ac = e.target.closest("[data-tsp-ac]");
+      if(ac){ setAccentTheme(ac.getAttribute("data-tsp-ac"), true); return; }
+      const cd = e.target.closest("[data-tsp-card]");
+      if(cd){ setCardStyle(cd.getAttribute("data-tsp-card"), true); return; }
+      const rd = e.target.closest("[data-tsp-radius]");
+      if(rd){ setRadiusStyle(rd.getAttribute("data-tsp-radius"), true); return; }
+      const ft = e.target.closest("[data-tsp-font]");
+      if(ft){ setFontScale(ft.getAttribute("data-tsp-font"), true); return; }
+      const dn = e.target.closest("[data-tsp-density]");
+      if(dn){ setDensityStyle(dn.getAttribute("data-tsp-density"), true); return; }
+      const ps = e.target.closest("[data-tsp-preset]");
+      if(ps){ applyPreset(ps.getAttribute("data-tsp-preset"), true); return; }
+      if(e.target.closest("[data-tsp-auto]")){
+        store.set(BG_KEY, "auto"); store.set(ACCENT_KEY, "auto");
+        applyThemeAttrs(resolvedTheme());
+        syncThemeUI();
+        showToast("시즌 자동 화면으로 바꿨어요");
+        return;
+      }
+      if(e.target.closest("#tspRandom")){ randomThemeStudio(); return; }
+      if(e.target.closest("#tspReset")){ resetThemeStudio(); return; }
+    });
   }
 
   /* ============ v17: 하루픽 공유하기 (#menuShareBtn · 모바일 navigator.share → 미지원/PC는 링크 복사 + 토스트) ============ */
@@ -3361,11 +3632,13 @@
     });
   }
 
-  /* ============ v25: 글자 크게 (html.font-lg · localStorage.hp_font_scale) ============ */
+  /* ============ v25/v26.2: 글꼴 크기 3단계 — 기본(base) · 크게(lg · html.font-lg) · 아주 크게(xl · html.font-xl) ============ */
   const FONT_KEY = "hp_font_scale";
+  const FONT_LABEL = { base: "보통", lg: "크게", xl: "아주 크게" };
   function isFontLg(){ return document.documentElement.classList.contains("font-lg"); }
   function syncFontUI(){
-    const lg = isFontLg();
+    const fs = stylePrefs().font;
+    const lg = fs !== "base";
     const hb = $("#headerFontBtn");
     if(hb){
       hb.setAttribute("aria-pressed", lg ? "true" : "false");
@@ -3376,27 +3649,37 @@
       if(l) l.textContent = lg ? "크게 보는 중" : "글자 크게";
     }
     $$("[data-font-set]").forEach(b => {
-      const on = b.getAttribute("data-font-set") === (lg ? "lg" : "normal");
+      const on = b.getAttribute("data-font-set") === fs;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    $$("[data-tsp-font]").forEach(b => {
+      const on = b.getAttribute("data-tsp-font") === fs;
       b.classList.toggle("active", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
     const desc = $("#menuFontDesc");
-    if(desc) desc.textContent = lg ? "크게" : "보통";
+    if(desc) desc.textContent = FONT_LABEL[fs] || "보통";
   }
-  function setFontScale(lg, persist){
-    if(lg) document.documentElement.classList.add("font-lg"); else document.documentElement.classList.remove("font-lg");
-    if(persist !== false) store.set(FONT_KEY, lg ? "lg" : "normal");
+  function setFontScale(mode, persist){
+    let v = "base";
+    if(mode === true || mode === "lg") v = "lg";
+    else if(mode === "xl") v = "xl";
+    if(v === "base") document.documentElement.classList.remove("font-lg"); else document.documentElement.classList.add("font-lg");
+    document.documentElement.classList.toggle("font-xl", v === "xl");
+    document.documentElement.setAttribute("data-font-scale", v);
+    if(persist !== false) store.set(FONT_KEY, v);
     syncFontUI();
-    if(persist !== false) showToast(lg ? "큰 글씨로 바꿨어요" : "기본 글씨로 돌아왔어요");
+    if(persist !== false) showToast(v === "xl" ? "아주 큰 글씨로 바꿨어요" : v === "lg" ? "큰 글씨로 바꿨어요" : "기본 글씨로 돌아왔어요");
   }
-  function toggleFontScale(){ setFontScale(!isFontLg()); }
+  function toggleFontScale(){ setFontScale(stylePrefs().font === "base" ? "lg" : "base"); }
   function initFontScale(){
-    setFontScale(store.get(FONT_KEY) === "lg", false);
+    setFontScale(stylePrefs().font, false);
     const hb = $("#headerFontBtn");
     if(hb) hb.addEventListener("click", toggleFontScale);
     $$("[data-font-set]").forEach(b => b.addEventListener("click", () => {
-      const lg = b.getAttribute("data-font-set") === "lg";
-      if(lg !== isFontLg()) setFontScale(lg);
+      const v = b.getAttribute("data-font-set");
+      if(v !== stylePrefs().font) setFontScale(v);
     }));
   }
 
@@ -3972,6 +4255,7 @@
   initShare();
   initFinderTry();
   initFontScale();
+  initThemeStudio();
   initUnitCalc();
   initIcsExport();
   initPriceChart();
@@ -4006,8 +4290,52 @@
     }).catch(() => {});
     return true;
   }
+  /* ---------- v26.2: ?q= 딥링크 — 숫자 코드(042/#042/번호 42)면 ?code= 처럼 즉시 오픈/하이라이트 · 일반 키워드면 검색 결과 즉시 표시 ---------- */
+  function initQueryDeepLink(){
+    let raw = null;
+    try{ const sp = new URLSearchParams(location.search); raw = sp.get("q"); }catch(e){}
+    if(raw === null) return false;
+    const kw = String(raw).trim().slice(0, 60);
+    if(!kw) return false;
+    const codeRaw = kw.replace(/^#\s*/, "").replace(/^번호\s*/, "");
+    if(/^\d{1,3}$/.test(codeRaw)){
+      const code = padCode(Number(codeRaw));
+      fetch("data/product-codes.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => {
+        const id = j && j.codes && j.codes[code];
+        if(!id){ showToast("상품번호 #" + code + "에 맞는 상품이 없어요"); return; }
+        const meta = hpMetaJson();
+        if((meta.detail || []).indexOf(id) !== -1){ location.replace("/p/" + id + ".html"); return; }
+        const openHit = () => {
+          if(!cardById.has(id)) return;
+          if(q) q.value = "#" + code;
+          if(qHero) qHero.value = "#" + code;
+          syncQClear();
+          openDetail(id);
+          const c = cardById.get(id);
+          if(c) c.classList.add("hp-code-hit");
+        };
+        if(cardById.has(id)){ openHit(); return; }
+        const idcat = meta.idcat || {};
+        let cat = null;
+        for(const k in idcat){ if(("," + idcat[k] + ",").indexOf("," + id + ",") !== -1){ cat = k; break; } }
+        if(cat && window.__hpSlim && window.__hpSlim.ensureShelf){
+          window.__hpSlim.ensureShelf(cat).then(openHit);
+        } else { showToast("상품 정보를 불러오지 못했어요 — 잠시 후 다시 시도해 주세요"); }
+      }).catch(() => {});
+      return true;
+    }
+    if(q) q.value = kw;
+    if(qHero) qHero.value = kw;
+    bestMode = false; activeGroup = null; activeTab = "all";
+    setNav();
+    applyFilter();
+    hpTrk("search", { search_term: kw, location: "url_q" });
+    setTimeout(scrollToResults, 80);
+    return true;
+  }
   const cmpParamIds = readCmpParam();
-  if(initCodeDeepLink()){ /* ?code= 딥링크 처리 */ }
+  if(initQueryDeepLink()){ /* ?q= 딥링크 처리 — 코드/키워드 통합 검색 */ }
+  else if(initCodeDeepLink()){ /* ?code= 딥링크 처리 */ }
   else if(cmpParamIds.length) openCompareModal(cmpParamIds);
   else openFromHash();
   window.addEventListener("hashchange", onHashChange);

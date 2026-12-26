@@ -910,7 +910,7 @@ def apply_asset_links(html: str, bundle: dict) -> str:
 
 
 ASSET_HISTORY_FILE = ".asset-history.json"
-ASSET_KEEP_MAX = 12  # v25.2: 형식당 최근 12개(현재 + 직전 11개) 보존 — 구 index.html 캐시의 해시 자산 404 영구 차단
+ASSET_KEEP_MAX = 14  # v25.2→v26.2: 형식당 최근 14개(현재 + 직전 13개) 보존 — 구 index.html 캐시의 해시 자산 404 영구 차단
 
 
 def _load_asset_history(root: Path) -> dict:
@@ -2137,14 +2137,14 @@ def hero_static_dots(n: int) -> str:
     return "\n".join(out)
 
 
-HOME_TOP_N = 5   # v26: 홈 메인 '오늘의 추천 상품 TOP 5' — BEST 탭(#bestView)은 10종 그대로
+HOME_TOP_N = 10  # v26.2: 홈 메인 '오늘의 추천 상품 TOP 10' (PC 2줄×5칸) — BEST 탭(#bestView)과 같은 10종
 
 
 def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
-    """v26 홈 '오늘의 추천 상품 TOP 5' 정적 선렌더 — 상품번호(#042)·확인일('가격·리뷰 M/D 기준') 병기.
+    """v26.2 홈 '오늘의 추천 상품 TOP 10' 정적 선렌더 — 상품번호(#042)·확인일('가격·리뷰 M/D 기준') 병기.
 
     · 잔존 '직전 10분 대비 변동 없음' 변동 배지는 제거(v26) — 순위·가격·리뷰·확인일·상품번호만 노출.
-    · JS renderTop10() 도 홈(#v12Top10Grid)은 5장, 베스트 탭(#homeBest)은 10장으로 같은 규칙을 그린다.
+    · JS renderTop10() 도 홈(#v12Top10Grid) 10장, 베스트 탭(#homeBest) 10장으로 같은 규칙을 그린다.
     """
     by_id = {p["id"]: p for p in data["products"]}
     out = []

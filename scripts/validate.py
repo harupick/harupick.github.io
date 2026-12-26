@@ -864,7 +864,7 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"home_diet: #v12DealCard missing element: {need}")
 
         # ⑤-2 v26 8단 홈 — ① 히어로(브랜드·통합 검색) → ② TOP 5 → ③ 맞대결 → ④ AI 맞춤 추천 → ⑤ 카테고리 → ⑥ 구매 가이드 → ⑦ 계산 도구 → ⑧ 브랜드·제휴
-        v26_order = ['id="hp26Hero"', 'id="v12Top10"', 'id="heroSection"', 'id="hp26Ai"', 'id="hp26Guides"', 'id="hp26Tools"', 'id="hp26About"']
+        v26_order = ['id="hp26Hero"', 'id="heroSection"', 'id="v12Top10"', 'id="hp26Ai"', 'id="hp26Guides"', 'id="hp26Tools"', 'id="hp26About"']
         # v26.1: 카테고리별 쇼핑 슬림 바 = 헤더(전체 메뉴 줄) 바로 아래·홈 밖(전역) 1곳으로 통합
         _hdr_end = index_text.find('</header>')
         _catbar = index_text.find('id="hp26Cats"')
@@ -906,9 +906,9 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"home_diet: hero carousel hook missing in #homeView: {need}")
 
         # ⑦ 베스트 상품 TOP 10 (#v12Top10) — 홈 랭킹 + 베스트 탭(#bestView) 동기화 · 헤더는 '전체 120종 보기 →' (/all/)
-        if not re.search(r'<section class="v12-top10 v13-top10 hp26-top5" id="v12Top10" aria-label="오늘의 추천 상품 TOP 5">', hv_html):
-            rep.err("home_diet: #v12Top10 (오늘의 추천 상품 TOP 5) section missing in #homeView")
-        for need in ('<h2>오늘의 추천 상품 TOP 5</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
+        if not re.search(r'<section class="v12-top10 v13-top10 hp26-top5" id="v12Top10" aria-label="오늘의 추천 상품 TOP 10">', hv_html):
+            rep.err("home_diet: #v12Top10 (오늘의 추천 상품 TOP 10) section missing in #homeView")
+        for need in ('<h2>오늘의 추천 상품 TOP 10</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
                      '<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>'):
             if need not in hv_html:
                 rep.err(f"home_diet: #v12Top10 missing hook: {need}")
@@ -1425,8 +1425,8 @@ def check_site(rep: Report, data: dict):
                      'href="/guide/"', '>꿀팁 노트</span>',
                      'data-menu-onboard', '>30초 안내 보기</span>',
                      'data-menu-hero', '>오늘의 맞대결</span>',
-                     'id="menuFontLi"', 'id="menuFontDesc"', 'data-font-set="normal"', '>가 보통</button>',
-                     'data-font-set="lg"', '>가+ 크게</button>',
+                     'id="menuThemeStudioLi"', 'id="menuThemeStudioBtn"', 'id="menuStudioDesc"', 'data-menu-theme-studio',
+                     '>화면 취향 설정</span>', 'id="menuStudioBgDot"', 'id="menuStudioAcDot"', 'aria-controls="themeStudioSheet"',
                      '>화면 설정</h3>', 'id="menuDisplayT"',
                      'id="menuShareBtn"', '>하루픽 공유하기</span>', '>링크 복사 · 카톡·SNS</span>',
                      'id="menuInstallBtn"', '>앱으로 설치하기</span>',
@@ -1627,7 +1627,7 @@ def check_site(rep: Report, data: dict):
                  '제휴처 연결 여부는 순위 점수에 반영하지 않습니다.',
                  'class="hp26-catbar" id="hp26Cats"', 'class="hp26-cat hp26-cat-all" href="/all/"',
                  '.v13-top10 .v12-rank-delta { display: none !important; }',
-                 'const HOME_TOP_N = 5;', 'board.slice(0, HOME_TOP_N)', 'v12-rank-code', 'v12-rank-date', 'src.dataset.code'):
+                 'const HOME_TOP_N = 10;', 'board.slice(0, HOME_TOP_N)', 'v12-rank-code', 'v12-rank-date', 'src.dataset.code'):
         if need not in index_text:
             rep.err(f"top10_vt: v25.4 refresh hook missing: {need}")
     # v25.2 P0: 화면 전체 opacity 깜빡임(hpFadeIn .55↔1) 완전 제거 — 전수 0건
@@ -2115,7 +2115,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.1", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.2", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2152,7 +2152,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.1 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.2 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2185,20 +2185,17 @@ def check_v17(rep: Report):
                  'const BG_KEY = "hp_bg_theme";', 'const ACCENT_KEY = "hp_accent";',
                  'function kstSeason(){', 'function resolvedTheme(){', 'function setBgTheme(pref, persist){',
                  'function setAccentTheme(pref, persist){', 'applyThemeAttrs(resolvedTheme());',
-                 'store.set(THEME_KEY, pref === "dark" ? "dark" : "light");',
+                 'store.set(THEME_KEY, r.dark ? "dark" : "light");',
                  'const label = dark ? "라이트모드로 전환" : "다크모드로 전환";',
                  'btn.setAttribute("aria-label", label);',
-                 'meta.setAttribute("content", r.bg === "dark" ? "#0E0E10" : "#141414");',
+                 'meta.setAttribute("content", dark ? "#0E0E10" : "#141414");',
                  'if(btn) btn.addEventListener("click", toggleTheme);',
                  '$$("[data-bg-set]").forEach(b => b.addEventListener("click", () => {',
                  '$$("[data-accent-set]").forEach(b => b.addEventListener("click", () => {',
-                 'id="menuThemeLi"', '>배경 테마</span>', 'id="menuThemeDesc"',
-                 'id="menuAccentLi"', '>포인트 컬러</span>', 'id="menuAccentDesc"',
-                 'data-bg-set="auto"', 'data-bg-set="white"', 'data-bg-set="paper"', 'data-bg-set="sage"',
-                 'data-bg-set="blue"', 'data-bg-set="dark"',
-                 'data-accent-set="auto"', 'data-accent-set="black"', 'data-accent-set="coral"',
-                 'data-accent-set="emerald"', 'data-accent-set="royal"', 'data-accent-set="violet"',
-                 '>시즌 자동</span></button>',
+                 'id="menuThemeStudioLi"', 'id="menuThemeStudioBtn"', 'id="menuStudioDesc"',
+                 'data-menu-theme-studio', 'id="themeStudioSheet"', 'id="tspTitle"', 'id="tspCombo"',
+                 'data-tsp-bg', 'data-tsp-ac', 'data-tsp-card', 'data-tsp-radius', 'data-tsp-font', 'data-tsp-density', 'data-tsp-preset',
+                 'id="tspRandom"', 'id="tspReset"', 'data-tsp-auto',
                  '.head-theme .ht-sun { display: none; }',
                  'html[data-theme="dark"] .head-theme .ht-moon { display: none; }',
                  'html[data-theme="dark"] .head-theme .ht-sun { display: block; }',
@@ -2230,8 +2227,8 @@ def check_v17(rep: Report):
         mm_html = mm.group(0)
         if mm_html.find('id="menuShareBtn"') > mm_html.find('id="menuInstallBtn"'):
             rep.err("v25_share: 하루픽 공유하기 tile must come before 앱으로 설치하기 tile (brief order)")
-        if mm_html.find('id="menuThemeLi"') > mm_html.find('id="menuInstallLi"'):
-            rep.err("v17_theme: 화면 테마 row must come before 앱으로 설치하기 row")
+        if mm_html.find('id="menuThemeStudioLi"') > mm_html.find('id="menuInstallLi"'):
+            rep.err("v17_theme: 화면 취향 설정 row must come before 앱으로 설치하기 row")
 
     # 4) 3초 맞춤 픽 체험 모달 (#finderTryModal · 3단계 + 결과 · 실제 cards 실시간 필터)
     fm = re.search(r'<div class="modal" id="finderTryModal".*?(?=<div class="modal" id="onboardModal")', idx, re.S)
@@ -3087,12 +3084,8 @@ def check_v25(rep: Report, data: dict):
     mm_m = re.search(r'<div class="modal" id="menuModal".*?(?=<!-- v15\.1: 카테고리 시트)', html, re.S)
     if mm_m:
         mm = mm_m.group(0)
-        for need in ('>가 보통</button>', '>가+ 크게</button>', 'data-font-set="normal"', 'data-font-set="lg"',
-                     '>배경 테마</span>', 'data-bg-set="auto"', 'data-bg-set="white"', 'data-bg-set="paper"',
-                     'data-bg-set="sage"', 'data-bg-set="blue"', 'data-bg-set="dark"',
-                     '>포인트 컬러</span>', 'data-accent-set="auto"', 'data-accent-set="black"',
-                     'data-accent-set="coral"', 'data-accent-set="emerald"', 'data-accent-set="royal"',
-                     'data-accent-set="violet"', '시즌 자동',
+        for need in ('id="menuThemeStudioLi"', 'id="menuThemeStudioBtn"', 'id="menuStudioDesc"', 'data-menu-theme-studio',
+                     'aria-controls="themeStudioSheet"', '>화면 취향 설정</span>', '>화면 설정</h3>', 'id="menuDisplayT"',
                      '>하루픽 공유하기</span>', '>앱으로 설치하기</span>', 'sheet-close-btn'):
             if need not in mm:
                 rep.err(f"v25_menu: #menuModal missing: {need}")
@@ -3291,7 +3284,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.1", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.2", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3534,15 +3527,15 @@ def check_v26(rep: Report, data: dict):
     else:
         g = grid_m.group(1)
         ranks = re.findall(r'<a class="v12-rank[^"]*"', g)
-        if len(ranks) != 5:
-            rep.err(f"v26_top5: home static board must carry 5 items (found {len(ranks)})")
+        if len(ranks) != 10:
+            rep.err(f"v26_top5: home static board must carry 10 items (found {len(ranks)})")
         if "v12-rank-delta" in g:
             rep.err("v26_top5: delta badge must be removed from home TOP 5 board")
         top_ids = re.findall(r'data-top-id="([^"]+)"', g)
-        exp = builder.pick_top10(data, builder.price_trends(builder.load_price_history(ROOT)))[:5]
+        exp = builder.pick_top10(data, builder.price_trends(builder.load_price_history(ROOT)))[:10]
         if top_ids != exp:
             rep.err(f"v26_top5: static ids {top_ids} != pick_top10[:5] {exp}")
-        for pid in top_ids[:5]:
+        for pid in top_ids[:10]:
             p = by_id.get(pid)
             if not p:
                 continue
@@ -3552,8 +3545,8 @@ def check_v26(rep: Report, data: dict):
                 rep.err(f"v26_top5: board missing #{p['code']} badge")
             if f'<span class="v12-rank-date">가격·리뷰 {builder.md_of(p["updatedAt"])} 기준</span>' not in g:
                 rep.err(f"v26_top5: board missing checked-date for {pid}")
-        if "HOME_TOP_N = 5" not in js or "board.slice(0, HOME_TOP_N)" not in js:
-            rep.err("v26_top5: app.js renderTop10 must render top 5 on home")
+        if "HOME_TOP_N = 10" not in js or "board.slice(0, HOME_TOP_N)" not in js:
+            rep.err("v26_top5: app.js renderTop10 must render top 10 on home")
         best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', html, re.S)
         if best_m and "board.forEach((it, i) => { const c = cloneCard(it.id, { rank: i + 1, evidence: it.evidence });" not in js:
             rep.err("v26_top5: BEST tab (#homeBest) must still render all 10 items")
@@ -3680,8 +3673,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.1';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.1")
+    if "const CACHE_NAME = 'harupick-pwa-v26.2';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.2")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3724,10 +3717,58 @@ def check_v26(rep: Report, data: dict):
     if html.count('data-goto-cat=') < 18:
         rep.err("v261_cats: category bar buttons must keep data-goto-cat wiring (existing shelf/filter jump)")
 
+    # 11) v26.2 — 화면 취향 스튜디오(14×14×4×4×3×2 = 18,816 조합) · 홈 정리(히어로→맞대결→TOP 10 · 가이드/도구/소개 숨김) · PC 맞대결 반전 · #search/?q= 딥링크
+    for need in ('id="themeStudioSheet"', 'id="menuThemeStudioBtn"', 'id="tspRandom"', 'id="tspReset"',
+                 'data-tsp-card="flat"', 'data-tsp-card="soft"', 'data-tsp-card="line"', 'data-tsp-card="glass"',
+                 'data-tsp-radius="sharp"', 'data-tsp-radius="default"', 'data-tsp-radius="smooth"', 'data-tsp-radius="round"',
+                 'data-tsp-font="base"', 'data-tsp-font="lg"', 'data-tsp-font="xl"',
+                 'data-tsp-density="cozy"', 'data-tsp-density="compact"',
+                 'localStorage.getItem("hp_card_style")', 'localStorage.getItem("hp_radius")', 'localStorage.getItem("hp_density")',
+                 'localStorage.getItem("hp_bg_theme")', 'localStorage.getItem("hp_accent")',
+                 'html[data-bg-theme="ivory"]', 'html[data-bg-theme="mint"]', 'html[data-bg-theme="lavender"]',
+                 'html[data-bg-theme="peach"]', 'html[data-bg-theme="sand"]',
+                 'html[data-theme="dark"][data-bg-theme="midnight"]', 'html[data-theme="dark"][data-bg-theme="charcoal"]',
+                 'html[data-theme="dark"][data-bg-theme="espresso"]', 'html[data-theme="dark"][data-bg-theme="navy"]',
+                 'html[data-theme="dark"][data-bg-theme="forest"]',
+                 'html[data-theme="light"][data-accent="ink"]', 'html[data-theme="light"][data-accent="forest"]',
+                 'html[data-theme="light"][data-accent="burgundy"]', 'html[data-theme="light"][data-accent="cobalt"]',
+                 'html[data-theme="light"][data-accent="amber"]', 'html[data-theme="light"][data-accent="plum"]',
+                 'html[data-theme="light"][data-accent="teal"]', 'html[data-theme="light"][data-accent="rose"]',
+                 'html[data-theme="light"][data-accent="slate"]', 'html[data-theme="light"][data-accent="olive"]',
+                 'html[data-theme="light"][data-accent="indigo"]', 'html[data-theme="light"][data-accent="terracotta"]',
+                 'html[data-theme="dark"][data-accent="ink"]', 'html[data-theme="dark"][data-accent="emerald"]',
+                 '--accent-on: #141414', 'html.font-xl body { font-size: 19.5px;',
+                 'html[data-card-style="glass"] .p-card', 'html[data-density="compact"] .hp26',
+                 'html[data-radius="sharp"]', 'color-mix(in srgb, var(--surface) 68%, transparent)',
+                 'const TS_BG = [', 'const TS_AC = [', 'const TS_PRESETS = [', 'const TS_CARD = [',
+                 'function buildStudioOptions(){', 'function applyPreset(id, persist){', 'function randomThemeStudio(){',
+                 'function resetThemeStudio(){', 'function openThemeStudio(){', 'function initThemeStudio(){',
+                 'function focusHeroSearch(){', 'function initQueryDeepLink(){', 'location.hash === "#search"', 'sp.get("q")'):
+        if need not in (html + "\n" + css + "\n" + js):
+            rep.err(f"v262_studio: missing hook: {need}")
+    if not re.search(r'<section class="hp26-sec hp26-guides" id="hp26Guides"[^>]*\bhidden\b', html):
+        rep.err("v262_home: #hp26Guides (구매 가이드) must be hidden on home — /guide/ 6편·메뉴 진입점은 보존")
+    if not re.search(r'<section class="hp26-sec hp26-tools" id="hp26Tools"[^>]*\bhidden\b', html):
+        rep.err("v262_home: #hp26Tools (계산 도구) must be hidden on home — 모달·메뉴 진입점은 보존")
+    if not re.search(r'<section class="hp26-about" id="hp26About"[^>]*\bhidden\b', html):
+        rep.err("v262_home: #hp26About (브랜드 소개) must be hidden on home — 공식 제휴 안내·푸터는 보존")
+    for need in ('href="/guide/winter-heating-cost.html"', 'data-open-calc', 'data-open-unitcalc',
+                 'href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
+                 '일정액의 수수료를 제공받습니다'):
+        if need not in html:
+            rep.err(f"v262_home: hidden-section feature must be preserved: {need}")
+    _h, _m, _t = html.find('id="hp26Hero"'), html.find('id="heroSection"'), html.find('id="v12Top10"')
+    if not (-1 < _h < _m < _t):
+        rep.err("v262_home: home order must be 히어로 → 오늘의 맞대결 → 오늘의 추천 상품 TOP 10")
+    if 'grid-template-columns: minmax(0, 53fr) minmax(0, 47fr);' not in css or '#heroSection .hero-media.hero-vs { order: -1;' not in css:
+        rep.err("v262_hero: PC(>=900px) 매치업 반전 — 좌 사진 53fr · 우 설명 47fr CSS missing")
+    if html.count('가격·리뷰 ') < 10:
+        rep.err("v262_top10: TOP 10 cards must carry 확인일('가격·리뷰 M/D 기준')")
+
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n:03d} 893/893(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 893종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.1 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.2 · '직전 10분' 잔존 문구 0")
 
 
 def main() -> int:
