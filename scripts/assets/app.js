@@ -6195,7 +6195,17 @@
       const DROP_AUTO_MS = 4500;
       const reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
       const progEl = $("#hpdProg"), progFill = $("#hpdProgFill"), pauseBtn = $("#hpdPause");
+      let cntEl = $("#hpdCount");
+      if(!cntEl && slides.length > 1 && pauseBtn && pauseBtn.parentNode){
+        cntEl = document.createElement("span");
+        cntEl.id = "hpdCount";
+        cntEl.className = "hpd-cnt";
+        cntEl.setAttribute("aria-live", "polite");
+        pauseBtn.parentNode.insertBefore(cntEl, pauseBtn);
+      }
+      function updateDropCnt(i){ if(cntEl) cntEl.textContent = (i + 1) + " / " + slides.length; }
       let idx = Math.max(0, slides.findIndex(s => s.classList.contains("is-on")));
+      updateDropCnt(idx);
       let autoTimer = 0, autoDeadline = 0, autoRemain = DROP_AUTO_MS;
       let autoHover = false, autoFocus = false, autoTouch = false, autoUserPaused = false;
       const DPAUSE_SVG = '<svg class="hpd-pico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>';
@@ -6204,6 +6214,7 @@
         idx = ((i % slides.length) + slides.length) % slides.length;
         slides.forEach((s, k) => { s.classList.toggle("is-on", k === idx); });
         bar.setAttribute("data-idx", String(idx));
+        updateDropCnt(idx);
       }
       function dropBarRunning(){
         if(!progFill || !progEl) return;
