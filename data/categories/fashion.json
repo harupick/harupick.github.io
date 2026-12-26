@@ -112,7 +112,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "078"
     },
     {
       "id": "gloves-naesongpum",
@@ -172,7 +173,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "079"
     },
     {
       "id": "balaclava-leolex",
@@ -230,7 +232,8 @@
         "name": "뉴리스 방한 넥워머 목도리 2개"
       },
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "080"
     },
     {
       "id": "vest-topboy",
@@ -294,7 +297,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "081"
     },
     {
       "id": "inner-armodes-ar34",
@@ -347,7 +351,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "082"
     },
     {
       "id": "muffler-withers",
@@ -407,7 +412,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "083"
     },
     {
       "id": "muffler-susda",
@@ -460,7 +466,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "107"
     },
     {
       "id": "neckwarmer-incon",
@@ -514,7 +521,8 @@
       "situations": [
         "camping",
         "parents"
-      ]
+      ],
+      "code": "108"
     },
     {
       "id": "gloves-zeco-zmg1605",
@@ -567,7 +575,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "109"
     },
     {
       "id": "earmuffs-fila-5",
@@ -622,7 +631,8 @@
         "parents"
       ],
       "productId": "7525717109",
-      "itemId": "29221745522"
+      "itemId": "29221745522",
+      "code": "205"
     },
     {
       "id": "socks-basealpha-mid-10",
@@ -676,7 +686,8 @@
         "studio"
       ],
       "productId": "1806346903",
-      "itemId": "3073576081"
+      "itemId": "3073576081",
+      "code": "206"
     },
     {
       "id": "fakesocks-sakpiens-10",
@@ -730,7 +741,8 @@
         "studio"
       ],
       "productId": "5387284782",
-      "itemId": "8022582090"
+      "itemId": "8022582090",
+      "code": "207"
     },
     {
       "id": "umbrella-armerex-3fold",
@@ -785,7 +797,8 @@
         "camping"
       ],
       "productId": "8109253423",
-      "itemId": "22965024422"
+      "itemId": "22965024422",
+      "code": "208"
     },
     {
       "id": "crossbag-bubblelady-sb020",
@@ -839,7 +852,8 @@
         "studio"
       ],
       "productId": "150405882",
-      "itemId": "434427903"
+      "itemId": "434427903",
+      "code": "209"
     },
     {
       "id": "socks-dubalro-lock-fake-12",
@@ -893,7 +907,8 @@
         "studio"
       ],
       "productId": "174997928",
-      "itemId": "500044715"
+      "itemId": "500044715",
+      "code": "449"
     },
     {
       "id": "socks-basealpha-halfgolji-10",
@@ -947,7 +962,8 @@
         "studio"
       ],
       "productId": "322623848",
-      "itemId": "1033411744"
+      "itemId": "1033411744",
+      "code": "450"
     },
     {
       "id": "socks-roji-color-mid-10",
@@ -1001,7 +1017,8 @@
         "studio"
       ],
       "productId": "6036627254",
-      "itemId": "11023603539"
+      "itemId": "11023603539",
+      "code": "451"
     },
     {
       "id": "socks-basealpha-silicon-ankle-10",
@@ -1055,7 +1072,8 @@
         "studio"
       ],
       "productId": "1268725285",
-      "itemId": "2272577442"
+      "itemId": "2272577442",
+      "code": "452"
     },
     {
       "id": "umbrella-simplebasic-auto-long",
@@ -1109,7 +1127,8 @@
         "studio"
       ],
       "productId": "1379447438",
-      "itemId": "2413555984"
+      "itemId": "2413555984",
+      "code": "453"
     },
     {
       "id": "umbrella-dubalro-uv-3fold",
@@ -1163,7 +1182,8 @@
         "studio"
       ],
       "productId": "5849696640",
-      "itemId": "10174917101"
+      "itemId": "10174917101",
+      "code": "454"
     },
     {
       "id": "carrier-brighton-v-hard",
@@ -1217,7 +1237,8 @@
         "studio"
       ],
       "productId": "208056828",
-      "itemId": "626071047"
+      "itemId": "626071047",
+      "code": "455"
     },
     {
       "id": "hairtie-cheonsasonyeo-elastic",
@@ -1271,7 +1292,8 @@
         "studio"
       ],
       "productId": "6595829212",
-      "itemId": "14902023456"
+      "itemId": "14902023456",
+      "code": "456"
     },
     {
       "id": "headband-sband",
@@ -1325,7 +1347,8 @@
         "studio"
       ],
       "productId": "5079386127",
-      "itemId": "6989751707"
+      "itemId": "6989751707",
+      "code": "457"
     },
     {
       "id": "socks-dubalro-sneaker-ankle-10",
@@ -1379,7 +1402,8 @@
         "studio"
       ],
       "productId": "113166378",
-      "itemId": "354930328"
+      "itemId": "354930328",
+      "code": "458"
     },
     {
       "id": "socks-dubalro-golji-mid-10",
@@ -1433,7 +1457,8 @@
         "studio"
       ],
       "productId": "205024924",
-      "itemId": "603356550"
+      "itemId": "603356550",
+      "code": "459"
     },
     {
       "id": "neckwarmer-tightend-hoodie",
@@ -1487,7 +1512,8 @@
         "studio"
       ],
       "productId": "153709569",
-      "itemId": "450789485"
+      "itemId": "450789485",
+      "code": "460"
     },
     {
       "id": "neckwarmer-abig-cotton-3",
@@ -1546,7 +1572,8 @@
         "studio"
       ],
       "productId": "7123722518",
-      "itemId": "28302575311"
+      "itemId": "28302575311",
+      "code": "546"
     },
     {
       "id": "insole-northbike-memoryfoam-2pair",
@@ -1605,7 +1632,8 @@
         "desk"
       ],
       "productId": "335175250",
-      "itemId": "18216581932"
+      "itemId": "18216581932",
+      "code": "883"
     },
     {
       "id": "slipper-dodopartner-signal-black",
@@ -1664,7 +1692,8 @@
         "camping"
       ],
       "productId": "97757472",
-      "itemId": "300150484"
+      "itemId": "300150484",
+      "code": "884"
     },
     {
       "id": "thermal-maronfive-heattouch-set",
@@ -1723,7 +1752,8 @@
         "parents"
       ],
       "productId": "318079991",
-      "itemId": "1015319529"
+      "itemId": "1015319529",
+      "code": "885"
     }
   ]
 }

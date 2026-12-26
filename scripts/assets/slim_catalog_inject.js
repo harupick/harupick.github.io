@@ -80,6 +80,7 @@
   function eA(v){ return eT(v).replace(/"/g,"&quot;"); }
   function fmtWon(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "원"; }
   function numStr(n){ return String(n == null ? "" : n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function mdShort(d){ var s = String(d == null ? "" : d); return s.length >= 10 ? s.slice(5, 7) + "/" + s.slice(8, 10) : ""; }
 
   /* ---------- build.py render_store_row / render_button / render_card 의 JS 포트 ---------- */
   function tossActive(p){
@@ -152,7 +153,9 @@
   function renderCardJS(p){
     var kind = p.kind || "ad";
     var cid = p.id;
+    var code = p.code != null ? String(p.code) : "";
     var attrs = [];
+    attrs.push('data-code="' + eA(code) + '"');
     if(kind === "ad"){
       attrs.push('data-con="' + eA(p.con || "") + '"');
       if(p.unitPrice) attrs.push('data-unit="' + eA(p.unitPrice) + '"');
@@ -180,6 +183,7 @@
     var badges = (p.badges || []).map(function(b){ return '<span class="' + eA(b["class"] || "") + '">' + eT(b.text || "") + '</span>'; }).join("");
     out.push('        <div class="p-badges">' + badges + '</div>');
     out.push('        <button class="heart" type="button" data-save="' + eA(cid) + '" aria-label="찜하기" aria-pressed="false">' + heartSvg() + '</button>');
+    if(code) out.push('        <span class="p-code" aria-label="상품번호 ' + eA(code) + '">#' + eT(code) + '</span>');
     out.push("        </div>");
     out.push('        <div class="p-info">');
     out.push('        <div class="p-top"><span class="p-cat">' + eT(p.catLabel || p.cat || "") + '</span>'
@@ -187,6 +191,9 @@
     out.push('        <h3 class="p-title">' + eT(p.name) + '</h3>');
     var priceCls = p.priceClass ? ("p-price " + p.priceClass) : "p-price";
     out.push('        <div class="p-price-row"><span class="' + eA(priceCls) + '">' + eT(p.priceText || "") + '</span></div>');
+    if(kind === "ad" && p.updatedAt && mdShort(p.updatedAt)){
+      out.push('        <div class="p-checked">가격·리뷰 ' + eT(mdShort(p.updatedAt)) + ' 기준</div>');
+    }
     var trend = TRENDS[cid];
     if(trend){
       var tcls = trend < 0 ? "down" : "up";

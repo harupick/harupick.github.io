@@ -190,7 +190,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "017"
     },
     {
       "id": "ricecooker-cuckoo",
@@ -250,7 +251,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "018"
     },
     {
       "id": "kettle-kaep1516",
@@ -310,7 +312,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "019"
     },
     {
       "id": "microwave-cuckoo",
@@ -370,7 +373,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "020"
     },
     {
       "id": "chopper-ninja",
@@ -425,7 +429,8 @@
       "passTags": [
         "clean"
       ],
-      "situations": []
+      "situations": [],
+      "code": "021"
     },
     {
       "id": "toaster-philips",
@@ -485,7 +490,8 @@
         "name": "에버튼하우스 토스터기 RNT-009"
       },
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "022"
     },
     {
       "id": "coffee-dolce-genio-s",
@@ -541,7 +547,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "023"
     },
     {
       "id": "scale-homeplanet-1kg",
@@ -598,7 +605,8 @@
       "detailPage": true,
       "toss": null,
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "024"
     },
     {
       "id": "vacuumsealer-oku",
@@ -662,7 +670,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "025"
     },
     {
       "id": "lunchbox-glasslock-1300",
@@ -717,7 +726,8 @@
       "passTags": [
         "clean"
       ],
-      "situations": []
+      "situations": [],
+      "code": "026"
     },
     {
       "id": "waterfilter-brita-marella-xl",
@@ -773,7 +783,8 @@
       "situations": [
         "studio"
       ],
-      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 23,896개 · 29,610원 — 기존 9,999/32,870 표기 정정"
+      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 23,896개 · 29,610원 — 기존 9,999/32,870 표기 정정",
+      "code": "027"
     },
     {
       "id": "pan-tefal-28cm",
@@ -822,7 +833,8 @@
       "detailPage": false,
       "toss": null,
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "028"
     },
     {
       "id": "container-locknlock-bisfree",
@@ -880,7 +892,8 @@
       "passTags": [
         "clean"
       ],
-      "situations": []
+      "situations": [],
+      "code": "029"
     },
     {
       "id": "tumbler-stanley-quencher-887",
@@ -934,7 +947,8 @@
       "situations": [
         "desk",
         "camping"
-      ]
+      ],
+      "code": "030"
     },
     {
       "id": "dishsoap-pongpong",
@@ -998,7 +1012,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "087"
     },
     {
       "id": "ricecooker-cuckoo-6in-cr0685gwm",
@@ -1054,7 +1069,8 @@
         "studio"
       ],
       "productId": "7678316641",
-      "itemId": "20502136745"
+      "itemId": "20502136745",
+      "code": "121"
     },
     {
       "id": "blender-philips-3000-hr2041",
@@ -1111,7 +1127,8 @@
         "studio"
       ],
       "productId": "8548560565",
-      "itemId": "12814576608"
+      "itemId": "12814576608",
+      "code": "122"
     },
     {
       "id": "eggcooker-bear-7gu-2tier",
@@ -1170,7 +1187,8 @@
         "studio"
       ],
       "productId": "7045799503",
-      "itemId": "25015896500"
+      "itemId": "25015896500",
+      "code": "123"
     },
     {
       "id": "cuttingboard-angelcook-double",
@@ -1224,7 +1242,8 @@
         "studio"
       ],
       "productId": "8096854841",
-      "itemId": "22892884867"
+      "itemId": "22892884867",
+      "code": "124"
     },
     {
       "id": "fryingpan-locknlock-hardlight-30",
@@ -1280,7 +1299,8 @@
         "studio"
       ],
       "productId": "5428206617",
-      "itemId": "8219075218"
+      "itemId": "8219075218",
+      "code": "125"
     },
     {
       "id": "container-neoflam-komodo-8x600",
@@ -1339,7 +1359,8 @@
         "studio"
       ],
       "productId": "8200392493",
-      "itemId": "23650478759"
+      "itemId": "23650478759",
+      "code": "126"
     },
     {
       "id": "bowl-portmeirion-accent-set",
@@ -1391,7 +1412,8 @@
       "passTags": [],
       "situations": [],
       "productId": "7591914650",
-      "itemId": "20063833865"
+      "itemId": "20063833865",
+      "code": "127"
     },
     {
       "id": "tumbler-cleana-onetouch-500",
@@ -1446,7 +1468,8 @@
         "studio"
       ],
       "productId": "13180563",
-      "itemId": "55163055"
+      "itemId": "55163055",
+      "code": "128"
     },
     {
       "id": "wok-kitchenart-induction-28",
@@ -1500,7 +1523,8 @@
       "passTags": [],
       "situations": [],
       "productId": "1505689780",
-      "itemId": "2584905472"
+      "itemId": "2584905472",
+      "code": "129"
     },
     {
       "id": "microwave-magicchef-memgw20u",
@@ -1556,7 +1580,8 @@
         "studio"
       ],
       "productId": "207899870",
-      "itemId": "29118799454"
+      "itemId": "29118799454",
+      "code": "130"
     },
     {
       "id": "airfryer-zilec-oven-18l",
@@ -1612,7 +1637,8 @@
         "studio"
       ],
       "productId": "8493338943",
-      "itemId": "24578865965"
+      "itemId": "24578865965",
+      "code": "131"
     },
     {
       "id": "dishsoap-trio-antibac-10",
@@ -1669,7 +1695,8 @@
         "parents"
       ],
       "productId": "6499690442",
-      "itemId": "14827176165"
+      "itemId": "14827176165",
+      "code": "259"
     },
     {
       "id": "dishsoap-soonsaem-grapefruit-3",
@@ -1725,7 +1752,8 @@
         "studio"
       ],
       "productId": "8120995148",
-      "itemId": "23035510554"
+      "itemId": "23035510554",
+      "code": "260"
     },
     {
       "id": "dishsoap-soonsaem-lime-4",
@@ -1782,7 +1810,8 @@
         "parents"
       ],
       "productId": "7110549937",
-      "itemId": "17774090077"
+      "itemId": "17774090077",
+      "code": "262"
     },
     {
       "id": "dishwasher-frosch-lemon-2",
@@ -1838,7 +1867,8 @@
         "studio"
       ],
       "productId": "8591416884",
-      "itemId": "24180491536"
+      "itemId": "24180491536",
+      "code": "265"
     },
     {
       "id": "dishsoap-pril-greenherb-6",
@@ -1894,7 +1924,8 @@
         "studio"
       ],
       "productId": "8414440556",
-      "itemId": "17396933717"
+      "itemId": "17396933717",
+      "code": "266"
     },
     {
       "id": "dishsoap-jayeonpong-orange-2",
@@ -1950,7 +1981,8 @@
         "studio"
       ],
       "productId": "7383433105",
-      "itemId": "21202663369"
+      "itemId": "21202663369",
+      "code": "267"
     },
     {
       "id": "cleaner-yuhanrox-kitchen-500-6",
@@ -2006,7 +2038,8 @@
         "studio"
       ],
       "productId": "9376084927",
-      "itemId": "29383251169"
+      "itemId": "29383251169",
+      "code": "268"
     },
     {
       "id": "dishwasher-livinglab-allinone-12",
@@ -2062,7 +2095,8 @@
         "studio"
       ],
       "productId": "4783708345",
-      "itemId": "29237666188"
+      "itemId": "29237666188",
+      "code": "269"
     },
     {
       "id": "cleaner-drbeckmann-induction-3",
@@ -2118,7 +2152,8 @@
         "studio"
       ],
       "productId": "7330162461",
-      "itemId": "18817405135"
+      "itemId": "18817405135",
+      "code": "271"
     },
     {
       "id": "degreaser-seesco-power-5",
@@ -2174,7 +2209,8 @@
         "studio"
       ],
       "productId": "7608434663",
-      "itemId": "20535768078"
+      "itemId": "20535768078",
+      "code": "272"
     },
     {
       "id": "dishsoap-pril-wildberry-5",
@@ -2230,7 +2266,8 @@
         "studio"
       ],
       "productId": "225949708",
-      "itemId": "29061933140"
+      "itemId": "29061933140",
+      "code": "273"
     },
     {
       "id": "kitchentowel-kleenex-12x2",
@@ -2290,7 +2327,8 @@
         "parents"
       ],
       "productId": "8291072955",
-      "itemId": "24723252032"
+      "itemId": "24723252032",
+      "code": "322"
     },
     {
       "id": "capsule-dolcegusto-starbucks-12x4",
@@ -2349,7 +2387,8 @@
         "desk"
       ],
       "productId": "1555683108",
-      "itemId": "2844517212"
+      "itemId": "2844517212",
+      "code": "323"
     },
     {
       "id": "trashbag-comet-large-100x5",
@@ -2409,7 +2448,8 @@
         "parents"
       ],
       "productId": "170016350",
-      "itemId": "25438942598"
+      "itemId": "25438942598",
+      "code": "324"
     },
     {
       "id": "cuttingboard-doble-antibac",
@@ -2467,7 +2507,8 @@
         "studio"
       ],
       "productId": "127817014",
-      "itemId": "26190537574"
+      "itemId": "26190537574",
+      "code": "325"
     },
     {
       "id": "gloves-mostpick-nitrile-3",
@@ -2526,7 +2567,8 @@
         "parents"
       ],
       "productId": "6925510246",
-      "itemId": "25057836486"
+      "itemId": "25057836486",
+      "code": "326"
     },
     {
       "id": "drainstrainer-bluetrade-500",
@@ -2585,7 +2627,8 @@
         "parents"
       ],
       "productId": "7123631494",
-      "itemId": "17842677348"
+      "itemId": "17842677348",
+      "code": "327"
     },
     {
       "id": "coffeefilter-komac-2y-100x4",
@@ -2644,7 +2687,8 @@
         "desk"
       ],
       "productId": "7077808046",
-      "itemId": "17597601279"
+      "itemId": "17597601279",
+      "code": "328"
     },
     {
       "id": "ricestorage-locknlock-3",
@@ -2703,7 +2747,8 @@
         "parents"
       ],
       "productId": "2749443",
-      "itemId": "11225607209"
+      "itemId": "11225607209",
+      "code": "329"
     },
     {
       "id": "dishcloth-program-rainbow-20",
@@ -2763,7 +2808,8 @@
         "parents"
       ],
       "productId": "35799091",
-      "itemId": "23973209533"
+      "itemId": "23973209533",
+      "code": "330"
     },
     {
       "id": "tumbler-oslo-outback-350",
@@ -2821,7 +2867,8 @@
         "camping"
       ],
       "productId": "6796099330",
-      "itemId": "16025015763"
+      "itemId": "16025015763",
+      "code": "331"
     },
     {
       "id": "fryingpan-locknlock-rosegold-28",
@@ -2879,7 +2926,8 @@
         "studio"
       ],
       "productId": "8202504703",
-      "itemId": "23517882824"
+      "itemId": "23517882824",
+      "code": "332"
     },
     {
       "id": "saucepan-tamsa-ceramic-18",
@@ -2937,7 +2985,8 @@
         "studio"
       ],
       "productId": "6961960015",
-      "itemId": "16952282300"
+      "itemId": "16952282300",
+      "code": "333"
     },
     {
       "id": "rollbag-cleanlab-xs-500-2",
@@ -2994,7 +3043,8 @@
         "parents"
       ],
       "productId": "7825654282",
-      "itemId": "20219989676"
+      "itemId": "20219989676",
+      "code": "389"
     },
     {
       "id": "wrap-glad-pressseal-21-6",
@@ -3051,7 +3101,8 @@
         "parents"
       ],
       "productId": "9445273260",
-      "itemId": "19445765653"
+      "itemId": "19445765653",
+      "code": "390"
     },
     {
       "id": "tumbler-locknlock-metro-mint-475-2",
@@ -3106,7 +3157,8 @@
         "desk"
       ],
       "productId": "1806706132",
-      "itemId": "29199165088"
+      "itemId": "29199165088",
+      "code": "391"
     },
     {
       "id": "paperfoil-cleanlab-20-3",
@@ -3162,7 +3214,8 @@
         "studio"
       ],
       "productId": "124283155",
-      "itemId": "2544368440"
+      "itemId": "2544368440",
+      "code": "392"
     },
     {
       "id": "zipperbag-program-xl-10",
@@ -3219,7 +3272,8 @@
         "parents"
       ],
       "productId": "2041243750",
-      "itemId": "24804342946"
+      "itemId": "24804342946",
+      "code": "393"
     },
     {
       "id": "slicer-locknlock-veg-gray",
@@ -3273,7 +3327,8 @@
         "studio"
       ],
       "productId": "1740931491",
-      "itemId": "296170325"
+      "itemId": "296170325",
+      "code": "394"
     },
     {
       "id": "dishes-erato-creamono-12p-3",
@@ -3330,7 +3385,8 @@
         "parents"
       ],
       "productId": "216738074",
-      "itemId": "29569631967"
+      "itemId": "29569631967",
+      "code": "395"
     },
     {
       "id": "capsule-dolcegusto-americano-2",
@@ -3389,7 +3445,8 @@
         "desk"
       ],
       "productId": "5541809729",
-      "itemId": "22316567119"
+      "itemId": "22316567119",
+      "code": "512"
     },
     {
       "id": "capsule-starbucks-veranda-6",
@@ -3449,7 +3506,8 @@
         "desk"
       ],
       "productId": "8597694154",
-      "itemId": "19307854306"
+      "itemId": "19307854306",
+      "code": "513"
     },
     {
       "id": "pan-altenbach-hexa-30",
@@ -3508,7 +3566,8 @@
         "parents"
       ],
       "productId": "5391887777",
-      "itemId": "8043971551"
+      "itemId": "8043971551",
+      "code": "514"
     },
     {
       "id": "pot-cookin-greenwood-24",
@@ -3567,7 +3626,8 @@
         "parents"
       ],
       "productId": "345081678",
-      "itemId": "17465610591"
+      "itemId": "17465610591",
+      "code": "515"
     },
     {
       "id": "pressurecooker-pn-mare-4l",
@@ -3627,7 +3687,8 @@
         "studio"
       ],
       "productId": "23163489",
-      "itemId": "258497558"
+      "itemId": "258497558",
+      "code": "516"
     },
     {
       "id": "tumbler-locknlock-pop-2",
@@ -3686,7 +3747,8 @@
         "desk"
       ],
       "productId": "5003050906",
-      "itemId": "29197705796"
+      "itemId": "29197705796",
+      "code": "517"
     },
     {
       "id": "mug-stanley-togo-354",
@@ -3745,7 +3807,8 @@
         "studio"
       ],
       "productId": "8541263151",
-      "itemId": "28762903752"
+      "itemId": "28762903752",
+      "code": "518"
     },
     {
       "id": "foodcontainer-locknlock-stackable-6",
@@ -3804,7 +3867,8 @@
         "parents"
       ],
       "productId": "8048968497",
-      "itemId": "22744440539"
+      "itemId": "22744440539",
+      "code": "519"
     },
     {
       "id": "lunchbox-thermos-tklf1200",
@@ -3863,7 +3927,8 @@
         "studio"
       ],
       "productId": "314033590",
-      "itemId": "994462402"
+      "itemId": "994462402",
+      "code": "520"
     },
     {
       "id": "scrubber-comet-bubble-24",
@@ -3922,7 +3987,8 @@
         "parents"
       ],
       "productId": "8391342393",
-      "itemId": "24636751416"
+      "itemId": "24636751416",
+      "code": "532"
     },
     {
       "id": "capsule-dolcegusto-lungo-30-2",
@@ -3981,7 +4047,8 @@
         "desk"
       ],
       "productId": "6413733332",
-      "itemId": "18172512214"
+      "itemId": "18172512214",
+      "code": "599"
     },
     {
       "id": "teapot-samadoyo-standfilter-700-3",
@@ -4040,7 +4107,8 @@
         "parents"
       ],
       "productId": "1821870685",
-      "itemId": "29198681061"
+      "itemId": "29198681061",
+      "code": "600"
     },
     {
       "id": "lunchbag-picnic-warm-green",
@@ -4097,7 +4165,8 @@
         "camping"
       ],
       "productId": "6101700512",
-      "itemId": "19613930936"
+      "itemId": "19613930936",
+      "code": "601"
     },
     {
       "id": "container-locknlock-clear-mint-6",
@@ -4156,7 +4225,8 @@
         "parents"
       ],
       "productId": "7715964198",
-      "itemId": "22729683787"
+      "itemId": "22729683787",
+      "code": "602"
     },
     {
       "id": "rollbag-program-small-20",
@@ -4216,7 +4286,8 @@
         "parents"
       ],
       "productId": "6458456741",
-      "itemId": "29198222589"
+      "itemId": "29198222589",
+      "code": "603"
     },
     {
       "id": "foil-daehan-20m-5",
@@ -4275,7 +4346,8 @@
         "parents"
       ],
       "productId": "9785928877",
-      "itemId": "20342532717"
+      "itemId": "20342532717",
+      "code": "604"
     },
     {
       "id": "scoop-zeus-10-2",
@@ -4332,7 +4404,8 @@
         "parents"
       ],
       "productId": "72829062",
-      "itemId": "29202494572"
+      "itemId": "29202494572",
+      "code": "605"
     },
     {
       "id": "mat-coverfactory-clear-90",
@@ -4389,7 +4462,8 @@
         "parents"
       ],
       "productId": "8389516563",
-      "itemId": "20176681364"
+      "itemId": "20176681364",
+      "code": "606"
     },
     {
       "id": "pot-cookin-greenwood-18",
@@ -4448,7 +4522,8 @@
         "parents"
       ],
       "productId": "6979113813",
-      "itemId": "17026110440"
+      "itemId": "17026110440",
+      "code": "607"
     },
     {
       "id": "griddle-sisaem-castiron-40",
@@ -4509,7 +4584,8 @@
         "camping"
       ],
       "productId": "8194233933",
-      "itemId": "23463324763"
+      "itemId": "23463324763",
+      "code": "608"
     },
     {
       "id": "ricebowl-locknlock-baro-8",
@@ -4568,7 +4644,8 @@
         "desk"
       ],
       "productId": "9368675663",
-      "itemId": "28771462535"
+      "itemId": "28771462535",
+      "code": "609"
     },
     {
       "id": "tray-cozytable-pastel-6",
@@ -4625,7 +4702,8 @@
         "desk"
       ],
       "productId": "6932550282",
-      "itemId": "29202013112"
+      "itemId": "29202013112",
+      "code": "610"
     },
     {
       "id": "spoonset-willive-steel-2",
@@ -4682,7 +4760,8 @@
         "parents"
       ],
       "productId": "7701937517",
-      "itemId": "20623496733"
+      "itemId": "20623496733",
+      "code": "611"
     },
     {
       "id": "mug-oslo-outback-v2-420",
@@ -4739,7 +4818,8 @@
         "studio"
       ],
       "productId": "261345648",
-      "itemId": "14698088620"
+      "itemId": "14698088620",
+      "code": "612"
     },
     {
       "id": "dishrack-jbj-comode-1tier",
@@ -4798,7 +4878,8 @@
         "parents"
       ],
       "productId": "4831924387",
-      "itemId": "6236521458"
+      "itemId": "6236521458",
+      "code": "613"
     },
     {
       "id": "capsule-dolcegusto-starbucks-espresso-3",
@@ -4857,7 +4938,8 @@
         "desk"
       ],
       "productId": "343892348",
-      "itemId": "23941724040"
+      "itemId": "23941724040",
+      "code": "667"
     },
     {
       "id": "capsule-illy-classico-2",
@@ -4916,7 +4998,8 @@
         "desk"
       ],
       "productId": "9128493548",
-      "itemId": "29069463434"
+      "itemId": "29069463434",
+      "code": "668"
     },
     {
       "id": "capsule-dolcegusto-iceamericano-2",
@@ -4975,7 +5058,8 @@
         "desk"
       ],
       "productId": "8002969146",
-      "itemId": "25320188639"
+      "itemId": "25320188639",
+      "code": "669"
     },
     {
       "id": "capsule-kanu-bolddark-2",
@@ -5034,7 +5118,8 @@
         "desk"
       ],
       "productId": "7224697049",
-      "itemId": "18624933559"
+      "itemId": "18624933559",
+      "code": "670"
     },
     {
       "id": "cuttingboard-komex-color-green",
@@ -5093,7 +5178,8 @@
         "parents"
       ],
       "productId": "8816496194",
-      "itemId": "392386545"
+      "itemId": "392386545",
+      "code": "671"
     },
     {
       "id": "cuttingboard-modori-clean-2",
@@ -5152,7 +5238,8 @@
         "parents"
       ],
       "productId": "6872309013",
-      "itemId": "29200606757"
+      "itemId": "29200606757",
+      "code": "672"
     },
     {
       "id": "banchan-praca-3section",
@@ -5211,7 +5298,8 @@
         "parents"
       ],
       "productId": "8610712850",
-      "itemId": "24974430760"
+      "itemId": "24974430760",
+      "code": "673"
     },
     {
       "id": "cutlery-tealhouse-stainless-blue",
@@ -5270,7 +5358,8 @@
         "studio"
       ],
       "productId": "8941344512",
-      "itemId": "26147829040"
+      "itemId": "26147829040",
+      "code": "674"
     },
     {
       "id": "foodcontainer-locknlock-classic-2",
@@ -5329,7 +5418,8 @@
         "parents"
       ],
       "productId": "7028006649",
-      "itemId": "17334235721"
+      "itemId": "17334235721",
+      "code": "675"
     },
     {
       "id": "pot-cookin-wood-ceramic-20",
@@ -5388,7 +5478,8 @@
         "parents"
       ],
       "productId": "6847585107",
-      "itemId": "16301541838"
+      "itemId": "16301541838",
+      "code": "676"
     },
     {
       "id": "fryingpan-chefwin-316-24",
@@ -5447,7 +5538,8 @@
         "parents"
       ],
       "productId": "4647963116",
-      "itemId": "18773683887"
+      "itemId": "18773683887",
+      "code": "677"
     },
     {
       "id": "kimchicontainer-easyfree-hwangto-12",
@@ -5506,7 +5598,8 @@
         "studio"
       ],
       "productId": "6847694244",
-      "itemId": "29200854809"
+      "itemId": "29200854809",
+      "code": "678"
     },
     {
       "id": "capsule-dolcegusto-lungo-decaf-5",
@@ -5568,7 +5661,8 @@
         "desk"
       ],
       "productId": "8402372002",
-      "itemId": "24663281952"
+      "itemId": "24663281952",
+      "code": "771"
     },
     {
       "id": "capsule-illy-decaf-21-3",
@@ -5630,7 +5724,8 @@
         "desk"
       ],
       "productId": "2528388",
-      "itemId": "6938258111"
+      "itemId": "6938258111",
+      "code": "772"
     },
     {
       "id": "capsule-illy-classico-30-2",
@@ -5692,7 +5787,8 @@
         "desk"
       ],
       "productId": "9245944438",
-      "itemId": "26820348134"
+      "itemId": "26820348134",
+      "code": "773"
     },
     {
       "id": "steamer-siliman-easyway-multi-1100-2",
@@ -5753,7 +5849,8 @@
         "studio"
       ],
       "productId": "8615350526",
-      "itemId": "29469165182"
+      "itemId": "29469165182",
+      "code": "774"
     },
     {
       "id": "bin-dalpaeng-fubel-5l-5",
@@ -5814,7 +5911,8 @@
         "parents"
       ],
       "productId": "1092613989",
-      "itemId": "19737868037"
+      "itemId": "19737868037",
+      "code": "775"
     },
     {
       "id": "shaker-glasslock-green-500-2",
@@ -5875,7 +5973,8 @@
         "desk"
       ],
       "productId": "321751030",
-      "itemId": "20089509838"
+      "itemId": "20089509838",
+      "code": "776"
     },
     {
       "id": "container-miranekitchen-miracle-3200-2",
@@ -5937,7 +6036,8 @@
         "parents"
       ],
       "productId": "8275173031",
-      "itemId": "23948829540"
+      "itemId": "23948829540",
+      "code": "777"
     },
     {
       "id": "pot-sisaem-jeongol-24-2",
@@ -5999,7 +6099,8 @@
         "parents"
       ],
       "productId": "1821043460",
-      "itemId": "29201846138"
+      "itemId": "29201846138",
+      "code": "778"
     },
     {
       "id": "cutlery-tramontina-wood-steak-8",
@@ -6061,7 +6162,8 @@
         "parents"
       ],
       "productId": "7810444160",
-      "itemId": "29198613681"
+      "itemId": "29198613681",
+      "code": "779"
     },
     {
       "id": "grinder-maristar-morino-150-2",
@@ -6122,7 +6224,8 @@
         "parents"
       ],
       "productId": "5109090633",
-      "itemId": "24754997984"
+      "itemId": "24754997984",
+      "code": "780"
     },
     {
       "id": "container-locknlock-interlock-1l-8",
@@ -6184,7 +6287,8 @@
         "parents"
       ],
       "productId": "5717458619",
-      "itemId": "9553042624"
+      "itemId": "9553042624",
+      "code": "781"
     },
     {
       "id": "icetray-honsul-8hole-3",
@@ -6246,7 +6350,8 @@
         "desk"
       ],
       "productId": "8395992494",
-      "itemId": "28969681417"
+      "itemId": "28969681417",
+      "code": "782"
     }
   ]
 }

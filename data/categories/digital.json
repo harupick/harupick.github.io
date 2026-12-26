@@ -141,7 +141,8 @@
       ],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "031"
     },
     {
       "id": "laptopstand-jabatap",
@@ -199,7 +200,8 @@
         "name": "스마트폰 태블릿 스탠드 거치대 블랙"
       },
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "032"
     },
     {
       "id": "smartplug-tapo-p110m",
@@ -256,7 +258,8 @@
       ],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "033"
     },
     {
       "id": "earphone-xiaomi-clip",
@@ -322,7 +325,8 @@
       "passTags": [
         "noise"
       ],
-      "situations": []
+      "situations": [],
+      "code": "034"
     },
     {
       "id": "charger-gan65-goodvalue",
@@ -382,7 +386,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "035"
     },
     {
       "id": "powerbank-spidy-10000",
@@ -437,7 +442,8 @@
       "detailPage": true,
       "toss": null,
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "036"
     },
     {
       "id": "microsd-sandisk-256",
@@ -488,7 +494,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "037"
     },
     {
       "id": "usbhub-ugreen-cm478",
@@ -537,7 +544,8 @@
       "detailPage": false,
       "toss": null,
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "038"
     },
     {
       "id": "charger-anker-nano3-30w",
@@ -595,7 +603,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "039"
     },
     {
       "id": "cable-belkin-usbc-2m",
@@ -654,7 +663,8 @@
       "situations": [
         "desk",
         "camping"
-      ]
+      ],
+      "code": "040"
     },
     {
       "id": "powerbank-xiaomi-20000",
@@ -705,7 +715,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "041"
     },
     {
       "id": "usb-samsung-fitplus-128",
@@ -754,7 +765,8 @@
       "detailPage": false,
       "toss": null,
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "042"
     },
     {
       "id": "multitap-sseazio",
@@ -813,7 +825,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "058"
     },
     {
       "id": "speaker-pleigo-bs15",
@@ -867,7 +880,8 @@
       "situations": [
         "desk",
         "camping"
-      ]
+      ],
+      "code": "119"
     },
     {
       "id": "watch-galaxy8-l330n",
@@ -922,7 +936,8 @@
       ],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "120"
     },
     {
       "id": "mouse-homeplanet-hp01",
@@ -979,7 +994,8 @@
         "studio"
       ],
       "productId": "310774469",
-      "itemId": "980281605"
+      "itemId": "980281605",
+      "code": "140"
     },
     {
       "id": "keyboardset-logitech-mk235",
@@ -1035,7 +1051,8 @@
         "desk"
       ],
       "productId": "5561174812",
-      "itemId": "8821612417"
+      "itemId": "8821612417",
+      "code": "141"
     },
     {
       "id": "mouse-logitech-g304",
@@ -1091,7 +1108,8 @@
         "desk"
       ],
       "productId": "6787620240",
-      "itemId": "14292385988"
+      "itemId": "14292385988",
+      "code": "142"
     },
     {
       "id": "hdd-wd-elements-2tb",
@@ -1145,7 +1163,8 @@
         "desk"
       ],
       "productId": "25271683",
-      "itemId": "98239783"
+      "itemId": "98239783",
+      "code": "143"
     },
     {
       "id": "usbhub-homeplanet-4port-30",
@@ -1199,7 +1218,8 @@
         "desk"
       ],
       "productId": "7170574913",
-      "itemId": "18064020307"
+      "itemId": "18064020307",
+      "code": "144"
     },
     {
       "id": "webcam-homeplanet-hcam01q",
@@ -1253,7 +1273,8 @@
         "desk"
       ],
       "productId": "4315787913",
-      "itemId": "5014790334"
+      "itemId": "5014790334",
+      "code": "145"
     },
     {
       "id": "headset-qcy-h2-pro",
@@ -1308,7 +1329,8 @@
         "studio"
       ],
       "productId": "7576485480",
-      "itemId": "19991452173"
+      "itemId": "19991452173",
+      "code": "146"
     },
     {
       "id": "keyboard-pleigo-kb10",
@@ -1364,7 +1386,8 @@
         "desk"
       ],
       "productId": "8190240952",
-      "itemId": "23517861358"
+      "itemId": "23517861358",
+      "code": "147"
     },
     {
       "id": "laptopstand-reto-lcs-s01",
@@ -1418,7 +1441,8 @@
         "desk"
       ],
       "productId": "1323490",
-      "itemId": "5731287"
+      "itemId": "5731287",
+      "code": "148"
     },
     {
       "id": "film-sinji-privacy-9h-2p",
@@ -1478,7 +1502,8 @@
         "desk"
       ],
       "productId": "6495672127",
-      "itemId": "26197450549"
+      "itemId": "26197450549",
+      "code": "302"
     },
     {
       "id": "adapter-apple-20w-usbc",
@@ -1535,7 +1560,8 @@
         "desk"
       ],
       "productId": "8554238867",
-      "itemId": "3892998437"
+      "itemId": "3892998437",
+      "code": "303"
     },
     {
       "id": "microsd-samsung-evoplus-256",
@@ -1593,7 +1619,8 @@
         "camping"
       ],
       "productId": "6681577125",
-      "itemId": "22397565222"
+      "itemId": "22397565222",
+      "code": "304"
     },
     {
       "id": "keyboard-cox-ck420-mech",
@@ -1652,7 +1679,8 @@
         "studio"
       ],
       "productId": "4527316191",
-      "itemId": "5465013962"
+      "itemId": "5465013962",
+      "code": "305"
     },
     {
       "id": "keyboard-logitech-k120",
@@ -1709,7 +1737,8 @@
         "studio"
       ],
       "productId": "132687601",
-      "itemId": "390196810"
+      "itemId": "390196810",
+      "code": "306"
     },
     {
       "id": "lancable-codeway-cat8-3m",
@@ -1766,7 +1795,8 @@
         "studio"
       ],
       "productId": "7246392402",
-      "itemId": "20461952347"
+      "itemId": "20461952347",
+      "code": "307"
     },
     {
       "id": "keyboardset-qsen-mk210",
@@ -1823,7 +1853,8 @@
         "studio"
       ],
       "productId": "6211176621",
-      "itemId": "12381453020"
+      "itemId": "12381453020",
+      "code": "308"
     },
     {
       "id": "powerstrip-swethome-4out-1m",
@@ -1882,7 +1913,8 @@
         "desk"
       ],
       "productId": "6566404868",
-      "itemId": "28689096878"
+      "itemId": "28689096878",
+      "code": "309"
     },
     {
       "id": "cable-homeplanet-usbc-2m-5",
@@ -1937,7 +1969,8 @@
         "desk"
       ],
       "productId": "1628632801",
-      "itemId": "2778295728"
+      "itemId": "2778295728",
+      "code": "396"
     },
     {
       "id": "lenswipe-carlzeiss-600",
@@ -1994,7 +2027,8 @@
         "desk"
       ],
       "productId": "120358812",
-      "itemId": "29527928876"
+      "itemId": "29527928876",
+      "code": "397"
     },
     {
       "id": "earbuds-galaxy-buds4pro-black",
@@ -2049,7 +2083,8 @@
         "desk"
       ],
       "productId": "9309807812",
-      "itemId": "27585107820"
+      "itemId": "27585107820",
+      "code": "398"
     },
     {
       "id": "pcstand-sujicnl-basic-gray",
@@ -2104,7 +2139,8 @@
         "desk"
       ],
       "productId": "72989678",
-      "itemId": "243294887"
+      "itemId": "243294887",
+      "code": "399"
     },
     {
       "id": "joycon-hssw506-orange-lime",
@@ -2158,7 +2194,8 @@
         "studio"
       ],
       "productId": "8879949207",
-      "itemId": "24949781706"
+      "itemId": "24949781706",
+      "code": "400"
     },
     {
       "id": "hub-iptime-h8005",
@@ -2213,7 +2250,8 @@
         "desk"
       ],
       "productId": "8527100141",
-      "itemId": "24285486193"
+      "itemId": "24285486193",
+      "code": "401"
     },
     {
       "id": "dock-nextu-852dcu3",
@@ -2267,7 +2305,8 @@
         "desk"
       ],
       "productId": "3790589",
-      "itemId": "18651194"
+      "itemId": "18651194",
+      "code": "402"
     },
     {
       "id": "speaker-ashton-at1000k",
@@ -2322,7 +2361,8 @@
         "desk"
       ],
       "productId": "6441624878",
-      "itemId": "58203863"
+      "itemId": "58203863",
+      "code": "403"
     },
     {
       "id": "usb-samsung-muf64be3",
@@ -2381,7 +2421,8 @@
         "studio"
       ],
       "productId": "111559792",
-      "itemId": "335977106"
+      "itemId": "335977106",
+      "code": "506"
     },
     {
       "id": "keyboard-abko-k560-red",
@@ -2441,7 +2482,8 @@
         "studio"
       ],
       "productId": "5065639056",
-      "itemId": "6846651320"
+      "itemId": "6846651320",
+      "code": "507"
     },
     {
       "id": "keyboard-logitech-k270",
@@ -2500,7 +2542,8 @@
         "studio"
       ],
       "productId": "56643675",
-      "itemId": "195950222"
+      "itemId": "195950222",
+      "code": "508"
     },
     {
       "id": "powerstrip-aidgeong-4000w-7m",
@@ -2559,7 +2602,8 @@
         "desk"
       ],
       "productId": "6226178943",
-      "itemId": "24458263037"
+      "itemId": "24458263037",
+      "code": "509"
     },
     {
       "id": "earbuds-britz-tws7",
@@ -2618,7 +2662,8 @@
         "desk"
       ],
       "productId": "6226749716",
-      "itemId": "12491848085"
+      "itemId": "12491848085",
+      "code": "510"
     },
     {
       "id": "watchfilm-sinji-fullcover-5",
@@ -2677,7 +2722,8 @@
         "desk"
       ],
       "productId": "6267840940",
-      "itemId": "29197630670"
+      "itemId": "29197630670",
+      "code": "511"
     },
     {
       "id": "charger-ellago-gw2-stand",
@@ -2733,7 +2779,8 @@
         "desk"
       ],
       "productId": "6724024507",
-      "itemId": "15645544030"
+      "itemId": "15645544030",
+      "code": "614"
     },
     {
       "id": "hdd-seagate-onetouch-1tb",
@@ -2792,7 +2839,8 @@
         "studio"
       ],
       "productId": "7764368375",
-      "itemId": "20945233728"
+      "itemId": "20945233728",
+      "code": "615"
     },
     {
       "id": "usb-samsung-typec-256",
@@ -2849,7 +2897,8 @@
         "studio"
       ],
       "productId": "6690074465",
-      "itemId": "15456961839"
+      "itemId": "15456961839",
+      "code": "616"
     },
     {
       "id": "earbuds-akro-probuds-silver",
@@ -2907,7 +2956,8 @@
         "camping"
       ],
       "productId": "6424263940",
-      "itemId": "13836335485"
+      "itemId": "13836335485",
+      "code": "617"
     },
     {
       "id": "monitorarm-camelmount-fmav2",
@@ -2965,7 +3015,8 @@
         "desk"
       ],
       "productId": "6500342557",
-      "itemId": "14308859614"
+      "itemId": "14308859614",
+      "code": "618"
     },
     {
       "id": "charger-boltik-50w-cc",
@@ -3022,7 +3073,8 @@
         "studio"
       ],
       "productId": "9285126968",
-      "itemId": "27494113833"
+      "itemId": "27494113833",
+      "code": "619"
     },
     {
       "id": "hdd-seagate-expansion-1tb",
@@ -3081,7 +3133,8 @@
         "studio"
       ],
       "productId": "6120297837",
-      "itemId": "11597010608"
+      "itemId": "11597010608",
+      "code": "699"
     },
     {
       "id": "budscase-nuat-galaxy-3",
@@ -3140,7 +3193,8 @@
         "desk"
       ],
       "productId": "9066466424",
-      "itemId": "29201689664"
+      "itemId": "29201689664",
+      "code": "700"
     },
     {
       "id": "usb-muvist-wavering-32x3",
@@ -3199,7 +3253,8 @@
         "studio"
       ],
       "productId": "324639828",
-      "itemId": "29202228001"
+      "itemId": "29202228001",
+      "code": "701"
     },
     {
       "id": "watchstrap-kantam-classic-metal",
@@ -3258,7 +3313,8 @@
         "desk"
       ],
       "productId": "8847585334",
-      "itemId": "29019746563"
+      "itemId": "29019746563",
+      "code": "702"
     },
     {
       "id": "keyboard-qsen-mk450-set",
@@ -3317,7 +3373,8 @@
         "studio"
       ],
       "productId": "6713579162",
-      "itemId": "15594381321"
+      "itemId": "15594381321",
+      "code": "703"
     },
     {
       "id": "keyboard-cox-ck01-red",
@@ -3377,7 +3434,8 @@
         "studio"
       ],
       "productId": "5065431750",
-      "itemId": "6846271607"
+      "itemId": "6846271607",
+      "code": "704"
     },
     {
       "id": "lanadapter-iptime-u1g",
@@ -3434,7 +3492,8 @@
         "studio"
       ],
       "productId": "1316144485",
-      "itemId": "2335001804"
+      "itemId": "2335001804",
+      "code": "705"
     },
     {
       "id": "speaker-jbl-flip7-purple",
@@ -3493,7 +3552,8 @@
         "studio"
       ],
       "productId": "8790132833",
-      "itemId": "25583561985"
+      "itemId": "25583561985",
+      "code": "706"
     },
     {
       "id": "hdd-wd-mypassport-2tb-blue",
@@ -3555,7 +3615,8 @@
         "studio"
       ],
       "productId": "1238087073",
-      "itemId": "98239739"
+      "itemId": "98239739",
+      "code": "783"
     },
     {
       "id": "game-nintendo-switch-minecraft",
@@ -3616,7 +3677,8 @@
         "studio"
       ],
       "productId": "5007636737",
-      "itemId": "6701315987"
+      "itemId": "6701315987",
+      "code": "784"
     },
     {
       "id": "watchstrap-imol-galaxy-airfit-magnetic",
@@ -3677,7 +3739,8 @@
         "studio"
       ],
       "productId": "8405025558",
-      "itemId": "24298409991"
+      "itemId": "24298409991",
+      "code": "785"
     },
     {
       "id": "lancable-venson-cat8-3m",
@@ -3737,7 +3800,8 @@
         "desk"
       ],
       "productId": "1060096037",
-      "itemId": "2004252706"
+      "itemId": "2004252706",
+      "code": "786"
     },
     {
       "id": "earcase-skinplayer-ng-airpodspro3",
@@ -3798,7 +3862,8 @@
         "studio"
       ],
       "productId": "7970107901",
-      "itemId": "26956281812"
+      "itemId": "26956281812",
+      "code": "787"
     },
     {
       "id": "cable-itslife-pd-ctype-short-2",
@@ -3859,7 +3924,8 @@
         "studio"
       ],
       "productId": "2263220282",
-      "itemId": "3879062619"
+      "itemId": "3879062619",
+      "code": "788"
     },
     {
       "id": "keyboard-inote-bluetooth-k608rb",
@@ -3920,7 +3986,8 @@
         "studio"
       ],
       "productId": "5728838280",
-      "itemId": "9605840056"
+      "itemId": "9605840056",
+      "code": "789"
     },
     {
       "id": "mouse-redbean-dual-receiver-a37r",
@@ -3981,7 +4048,8 @@
         "studio"
       ],
       "productId": "196821795",
-      "itemId": "567076328"
+      "itemId": "567076328",
+      "code": "790"
     }
   ]
 }

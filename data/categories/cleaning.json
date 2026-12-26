@@ -127,7 +127,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "001"
     },
     {
       "id": "wl05",
@@ -196,7 +197,8 @@
       "situations": [
         "desk",
         "camping"
-      ]
+      ],
+      "code": "002"
     },
     {
       "id": "steam-mw801",
@@ -258,7 +260,8 @@
         "name": "휴비딕 휴대용 퀵 스팀다리미 HSI-3"
       },
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "003"
     },
     {
       "id": "robot-teendow",
@@ -320,7 +323,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "005"
     },
     {
       "id": "vacuum-mihol-m22",
@@ -382,7 +386,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "006"
     },
     {
       "id": "dryrack-comet",
@@ -443,7 +448,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "007"
     },
     {
       "id": "steamiron-tefal-dt2026",
@@ -501,7 +507,8 @@
       "passTags": [
         "clean"
       ],
-      "situations": []
+      "situations": [],
+      "code": "061"
     },
     {
       "id": "mopcloth-cakecleanup-30x10",
@@ -557,7 +564,8 @@
         "studio"
       ],
       "productId": "7615319945",
-      "itemId": "25116590177"
+      "itemId": "25116590177",
+      "code": "177"
     },
     {
       "id": "dustcloth-scotch-pet60x3",
@@ -613,7 +621,8 @@
         "studio"
       ],
       "productId": "9770972697",
-      "itemId": "29146770593"
+      "itemId": "29146770593",
+      "code": "178"
     },
     {
       "id": "alcohol-tissue-labsin-4",
@@ -669,7 +678,8 @@
         "studio"
       ],
       "productId": "8879799603",
-      "itemId": "28171071724"
+      "itemId": "28171071724",
+      "code": "179"
     },
     {
       "id": "mop-comet-set-2",
@@ -725,7 +735,8 @@
         "studio"
       ],
       "productId": "5171607878",
-      "itemId": "22599492196"
+      "itemId": "22599492196",
+      "code": "180"
     },
     {
       "id": "tapecleaner-scotch-refill-2",
@@ -781,7 +792,8 @@
         "studio"
       ],
       "productId": "4354708755",
-      "itemId": "25418846335"
+      "itemId": "25418846335",
+      "code": "181"
     },
     {
       "id": "recyclebin-dailylike-tarpaulin",
@@ -835,7 +847,8 @@
         "studio"
       ],
       "productId": "2252098611",
-      "itemId": "3850306436"
+      "itemId": "3850306436",
+      "code": "182"
     },
     {
       "id": "glasstissue-scart-30x20",
@@ -893,7 +906,8 @@
         "parents"
       ],
       "productId": "8902083331",
-      "itemId": "29197113196"
+      "itemId": "29197113196",
+      "code": "183"
     },
     {
       "id": "drain-pigeon-drillpung-4",
@@ -949,7 +963,8 @@
         "studio"
       ],
       "productId": "8560881515",
-      "itemId": "3189663785"
+      "itemId": "3189663785",
+      "code": "261"
     },
     {
       "id": "bleach-beat-o2-3kg-6",
@@ -1006,7 +1021,8 @@
         "studio"
       ],
       "productId": "6843123066",
-      "itemId": "18173357913"
+      "itemId": "18173357913",
+      "code": "263"
     },
     {
       "id": "draincleaner-homestar-maegicpungpung-3",
@@ -1060,7 +1076,8 @@
         "studio"
       ],
       "productId": "9146138785",
-      "itemId": "26933602094"
+      "itemId": "26933602094",
+      "code": "264"
     },
     {
       "id": "oxygenbleach-rainbow-basic-2kg-5",
@@ -1117,7 +1134,8 @@
         "parents"
       ],
       "productId": "6333551452",
-      "itemId": "18039828297"
+      "itemId": "18039828297",
+      "code": "270"
     },
     {
       "id": "mopcloth-basic-12",
@@ -1173,7 +1191,8 @@
         "studio"
       ],
       "productId": "7786189924",
-      "itemId": "22585772898"
+      "itemId": "22585772898",
+      "code": "274"
     },
     {
       "id": "mopcloth-scotch-doubleaction-20-4",
@@ -1229,7 +1248,8 @@
         "studio"
       ],
       "productId": "4093960",
-      "itemId": "29197973202"
+      "itemId": "29197973202",
+      "code": "275"
     },
     {
       "id": "mopcloth-monstergel-refill-24-2",
@@ -1285,7 +1305,8 @@
         "studio"
       ],
       "productId": "9096590598",
-      "itemId": "28577550746"
+      "itemId": "28577550746",
+      "code": "276"
     },
     {
       "id": "trashbag-aquadun-80l-200",
@@ -1341,7 +1362,8 @@
         "studio"
       ],
       "productId": "9569126235",
-      "itemId": "28709978661"
+      "itemId": "28709978661",
+      "code": "277"
     },
     {
       "id": "trashbag-comet-100l-400",
@@ -1398,7 +1420,8 @@
         "parents"
       ],
       "productId": "8350616562",
-      "itemId": "27240376897"
+      "itemId": "27240376897",
+      "code": "278"
     },
     {
       "id": "laundrynets-catchchum-12",
@@ -1452,7 +1475,8 @@
         "studio"
       ],
       "productId": "8941028241",
-      "itemId": "28427206733"
+      "itemId": "28427206733",
+      "code": "279"
     },
     {
       "id": "dryingrack-itemtalk-blanket",
@@ -1508,7 +1532,8 @@
         "studio"
       ],
       "productId": "4962292827",
-      "itemId": "6574874304"
+      "itemId": "6574874304",
+      "code": "280"
     },
     {
       "id": "moldremover-baekhwa-brush-300",
@@ -1562,7 +1587,8 @@
         "studio"
       ],
       "productId": "9489289015",
-      "itemId": "28260473580"
+      "itemId": "28260473580",
+      "code": "281"
     },
     {
       "id": "vacuum-catchwell-cxpron",
@@ -1621,7 +1647,8 @@
         "parents"
       ],
       "productId": "8692762432",
-      "itemId": "25238653433"
+      "itemId": "25238653433",
+      "code": "530"
     },
     {
       "id": "vacuum-chaison-platinum9",
@@ -1680,7 +1707,8 @@
         "parents"
       ],
       "productId": "7959752386",
-      "itemId": "22004400986"
+      "itemId": "22004400986",
+      "code": "531"
     },
     {
       "id": "dishsoap-pongpong-29l-4",
@@ -1740,7 +1768,8 @@
         "parents"
       ],
       "productId": "5274657185",
-      "itemId": "1069410675"
+      "itemId": "1069410675",
+      "code": "847"
     },
     {
       "id": "dishsoap-soonsaem-baking-soda-14l-2",
@@ -1799,7 +1828,8 @@
         "parents"
       ],
       "productId": "59120556",
-      "itemId": "18039384093"
+      "itemId": "18039384093",
+      "code": "848"
     },
     {
       "id": "dishsoap-chamgreen-pomegranate-860x2",
@@ -1858,7 +1888,8 @@
         "parents"
       ],
       "productId": "8008625285",
-      "itemId": "6933768"
+      "itemId": "6933768",
+      "code": "849"
     },
     {
       "id": "bleach-yuhanrox-original-15kg",
@@ -1918,7 +1949,8 @@
         "studio"
       ],
       "productId": "14545700",
-      "itemId": "18341416308"
+      "itemId": "18341416308",
+      "code": "850"
     },
     {
       "id": "toiletbrush-inathome-wall-gray-2",
@@ -1977,7 +2009,8 @@
         "parents"
       ],
       "productId": "6939933269",
-      "itemId": "14675656887"
+      "itemId": "14675656887",
+      "code": "851"
     },
     {
       "id": "mopcloth-3m-doubleaction-20p-5",
@@ -2036,7 +2069,8 @@
         "parents"
       ],
       "productId": "6073914969",
-      "itemId": "29200028918"
+      "itemId": "29200028918",
+      "code": "852"
     },
     {
       "id": "dryrack-hanssem-yangnalkae",
@@ -2095,7 +2129,8 @@
         "parents"
       ],
       "productId": "7144288957",
-      "itemId": "17946999754"
+      "itemId": "17946999754",
+      "code": "853"
     },
     {
       "id": "cleantissue-yuhanclorox-fresh-75x4",
@@ -2154,7 +2189,8 @@
         "parents"
       ],
       "productId": "6659189157",
-      "itemId": "28708662519"
+      "itemId": "28708662519",
+      "code": "854"
     },
     {
       "id": "dryrack-panmulsan-stainless-foldable",
@@ -2213,7 +2249,8 @@
         "camping"
       ],
       "productId": "7742165254",
-      "itemId": "20832569871"
+      "itemId": "20832569871",
+      "code": "855"
     },
     {
       "id": "mop-rubbermaid-reveal-spray-set",
@@ -2273,7 +2310,8 @@
         "parents"
       ],
       "productId": "21614346",
-      "itemId": "29194736557"
+      "itemId": "29194736557",
+      "code": "856"
     }
   ]
 }

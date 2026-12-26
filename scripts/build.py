@@ -144,6 +144,64 @@ def canonical_json(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
 
 
+# ---------------------------------------------------------------------------
+# v26: 고정 상품번호(#001~#893) — data/product-codes.json 원장
+#   · 번호는 상품 id 에 영구 고정된다(기존 상품 번호는 절대 바뀌지 않음) · 신규 상품만 맨 뒤에 append
+#   · products.json 각 상품에 code 필드를 채워 카드(data-code)·샤드·검색·딥링크가 같은 번호를 쓴다
+# ---------------------------------------------------------------------------
+PRODUCT_CODES_SCHEMA = "harupick.product-codes"
+PRODUCT_CODES_PATH = "data/product-codes.json"
+
+
+def md_of(date_str) -> str:
+    """'2026-12-24' → '12/24' (카드·상세의 확인일 표기)."""
+    if not isinstance(date_str, str) or len(date_str) < 10:
+        return ""
+    return f"{date_str[5:7]}/{date_str[8:10]}"
+
+
+def sync_product_codes(root: Path, data: dict) -> dict[str, str]:
+    """고정 상품번호 원장을 읽어 신규 상품만 뒤에 append 하고 products[].code 를 채운다(in place)."""
+    f = root / PRODUCT_CODES_PATH
+    by_code: dict[str, str] = {}
+    if f.is_file():
+        try:
+            obj = json.loads(f.read_text(encoding="utf-8"))
+            by_code = {str(k): str(v) for k, v in (obj.get("codes") or {}).items()}
+        except Exception:
+            by_code = {}
+    by_id = {pid: code for code, pid in by_code.items()}
+    used = {int(c) for c in by_code if c.isdigit()}
+    next_n = (max(used) if used else 0) + 1
+    for p in data["products"]:
+        pid = p["id"]
+        code = by_id.get(pid)
+        if not code:
+            code = f"{next_n:03d}"
+            next_n += 1
+            by_code[code] = pid
+            by_id[pid] = code
+        p["code"] = code
+    return {p["id"]: p["code"] for p in data["products"]}
+
+
+def product_codes_obj(data: dict) -> dict:
+    """data/product-codes.json 본문 — codes(번호→id) + byId(id→번호)."""
+    by_code = {p["code"]: p["id"] for p in data["products"] if p.get("code")}
+    codes = {k: by_code[k] for k in sorted(by_code)}
+    return {
+        "schema": PRODUCT_CODES_SCHEMA,
+        "version": 1,
+        "site": SITE,
+        "updatedAt": data.get("updatedAt"),
+        "digits": 3,
+        "count": len(codes),
+        "note": "하루픽 고정 상품번호 원장 — 번호는 상품 id 에 영구 고정되며 신규 상품만 맨 뒤에 추가된다. 검색: 042 / #042 / 번호 42 · 링크: /?code=042",
+        "codes": codes,
+        "byId": {p["id"]: p["code"] for p in data["products"] if p.get("code")},
+    }
+
+
 CACHE_DIRNAME = ".build-cache"
 MANIFEST_VERSION = 2
 CATALOG_INDEX_SCHEMA = "harupick.catalog-index"
@@ -356,7 +414,9 @@ def render_button(b: dict) -> str:
 def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: dict) -> str:
     kind = p.get("kind", "ad")
     cid = p["id"]
+    code = str(p.get("code") or "")
     attrs = []
+    attrs.append(f'data-code="{esc_attr(code)}"')
     if kind == "ad":
         attrs.append(f'data-con="{esc_attr(p.get("con") or "")}"')
         if p.get("unitPrice"):
@@ -394,6 +454,8 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
     out.append(
         f'        <button class="heart" type="button" data-save="{esc_attr(cid)}" aria-label="찜하기" aria-pressed="false">{HEART_SVG}</button>'
     )
+    if code:
+        out.append(f'        <span class="p-code" aria-label="상품번호 {esc_attr(code)}">#{esc_text(code)}</span>')
     out.append("        </div>")
     out.append('        <div class="p-info">')
     out.append(
@@ -403,6 +465,9 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
     out.append(f'        <h3 class="p-title">{esc_text(p["name"])}</h3>')
     price_cls = ("p-price " + p["priceClass"]) if p.get("priceClass") else "p-price"
     out.append(f'        <div class="p-price-row"><span class="{esc_attr(price_cls)}">{esc_text(p.get("priceText") or "")}</span></div>')
+    if kind == "ad" and md_of(p.get("updatedAt")):
+        out.append(f'        <div class="p-checked">가격·리뷰 {md_of(p.get("updatedAt"))} 기준</div>')
+
 
     trend = trends.get(cid)
     if trend:
@@ -2006,6 +2071,9 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
     con_a, con_b = esc_text(hero_con_text(a)), esc_text(hero_con_text(b))
     alt_a = esc_attr(a.get('imgAlt') or a['name'])
     alt_b = esc_attr(b.get('imgAlt') or b['name'])
+    code_a, code_b = str(a.get("code") or ""), str(b.get("code") or "")
+    code_a_html = f'<span class="vs-code" aria-label="상품번호 {esc_attr(code_a)}">#{esc_text(code_a)}</span>' if code_a else ""
+    code_b_html = f'<span class="vs-code" aria-label="상품번호 {esc_attr(code_b)}">#{esc_text(code_b)}</span>' if code_b else ""
     verdict = esc_text(pair.get("verdict") or "")
     kicker = esc_text(iso.replace("-", "."))
     lines = [
@@ -2042,12 +2110,12 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         '          <div class="hero-media hero-vs" role="group" aria-label="A와 B 상품 사진 나란히 비교">',
         '            <div class="hero-vs-pane hero-vs-a">',
         f'              <div class="hero-vs-img"><img src="{esc_attr(a["img"])}" alt="{alt_a}" loading="eager" fetchpriority="high"></div>',
-        f'              <span class="hero-vs-cap"><span class="vs-side">A</span><span class="vs-name">{la}</span></span>',
+        f'              <span class="hero-vs-cap"><span class="vs-side">A</span><span class="vs-name">{la}</span>{code_a_html}</span>',
         '            </div>',
         '            <span class="hero-vs-badge" aria-hidden="true">VS</span>',
         '            <div class="hero-vs-pane hero-vs-b">',
         f'              <div class="hero-vs-img"><img src="{esc_attr(b["img"])}" alt="{alt_b}" loading="eager" fetchpriority="high"></div>',
-        f'              <span class="hero-vs-cap"><span class="vs-side">B</span><span class="vs-name">{lb}</span></span>',
+        f'              <span class="hero-vs-cap"><span class="vs-side">B</span><span class="vs-name">{lb}</span>{code_b_html}</span>',
         '            </div>',
         '            <span class="hero-badge">오늘의 맞대결</span>',
         '            <span class="ad-badge">광고 포함</span>',
@@ -2069,11 +2137,18 @@ def hero_static_dots(n: int) -> str:
     return "\n".join(out)
 
 
+HOME_TOP_N = 5   # v26: 홈 메인 '오늘의 추천 상품 TOP 5' — BEST 탭(#bestView)은 10종 그대로
+
+
 def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
-    """v25 CLS: 홈 베스트 TOP 10 보드 정적 선렌더(JS renderTop10 이 같은 10장으로 교체 → 높이 변동 0 · SEO 보강)."""
+    """v26 홈 '오늘의 추천 상품 TOP 5' 정적 선렌더 — 상품번호(#042)·확인일('가격·리뷰 M/D 기준') 병기.
+
+    · 잔존 '직전 10분 대비 변동 없음' 변동 배지는 제거(v26) — 순위·가격·리뷰·확인일·상품번호만 노출.
+    · JS renderTop10() 도 홈(#v12Top10Grid)은 5장, 베스트 탭(#homeBest)은 10장으로 같은 규칙을 그린다.
+    """
     by_id = {p["id"]: p for p in data["products"]}
     out = []
-    for i, pid in enumerate(top10_ids):
+    for i, pid in enumerate(top10_ids[:HOME_TOP_N]):
         p = by_id.get(pid)
         if not p:
             continue
@@ -2081,6 +2156,8 @@ def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
         price = esc_text(p.get("priceText") or "")
         rev = p.get("reviews")
         has_toss = bool(toss_active(p))
+        code = str(p.get("code") or "")
+        md = md_of(p.get("updatedAt"))
         detail = f"/p/{pid}.html" if p.get("detailPage") else None
         href = esc_attr(detail) if detail else "#"
         open_attr = "" if detail else f' data-open="{esc_attr(pid)}" role="button"'
@@ -2089,24 +2166,97 @@ def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
             ev.append(f'<span class="v12-rank-rev v12-rank-ev is-rev">리뷰 {rev:,}개</span>')
         if has_toss:
             ev.append('<span class="v12-rank-rev v12-rank-ev is-toss">쿠팡+토스</span>')
-        aria = f"리뷰·가격 데이터 기반 참고 {i + 1}위 {p['name']} · {p.get('priceText') or ''}"
+        if md:
+            ev.append(f'<span class="v12-rank-date">가격·리뷰 {md} 기준</span>')
+        code_badge = (f'<span class="v12-rank-code" aria-label="상품번호 {esc_attr(code)}">#{esc_text(code)}</span>'
+                      if code else "")
+        aria = f"오늘의 추천 {i + 1}위 {p['name']} · {p.get('priceText') or ''}" + (f" · 상품번호 {code}" if code else "")
         out.append(
-            f'<a class="v12-rank{" is-top" if i < 3 else ""}" data-rank="{i + 1}" data-top-id="{esc_attr(pid)}" '
+            f'<a class="v12-rank{" is-top" if i < 3 else ""}" data-rank="{i + 1}" data-top-id="{esc_attr(pid)}" data-code="{esc_attr(code)}" '
             f'href="{href}"{open_attr} aria-label="{esc_attr(aria)}">'
             f'<span class="v12-rank-no">{i + 1}</span>'
-            f'<span class="v12-rank-thumb"><img src="{esc_attr(p["img"])}" alt="{title}" width="720" height="450" loading="lazy"></span>'
-            f'<span class="v12-rank-body"><span class="v12-rank-top"><span class="v12-rank-name">{title}</span>'
-            f'<span class="v12-rank-delta is-same" aria-label="직전 10분 대비 변동 없음">—</span></span>'
+            f'<span class="v12-rank-thumb"><img src="{esc_attr(p["img"])}" alt="{title}" width="720" height="450" loading="lazy">{code_badge}</span>'
+            f'<span class="v12-rank-body"><span class="v12-rank-top"><span class="v12-rank-name">{title}</span></span>'
             f'<span class="v12-rank-meta"><strong class="v12-rank-price">{price}</strong> {"".join(ev)}</span></span></a>'
         )
     return "\n".join(out)
+
+
+def render_cat_grid(data: dict) -> str:
+    """v26 홈 ⑤ 카테고리별 쇼핑 — 18개 카테고리 카드 그리드(정적, 클릭 시 data-goto-cat 으로 기존 선반/필터로 바로 이동)."""
+    counts = category_counts(data)
+    out = []
+    for c in data["categories"]:
+        cid = c["id"]
+        n = counts.get(cid, 0)
+        num = c.get("num") or ""
+        out.append(
+            f'<button class="hp26-cat" type="button" data-goto-cat="{esc_attr(cid)}" aria-label="{esc_attr(c["label"])} {n}종 모아 보기">'
+            f'<span class="hp26-cat-num">{esc_text(num)}</span>'
+            f'<span class="hp26-cat-name">{esc_text(c["label"])}</span>'
+            f'<span class="hp26-cat-count">{n}종</span></button>'
+        )
+    return "\n".join(out)
+
+
+def render_pc_history(root: Path) -> str:
+    """v26 정직한 가격 기록 기간 — price-history.json 실제 스냅샷 날짜 수를 세어 7일/30일 버튼을 실제 기간과 일치시킨다.
+
+    · 실제 기록 < 7일: 7일·30일 버튼은 비활성(데이터 수집 중) · '기록 전체 (현재 N일)' 버튼을 기본 선택
+    · 7일 이상: 7일 열림 · 30일 이상: 30일 열림(기본 값)
+    """
+    hist = load_price_history(root)
+    dates = sorted(hist.get("dates") or [])
+    n = len(dates)
+    days = n
+    if n >= 2:
+        import datetime
+        try:
+            d0 = datetime.date.fromisoformat(dates[0])
+            d1 = datetime.date.fromisoformat(dates[-1])
+            days = max(n, (d1 - d0).days + 1)
+        except ValueError:
+            days = n
+    if days >= 30:
+        default = "30"
+    elif days >= 7:
+        default = "7"
+    else:
+        default = "0"
+    out = []
+    for req, label in ((7, "최근 7일"), (30, "최근 30일")):
+        if days >= req:
+            on = (default == str(req))
+            out.append(
+                f'        <button class="f-opt{" active" if on else ""}" type="button" data-pc-range="{req}" '
+                f'aria-pressed="{"true" if on else "false"}">{label}</button>'
+            )
+        else:
+            out.append(
+                f'        <button class="f-opt" type="button" data-pc-range="{req}" aria-pressed="false" disabled '
+                f'aria-disabled="true" title="데이터 수집 중 (현재 {days}일 기록)">{label}</button>'
+            )
+    if default == "0":
+        out.append(f'        <button class="f-opt active" type="button" data-pc-range="0" aria-pressed="true">기록 전체 (현재 {days}일)</button>')
+    if days < 7:
+        note = f"데이터 수집 중 (현재 {days}일 기록) · 매일 자동으로 쌓여 7일·30일 흐름이 차례로 열려요."
+    elif days < 30:
+        note = f"데이터 수집 중 (현재 {days}일 기록) · 30일 흐름은 기록이 30일 쌓이면 열려요."
+    else:
+        note = f"기록 {days}일 · 최근 7일·30일 가격 흐름을 볼 수 있어요."
+    btn_html = "\n".join(out)
+    return ('      <div class="pc-range" id="pcRange" role="group" aria-label="기간 선택">\n'
+            + btn_html + "\n      </div>\n"
+            + f'      <p class="pc-collect" id="pcCollectNote">{esc_text(note)}</p>')
 
 
 def render_hero_blocks(html: str, data: dict) -> str:
     pool = hero_pool(data)
     info = kst_today()
     n = len(pool)
-    payload = {"date": info["iso"], "dayNum": info["dayNum"], "count": n, "pairs": pool}
+    # v26: 히어로 데이터 경량화 — 화면·검증에서 쓰지 않는 'lead' 필드는 payload 에서 뺀다
+    pairs_out = [{k: v for k, v in pr.items() if k != "lead"} for pr in pool]
+    payload = {"date": info["iso"], "dayNum": info["dayNum"], "count": n, "pairs": pairs_out}
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     if "<!-- BUILD:HERO_DATA_START -->" in html:
         html = replace_block(html, "HERO_DATA", f'  <script type="application/json" id="heroPairsData">{blob}</script>')
@@ -2199,6 +2349,10 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
     html = replace_block(html, "PRODUCTS", render_slim_shelves(data, root, trends, top10_ids))
     if "<!-- BUILD:TOP10_START -->" in html:
         html = replace_block(html, "TOP10", render_top10_board(data, top10_ids, trends))
+    if "<!-- BUILD:CATGRID_START -->" in html:
+        html = replace_block(html, "CATGRID", render_cat_grid(data))
+    if "<!-- BUILD:PCHIST_START -->" in html:
+        html = replace_block(html, "PCHIST", render_pc_history(root))
     top, footer = render_disclosures(data)
     html = replace_block(html, "TOP_DISCLOSURE", top)
     html = replace_block(html, "FOOTER_DISCLOSURE", footer)
@@ -2356,6 +2510,13 @@ DETAIL_TG_LINE = (
     'rel="noopener noreferrer">텔레그램 가격 할인 알림 →</a></p>\n'
 )
 DETAIL_FOOT_HOVER = ".foot-links a:hover{color:var(--ink);text-decoration:underline}\n"
+# v26: 상세 페이지 상단 — 고정 상품번호(#042) + 가격·리뷰 M/D 기준 한 줄
+DETAIL_CODE_CSS = (
+    "/* v26: 상품번호·확인일 한 줄 */\n"
+    ".hp-prodline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 9px;font-size:11.5px;font-weight:600;color:var(--sub);line-height:1.4}\n"
+    ".hp-prodline .hp-code{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-size:11.5px;font-weight:800;letter-spacing:.01em;font-variant-numeric:tabular-nums}\n"
+)
+DETAIL_PRODLINE_RE = re.compile(r'        <p class="hp-prodline">.*?</p>\n', re.S)
 DETAIL_CTA_PRIMARY_RE = re.compile(
     r'[ \t]*<a class="btn primary" href="(?P<link>[^"]+)" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 구매하기.*?</a>\n'
 )
@@ -2368,6 +2529,20 @@ def detail_store_content(p: dict, indent: str) -> str:
 
 def apply_detail_page(src: str, p: dict | None) -> str:
     toss = toss_active(p) if p else None
+
+    # 0) v26: 상품번호(#042) + 가격·리뷰 M/D 기준 한 줄 — h1 바로 아래(상단)
+    if p and p.get("code"):
+        code = str(p["code"])
+        md = md_of(p.get("updatedAt"))
+        date_txt = f'<span class="hp-prodline-date">가격·리뷰 {md} 기준</span>' if md else ""
+        line = (f'        <p class="hp-prodline"><span class="hp-code" aria-label="상품번호 {esc_attr(code)}">#{esc_text(code)}</span> '
+                f'{date_txt}</p>\n')
+        if DETAIL_PRODLINE_RE.search(src):
+            src = DETAIL_PRODLINE_RE.sub(lambda m: line, src, count=1)
+        elif '<h1 id="prodTitle">' in src:
+            src = re.sub(r'(<h1 id="prodTitle">.*?</h1>\n)', lambda m: m.group(1) + line, src, count=1, flags=re.S)
+        if "/* v26: 상품번호" not in src and "</style>\n<!-- BUILD:GA4_START" in src:
+            src = src.replace("</style>\n<!-- BUILD:GA4_START", DETAIL_CODE_CSS + "</style>\n<!-- BUILD:GA4_START", 1)
 
     # 1) 텔레그램 1줄 (모든 /p/ 상세 페이지)
     if 'class="tg-line"' not in src:
@@ -2554,6 +2729,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     DATA_PATH = root / "data" / "products.json"
     raw_before = DATA_PATH.read_text(encoding="utf-8")
     data = sync_counts(data)
+    sync_product_codes(root, data)
     synced_text = canonical_json(data)
 
     index_path = root / "index.html"
@@ -2562,6 +2738,10 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     top10_ids = pick_top10(data, trends)
     bundle = compute_asset_bundle()
     index_after = render_index(index_before, data, root, bundle=bundle)
+
+    codes_path = root / "data" / "product-codes.json"
+    codes_before = codes_path.read_text(encoding="utf-8") if codes_path.exists() else ""
+    codes_after = canonical_json(product_codes_obj(data))
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
@@ -2578,6 +2758,10 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         changed.append("data/products.json (counts sync)")
         if not check:
             DATA_PATH.write_text(synced_text, encoding="utf-8")
+    if codes_before != codes_after:
+        changed.append("data/product-codes.json")
+        if not check:
+            codes_path.write_text(codes_after, encoding="utf-8")
     if index_before != index_after:
         changed.append("index.html")
         if not check:
@@ -2659,6 +2843,7 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     DATA_PATH = root / "data" / "products.json"
     raw_before = DATA_PATH.read_text(encoding="utf-8")
     data = sync_counts(data)
+    sync_product_codes(root, data)
     synced_text = canonical_json(data)
 
     manifest = None if full else load_manifest(root)
@@ -2675,6 +2860,12 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     if raw_before != synced_text:
         changed.append("data/products.json (counts sync)")
         DATA_PATH.write_text(synced_text, encoding="utf-8")
+    codes_path = root / "data" / "product-codes.json"
+    codes_before = codes_path.read_text(encoding="utf-8") if codes_path.exists() else ""
+    codes_after = canonical_json(product_codes_obj(data))
+    if codes_before != codes_after:
+        changed.append("data/product-codes.json")
+        codes_path.write_text(codes_after, encoding="utf-8")
 
     p_ids = p_page_ids(root)
     detail_set = detail_ids(root, data, p_ids)

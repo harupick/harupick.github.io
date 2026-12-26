@@ -115,7 +115,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "043"
     },
     {
       "id": "ipad-a16",
@@ -168,7 +169,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "044"
     },
     {
       "id": "mouse-logitech-m331",
@@ -229,7 +231,8 @@
       ],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "045"
     },
     {
       "id": "monitorarm-nb-f80",
@@ -285,7 +288,8 @@
       "situations": [
         "studio",
         "desk"
-      ]
+      ],
+      "code": "046"
     },
     {
       "id": "monitorlight-homeplanet",
@@ -338,7 +342,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "047"
     },
     {
       "id": "deskmat-leto",
@@ -395,7 +400,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "048"
     },
     {
       "id": "keyboard-logitech-k380s",
@@ -446,7 +452,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "049"
     },
     {
       "id": "webcam-logitech-c920",
@@ -497,7 +504,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "050"
     },
     {
       "id": "footrest-fellowes",
@@ -548,7 +556,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "051"
     },
     {
       "id": "headset-logitech-h390",
@@ -599,7 +608,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "052"
     },
     {
       "id": "labelprinter-brother-ptp300bt",
@@ -653,7 +663,8 @@
       ],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "053"
     },
     {
       "id": "printer-canon-ts3490",
@@ -707,7 +718,8 @@
       ],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "054"
     },
     {
       "id": "monitorarm-camel-ca1",
@@ -763,7 +775,8 @@
         "desk"
       ],
       "productId": "8586588219",
-      "itemId": "24893207123"
+      "itemId": "24893207123",
+      "code": "149"
     },
     {
       "id": "monitorstand-imhome-simplec",
@@ -817,7 +830,8 @@
         "desk"
       ],
       "productId": "7786103272",
-      "itemId": "21053859000"
+      "itemId": "21053859000",
+      "code": "150"
     },
     {
       "id": "deskmat-kyecheong-glass-60x60",
@@ -871,7 +885,8 @@
         "desk"
       ],
       "productId": "9624326783",
-      "itemId": "24724508211"
+      "itemId": "24724508211",
+      "code": "151"
     },
     {
       "id": "deskmat-yast-leather-wide",
@@ -925,7 +940,8 @@
         "desk"
       ],
       "productId": "5597399414",
-      "itemId": "9003820842"
+      "itemId": "9003820842",
+      "code": "152"
     },
     {
       "id": "deskorganizer-modernhouse-porta",
@@ -979,7 +995,8 @@
         "desk"
       ],
       "productId": "1629823500",
-      "itemId": "20920299974"
+      "itemId": "20920299974",
+      "code": "153"
     },
     {
       "id": "bookend-sysmax-42300",
@@ -1033,7 +1050,8 @@
         "desk"
       ],
       "productId": "2532098",
-      "itemId": "11670522"
+      "itemId": "11670522",
+      "code": "154"
     },
     {
       "id": "calculator-casio-js40b",
@@ -1087,7 +1105,8 @@
         "desk"
       ],
       "productId": "62716578",
-      "itemId": "213999460"
+      "itemId": "213999460",
+      "code": "155"
     },
     {
       "id": "chair-chairfocus-aladdin-al360",
@@ -1143,7 +1162,8 @@
         "desk"
       ],
       "productId": "9006939493",
-      "itemId": "3371649059"
+      "itemId": "3371649059",
+      "code": "156"
     },
     {
       "id": "lamp-reto-lls01-desk",
@@ -1198,7 +1218,8 @@
         "studio"
       ],
       "productId": "9768018726",
-      "itemId": "29231757124"
+      "itemId": "29231757124",
+      "code": "157"
     },
     {
       "id": "laminatingfilm-loadmail-a4-400",
@@ -1254,7 +1275,8 @@
         "desk"
       ],
       "productId": "346720292",
-      "itemId": "25073395458"
+      "itemId": "25073395458",
+      "code": "404"
     },
     {
       "id": "tape-monstergel-silicon-20",
@@ -1311,7 +1333,8 @@
         "desk"
       ],
       "productId": "1796207628",
-      "itemId": "29193961791"
+      "itemId": "29193961791",
+      "code": "405"
     },
     {
       "id": "marker-monami-round-black-72",
@@ -1367,7 +1390,8 @@
         "desk"
       ],
       "productId": "62693401",
-      "itemId": "24502849885"
+      "itemId": "24502849885",
+      "code": "406"
     },
     {
       "id": "notebook-popofancy-campus-4",
@@ -1421,7 +1445,8 @@
         "desk"
       ],
       "productId": "6690356169",
-      "itemId": "2139721240"
+      "itemId": "2139721240",
+      "code": "407"
     },
     {
       "id": "stationeryset-sanrio-mymelody-4",
@@ -1476,7 +1501,8 @@
         "parents"
       ],
       "productId": "7567982798",
-      "itemId": "28522956510"
+      "itemId": "28522956510",
+      "code": "408"
     },
     {
       "id": "pencil-tukobi-triangle-b-144",
@@ -1533,7 +1559,8 @@
         "parents"
       ],
       "productId": "5227262668",
-      "itemId": "24689720568"
+      "itemId": "24689720568",
+      "code": "409"
     },
     {
       "id": "pen-javapen-office-108",
@@ -1589,7 +1616,8 @@
         "desk"
       ],
       "productId": "11862347",
-      "itemId": "554733433"
+      "itemId": "554733433",
+      "code": "410"
     },
     {
       "id": "album-madstamp-kitsch-30",
@@ -1644,7 +1672,8 @@
         "studio"
       ],
       "productId": "6676290126",
-      "itemId": "24635313250"
+      "itemId": "24635313250",
+      "code": "411"
     },
     {
       "id": "safe-pokemon-auto-red",
@@ -1699,7 +1728,8 @@
         "parents"
       ],
       "productId": "8486036852",
-      "itemId": "110398547"
+      "itemId": "110398547",
+      "code": "412"
     },
     {
       "id": "paintbynumber-playerbout-retro",
@@ -1754,7 +1784,8 @@
         "desk"
       ],
       "productId": "8405273773",
-      "itemId": "27181718248"
+      "itemId": "27181718248",
+      "code": "413"
     },
     {
       "id": "pencil-staedtler-925-15-3",
@@ -1808,7 +1839,8 @@
         "desk"
       ],
       "productId": "1268157972",
-      "itemId": "13986721377"
+      "itemId": "13986721377",
+      "code": "414"
     },
     {
       "id": "sticky-postit-654-10",
@@ -1864,7 +1896,8 @@
         "desk"
       ],
       "productId": "114999317",
-      "itemId": "29306462182"
+      "itemId": "29306462182",
+      "code": "415"
     },
     {
       "id": "tray-sysmax-el3-3tier",
@@ -1918,7 +1951,8 @@
         "desk"
       ],
       "productId": "1973911312",
-      "itemId": "3381606763"
+      "itemId": "3381606763",
+      "code": "416"
     },
     {
       "id": "laminatingfilm-hyundai-a4-250",
@@ -1978,7 +2012,8 @@
         "studio"
       ],
       "productId": "5197262815",
-      "itemId": "25073732688"
+      "itemId": "25073732688",
+      "code": "541"
     },
     {
       "id": "tape-barne-bgt0180-25",
@@ -2037,7 +2072,8 @@
         "studio"
       ],
       "productId": "8253484496",
-      "itemId": "23764958477"
+      "itemId": "23764958477",
+      "code": "542"
     },
     {
       "id": "calculator-modernari-retro-5",
@@ -2096,7 +2132,8 @@
         "studio"
       ],
       "productId": "8775783096",
-      "itemId": "29201013389"
+      "itemId": "29201013389",
+      "code": "543"
     },
     {
       "id": "chair-tiyard-mesh-posture",
@@ -2155,7 +2192,8 @@
         "studio"
       ],
       "productId": "8491494336",
-      "itemId": "24575482939"
+      "itemId": "24575482939",
+      "code": "873"
     },
     {
       "id": "box-houdifurniture-color-4tier",
@@ -2214,7 +2252,8 @@
         "studio"
       ],
       "productId": "25860539",
-      "itemId": "23416202"
+      "itemId": "23416202",
+      "code": "874"
     },
     {
       "id": "tape-3m-scotch-550-refill-60",
@@ -2274,7 +2313,8 @@
         "studio"
       ],
       "productId": "193591412",
-      "itemId": "29198540825"
+      "itemId": "29198540825",
+      "code": "875"
     },
     {
       "id": "paper-hivbright-a4-80g-5000",
@@ -2334,7 +2374,8 @@
         "studio"
       ],
       "productId": "148571612",
-      "itemId": "24078247183"
+      "itemId": "24078247183",
+      "code": "876"
     },
     {
       "id": "tapedispenser-jaljalrio-petit-skyblue-2",
@@ -2393,7 +2434,8 @@
         "parents"
       ],
       "productId": "6181821967",
-      "itemId": "20775324913"
+      "itemId": "20775324913",
+      "code": "877"
     },
     {
       "id": "stickerremover-vtech-marker-5",
@@ -2452,7 +2494,8 @@
         "studio"
       ],
       "productId": "5827327571",
-      "itemId": "24160069146"
+      "itemId": "24160069146",
+      "code": "878"
     },
     {
       "id": "correctiontape-deli-macaronblue-10",
@@ -2511,7 +2554,8 @@
         "studio"
       ],
       "productId": "6608331490",
-      "itemId": "20064038639"
+      "itemId": "20064038639",
+      "code": "879"
     }
   ]
 }

@@ -134,7 +134,8 @@
       "situations": [
         "studio",
         "camping"
-      ]
+      ],
+      "code": "084"
     },
     {
       "id": "detergent-touch",
@@ -200,7 +201,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "085"
     },
     {
       "id": "tissue-jalpul",
@@ -262,7 +264,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "086"
     },
     {
       "id": "softener-downy",
@@ -326,7 +329,8 @@
       "passTags": [
         "space"
       ],
-      "situations": []
+      "situations": [],
+      "code": "088"
     },
     {
       "id": "tissue-kleenex-deco",
@@ -381,7 +385,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "113"
     },
     {
       "id": "kitchentowel-comet-150",
@@ -436,7 +441,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "114"
     },
     {
       "id": "drain-punklin-2l",
@@ -489,7 +495,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "115"
     },
     {
       "id": "softener-pigeon-pinkrose-refill",
@@ -546,7 +553,8 @@
         "parents"
       ],
       "productId": "7751136354",
-      "itemId": "6825530967"
+      "itemId": "6825530967",
+      "code": "184"
     },
     {
       "id": "detergent-acts-indoor-3",
@@ -600,7 +608,8 @@
         "studio"
       ],
       "productId": "9711973763",
-      "itemId": "28833244715"
+      "itemId": "28833244715",
+      "code": "185"
     },
     {
       "id": "handsoap-kekkisy-4",
@@ -656,7 +665,8 @@
         "studio"
       ],
       "productId": "8802041287",
-      "itemId": "24489442528"
+      "itemId": "24489442528",
+      "code": "186"
     },
     {
       "id": "fabric-febreze-antibac-6",
@@ -711,7 +721,8 @@
         "parents"
       ],
       "productId": "7677851491",
-      "itemId": "20092100507"
+      "itemId": "20092100507",
+      "code": "187"
     },
     {
       "id": "moldspray-homestar-750",
@@ -765,7 +776,8 @@
         "studio"
       ],
       "productId": "106486626",
-      "itemId": "24860369314"
+      "itemId": "24860369314",
+      "code": "188"
     },
     {
       "id": "bleach-momchoice-oxygen-3kg",
@@ -822,7 +834,8 @@
         "parents"
       ],
       "productId": "6976716692",
-      "itemId": "15844827803"
+      "itemId": "15844827803",
+      "code": "189"
     },
     {
       "id": "woolshampoo-refill-4",
@@ -880,7 +893,8 @@
         "parents"
       ],
       "productId": "28578793",
-      "itemId": "109733137"
+      "itemId": "109733137",
+      "code": "190"
     },
     {
       "id": "tissue-comet-premium-280-36",
@@ -937,7 +951,8 @@
         "parents"
       ],
       "productId": "169280601",
-      "itemId": "19013359939"
+      "itemId": "19013359939",
+      "code": "282"
     },
     {
       "id": "softener-downy-white-tea-lily-1l-6",
@@ -994,7 +1009,8 @@
         "parents"
       ],
       "productId": "6724191008",
-      "itemId": "339626650"
+      "itemId": "339626650",
+      "code": "283"
     },
     {
       "id": "shampoo-headshoulders-cool-menthol-3",
@@ -1050,7 +1066,8 @@
         "studio"
       ],
       "productId": "6499998087",
-      "itemId": "3026029035"
+      "itemId": "3026029035",
+      "code": "284"
     },
     {
       "id": "spotpatch-comet-hydrocolloid-5",
@@ -1106,7 +1123,8 @@
         "studio"
       ],
       "productId": "187542484",
-      "itemId": "19421894184"
+      "itemId": "19421894184",
+      "code": "285"
     },
     {
       "id": "handsoap-ikekkitae-lemon-18l-3",
@@ -1162,7 +1180,8 @@
         "studio"
       ],
       "productId": "8242297193",
-      "itemId": "24462665730"
+      "itemId": "24462665730",
+      "code": "286"
     },
     {
       "id": "gloves-livinglab-latex-m-6",
@@ -1218,7 +1237,8 @@
         "studio"
       ],
       "productId": "154237225",
-      "itemId": "17550259444"
+      "itemId": "17550259444",
+      "code": "287"
     },
     {
       "id": "batteries-swissadvance-aaa-45",
@@ -1275,7 +1295,8 @@
         "parents"
       ],
       "productId": "8116174190",
-      "itemId": "29243386207"
+      "itemId": "29243386207",
+      "code": "288"
     },
     {
       "id": "batteries-energizer-aa-16x4",
@@ -1332,7 +1353,8 @@
         "parents"
       ],
       "productId": "7012059398",
-      "itemId": "28196762609"
+      "itemId": "28196762609",
+      "code": "289"
     },
     {
       "id": "toiletroll-codi-lavender-30-3",
@@ -1389,7 +1411,8 @@
         "parents"
       ],
       "productId": "7139251151",
-      "itemId": "28155030394"
+      "itemId": "28155030394",
+      "code": "290"
     },
     {
       "id": "toiletroll-kleenex-ultraclean-27-3",
@@ -1446,7 +1469,8 @@
         "parents"
       ],
       "productId": "34846576",
-      "itemId": "1077011880"
+      "itemId": "1077011880",
+      "code": "291"
     },
     {
       "id": "tissue-monariza-300-12",
@@ -1501,7 +1525,8 @@
         "parents"
       ],
       "productId": "8417161713",
-      "itemId": "28853653727"
+      "itemId": "28853653727",
+      "code": "292"
     },
     {
       "id": "wipes-kleenex-jumbo-70-4",
@@ -1557,7 +1582,8 @@
         "studio"
       ],
       "productId": "6981806734",
-      "itemId": "17057515218"
+      "itemId": "17057515218",
+      "code": "293"
     },
     {
       "id": "dehumidifier-mulmeokneunhama-54",
@@ -1614,7 +1640,8 @@
         "parents"
       ],
       "productId": "2788452",
-      "itemId": "22226630505"
+      "itemId": "22226630505",
+      "code": "294"
     },
     {
       "id": "freshener-febreze-refresh-refill-6",
@@ -1671,7 +1698,8 @@
         "parents"
       ],
       "productId": "8374199262",
-      "itemId": "19675469461"
+      "itemId": "19675469461",
+      "code": "295"
     },
     {
       "id": "freshener-wdressroom-97-3sets",
@@ -1727,7 +1755,8 @@
         "studio"
       ],
       "productId": "6098208824",
-      "itemId": "18776156804"
+      "itemId": "18776156804",
+      "code": "296"
     },
     {
       "id": "dehumidifier-pigeon-smgzero-18",
@@ -1783,7 +1812,8 @@
         "studio"
       ],
       "productId": "6364234347",
-      "itemId": "19342276747"
+      "itemId": "19342276747",
+      "code": "297"
     },
     {
       "id": "dehumidifier-scart-closet-30",
@@ -1840,7 +1870,8 @@
         "parents"
       ],
       "productId": "7042979309",
-      "itemId": "29352148398"
+      "itemId": "29352148398",
+      "code": "298"
     },
     {
       "id": "hotpack-happydays-pocket-100",
@@ -1896,7 +1927,8 @@
         "studio"
       ],
       "productId": "9032104227",
-      "itemId": "22585756709"
+      "itemId": "22585756709",
+      "code": "299"
     },
     {
       "id": "hotpack-haruon-sticker-18",
@@ -1953,7 +1985,8 @@
         "parents"
       ],
       "productId": "8391768862",
-      "itemId": "29305362660"
+      "itemId": "29305362660",
+      "code": "300"
     },
     {
       "id": "hotpack-livingsgongshik-foot-30",
@@ -2008,7 +2041,8 @@
         "camping"
       ],
       "productId": "7072250210",
-      "itemId": "13509053500"
+      "itemId": "13509053500",
+      "code": "301"
     },
     {
       "id": "kitchentowel-kodi-ukp-6x20",
@@ -2068,7 +2102,8 @@
         "parents"
       ],
       "productId": "1055968",
-      "itemId": "29192630177"
+      "itemId": "29192630177",
+      "code": "538"
     },
     {
       "id": "vinylbag-cleanlab-400x18",
@@ -2128,7 +2163,8 @@
         "parents"
       ],
       "productId": "8582731394",
-      "itemId": "29320746535"
+      "itemId": "29320746535",
+      "code": "539"
     },
     {
       "id": "zipperbag-ezn-mini-5",
@@ -2187,7 +2223,8 @@
         "parents"
       ],
       "productId": "8561117490",
-      "itemId": "25938046573"
+      "itemId": "25938046573",
+      "code": "540"
     },
     {
       "id": "kitchentowel-comet-140-24x5",
@@ -2247,7 +2284,8 @@
         "parents"
       ],
       "productId": "188121234",
-      "itemId": "19013360097"
+      "itemId": "19013360097",
+      "code": "720"
     },
     {
       "id": "gloves-gibone-clean-5",
@@ -2306,7 +2344,8 @@
         "parents"
       ],
       "productId": "5385779802",
-      "itemId": "20459911127"
+      "itemId": "20459911127",
+      "code": "721"
     },
     {
       "id": "straw-slidestraw-reusable-6",
@@ -2365,7 +2404,8 @@
         "desk"
       ],
       "productId": "7434940305",
-      "itemId": "29515423361"
+      "itemId": "29515423361",
+      "code": "722"
     },
     {
       "id": "kitchentowel-kleenex-master-5",
@@ -2425,7 +2465,8 @@
         "parents"
       ],
       "productId": "9349522627",
-      "itemId": "28018514463"
+      "itemId": "28018514463",
+      "code": "723"
     },
     {
       "id": "wrap-glad-magic-43m-24",
@@ -2487,7 +2528,8 @@
         "parents"
       ],
       "productId": "7281521260",
-      "itemId": "29395599045"
+      "itemId": "29395599045",
+      "code": "814"
     },
     {
       "id": "kitchentowel-monariza-natureblanc-96",
@@ -2549,7 +2591,8 @@
         "parents"
       ],
       "productId": "5057820147",
-      "itemId": "29305192891"
+      "itemId": "29305192891",
+      "code": "815"
     },
     {
       "id": "foil-sama-ecook-30m-30",
@@ -2609,7 +2652,8 @@
         "parents"
       ],
       "productId": "7463423701",
-      "itemId": "25385479743"
+      "itemId": "25385479743",
+      "code": "816"
     },
     {
       "id": "plate-lottecharm-eco-18-100-10",
@@ -2671,7 +2715,8 @@
         "parents"
       ],
       "productId": "8462767323",
-      "itemId": "29304626204"
+      "itemId": "29304626204",
+      "code": "817"
     },
     {
       "id": "softener-downy-indoor-freshclean-5",
@@ -2731,7 +2776,8 @@
         "parents"
       ],
       "productId": "8938973449",
-      "itemId": "15502979975"
+      "itemId": "15502979975",
+      "code": "857"
     },
     {
       "id": "softener-pigeon-indoor-mysticrain-refill-2",
@@ -2791,7 +2837,8 @@
         "parents"
       ],
       "productId": "7614328459",
-      "itemId": "23009438848"
+      "itemId": "23009438848",
+      "code": "858"
     },
     {
       "id": "woolwash-woolshampoo-original-3l-2",
@@ -2851,7 +2898,8 @@
         "parents"
       ],
       "productId": "7199000913",
-      "itemId": "8735591855"
+      "itemId": "8735591855",
+      "code": "859"
     },
     {
       "id": "softener-pigeon-regular-yellowmimosa-refill-4",
@@ -2911,7 +2959,8 @@
         "parents"
       ],
       "productId": "4770948776",
-      "itemId": "18039152370"
+      "itemId": "18039152370",
+      "code": "860"
     },
     {
       "id": "detergent-atosafe-dustmite-25l-4",
@@ -2971,7 +3020,8 @@
         "parents"
       ],
       "productId": "7150103173",
-      "itemId": "26533059491"
+      "itemId": "26533059491",
+      "code": "861"
     },
     {
       "id": "softener-snuggle-huggablecotton-4l",
@@ -3031,7 +3081,8 @@
         "parents"
       ],
       "productId": "1703093047",
-      "itemId": "2898314993"
+      "itemId": "2898314993",
+      "code": "862"
     }
   ]
 }

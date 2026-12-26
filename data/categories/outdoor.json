@@ -124,7 +124,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "070"
     },
     {
       "id": "charger-sinjimoru",
@@ -184,7 +185,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "071"
     },
     {
       "id": "airgun-freelabel",
@@ -241,7 +243,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "072"
     },
     {
       "id": "campchair-comet",
@@ -300,7 +303,8 @@
       ],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "073"
     },
     {
       "id": "carmount-sinjimoru",
@@ -360,7 +364,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "074"
     },
     {
       "id": "airpump-xiaomi-2",
@@ -413,7 +418,8 @@
       ],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "075"
     },
     {
       "id": "camptable-naturehike",
@@ -466,7 +472,8 @@
       ],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "076"
     },
     {
       "id": "cooler-coleman-28l",
@@ -520,7 +527,8 @@
       "situations": [
         "studio",
         "camping"
-      ]
+      ],
+      "code": "077"
     },
     {
       "id": "sleepingbag-vinson",
@@ -575,7 +583,8 @@
       ],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "104"
     },
     {
       "id": "firewood-comet",
@@ -628,7 +637,8 @@
       "passTags": [],
       "situations": [
         "camping"
-      ]
+      ],
+      "code": "105"
     },
     {
       "id": "coolbag-apdm",
@@ -684,7 +694,8 @@
       "situations": [
         "camping",
         "studio"
-      ]
+      ],
+      "code": "106"
     },
     {
       "id": "torch-kovea-master-kgt2211",
@@ -738,7 +749,8 @@
         "camping"
       ],
       "productId": "9731722117",
-      "itemId": "406232418"
+      "itemId": "406232418",
+      "code": "211"
     },
     {
       "id": "airmat-loticamp-selfinflate",
@@ -794,7 +806,8 @@
         "camping"
       ],
       "productId": "7742335895",
-      "itemId": "22728075106"
+      "itemId": "22728075106",
+      "code": "212"
     },
     {
       "id": "hotpack-inlife-zoo-40x12",
@@ -851,7 +864,8 @@
         "studio"
       ],
       "productId": "9093082547",
-      "itemId": "29238024145"
+      "itemId": "29238024145",
+      "code": "213"
     },
     {
       "id": "hipass-tipass-tl720c",
@@ -907,7 +921,8 @@
         "camping"
       ],
       "productId": "1369895229",
-      "itemId": "2402321119"
+      "itemId": "2402321119",
+      "code": "214"
     },
     {
       "id": "fuel-bullsone-shot-extreme-500",
@@ -963,7 +978,8 @@
         "camping"
       ],
       "productId": "7801720602",
-      "itemId": "21131195078"
+      "itemId": "21131195078",
+      "code": "215"
     },
     {
       "id": "filter-hanil-c143-3",
@@ -1019,7 +1035,8 @@
         "camping"
       ],
       "productId": "6954028023",
-      "itemId": "16906212716"
+      "itemId": "16906212716",
+      "code": "216"
     },
     {
       "id": "airfresh-cocodor-woodball-50x2",
@@ -1073,7 +1090,8 @@
         "camping"
       ],
       "productId": "8680115623",
-      "itemId": "13656772987"
+      "itemId": "13656772987",
+      "code": "217"
     },
     {
       "id": "carheadrest-mayton-brown-4",
@@ -1127,7 +1145,8 @@
         "studio"
       ],
       "productId": "1292198221",
-      "itemId": "22931171884"
+      "itemId": "22931171884",
+      "code": "435"
     },
     {
       "id": "badminton-prospecs-primary300-3",
@@ -1181,7 +1200,8 @@
         "studio"
       ],
       "productId": "7473625668",
-      "itemId": "29196539283"
+      "itemId": "29196539283",
+      "code": "436"
     },
     {
       "id": "compound-bullsone-3step-mini-4",
@@ -1237,7 +1257,8 @@
         "studio"
       ],
       "productId": "354732",
-      "itemId": "29193179344"
+      "itemId": "29193179344",
+      "code": "437"
     },
     {
       "id": "waterwax-bullsone-hybrid-600",
@@ -1293,7 +1314,8 @@
         "studio"
       ],
       "productId": "209472308",
-      "itemId": "21352632856"
+      "itemId": "21352632856",
+      "code": "438"
     },
     {
       "id": "carfilter-hana-pm25-hf15-5",
@@ -1349,7 +1371,8 @@
         "studio"
       ],
       "productId": "8558691240",
-      "itemId": "29203385028"
+      "itemId": "29203385028",
+      "code": "439"
     },
     {
       "id": "rustremover-mas-4",
@@ -1405,7 +1428,8 @@
         "studio"
       ],
       "productId": "1767198320",
-      "itemId": "29194504048"
+      "itemId": "29194504048",
+      "code": "440"
     },
     {
       "id": "steeringcover-todd-silicon-black",
@@ -1459,7 +1483,8 @@
         "studio"
       ],
       "productId": "6523619421",
-      "itemId": "14463559681"
+      "itemId": "14463559681",
+      "code": "441"
     },
     {
       "id": "kickboard-mikou-kids-led",
@@ -1513,7 +1538,8 @@
         "parents"
       ],
       "productId": "24092628",
-      "itemId": "93814063"
+      "itemId": "93814063",
+      "code": "442"
     },
     {
       "id": "backpack-nike-brasilia-mini",
@@ -1567,7 +1593,8 @@
         "studio"
       ],
       "productId": "7048515849",
-      "itemId": "29243242258"
+      "itemId": "29243242258",
+      "code": "443"
     },
     {
       "id": "waterproofpouch-sinji-ipx8-black",
@@ -1621,7 +1648,8 @@
         "studio"
       ],
       "productId": "7330566805",
-      "itemId": "18819192460"
+      "itemId": "18819192460",
+      "code": "444"
     },
     {
       "id": "gloves-adidas-running",
@@ -1675,7 +1703,8 @@
         "studio"
       ],
       "productId": "6638354515",
-      "itemId": "15165390667"
+      "itemId": "15165390667",
+      "code": "445"
     },
     {
       "id": "bikecover-funfunny-2",
@@ -1729,7 +1758,8 @@
         "studio"
       ],
       "productId": "7463066135",
-      "itemId": "23560068341"
+      "itemId": "23560068341",
+      "code": "446"
     },
     {
       "id": "wristguard-zamst-wraplab-2",
@@ -1784,7 +1814,8 @@
         "desk"
       ],
       "productId": "8582585099",
-      "itemId": "22586461428"
+      "itemId": "22586461428",
+      "code": "447"
     },
     {
       "id": "yogamat-tratac-tpe-reversible",
@@ -1838,7 +1869,8 @@
         "studio"
       ],
       "productId": "6890690736",
-      "itemId": "16541629710"
+      "itemId": "16541629710",
+      "code": "448"
     },
     {
       "id": "helmet-tourap-urban",
@@ -1897,7 +1929,8 @@
         "studio"
       ],
       "productId": "5263281347",
-      "itemId": "21342679510"
+      "itemId": "21342679510",
+      "code": "502"
     },
     {
       "id": "kickboard-21st-kids-blue",
@@ -1956,7 +1989,8 @@
         "parents"
       ],
       "productId": "4326521790",
-      "itemId": "5043173412"
+      "itemId": "5043173412",
+      "code": "503"
     },
     {
       "id": "kickboard-sdspeed-adult",
@@ -2015,7 +2049,8 @@
         "studio"
       ],
       "productId": "153506426",
-      "itemId": "442864052"
+      "itemId": "442864052",
+      "code": "504"
     },
     {
       "id": "fishingline-sunpine-8braid-500",
@@ -2074,7 +2109,8 @@
         "studio"
       ],
       "productId": "1515025716",
-      "itemId": "2600456102"
+      "itemId": "2600456102",
+      "code": "505"
     },
     {
       "id": "sinker-triple-drop-3",
@@ -2132,7 +2168,8 @@
         "camping"
       ],
       "productId": "9039885537",
-      "itemId": "28303160776"
+      "itemId": "28303160776",
+      "code": "635"
     },
     {
       "id": "goggles-oklens-q350",
@@ -2191,7 +2228,8 @@
         "studio"
       ],
       "productId": "1770923540",
-      "itemId": "3015313906"
+      "itemId": "3015313906",
+      "code": "712"
     },
     {
       "id": "helmet-wheelus-wh90-mint",
@@ -2250,7 +2288,8 @@
         "studio"
       ],
       "productId": "106634661",
-      "itemId": "426127020"
+      "itemId": "426127020",
+      "code": "713"
     },
     {
       "id": "headband-fila-white",
@@ -2309,7 +2348,8 @@
         "studio"
       ],
       "productId": "8099572824",
-      "itemId": "24332319469"
+      "itemId": "24332319469",
+      "code": "714"
     },
     {
       "id": "kickboard-21st-newpainting-black",
@@ -2368,7 +2408,8 @@
         "parents"
       ],
       "productId": "181204088",
-      "itemId": "518767941"
+      "itemId": "518767941",
+      "code": "715"
     },
     {
       "id": "sinker-monkcross-drop-egg-5",
@@ -2428,7 +2469,8 @@
         "camping"
       ],
       "productId": "6746275698",
-      "itemId": "20562212719"
+      "itemId": "20562212719",
+      "code": "806"
     },
     {
       "id": "golfball-asics-hexagon2-park-5",
@@ -2488,7 +2530,8 @@
         "camping"
       ],
       "productId": "7972400779",
-      "itemId": "29211702685"
+      "itemId": "29211702685",
+      "code": "807"
     },
     {
       "id": "golfcover-circledesign-iron-10-2",
@@ -2548,7 +2591,8 @@
         "camping"
       ],
       "productId": "1324005994",
-      "itemId": "29199825988"
+      "itemId": "29199825988",
+      "code": "808"
     },
     {
       "id": "bikebell-sans-helmet-duck-a91-3",
@@ -2608,7 +2652,8 @@
         "camping"
       ],
       "productId": "8508594714",
-      "itemId": "29219401738"
+      "itemId": "29219401738",
+      "code": "809"
     },
     {
       "id": "airmat-intex-durabim-basic",
@@ -2667,7 +2712,8 @@
         "studio"
       ],
       "productId": "8582731638",
-      "itemId": "2838242926"
+      "itemId": "2838242926",
+      "code": "886"
     },
     {
       "id": "tarp-davrec-waterproof-sheet",
@@ -2726,7 +2772,8 @@
         "studio"
       ],
       "productId": "4961924516",
-      "itemId": "6574019534"
+      "itemId": "6574019534",
+      "code": "887"
     },
     {
       "id": "coolerbag-estebanhof-waterproof-27l",
@@ -2785,7 +2832,8 @@
         "studio"
       ],
       "productId": "8035204035",
-      "itemId": "22479290566"
+      "itemId": "22479290566",
+      "code": "888"
     },
     {
       "id": "runningbelt-smallishop-waterproof",
@@ -2844,7 +2892,8 @@
         "studio"
       ],
       "productId": "8264879039",
-      "itemId": "23813443838"
+      "itemId": "23813443838",
+      "code": "889"
     },
     {
       "id": "wiper-daboni-hybrid-2p",
@@ -2903,7 +2952,8 @@
         "parents"
       ],
       "productId": "5828827791",
-      "itemId": "10080399617"
+      "itemId": "10080399617",
+      "code": "890"
     },
     {
       "id": "glasscoating-glossbro-rainshield-4",
@@ -2962,7 +3012,8 @@
         "studio"
       ],
       "productId": "71593819",
-      "itemId": "29197538199"
+      "itemId": "29197538199",
+      "code": "891"
     },
     {
       "id": "antifreeze-bullsone-ready-1l-15",
@@ -3022,7 +3073,8 @@
         "parents"
       ],
       "productId": "7276600397",
-      "itemId": "29197618978"
+      "itemId": "29197618978",
+      "code": "892"
     },
     {
       "id": "carfilter-filterforyou-blue-cfub005",
@@ -3081,7 +3133,8 @@
         "parents"
       ],
       "productId": "8350706623",
-      "itemId": "21495503154"
+      "itemId": "21495503154",
+      "code": "893"
     }
   ]
 }

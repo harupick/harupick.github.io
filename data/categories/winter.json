@@ -114,7 +114,8 @@
       ],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "004"
     },
     {
       "id": "heater-seh",
@@ -185,7 +186,8 @@
       "situations": [
         "studio",
         "desk"
-      ]
+      ],
+      "code": "008"
     },
     {
       "id": "mat-hanil",
@@ -250,7 +252,8 @@
       "situations": [
         "studio",
         "parents"
-      ]
+      ],
+      "code": "009"
     },
     {
       "id": "humidifier-rd210",
@@ -317,7 +320,8 @@
       "situations": [
         "studio",
         "parents"
-      ]
+      ],
+      "code": "010"
     },
     {
       "id": "mat-hanil101",
@@ -371,7 +375,8 @@
       "situations": [
         "studio",
         "desk"
-      ]
+      ],
+      "code": "011"
     },
     {
       "id": "heater-ab992ph",
@@ -424,7 +429,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "012"
     },
     {
       "id": "airpurifier-samsung",
@@ -485,7 +491,8 @@
       "situations": [
         "studio",
         "parents"
-      ]
+      ],
+      "code": "013"
     },
     {
       "id": "heater-nico-nkh1001s",
@@ -545,7 +552,8 @@
         "name": "500W 전기 라디에이터 TOR-MINI"
       },
       "passTags": [],
-      "situations": []
+      "situations": [],
+      "code": "014"
     },
     {
       "id": "heater-hanil-hef1000ue",
@@ -606,7 +614,8 @@
       "passTags": [],
       "situations": [
         "desk"
-      ]
+      ],
+      "code": "015"
     },
     {
       "id": "hygrometer-bruma-bt11",
@@ -659,7 +668,8 @@
       "passTags": [],
       "situations": [
         "studio"
-      ]
+      ],
+      "code": "016"
     },
     {
       "id": "mat-gompyohanil-msc100gy-single",
@@ -716,7 +726,8 @@
         "parents"
       ],
       "productId": "6804119462",
-      "itemId": "16074232716"
+      "itemId": "16074232716",
+      "code": "132"
     },
     {
       "id": "heater-homeplanet-ptc-tower-dq2133r",
@@ -776,7 +787,8 @@
         "desk"
       ],
       "productId": "6073583477",
-      "itemId": "11224102499"
+      "itemId": "11224102499",
+      "code": "133"
     },
     {
       "id": "heater-unimax-5way-umh2518kq",
@@ -831,7 +843,8 @@
         "desk"
       ],
       "productId": "54713265",
-      "itemId": "190806930"
+      "itemId": "190806930",
+      "code": "134"
     },
     {
       "id": "radiator-nico-whm05",
@@ -888,7 +901,8 @@
         "desk"
       ],
       "productId": "1195421",
-      "itemId": "5168052"
+      "itemId": "5168052",
+      "code": "135"
     },
     {
       "id": "dehumidifier-winix-19l-dxje193",
@@ -946,7 +960,8 @@
         "parents"
       ],
       "productId": "8105168255",
-      "itemId": "22938351311"
+      "itemId": "22938351311",
+      "code": "136"
     },
     {
       "id": "heater-lumena-warmerpot-pro",
@@ -1003,7 +1018,8 @@
         "desk"
       ],
       "productId": "8438884995",
-      "itemId": "24408681235"
+      "itemId": "24408681235",
+      "code": "137"
     },
     {
       "id": "mat-hanilplus-hip3000-large",
@@ -1058,7 +1074,8 @@
         "parents"
       ],
       "productId": "6069452849",
-      "itemId": "11198303408"
+      "itemId": "11198303408",
+      "code": "138"
     },
     {
       "id": "mat-hanilmedical-ondol-lancho-mini",
@@ -1114,7 +1131,8 @@
         "studio"
       ],
       "productId": "7075593686",
-      "itemId": "24485075896"
+      "itemId": "24485075896",
+      "code": "139"
     },
     {
       "id": "electricblanket-hanil-bear-single",
@@ -1173,7 +1191,8 @@
         "parents"
       ],
       "productId": "8646136846",
-      "itemId": "25094517302"
+      "itemId": "25094517302",
+      "code": "533"
     },
     {
       "id": "carbonmat-caboni-largeking",
@@ -1232,7 +1251,8 @@
         "studio"
       ],
       "productId": "8280048108",
-      "itemId": "23871089969"
+      "itemId": "23871089969",
+      "code": "534"
     },
     {
       "id": "hotpack-happyday-pocket-150g-100",
@@ -1292,7 +1312,8 @@
         "camping"
       ],
       "productId": "7746926863",
-      "itemId": "29198957259"
+      "itemId": "29198957259",
+      "code": "824"
     },
     {
       "id": "hotpack-bulgomhousa-patch-50g-200",
@@ -1352,7 +1373,8 @@
         "camping"
       ],
       "productId": "9389565227",
-      "itemId": "22585553004"
+      "itemId": "22585553004",
+      "code": "825"
     },
     {
       "id": "hotpack-bulgomhousa-insole-260-40",
@@ -1411,7 +1433,8 @@
         "camping"
       ],
       "productId": "9244208141",
-      "itemId": "22585558190"
+      "itemId": "22585558190",
+      "code": "826"
     },
     {
       "id": "bubblewrap-tamsa-3layer-2",
@@ -1470,7 +1493,8 @@
         "parents"
       ],
       "productId": "320451654",
-      "itemId": "26842008009"
+      "itemId": "26842008009",
+      "code": "827"
     },
     {
       "id": "bubblewrap-scohov-nordic-55t",
@@ -1529,7 +1553,8 @@
         "parents"
       ],
       "productId": "7778368",
-      "itemId": "34083182"
+      "itemId": "34083182",
+      "code": "828"
     },
     {
       "id": "doorseal-baromunpungji-urethane-5",
@@ -1588,7 +1613,8 @@
         "parents"
       ],
       "productId": "24234528",
-      "itemId": "94383959"
+      "itemId": "94383959",
+      "code": "829"
     },
     {
       "id": "doorseal-saenghwaldohagi-5blade-6m",
@@ -1647,7 +1673,8 @@
         "parents"
       ],
       "productId": "3666590",
-      "itemId": "5536342406"
+      "itemId": "5536342406",
+      "code": "830"
     },
     {
       "id": "heatingtent-comet-onetouch",
@@ -1707,7 +1734,8 @@
         "parents"
       ],
       "productId": "2229091647",
-      "itemId": "3802998931"
+      "itemId": "3802998931",
+      "code": "831"
     },
     {
       "id": "electricblanket-shinil-seb-h110cp",
@@ -1766,7 +1794,8 @@
         "parents"
       ],
       "productId": "2076600216",
-      "itemId": "3528286041"
+      "itemId": "3528286041",
+      "code": "832"
     },
     {
       "id": "heater-haanheeh-p5000m",
@@ -1826,7 +1855,8 @@
         "desk"
       ],
       "productId": "7645346287",
-      "itemId": "20327250097"
+      "itemId": "20327250097",
+      "code": "833"
     }
   ]
 }

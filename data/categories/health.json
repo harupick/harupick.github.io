@@ -111,7 +111,8 @@
       "situations": [
         "parents",
         "desk"
-      ]
+      ],
+      "code": "094"
     },
     {
       "id": "lactofit-plus",
@@ -164,7 +165,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "095"
     },
     {
       "id": "bpmonitor-rosemax-mj701f",
@@ -219,7 +221,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "096"
     },
     {
       "id": "heater-lzen-lzhb100",
@@ -276,7 +279,8 @@
       "passTags": [],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "097"
     },
     {
       "id": "toothbrush-philips-hx4031",
@@ -335,7 +339,8 @@
         "consumables"
       ],
       "situations": [],
-      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 13,341개 · 54,900원 — 기존 9,999 표기 정정"
+      "reviewNote": "2026-12-24 로우차트(쿠팡 현재가) 확인: 리뷰 13,341개 · 54,900원 — 기존 9,999 표기 정정",
+      "code": "098"
     },
     {
       "id": "waterflosser-aquapick-aq207",
@@ -393,7 +398,8 @@
       "passTags": [
         "clean"
       ],
-      "situations": []
+      "situations": [],
+      "code": "099"
     },
     {
       "id": "toothbrush-oralb-pro1000",
@@ -451,7 +457,8 @@
         "consumables",
         "noise"
       ],
-      "situations": []
+      "situations": [],
+      "code": "100"
     },
     {
       "id": "massager-hyuplus-c11",
@@ -507,7 +514,8 @@
       "situations": [
         "desk",
         "parents"
-      ]
+      ],
+      "code": "110"
     },
     {
       "id": "mask-kleenex-kf80",
@@ -563,7 +571,8 @@
       "situations": [
         "studio",
         "parents"
-      ]
+      ],
+      "code": "111"
     },
     {
       "id": "vitc-chongkundang-1000",
@@ -618,7 +627,8 @@
       ],
       "situations": [
         "parents"
-      ]
+      ],
+      "code": "112"
     },
     {
       "id": "vitac-vita500-plus-100x50",
@@ -676,7 +686,8 @@
         "parents"
       ],
       "productId": "8144848128",
-      "itemId": "14311553073"
+      "itemId": "14311553073",
+      "code": "201"
     },
     {
       "id": "lutein-iwon-60x5",
@@ -733,7 +744,8 @@
         "parents"
       ],
       "productId": "1400327887",
-      "itemId": "11932851154"
+      "itemId": "11932851154",
+      "code": "202"
     },
     {
       "id": "kneebrace-zamst-jkband-2",
@@ -788,7 +800,8 @@
         "studio"
       ],
       "productId": "24406364",
-      "itemId": "23019598443"
+      "itemId": "23019598443",
+      "code": "203"
     },
     {
       "id": "handmassager-medinis-mvp7780",
@@ -843,7 +856,8 @@
         "desk"
       ],
       "productId": "179028185",
-      "itemId": "512787144"
+      "itemId": "512787144",
+      "code": "204"
     },
     {
       "id": "yogamat-comet-nbr-10-3",
@@ -897,7 +911,8 @@
         "studio"
       ],
       "productId": "4888844473",
-      "itemId": "27904301255"
+      "itemId": "27904301255",
+      "code": "210"
     },
     {
       "id": "mask-mima-kf94-adult-5",
@@ -954,7 +969,8 @@
         "parents"
       ],
       "productId": "6579070527",
-      "itemId": "25927034538"
+      "itemId": "25927034538",
+      "code": "430"
     },
     {
       "id": "phosphatidylserine-drrutem",
@@ -1008,7 +1024,8 @@
         "studio"
       ],
       "productId": "8082796415",
-      "itemId": "22798707121"
+      "itemId": "22798707121",
+      "code": "431"
     },
     {
       "id": "protein-flymil-choco-630",
@@ -1062,7 +1079,8 @@
         "studio"
       ],
       "productId": "7473190074",
-      "itemId": "23849700346"
+      "itemId": "23849700346",
+      "code": "432"
     },
     {
       "id": "toothbrushsterilizer-homeplanet-uvc",
@@ -1116,7 +1134,8 @@
         "studio"
       ],
       "productId": "2249810933",
-      "itemId": "3845229242"
+      "itemId": "3845229242",
+      "code": "433"
     },
     {
       "id": "massager-omron-hvf022-2",
@@ -1171,7 +1190,8 @@
         "studio"
       ],
       "productId": "267727539",
-      "itemId": "29308844189"
+      "itemId": "29308844189",
+      "code": "434"
     },
     {
       "id": "toothbrush-bitvae-d2",
@@ -1230,7 +1250,8 @@
         "desk"
       ],
       "productId": "8524420896",
-      "itemId": "24694262250"
+      "itemId": "24694262250",
+      "code": "535"
     },
     {
       "id": "toothbrushsterilizer-oa-purepro",
@@ -1289,7 +1310,8 @@
         "parents"
       ],
       "productId": "9320197885",
-      "itemId": "27623621413"
+      "itemId": "27623621413",
+      "code": "536"
     },
     {
       "id": "resistanceband-theraband-green-2m",
@@ -1348,7 +1370,8 @@
         "desk"
       ],
       "productId": "8508788760",
-      "itemId": "19931766145"
+      "itemId": "19931766145",
+      "code": "818"
     },
     {
       "id": "bandage-carelive-sterile-30x3",
@@ -1407,7 +1430,8 @@
         "parents"
       ],
       "productId": "162935602",
-      "itemId": "18798902011"
+      "itemId": "18798902011",
+      "code": "819"
     },
     {
       "id": "sleepband-withsleep-40-n01-5",
@@ -1466,7 +1490,8 @@
         "parents"
       ],
       "productId": "6515731724",
-      "itemId": "18764076781"
+      "itemId": "18764076781",
+      "code": "820"
     },
     {
       "id": "dressing-medifoam-liquid-3",
@@ -1525,7 +1550,8 @@
         "parents"
       ],
       "productId": "327278733",
-      "itemId": "18173995966"
+      "itemId": "18173995966",
+      "code": "821"
     },
     {
       "id": "spotpatch-acnes-perfect-120x4",
@@ -1585,7 +1611,8 @@
         "desk"
       ],
       "productId": "6610846086",
-      "itemId": "19169595664"
+      "itemId": "19169595664",
+      "code": "822"
     },
     {
       "id": "toothbrush-philips-sonicare-3100-hx4039",
@@ -1645,7 +1672,8 @@
         "parents"
       ],
       "productId": "6136644207",
-      "itemId": "27677699655"
+      "itemId": "27677699655",
+      "code": "823"
     }
   ]
 }

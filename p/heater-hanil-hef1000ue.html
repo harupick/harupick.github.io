@@ -315,6 +315,9 @@ h1{margin:8px 0 10px;font-size:clamp(23px,2.6vw,33px);line-height:1.3;letter-spa
 .alt-price small{font-size:10.5px;font-weight:500;color:var(--sub);margin-left:5px}
 .alt-diff{margin-top:5px;padding:6px 8px;background:var(--accent-soft);border-radius:4px;font-size:10.5px;line-height:1.5;color:var(--accent-ink)}
 .alt-more{margin-top:auto;padding-top:7px;font-size:10.5px;font-weight:700;color:var(--accent-ink)}
+/* v26: 상품번호·확인일 한 줄 */
+.hp-prodline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 9px;font-size:11.5px;font-weight:600;color:var(--sub);line-height:1.4}
+.hp-prodline .hp-code{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-size:11.5px;font-weight:800;letter-spacing:.01em;font-variant-numeric:tabular-nums}
 </style>
 <!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 하루픽 웹 스트림 · 비동기 로드(CLS 영향 0) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
@@ -361,6 +364,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       <div>
         <span class="kicker">난방·계절가전 · 하루픽 검증 상품</span>
         <h1 id="prodTitle">한일 PTC 미니 온풍기 HEF-1000UE</h1>
+        <p class="hp-prodline"><span class="hp-code" aria-label="상품번호 015">#015</span> <span class="hp-prodline-date">가격·리뷰 12/22 기준</span></p>
         <div class="price-row">
           <span class="price">48,000원~</span>
           <span class="price-note">12/22 기준 · 가격 변동 가능</span>

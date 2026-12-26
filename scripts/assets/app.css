@@ -4420,3 +4420,302 @@ html[data-theme="dark"] .p-card .p-unit { border-color: var(--line-strong); }
 /* v25.5: 맞대결 가격 행 — 총액 아래 단위가격 보조줄(단위당 역전을 바로 확인) */
 .hd-cell .hd-unit { display: block; margin-top: 2px; font-style: normal; font-size: 10.5px; font-weight: 600; line-height: 1.35; color: var(--sub); letter-spacing: -.01em; }
 html.font-lg .hd-cell .hd-unit { font-size: 12.5px; }
+
+/* ==========================================================================
+   v26 — 전체 리뉴얼: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 추천 → 카테고리 → 가이드 → 계산 도구 → 브랜드·제휴)
+   · 고정 상품번호(#042) 배지 · 확인일(가격·리뷰 M/D 기준) · 통합 검색(하루픽 893종 먼저 → 쿠팡에서 더 찾아보기)
+   ========================================================================== */
+:root { --hp26-radius: 18px; }
+
+/* 0) 홈에서는 헤더 검색줄을 숨겨 검색창을 1개로 통합 — 히어로 통합 검색창이 홈의 유일한 검색창 */
+body.home-mode .site-head .search-row { display: none; }
+body.home-mode .head-inner { padding-bottom: 0; }
+body.home-mode .cat-nav { margin-top: 2px; }
+
+/* 1) 홈 8단 공통 */
+.hp26 { gap: 34px; }
+.hp26 .hp26-sec { width: 100%; max-width: 1160px; margin: 0 auto; }
+.hp26 .v12-sec-head { margin-bottom: 12px; }
+.hp26 .v12-sec-head h2 { font-size: 21px; letter-spacing: -.045em; }
+.hp26 .v12-sec-meta { font-size: 12px; color: var(--sub); }
+.hp26 .v12-top10-more { font-size: 12px; font-weight: 700; color: var(--accent-text); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; min-height: 36px; display: inline-flex; align-items: center; white-space: nowrap; background: var(--surface); }
+.hp26 .v12-top10-more:hover { border-color: var(--ink); text-decoration: none; }
+.hp26-step { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11px; font-weight: 800; letter-spacing: .01em; }
+
+/* 2) ① 브랜드 소개 & 통합 검색 */
+.hp26-hero { position: relative; }
+.hp26-hero .v13-hero { padding-bottom: 4px; }
+.hp26-search { width: 100%; max-width: 640px; margin: 16px auto 0; }
+.hp26-search-field { position: relative; display: flex; align-items: center; gap: 8px; width: 100%; }
+.hp26-search-ico { position: absolute; left: 16px; top: 50%; width: 19px; height: 19px; margin-top: -9.5px; color: var(--sub); pointer-events: none; }
+.hp26-search-input {
+  flex: 1 1 auto; min-width: 0; height: 52px; border-radius: 16px; border: 1.5px solid var(--line-strong);
+  background: var(--surface); padding: 0 14px 0 44px; font-size: 15px; font-weight: 600; color: var(--ink);
+  outline: none; box-shadow: var(--shadow-sm); transition: border-color .15s, box-shadow .15s;
+}
+.hp26-search-input::placeholder { color: var(--muted); font-weight: 500; }
+.hp26-search-input:focus { border-color: var(--accent-solid); box-shadow: 0 0 0 4px var(--accent-soft); }
+.hp26-search-btn {
+  flex: 0 0 auto; height: 52px; min-width: 68px; padding: 0 18px; border-radius: 16px; border: 1px solid var(--accent-solid);
+  background: var(--accent-solid); color: #FFFFFF; font-size: 14.5px; font-weight: 800; letter-spacing: -.01em;
+  transition: transform .12s, opacity .15s;
+}
+.hp26-search-btn:hover { opacity: .92; }
+.hp26-search-btn:active { transform: scale(.98); }
+.hp26-search-btn:focus-visible { outline: 2px solid var(--accent-solid); outline-offset: 3px; }
+html[data-theme="dark"] .hp26-search-btn { background: var(--accent-solid); border-color: var(--accent-solid); color: #FFFFFF; }
+.hp26-suggest {
+  position: absolute; top: calc(100% + 8px); left: 0; right: 0; width: 100%; z-index: 60;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-md);
+  overflow: hidden; text-align: left; max-height: 62vh; overflow-y: auto;
+}
+.hp26-suggest .ss-item { background: var(--surface); }
+.hp26-suggest .ss-item:hover, .hp26-suggest .ss-item:focus-visible { background: var(--canvas); }
+.hp26-hero .v12-chips { margin-top: 12px; }
+.hp26-hero .v12-actions { margin-top: 12px; max-width: 420px; margin-left: auto; margin-right: auto; }
+
+/* 3) ② 오늘의 추천 상품 TOP 5 — 데스크톱 5장 가로 카드 · 태블릿 3열 · 모바일 1열 리스트 */
+.hp26-top5 { margin-top: 0; }
+.hp26-top5 .v12-top10-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: none; grid-auto-flow: row; gap: 12px; }
+.hp26-top5 .v12-rank { flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: hidden; border-radius: 16px; position: relative; }
+.hp26-top5 .v12-rank:hover { border-color: var(--ink); box-shadow: 0 10px 26px rgba(20,20,20,.08); }
+.hp26-top5 .v12-rank-thumb { width: 100%; aspect-ratio: 16 / 10; border-radius: 0; }
+.hp26-top5 .v12-rank-no {
+  position: absolute; top: 9px; left: 9px; z-index: 2; min-width: 28px; height: 28px; padding: 0 9px; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center; background: rgba(20,20,20,.82); color: #FFFFFF;
+  font-size: 13px; font-weight: 800; line-height: 1; letter-spacing: 0;
+}
+.hp26-top5 .v12-rank.is-top .v12-rank-no { background: var(--accent-solid); color: #FFFFFF; }
+.hp26-top5 .v12-rank-body { padding: 11px 12px 13px; gap: 5px; }
+.hp26-top5 .v12-rank-name { font-size: 13px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 36px; }
+.hp26-top5 .v12-rank-meta { gap: 3px 6px; }
+.hp26-top5 .v12-rank-price { font-size: 15px; }
+.v12-rank-thumb { position: relative; }
+.v12-rank-code {
+  position: absolute; left: 6px; bottom: 6px; z-index: 2; display: inline-flex; align-items: center; height: 20px; padding: 0 7px;
+  border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); border: 1px solid rgba(20,20,20,.10);
+  font-size: 10.5px; font-weight: 800; letter-spacing: .01em; font-variant-numeric: tabular-nums;
+}
+.hp26-top5 .v12-rank-no + .v12-rank-thumb .v12-rank-code { left: 6px; bottom: 6px; }
+.v12-rank-date { font-size: 10.5px; font-weight: 600; color: var(--sub); white-space: nowrap; }
+.v13-top10 .v12-rank-delta { display: none !important; }
+
+/* ②-2 오늘 확인된 할인 보조 (실제 가격 변동이 확인된 날에만 노출) */
+.hp26-top5 .v13-deal-list { margin-top: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.hp26-top5 .v13-deal-list[hidden] { display: none; }
+.hp26-top5 .v13-deal-list > .v12-deal-card { display: flex; align-items: stretch; gap: 0; padding: 0; overflow: hidden; }
+.hp26-top5 .v13-deal-list .v12-deal-media { flex: 0 0 40%; aspect-ratio: auto; }
+.hp26-top5 .v13-deal-list .v12-deal-body { flex: 1 1 auto; padding: 12px 14px; }
+
+/* 4) ③ 오늘의 맞대결 — 홈 전체 폭 */
+.hp26 .hero-wrap { width: 100%; max-width: 1160px; margin: 0 auto; }
+.vs-code {
+  display: inline-flex; align-items: center; height: 20px; padding: 0 7px; margin-left: 6px;
+  border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink-2);
+  font-size: 10.5px; font-weight: 800; letter-spacing: .01em; font-variant-numeric: tabular-nums; vertical-align: middle;
+}
+
+/* 5) ④ AI 맞춤 상품 추천 (규칙 기반 명시) */
+.hp26-ai {
+  display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: center;
+  width: 100%; max-width: 1160px; margin: 0 auto; padding: 24px 26px; border-radius: 22px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent-solid);
+  box-shadow: var(--shadow-sm);
+}
+.hp26-ai-main h2 { margin: 8px 0 0; font-size: 24px; letter-spacing: -.045em; line-height: 1.25; }
+.hp26-ai-lead { margin: 10px 0 0; font-size: 14px; line-height: 1.65; color: var(--ink-2); }
+.hp26-ai-lead b { font-weight: 800; color: var(--ink); }
+.hp26-ai-note { margin: 10px 0 0; padding: 9px 12px; border-radius: 10px; background: var(--accent-soft); color: var(--accent-ink); font-size: 12px; line-height: 1.55; }
+.hp26-ai-note b { font-weight: 700; }
+.hp26-ai-actions { margin-top: 14px; display: flex; }
+.hp26-ai-actions .v12-all-btn { width: auto; min-width: 190px; height: 50px; padding: 0 22px; border-radius: 14px; background: var(--accent-solid); border-color: var(--accent-solid); color: #FFFFFF; font-size: 15px; font-weight: 800; }
+.hp26-ai-actions .v12-all-btn:hover { background: var(--accent-solid); color: #FFFFFF; opacity: .92; border-color: var(--accent-solid); }
+html[data-theme="dark"] .hp26-ai-actions .v12-all-btn { background: var(--accent-solid); border-color: var(--accent-solid); color: #FFFFFF; }
+.hp26-ai-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.hp26-ai-steps li { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 74px; padding: 8px 6px; border-radius: 14px; background: var(--canvas); border: 1px solid var(--line); text-align: center; }
+.hp26-ai-steps li b { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong); font-size: 11.5px; font-weight: 800; color: var(--ink-2); }
+.hp26-ai-steps li span { font-size: 12px; font-weight: 700; color: var(--ink-2); letter-spacing: -.02em; }
+.hp26-ai-steps li.is-go { background: var(--accent-soft); border-color: transparent; }
+.hp26-ai-steps li.is-go b { background: var(--accent-solid); color: #FFFFFF; border-color: var(--accent-solid); }
+.hp26-ai-steps li.is-go span { color: var(--accent-ink); }
+
+/* 6) ⑤ 카테고리별 쇼핑 — 18개 카드 그리드 + 전체 893종 CTA */
+.hp26-cat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.hp26-cat {
+  display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 8px 11px; border-radius: 13px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-align: left; font: inherit;
+  transition: border-color .15s, box-shadow .15s, transform .12s;
+}
+.hp26-cat:hover { border-color: var(--ink); box-shadow: 0 6px 16px rgba(20,20,20,.06); }
+.hp26-cat:active { transform: scale(.98); }
+.hp26-cat:focus-visible { outline: 2px solid var(--accent-solid); outline-offset: 2px; }
+.hp26-cat-num { flex: 0 0 auto; font-size: 10.5px; font-weight: 800; color: var(--accent-text); font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.hp26-cat-name { flex: 1 1 auto; min-width: 0; font-size: 12.5px; font-weight: 700; letter-spacing: -.025em; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hp26-cat-count { flex: 0 0 auto; font-size: 10.5px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hp26-cat::after { content: "\2192"; flex: 0 0 auto; color: var(--muted); font-size: 11px; line-height: 1; }
+.hp26-all-cta {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; padding: 15px 18px; border-radius: 16px;
+  background: var(--ink); color: #FFFFFF; text-decoration: none; transition: opacity .15s;
+}
+.hp26-all-cta:hover { opacity: .92; }
+.hp26-all-cta strong { font-size: 15px; font-weight: 800; letter-spacing: -.03em; }
+.hp26-all-cta .hp26-all-sub { font-size: 12px; font-weight: 500; color: rgba(255,255,255,.78); }
+.hp26-all-cta .hp26-all-arrow { margin-left: auto; font-size: 16px; font-weight: 700; }
+html[data-theme="dark"] .hp26-all-cta { background: var(--ink); color: #0E0E10; }
+html[data-theme="dark"] .hp26-all-cta .hp26-all-sub { color: rgba(14,14,16,.72); }
+
+/* 7) ⑥ 구매 가이드 — 6편 카드 */
+.hp26-guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.hp26-guide {
+  display: flex; flex-direction: column; gap: 5px; min-height: 132px; padding: 15px 16px 14px; border-radius: 16px;
+  background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.hp26-guide:hover { border-color: var(--ink); box-shadow: 0 8px 22px rgba(20,20,20,.06); }
+.hp26-guide-tag { align-self: flex-start; display: inline-flex; align-items: center; height: 22px; padding: 0 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11px; font-weight: 800; }
+.hp26-guide strong { font-size: 14.5px; font-weight: 800; letter-spacing: -.035em; line-height: 1.35; }
+.hp26-guide > span:not(.hp26-guide-tag):not(.hp26-guide-go) { font-size: 12px; line-height: 1.5; color: var(--sub); }
+.hp26-guide-go { margin-top: auto; font-size: 12px; font-weight: 700; color: var(--accent-text); }
+
+/* 8) ⑦ 계산 도구 — 2카드 */
+.hp26-tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.hp26-tool { display: flex; flex-direction: column; gap: 6px; padding: 20px 20px 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+.hp26-tool-tag { align-self: flex-start; display: inline-flex; align-items: center; height: 22px; padding: 0 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11px; font-weight: 800; }
+.hp26-tool h3 { margin: 2px 0 0; font-size: 19px; font-weight: 800; letter-spacing: -.04em; }
+.hp26-tool p { margin: 0; font-size: 13px; line-height: 1.6; color: var(--sub); }
+.hp26-tool-btn { margin-top: 10px; align-self: flex-start; min-height: 46px; padding: 0 18px; border-radius: 13px; font-size: 13.5px; font-weight: 800; }
+
+/* 9) ⑧ 브랜드 소개 & 제휴 안내 */
+.hp26-about { width: 100%; max-width: 1160px; margin: 0 auto; padding: 22px 24px 20px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+.hp26-about h2 { margin: 8px 0 0; font-size: 21px; letter-spacing: -.045em; }
+.hp26-about-lead { margin: 9px 0 0; font-size: 13.5px; line-height: 1.65; color: var(--ink-2); }
+.hp26-about-disclosure { margin: 10px 0 0; font-size: 12px; line-height: 1.65; color: var(--sub); }
+.hp26-about-disclosure strong { color: var(--ink-2); font-weight: 700; }
+.hp26-about-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.hp26-about-link { display: flex; flex-direction: column; gap: 3px; padding: 13px 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--canvas); color: var(--ink); text-decoration: none; transition: border-color .15s; min-height: 52px; }
+.hp26-about-link:hover { border-color: var(--ink); }
+.hp26-about-link strong { font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; }
+.hp26-about-link span { font-size: 12px; color: var(--sub); line-height: 1.45; }
+
+/* 10) 상품번호(#042) 배지 · 확인일 줄 — 상품 카드 공통 */
+.p-card .p-thumb { position: relative; }
+.p-card .p-code {
+  position: absolute; left: 8px; bottom: 8px; z-index: 2; display: inline-flex; align-items: center; height: 21px; padding: 0 7px;
+  border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); border: 1px solid rgba(20,20,20,.10);
+  font-size: 10.5px; font-weight: 800; letter-spacing: .01em; font-variant-numeric: tabular-nums; line-height: 1;
+  box-shadow: 0 1px 4px rgba(20,20,20,.08);
+}
+html[data-theme="dark"] .p-card .p-code { background: rgba(22,22,24,.9); color: var(--ink); border-color: var(--line-strong); }
+.p-card .p-checked { font-size: 11px; font-weight: 600; color: var(--sub); line-height: 1.35; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.home-view .p-card[data-clone="1"] .p-checked { font-size: 10.5px; }
+.p-card.hp-code-hit { box-shadow: 0 0 0 3px var(--accent-solid), 0 16px 36px rgba(20,20,20,.16) !important; border-color: var(--accent-solid) !important; }
+
+/* 11) 통합 검색 제안 — 상품번호 배지 · 쿠팡 더 찾아보기 1줄 · 검색 시트 쿠팡 블록 */
+.ss-code { display: inline-flex; align-items: center; height: 19px; padding: 0 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 10.5px; font-weight: 800; font-variant-numeric: tabular-nums; vertical-align: middle; }
+.ss-code.is-hit { background: var(--accent-solid); color: #FFFFFF; }
+.ss-item.is-code { background: var(--accent-soft); }
+.ss-item.is-code:hover, .ss-item.is-code:focus-visible { background: var(--accent-soft); }
+.ss-more {
+  display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 8px 12px;
+  border-top: 1px solid var(--line); background: var(--canvas); color: var(--ink); text-decoration: none;
+  font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; text-align: center;
+}
+.ss-more b { font-weight: 800; color: var(--accent-text); }
+.ss-more:hover { background: var(--accent-soft); text-decoration: none; }
+.qs-code { display: inline-flex; align-items: center; height: 19px; padding: 0 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 10.5px; font-weight: 800; font-variant-numeric: tabular-nums; vertical-align: middle; }
+.qs-coupa-link {
+  display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 10px 14px; border-radius: 14px;
+  background: var(--accent-solid); color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; text-align: center;
+}
+.qs-coupa-link:hover { opacity: .92; text-decoration: none; }
+html[data-theme="dark"] .qs-coupa-link { color: #FFFFFF; }
+.qs-coupa-sec .coupa-note { margin: 8px 0 0; font-size: 11px; line-height: 1.55; color: var(--sub); }
+
+/* 11-2) 검색 결과 하단 1줄 (선반 결과 화면) */
+.hp26-more { width: 100%; max-width: 1160px; margin: 18px auto 4px; padding: 0; text-align: center; }
+.hp26-more[hidden] { display: none !important; }
+.hp26-more-link {
+  display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 50px; padding: 11px 16px; border-radius: 16px;
+  background: var(--surface); border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none;
+  font-size: 14px; font-weight: 800; letter-spacing: -.02em;
+}
+.hp26-more-link:hover { background: var(--accent-soft); text-decoration: none; }
+.hp26-more-note { margin: 7px 0 0; font-size: 11px; color: var(--sub); line-height: 1.5; }
+
+/* 12) 가격 기록 정직 표기 (수집 중 N일) */
+.pc-collect { margin: 8px 0 0; padding: 8px 11px; border-radius: 10px; background: var(--accent-soft); color: var(--accent-ink); font-size: 12px; font-weight: 700; line-height: 1.5; }
+.pc-range .f-opt[disabled] { opacity: .45; cursor: not-allowed; text-decoration: line-through; }
+
+/* 13) 반응형 */
+@media (max-width: 1024px) {
+  .hp26-cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hp26-top5 .v12-top10-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hp26-ai { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .hp26-guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .hp26 { gap: 26px; }
+  .hp26 .v12-sec-head { flex-wrap: wrap; gap: 8px; }
+  .hp26 .v12-sec-head h2 { font-size: 18.5px; }
+  .hp26 .v12-sec-meta { font-size: 11.5px; line-height: 1.45; }
+  .hp26 .v12-top10-more { font-size: 11.5px; padding: 6px 10px; min-height: 34px; }
+  .hp26-hero .v12-actions { margin-top: 10px; max-width: none; }
+  .hp26-search { margin-top: 12px; }
+  .hp26-search-input { height: 48px; font-size: 14px; padding-left: 42px; }
+  .hp26-search-btn { height: 48px; min-width: 60px; padding: 0 14px; font-size: 13.5px; border-radius: 14px; }
+  .hp26-search-input { border-radius: 14px; }
+  .hp26-top5 .v12-top10-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; gap: 8px; }
+  .hp26-top5 .v12-rank { flex-direction: row; align-items: center; gap: 10px; padding: 8px 10px 8px 8px; border-radius: 13px; }
+  .hp26-top5 .v12-rank-thumb { width: 62px; aspect-ratio: 4 / 3; border-radius: 9px; }
+  .hp26-top5 .v12-rank-no { position: static; min-width: 22px; height: auto; padding: 0; border-radius: 0; background: none !important; color: var(--ink) !important; font-size: 17px; }
+  .hp26-top5 .v12-rank.is-top .v12-rank-no { color: var(--accent-text) !important; }
+  .hp26-top5 .v12-rank-body { padding: 0; gap: 3px; }
+  .hp26-top5 .v12-rank-name { font-size: 12.5px; min-height: 0; white-space: nowrap; display: block; }
+  .hp26-top5 .v12-rank-price { font-size: 13.5px; }
+  .hp26-top5 .v12-rank-code { height: 18px; font-size: 9.5px; padding: 0 6px; left: 4px; bottom: 4px; }
+  .hp26-top5 .v13-deal-list { grid-template-columns: minmax(0, 1fr); }
+  .hp26-ai { padding: 18px 16px; border-radius: 18px; }
+  .hp26-ai-main h2 { font-size: 20px; }
+  .hp26-ai-lead { font-size: 13px; }
+  .hp26-ai-note { font-size: 11.5px; }
+  .hp26-ai-actions .v12-all-btn { width: 100%; min-width: 0; height: 48px; }
+  .hp26-ai-steps li { min-height: 62px; }
+  .hp26-ai-steps li span { font-size: 11px; }
+  .hp26-cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .hp26-cat { min-height: 50px; padding: 7px 10px; gap: 6px; border-radius: 12px; }
+  .hp26-cat-name { font-size: 12px; }
+  .hp26-cat::after { content: none; }
+  .hp26-all-cta { padding: 13px 15px; border-radius: 14px; }
+  .hp26-all-cta strong { font-size: 14px; }
+  .hp26-all-cta .hp26-all-sub { flex-basis: 100%; order: 3; font-size: 11.5px; }
+  .hp26-guide-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .hp26-guide { min-height: 0; padding: 13px 14px; border-radius: 14px; }
+  .hp26-tool-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .hp26-tool { padding: 16px 16px 15px; border-radius: 16px; }
+  .hp26-tool h3 { font-size: 17.5px; }
+  .hp26-tool-btn { width: 100%; align-self: stretch; min-height: 48px; }
+  .hp26-about { padding: 18px 16px 16px; border-radius: 18px; }
+  .hp26-about h2 { font-size: 18.5px; }
+  .hp26-about-links { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .hp26-about-link { min-height: 50px; }
+  .hp26-more-link { font-size: 13px; min-height: 48px; }
+  .ss-more { min-height: 46px; font-size: 12.5px; }
+  .qs-coupa-link { min-height: 50px; font-size: 13px; }
+}
+@media (max-width: 720px) {
+  /* v26 모바일 터치 최소 44px — 칩·더보기 링크 */
+  .hp26-hero .v12-chip { height: 44px; min-height: 44px; padding: 0 14px; font-size: 12.5px; }
+  .hp26-hero .v12-chips { gap: 6px; margin-top: 10px; }
+  .hp26 .v12-top10-more { min-height: 44px; padding: 0 14px; }
+  .hp26-hero .v12-trust { margin-top: 8px; font-size: 12.5px; line-height: 1.5; }
+  .hp26-search-input { font-size: 13.5px; padding: 0 10px 0 40px; }
+  .hp26-search-ico { left: 14px; width: 17px; height: 17px; margin-top: -8.5px; }
+  .hp26-guide { padding: 11px 13px; gap: 3px; }
+  .hp26-guide strong { font-size: 14px; }
+  .hp26-guide > span:not(.hp26-guide-tag):not(.hp26-guide-go) { font-size: 11.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .hp26-top5 .v12-rank { padding: 7px 10px 7px 7px; }
+  .hp26-top5 .v12-rank-thumb { width: 58px; }
+}
+@media (max-width: 380px) {
+  .hp26-search-btn { min-width: 50px; padding: 0 10px; font-size: 13px; }
+}

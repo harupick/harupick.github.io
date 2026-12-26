@@ -703,7 +703,7 @@ def check_site(rep: Report, data: dict):
         if gone in index_text:
             rep.err(f"home diet: removed home element still present: {gone}")
 
-    hv_m = re.search(r'<div class="home-view(?: hidden)?" id="homeView">(.*?)</div>\s*\n\s*<!-- =+ ALL CANONICAL CARDS', index_text, re.S)
+    hv_m = re.search(r'<div class="home-view[^"]*" id="homeView">(.*?)</div>\s*\n\s*<!-- =+ ALL CANONICAL CARDS', index_text, re.S)
     hv_html = ""
     if not hv_m:
         rep.err("home_diet: v12 editorial #homeView block not found")
@@ -711,22 +711,22 @@ def check_site(rep: Report, data: dict):
         hv_html = hv_m.group(1)
         products_n = len(data["products"])
         # ① 1줄 정체성 헤드라인(v17 순한글 카피 '후회는 덜고, 선택은 또렷하게.' · lang="ko") + 날짜 kicker
-        hero_h1 = '<h1 class="v12-title" lang="ko">후회는 덜고,<br class="v12-title-br"> 선택은 또렷하게.</h1>'
+        hero_h1 = '<h1 class="v12-title" lang="ko">매일 발견하는<br class="v12-title-br"> 더 나은 선택.</h1>'
         if hero_h1 not in hv_html:
-            rep.err("home_diet: #homeView must carry the Korean identity headline '후회는 덜고, 선택은 또렷하게.' (.v12-title · lang=ko · .v12-title-br)")
+            rep.err("home_diet: #homeView must carry the v26 brand slogan '매일 발견하는 더 나은 선택.' (.v12-title · lang=ko · .v12-title-br)")
         h1_m = re.search(r'<h1 class="v12-title"[^>]*>(.*?)</h1>', hv_html, re.S)
-        if not h1_m or re.sub(r'<[^>]+>', '', h1_m.group(1)) != '후회는 덜고, 선택은 또렷하게.':
-            rep.err("home_diet: #homeView H1 text must read exactly '후회는 덜고, 선택은 또렷하게.'")
+        if not h1_m or re.sub(r'<[^>]+>', '', h1_m.group(1)) != '매일 발견하는 더 나은 선택.':
+            rep.err("home_diet: #homeView H1 text must read exactly '매일 발견하는 더 나은 선택.'")
         if 'Less regret' in index_text or 'lang="en"' in hv_html:
             rep.err("v17_hero: old English hero copy 'Less regret, Better pick.' / lang=en must be replaced by the Korean headline")
         if 'id="v12Today"' not in hv_html:
             rep.err("home_diet: #homeView must keep the date kicker #v12Today")
         # ② 실시간 신뢰 1줄 고정 (매거진 서브 카피 · 할인 링크 0 · '단점까지 고른 오늘의 셀렉션')
-        trust_line = '<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 고른 오늘의 셀렉션</span></p>'
+        trust_line = '<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.</span></p>'
         if trust_line not in hv_html:
-            rep.err("home_diet: #homeView trust line must be fixed '단점까지 고른 오늘의 셀렉션'")
+            rep.err("home_diet: #homeView core message line must read '살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.' (v26)")
         for old in ("120종 검증 · 쿠팡·토스 비교", "매일 갱신", "실패 줄이는 120종", "단점까지 공개한",
-                    "실패 줄이는 셀렉션", "구매 전 3초 비교"):
+                    "실패 줄이는 셀렉션", "구매 전 3초 비교", "단점까지 고른 오늘의 셀렉션"):
             if old in hv_html:
                 rep.err(f"home_diet: old trust-line wording '{old}' must be replaced (v13.3)")
         for gone in ("v11DealLink", "v11-deal-link", "v11TrustTail"):
@@ -843,7 +843,7 @@ def check_site(rep: Report, data: dict):
             rep.err("home_diet: goBest() handler (data-goto-best) hook must stay in index.html")
         if 'if(btn) btn.addEventListener("click", openFinderTry);' not in index_text:
             rep.err("v17_finder: #tryNowBtn must open #finderTryModal via openFinderTry()")
-        if ('class="v12-home v13-hero-band"' not in hv_html or 'class="v12-hero v13-hero"' not in hv_html
+        if ('class="v12-home v13-hero-band hp26-hero"' not in hv_html or 'class="v12-hero v13-hero"' not in hv_html
                 or 'class="v12-chips"' not in hv_html or 'class="v12-actions"' not in hv_html):
             rep.err("home_diet: #homeView must keep the v13 layout hooks (.v12-home.v13-hero-band/.v12-hero.v13-hero/.v12-chips/.v12-actions)")
         # v13.1 히어로 밴드: 풀-블리드 확장 트릭 제거(삼성 인터넷 강제 다크모드 양옆 색 이음새) → 단일 라운드 카드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
@@ -879,22 +879,31 @@ def check_site(rep: Report, data: dict):
             if need not in hv_html:
                 rep.err(f"home_diet: #v12DealCard missing element: {need}")
 
-        # ⑤-2 v13 2단 에디토리얼 쇼케이스 — 좌 #v12DealCard / 우 #heroSection · hidden 시 전체 폭
-        if 'class="v13-showcase" id="v13Showcase"' not in hv_html:
-            rep.err("v13_layout: .v13-showcase 2-column showcase wrapper missing in #homeView")
-        else:
-            sc_m = re.search(r'<div class="v13-showcase" id="v13Showcase">(.*?)<!-- ② 베스트 상품 TOP 10', hv_html, re.S)
-            sc_html = sc_m.group(1) if sc_m else ""
-            if 'id="v12DealCard"' not in sc_html or 'id="heroSection"' not in sc_html:
-                rep.err("v13_layout: .v13-showcase must contain #v12DealCard (left) and #heroSection (right)")
-            elif sc_html.index('id="v12DealCard"') > sc_html.index('id="heroSection"'):
-                rep.err("v13_layout: #v12DealCard must come before #heroSection in .v13-showcase")
-        for need in ('.v13-showcase {', 'grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);',
-                     'align-items: stretch; gap: 24px;',
-                     '.v13-showcase > #v12DealCard[hidden] + #heroSection { grid-column: 1 / -1; }',
-                     '.v13-showcase .hero-slide { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }'):
+        # ⑤-2 v26 8단 홈 — ① 히어로(브랜드·통합 검색) → ② TOP 5 → ③ 맞대결 → ④ AI 맞춤 추천 → ⑤ 카테고리 → ⑥ 구매 가이드 → ⑦ 계산 도구 → ⑧ 브랜드·제휴
+        v26_order = ['id="hp26Hero"', 'id="v12Top10"', 'id="heroSection"', 'id="hp26Ai"', 'id="hp26Cats"', 'id="hp26Guides"', 'id="hp26Tools"', 'id="hp26About"']
+        v26_pos = [hv_html.find(k) for k in v26_order]
+        if any(x == -1 for x in v26_pos):
+            rep.err(f"v26_home: 8 sections missing in #homeView: {[k for k, x in zip(v26_order, v26_pos) if x == -1]}")
+        elif v26_pos != sorted(v26_pos):
+            rep.err("v26_home: 8 sections must appear in order 1→8")
+        if 'class="v13-showcase"' in hv_html:
+            rep.err("v26_home: legacy .v13-showcase 2-column wrapper must be replaced by the v26 8-section flow")
+        for need in ('.hp26-ai {', '.hp26-cat-grid {', '.hp26-guide-grid {', '.hp26-tool-grid {', '.hp26-about {',
+                     '.hp26-about-links {', '.hp26-all-cta {'):
             if need not in index_text:
-                rep.err(f"v13_layout: 2-column showcase CSS hook missing: {need}")
+                rep.err(f"v26_home: home section CSS hook missing: {need}")
+        # v26 카피 — 슬로건·핵심 메시지·AI 규칙 기반 고지·가이드 6편·도구 2종·리틀리/고객센터
+        for need in ('매일 발견하는', '살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.',
+                     '현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)',
+                     'placeholder="상품명·브랜드 또는 상품번호(예: 042) 검색"', 'id="qHero"', 'id="searchSuggestHero"',
+                     'href="/guide/winter-heating-cost.html"', 'href="/guide/vacuum-comparison.html"',
+                     'href="/guide/kitchen-appliances.html"', 'href="/guide/studio-essentials.html"',
+                     'href="/guide/desk-setup-under-100k.html"', 'href="/guide/seollal-gifts-2027.html"',
+                     'data-open-calc', 'data-open-unitcalc', '>전기세 계산기</h3>', '>1개 값 계산기</h3>',
+                     'href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
+                     '익명 운영', 'class="hp26-all-cta" href="/all/"'):
+            if need not in hv_html and need not in index_text:
+                rep.err(f"v26_home: required copy/hook missing: {need}")
 
         # ⑥ 오늘의 맞대결(#heroSection)은 홈 본문 상시 표시 · '홈으로' 닫기 버튼 숨김
         if not re.search(r'<section class="hero-wrap" id="heroSection"', hv_html):
@@ -906,9 +915,9 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"home_diet: hero carousel hook missing in #homeView: {need}")
 
         # ⑦ 베스트 상품 TOP 10 (#v12Top10) — 홈 랭킹 + 베스트 탭(#bestView) 동기화 · 헤더는 '전체 120종 보기 →' (/all/)
-        if not re.search(r'<section class="v12-top10 v13-top10" id="v12Top10" aria-label="리뷰·가격 데이터 기반 참고 TOP 10">', hv_html):
-            rep.err("home_diet: #v12Top10 (리뷰·가격 데이터 기반 참고 TOP 10) section missing in #homeView")
-        for need in ('<h2>리뷰·가격 데이터 기반 TOP 10</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
+        if not re.search(r'<section class="v12-top10 v13-top10 hp26-top5" id="v12Top10" aria-label="오늘의 추천 상품 TOP 5">', hv_html):
+            rep.err("home_diet: #v12Top10 (오늘의 추천 상품 TOP 5) section missing in #homeView")
+        for need in ('<h2>오늘의 추천 상품 TOP 5</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
                      '<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>',
                      'class="v13-browse-link" href="./all/"', '>전체 상품 보러가기 <span aria-hidden="true">→</span></a>',
                      f'<a class="v12-top10-more" href="/all/">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종 보기 →</a>'):
@@ -916,12 +925,13 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"home_diet: #v12Top10 missing hook: {need}")
         if '베스트 탭에서 크게 보기' in hv_html:
             rep.err("home_diet: v13 dedupe violated — duplicate TOP 10 header button '베스트 탭에서 크게 보기 →' must be replaced by '전체 120종 보기 →' (/all/)")
-        top10_m = re.search(r'<section class="v12-top10 v13-top10" id="v12Top10".*?</section>', hv_html, re.S)
+        top10_m = re.search(r'<section class="v12-top10 v13-top10 hp26-top5" id="v12Top10".*?</section>', hv_html, re.S)
         if top10_m and 'data-goto-best' in top10_m.group(0):
             rep.err("home_diet: #v12Top10 header must not carry data-goto-best (duplicate of #tryNowBtn)")
         if hv_html.count('data-goto-best') != 0:
             rep.err("v17_finder: #tryNowBtn no longer jumps to #bestView — data-goto-best must be removed from #homeView")
-        for need in ('.v13-top10 .v12-top10-grid {', 'grid-template-rows: repeat(5, auto);', 'grid-auto-flow: column;',
+        for need in ('.hp26-top5 .v12-top10-grid { grid-template-columns: repeat(5, minmax(0, 1fr));',
+                     '.hp26-top5 .v12-rank { flex-direction: column;', '.v12-rank-code {', '.v12-rank-date {',
                      '.v13-top10 .v12-rank:hover { border-color: #141414;'):
             if need not in index_text:
                 rep.err(f"v13_layout: TOP 10 2-col×5-row ranking board CSS hook missing: {need}")
@@ -998,14 +1008,14 @@ def check_site(rep: Report, data: dict):
         if 'aria-controls="searchSuggest"' not in index_text or 'aria-expanded="false"' not in index_text:
             rep.err("v11_search: #q must declare aria-controls=searchSuggest / aria-expanded")
         for need in ('const SS_MAX = 6;', '.slice(0, SS_MAX)', 'function updateSuggest(', 'function closeSuggest(',
-                     'q.addEventListener("input", () => { syncQClear(); updateSuggest(); });',
+                     'q.addEventListener("input", () => { syncQClear(); updateSuggest();',
                      'q.addEventListener("keydown"', 'if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); const kw = (q.value || "").trim();',
                      'if(e.key === "Escape"){ e.preventDefault(); closeSuggest(); q.focus(); return; }',
-                     'closeSuggest(); applyFilter(); q.focus();',
+                     'closeSuggest(); closeHeroSuggest(); applyFilter(); q.focus();',
                      'if(searchSuggest && !searchSuggest.hidden && !e.target.closest(".search-row")) closeSuggest();',
                      'if(searchSuggest && !searchSuggest.hidden){ closeSuggest(); return; }',
                      'ss-item', 'ss-thumb', 'ss-price', 'ss-rev', 'ss-con', '단점:',
-                     'row.dataset.open = it.id', 'c.querySelector(".p-detail")'):
+                     'row.dataset.open = it.id', 'c.querySelector("a.p-detail")'):
             if need not in index_text:
                 rep.err(f"v11_search: required search-suggest hook missing in index.html: {need}")
         if 'class="search-suggest" id="searchSuggest"' not in index_text:
@@ -1596,13 +1606,13 @@ def check_site(rep: Report, data: dict):
         "window.hpTop10", 'a.className = "v12-rank"', 'a.dataset.rank = String(i + 1)', 'a.dataset.topId = id',
         'no.textContent = String(i + 1)', 'function top10Evidence(', 'sp.textContent = ev.text;', 'v12-rank-ev is-',
         'src.querySelector("a.p-detail")',
-        'v12-rank-delta ', 'it.delta.cls', 'it.delta.text', '"is-up"', '"is-down"', '"is-new"', '"is-same"',
+        '"is-up"', '"is-down"', '"is-new"', '"is-same"',
         '"▲"', '"▼"', '"NEW"', '"—"',
-        '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일',
+        '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준',
         'const bonus = 0;', '// 제휴처 연결 여부는 순위 점수에 반영하지 않음',
         'let dealDrops = new Map();', 'let dealReviewUp = new Map();',
         'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)',
-        'cloneCard(it.id, { rank: i + 1, delta: it.delta, evidence: it.evidence })',
+        'cloneCard(it.id, { rank: i + 1, evidence: it.evidence })',
         'setTop10Meta(meta, metaText);', 'setTop10Meta(bestMeta, metaText);',
         'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
         "hp-shared-img", "startViewTransition", "view-transition-name",
@@ -1618,7 +1628,8 @@ def check_site(rep: Report, data: dict):
     for need in ('<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>',
                  '제휴처 연결 여부는 순위 점수에 반영하지 않습니다.',
                  'class="v13-browse-link" href="./all/"', '>전체 상품 보러가기 ',
-                 '.v13-top10 .v12-rank-delta { display: none !important; }'):
+                 '.v13-top10 .v12-rank-delta { display: none !important; }',
+                 'const HOME_TOP_N = 5;', 'board.slice(0, HOME_TOP_N)', 'v12-rank-code', 'v12-rank-date', 'src.dataset.code'):
         if need not in index_text:
             rep.err(f"top10_vt: v25.4 refresh hook missing: {need}")
     # v25.2 P0: 화면 전체 opacity 깜빡임(hpFadeIn .55↔1) 완전 제거 — 전수 0건
@@ -1630,8 +1641,8 @@ def check_site(rep: Report, data: dict):
             rep.err(f"top10_vt: old static TOP 10 hook still present: {gone}")
     if not re.search(r'<h2 id="homeBestTitle">베스트 10 전체 목록</h2>', index_text):
         rep.err("top10_vt: #homeBestTitle must read '베스트 10 전체 목록' (홈 TOP 10 제목과 중복 방지 · v23)")
-    for mid, mtxt in (('homeBestMeta', '<p class="sec-sub" id="homeBestMeta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</p>'),
-                      ('v12Top10Meta', '<span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</span>')):
+    for mid, mtxt in (('homeBestMeta', '<p class="sec-sub" id="homeBestMeta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준</p>'),
+                      ('v12Top10Meta', '<span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준</span>')):
         if mtxt not in index_text:
             rep.err(f"top10_vt: #{mid} static fallback must read the v25.4 honest meta text")
 
@@ -2106,7 +2117,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v25.5", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2143,7 +2154,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.5 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2154,8 +2165,8 @@ def check_v17(rep: Report):
     head = head_m.group(1) if head_m else ""
 
     # 1) 한글 히어로 + 신뢰선
-    for need in ('<h1 class="v12-title" lang="ko">후회는 덜고,<br class="v12-title-br"> 선택은 또렷하게.</h1>',
-                 '<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">단점까지 고른 오늘의 셀렉션</span></p>',
+    for need in ('<h1 class="v12-title" lang="ko">매일 발견하는<br class="v12-title-br"> 더 나은 선택.</h1>',
+                 '<p class="v12-trust" id="v11Trust"><span class="v11-trust-core">살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.</span></p>',
                  'text-wrap: balance;'):
         if need not in idx:
             rep.err(f"v17_hero: missing: {need}")
@@ -2207,7 +2218,7 @@ def check_v17(rep: Report):
                  '>링크 복사 · 카톡·SNS</span>',
                  'function isMobileShare(){', 'function shareHarupick(){', 'if(navigator.share && isMobileShare()){', 'navigator.share(payload)',
                  'title: "하루픽 셀렉트샵"',
-                 'text: "후회는 덜고, 선택은 또렷하게. 단점까지 고른 오늘의 셀렉션"',
+                 'text: "매일 발견하는 더 나은 선택. 살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요."',
                  'const url = "https://harupick.github.io/";', 'url: url',
                  'err && err.name === "AbortError"',
                  '"링크를 복사했어요!"', 'if(b) b.addEventListener("click", shareHarupick);',
@@ -2450,7 +2461,7 @@ def check_v19(rep: Report, data: dict):
                  "Date.UTC(y, mo - 1, d, h, mi) / 600000",
                  "const bonus = 0;",
                  "// 제휴처 연결 여부는 순위 점수에 반영하지 않음",
-                 "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일",
+                 "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준",
                  "function top10Evidence(rev, hasDrop, hasToss){",
                  'if(rev !== null && rev !== undefined) ev.push({ cls: "rev", text: "리뷰 " + commaNum(rev) + "개" });',
                  'if(hasDrop) ev.push({ cls: "deal", text: "할인 확인" });',
@@ -2466,10 +2477,10 @@ def check_v19(rep: Report, data: dict):
         rep.err("v19_top10: old '매시간 갱신' label must be removed (now '10분마다 갱신')")
     if "리뷰 1위" in idx or "가장 저렴" in idx or "applyCategoryAwards" in idx:
         rep.err("v19_top10: misleading '리뷰 1위'/'가장 저렴' award badges must be removed")
-    if '<p class="sec-sub" id="homeBestMeta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</p>' not in idx:
-        rep.err("v19_top10: #homeBestMeta static fallback must carry the v25.4 honest meta text")
-    if '<span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</span>' not in idx:
-        rep.err("v19_top10: #v12Top10Meta static fallback must carry the v25.4 honest meta text")
+    if '<p class="sec-sub" id="homeBestMeta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준</p>' not in idx:
+        rep.err("v19_top10: #homeBestMeta static fallback must carry the v26 honest meta text")
+    if '<span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준</span>' not in idx:
+        rep.err("v19_top10: #v12Top10Meta static fallback must carry the v26 honest meta text")
 
     # 4) Python 동일식 재현 — 10분 슬롯 144개 창: 10개 분야 다양성 · 미세 회전 · 극단적 역전 0
     ad_pool = [p for p in data["products"]
@@ -2784,7 +2795,7 @@ def check_v23(rep: Report, data: dict):
                 if k in keys:
                     rep.err(f"v23_hero: duplicate pair {k}")
                 keys.add(k)
-                for f in ("head", "shortA", "shortB", "lead", "fitA", "fitB"):
+                for f in ("head", "shortA", "shortB", "fitA", "fitB"):   # v26: 화면 미사용 lead 는 payload 에서 제외
                     if not p.get(f):
                         rep.err(f"v23_hero: pair {p.get('key')} missing field {f}")
                 if len(p.get("tags") or []) != 2:
@@ -2893,8 +2904,8 @@ def check_v23(rep: Report, data: dict):
         rep.err("v23_qa: shelf guide summary duplicate phrase must be cleaned")
     if '<h2 id="homeBestTitle">베스트 상품 TOP 10</h2>' in idx:
         rep.err("v23_qa: duplicate '베스트 상품 TOP 10' header must be renamed in #bestView")
-    if "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일" not in idx:
-        rep.err("v23_qa: TOP10 meta must clarify '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일'")
+    if "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준" not in idx:
+        rep.err("v23_qa: TOP10 meta must clarify '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준'")
     if "순위 10분마다 갱신" in idx:
         rep.err("v23_qa: old artificial 10-minute rotation copy must be removed (v25.4)")
     if "이런 분께 딱!" not in idx:
@@ -3059,7 +3070,8 @@ def check_v25(rep: Report, data: dict):
                  'const RECENT_KEY = "hp_recent";', 'const RECENT_MAX = 10;', 'function recordRecent(', 'function renderRecent(',
                  'function downloadIcs(', 'BEGIN:VCALENDAR', 'harupick-refill-', '"https://harupick.github.io/#" + encodeURIComponent(id)',
                  'function icsSuggestCycle(', 'function icsConsumable(', 'function openIcsModal(',
-                 'function pcSvg(', "aria-label=\"최근 ' + range + '일 동안 기록된 가격 흐름 그래프\"",
+                 'function pcSvg(', 'const rangeLabel = range > 0 ? ("최근 " + range + "일 동안") : ("기록 " + pts.length + "일 동안");',
+                 'aria-label="\' + rangeLabel + \' 기록된 가격 흐름 그래프"',
                  'function pcSeries(', 'function pcRender(', 'function openPriceChart(', 'function renderDetailSpark(',
                  'out.dates = dates;', 'out.history = hist;',
                  'data-menu-search', 'openSearchSheet(); return;',
@@ -3114,19 +3126,24 @@ def check_v25(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v25_a11y: app.css accessibility hook missing: {need}")
 
-    # 5) 쿠팡 파트너스 공식 검색 위젯 (검색 시트 하단 + 0건 안내 박스)
-    if html.count("https://coupa.ng/cscFPN") != 2:
-        rep.err(f"v25_coupa: official search widget iframe must appear twice (sheet bottom + empty box), found {html.count('https://coupa.ng/cscFPN')}")
-    for need in ('id="qsCoupaSec"', 'id="qsEmptyWidget"', 'class="coupa-wrap"', 'class="coupa-note"',
-                 'referrerpolicy="unsafe-url"', 'height="36"', 'width="100%"',
-                 '이 검색 위젯은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'):
+    # 5) v26 통합 검색 — 검색창 1개(홈 히어로 #qHero / 그 외 헤더 #q) + 결과 하단 단일 '쿠팡에서 "{검색어}" 더 찾아보기'(공식 파트너스 검색 AFFSRP · iframe 0)
+    if "coupa.ng/cscFPN" in html or "<iframe" in html:
+        rep.err("v26_search: duplicate Coupang search iframes (coupa.ng/cscFPN) must be replaced by the single unified search row")
+    for need in ('id="qsCoupaBlock"', 'id="qsCoupaLink"', 'link.coupang.com/re/AFFSRP?pageKey=', 'lptag=AF9494671',
+                 'class="qs-coupa-link"', 'class="coupa-note"', 'id="hp26More"', 'id="hp26MoreLink"',
+                 '이 검색 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'):
         if need not in html:
-            rep.err(f"v25_coupa: search sheet markup missing: {need}")
-    for need in ('const emptyWidget = $("#qsEmptyWidget");', 'if(emptyWidget) emptyWidget.hidden = total !== 0;'):
+            rep.err(f"v26_search: unified search markup missing: {need}")
+    for need in ('function coupangSearchUrl(kw){', 'AFFSRP?pageKey=', '&lptag=AF9494671', 'function parseCodeQuery(raw){',
+                 'function ssListFor(rawKw){', 'function ssFill(container, inputEl, items, code, codeHit, rawKw){',
+                 'const qHero = $("#qHero");', 'function updateHeroSuggest(){', 'function submitHeroSearch(){',
+                 'data-open-unitcalc', 'initCodeDeepLink()', 'data/product-codes.json', 'function padCode(n){'):
         if need not in js:
-            rep.err(f"v25_coupa: app.js empty-result widget toggle missing: {need}")
-    if '.coupa-wrap { background: #FFFFFF;' not in css:
-        rep.err("v25_coupa: .coupa-wrap must keep a white background wrapper for dark mode")
+            rep.err(f"v26_search: app.js hook missing: {need}")
+    if 'class="coupa-wrap"' in html:
+        rep.err("v26_search: legacy .coupa-wrap iframe wrapper must be removed")
+    if 'body.home-mode .site-head .search-row { display: none; }' not in css:
+        rep.err("v26_search: home-mode must hide the header search row (single visible search bar)")
 
     # 6) 토리 14:11 2회차 QA — 02·03·04 번호 · 18 정보 폴백 · 구분자/공백 정리
     for num in ("02", "03", "04"):
@@ -3276,7 +3293,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v25.5", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3452,6 +3469,224 @@ def check_v255(rep: Report, data: dict):
            "xmas 정적 문구 제거 · '총액 낮음' + 단위가격 보조줄")
 
 
+def check_v26(rep: Report, data: dict):
+    """v26 — 전체 리뉴얼: 8단 홈 · 고정 상품번호(#001~#893) · 통합 검색(하루픽 893종 → 쿠팡 더 찾아보기) ·
+    정직한 확인일('가격·리뷰 M/D 기준')·가격 기록 기간('데이터 수집 중 (현재 N일 기록)') · sw v26."""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    idx = index_source()
+    js_name = ASSET_JS_RE.findall(html)[0]
+    css_name = ASSET_CSS_RE.findall(html)[0]
+    js = (ROOT / js_name).read_text(encoding="utf-8")
+    css = (ROOT / css_name).read_text(encoding="utf-8")
+    by_id = {p["id"]: p for p in data["products"]}
+    products_n = len(data["products"])
+
+    # 1) 고정 상품번호 원장 data/product-codes.json — 893/893 · 중복 0 · 001~893 연속 · products[].code 일치 · append-only
+    f = ROOT / "data" / "product-codes.json"
+    if not f.is_file():
+        rep.err("v26_codes: data/product-codes.json missing")
+        return
+    obj = json.loads(f.read_text(encoding="utf-8"))
+    if obj.get("schema") != "harupick.product-codes" or obj.get("digits") != 3:
+        rep.err("v26_codes: schema/digits mismatch")
+    codes = obj.get("codes") or {}
+    byid = obj.get("byId") or {}
+    if len(codes) != products_n or obj.get("count") != products_n:
+        rep.err(f"v26_codes: codes count {len(codes)} != products {products_n}")
+    if len(set(codes.values())) != len(codes):
+        rep.err("v26_codes: duplicate product ids in codes map")
+    want_codes = [f"{i:03d}" for i in range(1, products_n + 1)]
+    if sorted(codes.keys()) != want_codes:
+        rep.err(f"v26_codes: codes must be 001~{products_n:03d} without gaps")
+    if set(codes.values()) != set(by_id):
+        rep.err("v26_codes: codes ids != products.json ids")
+    if {v: k for k, v in codes.items()} != byid:
+        rep.err("v26_codes: byId must be the exact reverse of codes")
+    bad_code = [pid for pid, p in by_id.items() if p.get("code") != byid.get(pid)]
+    if bad_code:
+        rep.err(f"v26_codes: products[].code mismatch: {bad_code[:5]}")
+    if codes.get("001") != data["products"][0]["id"]:
+        rep.err("v26_codes: code 001 must stay bound to the first product (append-only)")
+
+    # 2) 카드 data-code · #042 배지 · 확인일 줄 (정적 10카드)
+    static_cards = re.findall(r'<article class="p-card".*?</article>', html, re.S)
+    if len(static_cards) != 10:
+        rep.err(f"v26_cards: expected 10 static cards (found {len(static_cards)})")
+    for art in static_cards:
+        m = re.search(r'data-id="([^"]+)"', art)
+        pid = m.group(1) if m else ""
+        p = by_id.get(pid)
+        if not p:
+            continue
+        code = p.get("code")
+        if f'data-code="{code}"' not in art:
+            rep.err(f"v26_cards: static card data-code missing: {pid}")
+        if f'aria-label="상품번호 {code}">#{code}</span>' not in art:
+            rep.err(f"v26_cards: static card #code badge missing: {pid}")
+        md = builder.md_of(p.get("updatedAt"))
+        if f'<div class="p-checked">가격·리뷰 {md} 기준</div>' not in art:
+            rep.err(f"v26_cards: static card checked date missing: {pid} ({md})")
+
+    # 3) 홈 TOP 5 — 정적 5장 · 상품번호·확인일 · '직전 10분' 변동 배지 0
+    if "직전 10분" in idx or "10분 대비" in idx:
+        rep.err("v26_top5: residual '직전 10분' wording must be removed")
+    grid_m = re.search(r'<div class="v12-top10-grid" id="v12Top10Grid">(.*?)</div>', html, re.S)
+    if not grid_m:
+        rep.err("v26_top5: #v12Top10Grid not found")
+    else:
+        g = grid_m.group(1)
+        ranks = re.findall(r'<a class="v12-rank[^"]*"', g)
+        if len(ranks) != 5:
+            rep.err(f"v26_top5: home static board must carry 5 items (found {len(ranks)})")
+        if "v12-rank-delta" in g:
+            rep.err("v26_top5: delta badge must be removed from home TOP 5 board")
+        top_ids = re.findall(r'data-top-id="([^"]+)"', g)
+        exp = builder.pick_top10(data, builder.price_trends(builder.load_price_history(ROOT)))[:5]
+        if top_ids != exp:
+            rep.err(f"v26_top5: static ids {top_ids} != pick_top10[:5] {exp}")
+        for pid in top_ids[:5]:
+            p = by_id.get(pid)
+            if not p:
+                continue
+            if f'data-code="{p["code"]}"' not in g:
+                rep.err(f"v26_top5: board missing data-code for {pid}")
+            if f'#{p["code"]}</span>' not in g:
+                rep.err(f"v26_top5: board missing #{p['code']} badge")
+            if f'<span class="v12-rank-date">가격·리뷰 {builder.md_of(p["updatedAt"])} 기준</span>' not in g:
+                rep.err(f"v26_top5: board missing checked-date for {pid}")
+        if "HOME_TOP_N = 5" not in js or "board.slice(0, HOME_TOP_N)" not in js:
+            rep.err("v26_top5: app.js renderTop10 must render top 5 on home")
+        best_m = re.search(r'<section[^>]*id="bestView"[^>]*>(.*?)</section>', html, re.S)
+        if best_m and "board.forEach((it, i) => { const c = cloneCard(it.id, { rank: i + 1, evidence: it.evidence });" not in js:
+            rep.err("v26_top5: BEST tab (#homeBest) must still render all 10 items")
+
+    # 4) 오늘의 맞대결 정적 슬라이드 — A/B 상품번호 배지
+    sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
+    if not sm:
+        rep.err("v26_hero_codes: static today slide missing")
+    else:
+        hm = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', html, re.S)
+        hp = json.loads(hm.group(1).replace("\\u003c", "<")) if hm else {"pairs": [], "dayNum": 0}
+        today = hp["pairs"][hp["dayNum"] % len(hp["pairs"])]
+        slide = sm.group(0)
+        for side in ("a", "b"):
+            c = by_id[today[side]]["code"]
+            if f'aria-label="상품번호 {c}">#{c}</span>' not in slide:
+                rep.err(f"v26_hero_codes: hero slide missing product code badge #{c}")
+        if "vs-code" not in js or "codeAHtml" not in js:
+            rep.err("v26_hero_codes: app.js heroSlideMarkup missing vs-code")
+
+    # 5) /p/ 60종 상단 — 상품번호 배지 + 가격·리뷰 M/D 기준 (1회)
+    p_files = sorted(x for x in (ROOT / "p").glob("*.html") if x.name != "index.html")
+    if len(p_files) != 60:
+        rep.err(f"v26_pdetail: expected 60 p pages (found {len(p_files)})")
+    for pf in p_files:
+        p = by_id.get(pf.stem)
+        if not p:
+            continue
+        t = pf.read_text(encoding="utf-8")
+        if f'<span class="hp-code" aria-label="상품번호 {p["code"]}">#{p["code"]}</span>' not in t:
+            rep.err(f"v26_pdetail: p/{pf.stem}.html missing product code badge")
+        if f'가격·리뷰 {builder.md_of(p["updatedAt"])} 기준' not in t:
+            rep.err(f"v26_pdetail: p/{pf.stem}.html missing '가격·리뷰 M/D 기준' line")
+        if t.count('class="hp-prodline"') != 1:
+            rep.err(f"v26_pdetail: p/{pf.stem}.html .hp-prodline must appear exactly once")
+
+    # 6) 통합 검색 — 상품번호 질의(042/42/#042/번호 42) · 상품번호 우선 정렬 · 쿠팡 더 찾아보기 · 딥링크 ?code=
+    for need in ('function parseCodeQuery(raw){', '/^#?\\s*(?:번호\\s*)?0*(\\d{1,3})\\s*번?$/', 'function padCode(n){',
+                 'function cardByCode(code){', 'const codeQ = parseCodeQuery(kw);', 'c.dataset.code', 'ssListFor(',
+                 'codeHit', 'is-code', 'function coupangSearchUrl(kw){', 'AFFSRP?pageKey=', '&lptag=AF9494671',
+                 'function initCodeDeepLink(){', 'sp.get("code") || sp.get("no")', 'data/product-codes.json',
+                 'location.replace("/p/" + id + ".html")', 'location.search'):
+        if need not in js:
+            rep.err(f"v26_search: app.js hook missing: {need}")
+    for need in ('id="qHero"', 'id="searchSuggestHero"', 'id="hp26Search"', 'aria-controls="searchSuggestHero"',
+                 'placeholder="상품명·브랜드 또는 상품번호(예: 042) 검색"', 'id="qsCoupaBlock"', 'id="qsCoupaLink"',
+                 'id="hp26More"', 'id="hp26MoreLink"', 'id="hp26MoreKw"'):
+        if need not in html:
+            rep.err(f"v26_search: index.html hook missing: {need}")
+    if html.count('placeholder="상품명·브랜드 또는 상품번호(예: 042) 검색"') < 2:
+        rep.err("v26_search: header #q and hero #qHero must share the same code-aware placeholder")
+    if "body.home-mode .site-head .search-row { display: none; }" not in css:
+        rep.err("v26_search: home-mode header search row must be hidden (single visible search bar)")
+    for need in (".ss-more {", ".ss-item.is-code", ".qs-coupa-link {", ".hp26-more-link {", ".hp26-suggest {"):
+        if need not in css:
+            rep.err(f"v26_search: app.css missing unified search style: {need}")
+
+    # 7) 정직한 가격 기록 기간 — price-history.json 실제 날짜 수와 7일/30일 버튼 일치
+    ph = builder.load_price_history(ROOT)
+    dates = sorted(ph.get("dates") or [])
+    n_days = len(dates)
+    days = n_days
+    if n_days >= 2:
+        from datetime import date as _date
+        d0 = _date.fromisoformat(dates[0])
+        d1 = _date.fromisoformat(dates[-1])
+        days = max(n_days, (d1 - d0).days + 1)
+    pc_m = re.search(r'<div class="pc-range" id="pcRange"[^>]*>(.*?)</div>\s*<p class="pc-collect" id="pcCollectNote">(.*?)</p>', html, re.S)
+    if not pc_m:
+        rep.err("v26_pchist: #pcRange/#pcCollectNote block missing")
+    else:
+        range_html, note_txt = pc_m.group(1), pc_m.group(2)
+        if days < 7:
+            if f"기록 전체 (현재 {days}일)" not in range_html or 'data-pc-range="0"' not in range_html:
+                rep.err("v26_pchist: when < 7 days, '기록 전체 (현재 N일)' must be the active range")
+            b7 = re.search(r'<button[^>]*data-pc-range="7"[^>]*>', range_html)
+            b30 = re.search(r'<button[^>]*data-pc-range="30"[^>]*>', range_html)
+            if not b7 or "disabled" not in b7.group(0) or not b30 or "disabled" not in b30.group(0):
+                rep.err("v26_pchist: when < 7 days, 7일/30일 buttons must be disabled (데이터 수집 중)")
+            if f"데이터 수집 중 (현재 {days}일 기록)" not in note_txt:
+                rep.err(f"v26_pchist: note must read '데이터 수집 중 (현재 {days}일 기록)' (got {note_txt!r})")
+        elif days < 30:
+            b30 = re.search(r'<button[^>]*data-pc-range="30"[^>]*>', range_html)
+            if not b30 or "disabled" not in b30.group(0):
+                rep.err("v26_pchist: when 7<=days<30, 30일 button must be disabled")
+            if f"현재 {days}일 기록" not in note_txt:
+                rep.err(f"v26_pchist: note must mention 현재 {days}일 기록")
+        if "pc-collect" not in css:
+            rep.err("v26_pchist: .pc-collect CSS missing")
+    if "if(!range || range <= 0) return pts;" not in js or "let pcRange = 0;" not in js:
+        rep.err("v26_pchist: app.js price chart must default to the real recorded range (0 = 전체 기록)")
+
+    # 8) 8단 홈 상세 — 섹션 4 AI 고지 · 섹션 5 카테고리 18 · 섹션 6 가이드 6 · 섹션 7 도구 2 · 섹션 8 브랜드
+    hv_m = re.search(r'<div class="home-view[^"]*" id="homeView">(.*?)</div>\s*\n\s*<!-- =+ ALL CANONICAL CARDS', html, re.S)
+    hv = hv_m.group(1) if hv_m else ""
+    if not hv:
+        rep.err("v26_home: #homeView block not found")
+    else:
+        if "현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)" not in hv:
+            rep.err("v26_home: AI recommendation section must carry the honest rule-based/AI notice")
+        cats_in_grid = re.findall(r'class="hp26-cat" type="button" data-goto-cat="([a-z]+)"', hv)
+        if len(cats_in_grid) != 18:
+            rep.err(f"v26_home: category grid must carry 18 cards (found {len(cats_in_grid)})")
+        guides = re.findall(r'class="hp26-guide" href="(/guide/[a-z0-9-]+\.html)"', hv)
+        if len(guides) != 6 or len(set(guides)) != 6:
+            rep.err(f"v26_home: guide section must link 6 distinct /guide/ pages (found {guides})")
+        if hv.count('data-open-calc') < 1 or hv.count('data-open-unitcalc') < 1:
+            rep.err("v26_home: calculator tool cards must open the electric/unit-price modals")
+        for need in ('href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
+                     '익명 운영', '일정액의 수수료를 제공받습니다', 'class="hp26-all-cta" href="/all/"'):
+            if need not in hv:
+                rep.err(f"v26_home: brand/about section missing: {need}")
+        if 'id="tryNowBtn"' not in hv or 'id="guideStartBtn"' not in hv:
+            rep.err("v26_home: #tryNowBtn (AI 추천 섹션) / #guideStartBtn (30초 안내) must live in #homeView")
+
+    # 9) 모바일 터치 ≥44px (v26 새 버튼) · PWA 캐시 v26
+    for need in (".hp26-search-btn {", "min-height: 52px", ".hp26-cat {", "min-height: 52px", ".qs-coupa-link {",
+                 "min-height: 48px", ".ss-more {", "min-height: 44px", ".hp26-top5 .v12-rank {",
+                 "@media (max-width: 720px)"):
+        if need not in css:
+            rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
+    sw = (ROOT / "sw.js").read_text(encoding="utf-8")
+    if "const CACHE_NAME = 'harupick-pwa-v26';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26")
+
+    rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
+           f"고정 상품번호 001~{products_n:03d} 893/893(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
+           "통합 검색(#qHero·#q → 하루픽 893종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26 · '직전 10분' 잔존 문구 0")
+
+
 def main() -> int:
 
 
@@ -3475,6 +3710,7 @@ def main() -> int:
     check_v25(rep, data)
     check_v252(rep, data)
     check_v255(rep, data)
+    check_v26(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

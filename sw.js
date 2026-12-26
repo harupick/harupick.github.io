@@ -3,10 +3,10 @@
  *       cache:'no-cache' 로 네트워크 최신본을 먼저 받고(브라우저 HTTP 캐시의 구 index.html 차단),
  *       성공한 응답만 캐시에 복사해 둔다. 네트워크가 끊겼을 때만 캐시 → 오프라인 안내 순으로 폴백한다.
  *       (구버전 캐시가 최신 페이지·상품 데이터를 가리는 일 0)
- * 캐시 키: harupick-pwa-v25.5 — 버전을 올리면 activate 단계에서 구버전 harupick-pwa-* 캐시 자동 삭제.
+ * 캐시 키: harupick-pwa-v26 — 버전을 올리면 activate 단계에서 구버전 harupick-pwa-* 캐시 자동 삭제.
  * 그 밖의 요청(이미지 · CDN 폰트 · 외부 도메인 등)은 가로채지 않고 브라우저 기본 처리에 맡긴다.
  */
-const CACHE_NAME = 'harupick-pwa-v25.5';
+const CACHE_NAME = 'harupick-pwa-v26';
 const PRECACHE_URLS = ['/', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
