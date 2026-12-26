@@ -4010,7 +4010,7 @@ def check_v268(rep: Report, data: dict):
             for need in (f'#{it["code"]}', builder.esc_text(it["short"]), f'{it["was"]:,}원', f'{it["now"]:,}원', f'{it["pctText"]}%'):
                 if need not in slides[i]:
                     rep.err(f"v268_bar: slide {i + 1} data missing: {need} ({it['id']})")
-    for need in ('<span class="hpd-badge">가격 인하</span>', f'>전체 {total}건 <span aria-hidden="true">→</span></button>',
+    for need in ('<span class="hpd-badge">가격 인하</span>', f'>{total}건 <span aria-hidden="true">→</span></button>',
                  'id="hpdPause"', 'id="hpdProg"'):
         if need not in bar_html:
             rep.err(f"v268_bar: missing shared element: {need}")

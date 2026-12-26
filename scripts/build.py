@@ -553,7 +553,7 @@ def render_drop_banner(data: dict, root: Path, hist: dict) -> str:
         '  <div class="hpd-track" id="hpdTrack">\n'
         + "".join(f"    {s}\n" for s in slides)
         + '  </div>\n'
-        f'  <button class="hpd-cta" type="button" data-drop-sheet>전체 {total}건 <span aria-hidden="true">→</span></button>\n'
+        f'  <button class="hpd-cta" type="button" data-drop-sheet>{total}건 <span aria-hidden="true">→</span></button>\n'
         '  <button class="hpd-pause" id="hpdPause" type="button" aria-label="자동 넘김 일시정지" aria-pressed="false">'
         '<svg class="hpd-pico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">'
         '<path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></button>\n'

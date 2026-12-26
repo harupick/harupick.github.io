@@ -5383,3 +5383,12 @@ html.font-lg .hero-slide .hq-hide::before{font-size:12.5px}
 .hero-cons,.hero-cons-rows{min-width:0!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important}
 .hero-cons .hd-con{display:block!important;white-space:normal!important;overflow:visible!important;word-break:keep-all!important;line-height:1.45!important}
 .hero-cons .hc-side{display:inline-flex!important;vertical-align:1px!important;margin-right:4px!important}
+
+/* v46: 홈 디테일 3종 — 카테고리 스크롤 페이드 · 다크모드 '3초 맞춤 픽 받기' 강조 */
+@media (max-width: 768px) {
+  .hp26-cat-strip { -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%); mask-image: linear-gradient(to right, #000 88%, transparent 100%); padding-right: 18px; }
+}
+html[data-theme="dark"] #heroPickBtn, #heroPickBtn.hp26-quickpick {
+  background: var(--accent, #1D4ED8); border-color: var(--accent, #1D4ED8); color: #FFFFFF;
+}
+html[data-theme="dark"] #heroPickBtn:hover, #heroPickBtn.hp26-quickpick:hover { filter: brightness(1.08); }

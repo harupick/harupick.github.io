@@ -6385,7 +6385,7 @@
             const sub = $(".drops-sub", sheet);
             if(sub) sub.innerHTML = '<b>' + esc(prevMd) + ' → ' + esc(curMd) + ' 비교</b> · 실제 인하 확인 <b>' + cappedRows.length + '종</b>';
             const cta = $(".hpd-cta", bar);
-            if(cta) cta.innerHTML = '전체 ' + cappedRows.length + '건 <span aria-hidden="true">→</span>';
+            if(cta) cta.innerHTML = cappedRows.length + '건 <span aria-hidden="true">→</span>';
             bar.setAttribute("aria-label", "가격 인하 공지 · " + prevMd + " → " + curMd + " 비교 " + cappedRows.length + "건");
             const hpdTrack = $("#hpdTrack", bar);
             if(hpdTrack){
