@@ -39,6 +39,7 @@ import math
 import re
 import sys
 import time
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -2519,7 +2520,7 @@ def hero_static_dots(n: int) -> str:
     for i in range(m):
         aria = "오늘의 맞대결 보기" if i == 0 else f"지난 맞대결 {i + 1} / {n} 보기"
         cur = ' aria-current="true"' if i == 0 else ""
-        out.append(f'      <button class="c-dot{" active" if i == 0 else ""}" type="button" role="tab" data-hero-go="{i}" aria-label="{aria}"{cur}></button>')
+        out.append(f'      <button class="c-dot{" active" if i == 0 else ""}" type="button" data-hero-go="{i}" aria-label="{aria}"{cur}></button>')
     if n > m:
         out.append(f'      <span class="hero-dots-more" aria-hidden="true">+{n - m}</span>')
     return "\n".join(out)
@@ -3266,6 +3267,258 @@ def compute_catalog_updates(data: dict, root: Path, changed_ids: set[str] | None
 # ---------------------------------------------------------------------------
 # main build / check
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# v26.9: 하위 정적 페이지(/p/·/all/·/guide/) 공통 화면 취향 부트스트랩
+#   홈(v26.2 화면 취향)의 hp_bg_theme · hp_accent · hp_font_scale(base/lg/xl)을
+#   v20-dark 블록(<!-- v20-dark:start --> … <!-- v20-dark:end -->) 자리에 주입한다.
+#   · p  패밀리: /p/*.html · /p/index.html · /all/index.html   (--canvas/--surface 토큰)
+#   · guide 패밀리: /guide/*.html                              (--bg/--card 토큰)
+#   · 기존 v20 다크 스타일 블록은 그대로 보존하고, 뒤에 팔레트 확장만 덧붙인다(멱등).
+# ---------------------------------------------------------------------------
+SUBPAGE_THEME_RE = re.compile(
+    r'<!-- v20-dark:start -->\s*(<script>.*?</script>)\s*(<style id="hp-dark-(?:sub|guide)">.*?</style>)\s*<!-- v20-dark:end -->',
+    re.S,
+)
+SUBPAGE_THEME_EXT_RE = re.compile(r'/\*hp-theme-ext:start\*/.*?/\*hp-theme-ext:end\*/', re.S)
+SUBPAGE_FONT_BLOCK_RE = re.compile(r'<!-- hp-subpage-font:start -->.*?<!-- hp-subpage-font:end -->\n?', re.S)
+
+SUBPAGE_BG_LIGHT = [
+    ("white",    "#FFFFFF", "#FFFFFF", "#F5F5F2", "#141414", "#333333", "#5F6368", "#6B7075", "#E6E6E2", "#D6D6D0"),
+    ("paper",    "#F6F3EE", "#FCFBF8", "#F0EBE2", "#1B1814", "#3B352D", "#5E574C", "#6C6558", "#E4DCD0", "#D2C6B6"),
+    ("ivory",    "#FAF7EF", "#FFFEFA", "#F3EFE4", "#1C1913", "#3C372C", "#605A4B", "#6E6857", "#E8E1D2", "#D8CEBB"),
+    ("sage",     "#F1F5F2", "#F9FBF9", "#E9F0EB", "#131A16", "#303C35", "#53635A", "#606F66", "#DCE5DF", "#C6D4CB"),
+    ("mint",     "#EEF7F3", "#F8FCFA", "#E3F1EA", "#111A16", "#2E3D36", "#50665B", "#5D7267", "#D5E7DE", "#BBD6C9"),
+    ("sky",      "#F0F5FB", "#F9FBFE", "#E6EEF8", "#10161F", "#2C3847", "#4E607A", "#5A6C86", "#D8E2EF", "#BCCEE4"),
+    ("blue",     "#F0F5FB", "#F9FBFE", "#E6EEF8", "#10161F", "#2C3847", "#4E607A", "#5A6C86", "#D8E2EF", "#BCCEE4"),
+    ("lavender", "#F4F2FA", "#FBFAFE", "#ECE9F6", "#17141F", "#342F45", "#59547A", "#655F86", "#DFDAEF", "#C9C1E2"),
+    ("peach",    "#FDF3EE", "#FFFBF9", "#F9EAE2", "#1F1713", "#3E322B", "#66564D", "#74645A", "#F0DDD3", "#E2C5B5"),
+    ("sand",     "#F5F0E6", "#FCFAF4", "#EFE8D8", "#1B1811", "#3A3529", "#5D5747", "#6A6452", "#E3D9C4", "#D1C3A6"),
+    ("xmas",     "#F2F7F3", "#FCFDFB", "#EAF2EC", "#131A16", "#303C35", "#53635A", "#606F66", "#DCE6DE", "#C6D5C9"),
+]
+SUBPAGE_BG_DARK = [
+    ("midnight", "#0E0E10", "#161618", "#1E1E22", "#2A2A30", "#3A3A42", "#F5F5F7", "#D6D6DC", "#A1A1AA", "#9B9BA6"),
+    ("charcoal", "#161616", "#1F1F1F", "#282828", "#333333", "#474747", "#F2F2F2", "#D4D4D4", "#A6A6A6", "#9E9E9E"),
+    ("espresso", "#14100C", "#1E1813", "#29211A", "#362C22", "#4A3C2F", "#F5EFE6", "#DED4C6", "#B3A594", "#AB9D8C"),
+    ("navy",     "#0B1120", "#121A2C", "#1A2438", "#25324A", "#354664", "#EEF3FB", "#D3DDEC", "#9AAAC4", "#94A4BE"),
+    ("forest",   "#0D1512", "#14201B", "#1C2B24", "#29392F", "#3A5044", "#EEF6F1", "#D2E2D8", "#9CB3A5", "#95AC9E"),
+]
+# (id, accent, accent-ink, accent-soft, accent-solid, accent-text, accent-on)
+SUBPAGE_AC_LIGHT = [
+    ("deepblue",   "#1E40AF", "#1A3693", "#E8EDFB", "#1E40AF", "#1A3693", "#FFFFFF"),
+    ("ink",        "#141414", "#1F1F1F", "#F2F2F0", "#141414", "#1F1F1F", "#FFFFFF"),
+    ("forest",     "#15803D", "#14532D", "#E8F5EC", "#166534", "#14532D", "#FFFFFF"),
+    ("coral",      "#E2554A", "#B03128", "#FDECEB", "#BE3A30", "#B03128", "#FFFFFF"),
+    ("burgundy",   "#9B1C31", "#7A1F2E", "#FBEBEE", "#8A1A2B", "#7A1F2E", "#FFFFFF"),
+    ("cobalt",     "#2457D6", "#1C44AA", "#EBF0FC", "#2457D6", "#1C44AA", "#FFFFFF"),
+    ("amber",      "#B45309", "#8A3F07", "#FBEFE2", "#B45309", "#8A3F07", "#FFFFFF"),
+    ("plum",       "#7343D6", "#5A32A8", "#F2ECFC", "#6B3CC9", "#5A32A8", "#FFFFFF"),
+    ("teal",       "#0F766E", "#0E5F66", "#E6F5F4", "#0F766E", "#0E5F66", "#FFFFFF"),
+    ("rose",       "#D6336C", "#A6264F", "#FDECF2", "#BE2B5E", "#A6264F", "#FFFFFF"),
+    ("slate",      "#475569", "#334155", "#EEF2F6", "#3B4A5E", "#334155", "#FFFFFF"),
+    ("olive",      "#65731F", "#4D5A14", "#F1F4E3", "#55621A", "#4D5A14", "#FFFFFF"),
+    ("indigo",     "#4338CA", "#3538A8", "#EEEDFD", "#4338CA", "#3538A8", "#FFFFFF"),
+    ("terracotta", "#C2502A", "#9A4520", "#FCEEE7", "#A8451F", "#9A4520", "#FFFFFF"),
+    ("emerald",    "#15805A", "#0F6446", "#E6F4EE", "#15805A", "#0F6446", "#FFFFFF"),
+    ("xmas",       "#B4232E", "#8E1A24", "#FBECEC", "#B4232E", "#9E1E28", "#FFFFFF"),
+    ("seollal",    "#8C1D2F", "#6E1624", "#F8EEE6", "#8C1D2F", "#7A1A29", "#FFFFFF"),
+    ("spring",     "#D94F6A", "#B0334D", "#FDEFF1", "#BC3550", "#B8334E", "#FFFFFF"),
+    ("summer",     "#2457D6", "#1C44AA", "#EBF0FC", "#2457D6", "#1C44AA", "#FFFFFF"),
+    ("autumn",     "#B45309", "#8A3F07", "#FBEFE2", "#B45309", "#8A3F07", "#FFFFFF"),
+]
+SUBPAGE_AC_DARK = [
+    ("deepblue",   "#93B4FF", "#BFD2FF", "rgba(30,64,175,.32)",  "#2F5BD0", "#93B4FF", "#FFFFFF"),
+    ("ink",        "#F2F2F4", "#FFFFFF", "rgba(255,255,255,.12)", "#E4E4E7", "#F2F2F4", "#141414"),
+    ("forest",     "#6FD3A3", "#9BE6C1", "rgba(22,163,74,.24)",  "#1E7A4B", "#6FD3A3", "#FFFFFF"),
+    ("coral",      "#FF8E82", "#FFB4AB", "rgba(226,85,74,.24)",  "#C24A40", "#FF8E82", "#FFFFFF"),
+    ("burgundy",   "#F08A9B", "#FFB3C0", "rgba(155,28,49,.36)",  "#9E2438", "#F08A9B", "#FFFFFF"),
+    ("cobalt",     "#7FA8FF", "#A9C4FF", "rgba(36,87,214,.30)",  "#2F5BD0", "#7FA8FF", "#FFFFFF"),
+    ("amber",      "#F2B35C", "#FFD08F", "rgba(180,83,9,.30)",   "#9A5A10", "#F2B35C", "#FFFFFF"),
+    ("plum",       "#C39BFF", "#D9BFFF", "rgba(115,67,214,.32)", "#6B3CC9", "#C39BFF", "#FFFFFF"),
+    ("teal",       "#4FD1D9", "#8FE6EB", "rgba(15,118,110,.32)", "#11736C", "#4FD1D9", "#FFFFFF"),
+    ("rose",       "#FF8FB0", "#FFB7CC", "rgba(214,51,108,.26)", "#B62E60", "#FF8FB0", "#FFFFFF"),
+    ("slate",      "#A5B4C8", "#C4D0DF", "rgba(71,85,105,.38)",  "#52647C", "#A5B4C8", "#FFFFFF"),
+    ("olive",      "#B5C46A", "#CFDC8E", "rgba(101,115,31,.34)", "#5C6A1C", "#B5C46A", "#FFFFFF"),
+    ("indigo",     "#9AA5FF", "#BFC7FF", "rgba(67,56,202,.34)",  "#4338CA", "#9AA5FF", "#FFFFFF"),
+    ("terracotta", "#F09A6B", "#FFB78F", "rgba(194,80,42,.30)",  "#A8451F", "#F09A6B", "#FFFFFF"),
+    ("emerald",    "#4FD1A0", "#8FE3C0", "rgba(21,128,90,.28)",  "#15805A", "#4FD1A0", "#FFFFFF"),
+    ("xmas",       "#FF8A8A", "#FFB3B3", "rgba(180,35,46,.26)",  "#B4232E", "#FF8A8A", "#FFFFFF"),
+    ("seollal",    "#E89AA6", "#F5C2CA", "rgba(140,29,47,.30)",  "#8C1D2F", "#E89AA6", "#FFFFFF"),
+    ("spring",     "#FF8FA3", "#FFB7C3", "rgba(217,79,106,.24)", "#BC3550", "#FF8FA3", "#FFFFFF"),
+    ("summer",     "#7AA2FF", "#A9C1FF", "rgba(36,87,214,.28)",  "#2457D6", "#7AA2FF", "#FFFFFF"),
+    ("autumn",     "#F0A85A", "#FFC98F", "rgba(180,83,9,.26)",   "#B45309", "#F0A85A", "#FFFFFF"),
+]
+
+SUBPAGE_THEME_SCRIPT = (
+    '<script>(function(){try{var de=document.documentElement,L=localStorage;'
+    'var BG=["white","paper","ivory","sage","mint","sky","lavender","peach","sand","midnight","charcoal","espresso","navy","forest","xmas"];'
+    'var AC=["deepblue","ink","forest","coral","burgundy","cobalt","amber","plum","teal","rose","slate","olive","indigo","terracotta","emerald","xmas","seollal","spring","summer","autumn"];'
+    'var DARK={midnight:1,charcoal:1,espresso:1,navy:1,forest:1},BA={dark:"charcoal",blue:"sky"},AA={black:"ink",royal:"cobalt",violet:"plum"};'
+    'var k=new Date(Date.now()+9*3600*1000),y=k.getUTCFullYear(),m=k.getUTCMonth()+1,d=k.getUTCDate();'
+    'var HOL=[[2026,216,218,"seollal"],[2026,924,926,"chuseok"],[2027,206,209,"seollal"],[2027,914,916,"chuseok"],[2028,125,127,"seollal"],[2028,1002,1004,"chuseok"]];'
+    'var season=(m===12&&d===25)?"xmas":(m===1&&d===1)?"newyear":null;'
+    'if(!season){for(var hi=0;hi<HOL.length;hi++){var hh=HOL[hi];if(hh[0]===y&&(m*100+d)>=hh[1]&&(m*100+d)<=hh[2]){season=hh[3];break;}}}'
+    'if(!season)season=(m===12||m<=2)?"winter":(m<=5)?"spring":(m<=8)?"summer":"autumn";'
+    'var SB={xmas:"xmas",newyear:"ivory",seollal:"paper",chuseok:"paper",winter:"white",spring:"white",summer:"sky",autumn:"paper"};'
+    'var SA={xmas:"xmas",newyear:"deepblue",seollal:"seollal",chuseok:"terracotta",winter:"deepblue",spring:"spring",summer:"summer",autumn:"autumn"};'
+    'var legacyDark=localStorage.getItem("hp_theme")==="dark";'
+    'var bgRaw=L.getItem("hp_bg_theme");if(bgRaw===null||bgRaw==="")bgRaw=legacyDark?"midnight":"auto";'
+    'var acRaw=L.getItem("hp_accent")||"auto";'
+    'var bgPref=BA[bgRaw]||bgRaw;if(bgPref!=="auto"&&BG.indexOf(bgPref)<0)bgPref="white";'
+    'var bg=bgPref==="auto"?SB[season]:bgPref;'
+    'var acPref=AA[acRaw]||acRaw;var ac=acPref==="auto"?SA[season]:acPref;if(AC.indexOf(ac)<0)ac="deepblue";'
+    'var dark=!!DARK[bg];'
+    'if(dark)de.setAttribute("data-theme","dark");else de.setAttribute("data-theme","light");'
+    'de.setAttribute("data-bg-theme",bg);de.setAttribute("data-accent",ac);de.setAttribute("data-season",season);'
+    'var fs=L.getItem("hp_font_scale")||"base";if(fs==="normal")fs="base";if(["base","lg","xl"].indexOf(fs)<0)fs="base";'
+    'if(fs==="lg"||fs==="xl")de.classList.add("font-lg");if(fs==="xl")de.classList.add("font-xl");'
+    'de.setAttribute("data-font-scale",fs);'
+    'var f=function(){var tm=document.querySelector(\'meta[name=theme-color]\');if(tm)tm.setAttribute("content",dark?"#0E0E10":"#141414");};'
+    'if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();'
+    '}catch(e){}})();</script>'
+)
+
+
+def _subpage_theme_ext_css(family: str) -> str:
+    out = ["/*hp-theme-ext:start*/"]
+    if family == "guide":
+        for cid, bg, card, _ss, ink, _ink2, sub, _mut, line, _line2 in SUBPAGE_BG_LIGHT:
+            out.append(f'html[data-bg-theme="{cid}"]{{--bg:{bg};--card:{card};--line:{line};--ink:{ink};--sub:{sub};}}')
+        for cid, bg, card, ss, line, line2, ink, ink2, sub, _mut in SUBPAGE_BG_DARK:
+            out.append(f'html[data-theme="dark"][data-bg-theme="{cid}"]{{--bg:{bg};--card:{card};--line:{line};--ink:{ink};--sub:{sub};}}')
+        for cid, ac, _ai, soft, solid, _at, _on in SUBPAGE_AC_LIGHT:
+            out.append(f'html[data-theme="light"][data-accent="{cid}"]{{--accent:{solid};--accent-soft:{soft};}}')
+        for cid, ac, _ai, soft, _solid, _at, _on in SUBPAGE_AC_DARK:
+            out.append(f'html[data-theme="dark"][data-accent="{cid}"]{{--accent:{ac};--accent-soft:{soft};}}')
+        out.append('html[data-theme="light"][data-bg-theme] body{background:var(--bg);color:var(--ink);}')
+        out.append('html[data-theme="light"][data-bg-theme] .guide-list a,html[data-theme="light"][data-bg-theme] .support,'
+                   'html[data-theme="light"][data-bg-theme] footer .disclosure,html[data-theme="light"][data-bg-theme] .card,'
+                   'html[data-theme="light"][data-bg-theme] .toc a,html[data-theme="light"][data-bg-theme] .table-wrap,'
+                   'html[data-theme="light"][data-bg-theme] .calcbox,html[data-theme="light"][data-bg-theme] .related a,'
+                   'html[data-theme="light"][data-bg-theme] .btn.ghost{background:var(--card);}')
+    else:
+        for cid, canvas, surface, ss, ink, ink2, sub, mut, line, line2 in SUBPAGE_BG_LIGHT:
+            out.append(f'html[data-theme="light"][data-bg-theme="{cid}"]{{--canvas:{canvas};--surface:{surface};--surface-soft:{ss};'
+                       f'--ink:{ink};--ink-2:{ink2};--sub:{sub};--muted:{mut};--line:{line};--line-strong:{line2};}}')
+        for cid, canvas, surface, ss, line, line2, ink, ink2, sub, mut in SUBPAGE_BG_DARK:
+            out.append(f'html[data-theme="dark"][data-bg-theme="{cid}"]{{--canvas:{canvas};--surface:{surface};--surface-soft:{ss};'
+                       f'--line:{line};--line-strong:{line2};--ink:{ink};--ink-2:{ink2};--sub:{sub};--muted:{mut};}}')
+        for cid, ac, ai, soft, solid, at, on in SUBPAGE_AC_LIGHT:
+            out.append(f'html[data-theme="light"][data-accent="{cid}"]{{--accent:{ac};--accent-ink:{ai};--accent-soft:{soft};'
+                       f'--accent-solid:{solid};--accent-text:{at};--accent-on:{on};}}')
+        for cid, ac, ai, soft, solid, at, on in SUBPAGE_AC_DARK:
+            out.append(f'html[data-theme="dark"][data-accent="{cid}"]{{--accent:{ac};--accent-ink:{ai};--accent-soft:{soft};'
+                       f'--accent-solid:{solid};--accent-text:{at};--accent-on:{on};}}')
+        out.append('html[data-theme="light"][data-bg-theme]{background:var(--canvas);}')
+        out.append('html[data-theme="light"][data-bg-theme] body{background:var(--canvas);color:var(--ink);}')
+        out.append('html[data-theme="light"][data-bg-theme] .site-head{background:var(--surface);}')
+        out.append('html[data-theme="light"][data-bg-theme] .btn:not(.primary),html[data-theme="light"][data-bg-theme] .vcard,'
+                   'html[data-theme="light"][data-bg-theme] .cmp-card,html[data-theme="light"][data-bg-theme] .alt-card,'
+                   'html[data-theme="light"][data-bg-theme] .store-btn,html[data-theme="light"][data-bg-theme] .disclosure,'
+                   'html[data-theme="light"][data-bg-theme] .controls,html[data-theme="light"][data-bg-theme] .list-view,'
+                   'html[data-theme="light"][data-bg-theme] .ccard,html[data-theme="light"][data-bg-theme] .tg-strip,'
+                   'html[data-theme="light"][data-bg-theme] .search-input,html[data-theme="light"][data-bg-theme] .reset-btn,'
+                   'html[data-theme="light"][data-bg-theme] .view-toggle,html[data-theme="light"][data-bg-theme] .chip-toggle,'
+                   'html[data-theme="light"][data-bg-theme] .state-msg,html[data-theme="light"][data-bg-theme] .empty-msg,'
+                   'html[data-theme="light"][data-bg-theme] .mini,html[data-theme="light"][data-bg-theme] .to-top,'
+                   'html[data-theme="light"][data-bg-theme] .media .pill-rev{background:var(--surface);}')
+        out.append('html[data-theme="light"][data-bg-theme] .top-disclosure{background:var(--surface-soft);}')
+    out.append("/*hp-theme-ext:end*/")
+    return "".join(out)
+
+
+def _subpage_main_css(src: str) -> str:
+    blocks = re.findall(r'<style([^>]*)>(.*?)</style>', src, re.S)
+    return "\n".join(body for attrs, body in blocks
+                     if "hp-dark-" not in attrs and "hp-subpage-font" not in attrs)
+
+
+def _scale_font_rules(css: str, prefix: str, factor: float, floor: float) -> str:
+    def one(selector: str, body: str):
+        if not selector or selector.startswith("@"):
+            return ""
+        if re.search(r"(^|,)\s*(html|:root|body)\b", selector):
+            return ""
+        fm = re.search(r"font-size\s*:\s*([^;}]+)", body)
+        if not fm or "px" not in fm.group(1):
+            return ""
+        val = fm.group(1)
+        nv = re.sub(
+            r"(\d+(?:\.\d+)?)px",
+            lambda m: ("%.1f" % max(floor, round(float(m.group(1)) * factor * 2) / 2)).rstrip("0").rstrip(".") + "px",
+            val,
+        )
+        if nv == val:
+            return ""
+        return ", ".join(prefix + " " + p.strip() for p in selector.split(",") if p.strip()) + "{font-size:" + nv.strip() + "}"
+
+    def flat(text: str) -> str:
+        return "".join(one(m.group(1).strip(), m.group(2)) for m in re.finditer(r"([^{}]+)\{([^{}]*)\}", text))
+
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    media = []
+
+    def mrepl(m):
+        inner = flat(m.group(2))
+        if inner:
+            media.append(re.sub(r"\s+", " ", m.group(1).strip()) + "{" + inner + "}")
+        return ""
+
+    head = re.sub(r"(@media[^{]+)\{((?:[^{}]|\{[^{}]*\})*)\}", mrepl, css)
+    return flat(head) + "".join(media)
+
+
+@lru_cache(maxsize=16)
+def _subpage_font_css_cached(main_css: str) -> str:
+    lg = _scale_font_rules(main_css, "html.font-lg", 1.15, 12.0)
+    xl = _scale_font_rules(main_css, "html.font-xl", 1.30, 14.0)
+    return (
+        "html.font-lg body{font-size:17.5px;line-height:1.6}"
+        "html.font-xl body{font-size:19.5px;line-height:1.62}"
+        + lg + xl
+        + "html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}"
+    )
+
+
+def apply_subpage_theme(src: str, family: str) -> str:
+    """하위 정적 페이지 <head>의 v20-dark 블록을 화면 취향(배경·포인트·글자 크기) 부트스트랩으로 교체(멱등).
+    기존 다크 스타일 규칙은 base 로 보존하고 hp-theme-ext 확장만 덧붙인다."""
+    m = SUBPAGE_THEME_RE.search(src)
+    if not m:
+        return src
+    style = SUBPAGE_THEME_EXT_RE.sub("", m.group(2))
+    ext = _subpage_theme_ext_css(family)
+    style = style.replace("</style>", ext + "</style>", 1)
+    new_block = "<!-- v20-dark:start -->\n" + SUBPAGE_THEME_SCRIPT + "\n" + style + "\n<!-- v20-dark:end -->"
+    src = src[:m.start()] + new_block + src[m.end():]
+    # 글자 크기(lg/xl) 자동 확대 블록 — 페이지 자체 <style>(다크/테마 블록 제외)의 px 글자 크기를 배율 확대
+    src = SUBPAGE_FONT_BLOCK_RE.sub("", src)
+    main_css = _subpage_main_css(src)
+    font_css = _subpage_font_css_cached(main_css) if main_css else ""
+    if font_css and "</head>" in src:
+        block = ("<!-- hp-subpage-font:start -->\n<style id=\"hp-subpage-font\">\n"
+                 + font_css + "\n</style>\n<!-- hp-subpage-font:end -->\n")
+        src = src.replace("</head>", block + "</head>", 1)
+    return src
+
+
+def subpage_theme_targets(root: Path) -> list[tuple[Path, str]]:
+    out = [(root / "all" / "index.html", "p"), (root / "p" / "index.html", "p"),
+           (root / "guide" / "index.html", "guide")]
+    out += [(f, "p") for f in sorted((root / "p").glob("*.html")) if f.name != "index.html"]
+    out += [(f, "guide") for f in sorted((root / "guide").glob("*.html")) if f.name != "index.html"]
+    return [(f, fam) for f, fam in out if f.is_file()]
+
+
+def compute_subpage_theme_updates(root: Path) -> dict[Path, str]:
+    updates: dict[Path, str] = {}
+    for f, fam in subpage_theme_targets(root):
+        src = f.read_text(encoding="utf-8")
+        new = apply_subpage_theme(src, fam)
+        if new != src:
+            updates[f] = new
+    return updates
+
+
 def count_guide_detail_links(texts) -> int:
     return sum(len(DETAIL_LINK_RE.findall(t)) for t in texts)
 
@@ -3335,6 +3588,11 @@ def build(root: Path = ROOT, check: bool = False) -> int:
                 f.unlink()
             except OSError:
                 pass
+    # v26.9: 하위 정적 페이지 공통 화면 취향 부트스트랩(배경·포인트·글자 크기) — 위 갱신 결과를 읽어 멱등 주입
+    for f, new in compute_subpage_theme_updates(root).items():
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
 
     counts = compute_counts(data)
     detail = detail_ids(root, data)
@@ -3489,6 +3747,10 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     extra_updates = compute_extra_page_updates(data, root)
     for f, new in extra_updates.items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+    # v26.9: 하위 정적 페이지 공통 화면 취향 부트스트랩 — 테마/글자 크기 규칙 변경도 증분 빌드마다 반영
+    for f, new in compute_subpage_theme_updates(root).items():
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
 

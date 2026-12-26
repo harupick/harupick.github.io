@@ -694,8 +694,8 @@
         const d = dots.children[k];
         const on = k === idx;
         d.classList.toggle("active", on);
-        if(on){ d.setAttribute("aria-current", "true"); d.setAttribute("aria-selected", "true"); }
-        else { d.removeAttribute("aria-current"); d.removeAttribute("aria-selected"); }
+        if(on){ d.setAttribute("aria-current", "true"); }
+        else { d.removeAttribute("aria-current"); }
       }
     }
     const heroEl = $("#heroSection");
@@ -764,7 +764,7 @@
     const dots = $("#heroDots");
     if(dots){
       const dotMax = Math.min(order.length, 7);
-      dots.innerHTML = order.slice(0, dotMax).map((p, i) => '<button class="c-dot' + (i === keepIdx ? ' active' : '') + '" type="button" role="tab" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '지난 맞대결 ' + (i + 1) + ' / ' + order.length + ' 보기') + '"' + (i === keepIdx ? ' aria-current="true" aria-selected="true"' : '') + '></button>').join("")
+      dots.innerHTML = order.slice(0, dotMax).map((p, i) => '<button class="c-dot' + (i === keepIdx ? ' active' : '') + '" type="button" data-hero-go="' + i + '" aria-label="' + (i === 0 ? '오늘의 맞대결 보기' : '지난 맞대결 ' + (i + 1) + ' / ' + order.length + ' 보기') + '"' + (i === keepIdx ? ' aria-current="true"' : '') + '></button>').join("")
         + (order.length > dotMax ? '<span class="hero-dots-more" aria-hidden="true">+' + (order.length - dotMax) + '</span>' : '');
     }
     const pair = order[0] || null;
@@ -1640,13 +1640,32 @@
   }
 
   /* ---------- Modals ---------- */
+  /* v26.9 접근성: 열린 모달 외 배경은 inert, Tab/Shift+Tab은 맨 위 모달 안에서 순환 */
+  const FOCUSABLE_SEL = 'a[href],area[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),iframe,object,embed,[contenteditable],[tabindex]:not([tabindex="-1"])';
+  const MODAL_SKIP_TAGS = { SCRIPT: 1, STYLE: 1, LINK: 1, META: 1, TEMPLATE: 1, NOSCRIPT: 1 };
+  function modalFocusables(m){
+    return $$(FOCUSABLE_SEL, m).filter(el => !el.hasAttribute("disabled") && !el.hidden && el.getClientRects().length > 0);
+  }
+  function syncModalBackground(){
+    const opens = $$(".modal.open");
+    const top = opens.length ? opens[opens.length - 1] : null;
+    $$("body > *").forEach(el => {
+      if(MODAL_SKIP_TAGS[el.tagName] || el.id === "toast") return;   /* 스크립트·토스트(role=status)는 제외 */
+      if(el.classList.contains("modal")){
+        if(el === top){ el.removeAttribute("inert"); el.setAttribute("aria-hidden", "false"); }
+        else { el.setAttribute("inert", ""); el.setAttribute("aria-hidden", "true"); }
+      } else if(top){ el.setAttribute("inert", ""); }
+      else { el.removeAttribute("inert"); }
+    });
+  }
   function openModal(m){
     lastFocus = document.activeElement;
     m.classList.add("open");
     m.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
+    syncModalBackground();
     if(typeof updateLastViewedBar === "function") updateLastViewedBar();
-    const c = m.querySelector(".modal-close");
+    const c = m.querySelector(".modal-close") || modalFocusables(m)[0];
     if(c) setTimeout(() => { try { c.focus(); } catch(e){} }, 40);
   }
   function closeModal(m){
@@ -1675,9 +1694,12 @@
     if(m === compareModal){ compareOpen = false; compareHeroMode = false; clearCmpParam(); }
     if(m === detailModal){ const wasId = currentDetailId; currentDetailId = null; clearProductHash(wasId); }
     if(m === searchSheet || m === menuModal || m === catSheet) updateBottomNav();
-    if(!document.querySelector(".modal.open")) document.body.classList.remove("modal-open");
+    const stillOpen = $$(".modal.open");
+    if(!stillOpen.length) document.body.classList.remove("modal-open");
+    syncModalBackground();
     if(typeof updateLastViewedBar === "function") updateLastViewedBar();
-    if(lastFocus && lastFocus.focus){ try { lastFocus.focus(); } catch(e){} }
+    if(!stillOpen.length && lastFocus && lastFocus.focus){ try { lastFocus.focus(); } catch(e){} }
+    else if(stillOpen.length){ const tc = stillOpen[stillOpen.length - 1].querySelector(".modal-close"); if(tc){ try { tc.focus(); } catch(e){} } }
   }
   function openMenu(){
     if(!menuModal) return;
@@ -2271,6 +2293,10 @@
       if(it.href){ row.setAttribute("href", it.href); }
       else { row.setAttribute("type", "button"); row.dataset.open = it.id; }
       row.className = "ss-item" + (codeHit && idx === 0 ? " is-code" : "");
+      row.id = container.id + "-opt-" + idx;
+      row.setAttribute("role", "option");
+      row.setAttribute("aria-selected", "false");
+      row.tabIndex = -1;
       const img = document.createElement("img");
       img.className = "ss-thumb";
       img.src = it.img; img.alt = ""; img.width = 44; img.height = 44; img.loading = "lazy";
@@ -2304,6 +2330,10 @@
       if(!kwTxt) return null;
       const more = document.createElement("a");
       more.className = "ss-more" + (primary ? " is-primary" : "");
+      more.id = container.id + "-more";
+      more.setAttribute("role", "option");
+      more.setAttribute("aria-selected", "false");
+      more.tabIndex = -1;
       more.href = coupangSearchUrl(kwTxt);
       more.target = "_blank";
       more.rel = "sponsored noopener noreferrer";
@@ -2317,6 +2347,7 @@
       const mFirst = moreNode(true);
       if(mFirst) frag.appendChild(mFirst);
       const empty = document.createElement("div"); empty.className = "ss-empty";
+      empty.setAttribute("role", "option"); empty.setAttribute("aria-disabled", "true");
       empty.textContent = code ? ("#" + code + " 상품번호를 찾지 못했어요 · Enter로 전체 검색") : "일치하는 상품이 없어요 · 검색 시트에서 쿠팡 바로 찾기와 비슷한 상품을 확인하세요";
       frag.appendChild(empty);
     } else {
@@ -2730,22 +2761,37 @@
   q.addEventListener("keydown", e => {
     if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); const kw = (q.value || "").trim(); if(kw) hpTrk("search", { search_term: kw, location: "home_search" }); applyFilter(); return; }
     if(e.key === "ArrowDown" && searchSuggest && !searchSuggest.hidden){
-      const first = searchSuggest.querySelector(".ss-item");
+      const first = searchSuggest.querySelector(".ss-item, .ss-more");
       if(first){ e.preventDefault(); first.focus(); }
     }
   });
-  if(searchSuggest) searchSuggest.addEventListener("keydown", e => {
-    if(e.key === "Escape"){ e.preventDefault(); closeSuggest(); q.focus(); return; }
-    if(e.key === "ArrowDown" || e.key === "ArrowUp"){
-      const items = $$(".ss-item", searchSuggest);
-      if(!items.length) return;
-      e.preventDefault();
-      const i = items.indexOf(document.activeElement);
-      const next = e.key === "ArrowDown" ? i + 1 : i - 1;
-      if(next < 0) q.focus();
-      else if(next < items.length) items[next].focus();
-    }
-  });
+  /* v26.9 접근성: 검색 제안 listbox 키보드 탐색 — 헤더(#q) · 히어로(#qHero) 공용 (더 찾아보기 링크까지 순환) */
+  function ssRows(container){ return $$(".ss-item, .ss-more", container); }
+  function bindSuggestKeys(container, input, closeFn){
+    if(!container) return;
+    container.addEventListener("keydown", e => {
+      if(e.key === "Escape"){ e.preventDefault(); closeFn(); if(input) input.focus(); return; }
+      if(e.key === "ArrowDown" || e.key === "ArrowUp"){
+        const items = ssRows(container);
+        if(!items.length) return;
+        e.preventDefault();
+        const i = items.indexOf(document.activeElement);
+        const next = e.key === "ArrowDown" ? i + 1 : i - 1;
+        if(next < 0 || next >= items.length){ if(input) input.focus(); }
+        else items[next].focus();
+      }
+    });
+    container.addEventListener("focusin", e => {
+      const row = e.target && e.target.closest ? e.target.closest(".ss-item, .ss-more") : null;
+      if(!row) return;
+      ssRows(container).forEach(r => r.setAttribute("aria-selected", r === row ? "true" : "false"));
+    });
+    container.addEventListener("focusout", () => {
+      ssRows(container).forEach(r => r.setAttribute("aria-selected", "false"));
+    });
+  }
+  bindSuggestKeys(searchSuggest, q, closeSuggest);
+  bindSuggestKeys(searchSuggestHero, qHero, closeHeroSuggest);
   /* ---------- v26: 홈 히어로 통합 검색창(#qHero) — 헤더 #q 와 같은 검색 파이프라인 + 상품번호 즉시 검색 ---------- */
   function submitHeroSearch(){
     if(!qHero) return;
@@ -2769,7 +2815,7 @@
       if(e.key === "Enter"){ e.preventDefault(); submitHeroSearch(); return; }
       if(e.key === "Escape"){ e.preventDefault(); closeHeroSuggest(); return; }
       if(e.key === "ArrowDown" && searchSuggestHero && !searchSuggestHero.hidden){
-        const first = searchSuggestHero.querySelector(".ss-item");
+        const first = searchSuggestHero.querySelector(".ss-item, .ss-more");
         if(first){ e.preventDefault(); first.focus(); }
       }
     });
@@ -2949,8 +2995,21 @@
   document.addEventListener("keydown", e => {
     if(e.key === "Escape"){
       if(searchSuggest && !searchSuggest.hidden){ closeSuggest(); return; }
+      if(searchSuggestHero && !searchSuggestHero.hidden){ closeHeroSuggest(); return; }
       const open = $$(".modal.open");
       if(open.length) closeModal(open[open.length - 1]);
+      return;
+    }
+    if(e.key === "Tab"){
+      const open = $$(".modal.open");
+      if(!open.length) return;
+      const m = open[open.length - 1];
+      const f = modalFocusables(m);
+      if(!f.length){ e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1], a = document.activeElement;
+      if(!m.contains(a)){ e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+      else if(e.shiftKey && a === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && a === last){ e.preventDefault(); first.focus(); }
     }
   });
 
@@ -4497,16 +4556,16 @@
     const body = $("#sfsBody", smartFilterSheet);
     if(!body) return;
     body.innerHTML =
-      '<section class="sfs-panel" data-sfs-panel="cat" role="tabpanel" aria-labelledby="sfsTabCat">'
+      '<section class="sfs-panel" data-sfs-panel="cat" id="sfsPanelCat" role="tabpanel" aria-labelledby="sfsTabCat" tabindex="0">'
       + '<p class="sfs-hint">하나만 고르면 그 카테고리만, <b>전체</b>면 모든 카테고리에서 찾아요.</p>'
       + '<div class="sfs-grid sfs-grid-cat" id="sfsCatGrid" role="group" aria-label="카테고리 선택"></div></section>'
-      + '<section class="sfs-panel" data-sfs-panel="pro" role="tabpanel" aria-labelledby="sfsTabPro" hidden>'
+      + '<section class="sfs-panel" data-sfs-panel="pro" id="sfsPanelPro" role="tabpanel" aria-labelledby="sfsTabPro" tabindex="0" hidden>'
       + '<div class="sfs-sec"><div class="sfs-sechead"><h3>원하는 장점 <small>여러 개 선택</small></h3><span class="sfs-secnote" id="sfsProNote"></span></div>'
       + '<div class="sfs-grid" id="sfsProGrid" role="group" aria-label="원하는 장점"></div></div>'
       + '<div class="sfs-sec"><div class="sfs-sechead"><h3>싫은 건 빼기 <small>제외 필터</small></h3><span class="sfs-secnote">고르면 그 단점이 있는 상품을 빼요</span></div>'
       + '<div class="sfs-grid" id="sfsExclGrid" role="group" aria-label="싫은 건 빼기"></div></div>'
       + '</section>'
-      + '<section class="sfs-panel" data-sfs-panel="price" role="tabpanel" aria-labelledby="sfsTabPrice" hidden>'
+      + '<section class="sfs-panel" data-sfs-panel="price" id="sfsPanelPrice" role="tabpanel" aria-labelledby="sfsTabPrice" tabindex="0" hidden>'
       + '<div class="sfs-sec"><div class="sfs-sechead"><h3>가격대</h3><span class="sfs-secnote">하나만 골라요</span></div>'
       + '<div class="sfs-grid sfs-grid-3" id="sfsPriceGrid" role="group" aria-label="가격대"></div></div>'
       + '<div class="sfs-sec"><div class="sfs-sechead"><h3>혜택·신뢰 <small>여러 개 선택</small></h3><span class="sfs-secnote">원하는 것만 켜요</span></div>'
@@ -4706,6 +4765,23 @@
   }
   function initSmartFilter(){
     if(!smartFilterSheet) return;
+    /* v26.9 접근성: WAI-ARIA 탭 키보드 순환(←/→/Home/End) — 비활성 탭 tabindex=-1이라 키보드로 도달 가능하게 */
+    const sfsTablist = $(".sfs-tabs", smartFilterSheet);
+    if(sfsTablist) sfsTablist.addEventListener("keydown", e => {
+      const cur = e.target.closest("[data-sfs-tab]");
+      if(!cur) return;
+      const tabs = $$("[data-sfs-tab]", sfsTablist);
+      const i = tabs.indexOf(cur);
+      let n = -1;
+      if(e.key === "ArrowRight") n = (i + 1) % tabs.length;
+      else if(e.key === "ArrowLeft") n = (i - 1 + tabs.length) % tabs.length;
+      else if(e.key === "Home") n = 0;
+      else if(e.key === "End") n = tabs.length - 1;
+      if(n < 0) return;
+      e.preventDefault();
+      sfsSetTab(tabs[n].getAttribute("data-sfs-tab"));
+      tabs[n].focus();
+    });
     smartFilterSheet.addEventListener("click", e => {
       const tab = e.target.closest("[data-sfs-tab]");
       if(tab){ sfsSetTab(tab.getAttribute("data-sfs-tab")); return; }
