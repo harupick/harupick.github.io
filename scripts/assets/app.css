@@ -5393,8 +5393,9 @@ html.font-lg .qs-item-pro { font-size: 13px; }
   border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: 10px;
   font-size: 13px; line-height: 1.55; font-weight: 600; color: var(--ink-2);
 }
-.dm-fit .dm-pill.rec { background: var(--green); color: #FFFFFF; border: 1px solid var(--green); }
-html[data-theme="dark"] .dm-fit .dm-pill.rec { background: var(--green); color: #0E0E10; border-color: var(--green); }
+/* v26.7: 상세 모달 '장점 · 이런 분께 추천' — .dm-pill{background:transparent!important} 와 겹쳐 흰 글씨가 연민트 배경에 묻히던 버그 교정(대비 ≥ 7:1) */
+.dm-fit .dm-pill.rec { background: transparent; color: #14532D; border: 0; }
+html[data-theme="dark"] .dm-fit .dm-pill.rec { background: transparent; color: #A7F3D0; border: 0; }
 html[data-theme="dark"] .dm-fit { background: var(--green-soft); background: color-mix(in srgb, var(--green) 15%, var(--surface)); border-color: var(--line); border-left-color: var(--green); color: var(--ink-2); }
 .dm-con { background: var(--surface-soft); border: 1px solid var(--line); border-left: 3px solid var(--line-strong); border-radius: 10px; color: var(--sub); font-weight: 500; }
 .dm-con-line + .dm-con-line { border-top: 1px dashed var(--line-strong); }
@@ -5974,3 +5975,38 @@ body.saved-mode .compare-bar{display:none!important}
 @media (max-width:768px){.last-viewed-bar{bottom:calc(var(--mbn-total) + 10px)}}
 body.has-compare .last-viewed-bar{bottom:calc(16px + env(safe-area-inset-bottom) + 68px)}
 @media (max-width:768px){body.has-compare .last-viewed-bar{bottom:calc(var(--mbn-total) + 76px)}}
+
+/* ==========================================================================
+   v26.7 — 오늘의 맞대결 1초 퀴즈(#matchQuizBox) · 연속 기록 · 도전장 공유
+   · 액션 버튼 바로 아래 초슬림 1박스: 질문 + A/B 큰 터치(44px) → 누르면 정답·차이 1줄 + 연속 배지 + 공유
+   ========================================================================== */
+.hqz{width:100%;max-width:470px;margin-top:2px;padding:7px 9px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 8px;border-radius:12px;background:var(--canvas);border:1px solid var(--line);color:var(--ink);font-size:12.5px;line-height:1.35}
+.hqz-q{margin:0;min-width:0;font-weight:800;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+.hqz-opts{display:flex;gap:6px}
+.hqz-opt{min-width:48px;min-height:44px;padding:0 14px;border:1px solid var(--ink);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;font-size:15px;font-weight:800;letter-spacing:0;cursor:pointer;transition:background .15s,color .15s,border-color .15s,transform .1s}
+.hqz-opt:hover{background:var(--ink);color:var(--surface)}
+.hqz-opt:active{transform:scale(.96)}
+.hqz-opt:focus-visible{outline:2px solid var(--accent-solid);outline-offset:2px}
+.hqz.is-answered .hqz-opt{cursor:default;background:var(--surface);color:var(--sub);border-color:var(--line-strong)}
+.hqz.is-answered .hqz-opt.is-right{background:#14532D;color:#FFFFFF;border-color:#14532D}
+.hqz.is-answered .hqz-opt.is-wrong{background:var(--surface);color:#9E3B3B;border-color:#9E3B3B}
+.hqz-res{grid-column:1 / -1;margin:0;font-size:12.5px;font-weight:800;letter-spacing:-.015em;line-height:1.4}
+.hqz-res.is-ok{color:#14532D}
+.hqz-res.is-no{color:#9E3B3B}
+.hqz-foot{grid-column:1 / -1;display:flex;align-items:center;justify-content:space-between;gap:6px 8px;flex-wrap:wrap}
+.hqz-streak{font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.015em}
+.hqz-share{flex:0 0 auto;min-height:44px;padding:0 13px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:#FFFFFF;font:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;white-space:nowrap}
+.hqz-share:hover{opacity:.9}
+.hqz-share:focus-visible{outline:2px solid var(--accent-solid);outline-offset:2px}
+html[data-theme="dark"] .hqz{background:var(--surface-soft);border-color:var(--line-strong)}
+html[data-theme="dark"] .hqz-opt{background:var(--surface-soft);color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="dark"] .hqz-opt:hover{background:var(--ink);color:#0E0E10;border-color:var(--ink)}
+html[data-theme="dark"] .hqz.is-answered .hqz-opt{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+html[data-theme="dark"] .hqz.is-answered .hqz-opt.is-right{background:#14532D;color:#FFFFFF;border-color:#14532D}
+html[data-theme="dark"] .hqz.is-answered .hqz-opt.is-wrong{background:var(--surface-soft);color:#FCA5A5;border-color:#FCA5A5}
+html[data-theme="dark"] .hqz-res.is-ok{color:#A7F3D0}
+html[data-theme="dark"] .hqz-res.is-no{color:#FCA5A5}
+html[data-theme="dark"] .hqz-share{color:#0E0E10}
+html.font-lg .hqz-q,html.font-lg .hqz-res,html.font-lg .hqz-streak,html.font-lg .hqz-share{font-size:14px}
+html.font-lg .hqz-opt{font-size:16px}
+@media (max-width:380px){.hqz{padding:6px 7px;gap:5px 6px}.hqz-opt{min-width:44px;padding:0 10px}}

@@ -396,7 +396,7 @@ def price_trends(hist: dict) -> dict:
         day = history.get(d)
         if isinstance(day, dict):
             ids.update(day.keys())
-    for pid in ids:
+    for pid in sorted(ids):   # v26.7: set 순서(PYTHONHASHSEED) 비결정 → 정렬해 build --check IN SYNC 보장
         series = []
         for d in dates:
             day = history.get(d)
@@ -1450,6 +1450,91 @@ def hero_unit_short(unit_text) -> str:
     return re.sub(r"\s+", " ", m.group(1)).replace("약 ", "").strip()
 
 
+# ---------------------------------------------------------------------------
+# v26.7 — 오늘의 맞대결 1초 퀴즈: 단위당(불가 시 총액) 승자 자동 계산
+# ---------------------------------------------------------------------------
+HERO_QUIZ_UNIT_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*(kg|g|ml|L|m|cm|GB|MB|TB|개입|회분|매|개|세트|켤레|장|정|롤|캡슐|봉|포|대|입)\s*당(?:\s*약)?\s*([\d,]+(?:\.\d+)?)\s*원"
+)
+_HERO_QUIZ_DIM = {
+    "g": ("mass", 1.0), "kg": ("mass", 1000.0),
+    "ml": ("vol", 1.0), "L": ("vol", 1000.0),
+    "m": ("len", 1.0), "cm": ("len", 0.01),
+    "GB": ("data", 1.0), "MB": ("data", 0.001), "TB": ("data", 1000.0),
+}
+_HERO_QUIZ_BASIS_UP = {
+    "mass": ((1000.0, "kg"), (1.0, "g")),
+    "vol": ((1000.0, "L"), (1.0, "ml")),
+    "len": ((1.0, "m"),),
+    "data": ((1000.0, "TB"), (1.0, "GB")),
+}
+
+
+def _hero_quiz_parse(text):
+    m = HERO_QUIZ_UNIT_RE.search(str(text or ""))
+    if not m:
+        return None
+    qty, unit, price = float(m.group(1)), m.group(2), float(m.group(3).replace(",", ""))
+    if qty <= 0 or price <= 0:
+        return None
+    dim, mult = _HERO_QUIZ_DIM.get(unit, ("cnt:" + unit, 1.0))
+    base_qty = qty * mult
+    return {"unit": unit, "dim": dim, "base_qty": base_qty, "per": price / base_qty}
+
+
+def _hero_quiz_basis(dim: str, unit: str, base_qty: float) -> str:
+    if dim in _HERO_QUIZ_BASIS_UP:
+        for div, u in _HERO_QUIZ_BASIS_UP[dim]:
+            if base_qty >= div:
+                return f"{base_qty / div:g}{u}"
+    return f"{base_qty:g}{unit}"
+
+
+def hero_quiz(a: dict, b: dict) -> list:
+    """v26.7 1초 퀴즈 정답 데이터 — [mode, winner, basis, diff, lowTot]
+
+    · 두 상품의 단위가격(unitPrice)을 같은 차원(질량·부피·길이·데이터·같은 개수 단위)으로
+      환산해 단위당 더 저렴한 쪽을 자동 계산한다(mode 'u').
+    · 단위 비교가 불가하거나 단위당 값이 사실상 같으면 총액(price) 기준 승자(mode 't').
+    · lowTot = 총액이 더 낮은 쪽(정답이 단위당 승자와 다를 때 '겉가격은 낮아도' 문구용).
+    """
+    pa, pb = a.get("price"), b.get("price")
+    pa_i = pa if isinstance(pa, int) and pa > 0 else None
+    pb_i = pb if isinstance(pb, int) and pb > 0 else None
+    ua, ub = _hero_quiz_parse(a.get("unitPrice")), _hero_quiz_parse(b.get("unitPrice"))
+    if ua and ub and ua["dim"] == ub["dim"]:
+        basis_qty = max(ua["base_qty"], ub["base_qty"])
+        diff = round(abs(ua["per"] - ub["per"]) * basis_qty)
+        if diff >= 1:
+            winner = "A" if ua["per"] < ub["per"] else "B"
+            basis = _hero_quiz_basis(ua["dim"], ua["unit"], basis_qty)
+            low_tot = ""
+            if pa_i is not None and pb_i is not None and pa_i != pb_i:
+                low_tot = "A" if pa_i < pb_i else "B"
+            return ["u", winner, basis, int(diff), low_tot]
+    if pa_i is None or pb_i is None or pa_i == pb_i:
+        return ["t", "=", "", 0, ""]
+    winner = "A" if pa_i < pb_i else "B"
+    return ["t", winner, "", int(abs(pa_i - pb_i)), winner]
+
+
+def hero_quiz_html(pair: dict) -> str:
+    """v26.7 — 오늘의 맞대결 액션 버튼 바로 아래 초슬림 1박스(정적 슬라이드). JS heroQuizHtml 과 동일 구조."""
+    q = pair.get("quiz") or ["t", "=", "", 0, ""]
+    qs = "|".join(str(x) for x in q)
+    qtext = "이 둘 중 단위당 실제로 더 싼 쪽은?" if q[0] == "u" else "이 둘 중 총액이 더 싼 쪽은?"
+    la, lb = esc_attr(pair.get("shortA") or ""), esc_attr(pair.get("shortB") or "")
+    return (
+        f'            <div class="hqz" id="matchQuizBox" data-q="{esc_attr(qs)}" role="group" aria-label="오늘의 가성비 퀴즈">'
+        f'<p class="hqz-q">{qtext}</p>'
+        f'<div class="hqz-opts"><button class="hqz-opt" type="button" data-hqz="A" aria-label="A {la} 고르기">A</button>'
+        f'<button class="hqz-opt" type="button" data-hqz="B" aria-label="B {lb} 고르기">B</button></div>'
+        f'<p class="hqz-res" role="status" aria-live="polite" hidden></p>'
+        f'<div class="hqz-foot" hidden><span class="hqz-streak"></span><button class="hqz-share" type="button">친구한테 도전장 보내기</button></div>'
+        f'</div>'
+    )
+
+
 def hero_spec_token_ok(tok: str) -> bool:
     """v25.2: 핵심 강점에는 단가·모델코드(ZL-23AF·K560)·색상·개수만 있는 토큰을 뺀다."""
     if not tok:
@@ -2147,6 +2232,7 @@ def hero_pool(data: dict) -> list[dict]:
             "conA": hero_con_text(a),
             "conB": hero_con_text(b),
             "verdict": hero_verdict(a, b),
+            "quiz": hero_quiz(a, b),
         })
     # v25.3: 풀 회전 제거 — 오늘의 쌍은 호출부에서 pool[dayNum % n] 로 고른다.
     #        (회전 + dayNum % n 이중 적용 시 매일 같은 old[0] 쌍만 나오던 버그 수정)
@@ -2243,6 +2329,7 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         f'              <button class="btn hero-save-all" type="button" data-hero-save="{esc_attr(cmp_val)}">둘 다 찜하기</button>',
         f'              <button class="btn" type="button" data-hero-cmp="{esc_attr(cmp_val)}" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
         '            </div>',
+        hero_quiz_html(pair),
         '          </div>',
         '          <div class="hero-media hero-vs" role="group" aria-label="A와 B 상품 사진 나란히 비교">',
         '            <div class="hero-vs-pane hero-vs-a">',
@@ -2412,7 +2499,8 @@ def render_hero_blocks(html: str, data: dict) -> str:
     info = kst_today()
     n = len(pool)
     # v26: 히어로 데이터 경량화 — 화면·검증에서 쓰지 않는 'lead' 필드는 payload 에서 뺀다
-    pairs_out = [{k: v for k, v in pr.items() if k not in ("lead", "kind")} for pr in pool]
+    # v26.7: 런타임 미사용 'key'(70쌍 ≈5.4KB) 제거 + 퀴즈 정답 배열 'quiz'(≈2KB) 추가 → index.html 250KB 예산 유지
+    pairs_out = [{k: v for k, v in pr.items() if k not in ("lead", "kind", "key")} for pr in pool]
     payload = {"date": info["iso"], "dayNum": info["dayNum"], "count": n, "pairs": pairs_out}
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     if "<!-- BUILD:HERO_DATA_START -->" in html:

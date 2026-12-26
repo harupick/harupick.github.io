@@ -2215,7 +2215,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.6", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.7", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2237,7 +2237,7 @@ def check_pwa(rep: Report):
             rep.err(f"pwa: index.html <head> missing: {need}")
     if idx.count('<meta name="theme-color"') != 1:
         rep.err(f"pwa: index.html must carry exactly one theme-color meta (found {idx.count('<meta name=\"theme-color\"')})")
-    for need in ("navigator.serviceWorker.register('/sw.js')",
+    for need in ("navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' })", "controllerchange", "reg.update()",
                  '"beforeinstallprompt"', "display-mode: standalone",
                  'id="menuInstallBtn"', 'id="menuInstallLi"', 'data-menu-install',
                  '>앱으로 설치하기</span>', "공유 → 홈 화면에 추가", "appinstalled", "userChoice"):
@@ -2252,7 +2252,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.6 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.7 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -3422,7 +3422,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.6", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.7", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3816,8 +3816,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.6';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.6")
+    if "const CACHE_NAME = 'harupick-pwa-v26.7';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.7")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3911,7 +3911,46 @@ def check_v26(rep: Report, data: dict):
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.6 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.7 · '직전 10분' 잔존 문구 0")
+
+
+def check_v267(rep: Report):
+    """v26.7 — 오늘의 맞대결 1초 퀴즈(#matchQuizBox) · 연속 기록(hp_quiz_streak) · 도전장 공유 · SW 즉시 갱신 · 상세 장점 라벨 대비."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    css, js = _index_assets_cached()
+    m = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', idx, re.S)
+    hp = json.loads(m.group(1).replace("\\u003c", "<")) if m else {}
+    pool = hp.get("pairs") or []
+    if not pool or any(not (isinstance(p.get("quiz"), list) and len(p["quiz"]) == 5
+                           and p["quiz"][0] in ("u", "t") and p["quiz"][1] in ("A", "B", "=")) for p in pool):
+        rep.err("v267_quiz: every hero pair must carry quiz [mode,winner,basis,diff,lowTot]")
+    else:
+        tq = pool[hp["dayNum"] % len(pool)]["quiz"]
+        want_q = "|".join(str(x) for x in tq)
+        sm = re.search(r'<article class="hero-slide is-today".*?</article>', idx, re.S)
+        if not sm or ('class="hqz" id="matchQuizBox" data-q="' + want_q + '"') not in sm.group(0):
+            rep.err(f"v267_quiz: static today slide #matchQuizBox data-q must be {want_q}")
+    for need in ('data-hqz="A"', 'data-hqz="B"', 'class="hqz-q"', 'class="hqz-share"', '친구한테 도전장 보내기', 'aria-live="polite"'):
+        if need not in idx:
+            rep.err(f"v267_quiz: index.html missing: {need}")
+    for need in ('hp_quiz_streak', 'hp_quiz_today', 'https://harupick.github.io/#heroSection',
+                 '일 연속 절약 감각 체크', '이 둘 중 단위당 실제로 더 싼 쪽은?', '친구한테 도전장 보내기',
+                 'heroQuizHtml', 'quizLanding'):
+        if need not in js:
+            rep.err(f"v267_quiz: app.js missing: {need}")
+    if "heroQuizHtml(pair)" not in js:
+        rep.err("v267_quiz: JS heroSlideMarkup must append heroQuizHtml(pair) below hero-btns")
+    for need in ('.hqz{', '.hqz-opt{', '.hqz-share{', '.hqz-streak{', '.hqz-res.is-ok{',
+                 '.dm-fit .dm-pill.rec { background: transparent; color: #14532D; border: 0; }',
+                 'html[data-theme="dark"] .dm-fit .dm-pill.rec { background: transparent; color: #A7F3D0; border: 0; }'):
+        if need not in css:
+            rep.err(f"v267_quiz: app.css missing: {need}")
+    for need in ('updateViaCache: \'none\'', 'controllerchange', 'reg.update()', 'hp_sw_reload',
+                 'navigator.serviceWorker.register(\'/sw.js\', { updateViaCache: \'none\' })'):
+        if need not in idx:
+            rep.err(f"v267_sw: index.html SW 즉시 갱신 훅 missing: {need}")
+    rep.ok("v26.7: 오늘의 맞대결 1초 퀴즈(#matchQuizBox: 단위당/총액 승자 자동 · hp_quiz_streak 연속 기록 · 도전장 공유 #heroSection 착지) · "
+           "상세 모달 장점 라벨 대비(#14532D/#A7F3D0 ≥7:1) · SW updateViaCache none + reg.update() + controllerchange 1회 리로드")
 
 
 def main() -> int:
@@ -3952,6 +3991,7 @@ def main() -> int:
     check_v252(rep, data)
     check_v255(rep, data)
     check_v26(rep, data)
+    check_v267(rep)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

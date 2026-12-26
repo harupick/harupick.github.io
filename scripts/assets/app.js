@@ -666,7 +666,9 @@
       + heroBuyHtml(b, 'B 가격 확인 →')
       + '<button class="btn hero-save-all" type="button" data-hero-save="' + esc(cmpVal) + '">둘 다 찜하기</button>'
       + '<button class="btn" type="button" data-hero-cmp="' + esc(cmpVal) + '" aria-label="오늘의 맞대결 비교표 열기">비교표</button>'
-      + '</div></div>'
+      + '</div>'
+      + heroQuizHtml(pair)
+      + '</div>'
       + '<div class="hero-media hero-vs" role="group" aria-label="A와 B 상품 사진 나란히 비교">'
       + '<div class="hero-vs-pane hero-vs-a">'
       + '<div class="hero-vs-img"><img src="' + esc(ia ? ia.getAttribute("src") : "") + '" alt="' + esc(ia ? ia.alt : "") + '"' + (isToday ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') + '></div>'
@@ -703,6 +705,7 @@
       const slide = track && track.children[idx];
       if(slide && slide.dataset.heroPair) heroEl.setAttribute("data-hero-pair", slide.dataset.heroPair);
     }
+    heroQuizSyncId();
   }
   function heroScrollTo(i, smooth){
     const track = $("#heroTrack");
@@ -771,6 +774,7 @@
     heroEl.setAttribute("data-hero-date", info.iso);
     heroActiveIdx = 0;
     heroScrollTo(0, false);
+    quizRestoreAll();
     return pair;
   }
   function heroExpand(){
@@ -804,9 +808,11 @@
       if(e.key === "ArrowRight"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx + 1, true); heroAutoKick(); }
       else if(e.key === "ArrowLeft"){ e.preventDefault(); heroExpand(); heroScrollTo(heroActiveIdx - 1, true); heroAutoKick(); }
     });
-    /* 스와이프 시작 시 66장 확장(사용자 입력 직후 레이아웃 변화는 CLS 집계 제외) */
-    track.addEventListener("pointerdown", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
-    track.addEventListener("touchstart", () => { if(!heroExpanded) heroExpand(); }, { passive: true });
+    /* 스와이프 시작 시 66장 확장(사용자 입력 직후 레이아웃 변화는 CLS 집계 제외)
+       v26.7: 퀴즈 박스(#matchQuizBox) A/B·공유 터치는 확장(재렌더)으로 클릭이 유실되지 않게 제외 */
+    const notQuiz = e => !!(e.target && e.target.closest && e.target.closest(".hqz"));
+    track.addEventListener("pointerdown", (e) => { if(!heroExpanded && !notQuiz(e)) heroExpand(); }, { passive: true });
+    track.addEventListener("touchstart", (e) => { if(!heroExpanded && !notQuiz(e)) heroExpand(); }, { passive: true });
     /* 히어로가 화면 위로 완전히 지나가면(스크롤 후) 조용히 66장 확장 — 보이는 영역 레이아웃 변화 0 */
     const heroSec = $("#heroSection");
     if(heroSec){
@@ -909,6 +915,134 @@
     }
   })();
   window.hpHero = { pairs: HERO_PAIRS, available: () => HERO_PAIRS.filter(heroPairOk), render: renderHero, expand: heroExpand, expanded: () => heroExpanded, pairForDay: d => HERO_PAIRS[((d % HERO_PAIRS.length) + HERO_PAIRS.length) % HERO_PAIRS.length], goTo: heroScrollTo, todayIdx: () => heroTodayIdx, activeIdx: () => heroActiveIdx };
+
+  /* ---------- v26.7: 오늘의 맞대결 1초 퀴즈 — 단위당/총액 승자 · 연속 기록 · 도전장 공유 ----------
+     · 로그인 0 · 가짜 %/포인트 0 — 모든 정답은 build.py hero_quiz()가 단위가격/총액 실데이터로 계산해 slide data-q 에 싣는다.
+     · data-q = "mode|winner|basis|diff|lowTot" (u=단위당, t=총액 · winner '=' 은 동점) */
+  const QUIZ_STREAK_KEY = "hp_quiz_streak";
+  const QUIZ_TODAY_KEY = "hp_quiz_today";
+  const QUIZ_SHARE_URL = "https://harupick.github.io/#heroSection";
+  function heroQuizHtml(pair){
+    const q = Array.isArray(pair.quiz) ? pair.quiz : [];
+    const qtext = q[0] === "u" ? "이 둘 중 단위당 실제로 더 싼 쪽은?" : "이 둘 중 총액이 더 싼 쪽은?";
+    return '<div class="hqz" data-q="' + esc(q.join("|")) + '" role="group" aria-label="오늘의 가성비 퀴즈">'
+      + '<p class="hqz-q">' + qtext + '</p>'
+      + '<div class="hqz-opts"><button class="hqz-opt" type="button" data-hqz="A" aria-label="A ' + esc(pair.shortA || "") + ' 고르기">A</button>'
+      + '<button class="hqz-opt" type="button" data-hqz="B" aria-label="B ' + esc(pair.shortB || "") + ' 고르기">B</button></div>'
+      + '<p class="hqz-res" role="status" aria-live="polite" hidden></p>'
+      + '<div class="hqz-foot" hidden><span class="hqz-streak"></span><button class="hqz-share" type="button">친구한테 도전장 보내기</button></div>'
+      + '</div>';
+  }
+  function quizRead(k){ try { return JSON.parse(store.get(k) || "null"); } catch(e){ return null; } }
+  function quizDayNum(iso){ const p = String(iso || "").split("-").map(Number); return (p.length === 3 && p[0] && p[1] && p[2]) ? Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000) : null; }
+  function quizStreakFor(iso){
+    const st = quizRead(QUIZ_STREAK_KEY);
+    const prev = (st && typeof st.n === "number" && st.n > 0) ? Math.floor(st.n) : 0;
+    if(st && st.last === iso && prev > 0) return prev;    /* 같은 날 재참여 → 유지 */
+    const d0 = st ? quizDayNum(st.last) : null, d1 = quizDayNum(iso);
+    return (d0 !== null && d1 !== null && d1 - d0 === 1) ? prev + 1 : 1;
+  }
+  function quizVerdict(q, pick){
+    const mode = q[0], winner = (q[1] === "A" || q[1] === "B") ? q[1] : "", basis = q[2] || "", diff = Math.max(0, Number(q[3]) || 0), lowTot = q[4] || "";
+    if(!winner) return { ok: true, text: "\uD83C\uDF89 정답! 두 상품 가격이 같아요" };
+    const ok = pick === winner;
+    const tail = (mode === "u" ? basis + "당 " : "총액 기준 ") + commaNum(diff) + "원 더 저렴해요";
+    if(ok) return { ok: true, text: "\uD83C\uDF89 정답! " + winner + "가 " + tail };
+    const glued = (mode === "u" && lowTot && lowTot !== winner && pick === lowTot) ? "겉가격은 낮아도 " : "";
+    return { ok: false, text: "아쉬워요! " + glued + (mode === "u" ? "단위당 " : "") + winner + "가 " + tail };
+  }
+  function quizApply(box, pick, streakN, silent){
+    const q = String(box.dataset.q || "").split("|");
+    const v = quizVerdict(q, pick);
+    box.classList.add("is-answered");
+    box.dataset.pick = pick;
+    $$(".hqz-opt", box).forEach(b => {
+      const val = b.getAttribute("data-hqz");
+      b.disabled = true;
+      if(val === q[1]) b.classList.add("is-right");
+      if(val === pick){ b.classList.add("is-pick"); if(!v.ok) b.classList.add("is-wrong"); }
+    });
+    const res = $(".hqz-res", box);
+    if(res){ res.textContent = v.text; res.className = "hqz-res " + (v.ok ? "is-ok" : "is-no"); res.hidden = false; }
+    const foot = $(".hqz-foot", box); if(foot) foot.hidden = false;
+    const st = $(".hqz-streak", box); if(st) st.textContent = "\uD83D\uDD25 " + (streakN || 1) + "일 연속 절약 감각 체크";
+    if(!silent && window.hpTrack){ try { hpTrack("quiz_answer", { result: v.ok ? "correct" : "wrong" }); } catch(e){} }
+  }
+  function quizRestoreAll(){
+    const iso = kstToday().iso;
+    const rec = quizRead(QUIZ_TODAY_KEY), st = quizRead(QUIZ_STREAK_KEY);
+    const n = (st && typeof st.n === "number" && st.n > 0) ? Math.floor(st.n) : 0;
+    $$(".hqz").forEach(box => {
+      if(box.classList.contains("is-answered")) return;
+      const slide = box.closest(".hero-slide");
+      const pair = slide ? (slide.dataset.heroPair || "") : "";
+      if(rec && rec.date === iso && rec.pick && rec.pair && rec.pair === pair) quizApply(box, rec.pick, n || 1, true);
+    });
+    heroQuizSyncId();
+  }
+  function heroQuizSyncId(){
+    const boxes = $$("#heroTrack .hqz");
+    if(!boxes.length) return;
+    const trk = $("#heroTrack"), slide = trk ? trk.children[heroActiveIdx] : null;
+    const target = slide ? slide.querySelector(".hqz") : null;
+    boxes.forEach(b => { if(b.id === "matchQuizBox") b.removeAttribute("id"); });
+    if(target) target.id = "matchQuizBox";
+  }
+  function quizPick(btn){
+    const box = btn.closest(".hqz");
+    if(!box || box.classList.contains("is-answered")) return;
+    const pick = btn.getAttribute("data-hqz");
+    const today = kstToday();
+    const n = quizStreakFor(today.iso);
+    store.set(QUIZ_STREAK_KEY, JSON.stringify({ n: n, last: today.iso }));
+    const slide = box.closest(".hero-slide");
+    /* 오늘의 맞대결(첫 슬라이드)만 복원 기록 — 지난 맞대결을 눌러도 오늘의 정답 복원은 유지 */
+    if(slide && slide.classList.contains("is-today")){
+      store.set(QUIZ_TODAY_KEY, JSON.stringify({ date: today.iso, pair: slide.dataset.heroPair || "", pick: pick }));
+    }
+    quizApply(box, pick, n, false);
+  }
+  function quizShareText(box){
+    const q = String(box.dataset.q || "").split("|");
+    const st = quizRead(QUIZ_STREAK_KEY);
+    const n = (st && typeof st.n === "number" && st.n > 0) ? Math.floor(st.n) : 1;
+    const line = q[0] === "u" ? "A vs B 중 단위당 더 싼 쪽 맞혀 보세요!" : "A vs B 중 총액이 더 싼 쪽 맞혀 보세요!";
+    return "하루픽 오늘의 가성비 퀴즈 \u2705 (\uD83D\uDD25 " + n + "일 연속)\n" + line + "\n" + QUIZ_SHARE_URL;
+  }
+  function quizShare(btn){
+    const box = btn.closest(".hqz"); if(!box) return;
+    const text = quizShareText(box);
+    const done = ok => { showToast(ok ? "도전장 복사 완료! 친구한테 붙여넣어 보세요" : "도전장 문구를 복사하지 못했어요"); if(ok && window.hpTrack){ try { hpTrack("quiz_share", {}); } catch(e){} } };
+    if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(() => done(true), () => done(fallbackCopy(text)));
+      return;
+    }
+    done(fallbackCopy(text));
+  }
+  function quizLanding(smooth){
+    const box = $("#matchQuizBox") || $(".hqz");
+    if(!box) return false;
+    const go = () => { try { box.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "center" }); } catch(e){ try { box.scrollIntoView(); } catch(e2){} } };
+    requestAnimationFrame(() => { setTimeout(go, smooth ? 0 : 80); });
+    return true;
+  }
+  function initHeroQuiz(){
+    const sec = $("#heroSection");
+    if(!sec) return;
+    sec.addEventListener("click", (e) => {
+      const opt = e.target.closest ? e.target.closest(".hqz-opt") : null;
+      if(opt){ quizPick(opt); return; }
+      const share = e.target.closest ? e.target.closest(".hqz-share") : null;
+      if(share){ quizShare(share); }
+    });
+    quizRestoreAll();
+    /* 공유 링크 착지 — #heroSection 으로 들어오면 오늘의 맞대결 슬라이드·퀴즈가 바로 보이게 중앙 정렬 */
+    if(location.hash === "#heroSection" || location.hash === "#matchQuizBox"){
+      quizLanding(false);
+      window.addEventListener("load", () => quizLanding(false));
+    }
+  }
+  window.hpQuiz = { streakFor: quizStreakFor, verdict: quizVerdict, text: quizShareText, landing: quizLanding };
 
   /* ---------- v15.1: 카테고리 시트(#catSheet) — 상황 4칩 + 분야별 2열 타일 (실카운트 = DOM data-cat/data-sit 실시간 계산) ---------- */
   function countBySit(key){
@@ -2900,6 +3034,7 @@
   function onHashChange(){
     if(location.hash === "#calc"){ openCalcModal(); return; }   /* v25.5: /#calc → 전기세 계산기 */
     if(location.hash === "#search"){ focusHeroSearch(); return; }   /* v26.2: /#search → 검색창 포커스 */
+    if(location.hash === "#heroSection" || location.hash === "#matchQuizBox"){ quizLanding(true); return; }   /* v26.7: 공유 도전장 착지 */
     const ck = catFromHash();   /* v26.5: #cat-<key> / #cat=<key> 카테고리 해시 + 구 키 alias */
     if(ck){ if(CAT_NAME[ck]) gotoCategory(ck); return; }
     const id = productIdFromHash();
@@ -2912,6 +3047,7 @@
   function openFromHash(){
     if(location.hash === "#calc"){ openCalcModal(); return true; }   /* v25.5: /#calc → 전기세 계산기 */
     if(location.hash === "#search") return focusHeroSearch();   /* v26.2: /#search → 검색창 포커스 */
+    if(location.hash === "#heroSection" || location.hash === "#matchQuizBox") return quizLanding(false);   /* v26.7: 공유 도전장 착지 */
     const ck = catFromHash();   /* v26.5: #cat-<key> / #cat=<key> 카테고리 해시 + 구 키 alias */
     if(ck){ if(CAT_NAME[ck]){ gotoCategory(ck); return true; } }
     const id = productIdFromHash();
@@ -5465,6 +5601,7 @@
   applySort();
   applyFilter();
   renderHero();
+  initHeroQuiz();
   renderTimeChips();
   initV11Deal();
   setInterval(() => {
