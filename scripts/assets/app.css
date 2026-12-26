@@ -5597,3 +5597,8 @@ html[data-theme="dark"] .ccard, html[data-theme="dark"] .cat-tile, html[data-the
 .active-filters .af-chip, .chip-toggle[aria-pressed="true"] {
   border-radius: 999px !important;
 }
+
+/* v53: 종류별 보기 라벨·2열 그리드 정리 */
+#catSheet .cs-grid, .cat-grid { gap: 9px !important; }
+#catSheet .cs-item, .cat-tile { min-height: 54px !important; white-space: nowrap !important; }
+.hp26-cat-strip .hp26-cat, .hp26-cat-strip button, .hp26-cat-strip a { white-space: nowrap !important; }
