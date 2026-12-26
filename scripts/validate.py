@@ -864,7 +864,14 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"home_diet: #v12DealCard missing element: {need}")
 
         # ⑤-2 v26 8단 홈 — ① 히어로(브랜드·통합 검색) → ② TOP 5 → ③ 맞대결 → ④ AI 맞춤 추천 → ⑤ 카테고리 → ⑥ 구매 가이드 → ⑦ 계산 도구 → ⑧ 브랜드·제휴
-        v26_order = ['id="hp26Hero"', 'id="v12Top10"', 'id="heroSection"', 'id="hp26Ai"', 'id="hp26Cats"', 'id="hp26Guides"', 'id="hp26Tools"', 'id="hp26About"']
+        v26_order = ['id="hp26Hero"', 'id="v12Top10"', 'id="heroSection"', 'id="hp26Ai"', 'id="hp26Guides"', 'id="hp26Tools"', 'id="hp26About"']
+        # v26.1: 카테고리별 쇼핑 슬림 바 = 헤더(전체 메뉴 줄) 바로 아래·홈 밖(전역) 1곳으로 통합
+        _hdr_end = index_text.find('</header>')
+        _catbar = index_text.find('id="hp26Cats"')
+        if not (_hdr_end != -1 and _catbar > _hdr_end and _catbar < index_text.find('id="hp26Hero"')):
+            rep.err("v261_cats: category bar (#hp26Cats) must sit right after </header> and before the hero (single place)")
+        if index_text.count('id="hp26Cats"') != 1 or index_text.count('id="hp26CatGrid"') != 1:
+            rep.err("v261_cats: #hp26Cats / #hp26CatGrid must appear exactly once (old lower category section removed)")
         v26_pos = [hv_html.find(k) for k in v26_order]
         if any(x == -1 for x in v26_pos):
             rep.err(f"v26_home: 8 sections missing in #homeView: {[k for k, x in zip(v26_order, v26_pos) if x == -1]}")
@@ -872,8 +879,8 @@ def check_site(rep: Report, data: dict):
             rep.err("v26_home: 8 sections must appear in order 1→8")
         if 'class="v13-showcase"' in hv_html:
             rep.err("v26_home: legacy .v13-showcase 2-column wrapper must be replaced by the v26 8-section flow")
-        for need in ('.hp26-ai {', '.hp26-cat-grid {', '.hp26-guide-grid {', '.hp26-tool-grid {', '.hp26-about {',
-                     '.hp26-about-links {', '.hp26-all-cta {'):
+        for need in ('.hp26-ai {', '.hp26-catbar {', '.hp26-cat-strip {', '.hp26-guide-grid {', '.hp26-tool-grid {', '.hp26-about {',
+                     '.hp26-about-links {', '#hp26Cats .hp26-cat {'):
             if need not in index_text:
                 rep.err(f"v26_home: home section CSS hook missing: {need}")
         # v26 카피 — 슬로건·핵심 메시지·AI 규칙 기반 고지·가이드 6편·도구 2종·리틀리/고객센터
@@ -885,7 +892,7 @@ def check_site(rep: Report, data: dict):
                      'href="/guide/desk-setup-under-100k.html"', 'href="/guide/seollal-gifts-2027.html"',
                      'data-open-calc', 'data-open-unitcalc', '>전기세 계산기</h3>', '>1개 값 계산기</h3>',
                      'href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
-                     '익명 운영', 'class="hp26-all-cta" href="/all/"'):
+                     '익명 운영', 'class="hp26-cat hp26-cat-all" href="/all/"'):
             if need not in hv_html and need not in index_text:
                 rep.err(f"v26_home: required copy/hook missing: {need}")
 
@@ -902,9 +909,15 @@ def check_site(rep: Report, data: dict):
         if not re.search(r'<section class="v12-top10 v13-top10 hp26-top5" id="v12Top10" aria-label="오늘의 추천 상품 TOP 5">', hv_html):
             rep.err("home_diet: #v12Top10 (오늘의 추천 상품 TOP 5) section missing in #homeView")
         for need in ('<h2>오늘의 추천 상품 TOP 5</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
-                     '<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>',
-                     'class="v13-browse-link" href="./all/"', '>전체 상품 보러가기 <span aria-hidden="true">→</span></a>',
-                     f'<a class="v12-top10-more" href="/all/">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종 보기 →</a>'):
+                     '<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>'):
+            if need not in hv_html:
+                rep.err(f"home_diet: #v12Top10 missing hook: {need}")
+        # v26.1 dedupe: 홈 본문(/all/ CTA)은 카테고리 바의 '전체 893종 →' 1곳으로 통합 — 히어로 '전체 상품 보러가기'·TOP5 '전체 893종 보기' 제거
+        if 'v13-browse-link' in hv_html or 'class="v12-top10-more" href="/all/"' in hv_html or 'href="/all/"' in hv_html:
+            rep.err("v261_dedupe: #homeView must keep a single /all/ entry (category bar chip only) — hero browse link / TOP5 more link / old cats CTA must be removed")
+        for _gone in ('class="hp26-all-cta"', 'class="v12-chips"', 'id="v12Chips"'):
+            if _gone in hv_html:
+                rep.err(f"v261_dedupe: duplicated home block still present in #homeView: {_gone}")
             if need not in hv_html:
                 rep.err(f"home_diet: #v12Top10 missing hook: {need}")
         if '베스트 탭에서 크게 보기' in hv_html:
@@ -1612,7 +1625,7 @@ def check_site(rep: Report, data: dict):
             rep.err(f"top10_vt: v25.4 must remove old artificial-rotation hook: {gone}")
     for need in ('<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>',
                  '제휴처 연결 여부는 순위 점수에 반영하지 않습니다.',
-                 'class="v13-browse-link" href="./all/"', '>전체 상품 보러가기 ',
+                 'class="hp26-catbar" id="hp26Cats"', 'class="hp26-cat hp26-cat-all" href="/all/"',
                  '.v13-top10 .v12-rank-delta { display: none !important; }',
                  'const HOME_TOP_N = 5;', 'board.slice(0, HOME_TOP_N)', 'v12-rank-code', 'v12-rank-date', 'src.dataset.code'):
         if need not in index_text:
@@ -3643,18 +3656,20 @@ def check_v26(rep: Report, data: dict):
     else:
         if "현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)" not in hv:
             rep.err("v26_home: AI recommendation section must carry the honest rule-based/AI notice")
-        cats_in_grid = re.findall(r'class="hp26-cat" type="button" data-goto-cat="([a-z]+)"', hv)
-        if len(cats_in_grid) != 18:
-            rep.err(f"v26_home: category grid must carry 18 cards (found {len(cats_in_grid)})")
+        cats_in_grid = re.findall(r'class="hp26-cat" type="button" data-goto-cat="([a-z]+)"', html)
+        if len(cats_in_grid) != 18 or len(set(cats_in_grid)) != 18:
+            rep.err(f"v26_home: category bar must carry 18 unique categories (found {len(cats_in_grid)})")
         guides = re.findall(r'class="hp26-guide" href="(/guide/[a-z0-9-]+\.html)"', hv)
         if len(guides) != 6 or len(set(guides)) != 6:
             rep.err(f"v26_home: guide section must link 6 distinct /guide/ pages (found {guides})")
         if hv.count('data-open-calc') < 1 or hv.count('data-open-unitcalc') < 1:
             rep.err("v26_home: calculator tool cards must open the electric/unit-price modals")
-        for need in ('href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
-                     '익명 운영', '일정액의 수수료를 제공받습니다', 'class="hp26-all-cta" href="/all/"'):
+        for need in ('익명 운영', '일정액의 수수료를 제공받습니다'):
             if need not in hv:
                 rep.err(f"v26_home: brand/about section missing: {need}")
+        for need in ('href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"'):
+            if need not in html:
+                rep.err(f"v26_home: channel/contact link missing from page (footer): {need}")
         if 'id="tryNowBtn"' not in hv or 'id="guideStartBtn"' not in hv:
             rep.err("v26_home: #tryNowBtn (AI 추천 섹션) / #guideStartBtn (30초 안내) must live in #homeView")
 
@@ -3689,6 +3704,25 @@ def check_v26(rep: Report, data: dict):
     for need in ('const heroPick = $("#heroPickBtn");', 'if(heroPick) heroPick.addEventListener("click", openFinderTry);'):
         if need not in js:
             rep.err(f"v261_hotfix: #heroPickBtn must wire to openFinderTry() — missing: {need}")
+    # v26.1 추가: 3초 맞춤 픽 = 히어로 원탭 버튼 1곳 · 별도 AI 섹션은 홈에서 hidden (모달·로직·#tryNowBtn·전체 메뉴 진입점 보존)
+    if not re.search(r'<section class="hp26-ai" id="hp26Ai"[^>]*\bhidden\b', html):
+        rep.err("v261_dedupe: #hp26Ai (AI 맞춤 상품 추천) section must be hidden on home (hidden attr) — 3초 맞춤 픽 lives in the hero")
+    if 'id="tryNowBtn"' not in html or 'function openFinderTry(){' not in js or 'if(btn) btn.addEventListener("click", openFinderTry);' not in js:
+        rep.err("v261_dedupe: #tryNowBtn / openFinderTry must be preserved (hidden section + menu entry points)")
+    if 'data-menu-action="finder"' not in html and 'data-ob-action="finder"' not in html:
+        rep.err("v261_dedupe: 전체 메뉴 / 온보딩의 3초 맞춤 픽 진입점 must stay")
+    # v26.1: 카테고리 바 — 18개 카테고리 + 전체 칩 · 헤더 바로 아래 · 가로 스크롤 컨테이너 내부에서만 스크롤
+    for need in ('<nav class="hp26-catbar" id="hp26Cats" aria-labelledby="hp26CatsTitle">',
+                 '<div class="hp26-cat-strip" id="hp26CatGrid">',
+                 'class="hp26-cat hp26-cat-all" href="/all/"',
+                 '.hp26-catbar { position: relative; z-index: 30; background: var(--surface); border-bottom: 1px solid var(--line); }',
+                 '.hp26-cat-strip { display: flex; align-items: center; gap: 6px; overflow-x: auto;',
+                 '.hp26-cat-strip::-webkit-scrollbar { display: none; }',
+                 '#hp26Cats .hp26-cat {', 'html.font-lg #hp26Cats .hp26-cat-name { font-size: 14.5px; }'):
+        if need not in (html + "\n" + css):
+            rep.err(f"v261_cats: missing hook: {need}")
+    if html.count('data-goto-cat=') < 18:
+        rep.err("v261_cats: category bar buttons must keep data-goto-cat wiring (existing shelf/filter jump)")
 
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n:03d} 893/893(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
