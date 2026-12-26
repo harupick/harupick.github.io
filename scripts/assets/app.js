@@ -914,13 +914,43 @@
   const QUIZ_STREAK_KEY = "hp_quiz_streak";
   const QUIZ_TODAY_KEY = "hp_quiz_today";
   const QUIZ_SHARE_URL = "https://harupick.github.io/#heroSection";
+  function pickDiverseQuiz(pair){
+    const base = Array.isArray(pair.quiz) ? pair.quiz : ["t", "=", "", 0, ""];
+    const ca = cardById.get(pair.a), cb = cardById.get(pair.b);
+    const pa = ca ? numAttr(ca.dataset.price) : null;
+    const pb = cb ? numAttr(cb.dataset.price) : null;
+    const ra = ca ? numAttr(ca.dataset.reviews) : null;
+    const rb = cb ? numAttr(cb.dataset.reviews) : null;
+    const key = String(pair.a || "") + ":" + String(pair.b || "");
+    let h = 0; for(let i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
+    const slot = h % 4;
+    if(slot === 1 && ra && rb && ra !== rb){
+      return { q: ["r", ra > rb ? "A" : "B", "", Math.abs(ra - rb), ""], text: "사람들이 더 많이 써 본(리뷰 많은) 쪽은?", optA: "A", optB: "B" };
+    }
+    if(slot === 2 && pa && pb && pa !== pb){
+      return { q: ["x", pa > pb ? "A" : "B", "", Math.abs(pa - pb), ""], text: "반전 퀴즈! 둘 중 가격이 더 비싼 쪽은?", optA: "A", optB: "B" };
+    }
+    if(slot === 3 && pa && pb && Math.abs(pa - pb) >= 1000){
+      const diff = Math.abs(pa - pb);
+      const mid = diff < 5000 ? 3000 : diff < 15000 ? 10000 : 20000;
+      const win = diff > mid ? "B" : "A";
+      const midTxt = commaNum(mid) + "원";
+      return { q: ["p", win, midTxt, diff, ""], text: "둘의 가격 차이는 약 얼마일까요?", optA: midTxt + " 이하", optB: midTxt + " 초과" };
+    }
+    return {
+      q: base,
+      text: base[0] === "u" ? "이 둘 중 단위당 실제로 더 싼 쪽은?" : "이 둘 중 총액이 더 싼 쪽은?",
+      optA: "A",
+      optB: "B"
+    };
+  }
   function heroQuizHtml(pair){
-    const q = Array.isArray(pair.quiz) ? pair.quiz : [];
-    const qtext = q[0] === "u" ? "이 둘 중 단위당 실제로 더 싼 쪽은?" : "이 둘 중 총액이 더 싼 쪽은?";
+    const dq = pickDiverseQuiz(pair);
+    const q = dq.q;
     return '<div class="hqz" data-q="' + esc(q.join("|")) + '" role="group" aria-label="오늘의 가성비 퀴즈">'
-      + '<p class="hqz-q">' + qtext + '</p>'
-      + '<div class="hqz-opts"><button class="hqz-opt" type="button" data-hqz="A" aria-label="A ' + esc(pair.shortA || "") + ' 고르기">A</button>'
-      + '<button class="hqz-opt" type="button" data-hqz="B" aria-label="B ' + esc(pair.shortB || "") + ' 고르기">B</button></div>'
+      + '<p class="hqz-q">' + dq.text + '</p>'
+      + '<div class="hqz-opts"><button class="hqz-opt" type="button" data-hqz="A" aria-label="' + esc(dq.optA + " " + (pair.shortA || "")) + ' 고르기">' + esc(dq.optA) + '</button>'
+      + '<button class="hqz-opt" type="button" data-hqz="B" aria-label="' + esc(dq.optB + " " + (pair.shortB || "")) + ' 고르기">' + esc(dq.optB) + '</button></div>'
       + '<p class="hqz-res" role="status" aria-live="polite" hidden></p>'
       + '<div class="hqz-foot" hidden><span class="hqz-streak"></span><button class="hqz-share" type="button">친구한테 도전장 보내기</button></div>'
       + '</div><div class="vs-hub-link" style="margin-top:8px;text-align:right"><a href="/vs/" style="font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none">맞대결 68쌍 모아보기 →</a></div>';
@@ -938,6 +968,19 @@
     const mode = q[0], winner = (q[1] === "A" || q[1] === "B") ? q[1] : "", basis = q[2] || "", diff = Math.max(0, Number(q[3]) || 0), lowTot = q[4] || "";
     if(!winner) return { ok: true, text: "\uD83C\uDF89 정답! 두 상품 가격이 같아요" };
     const ok = pick === winner;
+    if(mode === "r"){
+      const tail = "리뷰가 " + commaNum(diff) + "개 더 많아요";
+      return ok ? { ok: true, text: "\uD83C\uDF89 정답! " + winner + "가 " + tail } : { ok: false, text: "아쉬워요! " + winner + "가 " + tail };
+    }
+    if(mode === "x"){
+      const tail = "총액이 " + commaNum(diff) + "원 더 비싸요";
+      return ok ? { ok: true, text: "\uD83C\uDF89 반전 성공! " + winner + "가 " + tail } : { ok: false, text: "속으셨죠? " + winner + "가 " + tail };
+    }
+    if(mode === "p"){
+      const side = winner === "A" ? basis + " 이하" : basis + " 초과";
+      const tail = "실제 차이는 " + commaNum(diff) + "원(" + side + ")이에요";
+      return ok ? { ok: true, text: "\uD83C\uDF89 감각 정확! " + tail } : { ok: false, text: "아쉬워요! " + tail };
+    }
     const tail = (mode === "u" ? basis + "당 " : "총액 기준 ") + commaNum(diff) + "원 더 저렴해요";
     if(ok) return { ok: true, text: "\uD83C\uDF89 정답! " + winner + "가 " + tail };
     const glued = (mode === "u" && lowTot && lowTot !== winner && pick === lowTot) ? "겉가격은 낮아도 " : "";
