@@ -3166,6 +3166,395 @@ def compute_detail_updates(data: dict, root: Path, only_ids: set[str] | None = N
 
 
 # ---------------------------------------------------------------------------
+# v27.0: /p/ 60종 상세 + /p/index.html — data/products.json 전수 동기화 패스
+#   · 원인: 상세 60장과 p/index.html 은 최초 생성 시점의 스냅샷이 HTML 에 굳어 있고,
+#     build.py 의 apply_detail_page() 는 hp-prodline 날짜·FAQ·store-row 만,
+#     compute_extra_page_updates() 는 GA4·카운트 토큰만 갱신했다.
+#     → 가격·기준일·단위가격·meta-line·고지문·<title>/description/og·JSON-LD Offer.price·
+#       비교/대안 카드·푸터 날짜는 구 스냅샷 그대로 남았다.
+#   · 이 패스가 products.json 하나만 보고 60장 + 인덱스를 매 빌드마다 다시 맞춘다(멱등).
+#     손글씨 문장 골격은 유지하고, 데이터에서 나온 값만 구조 블록 재렌더 + 토큰 치환으로 교체.
+# ---------------------------------------------------------------------------
+P_UNIT_LABEL_RE = re.compile(r"([0-9A-Za-z가-힣]+당)\s*(약\s*)?([\d,]+원)")
+P_CMP_GRID_RE = re.compile(r'<div class="cmp-grid">.*?</div>', re.S)
+P_ALT_GRID_RE = re.compile(r'<div class="alt-grid">.*?</div>', re.S)
+P_CMP_CARD_RE = re.compile(r'(<a class="cmp-card" href="/p/([^"]+)\.html">)(.*?)(</a>)', re.S)
+P_ALT_CARD_RE = re.compile(r'(<a class="alt-card" href="(?:/p/|/#)([^".]+)(?:\.html)?">)(.*?)(</a>)', re.S)
+P_PCARD_RE = re.compile(r'(<a class="pcard" href="/p/([^"]+)\.html">)(.*?)(</a>)', re.S)
+
+
+def _p_first(pattern: str, text: str, default: str = "", flags: int = 0) -> str:
+    m = re.search(pattern, text, flags)
+    return m.group(1) if m else default
+
+
+def _p_tok_sub(text: str, old: str, new: str) -> str:
+    """숫자·날짜 토큰 치환 — 숫자 경계를 지켜 긴 숫자의 일부가 바뀌지 않게 한다."""
+    if not old or old == new:
+        return text
+    if re.search(r"\d", old):
+        pat = r"(?<![0-9,])" + re.escape(old) + (r"(?!\d)" if old[-1].isdigit() else "")
+        return re.sub(pat, lambda m: new, text)
+    return text.replace(old, new)
+
+
+def _p_unit_amounts(text: str) -> dict[str, set[str]]:
+    out: dict[str, set[str]] = {}
+    for m in P_UNIT_LABEL_RE.finditer(text or ""):
+        out.setdefault(m.group(1), set()).add(m.group(3))
+    return out
+
+
+def _p_unit_token_pairs(old_unit: str, new_unit: str, old_meta: str, new_meta: str) -> list[tuple[str, str]]:
+    """단위가격 라벨(10m당·1개당·장당·1L당…)별 금액을 구↔신 매칭한다.
+
+    예) old '100g당 약 438원' + old meta '1개당 약 525원 · 100g당 약 438원'
+        → new '100g당 약 506원' + new meta '1개당 약 607원 · 100g당 약 506원'
+        ⇒ [('525원','607원'), ('438원','506원')]
+    """
+    old_map = _p_unit_amounts((old_unit or "") + " · " + (old_meta or ""))
+    new_map = _p_unit_amounts((new_unit or "") + " · " + (new_meta or ""))
+    pairs: list[tuple[str, str]] = []
+    for label, olds in old_map.items():
+        news = new_map.get(label) or set()
+        if len(olds) == 1 and len(news) == 1:
+            o, n = next(iter(olds)), next(iter(news))
+            if o != n:
+                pairs.append((o, n))
+    return pairs
+
+
+def _p_review_band(n) -> str:
+    """리뷰 배지 5구간(validate v255_badge 와 같은 규칙)."""
+    if not isinstance(n, int):
+        return ""
+    if n >= 100000:
+        return "리뷰 10만+"
+    if n >= 50000:
+        return "리뷰 5만+"
+    if n >= 10000:
+        return "리뷰 1만+"
+    if n >= 5000:
+        return "리뷰 5천+"
+    if n >= 1000:
+        return "리뷰 1천+"
+    return ""
+
+
+def _p_weak_con(q: dict) -> str:
+    """con 에서 '단점:' 라벨과 '· 패스:' 이후를 뺀 아쉬운 점 한 줄."""
+    con = (q.get("con") or "").strip()
+    con = re.sub(r"^단점:\s*", "", con)
+    return con.split(" · 패스:")[0].strip()
+
+
+def _p_cmp_meta(q: dict, old: str = "") -> str:
+    """비교 카드 메타 한 줄 — '리뷰 N개 · <단위가격>'.
+
+    products.json 의 unitPrice 가 비어 있으면(단위가격 미표기 상품) 데이터에 없는 단위 설명을
+    지우지 않도록 기존 카드의 꼬리를 그대로 보존하고 리뷰 수만 갱신한다.
+    """
+    rev = q.get("reviews")
+    rev_txt = f"리뷰 {rev:,}개" if isinstance(rev, int) else "리뷰 -"
+    unit = (q.get("unitPrice") or "").strip()
+    if unit:
+        return rev_txt + " · " + unit
+    if " · " in (old or ""):
+        return rev_txt + " · " + old.split(" · ", 1)[1]
+    return rev_txt + " · 단위가격 미표기"
+
+
+def _p_alt_head(q: dict, p: dict, minus: str) -> str:
+    """대안 카드 가격차 헤드 — '+N원' / '−N원' / 가격대 상품은 '부터'."""
+    delta = int(q.get("price") or 0) - int(p.get("price") or 0)
+    head = ("+" if delta >= 0 else minus) + f"{abs(delta):,}원"
+    if str(q.get("priceText") or "").endswith("~"):
+        head += "부터"
+    return head
+
+
+def _p_sync_cmp_grid(block: str, p: dict, by_id: dict[str, dict]) -> str:
+    """같은 카테고리 비교 카드 2장 — 연결된 상품 데이터로 필드 재렌더(링크·문구 골격 유지)."""
+    def one(m):
+        head, cid, body, tail = m.group(1), m.group(2), m.group(3), m.group(4)
+        q = by_id.get(cid)
+        if not q:
+            return m.group(0)
+        body = re.sub(
+            r'(<span class="cmp-thumb"><img src=")[^"]*(" alt=")[^"]*(")',
+            lambda x: x.group(1) + "../" + esc_attr(q["img"]) + x.group(2)
+            + esc_attr(q.get("imgAlt") or q["name"]) + x.group(3), body, count=1)
+        body = re.sub(r'(<span class="cmp-title">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(q["name"]) + x.group(2), body, count=1)
+        body = re.sub(r'(<span class="cmp-price">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(q.get("priceText") or "") + x.group(2), body, count=1)
+        body = re.sub(r'(<span class="cmp-meta">)(.*?)(</span>)',
+                      lambda x: x.group(1) + esc_text(_p_cmp_meta(q, x.group(2))) + x.group(3),
+                      body, count=1)
+        body = re.sub(r'(<span class="cmp-pro">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text("장점: " + (q.get("fit") or "")) + x.group(2),
+                      body, count=1, flags=re.S)
+        body = re.sub(r'(<span class="cmp-con">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text("아쉬운 점: " + _p_weak_con(q)) + x.group(2),
+                      body, count=1, flags=re.S)
+        return head + body + tail
+    return P_CMP_CARD_RE.sub(one, block)
+
+
+def _p_sync_alt_grid(block: str, p: dict, by_id: dict[str, dict]) -> str:
+    """대안 상품 카드 2장 — /p/ 링크·/#딥링크 공통 재렌더(차액 헤드는 현재가 기준 재계산)."""
+    def one(m):
+        head, cid, body, tail = m.group(1), m.group(2), m.group(3), m.group(4)
+        q = by_id.get(cid)
+        if not q:
+            return m.group(0)
+        body = re.sub(
+            r'(<span class="alt-thumb"><img src=")[^"]*(" alt=")[^"]*(")',
+            lambda x: x.group(1) + "../" + esc_attr(q["img"]) + x.group(2)
+            + esc_attr(q.get("imgAlt") or q["name"]) + x.group(3), body, count=1)
+        body = re.sub(r'(<span class="alt-title">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(q["name"]) + x.group(2), body, count=1)
+        rev = q.get("reviews")
+        rev_txt = f"{rev:,}개" if isinstance(rev, int) else "-"
+        body = re.sub(
+            r'<span class="alt-price">.*?</span>',
+            lambda x: ('<span class="alt-price">' + esc_text(q.get("priceText") or "")
+                       + '<small>리뷰 ' + esc_text(rev_txt) + '</small></span>'),
+            body, count=1, flags=re.S)
+
+        def diff_repl(x):
+            cur = x.group(1)
+            parts = cur.split(" · ", 1)
+            minus = "−" if "−" in parts[0] else "-"
+            head_txt = _p_alt_head(q, p, minus)
+            new_txt = head_txt + (" · " + parts[1] if len(parts) > 1 else "")
+            return '<span class="alt-diff">' + esc_text(new_txt) + '</span>'
+
+        body = re.sub(r'<span class="alt-diff">(.*?)</span>', diff_repl, body, count=1, flags=re.S)
+        return head + body + tail
+    return P_ALT_CARD_RE.sub(one, block)
+
+
+def apply_detail_data_sync(src: str, p: dict, data: dict) -> str:
+    """/p/{id}.html 1장을 products.json 의 p 값으로 다시 맞춘다(멱등)."""
+    by_id = {x["id"]: x for x in data["products"]}
+    price_txt = (p.get("priceText") or f"{int(p.get('price') or 0):,}원").strip()
+    date_iso = p.get("updatedAt") or ""
+    date_md = md_of(date_iso)
+    reviews = p.get("reviews")
+    rev_txt = f"{reviews:,}개" if isinstance(reviews, int) else ""
+    meta_new = (p.get("meta") or "").strip()
+    if not (price_txt and date_iso and meta_new):
+        return src
+
+    price_old = _p_first(r'<span class="price">(.*?)</span>', src)
+    date_old = _p_first(r'<div class="fact"><dt>기준일</dt><dd>(\d{4}-\d{2}-\d{2})</dd></div>', src)
+    unit_old = _p_first(r'<div class="fact"><dt>단위가격 · 기준</dt><dd>(.*?)</dd></div>', src)
+    meta_old = _p_first(r'<p class="meta-line">(.*?)</p>', src)
+    rev_old = _p_first(r'<div class="fact"><dt>리뷰 수</dt><dd>(.*?)</dd></div>', src)
+    if not (price_old and date_old and unit_old and meta_old):
+        return src  # 알 수 없는 /p/ 문서는 건드리지 않는다
+
+    unit_new = (p.get("unitPrice") or "").strip() or unit_old
+
+    # 1) 비교/대안 카드는 '다른 상품' 데이터라 소유 상품 토큰 치환에서 제외(마스킹)
+    cmp_blocks: list[str] = []
+    alt_blocks: list[str] = []
+
+    def _mask_cmp(m):
+        cmp_blocks.append(m.group(0))
+        return f"\x00CMP{len(cmp_blocks) - 1}\x00"
+
+    def _mask_alt(m):
+        alt_blocks.append(m.group(0))
+        return f"\x00ALT{len(alt_blocks) - 1}\x00"
+
+    work = P_CMP_GRID_RE.sub(_mask_cmp, src)
+    work = P_ALT_GRID_RE.sub(_mask_alt, work)
+
+    # 2) 구조화 데이터 블록 — 템플릿 재렌더 (히어로·facts·고지·가격 메모·JSON-LD·푸터)
+    var_note = " · 가격 변동 가능" if "가격 변동 가능" in meta_new else ""
+    work = re.sub(r'<span class="price">.*?</span>',
+                  lambda m: f'<span class="price">{esc_text(price_txt)}</span>', work, count=1)
+    work = re.sub(r'<span class="price-note">.*?</span>',
+                  lambda m: f'<span class="price-note">{esc_text(date_md)} 기준{esc_text(var_note)}</span>',
+                  work, count=1)
+    work = re.sub(r'<p class="meta-line">.*?</p>',
+                  lambda m: f'<p class="meta-line">{esc_text(meta_new)}</p>', work, count=1)
+    work = re.sub(r'(<div class="fact"><dt>가격</dt><dd>).*?(</dd></div>)',
+                  lambda m: m.group(1) + esc_text(price_txt) + m.group(2), work, count=1)
+    work = re.sub(r'(<div class="fact"><dt>기준일</dt><dd>).*?(</dd></div>)',
+                  lambda m: m.group(1) + esc_text(date_iso) + m.group(2), work, count=1)
+    work = re.sub(r'(<div class="fact"><dt>단위가격 · 기준</dt><dd>).*?(</dd></div>)',
+                  lambda m: m.group(1) + esc_text(unit_new) + m.group(2), work, count=1)
+    if rev_txt:
+        work = re.sub(r'(<div class="fact"><dt>리뷰 수</dt><dd>).*?(</dd></div>)',
+                      lambda m: m.group(1) + esc_text(rev_txt) + m.group(2), work, count=1)
+    work = re.sub(r'가격·리뷰·재고·배송 조건은 \d{4}-\d{2}-\d{2} 기준이며',
+                  lambda m: f'가격·리뷰·재고·배송 조건은 {date_iso} 기준이며', work, count=1)
+    work = re.sub(r'카드의 <b>\d{4}-\d{2}-\d{2}</b> 기준 표기입니다',
+                  lambda m: f'카드의 <b>{date_iso}</b> 기준 표기입니다', work, count=1)
+    work = re.sub(r'(<div class="kv-row"><dt>표기 가격</dt><dd>).*?(</dd></div>)',
+                  lambda m: m.group(1) + esc_text(price_txt) + m.group(2), work, count=1)
+    work = re.sub(r'(<div class="kv-row"><dt>단위가격 · 기준</dt><dd>).*?(</dd></div>)',
+                  lambda m: m.group(1) + esc_text(unit_new) + m.group(2), work, count=1)
+    if rev_txt:
+        work = re.sub(r'(<div class="kv-row"><dt>리뷰 수</dt><dd>).*?(</dd></div>)',
+                      lambda m: m.group(1) + esc_text(rev_txt) + m.group(2), work, count=1)
+    work = re.sub(r'(<div class="kv-row"><dt>기준일</dt><dd>).*?(</dd></div>)',
+                  lambda m: m.group(1) + esc_text(date_iso) + m.group(2), work, count=1)
+    if isinstance(p.get("price"), int):
+        work = re.sub(r'"price":\s*"\d+"',
+                      lambda m: f'"price": "{int(p["price"])}"', work, count=1)
+    work = re.sub(r'(<span class="hp-prodline-date">가격·리뷰 )\d+/\d+( 기준</span>)',
+                  lambda m: f'{m.group(1)}{date_md}{m.group(2)}', work, count=1)
+    band = _p_review_band(reviews)
+    if band:
+        work = re.sub(r'(<span class="pill-rev">).*?(</span>)',
+                      lambda m: m.group(1) + band + m.group(2), work, count=1)
+    site_date = data.get("updatedAt") or date_iso
+    work = re.sub(r'(최근 업데이트: )\d{4}-\d{2}-\d{2}( · 익명 운영\))',
+                  lambda m: m.group(1) + site_date + m.group(2), work)
+    work = re.sub(r'(상품 페이지 \d+종 · 최근 업데이트 )\d{4}-\d{2}-\d{2}',
+                  lambda m: m.group(1) + site_date, work)
+
+    # 3) 손글씨 문장(타이틀·description·og·JSON-LD 설명·리드·체크리스트·팁) 안의 데이터 토큰
+    pairs: list[tuple[str, str]] = []
+    if price_old and price_old != price_txt:
+        pairs.append((price_old, price_txt))
+    if date_old != date_iso:
+        pairs.append((date_old, date_iso))
+    md_old = md_of(date_old)
+    if md_old and md_old != date_md:
+        pairs.append((md_old, date_md))
+    if rev_old and rev_txt and rev_old != rev_txt:
+        pairs.append((rev_old, rev_txt))
+    pairs += _p_unit_token_pairs(unit_old, unit_new, meta_old, meta_new)
+    seen: set[str] = set()
+    for o, n in sorted(pairs, key=lambda x: -len(x[0])):
+        if o in seen or o == n:
+            continue
+        seen.add(o)
+        work = _p_tok_sub(work, o, n)
+
+    # 3-b) 타이틀 등에 남은 '…당 N원'이 현재 단위가격과 어긋나면(더 이전 스냅샷 잔존 값) 라벨 기준으로 맞춘다.
+    #      '…원대'·'…원 안팎' 같은 손글씨 어림 표현은 건드리지 않는다.
+    cur_amounts = {k: next(iter(v)) for k, v in _p_unit_amounts(unit_new + " · " + meta_new).items()
+                   if len(v) == 1}
+    for label, amt in cur_amounts.items():
+        work = re.sub(
+            r"(?<![0-9A-Za-z가-힣])(" + re.escape(label) + r")(\s*)(약\s*)?([\d,]+원)(?!\s*(?:대|안팎))",
+            lambda m, amt=amt: (m.group(0) if m.group(4) == amt
+                                else m.group(1) + m.group(2) + (m.group(3) or "") + amt),
+            work)
+
+    # 4) 마스킹 해제 + 비교/대안 카드 재렌더
+    for i, blk in enumerate(cmp_blocks):
+        work = work.replace(f"\x00CMP{i}\x00", _p_sync_cmp_grid(blk, p, by_id))
+    for i, blk in enumerate(alt_blocks):
+        work = work.replace(f"\x00ALT{i}\x00", _p_sync_alt_grid(blk, p, by_id))
+    return work
+
+
+def apply_p_index_sync(src: str, data: dict) -> str:
+    """/p/index.html — 60종 카드·카테고리 카운트·기준일 범위·푸터 날짜를 products.json 으로 다시 맞춘다."""
+    by_id = {x["id"]: x for x in data["products"]}
+
+    def card(m):
+        head, cid, body, tail = m.group(1), m.group(2), m.group(3), m.group(4)
+        q = by_id.get(cid)
+        if not q:
+            return m.group(0)
+        unit_old = _p_first(r'<span class="pcard-unit">(.*?)</span>', body)
+        unit_new = (q.get("unitPrice") or "").strip() or unit_old
+        body = re.sub(
+            r'(<span class="pcard-thumb"><img src=")[^"]*(" alt=")[^"]*(")',
+            lambda x: x.group(1) + "../" + esc_attr(q["img"]) + x.group(2)
+            + esc_attr(q.get("imgAlt") or q["name"]) + x.group(3), body, count=1)
+        body = re.sub(r'(<span class="pcard-cat">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(q.get("catLabel") or "") + x.group(2), body, count=1)
+        body = re.sub(r'(<span class="pcard-title">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(q["name"]) + x.group(2), body, count=1)
+        body = re.sub(
+            r'<span class="pcard-price">.*?</span>',
+            lambda x: ('<span class="pcard-price">' + esc_text(q.get("priceText") or "")
+                       + '<small>' + esc_text(md_of(q.get("updatedAt"))) + ' 기준</small></span>'),
+            body, count=1, flags=re.S)
+        body = re.sub(r'(<span class="pcard-unit">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(unit_new) + x.group(2), body, count=1)
+        body = re.sub(r'(<span class="pcard-rev">).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(f"리뷰 {int(q.get('reviews') or 0):,}개") + x.group(2),
+                      body, count=1)
+        body = re.sub(r'(<span class="pcard-fit"><b class="pcard-tag pro">장점</b> ).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(q.get("fit") or "") + x.group(2),
+                      body, count=1, flags=re.S)
+        body = re.sub(r'(<span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> ).*?(</span>)',
+                      lambda x: x.group(1) + esc_text(card_con_line(q)) + x.group(2),
+                      body, count=1, flags=re.S)
+        return head + body + tail
+
+    out = P_PCARD_RE.sub(card, src)
+
+    ids = [m.group(2) for m in P_PCARD_RE.finditer(out)]
+    dates = sorted(by_id[i].get("updatedAt") for i in ids if by_id.get(i) and by_id[i].get("updatedAt"))
+    if dates:
+        out = re.sub(r'(기준일\()\d{4}-\d{2}-\d{2}( ~ )\d{4}-\d{2}-\d{2}(\))',
+                     lambda m: m.group(1) + dates[0] + m.group(2) + dates[-1] + m.group(3),
+                     out, count=1)
+
+    counts: dict[str, int] = {}
+
+    def sec(m):
+        sec_txt = m.group(0)
+        sid = m.group(1)
+        n = len(P_PCARD_RE.findall(sec_txt))
+        counts[sid] = n
+        return re.sub(r'(<span class="cat-count">)\d+종(</span>)',
+                      lambda x: x.group(1) + str(n) + "종" + x.group(2), sec_txt, count=1)
+
+    out = re.sub(r'<section class="cat-sec" id="([a-z0-9_]+)".*?</section>', sec, out, flags=re.S)
+    if counts:
+        def nav_repl(m):
+            if m.group(2) in counts:
+                return m.group(1) + str(counts[m.group(2)]) + m.group(3)
+            return m.group(0)
+        out = re.sub(r'(<a href="#([a-z0-9_]+)">[^<]*<b>)\d+(</b></a>)', nav_repl, out)
+
+    site_date = data.get("updatedAt") or ""
+    if site_date:
+        out = re.sub(r'(최근 업데이트: )\d{4}-\d{2}-\d{2}( · 익명 운영\))',
+                     lambda m: m.group(1) + site_date + m.group(2), out)
+        out = re.sub(r'(상품 페이지 \d+종 · 최근 업데이트 )\d{4}-\d{2}-\d{2}',
+                     lambda m: m.group(1) + site_date, out)
+    return out
+
+
+def compute_p_data_sync_updates(data: dict, root: Path) -> dict[Path, str]:
+    """/p/*.html 60장 + /p/index.html 동기화 결과(바뀐 파일만)."""
+    by_id = {p["id"]: p for p in data["products"]}
+    updates: dict[Path, str] = {}
+    pdir = root / "p"
+    if not pdir.is_dir():
+        return updates
+    for f in sorted(pdir.glob("*.html")):
+        if f.name == "index.html":
+            continue
+        p = by_id.get(f.stem)
+        if not p:
+            continue
+        src = f.read_text(encoding="utf-8")
+        new = apply_detail_data_sync(src, p, data)
+        if new != src:
+            updates[f] = new
+    ix = pdir / "index.html"
+    if ix.is_file():
+        src = ix.read_text(encoding="utf-8")
+        new = apply_p_index_sync(src, data)
+        if new != src:
+            updates[ix] = new
+    return updates
+
+# ---------------------------------------------------------------------------
 # 카테고리별 JSON 분할 (data/catalog-index.json + data/categories/{cat}.json)
 #   — 같은 로직이 work/perf-engine-20261225/split_catalog.py 에도 있다(프로토타입).
 # ---------------------------------------------------------------------------
@@ -3594,6 +3983,12 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         if not check:
             f.write_text(new, encoding="utf-8")
 
+    # v27.0: /p/ 60종 상세 + /p/index.html — data/products.json 최신 값으로 전수 동기화(멱등)
+    for f, new in compute_p_data_sync_updates(data, root).items():
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
+
     counts = compute_counts(data)
     detail = detail_ids(root, data)
     tossn = len(toss_products(data))
@@ -3751,6 +4146,11 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
         f.write_text(new, encoding="utf-8")
     # v26.9: 하위 정적 페이지 공통 화면 취향 부트스트랩 — 테마/글자 크기 규칙 변경도 증분 빌드마다 반영
     for f, new in compute_subpage_theme_updates(root).items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    # v27.0: /p/ 60종 상세 + /p/index.html — data/products.json 최신 값으로 전수 동기화(멱등)
+    for f, new in compute_p_data_sync_updates(data, root).items():
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
 
