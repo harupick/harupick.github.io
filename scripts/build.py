@@ -2641,14 +2641,14 @@ def hero_static_dots(n: int) -> str:
     return "\n".join(out)
 
 
-HOME_TOP_N = 10  # v26.2: 홈 메인 '오늘의 추천 상품 TOP 10' (PC 2줄×5칸) — BEST 탭(#bestView)과 같은 10종
+HOME_TOP_N = 10  # v26.2: 홈 메인 '오늘의 추천 상품 TOP 10' (PC 2줄×5칸)
 
 
 def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
     """v26.2 홈 '오늘의 추천 상품 TOP 10' 정적 선렌더 — 상품번호(#042)·확인일('가격·리뷰 M/D 기준') 병기.
 
     · 잔존 '직전 10분 대비 변동 없음' 변동 배지는 제거(v26) — 순위·가격·리뷰·확인일·상품번호만 노출.
-    · JS renderTop10() 도 홈(#v12Top10Grid) 10장, 베스트 탭(#homeBest) 10장으로 같은 규칙을 그린다.
+    · JS renderTop10() 도 홈(#v12Top10Grid) 10장을 같은 규칙으로 그린다.
     """
     by_id = {p["id"]: p for p in data["products"]}
     out = []

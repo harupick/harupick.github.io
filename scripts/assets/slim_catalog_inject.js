@@ -280,12 +280,10 @@
         if(typeof syncFtyUI === "function") syncFtyUI();
         if(typeof renderQsKeywords === "function") renderQsKeywords();
         if(typeof qsRender === "function") qsRender();
-        var allLoaded = loaded.size >= shelves.length;
         if(typeof renderHero === "function"){
           /* v25 CLS: renderHero 는 확장(heroExpanded) 전에는 정적 슬라이드를 유지한다 */
           renderHero();
         }
-        if(allLoaded && typeof initV11Deal === "function") initV11Deal();
       } catch(err) {
         if(window.console) console.warn("[hp-slim] refresh", err);
       }

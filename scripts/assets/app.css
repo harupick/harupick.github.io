@@ -1390,8 +1390,7 @@
 
   /* home-mode: 홈에서는 초심플 본문·법정 고지·푸터만 (필터바·선반·채널·앱바 숨김) */
   body.home-mode #filterBar,
-  body.home-mode #shelvesView,
-  body.home-mode #bestView { display: none !important; }
+  body.home-mode #shelvesView { display: none !important; }
   body.home-mode .channels { display: none !important; }
   @media (max-width: 768px) {
     body.home-mode .wrap { padding-bottom: calc(var(--mbn-total) + 16px); }
@@ -1440,14 +1439,6 @@
     margin: 12px 0 0; font-size: 13px; font-weight: 500; letter-spacing: -.01em; color: var(--sub); line-height: 1.5;
   }
   .v11-trust-core, .v11-trust-tail { white-space: normal; word-break: keep-all; overflow-wrap: break-word; }
-  .v12-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin: 18px 0 0; }
-  .v12-chip {
-    display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 999px;
-    border: 1px solid var(--line); background: #fff; color: var(--ink-2);
-    font-size: 12.5px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; text-decoration: none;
-    transition: border-color .15s, color .15s, background .15s;
-  }
-  .v12-chip:hover { border-color: var(--ink); color: var(--ink); }
   .v12-actions { display: flex; flex-direction: column; align-items: stretch; gap: 10px; width: 100%; max-width: 420px; margin: clamp(22px, 4.4vh, 38px) auto 0; }
   .v12-actions .guide-start {
     display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
@@ -1470,47 +1461,6 @@
   }
   .v12-all-btn:hover { border-color: var(--ink); background: var(--canvas); color: var(--ink); }
 
-  /* ① 오늘 확인된 할인 — 에디토리얼 피처 카드 (실하락 1건 이상일 때만 JS가 노출 · 0건이면 hidden 유지) */
-  .v12-deal-card {
-    display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center; gap: 22px;
-    width: 100%; max-width: 820px; margin: 30px auto 0; padding: 18px 22px 18px 18px;
-    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-    color: var(--ink); text-align: left; text-decoration: none;
-    box-shadow: 0 1px 2px rgba(20,20,20,.03);
-    transition: border-color .16s, box-shadow .16s;
-  }
-  .v12-deal-card:hover { border-color: var(--ink); box-shadow: 0 6px 20px rgba(20,20,20,.06); }
-  .v12-deal-card:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-  .v12-deal-media { display: block; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: var(--canvas); }
-  .v12-deal-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .v12-deal-body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
-  .v12-deal-eyebrow { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-bottom: 8px; min-width: 0; }
-  .v12-deal-tag {
-    display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 5px;
-    background: var(--accent-soft); color: var(--accent-ink); font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap;
-  }
-  .v12-deal-cat { font-size: 12.5px; font-weight: 600; color: var(--sub); white-space: nowrap; }
-  /* v13.3: 1등 카드 전용 '검증 N종 중 할인 1위' (DEAL_TOTAL 실시간 · 작은 출처 표기 · 담백하게) */
-  .v12-deal-rank { display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; color: var(--accent-ink); white-space: nowrap; }
-  .v12-deal-name { display: block; font-size: 16.5px; font-weight: 800; letter-spacing: -.035em; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
-  .v12-deal-prices { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 9px; margin-top: 8px; }
-  .v12-deal-was { font-size: 12.5px; font-weight: 500; color: var(--muted); text-decoration: line-through; font-variant-numeric: tabular-nums; }
-  .v12-deal-now { font-size: 22px; font-weight: 800; letter-spacing: -.035em; line-height: 1.2; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .v12-deal-badge {
-    display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 5px;
-    background: var(--accent-ink); color: #fff; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em;
-    font-variant-numeric: tabular-nums; white-space: nowrap;
-  }
-  /* v26.3: 할인 카드도 장점(그린) 1줄 → 아쉬운 점(회색) 1줄 (빨간 단점: 제거) */
-  .v12-deal-pro { display: block; margin-top: 7px; max-width: 100%; font-size: 12.5px; line-height: 1.5; color: var(--green); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .v12-deal-pro b { display: inline-block; margin-right: 4px; padding: 0 5px; border-radius: 4px; background: var(--green); color: #FFFFFF; font-size: 12.5px; font-weight: 800; line-height: 1.55; vertical-align: 1px; }
-  .v12-deal-con { display: block; margin-top: 3px; max-width: 100%; font-size: 12.5px; line-height: 1.5; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .v12-deal-con b { display: inline-block; margin-right: 4px; padding: 0 5px; border-radius: 4px; background: var(--surface-soft); border: 1px solid var(--line-strong); color: var(--sub); font-size: 12.5px; font-weight: 800; line-height: 1.4; vertical-align: 1px; }
-  html[data-theme="dark"] .v12-deal-pro { color: var(--green); }
-  html[data-theme="dark"] .v12-deal-pro b { color: #0E0E10; }
-  html[data-theme="dark"] .v12-deal-con b { background: var(--surface-soft); border-color: var(--line-strong); color: var(--sub); }
-  .v12-deal-more { display: inline-block; margin-top: 9px; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; color: var(--accent-ink); }
-  .v12-deal-card:hover .v12-deal-more { text-decoration: underline; text-underline-offset: 2px; }
 
   /* 오늘의 맞대결 — 홈 본문 상시 표시 (v12 에디토리얼 정렬) */
   #homeView .hero-wrap { width: 100%; max-width: 820px; margin: 0 auto; }
@@ -1565,27 +1515,11 @@
     .v12-kicker { margin-bottom: 8px; font-size: 12.5px; }
     .v12-title { font-size: 20px; }
     .v12-trust { margin-top: 9px; font-size: 12.5px; }
-    .v12-chips { margin-top: 13px; gap: 5px; }
-    .v12-chip { height: 31px; padding: 0 10px; font-size: 12.5px; }
     .v12-actions { margin-top: 20px; gap: 8px; }
     .v12-actions .guide-start { min-height: 66px; padding: 13px 16px; }
     .v12-actions .guide-start .gs-main { font-size: 16.5px; }
     .v12-actions .guide-start .gs-sub { font-size: 12.5px; }
     .v12-all-btn { min-height: 45px; font-size: 12.5px; }
-    .v12-deal-card { grid-template-columns: 102px minmax(0, 1fr); gap: 12px; padding: 12px; margin-top: 20px; }
-    .v12-deal-media { border-radius: 8px; }
-    .v12-deal-eyebrow { margin-bottom: 6px; gap: 6px; }
-    .v12-deal-tag { height: 20px; padding: 0 6px; font-size: 12.5px; }
-    .v12-deal-cat { font-size: 12.5px; }
-    .v12-deal-rank { font-size: 12.5px; }
-    .v12-deal-name { font-size: 13.5px; line-height: 1.34; }
-    .v12-deal-prices { margin-top: 6px; gap: 2px 7px; }
-    .v12-deal-was { font-size: 12.5px; }
-    .v12-deal-now { font-size: 18px; }
-    .v12-deal-badge { height: 20px; padding: 0 6px; font-size: 12.5px; }
-    .v12-deal-pro { margin-top: 5px; font-size: 12.5px; }
-    .v12-deal-con { margin-top: 2px; font-size: 12.5px; }
-    .v12-deal-more { margin-top: 6px; font-size: 12.5px; }
     #homeView .hero-head { padding-bottom: 9px; }
     #homeView .hero-head-title { font-size: 15px; }
     #homeView .hero-head-hint { font-size: 12.5px; }
@@ -1605,13 +1539,6 @@
     .ss-meta { font-size: 12.5px; }
   }
 
-  /* 베스트 탭: BEST 6 (홈에서 이동) */
-  #bestView { gap: 14px; margin: 0 0 28px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
-  #bestView .sec-head { margin-bottom: 0; }
-  #bestView .sec-head h2 { font-size: 19px; font-weight: 700; letter-spacing: -.04em; }
-  #bestView .sec-sub { margin-top: 3px; font-size: 12.5px; color: var(--sub); font-weight: 500; }
-  #bestView .more-btn { font-size: 12.5px; font-weight: 600; color: var(--accent-ink); padding: 6px 0; }
-
   /* 오늘의 맞대결: 요청 시에만 표시 */
   .hero-head-tools { display: flex; align-items: center; gap: 8px; }
   .hero-close {
@@ -1623,8 +1550,6 @@
   /* ==========================================================================
      v13 — 대기업 플래그십 홈 (중복 0 + 1,200px 2단 쇼케이스)
      · v13-hero-band: 단일 라운드 카드 #F7F7F5 + 1px #E6E6E2 (v13.1 풀블리드 트릭 제거) · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
-     · v13-showcase: 5fr 7fr · gap 24px · stretch — 좌 #v12DealCard(오늘 확인된 할인 단 1곳) / 우 #heroSection
-       (실하락 0건이면 #v12DealCard[hidden] + #heroSection 이 grid-column: 1 / -1 전체 폭)
      · v13-top10: 1200px 2열×5행 대칭 랭킹 보드 (1~5위 좌열 / 6~10위 우열) · 모바일 1열
      ========================================================================== */
   /* v13.1: 풀-블리드 확장 트릭 제거(삼성 인터넷 강제 다크모드에서 양옆 색 이음새) →
@@ -1647,10 +1572,6 @@
   }
   .v13-hero-band .v12-title .v12-title-br { display: none; }
   .v13-hero-band .v12-trust { margin: 12px 0 0; font-size: 14px; font-weight: 500; gap: 0; }
-  .v13-hero-band .v12-chips { margin: 14px 0 0; gap: 8px; }
-  .v13-hero-band .v12-chip {
-    height: 36px; padding: 0 16px; font-size: 13px; background: #fff; border-color: #E0E0DB;
-  }
   .v13-hero-band .v12-actions {
     flex-direction: row; align-items: stretch; justify-content: center;
     gap: 12px; max-width: 720px; margin: 18px auto 0;
@@ -1662,41 +1583,6 @@
   }
   .v13-hero-band .v12-actions .v12-all-btn:hover { border-color: var(--ink); background: #fff; }
 
-  /* v13.1 오늘 확인된 할인 TOP 3 — 1장이면 에디토리얼 카드 1장(컬럼 전체) · 2~3장이면 컴팩트 가로 카드 세로 스택 */
-  .v13-deal-list { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-  .v13-deal-list[hidden] { display: none; }
-  .v13-deal-list > .v12-deal-card { flex: 1 1 auto; }
-  .v13-deal-list[data-count="2"] > .v12-deal-card,
-  .v13-deal-list[data-count="3"] > .v12-deal-card {
-    display: grid; grid-template-columns: 104px minmax(0, 1fr); align-items: center;
-    gap: 12px; padding: 10px; border-radius: 14px; height: auto; overflow: hidden;
-  }
-  .v13-deal-list[data-count="2"] .v12-deal-media,
-  .v13-deal-list[data-count="3"] .v12-deal-media {
-    flex: 0 0 auto; aspect-ratio: 1 / 1; min-height: 0; border-radius: 10px;
-  }
-  .v13-deal-list[data-count="2"] .v12-deal-body,
-  .v13-deal-list[data-count="3"] .v12-deal-body { padding: 0; }
-  .v13-deal-list[data-count="2"] .v12-deal-eyebrow,
-  .v13-deal-list[data-count="3"] .v12-deal-eyebrow { margin-bottom: 5px; gap: 6px; }
-  .v13-deal-list[data-count="2"] .v12-deal-tag,
-  .v13-deal-list[data-count="3"] .v12-deal-tag { height: 20px; padding: 0 6px; font-size: 12.5px; }
-  .v13-deal-list[data-count="2"] .v12-deal-name,
-  .v13-deal-list[data-count="3"] .v12-deal-name { font-size: 13.5px; line-height: 1.34; }
-  .v13-deal-list[data-count="2"] .v12-deal-prices,
-  .v13-deal-list[data-count="3"] .v12-deal-prices { margin-top: 5px; gap: 2px 7px; }
-  .v13-deal-list[data-count="2"] .v12-deal-was,
-  .v13-deal-list[data-count="3"] .v12-deal-was { font-size: 12.5px; }
-  .v13-deal-list[data-count="2"] .v12-deal-now,
-  .v13-deal-list[data-count="3"] .v12-deal-now { font-size: 18px; }
-  .v13-deal-list[data-count="2"] .v12-deal-badge,
-  .v13-deal-list[data-count="3"] .v12-deal-badge { height: 20px; padding: 0 6px; font-size: 12.5px; }
-  .v13-deal-list[data-count="2"] .v12-deal-pro,
-  .v13-deal-list[data-count="3"] .v12-deal-pro { margin-top: 5px; font-size: 12.5px; -webkit-line-clamp: 1; }
-  .v13-deal-list[data-count="2"] .v12-deal-con,
-  .v13-deal-list[data-count="3"] .v12-deal-con { margin-top: 2px; font-size: 12.5px; -webkit-line-clamp: 1; }
-  .v13-deal-list[data-count="2"] .v12-deal-more,
-  .v13-deal-list[data-count="3"] .v12-deal-more { margin-top: 5px; font-size: 12.5px; }
 
   /* 상단 .cat-nav 4탭 — 전체 메뉴 · 홈 · 제품 전체 보기 · 조건 설정 */
   .nav-tab.nav-pass-tab { display: inline-flex; align-items: center; color: var(--ink-2); font-weight: 600; }
@@ -1745,8 +1631,6 @@
     .v13-hero-band .v12-title { font-size: 30px; letter-spacing: -.022em; line-height: 1.16; }
     .v13-hero-band .v12-title .v12-title-br { display: inline; }
     .v13-hero-band .v12-trust { margin-top: 12px; font-size: 12.5px; }
-    .v13-hero-band .v12-chips { margin-top: 16px; gap: 6px; }
-    .v13-hero-band .v12-chip { height: 32px; padding: 0 12px; font-size: 12.5px; }
     .v13-hero-band .v12-actions { flex-direction: column; gap: 8px; max-width: 420px; margin: 22px auto 0; }
     .v13-hero-band .v12-actions .guide-start { flex: 0 0 auto; width: 100%; min-height: 66px; padding: 13px 16px; }
     .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 16.5px; }
@@ -1845,8 +1729,6 @@
   html[data-theme="dark"] .hero-close,
   html[data-theme="dark"] .hero-arrow,
   html[data-theme="dark"] .hero-badge,
-  html[data-theme="dark"] .v12-chip,
-  html[data-theme="dark"] .v13-hero-band .v12-chip,
   html[data-theme="dark"] .v12-all-btn,
   html[data-theme="dark"] .v13-hero-band .v12-actions .v12-all-btn,
   html[data-theme="dark"] .chip,
@@ -1927,7 +1809,6 @@
   html[data-theme="dark"] .fr-top img,
   html[data-theme="dark"] .rs-chip img,
   html[data-theme="dark"] .cat-tile img,
-  html[data-theme="dark"] .v12-deal-media,
   html[data-theme="dark"] .v12-rank-thumb,
   html[data-theme="dark"] .fty-card-thumb {
     background: #1A1A1E;
@@ -1978,7 +1859,6 @@
   html[data-theme="dark"] .v12-rank-delta.is-new { background: var(--ink); color: #0E0E10; }
   html[data-theme="dark"] .p-pill.q-rank-delta.is-new { border-color: var(--ink); background: var(--ink); color: #0E0E10; }
   html[data-theme="dark"] .foot-viewmode:hover { background: var(--ink); color: #0E0E10; }
-  html[data-theme="dark"] .v12-deal-badge { background: var(--accent-ink); color: #0E0E10; }
   html[data-theme="dark"] .calc-go { background: var(--ink); color: #0E0E10; }
   html[data-theme="dark"] .calc-go:hover { background: #D6D6DC; }
   html[data-theme="dark"] .c-dot { background: #3A3A42; }
@@ -2370,11 +2250,9 @@
   .v13-hero-band .v12-kicker { min-height: 1.4em; }
   .v13-hero-band .v12-title { min-height: 1.14em; }
   .v13-hero-band .v12-trust { min-height: 1.5em; }
-  .v13-hero-band .v12-chips { min-height: 36px; align-content: flex-start; }
   .v13-hero-band .v12-actions { min-height: 62px; }
   @media (max-width: 768px) {
     .v13-hero-band .v12-title { min-height: 2.4em; }
-    .v13-hero-band .v12-chips { min-height: 32px; }
     .v13-hero-band .v12-actions { min-height: 119px; }
   }
   /* 홈 TOP 10 보드 정적 선렌더로 높이 예약 (JS 교체 시 동일 10장) */
@@ -2743,19 +2621,9 @@ html.font-lg .ss-meta { font-size: 13.5px; }
 html.font-lg .ss-empty { font-size: 14px; }
 html.font-lg .v12-kicker { font-size: 13.5px; }
 html.font-lg .v12-trust { font-size: 15.5px; }
-html.font-lg .v12-chip { font-size: 15px; }
 html.font-lg .v12-actions .guide-start .gs-main { font-size: 19.5px; }
 html.font-lg .v12-actions .guide-start .gs-sub { font-size: 15px; }
 html.font-lg .v12-all-btn { font-size: 16px; }
-html.font-lg .v12-deal-tag { font-size: 13px; }
-html.font-lg .v12-deal-cat { font-size: 13.5px; }
-html.font-lg .v12-deal-rank { font-size: 13.5px; }
-html.font-lg .v12-deal-name { font-size: 19px; }
-html.font-lg .v12-deal-was { font-size: 15px; }
-html.font-lg .v12-deal-now { font-size: 25.5px; }
-html.font-lg .v12-deal-badge { font-size: 13px; }
-html.font-lg .v12-deal-pro, html.font-lg .v12-deal-con { font-size: 14px; }
-html.font-lg .v12-deal-more { font-size: 14px; }
 html.font-lg #homeView .hero-head-title { font-size: 19.5px; }
 html.font-lg #homeView .hero-head-hint { font-size: 13.5px; }
 html.font-lg .v12-sec-head h2 { font-size: 19.5px; }
@@ -2777,9 +2645,6 @@ html.font-lg .p-ev { font-size: 12.5px; }
     html.font-lg .v12-trust { font-size: 13.5px; }
   }
   @media (max-width: 520px) {
-    html.font-lg .v12-chip { font-size: 13.5px; }
-  }
-  @media (max-width: 520px) {
     html.font-lg .v12-actions .guide-start .gs-main { font-size: 19px; }
   }
   @media (max-width: 520px) {
@@ -2787,33 +2652,6 @@ html.font-lg .p-ev { font-size: 12.5px; }
   }
   @media (max-width: 520px) {
     html.font-lg .v12-all-btn { font-size: 15px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-tag { font-size: 12.5px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-cat { font-size: 12.5px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-rank { font-size: 12.5px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-name { font-size: 16px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-was { font-size: 13.5px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-now { font-size: 20.5px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-badge { font-size: 12.5px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-pro, html.font-lg .v12-deal-con { font-size: 13px; }
-  }
-  @media (max-width: 520px) {
-    html.font-lg .v12-deal-more { font-size: 13.5px; }
   }
   @media (max-width: 520px) {
     html.font-lg #homeView .hero-head-title { font-size: 17.5px; }
@@ -2848,22 +2686,11 @@ html.font-lg .p-ev { font-size: 12.5px; }
   @media (max-width: 520px) {
     html.font-lg .ss-meta { font-size: 13px; }
   }
-html.font-lg #bestView .sec-head h2 { font-size: 22px; }
-html.font-lg #bestView .sec-sub { font-size: 14px; }
-html.font-lg #bestView .more-btn { font-size: 14px; }
 html.font-lg .hero-close { font-size: 13.5px; }
 html.font-lg .v13-hero-band .v12-kicker { font-size: 14px; }
 html.font-lg .v13-hero-band .v12-trust { font-size: 16.5px; }
-html.font-lg .v13-hero-band .v12-chip { font-size: 15.5px; }
 html.font-lg .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 20.5px; }
 html.font-lg .v13-hero-band .v12-actions .v12-all-btn { font-size: 16.5px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-tag, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-tag { font-size: 12.5px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-name, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-name { font-size: 16px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-was, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-was { font-size: 13.5px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-now, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-now { font-size: 20.5px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-badge, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-badge { font-size: 12.5px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-pro, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-pro, html.font-lg .v13-deal-list[data-count="2"] .v12-deal-con, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-con { font-size: 13px; }
-html.font-lg .v13-deal-list[data-count="2"] .v12-deal-more, html.font-lg .v13-deal-list[data-count="3"] .v12-deal-more { font-size: 13.5px; }
 html.font-lg .v13-top10 .v12-sec-head h2 { font-size: 25.5px; }
 html.font-lg .v13-top10 .v12-sec-meta { font-size: 14px; }
 html.font-lg .v13-top10 .v12-top10-more { font-size: 14px; }
@@ -2887,9 +2714,6 @@ html.font-lg .v13-top10 .v12-rank-price { font-size: 17px; }
   }
   @media (max-width: 640px) {
     html.font-lg .v13-hero-band .v12-trust { font-size: 14px; }
-  }
-  @media (max-width: 640px) {
-    html.font-lg .v13-hero-band .v12-chip { font-size: 14px; }
   }
   @media (max-width: 640px) {
     html.font-lg .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 19px; }
@@ -3203,8 +3027,6 @@ html[data-season="xmas"] .xmas-pill {
 }
 html[data-season="xmas"] .xmas-pill svg { width: 12px; height: 12px; flex: 0 0 auto; }
 html[data-season="xmas"] .v13-hero-band .v12-kicker { color: #14532D; }
-html[data-season="xmas"] .v13-hero-band .v12-chip { border-color: #DCE7DA; background: #FFFFFF; }
-html[data-season="xmas"] .v13-hero-band .v12-chip:hover { border-color: #14532D; color: #14532D; }
 html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start { background: #14532D; border-color: #14532D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(20,83,45,.18); }
 html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start:hover { background: #0F3F22; border-color: #0F3F22; color: #FFFFFF; }
 html[data-season="xmas"] .v13-hero-band .v12-actions .guide-start .gs-sub { color: rgba(255,255,255,.8); }
@@ -3527,14 +3349,6 @@ html[data-season="xmas"] .xmas-snow { border-radius: 22px; }
   line-height: 1.7;
   word-break: keep-all;
 }
-.v13-hero-band .v12-chip {
-  border-radius: 999px;
-  min-height: 38px;
-  padding-inline: 16px;
-  font-weight: 700;
-  box-shadow: 0 2px 8px rgba(25,40,28,.035);
-}
-html[data-theme="dark"] .v13-hero-band .v12-chip { box-shadow: none; }
 .v13-hero-band .v12-actions .guide-start,
 .v13-hero-band .v12-actions .v12-all-btn { border-radius: 13px; }
 .v13-hero-band .v12-actions .guide-start { box-shadow: 0 8px 20px rgba(20,30,22,.10); }
@@ -3626,8 +3440,6 @@ html[data-theme="dark"] .p-card .p-unit { border-color: var(--line-strong); }
   .v13-hero-band .v12-kicker { margin: 0 0 5px; font-size: 12.5px; }
   .v13-hero-band .v12-title { font-size: clamp(25px, 7.1vw, 30px); line-height: 1.14; }
   .v13-hero-band .v12-trust { margin-top: 6px; font-size: 12.5px; line-height: 1.5; }
-  .v13-hero-band .v12-chips { margin-top: 8px; gap: 6px; }
-  .v13-hero-band .v12-chip { height: 32px; min-height: 32px; padding: 0 12px; font-size: 12.5px; }
   .v13-hero-band .v12-actions { flex-direction: row; align-items: stretch; gap: 6px; max-width: none; min-height: 48px; margin: 10px auto 0; }
   .v13-hero-band .v12-actions .guide-start { flex: 1.5 1 0; width: auto; min-height: 48px; padding: 6px 8px; }
   .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 13.5px; line-height: 1.25; white-space: nowrap; }
@@ -3703,7 +3515,6 @@ html[data-theme="dark"] .hp26-search-btn { background: var(--accent-solid); bord
 /* v26.1: 히어로 부제 2줄 자연 줄바꿈(360px 인앱 브라우저 양옆 잘림 0) · 추천 칩 블록 제거 후 여백 */
 .hp26-hero .v12-trust { max-width: 100%; padding: 0 4px; }
 .hp26-hero .v12-trust .v11-trust-core, .hp26-hero .v12-trust .v11-trust-tail { display: block; max-width: 100%; white-space: normal; word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; }
-.hp26-hero .v12-chips { margin-top: 12px; }
 .hp26-hero .v12-actions { margin-top: 14px; max-width: 420px; margin-left: auto; margin-right: auto; }
 
 /* 3) ② 오늘의 추천 상품 TOP 5 — 데스크톱 5장 가로 카드 · 태블릿 3열 · 모바일 1열 리스트 */
@@ -3731,13 +3542,6 @@ html[data-theme="dark"] .hp26-search-btn { background: var(--accent-solid); bord
 .hp26-top5 .v12-rank-no + .v12-rank-thumb .v12-rank-code { left: 6px; bottom: 6px; }
 .v12-rank-date { font-size: 12.5px; font-weight: 600; color: var(--sub); white-space: nowrap; }
 .v13-top10 .v12-rank-delta { display: none !important; }
-
-/* ②-2 오늘 확인된 할인 보조 (실제 가격 변동이 확인된 날에만 노출) */
-.hp26-top5 .v13-deal-list { margin-top: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.hp26-top5 .v13-deal-list[hidden] { display: none; }
-.hp26-top5 .v13-deal-list > .v12-deal-card { display: flex; align-items: stretch; gap: 0; padding: 0; overflow: hidden; }
-.hp26-top5 .v13-deal-list .v12-deal-media { flex: 0 0 40%; aspect-ratio: auto; }
-.hp26-top5 .v13-deal-list .v12-deal-body { flex: 1 1 auto; padding: 12px 14px; }
 
 /* 4) ③ 오늘의 맞대결 — 홈 전체 폭 */
 .hp26 .hero-wrap { width: 100%; max-width: 1160px; margin: 0 auto; }
@@ -3892,7 +3696,6 @@ html[data-theme="dark"] .qs-coupa-link { color: #FFFFFF; }
   .hp26-top5 .v12-rank-name { font-size: 12.5px; min-height: 0; white-space: nowrap; display: block; }
   .hp26-top5 .v12-rank-price { font-size: 13.5px; }
   .hp26-top5 .v12-rank-code { height: 18px; font-size: 12.5px; padding: 0 6px; left: 4px; bottom: 4px; }
-  .hp26-top5 .v13-deal-list { grid-template-columns: minmax(0, 1fr); }
   .hp26-ai { padding: 18px 16px; border-radius: 18px; }
   .hp26-ai-main h2 { font-size: 20px; }
   .hp26-ai-lead { font-size: 13px; }
@@ -3919,8 +3722,6 @@ html[data-theme="dark"] .qs-coupa-link { color: #FFFFFF; }
 }
 @media (max-width: 720px) {
   /* v26 모바일 터치 최소 44px — 칩·더보기 링크 */
-  .hp26-hero .v12-chip { height: 44px; min-height: 44px; padding: 0 14px; font-size: 12.5px; }
-  .hp26-hero .v12-chips { gap: 6px; margin-top: 10px; }
   .hp26 .v12-top10-more { min-height: 44px; padding: 0 14px; }
   .hp26-hero .v12-trust { margin-top: 8px; font-size: 12.5px; line-height: 1.5; }
   .hp26-search-input { font-size: 13.5px; padding: 0 10px 0 40px; }
@@ -4071,7 +3872,7 @@ html[data-radius="round"]   { --r-card: 24px; --r-sm: 20px; --r-ctl: 999px; }
 html[data-theme="dark"] { --d-head: rgba(14,14,16,.97); --d-thumb: #1A1A1E; --d-con-bg: #201A12; --d-con-bd: #3A2E1E; }
 
 /* 모서리 둥글기 — 카드·컨트롤에 변수 적용 */
-html .p-card, html .hero, html .v12-deal-card, html .v12-rank, html .hp26-top5 .v12-rank,
+html .p-card, html .hero, html .v12-rank, html .hp26-top5 .v12-rank,
 html .hp26-ai, html .hp26-about, html .channels, html .tsp-pv-card { border-radius: var(--r-card); }
 html .hp26-cat, html .hp26-guide, html .hp26-tool, html .menu-tool, html .menu-list,
 html .hp26-about-link, html .tsp-preset, html .tsp-sw { border-radius: var(--r-sm); }
@@ -4087,17 +3888,17 @@ html[data-card-style="line"] { --card-shadow: none; --card-border: 1.5px solid v
 html[data-card-style="glass"] { --card-shadow: 0 10px 30px rgba(20,20,20,.08); --card-border: 1px solid var(--line); }
 html[data-card-style="glass"][data-theme="dark"] { --card-shadow: 0 14px 36px rgba(0,0,0,.46); }
 
-html .p-card, html .v12-rank, html .v12-deal-card, html .hero, html .hp26-cat, html .hp26-guide,
+html .p-card, html .v12-rank, html .hero, html .hp26-cat, html .hp26-guide,
 html .hp26-tool, html .hp26-about, html .channels, html .menu-tool {
   border: var(--card-border); box-shadow: var(--card-shadow);
 }
 html .hp26-ai { border: var(--card-border); border-left: 4px solid var(--accent-solid); box-shadow: var(--card-shadow); }
 html[data-card-style="line"] .p-card, html[data-card-style="line"] .hp26-top5 .v12-rank,
-html[data-card-style="line"] .hero, html[data-card-style="line"] .v12-deal-card {
+html[data-card-style="line"] .hero {
   border-top: 3px solid var(--accent-solid);
 }
 html[data-card-style="glass"] .p-card, html[data-card-style="glass"] .v12-rank,
-html[data-card-style="glass"] .v12-deal-card, html[data-card-style="glass"] .hero,
+html[data-card-style="glass"] .hero,
 html[data-card-style="glass"] .hp26-cat, html[data-card-style="glass"] .hp26-guide,
 html[data-card-style="glass"] .hp26-tool, html[data-card-style="glass"] .hp26-about,
 html[data-card-style="glass"] .channels, html[data-card-style="glass"] .menu-tool,
@@ -4200,7 +4001,7 @@ html[data-theme="dark"] .search-clear { background: var(--line); color: var(--in
 html[data-theme="dark"] .search-clear:hover { background: var(--line-strong); }
 html[data-theme="dark"] .hero-media, html[data-theme="dark"] .p-thumb, html[data-theme="dark"] .dm-media,
 html[data-theme="dark"] .cmp-prod img, html[data-theme="dark"] .qs-thumb, html[data-theme="dark"] .fr-top img,
-html[data-theme="dark"] .rs-chip img, html[data-theme="dark"] .cat-tile img, html[data-theme="dark"] .v12-deal-media,
+html[data-theme="dark"] .rs-chip img, html[data-theme="dark"] .cat-tile img,
 html[data-theme="dark"] .v12-rank-thumb, html[data-theme="dark"] .fty-card-thumb { background: var(--d-thumb); }
 html[data-theme="dark"] .heart, html[data-theme="dark"] .hero-arrow, html[data-theme="dark"] .hero-badge { background: var(--d-head); }
 html[data-theme="dark"] .hero-arrow:hover { background: var(--surface-soft); border-color: var(--ink); }
@@ -4895,13 +4696,11 @@ html.font-lg #heroSection .hero-btns .btn { font-size: 14.5px; }
 html.font-lg #heroSection .hero-btns .btn.hero-buy { font-size: 16px; }
 
 /* ③④ 말줄임 해제 — 검색 시트 · 인라인 드롭다운 · TOP 10 · 딜 카드의 장점/아쉬운 점을 끝까지 읽기 */
-.v12-rank-pro, .v12-rank-con, .v12-deal-pro, .v12-deal-con,
+.v12-rank-pro, .v12-rank-con,
 .qs-item-pro, .qs-item-con, .ss-pro, .ss-weak {
   display: block; white-space: normal; overflow: visible; text-overflow: clip; word-break: keep-all; overflow-wrap: anywhere;
   -webkit-line-clamp: unset; -webkit-box-orient: initial;
 }
-.v13-deal-list[data-count="2"] .v12-deal-pro, .v13-deal-list[data-count="3"] .v12-deal-pro,
-.v13-deal-list[data-count="2"] .v12-deal-con, .v13-deal-list[data-count="3"] .v12-deal-con { -webkit-line-clamp: unset; display: block; }
 
 /* ⑤ 스크롤 시 카테고리 바가 헤더 뒤로 비치던 문제 — 헤더 배경 100% 불투명 + 스태킹 강화 */
 .site-head, html[data-theme="dark"] .site-head,
@@ -4980,7 +4779,7 @@ html[data-bg-theme="blue"] .site-head, html[data-bg-theme="xmas"] .site-head { b
   #heroSection .hero-vs-cap { padding: 5px 3px 6px; }
   #heroSection .hero-vs-badge { top: 50%; }
 }
-.hd-win-tag, .v13-showcase .hd-win-tag, .v13-showcase.is-solo .hd-win-tag, .v13-showcase:has(> #v12DealCard[hidden]) .hd-win-tag { height: auto; min-height: 18px; padding: 2px 5px; line-height: 1.25; }
+.hd-win-tag { height: auto; min-height: 18px; padding: 2px 5px; line-height: 1.25; }
 
   /* ============ v26.5: 활성 조건 바(#filterBar 리빌드) + 딱 맞게 고르기(#smartFilterSheet 3탭 스마트 필터 시트) ============ */
   .sf-active { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
