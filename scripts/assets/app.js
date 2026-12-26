@@ -6203,7 +6203,7 @@
         cntEl.setAttribute("aria-live", "polite");
         pauseBtn.parentNode.insertBefore(cntEl, pauseBtn);
       }
-      function updateDropCnt(i){ if(cntEl) cntEl.textContent = (i + 1) + " / " + slides.length; }
+      function updateDropCnt(i){ const tot = Math.max(bar.querySelectorAll(".hpd-slide").length, 1); if(cntEl) cntEl.textContent = (i + 1) + " / " + tot; }
       let idx = Math.max(0, slides.findIndex(s => s.classList.contains("is-on")));
       updateDropCnt(idx);
       let autoTimer = 0, autoDeadline = 0, autoRemain = DROP_AUTO_MS;
@@ -6389,8 +6389,8 @@
             bar.setAttribute("aria-label", "가격 인하 공지 · " + prevMd + " → " + curMd + " 비교 " + cappedRows.length + "건");
             const hpdTrack = $("#hpdTrack", bar);
             if(hpdTrack){
-              const top5 = cappedRows.slice(0, 5);
-              hpdTrack.innerHTML = top5.map((r, i) => {
+              const topAll = cappedRows;
+              hpdTrack.innerHTML = topAll.map((r, i) => {
                 const diff = r[5] - r[6], pct = pctStr(diff / r[5] * 100);
                 return '<button class="hpd-slide' + (i === 0 ? ' is-on' : '') + '" type="button" data-drop-open="' + esc(r[0]) + '">'
                   + '<span class="hpd-name">' + esc(r[3]) + '</span> '

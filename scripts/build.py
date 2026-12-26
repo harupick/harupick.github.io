@@ -538,7 +538,7 @@ def render_drop_banner(data: dict, root: Path, hist: dict) -> str:
         return ""
     prev_md, cur_md = md_of(mv["prevDate"]), md_of(mv["date"])
     slides = []
-    for i, it in enumerate(items[:DROP_BAR_MAX]):
+    for i, it in enumerate(items):
         slides.append(
             f'<button class="hpd-slide{" is-on" if i == 0 else ""}" type="button" data-drop-sheet>'
             f'<span class="hpd-code">#{esc_text(it["code"])}</span>'
