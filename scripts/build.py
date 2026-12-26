@@ -1696,7 +1696,7 @@ def hero_quiz_html(pair: dict) -> str:
         f'<button class="hqz-opt" type="button" data-hqz="B" aria-label="B {lb} 고르기">B</button></div>'
         f'<p class="hqz-res" role="status" aria-live="polite" hidden></p>'
         f'<div class="hqz-foot" hidden><span class="hqz-streak"></span><button class="hqz-share" type="button">친구한테 도전장 보내기</button></div>'
-        f'</div><div class="vs-hub-link" style="margin-top:8px;text-align:right"><a href="/vs/" style="font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none">맞대결 68쌍 모아보기 →</a></div>'
+        f'</div><div class="vs-hub-link" style="margin-top:8px;text-align:right"><a href="/vs/" style="font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none">맞대결 65쌍 모아보기 →</a></div>'
     )
 
 
