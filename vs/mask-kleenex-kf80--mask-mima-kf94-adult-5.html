@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- v20-dark:start -->
+<script>(function(){try{var de=document.documentElement,L=localStorage;var BG=["white","paper","ivory","sage","mint","sky","lavender","peach","sand","midnight","charcoal","espresso","navy","forest","xmas"];var AC=["deepblue","ink","forest","coral","burgundy","cobalt","amber","plum","teal","rose","slate","olive","indigo","terracotta","emerald","xmas","seollal","spring","summer","autumn"];var DARK={midnight:1,charcoal:1,espresso:1,navy:1,forest:1},BA={dark:"charcoal",blue:"sky"},AA={black:"ink",royal:"cobalt",violet:"plum"};var k=new Date(Date.now()+9*3600*1000),y=k.getUTCFullYear(),m=k.getUTCMonth()+1,d=k.getUTCDate();var HOL=[[2026,216,218,"seollal"],[2026,924,926,"chuseok"],[2027,206,209,"seollal"],[2027,914,916,"chuseok"],[2028,125,127,"seollal"],[2028,1002,1004,"chuseok"]];var season=(m===12&&d===25)?"xmas":(m===1&&d===1)?"newyear":null;if(!season){for(var hi=0;hi<HOL.length;hi++){var hh=HOL[hi];if(hh[0]===y&&(m*100+d)>=hh[1]&&(m*100+d)<=hh[2]){season=hh[3];break;}}}if(!season)season=(m===12||m<=2)?"winter":(m<=5)?"spring":(m<=8)?"summer":"autumn";var SB={xmas:"xmas",newyear:"ivory",seollal:"paper",chuseok:"paper",winter:"white",spring:"white",summer:"sky",autumn:"paper"};var SA={xmas:"xmas",newyear:"deepblue",seollal:"seollal",chuseok:"terracotta",winter:"deepblue",spring:"spring",summer:"summer",autumn:"autumn"};var legacyDark=localStorage.getItem("hp_theme")==="dark";var bgRaw=L.getItem("hp_bg_theme");if(bgRaw===null||bgRaw==="")bgRaw=legacyDark?"midnight":"auto";var acRaw=L.getItem("hp_accent")||"auto";var bgPref=BA[bgRaw]||bgRaw;if(bgPref!=="auto"&&BG.indexOf(bgPref)<0)bgPref="white";var bg=bgPref==="auto"?SB[season]:bgPref;var acPref=AA[acRaw]||acRaw;var ac=acPref==="auto"?SA[season]:acPref;if(AC.indexOf(ac)<0)ac="deepblue";var dark=!!DARK[bg];if(dark)de.setAttribute("data-theme","dark");else de.setAttribute("data-theme","light");de.setAttribute("data-bg-theme",bg);de.setAttribute("data-accent",ac);de.setAttribute("data-season",season);var fs=L.getItem("hp_font_scale")||"base";if(fs==="normal")fs="base";if(["base","lg","xl"].indexOf(fs)<0)fs="base";if(fs==="lg"||fs==="xl")de.classList.add("font-lg");if(fs==="xl")de.classList.add("font-xl");de.setAttribute("data-font-scale",fs);var f=function(){var tm=document.querySelector('meta[name=theme-color]');if(tm)tm.setAttribute("content",dark?"#0E0E10":"#141414");};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();}catch(e){}})();</script>
+<style id="hp-dark-sub">
+html[data-theme="dark"]{color-scheme:dark;--canvas:#0E0E10;--surface:#161618;--surface-soft:#1E1E22;--ink:#F5F5F7;--ink-2:#D6D6DC;--sub:#A1A1AA;--muted:#7E7E88;--line:#2A2A30;--line-strong:#3A3A42;--accent:#7AA2F7;--accent-ink:#93C5FD;--accent-soft:#18233A;--accent-solid:#2F5BD0;--accent-text:#93C5FD;--accent-on:#FFFFFF;--green:#5FBF8F;--green-soft:#13241C;--rose:#E08585;--rose-soft:#2A1717;--amber:#E3B27A;--amber-soft:#2A2117;--amber-line:#3D3324;}
+html[data-theme="dark"],html[data-theme="dark"] body{background:#0E0E10;color:var(--ink);}
+html[data-theme="dark"] .site-head{background:rgba(14,14,16,.94);}
+html[data-theme="dark"] .top-disclosure{background:var(--surface);border-color:var(--line);color:var(--sub);}
+html[data-theme="dark"] .verdict{background:var(--amber-soft);border-color:var(--amber-line);color:var(--amber);}
+html[data-theme="dark"] .pill.win{background:var(--green-soft);color:var(--green);}
+html[data-theme="dark"] .pill.out{background:var(--rose-soft);color:var(--rose);}
+html[data-theme="dark"] .pill.code{background:var(--surface-soft);color:var(--sub);border-color:var(--line);}
+html[data-theme="dark"] .vsc-thumbs img,html[data-theme="dark"] .today-pane img,html[data-theme="dark"] .oos-card img{background:var(--surface-soft);}
+/*hp-theme-ext:start*/html[data-theme="light"][data-bg-theme="white"]{--canvas:#FFFFFF;--surface:#FFFFFF;--surface-soft:#F5F5F2;--ink:#141414;--ink-2:#333333;--sub:#5F6368;--muted:#6B7075;--line:#E6E6E2;--line-strong:#D6D6D0;}html[data-theme="light"][data-bg-theme="paper"]{--canvas:#F6F3EE;--surface:#FCFBF8;--surface-soft:#F0EBE2;--ink:#1B1814;--ink-2:#3B352D;--sub:#5E574C;--muted:#6C6558;--line:#E4DCD0;--line-strong:#D2C6B6;}html[data-theme="light"][data-bg-theme="ivory"]{--canvas:#FAF7EF;--surface:#FFFEFA;--surface-soft:#F3EFE4;--ink:#1C1913;--ink-2:#3C372C;--sub:#605A4B;--muted:#6E6857;--line:#E8E1D2;--line-strong:#D8CEBB;}html[data-theme="light"][data-bg-theme="sage"]{--canvas:#F1F5F2;--surface:#F9FBF9;--surface-soft:#E9F0EB;--ink:#131A16;--ink-2:#303C35;--sub:#53635A;--muted:#606F66;--line:#DCE5DF;--line-strong:#C6D4CB;}html[data-theme="light"][data-bg-theme="mint"]{--canvas:#EEF7F3;--surface:#F8FCFA;--surface-soft:#E3F1EA;--ink:#111A16;--ink-2:#2E3D36;--sub:#50665B;--muted:#5D7267;--line:#D5E7DE;--line-strong:#BBD6C9;}html[data-theme="light"][data-bg-theme="sky"]{--canvas:#F0F5FB;--surface:#F9FBFE;--surface-soft:#E6EEF8;--ink:#10161F;--ink-2:#2C3847;--sub:#4E607A;--muted:#5A6C86;--line:#D8E2EF;--line-strong:#BCCEE4;}html[data-theme="light"][data-bg-theme="blue"]{--canvas:#F0F5FB;--surface:#F9FBFE;--surface-soft:#E6EEF8;--ink:#10161F;--ink-2:#2C3847;--sub:#4E607A;--muted:#5A6C86;--line:#D8E2EF;--line-strong:#BCCEE4;}html[data-theme="light"][data-bg-theme="lavender"]{--canvas:#F4F2FA;--surface:#FBFAFE;--surface-soft:#ECE9F6;--ink:#17141F;--ink-2:#342F45;--sub:#59547A;--muted:#655F86;--line:#DFDAEF;--line-strong:#C9C1E2;}html[data-theme="light"][data-bg-theme="peach"]{--canvas:#FDF3EE;--surface:#FFFBF9;--surface-soft:#F9EAE2;--ink:#1F1713;--ink-2:#3E322B;--sub:#66564D;--muted:#74645A;--line:#F0DDD3;--line-strong:#E2C5B5;}html[data-theme="light"][data-bg-theme="sand"]{--canvas:#F5F0E6;--surface:#FCFAF4;--surface-soft:#EFE8D8;--ink:#1B1811;--ink-2:#3A3529;--sub:#5D5747;--muted:#6A6452;--line:#E3D9C4;--line-strong:#D1C3A6;}html[data-theme="light"][data-bg-theme="xmas"]{--canvas:#F2F7F3;--surface:#FCFDFB;--surface-soft:#EAF2EC;--ink:#131A16;--ink-2:#303C35;--sub:#53635A;--muted:#606F66;--line:#DCE6DE;--line-strong:#C6D5C9;}html[data-theme="dark"][data-bg-theme="midnight"]{--canvas:#0E0E10;--surface:#161618;--surface-soft:#1E1E22;--line:#2A2A30;--line-strong:#3A3A42;--ink:#F5F5F7;--ink-2:#D6D6DC;--sub:#A1A1AA;--muted:#9B9BA6;}html[data-theme="dark"][data-bg-theme="charcoal"]{--canvas:#161616;--surface:#1F1F1F;--surface-soft:#282828;--line:#333333;--line-strong:#474747;--ink:#F2F2F2;--ink-2:#D4D4D4;--sub:#A6A6A6;--muted:#9E9E9E;}html[data-theme="dark"][data-bg-theme="espresso"]{--canvas:#14100C;--surface:#1E1813;--surface-soft:#29211A;--line:#362C22;--line-strong:#4A3C2F;--ink:#F5EFE6;--ink-2:#DED4C6;--sub:#B3A594;--muted:#AB9D8C;}html[data-theme="dark"][data-bg-theme="navy"]{--canvas:#0B1120;--surface:#121A2C;--surface-soft:#1A2438;--line:#25324A;--line-strong:#354664;--ink:#EEF3FB;--ink-2:#D3DDEC;--sub:#9AAAC4;--muted:#94A4BE;}html[data-theme="dark"][data-bg-theme="forest"]{--canvas:#0D1512;--surface:#14201B;--surface-soft:#1C2B24;--line:#29392F;--line-strong:#3A5044;--ink:#EEF6F1;--ink-2:#D2E2D8;--sub:#9CB3A5;--muted:#95AC9E;}html[data-theme="light"][data-accent="deepblue"]{--accent:#1E40AF;--accent-ink:#1A3693;--accent-soft:#E8EDFB;--accent-solid:#1E40AF;--accent-text:#1A3693;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="ink"]{--accent:#141414;--accent-ink:#1F1F1F;--accent-soft:#F2F2F0;--accent-solid:#141414;--accent-text:#1F1F1F;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="forest"]{--accent:#15803D;--accent-ink:#14532D;--accent-soft:#E8F5EC;--accent-solid:#166534;--accent-text:#14532D;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="coral"]{--accent:#E2554A;--accent-ink:#B03128;--accent-soft:#FDECEB;--accent-solid:#BE3A30;--accent-text:#B03128;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="burgundy"]{--accent:#9B1C31;--accent-ink:#7A1F2E;--accent-soft:#FBEBEE;--accent-solid:#8A1A2B;--accent-text:#7A1F2E;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="cobalt"]{--accent:#2457D6;--accent-ink:#1C44AA;--accent-soft:#EBF0FC;--accent-solid:#2457D6;--accent-text:#1C44AA;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="amber"]{--accent:#B45309;--accent-ink:#8A3F07;--accent-soft:#FBEFE2;--accent-solid:#B45309;--accent-text:#8A3F07;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="plum"]{--accent:#7343D6;--accent-ink:#5A32A8;--accent-soft:#F2ECFC;--accent-solid:#6B3CC9;--accent-text:#5A32A8;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="teal"]{--accent:#0F766E;--accent-ink:#0E5F66;--accent-soft:#E6F5F4;--accent-solid:#0F766E;--accent-text:#0E5F66;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="rose"]{--accent:#D6336C;--accent-ink:#A6264F;--accent-soft:#FDECF2;--accent-solid:#BE2B5E;--accent-text:#A6264F;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="slate"]{--accent:#475569;--accent-ink:#334155;--accent-soft:#EEF2F6;--accent-solid:#3B4A5E;--accent-text:#334155;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="olive"]{--accent:#65731F;--accent-ink:#4D5A14;--accent-soft:#F1F4E3;--accent-solid:#55621A;--accent-text:#4D5A14;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="indigo"]{--accent:#4338CA;--accent-ink:#3538A8;--accent-soft:#EEEDFD;--accent-solid:#4338CA;--accent-text:#3538A8;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="terracotta"]{--accent:#C2502A;--accent-ink:#9A4520;--accent-soft:#FCEEE7;--accent-solid:#A8451F;--accent-text:#9A4520;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="emerald"]{--accent:#15805A;--accent-ink:#0F6446;--accent-soft:#E6F4EE;--accent-solid:#15805A;--accent-text:#0F6446;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="xmas"]{--accent:#B4232E;--accent-ink:#8E1A24;--accent-soft:#FBECEC;--accent-solid:#B4232E;--accent-text:#9E1E28;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="seollal"]{--accent:#8C1D2F;--accent-ink:#6E1624;--accent-soft:#F8EEE6;--accent-solid:#8C1D2F;--accent-text:#7A1A29;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="spring"]{--accent:#D94F6A;--accent-ink:#B0334D;--accent-soft:#FDEFF1;--accent-solid:#BC3550;--accent-text:#B8334E;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="summer"]{--accent:#2457D6;--accent-ink:#1C44AA;--accent-soft:#EBF0FC;--accent-solid:#2457D6;--accent-text:#1C44AA;--accent-on:#FFFFFF;}html[data-theme="light"][data-accent="autumn"]{--accent:#B45309;--accent-ink:#8A3F07;--accent-soft:#FBEFE2;--accent-solid:#B45309;--accent-text:#8A3F07;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="deepblue"]{--accent:#93B4FF;--accent-ink:#BFD2FF;--accent-soft:rgba(30,64,175,.32);--accent-solid:#2F5BD0;--accent-text:#93B4FF;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="ink"]{--accent:#F2F2F4;--accent-ink:#FFFFFF;--accent-soft:rgba(255,255,255,.12);--accent-solid:#E4E4E7;--accent-text:#F2F2F4;--accent-on:#141414;}html[data-theme="dark"][data-accent="forest"]{--accent:#6FD3A3;--accent-ink:#9BE6C1;--accent-soft:rgba(22,163,74,.24);--accent-solid:#1E7A4B;--accent-text:#6FD3A3;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="coral"]{--accent:#FF8E82;--accent-ink:#FFB4AB;--accent-soft:rgba(226,85,74,.24);--accent-solid:#C24A40;--accent-text:#FF8E82;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="burgundy"]{--accent:#F08A9B;--accent-ink:#FFB3C0;--accent-soft:rgba(155,28,49,.36);--accent-solid:#9E2438;--accent-text:#F08A9B;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="cobalt"]{--accent:#7FA8FF;--accent-ink:#A9C4FF;--accent-soft:rgba(36,87,214,.30);--accent-solid:#2F5BD0;--accent-text:#7FA8FF;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="amber"]{--accent:#F2B35C;--accent-ink:#FFD08F;--accent-soft:rgba(180,83,9,.30);--accent-solid:#9A5A10;--accent-text:#F2B35C;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="plum"]{--accent:#C39BFF;--accent-ink:#D9BFFF;--accent-soft:rgba(115,67,214,.32);--accent-solid:#6B3CC9;--accent-text:#C39BFF;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="teal"]{--accent:#4FD1D9;--accent-ink:#8FE6EB;--accent-soft:rgba(15,118,110,.32);--accent-solid:#11736C;--accent-text:#4FD1D9;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="rose"]{--accent:#FF8FB0;--accent-ink:#FFB7CC;--accent-soft:rgba(214,51,108,.26);--accent-solid:#B62E60;--accent-text:#FF8FB0;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="slate"]{--accent:#A5B4C8;--accent-ink:#C4D0DF;--accent-soft:rgba(71,85,105,.38);--accent-solid:#52647C;--accent-text:#A5B4C8;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="olive"]{--accent:#B5C46A;--accent-ink:#CFDC8E;--accent-soft:rgba(101,115,31,.34);--accent-solid:#5C6A1C;--accent-text:#B5C46A;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="indigo"]{--accent:#9AA5FF;--accent-ink:#BFC7FF;--accent-soft:rgba(67,56,202,.34);--accent-solid:#4338CA;--accent-text:#9AA5FF;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="terracotta"]{--accent:#F09A6B;--accent-ink:#FFB78F;--accent-soft:rgba(194,80,42,.30);--accent-solid:#A8451F;--accent-text:#F09A6B;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="emerald"]{--accent:#4FD1A0;--accent-ink:#8FE3C0;--accent-soft:rgba(21,128,90,.28);--accent-solid:#15805A;--accent-text:#4FD1A0;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="xmas"]{--accent:#FF8A8A;--accent-ink:#FFB3B3;--accent-soft:rgba(180,35,46,.26);--accent-solid:#B4232E;--accent-text:#FF8A8A;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="seollal"]{--accent:#E89AA6;--accent-ink:#F5C2CA;--accent-soft:rgba(140,29,47,.30);--accent-solid:#8C1D2F;--accent-text:#E89AA6;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="spring"]{--accent:#FF8FA3;--accent-ink:#FFB7C3;--accent-soft:rgba(217,79,106,.24);--accent-solid:#BC3550;--accent-text:#FF8FA3;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="summer"]{--accent:#7AA2FF;--accent-ink:#A9C1FF;--accent-soft:rgba(36,87,214,.28);--accent-solid:#2457D6;--accent-text:#7AA2FF;--accent-on:#FFFFFF;}html[data-theme="dark"][data-accent="autumn"]{--accent:#F0A85A;--accent-ink:#FFC98F;--accent-soft:rgba(180,83,9,.26);--accent-solid:#B45309;--accent-text:#F0A85A;--accent-on:#FFFFFF;}html[data-theme="light"][data-bg-theme]{background:var(--canvas);}html[data-theme="light"][data-bg-theme] body{background:var(--canvas);color:var(--ink);}html[data-theme="light"][data-bg-theme] .site-head{background:var(--surface);}html[data-theme="light"][data-bg-theme] .btn:not(.primary),html[data-theme="light"][data-bg-theme] .vcard,html[data-theme="light"][data-bg-theme] .cmp-card,html[data-theme="light"][data-bg-theme] .alt-card,html[data-theme="light"][data-bg-theme] .store-btn,html[data-theme="light"][data-bg-theme] .disclosure,html[data-theme="light"][data-bg-theme] .controls,html[data-theme="light"][data-bg-theme] .list-view,html[data-theme="light"][data-bg-theme] .ccard,html[data-theme="light"][data-bg-theme] .tg-strip,html[data-theme="light"][data-bg-theme] .search-input,html[data-theme="light"][data-bg-theme] .reset-btn,html[data-theme="light"][data-bg-theme] .view-toggle,html[data-theme="light"][data-bg-theme] .chip-toggle,html[data-theme="light"][data-bg-theme] .state-msg,html[data-theme="light"][data-bg-theme] .empty-msg,html[data-theme="light"][data-bg-theme] .mini,html[data-theme="light"][data-bg-theme] .to-top,html[data-theme="light"][data-bg-theme] .media .pill-rev{background:var(--surface);}html[data-theme="light"][data-bg-theme] .top-disclosure{background:var(--surface-soft);}/*hp-theme-ext:end*/</style>
+<!-- v20-dark:end -->
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<title>크리넥스 마스크 vs 미마 마스크 비교 — 마스크 가격·리뷰·단점 | 하루픽</title>
+<meta name="description" content="크리넥스 마스크 vs 미마 마스크 — 18,100원·리뷰 18,033개 vs 31,450원·리뷰 25,465개. 단위가격·장단점 비교. 결론: 가성비·가격은 A, 50개입·리뷰는 B.">
+<link rel="canonical" href="https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="/img/logo.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="하루픽">
+<meta property="og:title" content="크리넥스 마스크 vs 미마 마스크 비교 — 마스크 가격·리뷰·단점 | 하루픽">
+<meta property="og:description" content="크리넥스 마스크 vs 미마 마스크 — 18,100원·리뷰 18,033개 vs 31,450원·리뷰 25,465개. 단위가격·장단점 비교. 결론: 가성비·가격은 A, 50개입·리뷰는 B.">
+<meta property="og:url" content="https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html">
+<meta property="og:image" content="https://harupick.github.io/img/mask-kleenex-kf80.jpg">
+<meta property="og:image:alt" content="크리넥스 마스크 vs 미마 마스크">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="크리넥스 마스크 vs 미마 마스크 비교 — 마스크 가격·리뷰·단점 | 하루픽">
+<meta name="twitter:description" content="크리넥스 마스크 vs 미마 마스크 — 18,100원·리뷰 18,033개 vs 31,450원·리뷰 25,465개. 단위가격·장단점 비교. 결론: 가성비·가격은 A, 50개입·리뷰는 B.">
+<meta name="twitter:image" content="https://harupick.github.io/img/mask-kleenex-kf80.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#webpage","url":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html","name":"크리넥스 마스크 vs 미마 마스크 비교 — 마스크 가격·리뷰·단점 | 하루픽","description":"크리넥스 마스크 vs 미마 마스크 — 18,100원·리뷰 18,033개 vs 31,450원·리뷰 25,465개. 단위가격·장단점 비교. 결론: 가성비·가격은 A, 50개입·리뷰는 B.","inLanguage":"ko-KR","isPartOf":{"@type":"WebSite","name":"하루픽 셀렉트샵","url":"https://harupick.github.io/"},"breadcrumb":{"@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#breadcrumb"},"mainEntity":{"@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#list"}},{"@type":"ItemList","@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#list","name":"크리넥스 마스크 vs 미마 마스크 비교","numberOfItems":2,"itemListOrder":"https://schema.org/ItemListOrderAscending","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#product-a","name":"크리넥스 입체형 라이트핏 마스크 대형 KF80, 1개입, 40개, 블랙","brand":{"@type":"Brand","name":"크리넥스"},"sku":"mask-kleenex-kf80","image":"https://harupick.github.io/img/mask-kleenex-kf80.jpg","category":"건강·영양제·마사지","description":"입체형 라이트핏 KF80 마스크 대형 40개입으로, 겨울철 외출·출퇴근용으로 챙기기 좋아요. 단점: 1회용이라 40개를 다 쓰면 재구매 필요 · 패스: 세탁해서 다시 쓰는 마스크를 찾으면","url":"https://harupick.github.io/p/mask-kleenex-kf80.html","offers":{"@type":"Offer","price":"18100","priceCurrency":"KRW","url":"https://link.coupang.com/a/jJECP6I5FQ"}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#product-b","name":"미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색","brand":{"@type":"Brand","name":"미마"},"sku":"mask-mima-kf94-adult-5","image":"https://harupick.github.io/img/mask-mima-kf94-adult-5.jpg","category":"건강·영양제·마사지","description":"미마 KF94 성인용 흰색 마스크 10개입 5팩(총 50매)으로 1매당 약 629원, 미세먼지·감기 대비에 좋아요. 단점: 50매로 성인용 흰색 한 가지이고 밀착형이라 안경에 김이 설 수 있음 · 패스: 새부리형을 원하면","url":"https://link.coupang.com/a/jLbaO8sCui","offers":{"@type":"Offer","price":"31450","priceCurrency":"KRW","url":"https://link.coupang.com/a/jLbaO8sCui"}}}]},{"@type":"BreadcrumbList","@id":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"하루픽","item":"https://harupick.github.io/"},{"@type":"ListItem","position":2,"name":"오늘의 맞대결 아카이브","item":"https://harupick.github.io/vs/"},{"@type":"ListItem","position":3,"name":"크리넥스 마스크 vs 미마 마스크","item":"https://harupick.github.io/vs/mask-kleenex-kf80--mask-mima-kf94-adult-5.html"}]}]}
+</script>
+<style>
+:root{color-scheme:light;--canvas:#F7F7F5;--surface:#FFFFFF;--surface-soft:#F2F2EF;--ink:#141414;--ink-2:#2E2E2E;--sub:#5F6368;--muted:#666B70;--line:#E6E6E2;--line-strong:#D6D6D0;--accent:#1E40AF;--accent-ink:#1A3693;--accent-soft:#E8EDFB;--accent-solid:#1E40AF;--accent-text:#1A3693;--accent-on:#FFFFFF;--green:#2F6B4F;--green-soft:#F1F5F1;--rose:#9E3B3B;--rose-soft:#FBF2F2;--amber:#7A4A1E;--amber-soft:#FAF6EE;--amber-line:#EFE6D6;--container:1000px}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--canvas)}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:15px;line-height:1.6;letter-spacing:-.015em;word-break:keep-all;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+img{max-width:100%}
+a{color:var(--accent-ink)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--container);margin:0 auto;padding:14px 20px 92px}
+@media (max-width:520px){.wrap{padding:12px 14px 84px}}
+/* site head — /drops/·/p/ 하위 페이지와 같은 헤더 */
+.site-head{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.head-inner{max-width:var(--container);margin:0 auto;padding:0 20px;min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);min-width:0}
+.logo{width:32px;height:32px;border-radius:8px;object-fit:cover;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand-name{font-size:16px;font-weight:700;letter-spacing:-.04em;white-space:nowrap}
+.brand-en{font-size:8.5px;font-weight:600;letter-spacing:.14em;color:var(--muted);white-space:nowrap;text-transform:uppercase}
+.head-nav{display:flex;align-items:center;gap:18px;flex:0 0 auto}
+.head-nav a{font-size:11.5px;font-weight:600;color:var(--sub);text-decoration:none;padding:8px 0;white-space:nowrap}
+.head-nav a:hover{color:var(--ink)}
+.head-nav a.is-current{color:var(--ink);font-weight:700}
+@media (max-width:760px){.head-nav .hn-drops,.head-nav .hn-all,.head-nav .hn-guide{display:none}}
+@media (max-width:520px){.head-inner{padding:0 14px;min-height:54px}.brand-en{display:none}.brand-name{font-size:15px}.head-nav{gap:11px}.head-nav a{font-size:11px}}
+/* disclosure · crumb · page head */
+.top-disclosure{margin:0 0 12px;padding:8px 12px;border-radius:6px;background:var(--surface);border:1px solid var(--line);font-size:11.5px;line-height:1.55;font-weight:500;color:var(--sub);overflow-wrap:anywhere}
+.top-disclosure b{color:var(--ink);font-weight:700}
+.crumb{margin:0 0 14px;font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.crumb a{color:var(--sub);text-decoration:none}
+.crumb a:hover{color:var(--ink);text-decoration:underline}
+.crumb .sep{color:var(--line-strong)}
+.crumb .cur{color:var(--ink-2);font-weight:600}
+.page-head{padding:2px 0 4px}
+.kicker{display:inline-flex;align-items:center;gap:8px;margin:0;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--accent-ink)}
+.kicker::before{content:"";width:16px;height:2px;background:var(--accent-ink)}
+h1{margin:8px 0 8px;font-size:clamp(26px,4vw,38px);line-height:1.2;letter-spacing:-.045em;font-weight:800}
+h2{margin:28px 0 8px;font-size:20px;line-height:1.35;letter-spacing:-.03em}
+h2 .cnt{font-size:13px;color:var(--sub);font-weight:600;margin-left:4px}
+h2 .vs{font-size:.72em;color:var(--sub);font-weight:800;padding:0 4px}
+.hl{font-weight:800}
+.lead{margin:0;font-size:14.5px;line-height:1.7;color:var(--ink-2);max-width:780px}
+.meta{margin:6px 0 0;font-size:12px;line-height:1.6;color:var(--sub)}
+.sec-note{margin:0 0 10px;font-size:12.5px;line-height:1.65;color:var(--sub)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:0;list-style:none;max-width:560px}
+.kpi{display:flex;flex-direction:column;gap:2px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-align:center}
+.kpi-k{font-size:11.5px;font-weight:700;color:var(--sub)}
+.kpi-v{font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
+@media (max-width:420px){.kpi{padding:8px 4px}.kpi-v{font-size:15.5px}}
+/* today card */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+#today{scroll-margin-top:72px;margin:16px 0 0;border-color:var(--line-strong)}
+#today h2{margin:6px 0 4px;font-size:22px}
+.verdict{background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:14.5px;color:var(--ink)}
+.verdict .vk{display:inline-block;font-size:11.5px;font-weight:800;color:var(--amber);margin-right:6px}
+.today-media{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin:12px 0 0}
+.today-pane{display:flex;align-items:center;gap:12px;min-width:0;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.today-pane:hover{border-color:var(--ink)}
+.today-pane img{width:84px;height:84px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--surface-soft);flex:0 0 auto}
+.tp-body{min-width:0;display:flex;flex-direction:column;gap:1px}
+.tp-side{font-size:11px;font-weight:800;color:var(--sub);display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.tp-name{font-size:14px;line-height:1.4;font-weight:800}
+.tp-price{font-size:15.5px;font-weight:800;font-variant-numeric:tabular-nums}
+.tp-meta{font-size:11.5px;line-height:1.5;color:var(--sub)}
+.vs-badge{display:flex;align-items:center;justify-content:center;width:40px;height:40px;align-self:center;border-radius:50%;border:1px solid var(--line-strong);background:var(--surface-soft);font-size:12px;font-weight:800;color:var(--sub)}
+@media (max-width:640px){.today-media{grid-template-columns:1fr;gap:8px}.vs-badge{width:100%;height:24px;border-radius:999px}}
+/* buttons · pills */
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:800;text-decoration:none;line-height:1.25;text-align:center}
+.btn.primary{background:var(--accent-solid);border:1px solid var(--accent-solid);color:var(--accent-on)}
+.btn.ghost{border:1px solid var(--line);background:var(--surface);color:var(--accent-ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+@media (max-width:480px){.btns .btn{flex:1 1 100%}}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.7;white-space:nowrap}
+.pill.out{background:var(--rose-soft);color:var(--rose);border:1px solid transparent}
+.pill.code{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line)}
+.pill.win{background:var(--green-soft);color:var(--green)}
+/* category chips + sections */
+.cat-nav{margin:26px 0 0}
+.cat-nav h2{margin:0 0 4px}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.cats a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:12.5px;font-weight:700;text-decoration:none;color:var(--ink)}
+.cats a:hover{border-color:var(--ink)}
+.cats span{color:var(--sub);font-weight:600;font-size:11.5px}
+.cat-sec{scroll-margin-top:72px}
+.vs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 0;padding:0;list-style:none}
+@media (max-width:680px){.vs-grid{grid-template-columns:1fr}}
+.vs-card{display:flex;gap:12px;align-items:center;min-height:76px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.vs-card:hover{border-color:var(--ink)}
+.vsc-thumbs{display:flex;align-items:center;gap:4px;flex:0 0 auto}
+.vsc-thumbs img{width:60px;height:60px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--surface-soft)}
+.vsc-vs{font-size:10.5px;font-weight:800;color:var(--sub)}
+.vsc-body{min-width:0;flex:1 1 auto;display:flex;flex-direction:column;gap:1px}
+.vsc-names{font-size:13.5px;line-height:1.4;font-weight:600}
+.vsc-names b{font-weight:800}
+.vsc-verdict{font-size:12px;font-weight:700;color:var(--green)}
+.vsc-prices{font-size:11.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.vsc-flags{flex:0 0 auto;display:flex;flex-direction:column;gap:4px;align-items:flex-end}
+@media (max-width:420px){.vsc-thumbs img{width:48px;height:48px}.vs-card{gap:9px;padding:9px 10px}.vsc-names{font-size:12.5px}}
+/* out-of-stock notice */
+.oos-sec{scroll-margin-top:72px}
+.oos-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 0;padding:0;list-style:none}
+@media (max-width:680px){.oos-list{grid-template-columns:1fr}}
+.oos-card{display:flex;align-items:center;gap:10px;min-height:64px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.oos-card:hover{border-color:var(--ink)}
+.oos-card img{width:48px;height:48px;object-fit:cover;border-radius:9px;border:1px solid var(--line);background:var(--surface-soft);flex:0 0 auto}
+.oos-body{min-width:0;flex:1 1 auto;display:flex;flex-direction:column;gap:1px}
+.oos-body b{font-size:13px;line-height:1.4;font-weight:700}
+.oos-body span{font-size:11.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+/* footer */
+.site-foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.foot-about{margin:0;max-width:760px;font-size:12px;line-height:1.7;color:var(--sub)}
+.disclosure{padding:14px 16px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-size:11.5px;line-height:1.7;color:var(--sub)}
+.disclosure-title{display:inline-block;margin-bottom:3px;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--ink)}
+.disclosure p{margin:0}
+.disclosure strong{color:var(--ink)}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:11.5px;font-weight:600;color:var(--sub)}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{color:var(--ink);text-decoration:underline}
+.foot-sep{color:var(--line-strong);font-weight:400}
+
+/* pair page */
+#compare,#products,#quiz,#related,#a,#b{scroll-margin-top:72px}
+h1 .vs{font-size:.62em;color:var(--sub);font-weight:800;padding:0 4px}
+.h1-aux{display:block;margin:2px 0 0;font-size:14px;font-weight:600;color:var(--sub);letter-spacing:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.toc a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:12.5px;font-weight:700;text-decoration:none;color:var(--ink)}
+.toc a:hover{border-color:var(--ink)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:10px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:560px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--surface-soft);font-size:12.5px;white-space:nowrap;color:var(--ink)}
+tbody th{background:var(--surface-soft);font-size:12.5px;white-space:nowrap;font-weight:700;color:var(--sub);width:92px}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+td strong{font-weight:800}
+.prod{display:flex;gap:14px;align-items:flex-start}
+.prod img{width:112px;height:112px;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--surface-soft);flex:0 0 auto}
+.prod-body{min-width:0;flex:1 1 auto}
+.prod-body h3{font-size:16.5px;line-height:1.45;margin:2px 0 4px;letter-spacing:-.02em}
+.price{margin:2px 0 0;font-size:20px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.unit{margin:0;font-size:12px;color:var(--sub)}
+.fit{font-size:13.5px;margin:8px 0 2px}
+.fit b{color:var(--green)}
+.con{font-size:13.5px;color:var(--sub);margin:2px 0 0}
+.con b{color:var(--ink-2)}
+.oos-note{margin:6px 0 0;font-size:12px;color:var(--rose);font-weight:600}
+.answer{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0 0}
+.answer .ap{margin:4px 0 0;font-size:16px;font-weight:800}
+.answer .note{margin:6px 0 0;font-size:12.5px;line-height:1.65;color:var(--sub)}
+.related{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 0;padding:0;list-style:none}
+@media (max-width:680px){.related{grid-template-columns:1fr}}
+.related a{display:block;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.related a:hover{border-color:var(--ink)}
+.related b{display:block;font-size:13px;line-height:1.4;font-weight:700}
+.related span{display:block;margin-top:2px;font-size:11.5px;color:var(--sub)}
+.sec-links{margin:10px 0 0;font-size:12.5px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin:26px 0 0;font-size:12.5px}
+.pager a{display:block;flex:1 1 0;min-width:0;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pager a:hover{border-color:var(--ink)}
+.pager a.next{text-align:right}
+.today-line{margin:10px 0 0;font-size:12.5px;color:var(--sub)}
+@media (max-width:480px){.pager{flex-direction:column}.prod{gap:10px}.prod img{width:84px;height:84px}}
+</style>
+<!-- hp-subpage-font:start -->
+<style id="hp-subpage-font">
+html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .brand-name{font-size:18.5px}html.font-lg .brand-en{font-size:12px}html.font-lg .head-nav a{font-size:13px}html.font-lg .top-disclosure{font-size:13px}html.font-lg .crumb{font-size:13px}html.font-lg .kicker{font-size:13px}html.font-lg h1{font-size:clamp(30px,4vw,43.5px)}html.font-lg h2{font-size:23px}html.font-lg h2 .cnt{font-size:15px}html.font-lg .lead{font-size:16.5px}html.font-lg .meta{font-size:14px}html.font-lg .sec-note{font-size:14.5px}html.font-lg .kpi-k{font-size:13px}html.font-lg .kpi-v{font-size:20.5px}html.font-lg #today h2{font-size:25.5px}html.font-lg .verdict{font-size:16.5px}html.font-lg .verdict .vk{font-size:13px}html.font-lg .tp-side{font-size:12.5px}html.font-lg .tp-name{font-size:16px}html.font-lg .tp-price{font-size:18px}html.font-lg .tp-meta{font-size:13px}html.font-lg .vs-badge{font-size:14px}html.font-lg .btn{font-size:16px}html.font-lg .pill{font-size:12.5px}html.font-lg .cats a{font-size:14.5px}html.font-lg .cats span{font-size:13px}html.font-lg .vsc-vs{font-size:12px}html.font-lg .vsc-names{font-size:15.5px}html.font-lg .vsc-verdict{font-size:14px}html.font-lg .vsc-prices{font-size:13px}html.font-lg .oos-body b{font-size:15px}html.font-lg .oos-body span{font-size:13px}html.font-lg .foot-about{font-size:14px}html.font-lg .disclosure{font-size:13px}html.font-lg .disclosure-title{font-size:12px}html.font-lg .foot-bottom{font-size:12.5px}html.font-lg .foot-links{font-size:13px}html.font-lg .h1-aux{font-size:16px}html.font-lg .toc a{font-size:14.5px}html.font-lg table{font-size:15.5px}html.font-lg thead th{font-size:14.5px}html.font-lg tbody th{font-size:14.5px}html.font-lg .prod-body h3{font-size:19px}html.font-lg .price{font-size:23px}html.font-lg .unit{font-size:14px}html.font-lg .fit{font-size:15.5px}html.font-lg .con{font-size:15.5px}html.font-lg .oos-note{font-size:14px}html.font-lg .answer .ap{font-size:18.5px}html.font-lg .answer .note{font-size:14.5px}html.font-lg .related b{font-size:15px}html.font-lg .related span{font-size:13px}html.font-lg .sec-links{font-size:14.5px}html.font-lg .pager{font-size:14.5px}html.font-lg .today-line{font-size:14.5px}@media (max-width:520px){html.font-lg .brand-name{font-size:17px}html.font-lg .head-nav a{font-size:12.5px}}@media (max-width:420px){html.font-lg .kpi-v{font-size:18px}}@media (max-width:420px){html.font-lg .vsc-names{font-size:14.5px}}html.font-xl .brand-name{font-size:21px}html.font-xl .brand-en{font-size:14px}html.font-xl .head-nav a{font-size:15px}html.font-xl .top-disclosure{font-size:15px}html.font-xl .crumb{font-size:15px}html.font-xl .kicker{font-size:15px}html.font-xl h1{font-size:clamp(34px,4vw,49.5px)}html.font-xl h2{font-size:26px}html.font-xl h2 .cnt{font-size:17px}html.font-xl .lead{font-size:19px}html.font-xl .meta{font-size:15.5px}html.font-xl .sec-note{font-size:16px}html.font-xl .kpi-k{font-size:15px}html.font-xl .kpi-v{font-size:23.5px}html.font-xl #today h2{font-size:28.5px}html.font-xl .verdict{font-size:19px}html.font-xl .verdict .vk{font-size:15px}html.font-xl .tp-side{font-size:14.5px}html.font-xl .tp-name{font-size:18px}html.font-xl .tp-price{font-size:20px}html.font-xl .tp-meta{font-size:15px}html.font-xl .vs-badge{font-size:15.5px}html.font-xl .btn{font-size:18px}html.font-xl .pill{font-size:14.5px}html.font-xl .cats a{font-size:16px}html.font-xl .cats span{font-size:15px}html.font-xl .vsc-vs{font-size:14px}html.font-xl .vsc-names{font-size:17.5px}html.font-xl .vsc-verdict{font-size:15.5px}html.font-xl .vsc-prices{font-size:15px}html.font-xl .oos-body b{font-size:17px}html.font-xl .oos-body span{font-size:15px}html.font-xl .foot-about{font-size:15.5px}html.font-xl .disclosure{font-size:15px}html.font-xl .disclosure-title{font-size:14px}html.font-xl .foot-bottom{font-size:14.5px}html.font-xl .foot-links{font-size:15px}html.font-xl .h1-aux{font-size:18px}html.font-xl .toc a{font-size:16px}html.font-xl table{font-size:17.5px}html.font-xl thead th{font-size:16px}html.font-xl tbody th{font-size:16px}html.font-xl .prod-body h3{font-size:21.5px}html.font-xl .price{font-size:26px}html.font-xl .unit{font-size:15.5px}html.font-xl .fit{font-size:17.5px}html.font-xl .con{font-size:17.5px}html.font-xl .oos-note{font-size:15.5px}html.font-xl .answer .ap{font-size:21px}html.font-xl .answer .note{font-size:16px}html.font-xl .related b{font-size:17px}html.font-xl .related span{font-size:15px}html.font-xl .sec-links{font-size:16px}html.font-xl .pager{font-size:16px}html.font-xl .today-line{font-size:16px}@media (max-width:520px){html.font-xl .brand-name{font-size:19.5px}html.font-xl .head-nav a{font-size:14.5px}}@media (max-width:420px){html.font-xl .kpi-v{font-size:20px}}@media (max-width:420px){html.font-xl .vsc-names{font-size:16px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
+</style>
+<!-- hp-subpage-font:end -->
+<!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 하루픽 웹 스트림 · 비동기 로드(CLS 영향 0) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-Y08EGM8ENF");
+window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag === "function") gtag("event", name, params || {}); } catch(e){} };
+</script>
+<!-- BUILD:GA4_END -->
+<!-- BUILD:VS_VIEW --><script>try{window.hpTrack&&hpTrack("vs_view",{pair:"mask-kleenex-kf80--mask-mima-kf94-adult-5",location:"vs_archive"});}catch(e){}</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="/">
+      <img class="logo" src="/img/logo.png" alt="하루픽" width="32" height="32">
+      <span class="brand-text"><span class="brand-name">하루픽 셀렉트샵</span><span class="brand-en">HARUPICK · SELECT SHOP</span></span>
+    </a>
+    <nav class="head-nav" aria-label="주요 메뉴">
+      <a class="hn-cur is-current" href="/vs/">오늘의 맞대결</a>
+      <a class="hn-drops" href="/drops/">오늘 내린 상품</a>
+      <a class="hn-all" href="/all/">전체 상품</a>
+      <a class="hn-guide" href="/guide/">가이드</a>
+      <a class="hn-home" href="/">홈으로 ←</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="top">
+<p class="top-disclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요.</p>
+<nav class="crumb" aria-label="현재 위치"><a href="/">하루픽 셀렉트샵</a> <span class="sep" aria-hidden="true">·</span> <a href="/vs/">오늘의 맞대결</a> <span class="sep" aria-hidden="true">·</span> <span class="cur" aria-current="page">크리넥스 마스크 vs 미마 마스크</span></nav>
+<header class="page-head">
+<p class="kicker">건강·영양제·마사지 · 맞대결 41 / 68</p>
+<h1>크리넥스 마스크 <span class="vs">vs</span> 미마 마스크</h1>
+<p class="lead">크리넥스 마스크와 미마 마스크, 같은 건강·영양제·마사지 안 비슷한 가격대 마스크 2종을 가격·리뷰·핵심 강점 3줄로 비교했어요.</p>
+<p class="verdict"><span class="vk">한눈에 결론</span> <strong>가성비·가격은 A, 50개입·리뷰는 B</strong></p>
+<nav aria-label="이 페이지 목차"><ul class="toc"><li><a href="#compare">핵심 차이 비교표</a></li><li><a href="#a">A · 크리넥스 마스크</a></li><li><a href="#b">B · 미마 마스크</a></li><li><a href="#quiz">가성비 퀴즈 정답</a></li><li><a href="#related">같은 카테고리 맞대결</a></li></ul></nav>
+</header>
+<section id="compare" aria-labelledby="cmpTitle">
+<h2 id="cmpTitle">핵심 차이 한눈에 비교</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">비교 항목</th><th scope="col">A · 크리넥스</th><th scope="col">B · 미마</th></tr></thead>
+<tbody>
+<tr><th scope="row">가격 (총액)</th><td><strong>18,100원</strong> <span class="pill win">총액 낮음</span></td><td><strong>31,450원</strong></td></tr>
+<tr><th scope="row">단위가격</th><td>1개당 453원</td><td>1개당 629원</td></tr>
+<tr><th scope="row">리뷰</th><td><strong>18,033개</strong></td><td><strong>25,465개</strong> <span class="pill win">리뷰 많음</span></td></tr>
+<tr><th scope="row">핵심 강점</th><td>1개당 약 453원</td><td>KF94 성인용 · 1개당 약 629원</td></tr>
+<tr><th scope="row">아쉬운 점</th><td>1회용이라 40개를 다 쓰면 재구매 필요</td><td>50매로 성인용 흰색 한 가지이고 밀착형이라 안경에 김이 설 수 있음</td></tr>
+</tbody></table></div>
+<p class="meta">가격·리뷰는 각 상품 카드의 확인일 기준(12/25~12/26)입니다. 실제 가격·재고·배송 조건은 구매처에서 확인해 주세요.</p>
+</section>
+<section id="products" aria-labelledby="prodTitle">
+<h2 id="prodTitle">A · B 상품 자세히</h2>
+<article class="card" id="a" aria-labelledby="aName"><div class="prod"><img src="/img/mask-kleenex-kf80.jpg" alt="크리넥스 라이트핏 마스크 대형 KF80" width="112" height="112" loading="lazy" decoding="async"><div class="prod-body"><p class="kicker">A · 크리넥스 <span class="pill code" aria-label="상품번호 111">#111</span></p><h3 id="aName">크리넥스 입체형 라이트핏 마스크 대형 KF80, 1개입, 40개, 블랙</h3><p class="price">18,100원</p><p class="unit">1개당 약 453원</p><p class="meta">리뷰 18,033개 · 가격·리뷰 12/26 기준</p><p class="fit"><b>이런 분께 딱!</b> 입체형 라이트핏 KF80 마스크 대형 40개입으로, 겨울철 외출·출퇴근용으로 챙기기 좋아요</p><p class="con"><b>아쉬운 점</b> 1회용이라 40개를 다 쓰면 재구매 필요</p><div class="btns"><a class="btn primary" href="https://link.coupang.com/a/jJECP6I5FQ" target="_blank" rel="sponsored noopener noreferrer">A 쿠팡에서 최신 가격 보기 →</a><a class="btn ghost" href="/p/mask-kleenex-kf80.html">A 상세 비교 페이지 →</a></div></div></div></article>
+<article class="card" id="b" aria-labelledby="bName"><div class="prod"><img src="/img/mask-mima-kf94-adult-5.jpg" alt="미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색" width="112" height="112" loading="lazy" decoding="async"><div class="prod-body"><p class="kicker">B · 미마 <span class="pill code" aria-label="상품번호 430">#430</span></p><h3 id="bName">미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색</h3><p class="price">31,450원</p><p class="unit">1개당 약 629원</p><p class="meta">리뷰 25,465개 · 가격·리뷰 12/25 기준</p><p class="fit"><b>이런 분께 딱!</b> 미마 KF94 성인용 흰색 마스크 10개입 5팩(총 50매)으로 1매당 약 629원, 미세먼지·감기 대비에 좋…</p><p class="con"><b>아쉬운 점</b> 50매로 성인용 흰색 한 가지이고 밀착형이라 안경에 김이 설 수 있음</p><div class="btns"><a class="btn primary" href="https://link.coupang.com/a/jLbaO8sCui" target="_blank" rel="sponsored noopener noreferrer">B 쿠팡에서 최신 가격 보기 →</a></div></div></div></article>
+</section>
+<section id="quiz" aria-labelledby="quizTitle">
+<h2 id="quizTitle">가성비 퀴즈 정답</h2>
+<p class="lead">이 둘 중 단위당 실제로 더 싼 쪽은?</p>
+<div class="answer"><p class="meta">정답</p><p class="ap">A · 크리넥스 마스크 — 1개당 176원 더 저렴해요</p></div>
+<p class="meta"><a href="/#heroSection">홈에서 오늘의 맞대결 퀴즈 풀기 →</a></p>
+</section>
+<section id="related" aria-labelledby="relTitle">
+<h2 id="relTitle">같은 카테고리(건강·영양제·마사지) 다른 맞대결</h2>
+<ul class="related"><li><a href="/vs/massager-hyuplus-c11--massager-omron-hvf022-2.html"><b>휴플러스 마사지기 vs 오므론 마사지기</b><span>무선·가격은 A, 리뷰는 B</span></a></li></ul>
+<p class="sec-links"><a href="/vs/#cat-health">« 건강·영양제·마사지 맞대결 전체 보기</a> · <a href="/vs/">전체 68쌍 목록</a></p>
+</section>
+<nav class="pager" aria-label="이전·다음 맞대결">
+<a rel="prev" href="/vs/tumbler-oslo-outback-350--tumbler-locknlock-pop-2.html">← 이전: 오슬로 텀블러 vs 락앤락 텀블러</a>
+<a class="next" rel="next" href="/vs/mop-comet-set-2--mopcloth-monstergel-refill-24-2.html">다음: 코멧 청소포 vs 몬스터겔 청소포 →</a>
+</nav>
+<footer class="site-foot">
+<p class="foot-about">하루픽은 원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·전기세 기준으로 정리하는 셀렉트샵입니다. ‘오늘의 맞대결’은 같은 카테고리·비슷한 가격대의 상품 2종을 공개 데이터(가격·단위가격·리뷰·장단점)로 비교한 결과예요.</p>
+<div id="disclosure" class="disclosure">
+<span class="disclosure-title">광고·제휴 안내</span>
+<p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> ‘순수 정보’ 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 특정 브랜드 협찬·광고비 없이 실제 데이터와 단점 기준으로 정리합니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. (가격·리뷰 데이터 기준일: 2026-12-27)</p>
+</div>
+<div class="foot-bottom">
+<span>© 2026 하루픽 · 익명 운영</span>
+<span>오늘의 맞대결 · 맞대결 41 / 68 · 최근 업데이트 2026-12-27</span>
+</div>
+<nav class="foot-links" aria-label="사이트 링크">
+<a href="/">하루픽 홈</a><span class="foot-sep" aria-hidden="true">·</span>
+<a href="/vs/">오늘의 맞대결 전체</a><span class="foot-sep" aria-hidden="true">·</span>
+<a href="/drops/">오늘 내린 상품</a><span class="foot-sep" aria-hidden="true">·</span>
+<a href="/all/">전체 상품</a><span class="foot-sep" aria-hidden="true">·</span>
+<a href="/guide/">꿀팁 노트</a><span class="foot-sep" aria-hidden="true">·</span>
+<a href="/p/">상품 상세 비교</a>
+</nav>
+</footer>
+</main>
+</body>
+</html>
