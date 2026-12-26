@@ -5618,3 +5618,12 @@ html[data-theme="dark"] #catSheet .cs-sit, html[data-theme="dark"] .cat-sit {
 #catSheet .cs-card, #catSheet .cs-item, .cat-tile {
   min-height: 64px !important; padding: 12px 12px !important; display: flex !important; align-items: center !important;
 }
+
+/* v58: is-quick-filtered — hide category shelf headers during budget/review quick filters */
+#shelvesView.is-quick-filtered .shelf-head,
+#shelvesView.is-quick-filtered .shelf-check,
+#shelvesView.is-quick-filtered .shelf-sub,
+#shelvesView.is-quick-filtered .cat-check,
+#shelvesView.is-quick-filtered .shelf > details { display: none !important; }
+#shelvesView.is-quick-filtered .shelf { margin: 0 !important; padding: 0 !important; border: 0 !important; }
+#shelvesView.is-quick-filtered .shelf .grid { margin-bottom: 12px !important; }

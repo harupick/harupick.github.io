@@ -1367,6 +1367,8 @@
       return;
     }
     renderSfActiveChips();
+    /* v58: 예산(1만 원 이하)·리뷰 필터 시 카테고리 섹션 헤더(01 욕실·수납 등) 숨겨 깔끔한 단일 목록으로 표시 */
+    if(shelvesView) shelvesView.classList.toggle("is-quick-filtered", !!(budgetSel || sfRev));
 
     let visible = 0;
     shelves.forEach(sh => {
