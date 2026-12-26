@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -374,9 +386,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">이불·겨울옷처럼 부피 큰 물건을 66L 통에 넣어 정리하는 와이어 리빙박스 6개 세트예요.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">이불·겨울옷처럼 부피 큰 물건을 66L 통에 넣어 정리하는 와이어 리빙박스 6개 세트예요.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">6개가 66L라 놓을 자리와 보관 부피가 큼</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">작은 옷장·좁은 수납공간이면</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">6개가 66L라 놓을 자리와 보관 부피가 큼</span></div>
         </div>
 
         <div class="cta-row">
@@ -397,13 +409,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>이불·겨울옷을 66L 통에 넣어 정리하려는 자취·1인 가구</li><li>리빙박스 6개를 한 번에 맞추려는 분</li><li>1개당 6,197원대 가격으로 대용량 수납을 찾는 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>6개가 66L라 놓을 자리와 보관 부피가 커요.</li><li>와이어 구조라 안에 넣은 물건 모양이 비칠 수 있어요.</li><li>6개 세트라 37,180원이 한 번에 지출돼요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>작은 옷장·좁은 수납공간을 쓰는 분</li><li>리빙박스 1~2개만 필요한 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>6개가 66L라 놓을 자리와 보관 부피가 커요.</li><li>와이어 구조라 안에 넣은 물건 모양이 비칠 수 있어요.</li><li>6개 세트라 37,180원이 한 번에 지출돼요.</li></ul>
         </div>
       </div>
     </section>
@@ -425,7 +437,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/pantshanger-natureliving.html">
   <span class="cmp-thumb"><img src="../img/pantshanger-natureliving.jpg" alt="네이쳐리빙 논슬립 코팅 1단 바지걸이" loading="lazy"></span>
   <span class="cmp-body">
@@ -433,7 +445,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개</span>
     <span class="cmp-price">8,910원</span>
     <span class="cmp-meta">리뷰 53,154개 · 1개당 약 446원</span>
-    <span class="cmp-con">단점: 두꺼운 패딩·치마는 걸기 어려움</span>
+    <span class="cmp-pro">장점: 바지를 집게 없이 한 벌씩 걸어 수납하는 1단 바지걸이 20개 묶음이에요.</span>
+    <span class="cmp-con">아쉬운 점: 두꺼운 패딩·치마는 걸기 어려움</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/bathmat-natureliving.html">
@@ -443,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">네이쳐리빙 모던데일 뽀송 욕실 발매트 2P</span>
     <span class="cmp-price">8,910원</span>
     <span class="cmp-meta">리뷰 1,988개 · 2장 기준 장당 약 4,455원 (8,910원÷2)</span>
-    <span class="cmp-con">단점: 도톰한 쿠션감은 기대 어려움</span>
+    <span class="cmp-pro">장점: 한 장 세탁하는 동안 다른 장을 까는 2장 구성이라, 샤워 후 물기 밟는 찝찝함이 줄어요.</span>
+    <span class="cmp-con">아쉬운 점: 도톰한 쿠션감은 기대 어려움</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

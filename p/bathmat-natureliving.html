@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -381,9 +393,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">한 장 세탁하는 동안 다른 장을 까는 2장 구성이라, 샤워 후 물기 밟는 찝찝함이 줄어요.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">한 장 세탁하는 동안 다른 장을 까는 2장 구성이라, 샤워 후 물기 밟는 찝찝함이 줄어요.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">도톰한 쿠션감은 기대 어려움</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">발바닥 쿠션용 매트 원할 시</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">도톰한 쿠션감은 기대 어려움</span></div>
         </div>
 
         <div class="cta-row">
@@ -409,13 +421,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>욕실 발매트 2장을 번갈아 쓰며 세탁하고 싶은 분</li><li>미끄럼방지 욕실 매트를 9천 원대에 찾는 분</li><li>60×40cm 크기 욕실 발매트가 필요한 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>도톰한 쿠션감은 기대하기 어려워요.</li><li>리뷰 1,988개로 다른 생활용품보다 표본이 적어요.</li><li>60×40cm 2장 기준이라 욕실 자리 크기를 먼저 재 보세요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>발바닥 쿠션감이 도톰한 매트를 원하는 분</li><li>매트 1장만 필요한 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>도톰한 쿠션감은 기대하기 어려워요.</li><li>리뷰 1,988개로 다른 생활용품보다 표본이 적어요.</li><li>60×40cm 2장 기준이라 욕실 자리 크기를 먼저 재 보세요.</li></ul>
         </div>
       </div>
     </section>
@@ -437,7 +449,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/multitap-sseazio.html">
   <span class="cmp-thumb"><img src="../img/multitap-sseazio.jpg" alt="써지오 개별 멀티탭 3구" loading="lazy"></span>
   <span class="cmp-body">
@@ -445,7 +457,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 1p</span>
     <span class="cmp-price">11,500원</span>
     <span class="cmp-meta">리뷰 94,817개 · 3구 기준 1구당 약 3,833원 (11,500원÷3)</span>
-    <span class="cmp-con">단점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림</span>
+    <span class="cmp-pro">장점: 안 쓰는 가전만 골라 끌 수 있어 대기전력 관리가 쉬운 3구 개별 스위치 멀티탭. 원룸에서 충전기·조명을 한곳에 모은 분께.</span>
+    <span class="cmp-con">아쉬운 점: 스위치가 많아 처음엔 어느 구멍이 어느 가전인지 헷갈림</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

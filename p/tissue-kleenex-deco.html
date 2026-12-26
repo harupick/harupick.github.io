@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -374,9 +386,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">48롤이라 보관 공간을 많이 차지함</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">좁은 화장실·보관 자리가 없으면</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">48롤이라 보관 공간을 많이 차지함</span></div>
         </div>
 
         <div class="cta-row">
@@ -397,13 +409,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>화장지를 48롤 대용량으로 쟁여 두려는 자취·가정</li><li>10m당 201원대 단가로 화장지를 비교하려는 분</li><li>3겹 와이드 롤 화장지를 찾는 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>48롤이라 보관 공간을 많이 차지해요.</li><li>와이드 롤이라 홀더 크기에 맞는지 확인해야 해요.</li><li>묶음 구매라 31,900원이 한 번에 지출돼요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>좁은 화장실·보관 자리가 없는 분</li><li>소량씩 자주 구매하는 편인 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>48롤이라 보관 공간을 많이 차지해요.</li><li>와이드 롤이라 홀더 크기에 맞는지 확인해야 해요.</li><li>묶음 구매라 31,900원이 한 번에 지출돼요.</li></ul>
         </div>
       </div>
     </section>
@@ -425,7 +437,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/tissue-jalpul.html">
   <span class="cmp-thumb"><img src="../img/tissue-jalpul.jpg" alt="잘풀리는집 두툼이화장지 3겹 30m 30롤" loading="lazy"></span>
   <span class="cmp-body">
@@ -433,7 +445,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">잘풀리는집 두툼이화장지 3겹 30m, 30롤</span>
     <span class="cmp-price">14,480원</span>
     <span class="cmp-meta">리뷰 2,490개 · 1롤당 약 483원</span>
-    <span class="cmp-con">단점: 30롤 대용량(보관 부피)·3겹 30m</span>
+    <span class="cmp-pro">장점: 한 번에 30롤 사두고 오래 쓰는 자취 필수템. 롤당 가격이 부담 없어요.</span>
+    <span class="cmp-con">아쉬운 점: 30롤 대용량(보관 부피)·3겹 30m</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/wipes-magicbright.html">
@@ -443,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 80매 × 10개</span>
     <span class="cmp-price">19,900원</span>
     <span class="cmp-meta">리뷰 7,621개 · 1매당 약 25원</span>
-    <span class="cmp-con">단점: 빅사이즈 80매 대용량(휴대 불편)</span>
+    <span class="cmp-pro">장점: 자취방 물티슈를 한 번에 떼어 쓰기 좋은 대용량 10팩 구성.</span>
+    <span class="cmp-con">아쉬운 점: 빅사이즈 80매 대용량(휴대 불편)</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

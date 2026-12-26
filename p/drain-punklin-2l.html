@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -374,9 +386,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">향이 순한 소량 제품을 찾으면</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함</span></div>
         </div>
 
         <div class="cta-row">
@@ -397,13 +409,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>배수구 냄새·막힘을 주기적으로 관리하는 자취·가정</li><li>2L 6개를 쟁여 두고 필요할 때 꺼내 쓰려는 분</li><li>100ml당 179원대 단가로 배수구세정제를 챙기려는 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>2L×6개라 무겁고 보관 공간을 차지해요.</li><li>자극적인 냄새가 있어 고무장갑·환기가 필요해요.</li><li>배관 재질에 따라 사용 가능 여부가 다르니 제품 안내를 먼저 확인하세요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>향이 순한 소량 제품을 찾는 분</li><li>2L 6개를 들고 둘 공간이 부족한 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>2L×6개라 무겁고 보관 공간을 차지해요.</li><li>자극적인 냄새가 있어 고무장갑·환기가 필요해요.</li><li>배관 재질에 따라 사용 가능 여부가 다르니 제품 안내를 먼저 확인하세요.</li></ul>
         </div>
       </div>
     </section>
@@ -425,7 +437,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/dishsoap-pongpong.html">
   <span class="cmp-thumb"><img src="../img/dishsoap-pongpong.jpg" alt="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개" loading="lazy"></span>
   <span class="cmp-body">
@@ -433,7 +445,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개</span>
     <span class="cmp-price">5,950원</span>
     <span class="cmp-meta">리뷰 75,775개 · 100ml당 약 248원 (1L당 약 2,480원)</span>
-    <span class="cmp-con">단점: 리필형(용기 별도)·민트향 호불호</span>
+    <span class="cmp-pro">장점: 기름기 많은 설거지부터 베이킹소다로 닦아내는 주방세제 리필 2개 묶음. 주방세제를 자주 사는 자취·가정에 추천.</span>
+    <span class="cmp-con">아쉬운 점: 리필형(용기 별도)·민트향 호불호</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/detergent-touch.html">
@@ -443,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">터치 라이트 고농축 실내건조 세탁세제 에이프릴, 2.5L × 4개</span>
     <span class="cmp-price">17,860원</span>
     <span class="cmp-meta">리뷰 2,306개 · 1L당 약 1,786원</span>
-    <span class="cmp-con">단점: 2.5L×4개 10L 대용량(보관 공간)</span>
+    <span class="cmp-pro">장점: 실내 건조 냄새 걱정을 줄이고 10L 대용량으로 오래 쓰고 싶은 자취방용.</span>
+    <span class="cmp-con">아쉬운 점: 2.5L×4개 10L 대용량(보관 공간)</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

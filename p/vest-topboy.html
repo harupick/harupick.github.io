@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -381,9 +393,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">코트·자켓 안에 가볍게 겹쳐 입는 남녀공용 U넥 초경량 패딩조끼. 겨울 이너 조끼가 필요한 분께 추천.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">코트·자켓 안에 가볍게 겹쳐 입는 남녀공용 U넥 초경량 패딩조끼. 겨울 이너 조끼가 필요한 분께 추천.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">얇은 충전재(한겨울 단독 착용 한계)</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">두꺼운 방한 조끼 원할 시</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">얇은 충전재(한겨울 단독 착용 한계)</span></div>
         </div>
 
         <div class="cta-row">
@@ -409,13 +421,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>코트·자켓 안에 겹쳐 입을 이너 조끼가 필요한 분</li><li>초경량 U넥 패딩조끼를 찾는 분</li><li>S~4XL 남녀공용 사이즈가 필요한 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>충전재가 얇아 한겨울에는 단독 착용이 어려워요.</li><li>남녀공용 S~4XL이라 사이즈표를 꼭 확인하세요.</li><li>무료배송 표기 상품이라도 최종 배송 조건은 결제 화면에서 확인하세요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>두꺼운 방한 조끼를 원하는 분</li><li>한겨울에 단독으로 입을 조끼가 필요한 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>충전재가 얇아 한겨울에는 단독 착용이 어려워요.</li><li>남녀공용 S~4XL이라 사이즈표를 꼭 확인하세요.</li><li>무료배송 표기 상품이라도 최종 배송 조건은 결제 화면에서 확인하세요.</li></ul>
         </div>
       </div>
     </section>
@@ -437,7 +449,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/socks-duballo.html">
   <span class="cmp-thumb"><img src="../img/socks-duballo.jpg" alt="두발로 남성용 2중 파일 등산 양말 10켤레" loading="lazy"></span>
   <span class="cmp-body">
@@ -445,7 +457,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">두발로 남성용 2중 파일 등산 양말 10켤레</span>
     <span class="cmp-price">12,900원</span>
     <span class="cmp-meta">리뷰 17,977개 · 1켤레당 약 1,290원</span>
-    <span class="cmp-con">단점: 두꺼운 파일(구두·실내화엔 부피)</span>
+    <span class="cmp-pro">장점: 겨울 등산·출퇴근용 두꺼운 파일 양말을 10켤레 한 번에.</span>
+    <span class="cmp-con">아쉬운 점: 두꺼운 파일(구두·실내화엔 부피)</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

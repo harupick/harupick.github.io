@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -382,9 +394,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">맥세이프로 휴대폰을 고정하고 충전 중 발열은 펠티어 쿨링으로 다스리는 차량용 거치대. 운전 중 무선충전을 같이 원하는 맥세이프 폰 사용자에게 추천.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">맥세이프로 휴대폰을 고정하고 충전 중 발열은 펠티어 쿨링으로 다스리는 차량용 거치대. 운전 중 무선충전을 같이 원하는 맥세이프 폰 사용자에게 추천.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">맥세이프 호환 케이스·무선충전 지원 필요</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">맥세이프 미지원 폰·케이스 사용 시</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">맥세이프 호환 케이스·무선충전 지원 필요</span></div>
         </div>
 
         <div class="cta-row">
@@ -410,13 +422,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>맥세이프 휴대폰으로 운전 중 무선충전을 하고 싶은 분</li><li>차 안에서 충전 발열을 줄이고 싶은 분</li><li>25W Qi2.2 차량용 거치대를 찾는 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>맥세이프 호환 케이스와 무선충전 지원이 필요해요.</li><li>차량용 시거잭·전원 연결 방식과 공간을 확인해야 해요.</li><li>펠티어 쿨링 소음·발열은 사용 환경에 따라 차이가 있을 수 있어요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>맥세이프를 지원하지 않는 휴대폰·케이스를 쓰는 분</li><li>거치대에 케이블을 꽂아 쓰는 방식을 선호하는 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>맥세이프 호환 케이스와 무선충전 지원이 필요해요.</li><li>차량용 시거잭·전원 연결 방식과 공간을 확인해야 해요.</li><li>펠티어 쿨링 소음·발열은 사용 환경에 따라 차이가 있을 수 있어요.</li></ul>
         </div>
       </div>
     </section>
@@ -438,7 +450,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/airgun-freelabel.html">
   <span class="cmp-thumb"><img src="../img/airgun-freelabel.jpg" alt="프리라벨 무선 차량용 진공 청소기 에어건" loading="lazy"></span>
   <span class="cmp-body">
@@ -446,7 +458,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">프리라벨 무선 차량용 진공 청소기 에어건 LS-3000</span>
     <span class="cmp-price">26,900원</span>
     <span class="cmp-meta">리뷰 9,483개</span>
-    <span class="cmp-con">단점: 흡입력은 본격 청소기 수준 아님</span>
+    <span class="cmp-pro">장점: 차량 먼지·낙엽·눈을 바람으로 불어내고 틈새는 흡입하는 2in1 무선 에어건. 세차·캠핑 준비가 잦은 차주에게 추천.</span>
+    <span class="cmp-con">아쉬운 점: 흡입력은 본격 청소기 수준 아님</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/campchair-comet.html">
@@ -456,7 +469,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">코멧 편안한 아웃도어 와이드 캠핑 의자 2개 + 수납가방 2개</span>
     <span class="cmp-price">27,990원</span>
     <span class="cmp-meta">리뷰 13,591개 · 1개당 약 13,995원 (27,990원÷2)</span>
-    <span class="cmp-con">단점: 접었을 때 부피가 큼·무게감 있음</span>
+    <span class="cmp-pro">장점: 캠핑·차박·피크닉에서 둘이 앉기 좋은 넓은 와이드 의자 2개 세트. 캠핑 입문자·가족 단위 캠퍼에게 추천.</span>
+    <span class="cmp-con">아쉬운 점: 접었을 때 부피가 큼·무게감 있음</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

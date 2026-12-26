@@ -1133,85 +1133,80 @@ def check_site(rep: Report, data: dict):
                 rep.err("slim_footer: disclosure must be a flowing 11px text block (no <br>)")
         rep.ok("slim_footer: v13.2 초슬림 푸터 — 소개 1~2줄 + 3타일(텔레그램·리틀리·고객센터) 3열(>640px)/1열(≤640px) + 11px 광고·제휴 안내(박스 제거) + 메타·링크 1줄 (#viewModeBtn 보존)")
 
-    # 30초 안내(4단계 온보딩 투어) + 상단 3탭 내비 보호
+    # v26.2.1: '하루픽이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
     for need in (
         'id="guideStartBtn"', "하루픽이 처음이신가요?", "고민 줄이는 법, 30초면 충분해요 →",
         "hp_onboard_done", 'store.set(ONBOARD_KEY, "1")',
         'id="onboardModal"', 'id="onboardCount"', 'id="onboardBar"', 'id="onboardProgress"',
-        'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"',
-        'data-ob-step="0"', 'data-ob-step="1"', 'data-ob-step="2"', 'data-ob-step="3"',
-        'data-ob-action="search"', 'data-ob-action="categories"', 'data-ob-action="filter"',
-        'data-ob-action="finder"', 'data-ob-action="theme"', 'data-ob-action="menu"',
-        # v18 최신 실제 기능 4단계 (어려운 말 0 · 3줄 안쪽 · 단계마다 바로 눌러보기 CTA)
-        'aria-label="1단계 하단 검색·카테고리로 바로 찾기"',
-        'aria-label="2단계 단점부터 보고, 싫은 건 빼고"',
-        'aria-label="3단계 3초 맞춤 픽으로 바로 추천받기"',
-        'aria-label="4단계 다크모드 · 공유 · 앱 설치까지"',
-        '<h2 class="ob-title">하단 검색·카테고리로 바로 찾기</h2>',
-        '<p class="ob-desc">화면 아래 검색은 이름으로, 카테고리는 분야별로 바로 찾아 줘요.</p>',
-        '<button class="ob-chip" type="button" data-ob-action="search">검색 열어 보기</button>',
-        '<button class="ob-chip" type="button" data-ob-action="categories">카테고리 열어 보기</button>',
-        '<h2 class="ob-title">단점부터 보고, 싫은 건 빼고</h2>',
-        '<p class="ob-desc">카드마다 솔직한 단점: 한 줄이 있어요. 싫은 조건은 조건 설정에서 빼면 돼요.</p>',
-        '<button class="ob-action" type="button" data-ob-action="filter">조건 설정 열어 보기</button>',
-        '<h2 class="ob-title">3초 맞춤 픽으로 바로 추천받기</h2>',
-        '<p class="ob-desc">세 가지만 고르면 지금 상황에 맞는 상품 3개를 바로 골라 드려요.</p>',
-        '<button class="ob-action" type="button" data-ob-action="finder">직접 해보기</button>',
-        '<h2 class="ob-title">다크모드 · 공유 · 앱 설치까지</h2>',
-        '<p class="ob-desc">오른쪽 위 달·해 아이콘으로 화면을 바꾸고, 전체 메뉴에서 앱으로 설치하기와 공유하기를 할 수 있어요.</p>',
-        '<button class="ob-chip" type="button" data-ob-action="theme">다크모드 켜 보기</button>',
-        '<button class="ob-chip" type="button" data-ob-action="menu">전체 메뉴 열기</button>',
-        "건너뛰기", 'onboardIdx === ONBOARD_TOTAL - 1 ? "알겠어요, 시작하기" : "다음"',
-        "scrollToPassFilter", "openSearchSheet", "openCategoryDrawer", "openFinderTry", "toggleTheme", "openMenu",
+        'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"', 'id="onboardBody"',
+        'id="obTitle"', '<h2 class="ob-h" id="obTitle">하루픽이 처음이신가요?</h2>',
+        'aria-label="안내 진행"', 'aria-valuemax="3"',
+        "const OB_STEPS = [", "function onboardSlideHtml(", "function renderOnboard(",
+        "data-ob-step=", 'class="ob-step"', 'data-ob-action="',
+        '번호·이름 하나로 찾기', '가격부터 단점까지 3초 비교', '나만의 화면 · 3초 맞춤 픽',
+        "SNS에서 본 <b>#042</b>", "오늘의 맞대결과 TOP 10에서 <b>장점</b>과 <b>아쉬운 점</b>",
+        "화면 취향 설정</b>(18,816 조합)", "3초 맞춤 픽</b>으로 바로 추천받아요",
+        'cta: "검색해 보기", act: "search"', 'cta: "오늘의 맞대결 보기", act: "hero"', 'cta: "화면 취향 설정 열기", act: "studio"',
+        'onboardNext.textContent = last ? "3초 맞춤 픽 바로 하기 →" : "다음 →"',
+        'onboardNext.classList.toggle("is-cta", last);',
+        'obSkip.textContent = last ? "직접 둘러보기" : "건너뛰기"',
+        "건너뛰기", "3초 맞춤 픽 바로 하기 →", "직접 둘러보기",
+        "if(onboardIdx >= ONBOARD_TOTAL - 1){ finishOnboard(); openFinderTry(); } else renderOnboard(onboardIdx + 1);",
+        "scrollToPassFilter", "focusHeroSearch", "openHero", "openThemeStudio", "openFinderTry",
         'aria-haspopup="dialog"', 'aria-controls="onboardModal"',
     ):
         if need not in index_text:
             rep.err(f"onboard_tour: required hook missing in index.html: {need}")
-    # 온보딩 모달 문구에서 어려운 말 0 · 예전 문구 부재
+    # 온보딩 문구에서 어려운 말 0 · 예전 문구 부재
     ob_m = re.search(r'<div class="modal" id="onboardModal".*?<!-- v13\.1: mobile bottom fixed nav', index_text, re.S)
     if not ob_m:
         rep.err("onboard_tour: #onboardModal block not found")
     else:
         ob_html = ob_m.group(0)
-        for hard in ("스펙", "패스 조건", "제외 필터", "맞대결"):
+        for hard in ("스펙", "패스 조건", "제외 필터"):
             if hard in ob_html:
                 rep.err(f"onboard_tour: hard word must be removed from #onboardModal copy: {hard}")
-        for old in ("맞대결 보기", "필터 써 보기", "전체 상품 보기", "가격 할인 알림",
-                    "고민될 땐, 딱 2개만 비교해요", "싫은 건 먼저 빼고 보세요", "한눈에 보고 편한 곳에서 사세요",
-                    "돈 아끼는 도구도 같이 써요", "둘 중 뭐가 좋을지 보기", "직접 빼 보기"):
-            if old in ob_html:
-                rep.err(f"onboard_tour: old tour wording still present in #onboardModal: {old}")
-    for gone in ("<button class=\"ob-action\" type=\"button\" data-ob-action=\"hero\">맞대결 보기</button>",
-                 '<button class="ob-action" type="button" data-ob-action="hero">둘 중 뭐가 좋을지 보기</button>',
+    ob_a = index_text.find("const OB_STEPS = [")
+    ob_js = index_text[ob_a:ob_a + 1800] if ob_a != -1 else ""
+    for hard in ("스펙", "패스 조건", "제외 필터"):
+        if hard in ob_js:
+            rep.err(f"onboard_tour: hard word in OB_STEPS copy: {hard}")
+    for old in ("필터 써 보기", "전체 상품 보기", "가격 할인 알림",
+                "고민될 땐, 딱 2개만 비교해요", "싫은 건 먼저 빼고 보세요", "한눈에 보고 편한 곳에서 사세요",
+                "돈 아끼는 도구도 같이 써요", "둘 중 뭐가 좋을지 보기", "직접 빼 보기",
+                "하단 검색·카테고리로 바로 찾기", "단점부터 보고, 싫은 건 빼고", "다크모드 · 공유 · 앱 설치까지"):
+        if old in ob_html or old in ob_js:
+            rep.err(f"onboard_tour: old tour wording still present: {old}")
+    for gone in ('<button class="ob-action" type="button" data-ob-action="hero">맞대결 보기</button>',
                  '<a class="ob-action" href="/all/">전체 상품 보기</a>',
-                 '<a class="ob-chip" href="https://t.me/harupick_deals" target="_blank" rel="noopener">가격 할인 알림</a>',
                  '? "시작하기" : "다음"'):
         if gone in index_text:
             rep.err(f"onboard_tour: old tour wording/button must be removed: {gone}")
     if "사용법 다시 보기" in index_text or "is-mini" in index_text:
         rep.err("onboard_tour: #guideStartBtn must stay the permanent large dark button (no '사용법 다시 보기' / .is-mini shrink)")
-    if len(re.findall(r'class="ob-step', index_text)) != 4:
-        rep.err(f"onboard_tour: must render exactly 4 .ob-step sections (found {len(re.findall(r'class=.ob-step', index_text))})")
+    if 'class="ob-step' in index_html:
+        rep.err("onboard_tour: step markup must be generated by JS OB_STEPS (index.html keeps the slim shell only)")
     if 'guideStartBtn.addEventListener("click", openOnboard)' not in index_text:
         rep.err("onboard_tour: #guideStartBtn click must open the tour")
     if len(re.findall(r"openOnboard\(", index_text)) != 2 or len(re.findall(r"\bopenOnboard\b", index_text)) != 3:
         rep.err("onboard_tour: openOnboard must only be defined once and wired to #guideStartBtn + #menuModal '30초 안내 보기' (no auto popup)")
     if 'const mo = e.target.closest("[data-menu-onboard]");' not in index_text or 'if(mo){ e.preventDefault(); const mm = mo.closest(".modal"); if(mm) closeModal(mm); openOnboard(); return; }' not in index_text:
         rep.err("onboard_tour: #menuModal '30초 안내 보기' (data-menu-onboard) must close the menu and open the tour")
-    if 'if(act === "search"){ closeModal(onboardModal); openSearchSheet(); }' not in index_text:
-        rep.err("v18_onboard: step 1 '검색 열어 보기' must close the tour and open #searchSheet")
-    if 'if(act === "categories"){ closeModal(onboardModal); openCategoryDrawer(); }' not in index_text:
-        rep.err("v18_onboard: step 1 '카테고리 열어 보기' must close the tour and open #catSheet")
-    if 'if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }' not in index_text:
-        rep.err("v18_onboard: step 2 '조건 설정 열어 보기' must switch to #shelvesView + #filterBar")
     if 'if(act === "finder"){ closeModal(onboardModal); openFinderTry(); }' not in index_text:
-        rep.err("v18_onboard: step 3 '직접 해보기' must close the tour and open #finderTryModal")
-    if 'if(act === "theme"){ closeModal(onboardModal); toggleTheme(); }' not in index_text:
-        rep.err("v18_onboard: step 4 '다크모드 켜 보기' must close the tour and toggle the theme")
-    if 'if(act === "menu"){ closeModal(onboardModal); openMenu(); }' not in index_text:
-        rep.err("v18_onboard: step 4 '전체 메뉴 열기' must close the tour and open #menuModal")
+        rep.err("v2621_onboard: finder action must close the tour and open #finderTryModal")
+    if 'else if(act === "search"){ closeModal(onboardModal); focusHeroSearch(); }' not in index_text:
+        rep.err("v2621_onboard: search action must close the tour and focus the hero search")
+    if 'else if(act === "hero"){ closeModal(onboardModal); openHero(); }' not in index_text:
+        rep.err("v2621_onboard: hero action must close the tour and scroll to 오늘의 맞대결")
+    if 'else if(act === "studio"){ closeModal(onboardModal); openThemeStudio(); }' not in index_text:
+        rep.err("v2621_onboard: studio action must close the tour and open the 화면 취향 스튜디오")
     if 'id="onboardModal"' in index_text and re.search(r'setTimeout\([^)]*openOnboard', index_text):
         rep.err("onboard_tour: tour must never auto-open on a timer")
+    _ob_css = (ROOT / ASSET_CSS_RE.findall(index_html)[0]).read_text(encoding="utf-8")
+    for need in (".onboard-sheet { max-width: 520px;", ".ob-step.active { display: block; animation: obIn", ".ob-next.is-cta",
+                 ".ob-demo-row.is-pro", ".ob-demo-pal", ".fty-seg.is-on i", ".fty-opt[aria-pressed=\"true\"]"):
+        if need not in _ob_css:
+            rep.err(f"v2621_onboard_css: app.css missing: {need}")
 
     nav_m = re.search(r'<nav class="cat-nav"[^>]*>(.*?)</nav>', index_text, re.S)
     if not nav_m:
@@ -1332,7 +1327,7 @@ def check_site(rep: Report, data: dict):
                  'store.del(QS_RECENT_KEY);',
                  'data-qs-recent-del="', 'data-qs-kw="', 'data-qs-open="', 'data-qs-filter', 'data-qs-recent-del',
                  'qs-badge is-deal">할인 ', '>쿠팡+토스</span>', '>쿠팡</span>',
-                 '<b>단점:</b> ', 'qs-item-con', 'qs-count', 'qs-empty',
+                 '<b>장점</b> ', '<b>아쉬운 점</b> ', 'qs-item-pro', 'qs-item-con', 'function qsPro(c)', 'qs-count', 'qs-empty',
                  'if(qsInput && qsInput.value.trim()) qsSaveRecent(qsInput.value);',
                  'closeModal(searchSheet);', 'openDetail(oid);',
                  'qsInput.addEventListener("input", qsRender);',
@@ -1374,7 +1369,7 @@ def check_site(rep: Report, data: dict):
     rep.ok("v15_nav_search: #mobileBottomNav 3칸 = 검색 · 홈 · 카테고리 (search/home/categories · #mbnSearch/#mbnHome/#mbnCategories · centered 홈 active) · "
            "#mbnSearch → #searchSheet (즉시 포커스 #qsInput · 지우기 #qsClear · 취소 #qsCancel · 최근 검색어 hp_recent_searches 최대 6 · 개별 × / 전체 삭제 · "
            "추천 키워드 [원룸, 청소기, 난방비, 브리타, 설날, 가습기, 전자레인지, 캠핑] 중 실제 결과 있는 키워드만 · "
-           "필터 전체/토스 비교/할인 확인/리뷰 1만+ · 실시간 결과 최대 20건: 썸네일+상품명+현재가+리뷰+단점 1줄+쿠팡/쿠팡+토스/할인 배지 · "
+           "필터 전체/토스 비교/할인 확인/리뷰 1만+ · 실시간 결과 최대 20건: 썸네일+상품명+현재가+리뷰+장점 1줄(그린·선명)+아쉬운 점 1줄(차분한 회색)+쿠팡/쿠팡+토스/할인 배지 · "
            "항목 탭 → 최근 검색어 저장 + 시트 닫고 openDetail() · 0건 정직 안내 + 추천 키워드 재노출 · ESC/닫기/배경 탭 닫힘 · "
            "price-history.json 공유 fetch 1회(할인 실데이터 연동)) · "
            "#mbnCategories → #catSheet 카테고리 시트(상황 4칩 + 분야별 2열 타일 · 실카운트) 바로 열기 · #mbnHome → 모달 닫고 setTab('home') + 맨 위 · "
@@ -2115,7 +2110,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.2", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.2.1", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2152,7 +2147,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.2 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.2.1 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2236,27 +2231,29 @@ def check_v17(rep: Report):
         rep.err("v17_finder: #finderTryModal block not found (before #onboardModal)")
     else:
         fty = fm.group(0)
-        for need in ('id="ftyTitle"', '>3초 맞춤 픽</h2>',
-                     'data-fty-step="1"', '<span class="fty-num">1/3</span>어디에 쓰실 거예요?',
-                     'data-fty-step="2"', '<span class="fty-num">2/3</span>이 단점은 싫어요!', '<small>(제외할 조건)</small>',
-                     'data-fty-step="3"', '<span class="fty-num">3/3</span>예산은 어느 정도?',
-                     'data-fty-step="4"', 'id="ftyResultNote"', 'id="ftyResults"',
-                     'id="ftyShowAll"', 'id="ftyRetry"', '>다시 고르기</button>',
-                     'id="ftyPassOpts"', 'role="dialog"', 'aria-modal="true"',
-                     'data-close', 'data-fty-back', 'data-fty-next',
-                     'data-fty-sit="studio"', '>원룸·자취</span>', 'data-fty-sit-count="studio"',
-                     'data-fty-sit="desk"', '>책상·사무실</span>', 'data-fty-sit="camping"', '>캠핑·차박</span>',
-                     'data-fty-sit="parents"', '>부모님 선물</span>', 'data-fty-sit="any"', '>상관없어요</span>',
-                     'data-fty-budget="low3"', '>3만 원 이하</span>', 'data-fty-budget="mid10"', '>3~10만 원</span>',
-                     'data-fty-budget="high10"', '>10만 원 이상</span>', 'data-fty-budget="any"', '>전체</span>',
-                     'data-fty-budget-count="low3"', 'data-fty-budget-count="any"'):
+        for need in ('id="ftyTitle"', '>3초 맞춤 픽</h2>', 'id="ftyBody"', 'id="ftyStepsNav"', 'role="progressbar"',
+                     'data-fty-seg="1"', '<b>1/3</b>', 'data-fty-seg="2"', '<b>2/3</b>', 'data-fty-seg="3"', '<b>3/3</b>',
+                     'class="fty-honest"', '현재 규칙 기반 추천 · 실제 상품 데이터(가격·리뷰·장단점) 기준',
+                     'role="dialog"', 'aria-modal="true"', 'data-close'):
             if need not in fty:
                 rep.err(f"v17_finder: #finderTryModal markup missing: {need}")
         if '<!--BUILD:COUNT:products-->' not in fty:
             rep.err("v17_finder: #finderTryModal must carry the BUILD:COUNT:products token")
+        if 'class="fty-step' in (ROOT / "index.html").read_text(encoding="utf-8"):
+            rep.err("v17_finder: step markup must be generated by JS buildFtySteps() (index.html keeps the slim shell only)")
     for need in ('function ftyAdCards(){ return cards.filter(c => c.dataset.kind === "ad" && c.dataset.id); }',
-                 'function ftyPassTokens(){', 'function buildFtyPassOpts(){',
+                 'function ftyPassTokens(){', 'function buildFtyPassOpts(){', 'function buildFtySteps(){',
                  'FTY_PASS_LABEL = { space: "자리 차지 싫어요", consumables: "소모품비 싫어요", clean: "세척·관리 싫어요", noise: "소음 싫어요", app: "앱 설정 싫어요" }',
+                 'FTY_SIT_OPTS = [["studio", "원룸·자취"], ["desk", "책상·사무실"], ["camping", "캠핑·차박"], ["parents", "부모님 선물"]]',
+                 'FTY_BUDGET_OPTS = [["low3", "3만 원 이하"], ["mid10", "3~10만 원"], ["high10", "10만 원 이상"]]',
+                 'data-fty-step="1"', '<span class="fty-num">1/3</span><h3 class="fty-q">어디에 쓰실 거예요?</h3>',
+                 'data-fty-step="2"', '<span class="fty-num">2/3</span><h3 class="fty-q">이 단점은 싫어요!</h3>',
+                 'data-fty-step="3"', '<span class="fty-num">3/3</span><h3 class="fty-q">예산은 어느 정도?</h3>',
+                 'data-fty-step="4"', 'id="ftyResultNote"', 'id="ftyResults"', 'id="ftyShowAll"', 'id="ftyRetry"',
+                 '>다시 고르기</button>', 'id="ftyPassOpts"', 'data-fty-back', 'data-fty-next',
+                 'opt("fty-sit", o)', 'FTY_SIT_OPTS.map(o => opt("fty-sit", o))', '>원룸·자취<', 'data-fty-sit-count=', '>책상·사무실<', '>캠핑·차박<', '>부모님 선물<', '>상관없어요<',
+                 'opt("fty-budget", o)', 'FTY_BUDGET_OPTS.map(o => opt("fty-budget", o))', '"low3", "3만 원 이하"', '"mid10", "3~10만 원"', '"high10", "10만 원 이상"', '>전체<',
+                 'data-fty-budget-count=', 'data-fty-seg', '.fty-seg', 'is-done',
                  'function ftyBudgetOk(price, key){',
                  'if(key === "low3") return price <= 30000;',
                  'if(key === "mid10") return price > 30000 && price <= 100000;',
@@ -2265,11 +2262,12 @@ def check_v17(rep: Report):
                  'function ftyCardHtml(c, i, relaxed){', 'function renderFtyResult(){',
                  'function openFinderTry(){', 'function ftyReset(){', 'function ftyShowAll(){', 'function initFinderTry(){',
                  'if(btn) btn.addEventListener("click", openFinderTry);',
-                 'data-fty-open="', "openDetail(fid);", 'closeModal(finderTryModal);',
+                 'data-fty-open="', 'data-fty-buy="', 'openDetail(fid);', 'closeModal(finderTryModal);',
                  '고른 조건에 맞는 <b>', '종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.',
                  '가장 가까운 상품 3개를 골랐어요.', '가까운 상품도 함께 골랐어요.',
                  '같은 조건으로 전체 " + strict.length + "종 보기 →"',
-                 '>추천 이유</b>', '>단점</b>', '"리뷰 " + commaNum(rev) + "개"',
+                 'fty-reason"><b>장점</b>', 'fty-weak"><b>아쉬운 점</b>', 'fty-code', 'fty-card-date', '쿠팡에서 보기 →', '자세히 보기',
+                 '"리뷰 " + commaNum(rev) + "개"',
                  'initTheme();', 'initShare();', 'initFinderTry();',
                  'let budgetSel = null;',
                  'if(budgetSel && !ftyBudgetOk(numAttr(c.dataset.price), budgetSel)) return false;',
@@ -2277,6 +2275,9 @@ def check_v17(rep: Report):
                  'function ftySitCount(key){', 'function ftyBudgetCount(key){'):
         if need not in idx:
             rep.err(f"v17_finder: JS hook missing: {need}")
+    for gone in ('>추천 이유</b>', '>단점</b>', 'fty-card-line fty-weak"><b>단점'):
+        if gone in idx:
+            rep.err(f"v17_finder: old finder wording must be removed: {gone}")
     if idx.count("sitSel.clear(); passSel.clear(); budgetSel = null;") < 10:
         rep.err("v17_finder: budgetSel must be cleared wherever sitSel/passSel are reset (incl. ftyShowAll)")
     for banned in ("가짜 추천", "가짜 리뷰", "가짜 데이터"):
@@ -2363,16 +2364,8 @@ def check_v18(rep: Report, data: dict):
 
     # 6) #tryNowBtn 버튼명 '3초 맞춤 픽 →' + 최신 온보딩 4단계
     for need in ('<button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">3초 맞춤 픽 →</button>',
-                 '<h2 class="ob-title">하단 검색·카테고리로 바로 찾기</h2>',
-                 '<h2 class="ob-title">단점부터 보고, 싫은 건 빼고</h2>',
-                 '<h2 class="ob-title">3초 맞춤 픽으로 바로 추천받기</h2>',
-                 '<h2 class="ob-title">다크모드 · 공유 · 앱 설치까지</h2>',
-                 'data-ob-action="search">검색 열어 보기</button>',
-                 'data-ob-action="categories">카테고리 열어 보기</button>',
-                 'data-ob-action="filter">조건 설정 열어 보기</button>',
-                 'data-ob-action="finder">직접 해보기</button>',
-                 'data-ob-action="theme">다크모드 켜 보기</button>',
-                 'data-ob-action="menu">전체 메뉴 열기</button>'):
+                 'title: "번호·이름 하나로 찾기"', 'title: "가격부터 단점까지 3초 비교"', 'title: "나만의 화면 · 3초 맞춤 픽"',
+                 'cta: "검색해 보기", act: "search"', 'cta: "오늘의 맞대결 보기", act: "hero"', 'cta: "화면 취향 설정 열기", act: "studio"'):
         if need not in idx:
             rep.err(f"v18_ui: missing hook: {need}")
     if "바로 사용해보기" in idx:
@@ -2601,14 +2594,14 @@ def check_v20(rep: Report, data: dict):
     if sub_n != len(targets):
         rep.err(f"v20_dark_subpage: expected {len(targets)} pages with dark bootstrap, found {sub_n}")
 
-    # 5) P2 검색 시트 필터 초기화 · 온보딩 4단계 다크 버튼 라벨 동기화
+    # 5) P2 검색 시트 필터 초기화 · 온보딩 마지막 단계 CTA 전환(v26.2.1)
     for need in ('qsFilter = "all";   // v20: 시트를 열 때마다 이전 필터 잔존 초기화',
-                 'if(obThemeBtn) obThemeBtn.textContent = currentTheme() === "dark" ? "라이트모드로 보기" : "다크모드 켜 보기";'):
+                 'onboardNext.classList.toggle("is-cta", last);', 'onboardNext.textContent = last ? "3초 맞춤 픽 바로 하기 →" : "다음 →"'):
         if need not in idx:
             rep.err(f"v20_p2: missing hook: {need}")
 
     # 6) 전기세 계산기 — 프리셋 8종 · 누진 3구간 · 막대 비교
-    calc_m = re.search(r'<div class="modal" id="calcModal".*?(?=<!-- v17: 3초 맞춤 픽)', idx, re.S)
+    calc_m = re.search(r'<div class="modal" id="calcModal".*?(?=<!-- v17)', idx, re.S)
     if not calc_m:
         rep.err("v20_calc: #calcModal block not found")
     else:
@@ -3284,7 +3277,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.2", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.2.1", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3673,8 +3666,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.2';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.2")
+    if "const CACHE_NAME = 'harupick-pwa-v26.2.1';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.2.1")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3702,7 +3695,7 @@ def check_v26(rep: Report, data: dict):
         rep.err("v261_dedupe: #hp26Ai (AI 맞춤 상품 추천) section must be hidden on home (hidden attr) — 3초 맞춤 픽 lives in the hero")
     if 'id="tryNowBtn"' not in html or 'function openFinderTry(){' not in js or 'if(btn) btn.addEventListener("click", openFinderTry);' not in js:
         rep.err("v261_dedupe: #tryNowBtn / openFinderTry must be preserved (hidden section + menu entry points)")
-    if 'data-menu-action="finder"' not in html and 'data-ob-action="finder"' not in html:
+    if 'data-menu-action="finder"' not in html and '3초 맞춤 픽 바로 하기 →' not in (html + "\n" + js):
         rep.err("v261_dedupe: 전체 메뉴 / 온보딩의 3초 맞춤 픽 진입점 must stay")
     # v26.1: 카테고리 바 — 18개 카테고리 + 전체 칩 · 헤더 바로 아래 · 가로 스크롤 컨테이너 내부에서만 스크롤
     for need in ('<nav class="hp26-catbar" id="hp26Cats" aria-labelledby="hp26CatsTitle">',

@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -380,9 +392,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">4.1L 한 통으로 오래 쓰는 다우니 호텔 컬렉션 고농축 섬유유연제. 빨래 양이 많은 집에서 대용량 유연제를 찾는 분께 추천.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">4.1L 한 통으로 오래 쓰는 다우니 호텔 컬렉션 고농축 섬유유연제. 빨래 양이 많은 집에서 대용량 유연제를 찾는 분께 추천.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">소용량·무향 선호 시</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동</span></div>
         </div>
 
         <div class="cta-row">
@@ -408,13 +420,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>빨래 양이 많아 섬유유연제를 자주 리필하는 가정</li><li>미스티크 향을 선호해 대용량 리필을 찾는 분</li><li>100ml당 약 538원 단가로 비교해 보고 싶은 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>4.1L 대용량이라 들고 옮기기와 보관 공간 부담이 있어요.</li><li>쿠폰가·할인에 따라 결제 금액이 변동될 수 있는 상품입니다.</li><li>리필형이라 빈 유연제 용기가 필요해요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>무향·저자극 섬유유연제를 찾는 분</li><li>4.1L 대용량을 들거나 보관할 공간이 부족한 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>4.1L 대용량이라 들고 옮기기와 보관 공간 부담이 있어요.</li><li>쿠폰가·할인에 따라 결제 금액이 변동될 수 있는 상품입니다.</li><li>리필형이라 빈 유연제 용기가 필요해요.</li></ul>
         </div>
       </div>
     </section>
@@ -436,7 +448,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">함께 비교해 볼 만한 상품</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/dishsoap-pongpong.html">
   <span class="cmp-thumb"><img src="../img/dishsoap-pongpong.jpg" alt="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L 2개" loading="lazy"></span>
   <span class="cmp-body">
@@ -444,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개</span>
     <span class="cmp-price">5,950원</span>
     <span class="cmp-meta">리뷰 75,775개 · 100ml당 약 248원 (1L당 약 2,480원)</span>
-    <span class="cmp-con">단점: 리필형(용기 별도)·민트향 호불호</span>
+    <span class="cmp-pro">장점: 기름기 많은 설거지부터 베이킹소다로 닦아내는 주방세제 리필 2개 묶음. 주방세제를 자주 사는 자취·가정에 추천.</span>
+    <span class="cmp-con">아쉬운 점: 리필형(용기 별도)·민트향 호불호</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/water-suksu.html">
@@ -454,7 +467,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">석수 무라벨 생수 2L × 24개</span>
     <span class="cmp-price">13,520원</span>
     <span class="cmp-meta">리뷰 89,354개 · 100ml당 약 28원</span>
-    <span class="cmp-con">단점: 2L×24병 약 48kg 들기·보관 부담</span>
+    <span class="cmp-pro">장점: 생수 한 박스 떼어 두고 마시기 좋은 2L×24병 무라벨 구성.</span>
+    <span class="cmp-con">아쉬운 점: 2L×24병 약 48kg 들기·보관 부담</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

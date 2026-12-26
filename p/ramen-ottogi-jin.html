@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -374,9 +386,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">진라면 매운맛 120g 75개 묶음으로, 매운 라면을 자주 끓여 먹는 자취·원룸에 좋아요.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">진라면 매운맛 120g 75개 묶음으로, 매운 라면을 자주 끓여 먹는 자취·원룸에 좋아요.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">75개 대용량이라 보관 공간과 소비 기간이 길어짐</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">다양한 라면을 섞어 먹고 싶으면</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">75개 대용량이라 보관 공간과 소비 기간이 길어짐</span></div>
         </div>
 
         <div class="cta-row">
@@ -397,13 +409,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>매운 라면을 거의 매주 끓여 먹는 자취·원룸</li><li>75개를 한 번에 쟁여 라면 살 걱정을 줄이고 싶은 분</li><li>1개당 525원대 단가로 진라면을 챙기고 싶은 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>75개 대용량이라 보관 공간을 차지하고 소비 기간이 길어져요.</li><li>매운맛이라 매운 음식을 잘 못 먹으면 다른 제품을 봐야 해요.</li><li>75개 묶음이라 39,400원이 한 번에 지출돼요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>여러 라면을 섞어 먹고 싶은 분</li><li>75개를 둘 보관 공간이 좁은 방</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>75개 대용량이라 보관 공간을 차지하고 소비 기간이 길어져요.</li><li>매운맛이라 매운 음식을 잘 못 먹으면 다른 제품을 봐야 해요.</li><li>75개 묶음이라 39,400원이 한 번에 지출돼요.</li></ul>
         </div>
       </div>
     </section>
@@ -425,7 +437,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/rice-hetbahn.html">
   <span class="cmp-thumb"><img src="../img/rice-hetbahn.jpg" alt="햇반 현미 흑미 보리 잡곡밥 210g 24개" loading="lazy"></span>
   <span class="cmp-body">
@@ -433,7 +445,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">햇반 현미·흑미·보리 잡곡밥 210g × 24개</span>
     <span class="cmp-price">26,770원</span>
     <span class="cmp-meta">리뷰 104,459개 · 1개당 약 1,115원 (26,770원÷24)</span>
-    <span class="cmp-con">단점: 즉석밥 특유 단단한 식감 호불호</span>
+    <span class="cmp-pro">장점: 즉석밥 한 그릇을 1,100원대로. 자취·캠핑 비상식량으로 쌓아 두기 좋아요.</span>
+    <span class="cmp-con">아쉬운 점: 즉석밥 특유 단단한 식감 호불호</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/chicken-hatsal.html">
@@ -443,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">햇살닭 소스 통살 닭가슴살 맛보기 10종, 100g × 50개</span>
     <span class="cmp-price">65,900원</span>
     <span class="cmp-meta">리뷰 15,607개 · 100g당 약 1,318원 (1개당 1,318원</span>
-    <span class="cmp-con">단점: 50팩 대용량 일괄 지출·냉동 보관 필요</span>
+    <span class="cmp-pro">장점: 10가지 소스맛 통살 닭가슴살을 100g씩 50팩 쟁여 두는 단백질 간편식. 단백질 식단을 꾸준히 챙겨 먹을 사람에게 추천.</span>
+    <span class="cmp-con">아쉬운 점: 50팩 대용량 일괄 지출·냉동 보관 필요</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

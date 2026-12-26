@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -380,9 +392,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">안 열고 조리 상태를 바로 보는 5L 시각화 에어프라이어.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">안 열고 조리 상태를 바로 보는 5L 시각화 에어프라이어.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">5L 바스켓 세척·보관 공간 필요</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">1인 소용량 선호 시</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">5L 바스켓 세척·보관 공간 필요</span></div>
         </div>
 
         <div class="cta-row">
@@ -408,13 +420,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>1∼2인 가구에서 5L 용량으로 냉동식품·구이를 자주 하는 분</li><li>조리 상태를 열지 않고 확인할 수 있는 시각화 도어를 찾는 분</li><li>5만 원 안팎 대용량 에어프라이어를 찾는 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>5L 바스켓이라 세척할 때 크기와 보관 공간 부담이 있어요.</li><li>기름·조리 온도에 따라 연기나 냄새가 생길 수 있어 환기 위치를 확인해야 합니다.</li><li>카드에 단위가격이 따로 표기되지 않아 용량(5.0L) 기준으로 비교해야 합니다.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>1인 소용량 에어프라이어를 찾는 분</li><li>바스켓을 씻고 보관할 주방 공간이 부족한 분</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>5L 바스켓이라 세척할 때 크기와 보관 공간 부담이 있어요.</li><li>기름·조리 온도에 따라 연기나 냄새가 생길 수 있어 환기 위치를 확인해야 합니다.</li><li>카드에 단위가격이 따로 표기되지 않아 용량(5.0L) 기준으로 비교해야 합니다.</li></ul>
         </div>
       </div>
     </section>
@@ -436,7 +448,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/microwave-cuckoo.html">
   <span class="cmp-thumb"><img src="../img/microwave-cuckoo.jpg" alt="쿠쿠 전자레인지 다이얼식 20L" loading="lazy"></span>
   <span class="cmp-body">
@@ -444,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">쿠쿠 전자레인지 다이얼식 20L CMW-A201DW</span>
     <span class="cmp-price">54,560원</span>
     <span class="cmp-meta">리뷰 52,155개 · 20L 기준 1L당 약 2,730원 (54,560원÷20L)</span>
-    <span class="cmp-con">단점: 표시창·자동 메뉴 없음</span>
+    <span class="cmp-pro">장점: 즉석밥·냉동식품 데우기가 대부분인 자취생에게, 버튼 없이 다이얼만 돌리면 되는 20L.</span>
+    <span class="cmp-con">아쉬운 점: 표시창·자동 메뉴 없음</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/toaster-philips.html">
@@ -454,7 +467,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">필립스 데일리 컬렉션 토스터기 HD2582/00</span>
     <span class="cmp-price">25,520원</span>
     <span class="cmp-meta">리뷰 26,407개 · 2구 기준 1구당 약 12,760원 (25,520원÷2)</span>
-    <span class="cmp-con">단점: 식빵 외 활용 제한·전원선 짧음</span>
+    <span class="cmp-pro">장점: 냉동 식빵도 해동부터 바로 굽는 8단계 2구 토스터, 아침 준비가 짧아져요.</span>
+    <span class="cmp-con">아쉬운 점: 식빵 외 활용 제한·전원선 짧음</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

@@ -411,6 +411,16 @@ def render_button(b: dict) -> str:
     return f'<a class="{cls}" href="{url}" target="_blank" rel="{rel}">{text}</a>'
 
 
+def card_con_line(p: dict) -> str:
+    """v26.2.1: 카드 '아쉬운 점' 1줄 — '단점:' 라벨은 CSS 칩(::before)으로 옮기고 본문만 남긴다(데이터 con 은 그대로)."""
+    return re.sub(r"^단점:\s*", "", p.get("con") or "").strip()
+
+
+def card_con_weak(p: dict) -> str:
+    """v26.2.1: TOP 10 '아쉬운 점' 1줄 — con 에서 단점 본문만(패스 조건 제외)."""
+    return card_con_line(p).split("· 패스:")[0].strip()
+
+
 def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: dict) -> str:
     kind = p.get("kind", "ad")
     cid = p["id"]
@@ -490,7 +500,7 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
         if p.get("fit"):
             out.append(f'        <p class="p-fit">{esc_text(p["fit"])}</p>')
         if p.get("con"):
-            out.append(f'        <p class="p-con">{esc_text(p["con"])}</p>')
+            out.append(f'        <p class="p-con">{esc_text(card_con_line(p))}</p>')
     else:
         if p.get("meta"):
             out.append(f'        <div class="p-meta">{esc_text(p["meta"])}</div>')
@@ -910,7 +920,7 @@ def apply_asset_links(html: str, bundle: dict) -> str:
 
 
 ASSET_HISTORY_FILE = ".asset-history.json"
-ASSET_KEEP_MAX = 14  # v25.2→v26.2: 형식당 최근 14개(현재 + 직전 13개) 보존 — 구 index.html 캐시의 해시 자산 404 영구 차단
+ASSET_KEEP_MAX = 20  # v25.2→v26.2.1: 형식당 최근 20개(현재 + 직전 19개) 보존 — 구 index.html 캐시의 해시 자산 404 영구 차단
 
 
 def _load_asset_history(root: Path) -> dict:
@@ -2171,13 +2181,22 @@ def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
         code_badge = (f'<span class="v12-rank-code" aria-label="상품번호 {esc_attr(code)}">#{esc_text(code)}</span>'
                       if code else "")
         aria = f"오늘의 추천 {i + 1}위 {p['name']} · {p.get('priceText') or ''}" + (f" · 상품번호 {code}" if code else "")
+        # v26.2.1: 장점 1줄 먼저 → 아쉬운 점 1줄 (카드와 같은 균형 · 실데이터 fit/con 만 사용)
+        pc_html = ""
+        fit_txt, weak_txt = (p.get("fit") or "").strip(), card_con_weak(p)
+        if fit_txt or weak_txt:
+            pc_html = ('<span class="v12-rank-pc">'
+                       + (f'<span class="v12-rank-pro"><b>장점</b> {esc_text(fit_txt)}</span>' if fit_txt else '')
+                       + (f'<span class="v12-rank-con"><b>아쉬운 점</b> {esc_text(weak_txt)}</span>' if weak_txt else '')
+                       + '</span>')
         out.append(
             f'<a class="v12-rank{" is-top" if i < 3 else ""}" data-rank="{i + 1}" data-top-id="{esc_attr(pid)}" data-code="{esc_attr(code)}" '
             f'href="{href}"{open_attr} aria-label="{esc_attr(aria)}">'
             f'<span class="v12-rank-no">{i + 1}</span>'
             f'<span class="v12-rank-thumb"><img src="{esc_attr(p["img"])}" alt="{title}" width="720" height="450" loading="lazy">{code_badge}</span>'
             f'<span class="v12-rank-body"><span class="v12-rank-top"><span class="v12-rank-name">{title}</span></span>'
-            f'<span class="v12-rank-meta"><strong class="v12-rank-price">{price}</strong> {"".join(ev)}</span></span></a>'
+            f'<span class="v12-rank-meta"><strong class="v12-rank-price">{price}</strong> {"".join(ev)}</span>'
+            f'{pc_html}</span></a>'
         )
     return "\n".join(out)
 

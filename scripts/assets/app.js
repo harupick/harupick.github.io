@@ -315,7 +315,26 @@
           ds.textContent = chkEl.textContent.trim();
           metaRow.appendChild(ds);
         }
+        /* v26.2.1: TOP 10 장점 1줄 먼저 → 아쉬운 점 1줄 (카드와 같은 균형 · 실데이터 fit/con 만 사용) */
+        const pcRow = document.createElement("span");
+        pcRow.className = "v12-rank-pc";
+        const fitSrc = src.querySelector(".p-fit");
+        const fitTxt = fitSrc ? fitSrc.textContent.trim() : "";
+        if(fitTxt){
+          const pr = document.createElement("span"); pr.className = "v12-rank-pro";
+          const pb = document.createElement("b"); pb.textContent = "장점"; pr.appendChild(pb);
+          pr.appendChild(document.createTextNode(" " + fitTxt));
+          pcRow.appendChild(pr);
+        }
+        const weakTxt = (src.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
+        if(weakTxt){
+          const cn = document.createElement("span"); cn.className = "v12-rank-con";
+          const cb = document.createElement("b"); cb.textContent = "아쉬운 점"; cn.appendChild(cb);
+          cn.appendChild(document.createTextNode(" " + weakTxt));
+          pcRow.appendChild(cn);
+        }
         body.appendChild(topRow); body.appendChild(metaRow);
+        if(pcRow.children.length) body.appendChild(pcRow);
         a.appendChild(no); a.appendChild(th); a.appendChild(body);
         grid.appendChild(a);
       });
@@ -1414,9 +1433,28 @@
     if(calcModal) openModal(calcModal);
   }
 
-  /* ---------- 30초 안내 (4단계 · #guideStartBtn → #onboardModal) ---------- */
+  /* ---------- v26.2.1: 하루픽이 처음이신가요? — 초간단 3스텝 카드 (#guideStartBtn → #onboardModal) ---------- */
+  const OB_ICO = {
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>',
+    scale: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M8 21h8"/><path d="M7 7 4 13a3 3 0 0 0 6 0z"/><path d="M17 7l-3 6a3 3 0 0 0 6 0z"/></svg>',
+    palette: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-.6-.3-1-.6-1.4-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-7-9-7z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/></svg>'
+  };
+  const OB_STEPS = [
+    { k: "STEP 1", ico: "search", title: "번호·이름 하나로 찾기",
+      desc: "SNS에서 본 <b>#042</b>나 상품 이름을 넣으면, 하루픽 상품부터 쿠팡 검색까지 한 번에 찾아 드려요.",
+      demo: '<span class="ob-demo-bar"><span class="ob-demo-q">#042</span><span class="ob-demo-go">검색 →</span></span><span class="ob-demo-flow"><span class="ob-demo-chip is-hit">하루픽 상품</span><span class="ob-demo-arrow">→</span><span class="ob-demo-chip">쿠팡 더 찾아보기</span></span>',
+      cta: "검색해 보기", act: "search" },
+    { k: "STEP 2", ico: "scale", title: "가격부터 단점까지 3초 비교",
+      desc: "오늘의 맞대결과 TOP 10에서 <b>장점</b>과 <b>아쉬운 점</b>을 솔직하게 나란히 비교해요.",
+      demo: '<span class="ob-demo-row is-pro"><b>장점</b> 2.3L 대용량 · 리뷰 170만</span><span class="ob-demo-row is-con"><b>아쉬운 점</b> 3개 묶음이라 보관 공간 필요</span>',
+      cta: "오늘의 맞대결 보기", act: "hero" },
+    { k: "STEP 3", ico: "palette", title: "나만의 화면 · 3초 맞춤 픽",
+      desc: "전체 메뉴의 <b>화면 취향 설정</b>(18,816 조합)으로 내 눈에 맞게 바꾸고, <b>3초 맞춤 픽</b>으로 바로 추천받아요.",
+      demo: '<span class="ob-demo-pal"><i></i><i></i><i></i><i></i><i></i><span>18,816 조합</span></span><span class="ob-demo-flow"><span class="ob-demo-chip is-hit">3초 맞춤 픽</span><span class="ob-demo-arrow">→</span><span class="ob-demo-chip">추천 3종</span></span>',
+      cta: "화면 취향 설정 열기", act: "studio" }
+  ];
   const onboardModal = $("#onboardModal");
-  const onboardSteps = $$(".ob-step", onboardModal);
+  const onboardBody = $("#onboardBody");
   const onboardCount = $("#onboardCount");
   const onboardBar = $("#onboardBar");
   const onboardProgress = $("#onboardProgress");
@@ -1424,20 +1462,35 @@
   const onboardNext = $("#onboardNext");
   const guideStartBtn = $("#guideStartBtn");
   const ONBOARD_KEY = "hp_onboard_done";
-  const ONBOARD_TOTAL = onboardSteps.length || 4;
+  const ONBOARD_TOTAL = OB_STEPS.length;
   let onboardIdx = 0;
 
+  function onboardSlideHtml(s, i){
+    return '<section class="ob-step" data-ob-step="' + i + '" aria-label="' + (i + 1) + '단계 ' + esc(s.title) + '">'
+      + '<div class="ob-visual" aria-hidden="true"><span class="ob-ico">' + (OB_ICO[s.ico] || OB_ICO.search) + '</span>' + s.demo + '</div>'
+      + '<span class="ob-stepno">' + esc(s.k) + ' · ' + (i + 1) + '/' + ONBOARD_TOTAL + '</span>'
+      + '<h3 class="ob-title">' + esc(s.title) + '</h3>'
+      + '<p class="ob-desc">' + s.desc + '</p>'
+      + '<button class="ob-action" type="button" data-ob-action="' + esc(s.act) + '">' + esc(s.cta) + '</button>'
+      + '</section>';
+  }
   function renderOnboard(i){
     onboardIdx = Math.max(0, Math.min(ONBOARD_TOTAL - 1, i));
-    onboardSteps.forEach((s, n) => s.classList.toggle("active", n === onboardIdx));
+    if(onboardBody){
+      if(!onboardBody.querySelector(".ob-step")) onboardBody.innerHTML = OB_STEPS.map(onboardSlideHtml).join("");
+      $$(".ob-step", onboardBody).forEach((s, n) => s.classList.toggle("active", n === onboardIdx));
+    }
+    const last = onboardIdx === ONBOARD_TOTAL - 1;
     if(onboardCount) onboardCount.textContent = (onboardIdx + 1) + " / " + ONBOARD_TOTAL;
     if(onboardBar) onboardBar.style.width = (((onboardIdx + 1) / ONBOARD_TOTAL) * 100) + "%";
     if(onboardProgress) onboardProgress.setAttribute("aria-valuenow", String(onboardIdx + 1));
     if(onboardPrev) onboardPrev.hidden = onboardIdx === 0;
-    if(onboardNext) onboardNext.textContent = onboardIdx === ONBOARD_TOTAL - 1 ? "알겠어요, 시작하기" : "다음";
-    // v20: 이미 다크모드면 버튼 문구를 '라이트모드로 보기' 로 맞춤(누르면 라이트로 전환)
-    const obThemeBtn = onboardModal ? onboardModal.querySelector('[data-ob-action="theme"]') : null;
-    if(obThemeBtn) obThemeBtn.textContent = currentTheme() === "dark" ? "라이트모드로 보기" : "다크모드 켜 보기";
+    if(onboardNext){
+      onboardNext.textContent = last ? "3초 맞춤 픽 바로 하기 →" : "다음 →";
+      onboardNext.classList.toggle("is-cta", last);
+    }
+    const obSkip = $("#onboardSkip");
+    if(obSkip) obSkip.textContent = last ? "직접 둘러보기" : "건너뛰기";
   }
   function openOnboard(){
     if(!onboardModal) return;
@@ -1511,7 +1564,7 @@
     const fit = card.querySelector(".p-fit");
     const dmFit = $("#dmFit");
     if(fit){
-      dmFit.innerHTML = '<span class="dm-pill rec">' + ICON.check + ' 이런 분께 추천</span> <span class="dm-pill-txt">' + esc(fit.textContent) + '</span>';
+      dmFit.innerHTML = '<span class="dm-pill rec">' + ICON.check + ' 장점 · 이런 분께 추천</span> <span class="dm-pill-txt">' + esc(fit.textContent) + '</span>';
       dmFit.hidden = false;
     }
     else { dmFit.hidden = true; }
@@ -1520,8 +1573,8 @@
       const con = card.dataset.con || "";
       const cm = con.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
       if(cm){
-        dmCon.innerHTML = '<div class="dm-con-line"><span class="dm-pill pass">' + ICON.minus + ' 이럴 땐 패스</span> <span class="dm-pill-txt">' + esc(cm[2]) + '</span></div>'
-          + '<div class="dm-con-line dm-con-weak"><span class="dm-pill weak">단점</span> <span class="dm-pill-txt">' + esc(cm[1]) + '</span></div>';
+        dmCon.innerHTML = '<div class="dm-con-line dm-con-weak"><span class="dm-pill weak">아쉬운 점</span> <span class="dm-pill-txt">' + esc(cm[1]) + '</span></div>'
+          + '<div class="dm-con-line"><span class="dm-pill pass">' + ICON.minus + ' 이럴 땐 패스</span> <span class="dm-pill-txt">' + esc(cm[2]) + '</span></div>';
       } else {
         dmCon.textContent = con;
       }
@@ -2113,6 +2166,11 @@
   function qsCon(c){
     return (c.dataset.con || "").replace(/^단점:\s*/, "").split(" · 패스:")[0].trim();
   }
+  /* v26.2.1: 검색 결과 '장점' 1줄 — 카드가 이미 가진 fit 문장만 사용(허위 생성 0) */
+  function qsPro(c){
+    const fit = c.querySelector(".p-fit");
+    return fit ? fit.textContent.replace(/\s+/g, " ").trim() : "";
+  }
   function qsItemHtml(c){
     const id = c.dataset.id;
     const img = c.querySelector(".p-thumb img");
@@ -2122,6 +2180,7 @@
     const priceTxt = priceEl ? priceEl.textContent.trim() : "";
     const rev = numAttr(c.dataset.reviews);
     const con = qsCon(c);
+    const pros = qsPro(c);
     const drop = dealDrops.get(id);
     let badges = "";
     if(drop){
@@ -2140,7 +2199,8 @@
       + '<span class="qs-item-meta"><strong class="qs-price">' + esc(priceTxt) + '</strong>'
       + (rev !== null ? '<span class="qs-rev">리뷰 ' + esc(commaNum(rev)) + '개</span>' : '')
       + badges + '</span>'
-      + '<span class="qs-item-con"><b>단점:</b> ' + esc(con || "정보 없음") + '</span>'
+      + (pros ? '<span class="qs-item-pro"><b>장점</b> ' + esc(pros) + '</span>' : '')
+      + '<span class="qs-item-con"><b>아쉬운 점</b> ' + esc(con || "정보 없음") + '</span>'
       + '</span></button>';
   }
   function qsRender(){
@@ -2320,7 +2380,7 @@
   if(heroCloseBtn) heroCloseBtn.addEventListener("click", closeHero);
   if(onboardPrev) onboardPrev.addEventListener("click", () => renderOnboard(onboardIdx - 1));
   if(onboardNext) onboardNext.addEventListener("click", () => {
-    if(onboardIdx >= ONBOARD_TOTAL - 1) finishOnboard(); else renderOnboard(onboardIdx + 1);
+    if(onboardIdx >= ONBOARD_TOTAL - 1){ finishOnboard(); openFinderTry(); } else renderOnboard(onboardIdx + 1);
   });
   const onboardSkip = $("#onboardSkip");
   if(onboardSkip) onboardSkip.addEventListener("click", finishOnboard);
@@ -2364,12 +2424,10 @@
     const oba = e.target.closest("[data-ob-action]");
     if(oba){
       const act = oba.dataset.obAction;
-      if(act === "search"){ closeModal(onboardModal); openSearchSheet(); }
-      else if(act === "categories"){ closeModal(onboardModal); openCategoryDrawer(); }
-      else if(act === "filter"){ closeModal(onboardModal); showPassFilter(); }
-      else if(act === "finder"){ closeModal(onboardModal); openFinderTry(); }
-      else if(act === "theme"){ closeModal(onboardModal); toggleTheme(); }
-      else if(act === "menu"){ closeModal(onboardModal); openMenu(); }
+      if(act === "finder"){ closeModal(onboardModal); openFinderTry(); }
+      else if(act === "search"){ closeModal(onboardModal); focusHeroSearch(); }
+      else if(act === "hero"){ closeModal(onboardModal); openHero(); }
+      else if(act === "studio"){ closeModal(onboardModal); openThemeStudio(); }
       return;
     }
     const mp = e.target.closest("[data-menu-pass]");
@@ -3416,12 +3474,14 @@
     if(b) b.addEventListener("click", shareHarupick);
   }
 
-  /* ============ v17: 3초 맞춤 픽 체험기 (#finderTryModal · 실제 893종 실시간 필터) ============ */
+  /* ============ v17/v26.2.1: 3초 맞춤 픽 (#finderTryModal · 실제 893종 실시간 필터 · 3단계 + 결과) ============ */
   const finderTryModal = $("#finderTryModal");
-  const ftySteps = finderTryModal ? $$(".fty-step", finderTryModal) : [];
+  let ftySteps = [];
   const FTY_SIT_LABEL = { studio: "원룸·자취", desk: "책상·사무실", camping: "캠핑·차박", parents: "부모님 선물", any: "상황 무관" };
   const FTY_PASS_LABEL = { space: "자리 차지 싫어요", consumables: "소모품비 싫어요", clean: "세척·관리 싫어요", noise: "소음 싫어요", app: "앱 설정 싫어요" };
   const FTY_BUDGET_LABEL = { low3: "3만 원 이하", mid10: "3~10만 원", high10: "10만 원 이상", any: "예산 전체" };
+  const FTY_SIT_OPTS = [["studio", "원룸·자취"], ["desk", "책상·사무실"], ["camping", "캠핑·차박"], ["parents", "부모님 선물"]];
+  const FTY_BUDGET_OPTS = [["low3", "3만 원 이하"], ["mid10", "3~10만 원"], ["high10", "10만 원 이상"]];
   function ftyBudgetOk(price, key){
     if(key === "any") return true;
     if(price === null) return false;
@@ -3458,6 +3518,42 @@
       '<button class="fty-opt" type="button" data-fty-pass="' + esc(tok) + '" aria-pressed="false"><span class="fty-opt-name">' + esc(FTY_PASS_LABEL[tok] || tok) + '</span><span class="fty-opt-sub">' + n + '종 해당</span></button>'
     ).join("") + '<button class="fty-opt fty-opt-wide" type="button" data-fty-pass="none" aria-pressed="false"><span class="fty-opt-name">다 괜찮아요</span><span class="fty-opt-sub">' + total + '종 그대로</span></button>';
   }
+  /* v26.2.1: 단계 마크업은 JS 생성(index.html 슬림 유지) — 1/3 어디에 → 2/3 싫은 단점 → 3/3 예산 → 결과 */
+  function buildFtySteps(){
+    const body = $("#ftyBody");
+    if(!body) return;
+    const opt = (attr, o) => '<button class="fty-opt" type="button" data-' + attr + '="' + o[0] + '" aria-pressed="false"><span class="fty-opt-name">' + o[1] + '</span><span class="fty-opt-sub" data-' + attr + '-count="' + o[0] + '"></span></button>';
+    body.innerHTML =
+      '<section class="fty-step active" data-fty-step="1" aria-label="1단계 어디에 쓰실 거예요?">'
+      + '<div class="fty-stephead"><span class="fty-num">1/3</span><h3 class="fty-q">어디에 쓰실 거예요?</h3></div>'
+      + '<p class="fty-hint">하나만 누르면 바로 다음으로 넘어가요.</p>'
+      + '<div class="fty-opts" role="group" aria-label="어디에 쓰실 거예요?">'
+      + FTY_SIT_OPTS.map(o => opt("fty-sit", o)).join("")
+      + '<button class="fty-opt fty-opt-wide" type="button" data-fty-sit="any" aria-pressed="false"><span class="fty-opt-name">상관없어요</span><span class="fty-opt-sub" data-fty-sit-count="any"></span></button>'
+      + '</div></section>'
+      + '<section class="fty-step" data-fty-step="2" aria-label="2단계 이 단점은 싫어요! (제외할 조건)">'
+      + '<div class="fty-stephead"><span class="fty-num">2/3</span><h3 class="fty-q">이 단점은 싫어요!</h3></div>'
+      + '<p class="fty-hint">여러 개 골라도 되고, 없으면 ‘다 괜찮아요’를 누르세요.</p>'
+      + '<div class="fty-opts" id="ftyPassOpts" role="group" aria-label="제외할 조건"></div>'
+      + '<div class="fty-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button><button class="fty-next" type="button" data-fty-next>다음 →</button></div>'
+      + '</section>'
+      + '<section class="fty-step" data-fty-step="3" aria-label="3단계 예산은 어느 정도?">'
+      + '<div class="fty-stephead"><span class="fty-num">3/3</span><h3 class="fty-q">예산은 어느 정도?</h3></div>'
+      + '<p class="fty-hint">하나만 누르면 바로 추천 결과를 보여 드려요.</p>'
+      + '<div class="fty-opts" role="group" aria-label="예산">'
+      + FTY_BUDGET_OPTS.map(o => opt("fty-budget", o)).join("")
+      + '<button class="fty-opt fty-opt-wide" type="button" data-fty-budget="any" aria-pressed="false"><span class="fty-opt-name">전체</span><span class="fty-opt-sub" data-fty-budget-count="any"></span></button>'
+      + '</div>'
+      + '<div class="fty-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button></div>'
+      + '</section>'
+      + '<section class="fty-step" data-fty-step="4" aria-label="3초 맞춤 픽 추천 결과">'
+      + '<div class="fty-stephead"><span class="fty-num">결과</span><h3 class="fty-q">딱 맞는 추천 TOP 3</h3><span class="fty-hint">실제 상품 데이터 기준</span></div>'
+      + '<p class="fty-result-note" id="ftyResultNote" aria-live="polite"></p>'
+      + '<div class="fty-results" id="ftyResults"></div>'
+      + '<div class="fty-result-actions"><button class="fty-all-link" id="ftyShowAll" type="button">같은 조건으로 전체 보기 →</button><button class="fty-retry" id="ftyRetry" type="button">다시 고르기</button></div>'
+      + '</section>';
+    ftySteps = $$(".fty-step", body);
+  }
   function syncFtyUI(){
     if(!finderTryModal) return;
     $$("[data-fty-sit]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-sit") === ftyState.sit && ftyStep > 1) ? "true" : "false"));
@@ -3466,6 +3562,15 @@
       b.setAttribute("aria-pressed", k === "none" ? ((ftyState.passes.size === 0 && ftyStep > 2) ? "true" : "false") : (ftyState.passes.has(k) ? "true" : "false"));
     });
     $$("[data-fty-budget]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-budget") === ftyState.budget && ftyStep > 3) ? "true" : "false"));
+    $$(".fty-seg", finderTryModal).forEach((s, i) => {
+      s.classList.toggle("is-on", ftyStep === 4 || i < ftyStep);
+      s.classList.toggle("is-done", ftyStep === 4 || i < ftyStep - 1);
+    });
+    const nav = $("#ftyStepsNav");
+    if(nav){
+      nav.classList.toggle("is-done", ftyStep === 4);
+      nav.setAttribute("aria-valuenow", String(Math.min(ftyStep, 3)));
+    }
   }
   function ftyMatch(c, st, relax){
     const r = relax || [];
@@ -3493,28 +3598,36 @@
     for(const c of scored){ if(out.length >= 3) break; if(out.indexOf(c) === -1) out.push(c); }
     return out;
   }
+  /* v26.2.1: 결과 큐레이션 카드 — #번호 · 실사진 · 가격 · 확인일(M/D 기준) · 장점 1줄(강조) · 아쉬운 점 1줄(보조) + 쿠팡에서 보기 / 자세히 보기 */
   function ftyCardHtml(c, i, relaxed){
     const id = c.dataset.id;
     const img = c.querySelector(".p-thumb img");
     const title = c.querySelector(".p-title");
     const priceEl = c.querySelector(".p-price");
+    const chkEl = c.querySelector(".p-checked");
     const rev = numAttr(c.dataset.reviews);
+    const code = c.dataset.code || "";
     const con = c.dataset.con || "";
     const cm = con.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
     const weak = cm ? cm[1] : con.replace(/^단점:\s*/, "");
     const fit = c.querySelector(".p-fit");
     const reason = (fit && fit.textContent.trim()) ? fit.textContent.trim() : ((ftyState.sit !== "any" ? (FTY_SIT_LABEL[ftyState.sit] || ftyState.sit) + " 조건에 맞는 상품" : "리뷰 기준 상위 상품"));
-    return '<button class="fty-card' + (relaxed ? " is-relaxed" : "") + '" type="button" data-fty-open="' + esc(id) + '">'
+    const dateTxt = chkEl ? chkEl.textContent.replace(/^가격·리뷰\s*/, "").trim() : "";
+    const buy = c.querySelector('.btn-row a[data-store="coupang"], .btn-row a.primary, .btn-row a[href*="coupang.com"]');
+    const buyHref = buy ? buy.getAttribute("href") : "";
+    return '<article class="fty-card' + (relaxed ? " is-relaxed" : "") + '" data-fty-id="' + esc(id) + '">'
       + '<span class="fty-card-thumb"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="' + esc(img ? img.alt : "") + '" loading="lazy"><span class="fty-rank">' + (i + 1) + '</span></span>'
       + '<span class="fty-card-body">'
-      + '<span class="fty-card-name">' + esc(title ? title.textContent : id) + '</span>'
+      + '<span class="fty-card-top">' + (code ? '<span class="fty-code">#' + esc(code) + '</span>' : '') + '<span class="fty-card-name">' + esc(title ? title.textContent : id) + '</span>' + (relaxed ? '<span class="fty-card-flag">가까운 상품</span>' : '') + '</span>'
       + '<span class="fty-card-price"><b>' + esc(priceEl ? priceEl.textContent : (c.dataset.price || "") + "원") + '</b>'
       + (rev !== null ? '<span class="fty-card-rev">리뷰 ' + commaNum(rev) + '개</span>' : "")
-      + (relaxed ? '<span class="fty-card-flag">가까운 상품</span>' : "")
-      + '</span>'
-      + '<span class="fty-card-line fty-reason"><b>추천 이유</b>' + esc(reason) + '</span>'
-      + '<span class="fty-card-line fty-weak"><b>단점</b>' + esc(weak) + '</span>'
-      + '</span></button>';
+      + (dateTxt ? '<span class="fty-card-date">' + esc(dateTxt) + '</span>' : "") + '</span>'
+      + '<span class="fty-card-line fty-reason"><b>장점</b>' + esc(reason) + '</span>'
+      + '<span class="fty-card-line fty-weak"><b>아쉬운 점</b>' + esc(weak) + '</span>'
+      + '<span class="fty-card-btns">'
+      + (buyHref ? '<a class="fty-buy" href="' + esc(buyHref) + '" target="_blank" rel="sponsored noopener noreferrer" data-fty-buy="' + esc(id) + '">쿠팡에서 보기 →</a>' : "")
+      + '<button class="fty-detail" type="button" data-fty-open="' + esc(id) + '">자세히 보기</button>'
+      + '</span></span></article>';
   }
   let ftyTrkDone = false;
   function renderFtyResult(){
@@ -3600,6 +3713,7 @@
   }
   function initFinderTry(){
     if(!finderTryModal) return;
+    buildFtySteps();
     ftyFillCounts();
     buildFtyPassOpts();
     const btn = $("#tryNowBtn");
@@ -3607,6 +3721,8 @@
     const heroPick = $("#heroPickBtn");
     if(heroPick) heroPick.addEventListener("click", openFinderTry);
     finderTryModal.addEventListener("click", e => {
+      const seg = e.target.closest("[data-fty-seg]");
+      if(seg){ const n = Number(seg.getAttribute("data-fty-seg")); if(n && n < ftyStep) ftyGo(n); return; }
       const sit = e.target.closest("[data-fty-sit]");
       if(sit){ ftyState.sit = sit.getAttribute("data-fty-sit"); ftyGo(2); return; }
       const pass = e.target.closest("[data-fty-pass]");

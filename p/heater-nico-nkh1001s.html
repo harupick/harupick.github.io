@@ -23,6 +23,18 @@ html[data-theme="dark"] .v-pill.rec{background:var(--green-soft);color:var(--gre
 html[data-theme="dark"] .v-pill.weak{background:var(--rose-soft);color:var(--rose);}
 html[data-theme="dark"] .v-pill.pass{background:#2A2117;color:var(--amber);}
 html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
+
+
+/* v26.2.1 — 장점 우선 · 아쉬운 점 균형 (긍정=그린, 아쉬운 점=차분한 회색) */
+.v-pill.weak{background:var(--surface-soft);color:var(--sub);border:1px solid var(--line-strong)}
+html[data-theme="dark"] .v-pill.weak{background:var(--surface-soft);color:var(--sub);border-color:var(--line-strong)}
+.vcard.weak h3{color:var(--sub)}
+.vcard.rec{border-color:#C4D6C8;background:var(--green-soft)}
+html[data-theme="dark"] .vcard.rec{background:var(--green-soft);border-color:#2E4D3E}
+.cmp-pro{margin-top:6px;padding:6px 8px;background:var(--green-soft);border:1px solid #C4D6C8;border-radius:4px;font-size:10px;line-height:1.5;color:var(--green)}
+html[data-theme="dark"] .cmp-pro{background:#13241C;border-color:#2E4D3E;color:var(--green)}
+.cmp-con{margin-top:3px;background:var(--surface-soft);border:1px solid var(--line);color:var(--sub)}
+html[data-theme="dark"] .cmp-con{background:var(--surface-soft);border-color:var(--line);color:var(--sub)}
 </style>
 <!-- v20-dark:end -->
 <meta name="color-scheme" content="light only">
@@ -380,9 +392,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
         </dl>
 
         <div class="verdict" aria-label="추천과 패스 요약">
-          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>추천</span> <span class="v-txt">바람 없이 조용히 데우는 2,000W 컨벡션 히터, 짧게 쓰는 보조 난방용.</span></div>
+          <div class="v-row"><span class="v-pill rec"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>장점</span> <span class="v-txt">바람 없이 조용히 데우는 2,000W 컨벡션 히터, 짧게 쓰는 보조 난방용.</span></div>
+          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점</span> <span class="v-txt">2,000W 고소비전력·밤샘 사용 시 전기세 부담</span></div>
           <div class="v-row"><span class="v-pill pass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>패스</span> <span class="v-txt">장시간 메인 난방 원할 시</span></div>
-          <div class="v-row"><span class="v-pill weak"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점</span> <span class="v-txt">2,000W 고소비전력·밤샘 사용 시 전기세 부담</span></div>
         </div>
 
         <div class="cta-row">
@@ -408,13 +420,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>이런 분께 추천</h3>
           <ul><li>바람 소리 없이 조용한 보조 히터를 찾는 분</li><li>침실·책상 옆에서 짧게 데우는 용도</li><li>3단 온도조절 컨벡션 히터를 2만 원 안팎으로 찾는 분</li></ul>
         </div>
+        <div class="vcard weak">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>아쉬운 점 · 주의점</h3>
+          <ul><li>2,000W 고소비전력이라 밤샘 사용 시 전기세 부담이 커요.</li><li>하루 4시간씩 30일 쓰면 월 240kWh로, 누진 구간에 따라 요금이 급증할 수 있습니다.</li><li>리뷰 192개로 표본이 적어 실사용 후기는 링크에서 직접 확인하는 게 좋아요.</li></ul>
+        </div>
         <div class="vcard pass">
           <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>이럴 땐 패스</h3>
           <ul><li>밤샘·장시간 메인 난방으로 쓰려는 분</li><li>전기요금 누진 구간이 높은 가구</li></ul>
-        </div>
-        <div class="vcard weak">
-          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>단점 · 주의점</h3>
-          <ul><li>2,000W 고소비전력이라 밤샘 사용 시 전기세 부담이 커요.</li><li>하루 4시간씩 30일 쓰면 월 240kWh로, 누진 구간에 따라 요금이 급증할 수 있습니다.</li><li>리뷰 192개로 표본이 적어 실사용 후기는 링크에서 직접 확인하는 게 좋아요.</li></ul>
         </div>
       </div>
     </section>
@@ -436,7 +448,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="sec" id="compare" aria-labelledby="compareTitle">
       <p class="sec-kicker">COMPARE</p>
       <h2 id="compareTitle">같은 카테고리 비교</h2>
-      <p>같은 기준(가격·단위가격·단점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
+      <p>같은 기준(가격·단위가격·장점·아쉬운 점)으로 나란히 비교해 볼 수 있는 하루픽 상품 페이지입니다.</p>
       <div class="cmp-grid"><a class="cmp-card" href="/p/heater-seh.html">
   <span class="cmp-thumb"><img src="../img/heater.jpg" alt="신일 석영관 히터" loading="lazy"></span>
   <span class="cmp-body">
@@ -444,7 +456,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">신일 전기 석영관 히터 SEH-W800S 화이트</span>
     <span class="cmp-price">19,900원</span>
     <span class="cmp-meta">리뷰 10,517개 · 단위가격 미표기</span>
-    <span class="cmp-con">단점: 800W·코드 약 1.4m·타이머 없음</span>
+    <span class="cmp-pro">장점: 방 전체 말고 책상 밑·발밑만 빠르게 데울 때 딱이에요.</span>
+    <span class="cmp-con">아쉬운 점: 800W·코드 약 1.4m·타이머 없음</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/heater-hanil-hef1000ue.html">
@@ -454,7 +467,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">한일 PTC 미니 온풍기 HEF-1000UE</span>
     <span class="cmp-price">48,000원~</span>
     <span class="cmp-meta">리뷰 479개 · 1,000W</span>
-    <span class="cmp-con">단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 부담</span>
+    <span class="cmp-pro">장점: 1,000W로 전기 부담을 낮춘 책상·침대 옆 개인 난방용 미니 온풍기.</span>
+    <span class="cmp-con">아쉬운 점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 부담</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a><a class="cmp-card" href="/p/mat-hanil.html">
@@ -464,7 +478,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <span class="cmp-title">한일의료기 탄소열선 고급 전기요 HL-D205(25)</span>
     <span class="cmp-price">27,900원</span>
     <span class="cmp-meta">리뷰 81,551개 · 단위가격 미표기</span>
-    <span class="cmp-con">단점: 150W·1인용(M) 사이즈 기준</span>
+    <span class="cmp-pro">장점: 보일러 온도 1∼2도 낮추고 이불 속만 따뜻하게 유지하기 좋아요.</span>
+    <span class="cmp-con">아쉬운 점: 150W·1인용(M) 사이즈 기준</span>
     <span class="cmp-more">단독 페이지 보기 →</span>
   </span>
 </a></div>

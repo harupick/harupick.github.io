@@ -209,7 +209,7 @@
         out.push('        <div class="p-tags">' + spans + '</div>');
       }
       if(p.fit) out.push('        <p class="p-fit">' + eT(p.fit) + '</p>');
-      if(p.con) out.push('        <p class="p-con">' + eT(p.con) + '</p>');
+      if(p.con) out.push('        <p class="p-con">' + eT(String(p.con).replace(/^단점:\s*/, "").trim()) + '</p>');
     } else {
       if(p.meta) out.push('        <div class="p-meta">' + eT(p.meta) + '</div>');
       var relCats = p.relatedCats || [];
