@@ -10,19 +10,19 @@
 
   /* ---------- Category menu board config (v26.5 · 새 13개 쇼핑 카테고리 — 사계절·중복 0) ---------- */
   const CATS = [
-    { key:"living_interior", name:"욕실·수납·인테리어", short:"욕실·수납·인테리어", group:"living", img:"img/shower.jpg" },
-    { key:"daily_clean", name:"생필품·청소·세탁", short:"생필품·청소·세탁", group:"daily", img:"img/detergent-touch.jpg" },
-    { key:"food", name:"식품·생수·간편식", short:"식품·간편식", group:"daily", img:"img/water-suksu.jpg" },
-    { key:"kitchen", name:"주방·조리·식기", short:"주방·조리·식기", group:"appliance", img:"img/ricecooker.jpg" },
-    { key:"desk_office", name:"사무·문구·책상템", short:"사무·문구·책상", group:"appliance", img:"img/monitorstand-hp.jpg" },
-    { key:"appliance", name:"생활·계절가전", short:"생활·계절가전", group:"appliance", img:"img/heater.jpg" },
-    { key:"beauty", name:"뷰티·헤어·바디", short:"뷰티·헤어·바디", group:"living", img:"img/hairdye-miseenscene-hellobubble-4.jpg" },
-    { key:"digital", name:"디지털·PC·주변기기", short:"디지털·PC", group:"appliance", img:"img/keyboard.jpg" },
+    { key:"living_interior", name:"욕실·수납", short:"욕실·수납", group:"living", img:"img/shower.jpg" },
+    { key:"daily_clean", name:"생필품·세탁", short:"생필품·세탁", group:"daily", img:"img/detergent-touch.jpg" },
+    { key:"food", name:"식품·간편식", short:"식품·간편식", group:"daily", img:"img/water-suksu.jpg" },
+    { key:"kitchen", name:"주방·식기", short:"주방·식기", group:"appliance", img:"img/ricecooker.jpg" },
+    { key:"desk_office", name:"사무·책상", short:"사무·문구·책상", group:"appliance", img:"img/monitorstand-hp.jpg" },
+    { key:"appliance", name:"생활가전", short:"생활가전", group:"appliance", img:"img/heater.jpg" },
+    { key:"beauty", name:"뷰티·바디", short:"뷰티·바디", group:"living", img:"img/hairdye-miseenscene-hellobubble-4.jpg" },
+    { key:"digital", name:"디지털·PC", short:"디지털·PC", group:"appliance", img:"img/keyboard.jpg" },
     { key:"pet", name:"반려동물", short:"반려동물", group:"living", img:"img/puppypad-tamsa-50x2.jpg" },
     { key:"outdoor", name:"차량·캠핑·아웃도어", short:"차량·캠핑", group:"living", img:"img/lantern-kometh.jpg" },
     { key:"fashion", name:"패션·잡화", short:"패션·잡화", group:"living", img:"img/socks-duballo.jpg" },
     { key:"sports", name:"스포츠·홈트", short:"스포츠·홈트", group:"health", img:"img/yogamat-arif-nbr.jpg" },
-    { key:"health", name:"건강·영양제·마사지", short:"건강·영양", group:"health", img:"img/lactofit-plus.jpg" }
+    { key:"health", name:"건강·영양제", short:"건강·영양", group:"health", img:"img/lactofit-plus.jpg" }
   ];
   /* v26.5: 구 카테고리 키 → 새 카테고리 키 호환 alias — 외부 링크(?cat=·#cat-·data-goto-cat)가 깨지지 않게 */
   const CAT_ALIAS = {
@@ -4034,9 +4034,9 @@
   const finderTryModal = $("#finderTryModal");
   let ftySteps = [];
   const FTY_CAT_SHORT = {
-    living_interior: "욕실·수납·인테리어", daily_clean: "생필품·청소·세탁", food: "식품·생수·간편식",
-    kitchen: "주방·조리·식기", desk_office: "사무·문구·책상템", appliance: "생활·계절가전",
-    beauty: "뷰티·헤어·바디", digital: "디지털·PC", pet: "반려동물", outdoor: "차량·캠핑",
+    living_interior: "욕실·수납", daily_clean: "생필품·세탁", food: "식품·간편식",
+    kitchen: "주방·식기", desk_office: "사무·책상", appliance: "생활가전",
+    beauty: "뷰티·바디", digital: "디지털·PC", pet: "반려동물", outdoor: "차량·캠핑",
     fashion: "패션·잡화", sports: "스포츠·홈트", health: "건강·영양제"
   };
   const FTY_CAT_TOP = ["food", "kitchen", "living_interior", "appliance", "digital", "daily_clean", "pet", "beauty"];

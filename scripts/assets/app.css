@@ -5602,3 +5602,19 @@ html[data-theme="dark"] .ccard, html[data-theme="dark"] .cat-tile, html[data-the
 #catSheet .cs-grid, .cat-grid { gap: 9px !important; }
 #catSheet .cs-item, .cat-tile { min-height: 54px !important; white-space: nowrap !important; }
 .hp26-cat-strip .hp26-cat, .hp26-cat-strip button, .hp26-cat-strip a { white-space: nowrap !important; }
+
+/* v54: #catSheet 상황별 빠른 선택 & 2열 타일 완벽 정렬 */
+#catSheet .cs-sit-grid, .cs-sits, .cat-sit-grid {
+  display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important;
+}
+#catSheet .cs-sit, .cat-sit {
+  border-radius: 14px !important; padding: 12px 13px !important; min-height: 48px !important;
+  background: rgba(37, 99, 235, .05) !important; border: 1px solid rgba(37, 99, 235, .14) !important;
+  display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 6px !important;
+}
+html[data-theme="dark"] #catSheet .cs-sit, html[data-theme="dark"] .cat-sit {
+  background: rgba(59, 130, 246, .10) !important; border-color: rgba(96, 165, 250, .22) !important;
+}
+#catSheet .cs-card, #catSheet .cs-item, .cat-tile {
+  min-height: 64px !important; padding: 12px 12px !important; display: flex !important; align-items: center !important;
+}
