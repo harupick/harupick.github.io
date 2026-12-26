@@ -5378,3 +5378,8 @@ html.font-lg .hero-slide .hq-hide::before{font-size:12.5px}
 /* v37: 한눈에 결론·핵심 강점·가격은 가리지 않고 바로 보여 줘서 고르기 쉽게 (사용자 요청) */
 .hero-slide .hq-hide{font-size:inherit!important;color:inherit!important;background:none!important;border:0!important;padding:0!important;display:inline!important;border-radius:0!important}
 .hero-slide .hq-hide::before{content:none!important}
+
+/* v45: 아쉬운 점 모바일 오른쪽 잘림 원천 차단 */
+.hero-cons,.hero-cons-rows{min-width:0!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important}
+.hero-cons .hd-con{display:block!important;white-space:normal!important;overflow:visible!important;word-break:keep-all!important;line-height:1.45!important}
+.hero-cons .hc-side{display:inline-flex!important;vertical-align:1px!important;margin-right:4px!important}
