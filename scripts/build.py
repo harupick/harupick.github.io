@@ -567,7 +567,7 @@ def render_drop_sheet(data: dict, root: Path, hist: dict) -> str:
         '    </div>\n'
         '    <div class="drops-list" id="dropsList" aria-label="오늘 내린 상품 목록"></div>\n'
         f'    <p class="drops-note">하루픽 가격 기록(price-history.json)의 {prev_md}·{cur_md} 실제 관측값 기준이며, 현재 판매가와 다를 수 있어요.</p>\n'
-        '    <div class="modal-foot"><button class="sheet-close-btn" type="button" data-close>닫기</button></div>\n'
+        '    <div class="modal-foot"><a class="sheet-close-btn" href="/drops/" style="text-decoration:none">전체 페이지로 보기 →</a> <button class="sheet-close-btn" type="button" data-close>닫기</button></div>\n'
         '  </div>\n'
         '</div>'
     )
@@ -1696,7 +1696,7 @@ def hero_quiz_html(pair: dict) -> str:
         f'<button class="hqz-opt" type="button" data-hqz="B" aria-label="B {lb} 고르기">B</button></div>'
         f'<p class="hqz-res" role="status" aria-live="polite" hidden></p>'
         f'<div class="hqz-foot" hidden><span class="hqz-streak"></span><button class="hqz-share" type="button">친구한테 도전장 보내기</button></div>'
-        f'</div>'
+        f'</div><div class="vs-hub-link" style="margin-top:8px;text-align:right"><a href="/vs/" style="font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none">맞대결 68쌍 모아보기 →</a></div>'
     )
 
 
