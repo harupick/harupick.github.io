@@ -5745,11 +5745,17 @@
         if(mode === "diff"){
           return (num(b, "data-diff") - num(a, "data-diff")) || (num(b, "data-pct") - num(a, "data-pct"));
         }
+        if(mode === "price"){
+          return (num(a, "data-now") - num(b, "data-now")) || (num(b, "data-pct") - num(a, "data-pct"));
+        }
         return (num(b, "data-pct") - num(a, "data-pct")) || (num(b, "data-diff") - num(a, "data-diff"));
       });
       rows.forEach((r, i) => {
         const rk = r.querySelector(".drops-rank");
-        if(rk) rk.textContent = String(i + 1);
+        if(rk){
+          rk.textContent = String(i + 1);
+          rk.classList.toggle("is-top", i < 3);
+        }
         list.appendChild(r);
       });
       $$("[data-drop-sort]", sheet).forEach(b => {
@@ -5883,10 +5889,14 @@
       function buildDropRows(){
         if(!dropData || !Array.isArray(dropData.items)) return;
         list.innerHTML = "";
+        let maxPct = 0, maxDiff = 0, validCount = 0;
         dropData.items.forEach((row) => {
           const id = row[0], code = row[1], cat = row[2], name = row[3], img = row[4], was = Number(row[5]), now = Number(row[6]);
           if(!id || !(was > now) || !(now > 0)) return;
           const diff = was - now, pct = diff / was * 100, pt = pctStr(pct);
+          if(pct > maxPct) maxPct = pct;
+          if(diff > maxDiff) maxDiff = diff;
+          validCount++;
           const b = document.createElement("button");
           b.type = "button";
           b.className = "drops-row";
@@ -5895,18 +5905,29 @@
           if(dropDetail.has(id)) b.setAttribute("data-drop-href", "/p/" + id + ".html");
           b.setAttribute("data-pct", pct.toFixed(4));
           b.setAttribute("data-diff", String(diff));
-          b.setAttribute("aria-label", "상품번호 " + code + " " + name + " · " + wonComma(was) + "에서 " + wonComma(now) + "으로 " + pt + "% (-" + wonComma(diff) + ") 내림 · 상세 보기");
+          b.setAttribute("data-now", String(now));
+          b.setAttribute("aria-label", "상품번호 " + code + " " + name + " · " + wonComma(was) + "에서 " + wonComma(now) + "으로 " + pt + "% (-" + wonComma(diff) + ") 인하 · 상세 보기");
           b.innerHTML = '<span class="drops-rank" aria-hidden="true"></span>'
             + '<span class="drops-thumb"><img src="' + esc(img) + '" alt="" width="56" height="56" loading="lazy"></span>'
             + '<span class="drops-body">'
             + '<span class="drops-name"><span class="drops-code">#' + esc(code) + '</span> ' + esc(name) + '</span>'
             + '<span class="drops-prices"><s>' + wonComma(was) + '</s><span class="drops-arr" aria-hidden="true">→</span><b>' + wonComma(now) + '</b></span>'
-            + '<span class="drops-badge">-' + pt + '% (-' + wonComma(diff) + ')</span>'
+            + '<span class="drops-badges">'
+            + '<span class="drops-badge">-' + pt + '%</span>'
+            + '<span class="drops-diff-pill">-' + wonComma(diff) + '</span>'
+            + '</span>'
             + '</span>'
             + '<span class="drops-go" aria-hidden="true">' + DGO_SVG + '</span>';
           b.addEventListener("click", () => openDropProduct(b));
           list.appendChild(b);
         });
+        const sumEl = $("#dropsSummary", sheet);
+        if(sumEl && validCount > 0){
+          sumEl.innerHTML =
+            '<div class="drops-kpi"><span class="dk-k">인하 상품</span><b class="dk-v">' + validCount + '종</b></div>'
+            + '<div class="drops-kpi"><span class="dk-k">최대 인하율</span><b class="dk-v is-accent">-' + pctStr(maxPct) + '%</b></div>'
+            + '<div class="drops-kpi"><span class="dk-k">최대 인하액</span><b class="dk-v is-accent">-' + wonComma(maxDiff) + '</b></div>';
+        }
       }
       $$("[data-drop-sort]", sheet).forEach(b => b.addEventListener("click", () => sortDropRows(b.getAttribute("data-drop-sort"))));
       buildDropRows();

@@ -3995,7 +3995,7 @@ def check_v268(rep: Report, data: dict):
             for need in (f'#{it["code"]}', builder.esc_text(it["short"]), f'{it["was"]:,}원', f'{it["now"]:,}원', f'{it["pctText"]}%'):
                 if need not in slides[i]:
                     rep.err(f"v268_bar: slide {i + 1} data missing: {need} ({it['id']})")
-    for need in ('<span class="hpd-badge">실측 하락</span>', f'>전체 {total}건 <span aria-hidden="true">→</span></button>',
+    for need in ('<span class="hpd-badge">가격 인하</span>', f'>전체 {total}건 <span aria-hidden="true">→</span></button>',
                  'id="hpdPause"', 'id="hpdProg"'):
         if need not in bar_html:
             rep.err(f"v268_bar: missing shared element: {need}")
@@ -4006,9 +4006,10 @@ def check_v268(rep: Report, data: dict):
     if not sheet_html:
         rep.err("v268_sheet: #dropSheet modal not found before toast")
     else:
-        for need in ('id="dropsTitle">실측 하락 품목</h2>', f'<b>{prev_md} → {cur_md} 기준</b>', 'role="dialog"',
-                     'aria-modal="true"', 'data-close aria-label="닫기"', 'data-drop-sort="pct"', '>하락률순 (%)</button>',
-                     'data-drop-sort="diff"', '>하락금액순 (원)</button>', 'id="dropsList"', f'실제로 내려간 <b>{total}종</b>'):
+        for need in ('id="dropsTitle">오늘 내린 상품</h2>', f'<b>{prev_md} → {cur_md} 비교</b>', 'role="dialog"',
+                     'aria-modal="true"', 'data-close aria-label="닫기"', 'data-drop-sort="pct"', '>인하율순 (%)</button>',
+                     'data-drop-sort="diff"', '>인하금액순 (원)</button>', 'data-drop-sort="price"', '>낮은가격순</button>',
+                     'id="dropsSummary"', 'id="dropsList"', f'실제 인하 확인 <b>{total}종</b>'):
             if need not in sheet_html:
                 rep.err(f"v268_sheet: missing markup: {need}")
         if 'class="drops-row"' in sheet_html:

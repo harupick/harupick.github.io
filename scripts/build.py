@@ -521,8 +521,8 @@ def render_drop_banner(data: dict, root: Path, hist: dict) -> str:
             f'</button>'
         )
     return (
-        f'<section class="hp-dropbar" id="hpDropBar" aria-label="실측 하락 공지 · {prev_md} → {cur_md} 관측가 기준 {total}건">\n'
-        '  <span class="hpd-badge">실측 하락</span>\n'
+        f'<section class="hp-dropbar" id="hpDropBar" aria-label="가격 인하 공지 · {prev_md} → {cur_md} 비교 {total}건">\n'
+        '  <span class="hpd-badge">가격 인하</span>\n'
         '  <div class="hpd-track" id="hpdTrack">\n'
         + "".join(f"    {s}\n" for s in slides)
         + '  </div>\n'
@@ -536,8 +536,8 @@ def render_drop_banner(data: dict, root: Path, hist: dict) -> str:
 
 
 def render_drop_sheet(data: dict, root: Path, hist: dict) -> str:
-    """v26.8 '실측 하락 품목' 전체 목록 시트 껍데기 + 행 데이터 JSON(#hpDropData).
-    · 행 HTML 은 app.js 가 #hpDropData 로 만들어 하락률순/하락금액순 재정렬한다(HTML 11KB → JSON 2KB)."""
+    """v26.9 '오늘 내린 상품' 전체 목록 시트 껍데기 + 행 데이터 JSON(#hpDropData).
+    · 행 HTML·요약 KPI 는 app.js 가 #hpDropData 로 만들어 인하율순/인하금액순/낮은가격순 재정렬한다."""
     mv = drop_movers(data, root, hist)
     items, total = mv["items"], mv["total"]
     if not items:
@@ -552,18 +552,20 @@ def render_drop_sheet(data: dict, root: Path, hist: dict) -> str:
         '  <div class="modal-backdrop" data-close></div>\n'
         '  <div class="sheet drops-sheet" role="dialog" aria-modal="true" aria-labelledby="dropsTitle">\n'
         '    <header class="drops-head">\n'
-        '      <span class="drops-kicker">가격 기록 · 실측</span>\n'
-        '      <h2 class="drops-title" id="dropsTitle">실측 하락 품목</h2>\n'
-        f'      <p class="drops-sub"><b>{prev_md} → {cur_md} 기준</b> · 실제로 내려간 <b>{total}종</b></p>\n'
+        '      <span class="drops-kicker">하루픽 가격 트래커</span>\n'
+        '      <h2 class="drops-title" id="dropsTitle">오늘 내린 상품</h2>\n'
+        f'      <p class="drops-sub"><b>{prev_md} → {cur_md} 비교</b> · 실제 인하 확인 <b>{total}종</b></p>\n'
         '      <button class="modal-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
         'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>\n'
         '    </header>\n'
+        '    <div class="drops-summary" id="dropsSummary" aria-label="가격 인하 요약"></div>\n'
         '    <div class="drops-sort" role="group" aria-label="정렬 기준">\n'
-        '      <button class="drops-chip is-on" type="button" data-drop-sort="pct" aria-pressed="true">하락률순 (%)</button>\n'
-        '      <button class="drops-chip" type="button" data-drop-sort="diff" aria-pressed="false">하락금액순 (원)</button>\n'
+        '      <button class="drops-chip is-on" type="button" data-drop-sort="pct" aria-pressed="true">인하율순 (%)</button>\n'
+        '      <button class="drops-chip" type="button" data-drop-sort="diff" aria-pressed="false">인하금액순 (원)</button>\n'
+        '      <button class="drops-chip" type="button" data-drop-sort="price" aria-pressed="false">낮은가격순</button>\n'
         '    </div>\n'
-        '    <div class="drops-list" id="dropsList" aria-label="실측 하락 품목 목록"></div>\n'
-        f'    <p class="drops-note">가격은 하루픽 가격 기록(price-history.json) {prev_md}·{cur_md} 관측값 기준이라 지금 가격과 다를 수 있어요.</p>\n'
+        '    <div class="drops-list" id="dropsList" aria-label="오늘 내린 상품 목록"></div>\n'
+        f'    <p class="drops-note">하루픽 가격 기록(price-history.json)의 {prev_md}·{cur_md} 실제 관측값 기준이며, 현재 판매가와 다를 수 있어요.</p>\n'
         '    <div class="modal-foot"><button class="sheet-close-btn" type="button" data-close>닫기</button></div>\n'
         '  </div>\n'
         '</div>'

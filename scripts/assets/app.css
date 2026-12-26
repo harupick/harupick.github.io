@@ -6075,27 +6075,36 @@ html.font-xl .hpd-name,html.font-xl .hpd-badge,html.font-xl .hpd-code,html.font-
 .drops-title{margin:2px 0 0;font-size:22px;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
 .drops-sub{margin:5px 0 0;font-size:12.5px;line-height:1.55;color:var(--sub)}
 .drops-sub b{color:var(--ink);font-weight:800}
+.drops-summary{flex:0 0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px 22px 2px;background:var(--surface)}
+.drops-kpi{display:flex;flex-direction:column;gap:2px;padding:9px 10px;border:1px solid var(--line);border-radius:12px;background:var(--canvas);text-align:center}
+.dk-k{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:-.01em}
+.dk-v{font-size:14.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.dk-v.is-accent{color:var(--green)}
 .drops-sort{flex:0 0 auto;display:flex;gap:6px;padding:10px 22px 4px;background:var(--surface)}
-.drops-chip{flex:1 1 0;min-height:44px;padding:0 8px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--sub);font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.drops-chip{flex:1 1 0;min-height:42px;padding:0 6px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--sub);font-family:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.02em;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
 .drops-chip:hover{border-color:var(--ink);color:var(--ink)}
 .drops-chip.is-on{border-color:var(--ink);background:var(--ink);color:var(--surface)}
 .drops-chip:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:2px}
-.drops-list{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:6px;padding:8px 14px 6px}
-.drops-row{display:flex;align-items:center;gap:10px;width:100%;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.drops-list{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:7px;padding:8px 14px 6px}
+.drops-row{display:flex;align-items:center;gap:10px;width:100%;padding:9px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .12s}
 .drops-row:hover{border-color:var(--ink);background:var(--surface-soft)}
+.drops-row:active{transform:scale(.99)}
 .drops-row:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:2px}
 .drops-row.is-loading{opacity:.55;pointer-events:none}
-.drops-rank{flex:0 0 auto;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--surface);font-size:12.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.drops-rank{flex:0 0 auto;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--canvas);color:var(--sub);border:1px solid var(--line-strong);font-size:12.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.drops-rank.is-top{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .drops-thumb{flex:0 0 auto;width:56px;height:56px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--canvas)}
 .drops-thumb img{display:block;width:100%;height:100%;object-fit:contain}
-.drops-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.drops-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
 .drops-name{font-size:13px;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .drops-code{color:var(--accent-ink);font-weight:800;font-variant-numeric:tabular-nums}
 .drops-prices{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12.5px;font-variant-numeric:tabular-nums}
 .drops-prices s{color:var(--sub);font-weight:600;text-decoration:line-through;text-decoration-thickness:1px}
 .drops-prices b{color:var(--ink);font-weight:800;font-size:13.5px}
 .drops-arr{color:var(--sub)}
+.drops-badges{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .drops-badge{align-self:flex-start;display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:6px;background:var(--green-soft);color:var(--green);font-size:12.5px;font-weight:800;letter-spacing:-.01em;line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}
+.drops-diff-pill{display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:6px;background:var(--canvas);border:1px solid var(--line);color:var(--sub);font-size:12.5px;font-weight:700;line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}
 .drops-go{flex:0 0 auto;display:grid;place-items:center;width:18px;color:var(--sub)}
 .drops-note{flex:0 0 auto;margin:0;padding:6px 22px 0;font-size:12.5px;line-height:1.5;color:var(--sub)}
 .drops-sheet .modal-foot{flex:0 0 auto;margin:0;padding:10px 22px calc(12px + env(safe-area-inset-bottom))}
