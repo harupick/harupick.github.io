@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "daily_clean",
     "label": "생필품·청소·세탁",
@@ -853,16 +853,16 @@
       "kind": "ad",
       "name": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
       "brand": "크리넥스",
-      "price": 31900,
-      "priceText": "31,900원",
-      "unitPrice": "10m당 약 201원",
+      "price": 36480,
+      "priceText": "36,480원",
+      "unitPrice": "10m당 약 230원",
       "reviews": 335619,
       "fit": "3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.",
       "con": "단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면",
       "link": "https://link.coupang.com/a/jJEEonmncG",
       "img": "img/tissue-kleenex-deco.jpg",
       "imgUrl": "https://harupick.github.io/img/tissue-kleenex-deco.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "3겹",
@@ -870,7 +870,7 @@
       ],
       "band": "mid",
       "search": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 33m 24개입 2개 화장지",
-      "meta": "리뷰 335,619개 · 10m당 약 201원 · 로켓배송 · 12/24 기준",
+      "meta": "리뷰 335,619개 · 10m당 약 230원 · 로켓배송 · 12/27 기준",
       "imgAlt": "크리넥스 데코앤소프트 3겹 화장지",
       "badges": [
         {

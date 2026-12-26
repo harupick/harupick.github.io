@@ -2,7 +2,7 @@
   "schema": "harupick.catalog-index",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "counts": {
     "products": 1000,
     "info": 4,
@@ -613,7 +613,7 @@
     {
       "id": "keyboard-aula",
       "title": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축",
-      "price": 54870,
+      "price": 59000,
       "reviews": 4708,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -625,7 +625,7 @@
       "coupangUrl": "https://link.coupang.com/a/jGtuv3op9E",
       "tossUrl": null,
       "thumb": "https://harupick.github.io/img/keyboard.jpg",
-      "checkedDate": "2026-12-22"
+      "checkedDate": "2026-12-27"
     },
     {
       "id": "laptopstand-jabatap",
@@ -1818,11 +1818,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
+      "con": "단점: 현재 일시품절(12/27 확인) · 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
       "coupangUrl": "https://link.coupang.com/a/jJEuxekhKC",
       "tossUrl": null,
       "thumb": "https://harupick.github.io/img/towel-softtouch-hotel.jpg",
-      "checkedDate": "2026-12-24"
+      "checkedDate": "2026-12-27"
     },
     {
       "id": "sleepingbag-vinson",
@@ -1984,7 +1984,7 @@
     {
       "id": "tissue-kleenex-deco",
       "title": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
-      "price": 31900,
+      "price": 36480,
       "reviews": 335619,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -1996,7 +1996,7 @@
       "coupangUrl": "https://link.coupang.com/a/jJEEonmncG",
       "tossUrl": null,
       "thumb": "https://harupick.github.io/img/tissue-kleenex-deco.jpg",
-      "checkedDate": "2026-12-24"
+      "checkedDate": "2026-12-27"
     },
     {
       "id": "kitchentowel-comet-150",
@@ -2035,7 +2035,7 @@
     {
       "id": "ramen-ottogi-jin",
       "title": "오뚜기 진라면 매운맛 120g, 75개",
-      "price": 39400,
+      "price": 45500,
       "reviews": 595235,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -2048,12 +2048,12 @@
       "coupangUrl": "https://link.coupang.com/a/jJEGCobwUS",
       "tossUrl": null,
       "thumb": "https://harupick.github.io/img/ramen-ottogi-jin.jpg",
-      "checkedDate": "2026-12-24"
+      "checkedDate": "2026-12-27"
     },
     {
       "id": "barleytea-haneul-15l",
       "title": "하늘보리, 1.5L, 72개",
-      "price": 80730,
+      "price": 89400,
       "reviews": 326790,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -2066,7 +2066,7 @@
       "coupangUrl": "https://link.coupang.com/a/jJEHnNT5Vs",
       "tossUrl": null,
       "thumb": "https://harupick.github.io/img/barleytea-haneul-15l.jpg",
-      "checkedDate": "2026-12-24"
+      "checkedDate": "2026-12-27"
     },
     {
       "id": "milk-seoul-23l",

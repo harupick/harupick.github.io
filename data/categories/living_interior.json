@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "living_interior",
     "label": "욕실·수납·인테리어",
@@ -1029,11 +1029,11 @@
       "unitPrice": "1개당 약 2,650원",
       "reviews": 6038,
       "fit": "180g·30수 면사 호텔 수건 10장 묶음으로, 손님용·세탁 여유분을 한 번에 채우기 좋아요.",
-      "con": "단점: 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
+      "con": "단점: 현재 일시품절(12/27 확인) · 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
       "link": "https://link.coupang.com/a/jJEuxekhKC",
       "img": "img/towel-softtouch-hotel.jpg",
       "imgUrl": "https://harupick.github.io/img/towel-softtouch-hotel.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "180g 30수",
@@ -1041,7 +1041,7 @@
       ],
       "band": "mid",
       "search": "소프트터치 프라임 호텔수건 180g 30수 면사 진그레이 10개 수건",
-      "meta": "리뷰 6,038개 · 1개당 약 2,650원 · 로켓배송 · 12/24 기준",
+      "meta": "일시품절 · 리뷰 6,038개 · 직전가 1개당 약 2,650원 · 12/27 기준",
       "imgAlt": "소프트터치 프라임 호텔수건 180g",
       "badges": [
         {

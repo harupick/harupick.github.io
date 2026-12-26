@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "digital",
     "label": "디지털·PC·주변기기",
@@ -99,8 +99,8 @@
       "kind": "ad",
       "name": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축",
       "brand": "AULA",
-      "price": 54870,
-      "priceText": "54,870원",
+      "price": 59000,
+      "priceText": "59,000원",
       "unitPrice": null,
       "reviews": 4708,
       "fit": "첫 기계식 키보드를 5만원대로 한글 각인 그대로 쓰고 싶을 때.",
@@ -108,7 +108,7 @@
       "link": "https://link.coupang.com/a/jGtuv3op9E",
       "img": "img/keyboard.jpg",
       "imgUrl": "https://harupick.github.io/img/keyboard.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "한글 자판",
         "풀배열",
@@ -116,7 +116,7 @@
       ],
       "band": null,
       "search": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 로켓배송",
-      "meta": "리뷰 4,708개 · 풀배열 108키 · 로켓배송 · 12/22 기준",
+      "meta": "리뷰 4,708개 · 풀배열 108키 · 로켓배송 · 12/27 기준",
       "imgAlt": "AULA 독거미 한글 유선 기계식 키보드",
       "badges": [
         {

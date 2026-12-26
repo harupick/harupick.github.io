@@ -2,7 +2,7 @@
   "schema": "harupick.product-codes",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "digits": 3,
   "count": 1000,
   "note": "하루픽 고정 상품번호 원장 — 번호는 상품 id 에 영구 고정되며 신규 상품만 맨 뒤에 추가된다. 검색: 042 / #042 / 번호 42 · 링크: /?code=042",
