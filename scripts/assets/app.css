@@ -5512,3 +5512,7 @@ html[data-theme="dark"] .hp49-k.is-drop strong { color: #4ADE80; }
 .p-card {
   border-radius: 18px !important;
 }
+
+/* v50: button reset for .hp49-k */
+button.hp49-k{cursor:pointer;font:inherit;appearance:none;-webkit-appearance:none;text-align:center}
+button.hp49-k strong{font-size:13.5px!important;white-space:nowrap}
