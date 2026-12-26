@@ -29,5 +29,21 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "오늘 내린 상품",
+      "short_name": "가격 인하",
+      "description": "실제 가격이 내려간 상품을 모아 보기",
+      "url": "/drops/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "3초 맞춤 픽",
+      "short_name": "맞춤 픽",
+      "description": "카테고리·장점·예산으로 빠르게 고르기",
+      "url": "/#finder",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
   ]
 }
