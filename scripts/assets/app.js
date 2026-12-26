@@ -5886,11 +5886,86 @@
       '<div class="spa-head"><strong class="spa-title"><span class="spa-dot" aria-hidden="true"></span>' + esc(title) + '</strong></div>'
       + (sub ? '<p class="spa-sub">' + sub + '</p>' : "");
   }
+  /* ============ v26.11: 가격 신선도 자동 전환 (Wirecutter·Rtings·다나와형 하이브리드) ============
+     - 0~2일 내 확인: 정확한 숫자 유지 + hover 안내("변동 가능 · 구매 시점 기준")
+     - 3일 이상 지난 상품: data-price는 그대로 두고 화면 표시만 "N만 원대 (참고)" 구간으로 자동 전환
+     - 일시품절 상품: 기존 일시품절 배지·문구 보존
+  */
+  function tierLabelForPrice(p){
+    if(!(p > 0)) return "";
+    if(p < 10000) return "1만 원 미만 (참고)";
+    const man = Math.floor(p / 10000);
+    if(man < 10) return man + "만 원대 (참고)";
+    const ten = Math.floor(man / 10) * 10;
+    return ten + "만 원대 (참고)";
+  }
+  function parseCardAgeDays(c){
+    const todayIso = kstToday().iso;
+    let dIso = (c.dataset && c.dataset.updated) ? String(c.dataset.updated).slice(0, 10) : "";
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(dIso)){
+      const meta = c.querySelector(".p-meta");
+      const m = meta ? /(\d{1,2})\/(\d{1,2})\s*기준/.exec(meta.textContent || "") : null;
+      if(m){
+        const y = todayIso.slice(0, 4);
+        dIso = y + "-" + String(m[1]).padStart(2, "0") + "-" + String(m[2]).padStart(2, "0");
+      }
+    }
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(dIso)) return null;
+    const t0 = Date.parse(dIso + "T00:00:00+09:00");
+    const t1 = Date.parse(todayIso + "T00:00:00+09:00");
+    if(!isFinite(t0) || !isFinite(t1)) return null;
+    const diff = Math.round((t1 - t0) / 86400000);
+    return diff < 0 ? 0 : diff;
+  }
+  function applyFreshnessLabels(root){
+    const scope = root && root.querySelectorAll ? root : document;
+    scope.querySelectorAll(".p-card").forEach(c => {
+      if(c.dataset.freshDone === "1") return;
+      const priceEl = c.querySelector(".p-price");
+      if(!priceEl) return;
+      const age = parseCardAgeDays(c);
+      if(age === null) return;
+      c.dataset.freshDone = "1";
+      const soldout = /일시품절|품절|판매\s*종료/.test((c.querySelector(".p-meta")?.textContent || "") + (c.querySelector(".p-con")?.textContent || ""));
+      if(soldout){
+        priceEl.setAttribute("title", "현재 일시품절로 확인된 상품이에요");
+        return;
+      }
+      if(age >= 3){
+        const p = numAttr(c.dataset.price);
+        if(p && p > 0){
+          const orig = (priceEl.textContent || "").trim();
+          priceEl.dataset.exactPrice = orig;
+          priceEl.textContent = tierLabelForPrice(p);
+          priceEl.setAttribute("title", age + "일 전 참고 가격(" + orig + ") 기준 · 실제 가격은 판매처에서 확인하세요");
+        }
+      } else {
+        priceEl.setAttribute("title", "변동 가능 · 구매 시점 판매처 가격 기준");
+      }
+    });
+  }
+  function initFreshnessLabels(){
+    try {
+      applyFreshnessLabels(document);
+      const sv = document.getElementById("shelvesView");
+      if(sv && window.MutationObserver){
+        let scheduled = false;
+        const mo = new MutationObserver(() => {
+          if(scheduled) return;
+          scheduled = true;
+          requestAnimationFrame(() => { scheduled = false; applyFreshnessLabels(sv); });
+        });
+        mo.observe(sv, { childList: true, subtree: true });
+      }
+    } catch(e){}
+  }
+
   function initSavedPriceAlerts(){
     window.addEventListener("storage", e => {
       const k = e && e.key;
       if(!k || String(k).indexOf("save:") === 0 || String(k).indexOf("savep:") === 0 || k === RECENT_KEY) renderSavedPriceAlerts();
     });
+    initFreshnessLabels();
   }
 
   buildCatGrid();
