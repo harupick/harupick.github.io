@@ -2291,7 +2291,7 @@ HERO_CON_SHORT = {
     "capsule-dolcegusto-starbucks-12x4": "48캡슐(408g)로 60캡슐보다 12캡슐 적음 · 10g당 737원",
     "capsule-dolcegusto-lungo-30-2": "10g당 813원으로 스타벅스보다 10% 비쌈 · 60캡슐(390g)",
     "milk-namyang-gt-900x4": "일반 우유라 100ml당 247원으로 저지방보다 11원 비쌈",
-    "milk-mamiseoul-lowfat-900x4": "저지방이라 고소한 지방 맛이 덜함 · 900ml 4개 빨리 마셔야",
+    "milk-mamiseoul-lowfat-900x4": "저지방이라 고소한 지방 맛이 덜함 · 900ml 4개 빨리 마셔야 함",
     "dishsoap-trio-antibac-10": "1kg 10개(10kg)라 보관 자리와 무게 부담 큼",
     "dishsoap-pril-wildberry-5": "100ml당 470원으로 트리오의 2.1배 · 와일드베리 향 호불호",
     "catpuree-goodbalance-12x120": "12g 한 포라 하루 여러 개 필요 · 10g당 210원으로 습식의 3배",
@@ -2469,11 +2469,25 @@ def hero_pool(data: dict) -> list[dict]:
         frozenset(("multitap-hyundai-server-4-hdsval-gn43t", "multitapbox-marketplan-woodwhite-10")),
         frozenset(("keyboardset-logitech-mk235", "mouse-redbean-dual-receiver-a37r")),
     }
+    HERO_SHORT_FIX = {
+        "햇반 현미·흑미·보리 잡곡밥 210g × 2": "햇반 잡곡밥 24개",
+        "굿밸런스 고양이 짜먹는 간식 플러스": "굿밸런스 짜먹는 간식",
+        "동원뉴트리플랜 고양이 모이스트루 습식 간식": "동원 모이스트루 습식",
+        "아토세이프 집먼지 진드기 세탁 액상세제 본품": "아토세이프 액상세제",
+        "사조 러브잇 고양이 레드라벨 간식캔": "사조 러브잇 간식캔",
+        "동원 뉴트리플랜 고양이 뽀짜툰 건강 프로젝트": "동원 뉴트리플랜 캔",
+        "모나리자 네이처블랑 에어볼 키친타올": "모나리자 에어볼 키친타올",
+        "크리넥스 폼솝 핸드워시 로즈라일락향": "크리넥스 폼솝 핸드워시",
+        "액츠 퍼펙트 실내건조 액상세제 일반용": "액츠 실내건조 세제",
+        "홈플래닛 3단 높이조절 모니터 받침대": "홈플래닛 모니터 받침대",
+    }
     for _sc, cat, g, a, b in selected:
         if frozenset((a["id"], b["id"])) in HERO_BAD_PAIRS:
             continue
         noun = g.replace("·", " ").strip()
         shortA, shortB = hero_short_name(a), hero_short_name(b)
+        shortA = HERO_SHORT_FIX.get(shortA, shortA)
+        shortB = HERO_SHORT_FIX.get(shortB, shortB)
         # v25.2 비교표 열 헤더 — 같은 카테고리명 금지, 브랜드(고유 짧은 이름)로 구분 (61쌍 전부 상이)
         brandA = (a.get("brand") or "").strip()
         brandB = (b.get("brand") or "").strip()
