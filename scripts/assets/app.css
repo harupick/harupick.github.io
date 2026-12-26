@@ -5392,3 +5392,15 @@ html[data-theme="dark"] #heroPickBtn, #heroPickBtn.hp26-quickpick {
   background: var(--accent, #1D4ED8); border-color: var(--accent, #1D4ED8); color: #FFFFFF;
 }
 html[data-theme="dark"] #heroPickBtn:hover, #heroPickBtn.hp26-quickpick:hover { filter: brightness(1.08); }
+
+/* v47: sitewide quality upgrade — Korean typography, smooth scroll, subtle card elevation & crisp dark borders */
+html { scroll-behavior: smooth; }
+h1, h2, h3, .btn, .hp26-quickpick, .guide-start, .v-pill, .hpd-badge { word-break: keep-all; }
+.p-card { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+@media (hover: hover) {
+  .p-card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(15, 23, 42, .08); }
+  html[data-theme="dark"] .p-card:hover { box-shadow: 0 12px 28px rgba(0, 0, 0, .38); border-color: rgba(255, 255, 255, .18); }
+}
+html[data-theme="dark"] .hp26-ai, html[data-theme="dark"] .hero-slide, html[data-theme="dark"] .hp-dropbar {
+  border-color: rgba(255, 255, 255, .1);
+}
