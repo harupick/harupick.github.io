@@ -412,6 +412,13 @@
   /* v25 CLS: 첫 화면에서는 build.py 정적 슬라이드 1장만 두고, 사용자가 캐러셀을 조작하거나
      히어로가 화면 밖으로 나간 뒤에만 66장 전체를 렌더한다(슬라이드 높이 차이로 인한 CLS 0). */
   let heroExpanded = false;
+  /* v25.5: 단위가격 문자열에서 '10g당 702원' 부분만 짧게 추출(총액 우세와 단위당 역전을 함께 보이게) */
+  const HERO_UNIT_RE = /(\d+(?:\.\d+)?\s?(?:g|kg|ml|L|m|매|개|켤레|장|세트|롤|캡슐)당[^·(]*?원)/;
+  function heroUnitShort(c){
+    const raw = (c && c.dataset && c.dataset.unit) || (c && c.querySelector(".p-unit") ? c.querySelector(".p-unit").textContent : "");
+    const m = HERO_UNIT_RE.exec(String(raw || ""));
+    return m ? m[1].replace(/\s+/g, " ").replace("약 ", "").trim() : "";
+  }
   function heroPriceText(c){
     const el = c.querySelector(".p-price");
     let t = el ? el.textContent.trim() : "";
@@ -532,29 +539,33 @@
     const revA = ra !== null ? commaNum(ra) + "개" : "—";
     const revB = rb !== null ? commaNum(rb) + "개" : "—";
     const wt = '<span class="hd-win-tag">우세</span>';
-    const conA = heroConText(a), conB = heroConText(b);
+    const wtP = '<span class="hd-win-tag">총액 낮음</span>';   /* v25.5: 가격 행은 총액 기준임을 명시 */
+    const unitA = heroUnitShort(a), unitB = heroUnitShort(b);
+    const unitAHtml = unitA ? '<em class="hd-unit">' + esc(unitA) + '</em>' : '';
+    const unitBHtml = unitB ? '<em class="hd-unit">' + esc(unitB) + '</em>' : '';
+    const conA = pair.conA || heroConText(a), conB = pair.conB || heroConText(b);   /* v25.5: 쌍별 교정 아쉬운 점 우선 */
     const t0 = pair.brandA || (pair.tags && pair.tags[0]) || pair.shortA, t1 = pair.brandB || (pair.tags && pair.tags[1]) || pair.shortB;
     return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '지난 맞대결 ' + (idx + 1) + ' / ' + n) + '">'
       + '<div class="hero-copy">'
       + '<span class="hero-kicker">' + kicker + '</span>'
-      + '<h2>' + esc(pair.head) + '<br><span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
+      + '<h2>' + esc(pair.head) + '<br> <span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
       + '<p class="hero-verdict"><span class="hv-k">한줄 결론</span> <span class="hv-t">' + esc(pair.verdict || "") + '</span></p>'
       + '<div class="hero-pros" role="group" aria-label="이런 분께 딱!">'
       + '<span class="hero-pros-badge">이런 분께 딱!</span>'
-      + '<div class="hero-pros-row"><span class="hp-side" aria-label="A · ' + esc(pair.shortA) + '">A</span><span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
-      + '<div class="hero-pros-row"><span class="hp-side" aria-label="B · ' + esc(pair.shortB) + '">B</span><span class="hp-fit">' + esc(pair.fitB || '') + '</span></div>'
+      + '<div class="hero-pros-row"><span class="hp-side" aria-label="A · ' + esc(pair.shortA) + '">A</span> <span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
+      + '<div class="hero-pros-row"><span class="hp-side" aria-label="B · ' + esc(pair.shortB) + '">B</span> <span class="hp-fit">' + esc(pair.fitB || '') + '</span></div>'
       + '</div>'
       + '<div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">'
       + '<div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · ' + esc(t0) + '</span><span class="hd-cell hd-b" role="columnheader">B · ' + esc(t1) + '</span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a' + (wpA ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(a)) + (wpA ? wt : '') + '</strong></span><span class="hd-cell hd-b' + (wpB ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(b)) + (wpB ? wt : '') + '</strong></span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a' + (wrA ? ' hd-win' : '') + '" role="cell"><strong>' + revA + (wrA ? wt : '') + '</strong></span><span class="hd-cell hd-b' + (wrB ? ' hd-win' : '') + '" role="cell"><strong>' + revB + (wrB ? wt : '') + '</strong></span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a' + (wpA ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(a)) + (wpA ? ' ' + wtP : '') + '</strong>' + unitAHtml + '</span><span class="hd-cell hd-b' + (wpB ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(b)) + (wpB ? ' ' + wtP : '') + '</strong>' + unitBHtml + '</span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a' + (wrA ? ' hd-win' : '') + '" role="cell"><strong>' + revA + (wrA ? ' ' + wt : '') + '</strong></span><span class="hd-cell hd-b' + (wrB ? ' hd-win' : '') + '" role="cell"><strong>' + revB + (wrB ? ' ' + wt : '') + '</strong></span></div>'
       + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">' + esc(heroSpecLine(a)) + '</span><span class="hd-cell hd-b" role="cell">' + esc(heroSpecLine(b)) + '</span></div>'
       + '</div>'
       + '<div class="hero-cons" role="note" aria-label="아쉬운 점">'
       + '<span class="hc-k">아쉬운 점</span>'
       + '<span class="hero-cons-rows">'
-      + '<span class="hd-con"><span class="hc-side">A</span>' + esc(conA) + '</span>'
-      + '<span class="hd-con"><span class="hc-side">B</span>' + esc(conB) + '</span>'
+      + '<span class="hd-con"><span class="hc-side">A</span> ' + esc(conA) + '</span>'
+      + '<span class="hd-con"><span class="hc-side">B</span> ' + esc(conB) + '</span>'
       + '</span>'
       + '</div>'
       + '<div class="btn-row hero-btns">'
@@ -1361,6 +1372,7 @@
       } catch(e){}
     }
     compareOpen = true;
+    hpTrk("open_compare", { product_ids: (sharedCompareIds || []).join(","), location: heroMode ? "hero_compare" : "compare" });
     renderCompare();
     openModal(compareModal);
   }
@@ -1441,6 +1453,7 @@
     const card = cardById.get(id);
     if(!card) return;
     currentDetailId = id;
+    hpTrk("view_item", { product_id: id, location: "detail_modal" });
     const img = card.querySelector(".p-thumb img");
     const dmImg = $("#dmImg");
     dmImg.src = img.getAttribute("src");
@@ -2065,7 +2078,7 @@
     if(qsInput){
       qsInput.addEventListener("input", qsRender);
       qsInput.addEventListener("keydown", e => {
-        if(e.key === "Enter"){ e.preventDefault(); qsSaveRecent(qsInput.value); qsRender(); }
+        if(e.key === "Enter"){ e.preventDefault(); const kw = (qsInput.value || "").trim(); if(kw) hpTrk("search", { search_term: kw, location: "search_sheet" }); qsSaveRecent(qsInput.value); qsRender(); }
       });
     }
     searchSheet.addEventListener("click", e => {
@@ -2112,7 +2125,7 @@
   brandHome.addEventListener("click", e => { e.preventDefault(); setTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); });
   q.addEventListener("input", () => { syncQClear(); updateSuggest(); });
   q.addEventListener("keydown", e => {
-    if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); applyFilter(); return; }
+    if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); const kw = (q.value || "").trim(); if(kw) hpTrk("search", { search_term: kw, location: "home_search" }); applyFilter(); return; }
     if(e.key === "ArrowDown" && searchSuggest && !searchSuggest.hidden){
       const first = searchSuggest.querySelector(".ss-item");
       if(first){ e.preventDefault(); first.focus(); }
@@ -2370,6 +2383,7 @@
     return true;
   }
   function onHashChange(){
+    if(location.hash === "#calc"){ openCalcModal(); return; }   /* v25.5: /#calc → 전기세 계산기 */
     const id = productIdFromHash();
     if(id){
       if(currentDetailId && detailModal.classList.contains("open")) closeModal(detailModal);
@@ -2378,6 +2392,7 @@
     else if(currentDetailId && detailModal.classList.contains("open")) closeModal(detailModal);
   }
   function openFromHash(){
+    if(location.hash === "#calc"){ openCalcModal(); return true; }   /* v25.5: /#calc → 전기세 계산기 */
     const id = productIdFromHash();
     if(id) return focusCardFromHash(id);
     return false;
@@ -2892,6 +2907,8 @@
     de.setAttribute("data-bg-theme", r.bg);
     de.setAttribute("data-accent", r.ac);
     de.setAttribute("data-season", r.season);
+    const xpTxt = $("#xmasPillTxt");
+    if(xpTxt) xpTxt.textContent = (r.season === "xmas") ? "MERRY CHRISTMAS · 연말 시즌" : "";   /* v25.5: 시즌에만 문구 주입 */
     const meta = document.querySelector('meta[name=theme-color]');
     if(meta) meta.setAttribute("content", r.bg === "dark" ? "#0E0E10" : "#141414");
   }
@@ -3082,6 +3099,7 @@
       + '<span class="fty-card-line fty-weak"><b>단점</b>' + esc(weak) + '</span>'
       + '</span></button>';
   }
+  let ftyTrkDone = false;
   function renderFtyResult(){
     if(!finderTryModal) return;
     const all = ftyAdCards();
@@ -3124,6 +3142,13 @@
         allBtn.hidden = true;
       }
     }
+    if(!ftyTrkDone){
+      ftyTrkDone = true;
+      hpTrk("finder_complete", {
+        sit: st.sit, budget: st.budget, pass_count: st.passes ? st.passes.size : 0,
+        result_count: items.length, top_product_id: items[0] ? items[0].c.dataset.id : ""
+      });
+    }
   }
   function ftyGo(n){
     if(!finderTryModal) return;
@@ -3141,6 +3166,7 @@
   }
   function openFinderTry(){
     if(!finderTryModal) return;
+    ftyTrkDone = false;
     ftyReset();
     openModal(finderTryModal);
   }
@@ -3803,4 +3829,39 @@
   if(cmpParamIds.length) openCompareModal(cmpParamIds);
   else openFromHash();
   window.addEventListener("hashchange", onHashChange);
+
+  /* ============ v25.5: GA4 핵심 이벤트 추적 ============
+     affiliate_click(store·product_id·location) · search · open_compare · finder_complete · view_item
+     — 개인식별정보(PII) 없음: 상품 id·스토어·화면 위치만 전송. gtag 미로드/차단 시에도 조용히 무시. */
+  function hpTrk(name, params){
+    try { if(typeof window.hpTrack === "function") window.hpTrack(name, params || {}); } catch(e){}
+  }
+  document.addEventListener("click", e => {
+    const t = e.target;
+    const a = (t && t.closest) ? t.closest("a[href]") : null;
+    if(!a) return;
+    const href = a.getAttribute("href") || "";
+    const ds = (a.dataset && a.dataset.store) || "";
+    let store = "";
+    if(ds === "coupang" || href.indexOf("link.coupang.com") >= 0) store = "coupang";
+    else if(ds === "toss" || href.indexOf("toss.shopping") >= 0) store = "toss";
+    if(!store) return;
+    let pid = "";
+    const card = a.closest(".p-card");
+    if(card && card.dataset.id) pid = card.dataset.id;
+    else if(a.closest("#detailModal") && currentDetailId) pid = currentDetailId;
+    else {
+      const de = a.closest("[data-id]");
+      if(de && de.dataset.id) pid = de.dataset.id;
+    }
+    const loc = a.closest("#detailModal") ? "detail_modal"
+      : a.closest(".hero-slide") ? "hero"
+      : a.closest("#v12Top10") ? "top10"
+      : a.closest("#v12DealCard") ? "deal"
+      : a.closest("#homeView") ? "home"
+      : a.closest("#bestView") ? "best"
+      : a.closest("#shelvesView") ? "shelf"
+      : "other";
+    hpTrk("affiliate_click", { store: store, product_id: pid, location: loc });
+  }, true);
 })();

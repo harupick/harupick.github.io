@@ -284,6 +284,16 @@ button{cursor:pointer}
   .to-top,.lrow,.mini,.chip-toggle,.view-btn,.ccard,.search-input{transition:none}
 }
 </style>
+<!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 하루픽 웹 스트림 · 비동기 로드(CLS 영향 0) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-Y08EGM8ENF");
+window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag === "function") gtag("event", name, params || {}); } catch(e){} };
+</script>
+<!-- BUILD:GA4_END -->
 </head>
 <body>
 <header class="site-head">
@@ -689,5 +699,34 @@ button{cursor:pointer}
     .catch(fail);
 })();
 </script>
+<!-- BUILD:ALL_TRACK_START · v25.5 GA4 이벤트(all 목록: affiliate_click · search) · PII 없음 -->
+<script>
+(function(){
+  function hpTrk(name, params){ try { if(typeof window.hpTrack === "function") window.hpTrack(name, params || {}); } catch(e){} }
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    var a = (t && t.closest) ? t.closest("a[href]") : null;
+    if(!a) return;
+    var href = a.getAttribute("href") || "";
+    var store = "";
+    if((a.classList && a.classList.contains("cp")) || href.indexOf("link.coupang.com") >= 0) store = "coupang";
+    else if((a.classList && a.classList.contains("ts")) || href.indexOf("toss.shopping") >= 0) store = "toss";
+    if(!store) return;
+    var box = a.closest(".lrow, .ccard");
+    hpTrk("affiliate_click", { store: store, product_id: box ? (box.getAttribute("data-id") || "") : "", location: "all_list" });
+  }, true);
+  var qEl = document.getElementById("q");
+  if(qEl){
+    var timer = 0;
+    qEl.addEventListener("input", function(){
+      clearTimeout(timer);
+      var kw = (qEl.value || "").trim();
+      if(kw.length < 2) return;
+      timer = setTimeout(function(){ hpTrk("search", { search_term: kw, location: "all_search" }); }, 900);
+    });
+  }
+})();
+</script>
+<!-- BUILD:ALL_TRACK_END -->
 </body>
 </html>

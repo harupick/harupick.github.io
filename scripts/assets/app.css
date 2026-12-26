@@ -4370,3 +4370,53 @@ html.font-lg .ranking-method { font-size: 13.5px; }
   html.font-lg .v13-browse-link { font-size: 13px; }
   html.font-lg .ranking-method { font-size: 13px; }
 }
+
+/* ==========================================================================
+   v25.5 — 모바일 첫 화면 압축(오늘의 맞대결 진입감) + 단위가격·단점·패스 시인성
+   · 390×844 에서 히어로 밴드(소개)를 ~95px 줄여 '오늘의 맞대결' 카드가 첫 화면에
+     사진+제목까지 들어오게 한다. (CLS 영향 0 — 정적 CSS만 변경)
+   · 상품 카드 단위가격(.p-unit)은 v9 이후 회색 소문자로 낮아져 있던 것을
+     포인트 컬러 배지로 되살리고, 단점/패스(.p-con)는 굵기↑ 로 눈에 띄게.
+   ========================================================================== */
+.p-card .p-unit {
+  display: inline-flex; align-items: center; align-self: flex-start; max-width: 100%;
+  padding: 3px 8px; border-radius: 7px;
+  background: var(--accent-soft); border: 1px solid var(--line);
+  color: var(--accent-ink); font-size: 11.5px; font-weight: 800; line-height: 1.45; letter-spacing: -.01em;
+  white-space: normal;
+}
+html[data-theme="dark"] .p-card .p-unit { border-color: var(--line-strong); }
+.p-card .p-con { font-size: 11.5px; font-weight: 650; line-height: 1.5; }
+.p-card .p-con::before { opacity: .95; }
+.home-view .p-card[data-clone="1"] .p-unit { display: inline-flex; padding: 2px 7px; font-size: 10.5px; font-weight: 800; }
+.home-view .p-card[data-clone="1"] .p-con { font-weight: 650; }
+
+@media (max-width: 640px) {
+  /* 1) 소개 히어로 밴드 — 여백·타이포·버튼 압축 */
+  .v12-home.v13-hero-band { padding: 13px 14px 11px; }
+  .v13-hero-band .harupick-eyebrow { display: none; }
+  .v13-hero-band .v12-kicker { margin: 0 0 5px; font-size: 11px; }
+  .v13-hero-band .v12-title { font-size: clamp(25px, 7.1vw, 30px); line-height: 1.14; }
+  .v13-hero-band .v12-trust { margin-top: 6px; font-size: 12.5px; line-height: 1.5; }
+  .v13-hero-band .v12-chips { margin-top: 8px; gap: 6px; }
+  .v13-hero-band .v12-chip { height: 32px; min-height: 32px; padding: 0 12px; font-size: 12px; }
+  .v13-hero-band .v12-actions { flex-direction: row; align-items: stretch; gap: 6px; max-width: none; min-height: 48px; margin: 10px auto 0; }
+  .v13-hero-band .v12-actions .guide-start { flex: 1.5 1 0; width: auto; min-height: 48px; padding: 6px 8px; }
+  .v13-hero-band .v12-actions .guide-start .gs-main { font-size: 13.5px; line-height: 1.25; white-space: nowrap; }
+  .v13-hero-band .v12-actions .guide-start .gs-sub { display: none; }
+  .v13-hero-band .v12-actions .v12-all-btn { flex: 1 1 0; width: auto; min-height: 48px; padding: 0 8px; font-size: 12.5px; }
+  .v13-browse-link { margin-top: 4px; padding: 3px 8px; font-size: 11.5px; }
+  /* 2) 카드 단위가격·단점/패스 — 모바일에서 한 단계 더 크게 */
+  .p-card .p-unit { font-size: 11.5px; padding: 2px 8px; }
+  .p-card .p-con { font-size: 12px; }
+}
+/* 3) 슬림 샤드 로딩 중 빈 선반 — 빈 칸 대신 '불러오는 중' 한 줄(카드가 채워지면 사라짐) */
+.p-grid.shop:empty::before {
+  content: "상품을 불러오는 중…";
+  display: block; grid-column: 1 / -1; padding: 18px 4px;
+  color: var(--muted); font-size: 12.5px; font-weight: 600; letter-spacing: -.01em;
+}
+
+/* v25.5: 맞대결 가격 행 — 총액 아래 단위가격 보조줄(단위당 역전을 바로 확인) */
+.hd-cell .hd-unit { display: block; margin-top: 2px; font-style: normal; font-size: 10.5px; font-weight: 600; line-height: 1.35; color: var(--sub); letter-spacing: -.01em; }
+html.font-lg .hd-cell .hd-unit { font-size: 12.5px; }

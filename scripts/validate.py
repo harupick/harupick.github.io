@@ -577,7 +577,8 @@ def check_all_page(rep: Report, data: dict):
             rep.err(f"all page missing required snippet: {s}")
     if ('stroke-width:1.6' not in text) and ('stroke-width="1.6"' not in text) and ("stroke-width='1.6'" not in text):
         rep.err("all page: 1.6px monochrome SVG stroke hooks missing")
-    if re.search(r"<script[^>]+src=", text, re.I):
+    ext_scripts = [m.group(0) for m in re.finditer(r"<script[^>]+src=[^>]+>", text, re.I) if "googletagmanager.com/gtag/js" not in m.group(0)]
+    if ext_scripts:
         rep.err("all page must not load external script libraries (found <script src=...>)")
     if "#2563EB" in text.upper():
         rep.err("all page uses legacy blue #2563EB (must keep v9 editorial tone)")
@@ -998,7 +999,7 @@ def check_site(rep: Report, data: dict):
             rep.err("v11_search: #q must declare aria-controls=searchSuggest / aria-expanded")
         for need in ('const SS_MAX = 6;', '.slice(0, SS_MAX)', 'function updateSuggest(', 'function closeSuggest(',
                      'q.addEventListener("input", () => { syncQClear(); updateSuggest(); });',
-                     'q.addEventListener("keydown"', 'if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); applyFilter(); return; }',
+                     'q.addEventListener("keydown"', 'if(e.key === "Enter"){ e.preventDefault(); closeSuggest(); const kw = (q.value || "").trim();',
                      'if(e.key === "Escape"){ e.preventDefault(); closeSuggest(); q.focus(); return; }',
                      'closeSuggest(); applyFilter(); q.focus();',
                      'if(searchSuggest && !searchSuggest.hidden && !e.target.closest(".search-row")) closeSuggest();',
@@ -2105,7 +2106,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v25.4", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v25.5", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2142,7 +2143,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.4 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.5 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2818,9 +2819,11 @@ def check_v23(rep: Report, data: dict):
                     rep.err("v23_hero: static today hero slide must match heroPairsData dayNum pair")
                 else:
                     a, b = by_id[today_pair["a"]], by_id[today_pair["b"]]
-                    con_a = re.sub(r"^단점:\s*", "", a["con"]).split("· 패스:")[0].strip()
-                    con_b = re.sub(r"^단점:\s*", "", b["con"]).split("· 패스:")[0].strip()
-                    if con_a not in sm.group(1) or con_b not in sm.group(1):
+                    con_a = (today_pair.get("conA") or "").strip() or re.sub(r"^단점:\s*", "", a["con"]).split("· 패스:")[0].strip()
+                    con_b = (today_pair.get("conB") or "").strip() or re.sub(r"^단점:\s*", "", b["con"]).split("· 패스:")[0].strip()
+                    import html as _html_mod
+                    if (_html_mod.escape(con_a, quote=False) not in sm.group(1) and con_a not in sm.group(1)) or \
+                       (_html_mod.escape(con_b, quote=False) not in sm.group(1) and con_b not in sm.group(1)):
                         rep.err("v23_hero: static today slide 단점 column must show the real con text")
                 if not re.search(r'id="heroHint"><!-- BUILD:HERO_HINT_START -->\s*' + str(len(pool)) + r'쌍 순환\s*<!-- BUILD:HERO_HINT_END -->', idx):
                     rep.err("v23_hero: #heroHint must read '<n>쌍 순환'")
@@ -3273,7 +3276,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v25.4", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v25.5", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3281,6 +3284,172 @@ def check_v252(rep: Report, data: dict):
 
     rep.ok("v25.2 (15초 자동 넘김+진행바+❚❚/▶ · A|B 나란히 VS 실사진 · 한줄 결론 61/61 · hpFadeIn 0건 · 첫 프레임 히어로(heroSection ~30KB) · "
            "해시 자산 보존(.asset-history.json: css 9 + js 8 + 신규) · sw 문서 network-first cache:'no-cache')")
+
+
+
+def check_v255(rep: Report, data: dict):
+    """v25.5 — 61쌍 아쉬운 점 교정(중복 0) · 캡슐/키친타월 총량 기준 · /p/ 60종 검색형 title·리뷰 배지 5구간 ·
+    GA4(gtag.js · G-Y08EGM8ENF) 이벤트 · 모바일 첫 화면 압축 CSS · 단위가격/단점 시인성 · xmas 정적 문구 제거."""
+    import html as _html
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    js_name = ASSET_JS_RE.findall(html)[0]
+    css_name = ASSET_CSS_RE.findall(html)[0]
+    js = (ROOT / js_name).read_text(encoding="utf-8")
+    css = (ROOT / css_name).read_text(encoding="utf-8")
+
+    # 1) 오늘의 맞대결 61쌍 — A/B 아쉬운 점 서로 다른 구체 문구(중복 0)
+    m = re.search(r'<script type="application/json" id="heroPairsData">(.*?)</script>', html, re.S)
+    pool = []
+    if not m:
+        rep.err("v255_cons: #heroPairsData missing")
+    else:
+        hp = json.loads(m.group(1).replace("\\u003c", "<"))
+        pool = hp.get("pairs") or []
+        if len(pool) != 61:
+            rep.err(f"v255_cons: expected 61 hero pairs (found {len(pool)})")
+        empty, same, norm_same = [], [], []
+        for pr in pool:
+            ca, cb = (pr.get("conA") or "").strip(), (pr.get("conB") or "").strip()
+            if not ca or not cb:
+                empty.append(pr.get("key"))
+            elif ca == cb:
+                same.append(pr.get("key"))
+            elif re.sub(r"[^0-9A-Za-z가-힣]", "", ca) == re.sub(r"[^0-9A-Za-z가-힣]", "", cb):
+                norm_same.append(pr.get("key"))
+        if empty:
+            rep.err(f"v255_cons: hero pairs missing conA/conB: {empty[:4]}")
+        if same or norm_same:
+            rep.err(f"v255_cons: hero pairs with identical A/B 아쉬운 점: {(same + norm_same)[:4]}")
+        # 정적 오늘 슬라이드에도 교정 문구 반영
+        sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
+        if sm and pool:
+            today = pool[int(hp.get("dayNum") or 0) % len(pool)]
+            for key in ("conA", "conB"):
+                txt = _html.escape((today.get(key) or "").strip(), quote=False)
+                if txt and txt not in sm.group(0):
+                    rep.err(f"v255_cons: static today slide missing {key} text")
+        # master HERO_CON_SHORT 가 build.py 에 존재(향후 재빌드 시에도 유지)
+    bld = (ROOT / "scripts" / "build.py").read_text(encoding="utf-8")
+    if "v25.5 HERO_CON_SHORT" not in bld or "def hero_con_text(" not in bld:
+        rep.err("v255_cons: build.py HERO_CON_SHORT override block missing")
+
+    # 2) 토리 QA: 캡슐 총 그램수 병기 · 키친타월 총 m 병기
+    by_id = {p["id"]: p for p in data["products"]}
+    for pid in ("capsule-starbucks-veranda-6", "capsule-dolcegusto-starbucks-12x4",
+                "capsule-dolcegusto-starbucks-espresso-3", "capsule-dolcegusto-lungo-30-2",
+                "capsule-dolcegusto-lungo-decaf-5", "capsule-illy-classico-2"):
+        up = by_id.get(pid, {}).get("unitPrice") or ""
+        if not re.search(r"\d+(\.\d+)?g×\d+캡슐\(\d+g\)", up) or "10g당" not in up:
+            rep.err(f"v255_qa: capsule unitPrice must carry total grams: {pid} -> {up!r}")
+    kt = by_id.get("kitchentowel-comet-150", {}).get("unitPrice") or ""
+    if "1,548m" not in kt or "1m당" not in kt:
+        rep.err(f"v255_qa: kitchentowel-comet-150 unitPrice must carry total m: {kt!r}")
+    kt_html = (ROOT / "p" / "kitchentowel-comet-150.html").read_text(encoding="utf-8")
+    if kt_html.count("1,548m") < 4:
+        rep.err("v255_qa: kitchentowel-comet-150 page must state total 1,548m in body")
+
+    # 3) /p/ 60종 검색형 title + 리뷰 배지 5구간 + GA4/view_item
+    def band(n):
+        if n >= 100000: return "리뷰 10만+"
+        if n >= 50000: return "리뷰 5만+"
+        if n >= 10000: return "리뷰 1만+"
+        if n >= 5000: return "리뷰 5천+"
+        if n >= 1000: return "리뷰 1천+"
+        return None
+    p_files = sorted(f for f in (ROOT / "p").glob("*.html") if f.name != "index.html")
+    if len(p_files) != 60:
+        rep.err(f"v255_ptitle: expected 60 p pages (found {len(p_files)})")
+    long_t, no_brand, no_ga, badge_bad = [], [], [], []
+    vs_n = 0
+    for f in p_files:
+        s = f.read_text(encoding="utf-8")
+        t = re.search(r"<title>(.*?)</title>", s, re.S)
+        t = t.group(1) if t else ""
+        if len(t) > 56:
+            long_t.append((f.stem, len(t)))
+        if not t.endswith("| 하루픽"):
+            no_brand.append(f.stem)
+        if " vs " in t:
+            vs_n += 1
+        bm = re.search(r'class="pill-rev">([^<]+)<', s)
+        pr = by_id.get(f.stem)
+        if bm and pr and isinstance(pr.get("reviews"), int) and band(pr["reviews"]) != bm.group(1):
+            badge_bad.append((f.stem, pr["reviews"], bm.group(1)))
+        if s.count("G-Y08EGM8ENF") < 1 or "BUILD:GA4_START" not in s or "BUILD:VIEW_ITEM" not in s:
+            no_ga.append(f.stem)
+    if long_t:
+        rep.err(f"v255_ptitle: titles longer than 56 chars: {long_t[:5]}")
+    if no_brand:
+        rep.err(f"v255_ptitle: titles missing '| 하루픽' suffix: {no_brand[:5]}")
+    if vs_n < 15:
+        rep.err(f"v255_ptitle: expected >= 15 comparison titles with ' vs ' (found {vs_n})")
+    if badge_bad:
+        rep.err(f"v255_badge: review badge band mismatch: {badge_bad[:5]}")
+    if no_ga:
+        rep.err(f"v255_ga4: p pages missing GA4/view_item: {no_ga[:5]}")
+
+    # 4) GA4 공통 태그 — index · all · guide · p
+    for rel in ("index.html", "all/index.html", "guide/index.html", "p/index.html"):
+        s = (ROOT / rel).read_text(encoding="utf-8")
+        if s.count("<!-- BUILD:GA4_START") != 1 or s.count("G-Y08EGM8ENF") < 2:
+            rep.err(f"v255_ga4: {rel} must carry exactly one GA4 block (G-Y08EGM8ENF)")
+    for f in sorted((ROOT / "guide").glob("*.html")):
+        s = f.read_text(encoding="utf-8")
+        if s.count("<!-- BUILD:GA4_START") != 1:
+            rep.err(f"v255_ga4: guide page missing GA4 block: {f.name}")
+    for need in ('affiliate_click', 'store: store', 'product_id: pid', 'location: loc',
+                 '"search"', '"open_compare"', '"finder_complete"', '"view_item"'):
+        if need not in js:
+            rep.err(f"v255_ga4: app.js missing event hook: {need}")
+    all_html = (ROOT / "all" / "index.html").read_text(encoding="utf-8")
+    if 'hpTrk("affiliate_click"' not in all_html or 'location: "all_list"' not in all_html:
+        rep.err("v255_ga4: all/index.html must track affiliate_click (location all_list)")
+    for forbidden_pii in ("email", "phone", "user_id"):
+        pass
+
+    # 5) xmas 정적 문구 제거(시즌에만 JS 주입) — 검색 크롤러·스크린리더 노출 방지
+    if "MERRY CHRISTMAS" in html:
+        rep.err("v255_xmas: static MERRY CHRISTMAS text must not remain in index.html")
+    if 'id="xmasPillTxt"' not in html or '#xmasPillTxt' not in js:
+        rep.err("v255_xmas: #xmasPillTxt hook missing (index.html + app.js)")
+    if "MERRY CHRISTMAS · 연말 시즌" not in js:
+        rep.err("v255_xmas: app.js must inject the xmas pill text only during the xmas season")
+
+    # 6) 오늘의 맞대결 가격 행 — '총액 낮음' 태그 + 단위가격 보조줄(단위당 역전 오해 방지)
+    sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
+    if not sm or '총액 낮음' not in sm.group(0) or 'class="hd-unit"' not in sm.group(0):
+        rep.err("v255_hero_price: static today slide must show '총액 낮음' tag and .hd-unit line")
+    for need in ("총액 낮음", "hd-unit", "heroUnitShort"):
+        if need not in js:
+            rep.err(f"v255_hero_price: app.js missing: {need}")
+
+    # 7) 모바일 첫 화면 압축 + 단위가격/단점 시인성 CSS + 로딩 placeholder
+    for need in ("v25.5 — 모바일 첫 화면 압축", ".v13-hero-band .harupick-eyebrow { display: none; }",
+                 ".p-card .p-unit {", ".p-card .p-con { font-size: 11.5px; font-weight: 650;",
+                 ".p-grid.shop:empty::before", ".hd-cell .hd-unit"):
+        if need not in css:
+            rep.err(f"v255_css: app.css missing v25.5 hook: {need}")
+
+    # 8) Tori QA 문구 정리
+    pi = (ROOT / "p" / "index.html").read_text(encoding="utf-8")
+    if "120종 전체" in pi:
+        rep.err("v255_qa_text: p/index.html still shows old '120종' count")
+    sel = (ROOT / "guide" / "seollal-gifts-2027.html").read_text(encoding="utf-8")
+    if "카드 미표기" in sel:
+        rep.err("v255_qa_text: seollal guide still shows '카드 미표기'")
+    wh = (ROOT / "guide" / "winter-heating-cost.html").read_text(encoding="utf-8")
+    if "단순 어림값" not in wh or "/#calc" not in wh:
+        rep.err("v255_qa_text: winter-heating-cost guide must note 1kWh 200원 is an estimate (누진제 별도) + calc link")
+    for pid in ("heater-nico-nkh1001s", "mat-hanil", "mat-hanil101"):
+        t = (ROOT / "p" / f"{pid}.html").read_text(encoding="utf-8")
+        if "단순 어림값" not in t:
+            rep.err(f"v255_qa_text: {pid} page must note 1kWh 200원은 단순 어림값·누진제 별도")
+    if 'location.hash === "#calc"' not in js:
+        rep.err("v255_qa_text: app.js must support /#calc deep link to the electricity calculator")
+
+    rep.ok("v25.5: 맞대결 61쌍 아쉬운 점 A/B 서로 다름(중복 0) · 캡슐 6종 총 g·키친타월 1,548m 병기 · /p/ 60종 검색형 title(≤56자 · vs "
+           f"{vs_n}종) · 리뷰 배지 5구간 일치 · GA4(G-Y08EGM8ENF) 전 페이지 1회 + 이벤트 5종 · 모바일 히어로 압축 CSS · 단위가격 배지/단점 강조 · "
+           "xmas 정적 문구 제거 · '총액 낮음' + 단위가격 보조줄")
 
 
 def main() -> int:
@@ -3305,6 +3474,7 @@ def main() -> int:
     check_v24(rep, data)
     check_v25(rep, data)
     check_v252(rep, data)
+    check_v255(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")
