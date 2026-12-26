@@ -123,7 +123,12 @@ def normalize_candidate(cand: dict, ctx: dict, today: str) -> tuple[dict | None,
     reviews = _pick(cand, "reviews")
     fit = _pick(cand, "fit")
     con = _pick(cand, "con")
-    updated = _pick(cand, "updatedAt") or today
+    raw_updated = _pick(cand, "checkedAt", "observedAt", "updatedAt")
+    if raw_updated:
+        updated = raw_updated
+    else:
+        updated = today
+        warns.append("updatedAt_defaulted_to_today")
     cat = _pick(cand, "cat")
     link = _pick(cand, "link")
     img = _pick(cand, "img")
