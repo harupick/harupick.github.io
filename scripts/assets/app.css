@@ -5471,3 +5471,44 @@ html[data-theme="dark"] #mobileBottomNav {
   background: rgba(15, 17, 21, .78) !important;
   border-top: 1px solid rgba(255, 255, 255, .09) !important;
 }
+
+/* v49: bold structural redesign — glass sticky header, 3-col quick KPI strip, search glow & clean section rhythm */
+.site-header, header.top, header.site-head {
+  background: rgba(255, 255, 255, .82) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(160%) !important;
+  backdrop-filter: blur(16px) saturate(160%) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, .06) !important;
+}
+html[data-theme="dark"] .site-header, html[data-theme="dark"] header.top, html[data-theme="dark"] header.site-head {
+  background: rgba(15, 17, 21, .78) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, .08) !important;
+}
+.hp49-kpi {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+  width: 100%; max-width: 480px; margin: 14px auto 0; padding: 0;
+}
+.hp49-k {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  padding: 11px 8px; border-radius: 14px; text-decoration: none;
+  background: rgba(15, 23, 42, .035); border: 1px solid rgba(15, 23, 42, .07);
+  transition: transform .15s ease, border-color .15s ease, background .15s ease;
+}
+.hp49-k strong { font-size: 16px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); line-height: 1.15; font-variant-numeric: tabular-nums; }
+.hp49-k span { font-size: 11.5px; font-weight: 600; color: var(--sub); letter-spacing: -.01em; }
+.hp49-k.is-drop strong { color: var(--green, #16A34A); }
+.hp49-k:active { transform: scale(.97); }
+@media (hover: hover) {
+  .hp49-k:hover { transform: translateY(-1px); border-color: rgba(37, 99, 235, .35); background: rgba(37, 99, 235, .05); }
+}
+html[data-theme="dark"] .hp49-k {
+  background: rgba(255, 255, 255, .04); border-color: rgba(255, 255, 255, .09);
+}
+html[data-theme="dark"] .hp49-k.is-drop strong { color: #4ADE80; }
+.hp26-ai input[type="search"]:focus, .search-input:focus {
+  outline: none !important;
+  border-color: var(--accent, #2563EB) !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, .16) !important;
+}
+.p-card {
+  border-radius: 18px !important;
+}
