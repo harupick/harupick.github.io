@@ -6,7 +6,7 @@
   "category": {
     "id": "info",
     "label": "절약·경제 정보",
-    "num": "18",
+    "num": "",
     "sub": "제휴 링크 0개 · 순수 정보 글",
     "rel": null,
     "guide": [],
@@ -77,7 +77,7 @@
       "detailPage": false,
       "toss": null,
       "relatedCats": [
-        "winter"
+        "appliance"
       ]
     },
     {
@@ -137,8 +137,8 @@
       "detailPage": false,
       "toss": null,
       "relatedCats": [
-        "cleaning",
-        "winter"
+        "daily_clean",
+        "appliance"
       ]
     },
     {
@@ -258,7 +258,7 @@
       "detailPage": false,
       "toss": null,
       "relatedCats": [
-        "daily"
+        "daily_clean"
       ]
     }
   ]

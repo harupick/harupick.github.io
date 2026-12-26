@@ -5,19 +5,40 @@
   "updatedAt": "2026-12-26",
   "category": {
     "id": "appliance",
-    "label": "생활가전·헤어케어",
-    "num": "13",
-    "sub": "보풀제거기·전기이발기·구강세정기·미니블렌더·폴딩포트 실속 비교",
-    "rel": null,
+    "label": "생활·계절가전",
+    "num": "06",
+    "sub": "난방·가습·공기청정·제습 계절가전과 보풀제거기·이발기·블렌더 생활가전",
+    "rel": {
+      "target": "info-heating",
+      "label": "겨울 난방비 줄이는 보일러 설정법 →"
+    },
     "guide": [
-      "전원·배터리 방식 — 무선 구강세정기 HX3826/34·유무선 스타일러 SEI-GY58A처럼 충전·코드 방식을 먼저 확인.",
-      "관리·소모품 — 보풀제거기 칼날, 구강세정기 노즐, 칫솔살균기 UV-C 램프 등 교체 주기가 있는지 확인.",
-      "크기·용도 — 스팀다리미·전기포트 0.6L·전기요 소(67.5×180cm)처럼 1인용 크기인지 확인."
+      "소비전력(W)과 덥히는 범위 — 800W 석영관 히터는 보조 난방, 150W 전기요·20W 전기방석은 국소 난방.",
+      "전원·배터리 방식 — 무선 구강세정기·유무선 스타일러처럼 충전·코드 방식을 먼저 확인.",
+      "관리·소모품 — 가습기 물통 비움, 보풀제거기 칼날, 구강세정기 노즐 등 교체 주기를 확인."
     ],
-    "count": 41
+    "count": 78
   },
-  "count": 41,
+  "count": 78,
   "order": [
+    "dehumidifier-duplex",
+    "heater-seh",
+    "mat-hanil",
+    "humidifier-rd210",
+    "mat-hanil101",
+    "heater-ab992ph",
+    "airpurifier-samsung",
+    "heater-nico-nkh1001s",
+    "heater-hanil-hef1000ue",
+    "hygrometer-bruma-bt11",
+    "mat-gompyohanil-msc100gy-single",
+    "heater-homeplanet-ptc-tower-dq2133r",
+    "heater-unimax-5way-umh2518kq",
+    "radiator-nico-whm05",
+    "dehumidifier-winix-19l-dxje193",
+    "heater-lumena-warmerpot-pro",
+    "mat-hanilplus-hip3000-large",
+    "mat-hanilmedical-ondol-lancho-mini",
     "lintremover-philips-gc026",
     "nosetrimmer-panasonic-ergn30",
     "vacuum-catchwell-thc1000",
@@ -37,6 +58,8 @@
     "chopper-wireless-czh105",
     "hairstyler-yesbeauty-yb3000",
     "shaverhead-philips-sh50",
+    "electricblanket-hanil-bear-single",
+    "carbonmat-caboni-largeking",
     "brushhead-philips-c2-4p-2",
     "doorlock-evernet-en250n",
     "beautydevice-clo-medisonic",
@@ -49,6 +72,23 @@
     "oven-mydear-3in1-multicooker-23l",
     "oven-mydear-conventional-35l",
     "brushhead-oa-cleanisoft-micro-4",
+    "hotpack-happyday-pocket-150g-100",
+    "hotpack-bulgomhousa-patch-50g-200",
+    "hotpack-bulgomhousa-insole-260-40",
+    "bubblewrap-tamsa-3layer-2",
+    "bubblewrap-scohov-nordic-55t",
+    "doorseal-baromunpungji-urethane-5",
+    "doorseal-saenghwaldohagi-5blade-6m",
+    "heatingtent-comet-onetouch",
+    "electricblanket-shinil-seb-h110cp",
+    "heater-haanheeh-p5000m",
+    "hotpack-chungseong-large-160g-30",
+    "hotpack-myhot-bowondae-160g-40",
+    "bubblewrap-ppoksuni-3layer",
+    "doorseal-tamsa-home-5blade-6m-2",
+    "wallpaper-comet-silk-foam-pearlwhite",
+    "humidifier-haanhee-hd700m",
+    "electricblanket-perffier-carbon-single",
     "ricecooker-cuckoo-egg-6-cr0675fw",
     "ricecooker-cuchen-brain-ih-6",
     "battery-duracell-d-2x20",
@@ -62,9 +102,1090 @@
   ],
   "items": [
     {
+      "id": "dehumidifier-duplex",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "듀플렉스 제습기 11L, D11",
+      "brand": "듀플렉스",
+      "price": 118000,
+      "priceText": "118,000원",
+      "unitPrice": null,
+      "reviews": 2204,
+      "fit": "장마철·실내 빨래 건조가 고민인 원룸의 메인 제습기로 무난해요.",
+      "con": "단점: 물통 비움 필요·컴프레서 소음 · 패스: 침실 무소음 선호 시",
+      "link": "https://link.coupang.com/a/jGtx3fSdJQ",
+      "img": "img/dehumidifier.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "11L 대용량",
+        "빨래건조"
+      ],
+      "band": "high",
+      "search": "듀플렉스 제습기 11L D11 원룸 빨래건조 장마철 습기제거 로켓배송",
+      "meta": "리뷰 2,204개 · 11L 대용량 · 로켓배송 · 12/22 기준",
+      "imgAlt": "듀플렉스 제습기 11L D11",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtx3fSdJQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/LXylAcDb",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "퓨어코치 제습기 3L DH2200"
+      },
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "004"
+    },
+    {
+      "id": "heater-seh",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "신일 전기 석영관 히터 SEH-W800S 화이트",
+      "brand": "신일",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": null,
+      "reviews": 10517,
+      "fit": "방 전체 말고 책상 밑·발밑만 빠르게 데울 때 딱이에요.",
+      "con": "단점: 800W·코드 약 1.4m·타이머 없음 · 패스: 거실 전체 주난방 시",
+      "link": "https://link.coupang.com/a/jCGfIYb5mC",
+      "img": "img/heater-seh.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-seh.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "원룸 보조난방",
+        "컴팩트"
+      ],
+      "band": "low",
+      "search": "신일 전기 석영관 히터 SEH-W800S 난방 발밑 책상 원룸",
+      "meta": "리뷰 10,517개 · 800W · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "신일 석영관 히터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCGfIYb5mC",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "상세 글",
+          "url": "https://jjs0114-pick.tistory.com/4",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/nseb39-xfw8",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/9oUKQcnf",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "컴프라이프 석영관 히터 ZL-23FH"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "008"
+    },
+    {
+      "id": "mat-hanil",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
+      "brand": "한일의료기",
+      "price": 27900,
+      "priceText": "27,900원",
+      "unitPrice": null,
+      "reviews": 81551,
+      "fit": "보일러 온도 1∼2도 낮추고 이불 속만 따뜻하게 유지하기 좋아요.",
+      "con": "단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시",
+      "link": "https://link.coupang.com/a/jBC0DIlj4K",
+      "img": "img/mat.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "난방비 절약",
+        "침대용"
+      ],
+      "band": "mid",
+      "search": "한일의료기 탄소열선 전기요 HL-D205 겨울 침구 난방비",
+      "meta": "리뷰 81,551개 · 탄소열선 · 150W · 1인용(M) · 12/22 기준",
+      "imgAlt": "한일의료기 전기요",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBC0DIlj4K",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/W13q0Ei_7LM",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/LGoreYYi",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "부강의료기 카본 탄소매트 헤링본 대형 135x180cm"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "009"
+    },
+    {
+      "id": "humidifier-rd210",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "홈플래닛 초음파 가습기 4L RD210",
+      "brand": "홈플래닛",
+      "price": 23690,
+      "priceText": "23,690원",
+      "unitPrice": null,
+      "reviews": 52301,
+      "fit": "물 자주 안 갈아도 되는 겨울 밤 원룸용 대용량 가습기.",
+      "con": "단점: 초음파식 물때 주기 세척 필요 · 패스: 가열식·통세척 선호 시",
+      "link": "https://link.coupang.com/a/jBCZPsyiKP",
+      "img": "img/humidifier.jpg",
+      "imgUrl": "https://harupick.github.io/img/humidifier.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "건조함 해결",
+        "대용량"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 초음파 가습기 4L RD210 건조 원룸 침실",
+      "meta": "리뷰 52,301개 · 4L 대용량 · 최대 16시간 · 12/22 기준",
+      "imgAlt": "홈플래닛 가습기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jBCZPsyiKP",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/aYMKLatBipU",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/JuYQJNCb",
+        "price": null,
+        "delivery": "내일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "한경희 저소음 무드등 초음파 가습기 4L"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "010"
+    },
+    {
+      "id": "mat-hanil101",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
+      "brand": "한일의료기",
+      "price": 14850,
+      "priceText": "14,850원",
+      "unitPrice": null,
+      "reviews": 8033,
+      "fit": "사무실 의자·책상 앞 앉는 자리가 시릴 때 큰 전기장판 대신 딱이에요.",
+      "con": "단점: 45×45cm 1인용·의자 전용 크기 · 패스: 바닥·침대 넓은 난방 시",
+      "link": "https://link.coupang.com/a/jCQUKYKgXk",
+      "img": "img/seatcushion.jpg",
+      "imgUrl": "https://harupick.github.io/img/seatcushion.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "20W 저전력",
+        "황토",
+        "1인용"
+      ],
+      "band": "low",
+      "search": "한일의료기 탄소열선 전기방석 HL-100(20) 황토 45x45 사무실 의자 좌식 겨울 20W",
+      "meta": "리뷰 8,033개 · 20W · 황토 · 의자·좌식용 · 12/23 기준",
+      "imgAlt": "한일의료기 탄소열선 전기방석",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCQUKYKgXk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "011"
+    },
+    {
+      "id": "heater-ab992ph",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "에어보나 판넬식 접이식 파티션 히터 AB-992PH",
+      "brand": "에어보나",
+      "price": 37800,
+      "priceText": "37,800원",
+      "unitPrice": null,
+      "reviews": 2296,
+      "fit": "바람 소리 없이 책상 밑 찬공기만 막고 싶은 사무실·재택용.",
+      "con": "단점: 165W 보조용·책상 밑 한정 · 패스: 방 전체 빠른 난방 시",
+      "link": "https://link.coupang.com/a/jCQWrYUpa0",
+      "img": "img/partition.jpg",
+      "imgUrl": "https://harupick.github.io/img/partition.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "저소음·무풍",
+        "책상 밑 발난로",
+        "KC 인증"
+      ],
+      "band": "mid",
+      "search": "에어보나 판넬식 접이식 파티션 히터 AB-992PH 책상 밑 발난로 165W",
+      "meta": "리뷰 2,296개 · 165W · 3단계 온도 · 3시간 자동 차단 · 12/23 기준",
+      "imgAlt": "에어보나 판넬식 접이식 파티션 히터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jCQWrYUpa0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "code": "012"
+    },
+    {
+      "id": "airpurifier-samsung",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)",
+      "brand": "삼성전자",
+      "price": 190000,
+      "priceText": "190,000원",
+      "unitPrice": null,
+      "reviews": 1897,
+      "fit": "원룸·거실 겸용으로 브랜드 공기청정기를 20만원 안팎에 들일 때.",
+      "con": "단점: 33.1㎡(원룸·작은 거실) 용량 · 패스: 넓은 거실·복층 시",
+      "link": "https://link.coupang.com/a/jGttS5TRwy",
+      "img": "img/airpurifier.jpg",
+      "imgUrl": "https://harupick.github.io/img/airpurifier.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "19만원대",
+        "33.1㎡",
+        "로켓배송"
+      ],
+      "band": "high",
+      "search": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD 그레이지 어스브라운 로켓배송",
+      "meta": "리뷰 1,897개 · 33.1㎡ · 그레이지+어스브라운 · 로켓배송 · 12/23 기준",
+      "imgAlt": "삼성전자 블루스카이 3100 공기청정기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGttS5TRwy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/jGKa5wRr",
+        "price": null,
+        "delivery": "1월 16일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "동일 모델·색상 차이",
+        "name": "삼성 블루스카이 3100 AP70F03102RVD"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "013"
+    },
+    {
+      "id": "heater-nico-nkh1001s",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "니코 컨벡션 히터 NKH-1001S",
+      "brand": "니코",
+      "price": 19800,
+      "priceText": "19,800원",
+      "unitPrice": "2,000W · 하루 4시간×30일 = 월 240kWh (누진 구간에 따라 전기요금 급증 가능)",
+      "reviews": 192,
+      "fit": "바람 없이 조용히 데우는 2,000W 컨벡션 히터, 짧게 쓰는 보조 난방용.",
+      "con": "단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시",
+      "link": "https://link.coupang.com/a/jGFKnP41Nk",
+      "img": "img/heater-nico-nkh1001s.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-nico-nkh1001s.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "2,000W",
+        "무풍 난방",
+        "침실 보조",
+        "전기세 주의"
+      ],
+      "band": "low",
+      "search": "니코 컨벡션 히터 NKH-1001S 2000W 무풍 침실 보조 난방 전기세",
+      "meta": "리뷰 192개 · 2,000W · 3단 온도조절 · 12/22 기준",
+      "imgAlt": "니코 컨벡션 히터 NKH-1001S",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFKnP41Nk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/pPKPlKtu",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "500W 전기 라디에이터 TOR-MINI"
+      },
+      "passTags": [],
+      "situations": [],
+      "code": "014"
+    },
+    {
+      "id": "heater-hanil-hef1000ue",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한일 PTC 미니 온풍기 HEF-1000UE",
+      "brand": "한일",
+      "price": 48000,
+      "priceText": "48,000원~",
+      "unitPrice": "1,000W · 하루 4시간×30일 = 월 120kWh (누진 구간에 따라 실제 요금 차이)",
+      "reviews": 479,
+      "fit": "1,000W로 전기 부담을 낮춘 책상·침대 옆 개인 난방용 미니 온풍기.",
+      "con": "단점: 방 전체 난방엔 부족·비슷한 제품보다 높은 본체가 부담 · 패스: 방 전체 난방 원할 시",
+      "link": "https://link.coupang.com/a/jGFK1v5uYS",
+      "img": "img/heater-hanil-hef1000ue.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-hanil-hef1000ue.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1,000W",
+        "PTC",
+        "타이머",
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "한일 PTC 미니 온풍기 HEF-1000UE 1000W 책상 침대 옆 개인 난방 로켓배송",
+      "meta": "리뷰 479개 · 1,000W · PTC · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "한일 PTC 미니 온풍기 HEF-1000UE",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFK1v5uYS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "var",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/zMy1P7f",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "name": "한일 PTC 미니 온풍기 HEF-1000UE 화이트"
+      },
+      "passTags": [],
+      "situations": [
+        "desk"
+      ],
+      "code": "015"
+    },
+    {
+      "id": "hygrometer-bruma-bt11",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "브루마 온습도계 BT11 + 건전지",
+      "brand": "브루마",
+      "price": 7110,
+      "priceText": "7,110원",
+      "unitPrice": "",
+      "reviews": 2428,
+      "fit": "가습기·제습기를 감이 아니라 숫자로 켜고 끌 수 있게 해 주는 실내 온습도계. 겨울 건조함과 여름 습기를 같이 관리하는 원룸용.",
+      "con": "단점: 저가형은 오차가 커서 숫자만 믿기 어려움 · 패스: 공기청정기·가습기에 습도 표시가 이미 있으면 중복일 수 있음",
+      "link": "https://link.coupang.com/a/jGICUJOkk8",
+      "img": "img/hygrometer-bruma-bt11.jpg",
+      "imgUrl": "https://harupick.github.io/img/hygrometer-bruma-bt11.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "온습도 표시",
+        "건전지 포함",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "브루마 온습도계 BT11 건전지 디지털 실내 습도계 온도계 원룸 건조함",
+      "meta": "리뷰 2,428개 · 디지털 · 건전지 포함 · 12/22 기준",
+      "imgAlt": "브루마 온습도계 BT11",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGICUJOkk8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "code": "016"
+    },
+    {
+      "id": "mat-gompyohanil-msc100gy-single",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY, 진그레이, 싱글(105 x 180 cm)",
+      "brand": "곰표한일",
+      "price": 42900,
+      "priceText": "42,900원",
+      "unitPrice": "싱글(105×180cm) · 진그레이",
+      "reviews": 14762,
+      "fit": "보일러 온도를 낮추고 침대 속만 데우는 싱글(105×180cm) 카본 탄소매트예요.",
+      "con": "단점: 싱글 1인용 크기(105×180cm) · 패스: 2인 침대나 더 넓은 사이즈가 필요하면",
+      "link": "https://link.coupang.com/a/jK6nlsJOVw",
+      "img": "img/mat-gompyohanil-msc100gy-single.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat-gompyohanil-msc100gy-single.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "싱글(105×180)",
+        "카본",
+        "EMF"
+      ],
+      "band": "mid",
+      "search": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY 싱글",
+      "meta": "리뷰 14,762개 · 싱글 105×180cm · 진그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "곰표한일 EMF 카본 탄소매트 싱글",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6nlsJOVw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6804119462",
+      "itemId": "16074232716",
+      "code": "132"
+    },
+    {
+      "id": "heater-homeplanet-ptc-tower-dq2133r",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
+      "brand": "홈플래닛",
+      "price": 34990,
+      "priceText": "34,990원",
+      "unitPrice": "DQ2133R · 화이트",
+      "reviews": 7328,
+      "fit": "리모컨으로 켜고 끄는 타워형 PTC 온풍기로 침실·원룸 보조 난방에 맞아요.",
+      "con": "단점: PTC 온풍기는 팬 소리가 있고 방 전체 난방엔 부족 · 패스: 무소음·무풍 난방을 원하면",
+      "link": "https://link.coupang.com/a/jK6ocCEVno",
+      "img": "img/heater-homeplanet-ptc-tower-dq2133r.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-homeplanet-ptc-tower-dq2133r.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "PTC",
+        "리모컨",
+        "타워형"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R 화이트",
+      "meta": "리뷰 7,328개 · PTC · 타워형 · 리모컨 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈플래닛 PTC 타워 리모컨 온풍기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6ocCEVno",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "6073583477",
+      "itemId": "11224102499",
+      "code": "133"
+    },
+    {
+      "id": "heater-unimax-5way-umh2518kq",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "유니맥스 오방향 전기난로, UMH-2518KQ, white",
+      "brand": "유니맥스",
+      "price": 50990,
+      "priceText": "50,990원",
+      "unitPrice": "UMH-2518KQ · white",
+      "reviews": 2051,
+      "fit": "의자 앞이나 방 한쪽에 두고 다섯 방향으로 따뜻하게 데우는 오방향 전기난로예요.",
+      "con": "단점: 오방향이라 주변만 덥히고 히터류라 전기 소모가 큼 · 패스: 방 전체를 오래 데우는 주난방이면",
+      "link": "https://link.coupang.com/a/jK6pgTTcgC",
+      "img": "img/heater-unimax-5way-umh2518kq.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-unimax-5way-umh2518kq.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "오방향",
+        "전기난로"
+      ],
+      "band": "mid",
+      "search": "유니맥스 오방향 전기난로 UMH-2518KQ white",
+      "meta": "리뷰 2,051개 · 오방향 · white · 로켓배송 · 12/25 기준",
+      "imgAlt": "유니맥스 오방향 전기난로 UMH-2518KQ",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6pgTTcgC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "54713265",
+      "itemId": "190806930",
+      "code": "134"
+    },
+    {
+      "id": "radiator-nico-whm05",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "니코 미니 오일 라디에이터, WH-M05",
+      "brand": "니코",
+      "price": 26800,
+      "priceText": "26,800원",
+      "unitPrice": "WH-M05",
+      "reviews": 2142,
+      "fit": "작은 방·책상 옆에 놓고 바람 없이 은은하게 데우는 미니 오일 라디에이터예요.",
+      "con": "단점: 오일 라디에이터는 예열이 느리고 미니 사이즈라 좁은 범위만 데움 · 패스: 빠른 초기 난방을 원하면",
+      "link": "https://link.coupang.com/a/jK6p6NKBWK",
+      "img": "img/radiator-nico-whm05.jpg",
+      "imgUrl": "https://harupick.github.io/img/radiator-nico-whm05.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "오일 라디에이터",
+        "미니"
+      ],
+      "band": "mid",
+      "search": "니코 미니 오일 라디에이터 WH-M05",
+      "meta": "리뷰 2,142개 · 미니 오일 라디에이터 · WH-M05 · 로켓배송 · 12/25 기준",
+      "imgAlt": "니코 미니 오일 라디에이터 WH-M05",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6p6NKBWK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "1195421",
+      "itemId": "5168052",
+      "code": "135"
+    },
+    {
+      "id": "dehumidifier-winix-19l-dxje193",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "위닉스 뽀송 인버터 제습기 19L, DXJE193-LMK",
+      "brand": "위닉스",
+      "price": 357680,
+      "priceText": "357,680원",
+      "unitPrice": "19L · DXJE193-LMK",
+      "reviews": 1011,
+      "fit": "장마철·빨래 건조가 고민인 침실·거실에 두는 19L 인버터 제습기예요.",
+      "con": "단점: 19L 대용량이라 본체·무게가 크고 35만원대 가격 · 패스: 원룸 작은 평수엔 10~12L로 충분",
+      "link": "https://link.coupang.com/a/jK6rhiWb4m",
+      "img": "img/dehumidifier-winix-19l-dxje193.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier-winix-19l-dxje193.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "19L",
+        "인버터"
+      ],
+      "band": "high",
+      "search": "위닉스 뽀송 인버터 제습기 19L DXJE193-LMK",
+      "meta": "리뷰 1,011개 · 19L · 인버터 · 로켓배송 · 12/25 기준",
+      "imgAlt": "위닉스 뽀송 인버터 제습기 19L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6rhiWb4m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8105168255",
+      "itemId": "22938351311",
+      "code": "136"
+    },
+    {
+      "id": "heater-lumena-warmerpot-pro",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "루메나 온풍기, WARMER POT PRO, 모던베이지",
+      "brand": "루메나",
+      "price": 68990,
+      "priceText": "68,990원",
+      "unitPrice": "WARMER POT PRO · 모던베이지",
+      "reviews": 1121,
+      "fit": "작은 부피로 책상·침대 옆에 두기 좋은 루메나 온풍기예요.",
+      "con": "단점: 68,990원으로 기본 미니 온풍기보다 높은 가격대 · 패스: 가격만 보면 로켓배송 기본 온풍기",
+      "link": "https://link.coupang.com/a/jK6r5gCGyq",
+      "img": "img/heater-lumena-warmerpot-pro.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-lumena-warmerpot-pro.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "온풍기",
+        "WARMER POT PRO"
+      ],
+      "band": "high",
+      "search": "루메나 온풍기 WARMER POT PRO 모던베이지",
+      "meta": "리뷰 1,121개 · WARMER POT PRO · 모던베이지 · 로켓배송 · 12/25 기준",
+      "imgAlt": "루메나 온풍기 WARMER POT PRO",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6r5gCGyq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "8438884995",
+      "itemId": "24408681235",
+      "code": "137"
+    },
+    {
+      "id": "mat-hanilplus-hip3000-large",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한일플러스 고급 양면 전기요 HIP-3000, 해링본그레이, 대",
+      "brand": "한일플러스",
+      "price": 39000,
+      "priceText": "39,000원",
+      "unitPrice": "대(135×180cm) · 해링본그레이",
+      "reviews": 1833,
+      "fit": "양면을 뒤집어 쓰는 대형(135×180cm) 전기요로 2인 침대에도 깔 수 있어요.",
+      "con": "단점: 대형(135×180cm)이라 1인 침대엔 남고 접어 써야 함 · 패스: 싱글 전기요를 찾으면",
+      "link": "https://link.coupang.com/a/jK6tiE266C",
+      "img": "img/mat-hanilplus-hip3000-large.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat-hanilplus-hip3000-large.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "대(135×180cm)",
+        "양면"
+      ],
+      "band": "mid",
+      "search": "한일플러스 고급 양면 전기요 HIP-3000 해링본그레이 대",
+      "meta": "리뷰 1,833개 · 대 135×180cm · 해링본그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일플러스 고급 양면 전기요 HIP-3000",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6tiE266C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6069452849",
+      "itemId": "11198303408",
+      "code": "138"
+    },
+    {
+      "id": "mat-hanilmedical-ondol-lancho-mini",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한일의료기 거실용 온돌마루 전기매트 난초, 미니(70x183cm)",
+      "brand": "한일의료기",
+      "price": 57200,
+      "priceText": "57,200원",
+      "unitPrice": "미니(70×183cm)",
+      "reviews": 10623,
+      "fit": "거실 바닥에 깔아 소파 앞 발밑을 데우는 온돌마루 전기매트예요.",
+      "con": "단점: 미니(70×183cm)라 1~2인 거실용 폭 · 패스: 거실 전체나 침대용 매트가 필요하면",
+      "link": "https://link.coupang.com/a/jK6uaj9ia4",
+      "img": "img/mat-hanilmedical-ondol-lancho-mini.jpg",
+      "imgUrl": "https://harupick.github.io/img/mat-hanilmedical-ondol-lancho-mini.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "거실용",
+        "미니(70×183cm)"
+      ],
+      "band": "mid",
+      "search": "한일의료기 거실용 온돌마루 전기매트 난초 미니 70x183",
+      "meta": "리뷰 10,623개 · 미니 70×183cm · 거실용 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일의료기 온돌마루 전기매트 난초 미니",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK6uaj9ia4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7075593686",
+      "itemId": "24485075896",
+      "code": "139"
+    },
+    {
       "id": "lintremover-philips-gc026",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 보풀제거기, GC-026, 블루",
       "brand": "필립스",
@@ -124,7 +1245,7 @@
     {
       "id": "nosetrimmer-panasonic-ergn30",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "파나소닉 코털정리기, ER-GN30, 혼합색상",
       "brand": "파나소닉",
@@ -184,7 +1305,7 @@
     {
       "id": "vacuum-catchwell-thc1000",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "캐치웰 텀블러 핸디형 무선 청소기, 아이언그레이, THC1000",
       "brand": "캐치웰",
@@ -244,7 +1365,7 @@
     {
       "id": "blender-uniq-unba9100",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "유닉스 푸드 다용도 믹서기, UNB-A9100",
       "brand": "유닉스",
@@ -305,7 +1426,7 @@
     {
       "id": "blender-philips-hr2602",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 미니 블렌더 데일리 컬렉션 시리즈 텀블러 구성 실크 베이지, HR2602/10",
       "brand": "필립스",
@@ -366,7 +1487,7 @@
     {
       "id": "heatingpad-hanil-hly802sj",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "HanilMedical 고급 전기요 HLY-802SJ, 작은별, 소 (67.5 x 180 cm)",
       "brand": "한일의료기",
@@ -424,7 +1545,7 @@
     {
       "id": "clipper-joas-jc5000",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "조아스 전문가용 전기이발기, JC-5000",
       "brand": "조아스",
@@ -485,7 +1606,7 @@
     {
       "id": "haircap-parkjun-pgcp001",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "박준뷰티랩 홈케어 전기 헤어캡+비닐캡, PGCP-001, 블랙",
       "brand": "박준뷰티랩",
@@ -545,7 +1666,7 @@
     {
       "id": "kettle-kitchenart-kk750hf",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "키친아트 프리미오 포터블 폴딩 전기포트 0.6L, KK-750HF",
       "brand": "키친아트",
@@ -605,7 +1726,7 @@
     {
       "id": "waterflosser-philips-hx3826",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 소닉케어 무선 파워플로서 3000 구강세정기, HX3826/34",
       "brand": "필립스",
@@ -665,7 +1786,7 @@
     {
       "id": "toothbrushsterilizer-hanssem-hs600",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기, HAF-HS600WH, 화이트",
       "brand": "한샘",
@@ -725,7 +1846,7 @@
     {
       "id": "iron-shinil-sei-gy58a",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "신일 유무선 스팀다리미, SEI-GY58A, 혼합색상",
       "brand": "신일",
@@ -785,7 +1906,7 @@
     {
       "id": "lintremover-deluce-sflt303",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "델루체 보풀제거기, 화이트, SF-LT303",
       "brand": "델루체",
@@ -845,7 +1966,7 @@
     {
       "id": "lintremover-blauwpungt-blplr101",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "블라우풍트 무선 충전식 6중날 대용량 보풀제거기, BLP-LR101, 혼합색상",
       "brand": "블라우풍트",
@@ -905,7 +2026,7 @@
     {
       "id": "iron-tefal-fv2839k0",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "테팔 익스프레스 스팀다리미, FV2839K0, 화이트 + 블루",
       "brand": "테팔",
@@ -965,7 +2086,7 @@
     {
       "id": "ricecooker-calobowl-cream",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "칼로볼 전자레인지 저당밥솥 자취생 저칼로리 밥솥, 크림, 1개",
       "brand": "칼로볼",
@@ -1025,7 +2146,7 @@
     {
       "id": "chopper-wireless-czh105",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "마늘다지기 무선 전동 멀티 다지기 야채, CZH-105, 300ml",
       "brand": "CZH",
@@ -1085,7 +2206,7 @@
     {
       "id": "hairstyler-yesbeauty-yb3000",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "예스뷰티 가정용 매직기 긴머리용, YB-3000",
       "brand": "예스뷰티",
@@ -1145,7 +2266,7 @@
     {
       "id": "shaverhead-philips-sh50",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 면도기 시리즈 5000 쉐이빙 헤드 교체용 면도기날, SH50, 혼합 색상, 1개",
       "brand": "필립스",
@@ -1203,9 +2324,129 @@
       "code": "467"
     },
     {
+      "id": "electricblanket-hanil-bear-single",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "HanilMedical 고급 전기요 곰인형, 그레이, 싱글(1000 x 1800 mm)",
+      "brand": "한일의료기",
+      "price": 25900,
+      "priceText": "25,900원",
+      "unitPrice": "싱글(1000×1800mm) · 그레이",
+      "reviews": 3800,
+      "fit": "한겨울 침대와 소파에 펴고 쓰는 한일의료기 고급 전기요 곰인형 싱글(1000×1800mm)예요.",
+      "con": "단점: 싱글 사이즈라 2인 침대엔 좁음 · 패스: 더블·라지 사이즈를 원하면",
+      "link": "https://link.coupang.com/a/jLdrO4i2LY",
+      "img": "img/electricblanket-hanil-bear-single.jpg",
+      "imgUrl": "https://harupick.github.io/img/electricblanket-hanil-bear-single.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기요",
+        "한일의료기",
+        "싱글"
+      ],
+      "band": "mid",
+      "search": "한일의료기 고급 전기요 곰인형 그레이 싱글 1000x1800",
+      "meta": "리뷰 3,800개 · 싱글(1000×1800mm) · 그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한일의료기 고급 전기요 곰인형 그레이 싱글",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdrO4i2LY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8646136846",
+      "itemId": "25094517302",
+      "code": "533"
+    },
+    {
+      "id": "carbonmat-caboni-largeking",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "본사 공식 카보니 IOT 탄소매트 카본 전기매트, 라지킹 기본형, 극세사그레이",
+      "brand": "카보니",
+      "price": 227920,
+      "priceText": "227,920원",
+      "unitPrice": "라지킹 · 극세사그레이",
+      "reviews": 1053,
+      "fit": "침대 위에 깔고 쓰는 카보니 IOT 탄소매트 카본 전기매트 라지킹(극세사그레이)이에요.",
+      "con": "단점: 227,920원으로 가격대가 높고 라지킹이라 침대 폭을 확인해야 함 · 패스: 싱글 전기요를 원하면",
+      "link": "https://link.coupang.com/a/jLdsFRTGeG",
+      "img": "img/carbonmat-caboni-largeking.jpg",
+      "imgUrl": "https://harupick.github.io/img/carbonmat-caboni-largeking.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기매트",
+        "탄소매트",
+        "라지킹"
+      ],
+      "band": "high",
+      "search": "카보니 IOT 탄소매트 카본 전기매트 라지킹",
+      "meta": "리뷰 1,053개 · 라지킹 · 극세사그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "카보니 IOT 탄소매트 라지킹",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdsFRTGeG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "8280048108",
+      "itemId": "23871089969",
+      "code": "534"
+    },
+    {
       "id": "brushhead-philips-c2-4p-2",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 C2 옵티멀 칫솔모 화이트 4p, HX9024/14, 2개",
       "brand": "필립스",
@@ -1264,7 +2505,7 @@
     {
       "id": "doorlock-evernet-en250n",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "에버넷 보조키형 도어락 번호전용, EN250-N, 고객직접설치",
       "brand": "에버넷",
@@ -1324,7 +2565,7 @@
     {
       "id": "beautydevice-clo-medisonic",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용, ZHX-CM01, 화이트",
       "brand": "CLO",
@@ -1382,7 +2623,7 @@
     {
       "id": "shaverclean-braun-ccr-6",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "BRAUN 클린 앤 리뉴 면도기 세정액 6개입, CCR, 1개",
       "brand": "BRAUN",
@@ -1441,7 +2682,7 @@
     {
       "id": "brushhead-philips-hx6014-8",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 C1 프로리절트 칫솔모 화이트, HX6014/14, 8개",
       "brand": "필립스",
@@ -1501,7 +2742,7 @@
     {
       "id": "fan-nunuhana-usb-mini",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기, 블루",
       "brand": "NUNUHANA",
@@ -1561,7 +2802,7 @@
     {
       "id": "toothbrushrefill-sistema-2p-20",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "시스테마 음파 진동칫솔 리필 2p 랜덤 발송, SSAB-1, 20세트",
       "brand": "시스테마",
@@ -1622,7 +2863,7 @@
     {
       "id": "airpurifier-alwanking-a89",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용, 화이트, A-89",
       "brand": "Alwanking",
@@ -1682,7 +2923,7 @@
     {
       "id": "induction-cuchen-ih-black-3400-3",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 방문설치, CIR-PB330TOB2, 빌트인",
       "brand": "쿠첸",
@@ -1744,7 +2985,7 @@
     {
       "id": "oven-mydear-3in1-multicooker-23l",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L 고객직접설치, MTO2300WH",
       "brand": "마이디어",
@@ -1806,7 +3047,7 @@
     {
       "id": "oven-mydear-conventional-35l",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "마이디어 컨벤셔널 오븐 35L 고객직접설치, PT3540(LA)",
       "brand": "마이디어",
@@ -1868,7 +3109,7 @@
     {
       "id": "brushhead-oa-cleanisoft-micro-4",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "오아 클린이소프트 시리즈 전용 리필 미세모 화이트, 4개, OET-076-OTOWH",
       "brand": "오아",
@@ -1927,9 +3168,1049 @@
       "code": "813"
     },
     {
+      "id": "hotpack-happyday-pocket-150g-100",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "해피데이 포켓용 대용량 핫팩 150g, 100개",
+      "brand": "해피데이",
+      "price": 43900,
+      "priceText": "43,900원",
+      "unitPrice": "150g×100 · 1개당 439원",
+      "reviews": 62910,
+      "fit": "한 겨울 내내 쓰기 좋게 해피데이 포켓용 핫팩 150g을 100개 대용량으로 담은 구성이에요.",
+      "con": "단점: 100개 대용량이라 보관 공간이 필요 · 패스: 몇 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jLi0UwpR6G",
+      "img": "img/hotpack-happyday-pocket-150g-100.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-happyday-pocket-150g-100.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "핫팩",
+        "해피데이",
+        "150g×100"
+      ],
+      "band": "mid",
+      "search": "해피데이 포켓용 대용량 핫팩 150g 100개",
+      "meta": "리뷰 62,910개 · 150g×100 · 1개당 439원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "해피데이 포켓용 핫팩 150g 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi0UwpR6G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7746926863",
+      "itemId": "29198957259",
+      "code": "824"
+    },
+    {
+      "id": "hotpack-bulgomhousa-patch-50g-200",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "불곰하사 파스형 쏘핫 붙이는 핫팩 50g, 200개",
+      "brand": "불곰하사",
+      "price": 33020,
+      "priceText": "33,020원",
+      "unitPrice": "50g×200 · 1개당 165원",
+      "reviews": 23926,
+      "fit": "옷 안쪽에 붙여 온기를 오래 유지하는 불곰하사 파스형 붙이는 핫팩 50g을 200개로 담은 구성이에요.",
+      "con": "단점: 200개 대용량이라 보관 공간이 큼 · 패스: 10~20개만 필요하면",
+      "link": "https://link.coupang.com/a/jLi1CVHL88",
+      "img": "img/hotpack-bulgomhousa-patch-50g-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-bulgomhousa-patch-50g-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "붙이는핫팩",
+        "불곰하사",
+        "50g×200"
+      ],
+      "band": "mid",
+      "search": "불곰하사 파스형 붙이는 핫팩 50g 200개",
+      "meta": "리뷰 23,926개 · 50g×200 · 1개당 165원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불곰하사 붙이는 핫팩 50g 200개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi1CVHL88",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9389565227",
+      "itemId": "22585553004",
+      "code": "825"
+    },
+    {
+      "id": "hotpack-bulgomhousa-insole-260-40",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "불곰하사 깔창핫팩 260mm, 40개",
+      "brand": "불곰하사",
+      "price": 25320,
+      "priceText": "25,320원",
+      "unitPrice": "260mm×40 · 1개당 633원",
+      "reviews": 22869,
+      "fit": "신발 안에 깔아 발바닥을 데우는 불곰하사 깔창핫팩 260mm를 40개로 담은 구성이에요.",
+      "con": "단점: 260mm 한 사이즈라 발 크기에 맞는지 확인 필요 · 패스: 다른 사이즈를 원하면",
+      "link": "https://link.coupang.com/a/jLi3T8zMY0",
+      "img": "img/hotpack-bulgomhousa-insole-260-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-bulgomhousa-insole-260-40.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "깔창핫팩",
+        "불곰하사",
+        "260mm×40"
+      ],
+      "band": "mid",
+      "search": "불곰하사 깔창핫팩 260mm 40개",
+      "meta": "리뷰 22,869개 · 260mm×40 · 1개당 633원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "불곰하사 깔창핫팩 260mm 40개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi3T8zMY0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "9244208141",
+      "itemId": "22585558190",
+      "code": "826"
+    },
+    {
+      "id": "bubblewrap-tamsa-3layer-2",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 2개",
+      "brand": "탐사",
+      "price": 18770,
+      "priceText": "18,770원",
+      "unitPrice": "3중 단열 · 2개",
+      "reviews": 26457,
+      "fit": "창문에 붙여 겨울 바깥 냉기를 막는 탐사 3중 단열 뽁뽁이 에어캡 무지 2개 구성이에요.",
+      "con": "단점: 붙일 창문 크기를 재서 재단해야 함 · 패스: 시트형 단열재를 원하면",
+      "link": "https://link.coupang.com/a/jLi4EueYlU",
+      "img": "img/bubblewrap-tamsa-3layer-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bubblewrap-tamsa-3layer-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "뽁뽁이",
+        "단열",
+        "2개"
+      ],
+      "band": "low",
+      "search": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지 2개",
+      "meta": "리뷰 26,457개 · 3중 단열 · 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "탐사 3중 단열 뽁뽁이 에어캡 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi4EueYlU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "320451654",
+      "itemId": "26842008009",
+      "code": "827"
+    },
+    {
+      "id": "bubblewrap-scohov-nordic-55t",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "스코홈 북유럽 감성 뽁뽁이 5.5T, 슈퍼스타",
+      "brand": "스코홈",
+      "price": 18900,
+      "priceText": "18,900원",
+      "unitPrice": "2개 · 1개당 9,450원",
+      "reviews": 14154,
+      "fit": "북유럽 감성 패턴으로 창문을 꾸미며 단열하는 스코홈 뽁뽁이 5.5T 슈퍼스타 2개 구성이에요.",
+      "con": "단점: 2개라 넓은 창은 모자랄 수 있음 · 패스: 여러 개를 한 번에 원하면",
+      "link": "https://link.coupang.com/a/jLi5tqXdNQ",
+      "img": "img/bubblewrap-scohov-nordic-55t.jpg",
+      "imgUrl": "https://harupick.github.io/img/bubblewrap-scohov-nordic-55t.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "뽁뽁이",
+        "스코홈",
+        "5.5T"
+      ],
+      "band": "low",
+      "search": "스코홈 북유럽 감성 뽁뽁이 5.5T 슈퍼스타 2개",
+      "meta": "리뷰 14,154개 · 2개 · 1개당 9,450원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스코홈 북유럽 감성 뽁뽁이 5.5T",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi5tqXdNQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7778368",
+      "itemId": "34083182",
+      "code": "828"
+    },
+    {
+      "id": "doorseal-baromunpungji-urethane-5",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "바로문풍지 사계절 우레탄 문풍지 9mm x 18mm x 3m, 5개",
+      "brand": "바로문풍지",
+      "price": 6080,
+      "priceText": "6,080원",
+      "unitPrice": "9mm×18mm×3m · 5개",
+      "reviews": 23899,
+      "fit": "문틈으로 드는 찬 바람을 막는 사계절 우레탄 문풍지를 3m 다섯 개로 담은 구성이에요.",
+      "con": "단점: 문틈 폭에 맞춰 재단해야 함 · 패스: 실리콘형 문풍지를 원하면",
+      "link": "https://link.coupang.com/a/jLi6kvNTTo",
+      "img": "img/doorseal-baromunpungji-urethane-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorseal-baromunpungji-urethane-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "문풍지",
+        "우레탄",
+        "5개"
+      ],
+      "band": "low",
+      "search": "바로문풍지 사계절 우레탄 문풍지 9mm 18mm 3m 5개",
+      "meta": "리뷰 23,899개 · 9mm×18mm×3m · 5개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "바로문풍지 사계절 우레탄 문풍지 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi6kvNTTo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "24234528",
+      "itemId": "94383959",
+      "code": "829"
+    },
+    {
+      "id": "doorseal-saenghwaldohagi-5blade-6m",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "생활더하기 5중날 투명 문풍지 6m 2P, 2세트",
+      "brand": "생활더하기",
+      "price": 8940,
+      "priceText": "8,940원",
+      "unitPrice": "6m×2P · 2세트",
+      "reviews": 22682,
+      "fit": "5중 구조 날개로 틈을 막는 생활더하기 투명 문풍지 6m 두 개입을 두 세트로 담은 구성이에요.",
+      "con": "단점: 접착면이 깨끗해야 잘 붙음 · 패스: 우레탄형을 원하면",
+      "link": "https://link.coupang.com/a/jLi7j8zjQy",
+      "img": "img/doorseal-saenghwaldohagi-5blade-6m.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorseal-saenghwaldohagi-5blade-6m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "문풍지",
+        "생활더하기",
+        "6m×2P"
+      ],
+      "band": "low",
+      "search": "생활더하기 5중날 투명 문풍지 6m 2P 2세트",
+      "meta": "리뷰 22,682개 · 6m×2P · 2세트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "생활더하기 5중날 투명 문풍지 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi7j8zjQy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "3666590",
+      "itemId": "5536342406",
+      "code": "830"
+    },
+    {
+      "id": "heatingtent-comet-onetouch",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "코멧 원터치 난방텐트 + 보관가방",
+      "brand": "코멧",
+      "price": 29990,
+      "priceText": "29,990원",
+      "unitPrice": "원터치 · 보관가방 포함",
+      "reviews": 9058,
+      "fit": "침대 위에 씌워 방 안 온기를 가두는 코멧 원터치 난방텐트와 보관가방 세트예요.",
+      "con": "단점: 침대 크기에 맞는지 확인해야 함 · 패스: 텐트형을 원치 않으면",
+      "link": "https://link.coupang.com/a/jLi8c4yeom",
+      "img": "img/heatingtent-comet-onetouch.jpg",
+      "imgUrl": "https://harupick.github.io/img/heatingtent-comet-onetouch.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "난방텐트",
+        "코멧",
+        "원터치"
+      ],
+      "band": "mid",
+      "search": "코멧 원터치 난방텐트 보관가방",
+      "meta": "리뷰 9,058개 · 원터치 · 보관가방 포함 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 원터치 난방텐트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi8c4yeom",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2229091647",
+      "itemId": "3802998931",
+      "code": "831"
+    },
+    {
+      "id": "electricblanket-shinil-seb-h110cp",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "신일 EMF 전기요 SEB-H110CP, 혼합색상, 싱글 (100 x 180 cm)",
+      "brand": "신일",
+      "price": 44900,
+      "priceText": "44,900원",
+      "unitPrice": "SEB-H110CP · 싱글 100×180cm",
+      "reviews": 3078,
+      "fit": "싱글 침대에 깔아 겨울밤을 데우는 신일 EMF 전기요 SEB-H110CP 100 x 180cm예요.",
+      "con": "단점: 싱글 사이즈라 큰 침대엔 작음 · 패스: 더블을 원하면",
+      "link": "https://link.coupang.com/a/jLi855BStE",
+      "img": "img/electricblanket-shinil-seb-h110cp.jpg",
+      "imgUrl": "https://harupick.github.io/img/electricblanket-shinil-seb-h110cp.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "전기요",
+        "신일",
+        "싱글"
+      ],
+      "band": "mid",
+      "search": "신일 EMF 전기요 SEB-H110CP 싱글",
+      "meta": "리뷰 3,078개 · SEB-H110CP · 싱글 100×180cm · 로켓배송 · 12/25 기준",
+      "imgAlt": "신일 EMF 전기요 SEB-H110CP",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi855BStE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2076600216",
+      "itemId": "3528286041",
+      "code": "832"
+    },
+    {
+      "id": "heater-haanheeh-p5000m",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한경희생활과학 PTC 타워형 사무실 가정용 온풍기 전기히터, HAAN-P5000M, 화이트",
+      "brand": "한경희생활과학",
+      "price": 48900,
+      "priceText": "48,900원",
+      "unitPrice": "HAAN-P5000M · 화이트",
+      "reviews": 2116,
+      "fit": "타워형으로 책상 옆이나 방 한쪽을 데우는 한경희생활과학 PTC 온풍기 HAAN-P5000M 화이트예요.",
+      "con": "단점: 타워형이라 놓을 자리를 차지함 · 패스: 벽걸이·미니 히터를 원하면",
+      "link": "https://link.coupang.com/a/jLi9Uvf0RE",
+      "img": "img/heater-haanheeh-p5000m.jpg",
+      "imgUrl": "https://harupick.github.io/img/heater-haanheeh-p5000m.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "온풍기",
+        "한경희",
+        "PTC"
+      ],
+      "band": "mid",
+      "search": "한경희생활과학 PTC 타워형 온풍기 HAAN-P5000M",
+      "meta": "리뷰 2,116개 · HAAN-P5000M · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한경희생활과학 PTC 타워형 온풍기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLi9Uvf0RE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7645346287",
+      "itemId": "20327250097",
+      "code": "833"
+    },
+    {
+      "id": "hotpack-chungseong-large-160g-30",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "충성 포켓용 핫팩 대형 160g, 30개",
+      "brand": "충성",
+      "price": 15810,
+      "priceText": "15,810원",
+      "unitPrice": "160g×30 · 1개당 527원",
+      "reviews": 21643,
+      "fit": "160g 대형 사이즈로 오래 데우는 충성 포켓용 핫팩을 30개로 담은 구성이에요.",
+      "con": "단점: 30개라 수납 공간을 차지함 · 패스: 소량만 필요하면",
+      "link": "https://link.coupang.com/a/jM1eeAl5W0",
+      "img": "img/hotpack-chungseong-large-160g-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-chungseong-large-160g-30.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "충성",
+        "핫팩",
+        "대형",
+        "160g×30"
+      ],
+      "band": "low",
+      "search": "충성 포켓용 핫팩 대형 160g 30개",
+      "meta": "리뷰 21,643개 · 160g×30 · 1개당 527원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "충성 포켓용 핫팩 160g 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1eeAl5W0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "898",
+      "productId": "9831242547",
+      "itemId": "29589282375"
+    },
+    {
+      "id": "hotpack-myhot-bowondae-160g-40",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "마이핫 보온대 160g, 40개",
+      "brand": "마이핫",
+      "price": 27200,
+      "priceText": "27,200원",
+      "unitPrice": "160g×40 · 1개당 680원",
+      "reviews": 20151,
+      "fit": "160g 대용량으로 오래 데우는 마이핫 보온대 핫팩을 40개로 담은 구성이에요.",
+      "con": "단점: 40개라 수납 공간을 차지함 · 패스: 10~20개만 필요하면",
+      "link": "https://link.coupang.com/a/jM1eOr3EWq",
+      "img": "img/hotpack-myhot-bowondae-160g-40.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-myhot-bowondae-160g-40.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "마이핫",
+        "보온대",
+        "핫팩",
+        "160g×40"
+      ],
+      "band": "mid",
+      "search": "마이핫 보온대 160g 40개",
+      "meta": "리뷰 20,151개 · 160g×40 · 1개당 680원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "마이핫 보온대 160g 40개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1eOr3EWq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "899",
+      "productId": "143905596",
+      "itemId": "24373917947"
+    },
+    {
+      "id": "bubblewrap-ppoksuni-3layer",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
+      "brand": "뽁순이",
+      "price": 5900,
+      "priceText": "5,900원",
+      "unitPrice": "3중 단열 · 1롤",
+      "reviews": 14053,
+      "fit": "창문에 붙여 바깥 냉기를 막는 뽁순이 3중 뽁뽁이 단열에어캡 한 롤이에요.",
+      "con": "단점: 창문 크기를 재서 재단해야 함 · 패스: 시트형 단열재를 원하면",
+      "link": "https://link.coupang.com/a/jM1gRH1UrJ",
+      "img": "img/bubblewrap-ppoksuni-3layer.jpg",
+      "imgUrl": "https://harupick.github.io/img/bubblewrap-ppoksuni-3layer.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "뽁순이",
+        "뽁뽁이",
+        "단열에어캡",
+        "3중"
+      ],
+      "band": "low",
+      "search": "뽁순이 3중 뽁뽁이 단열에어캡",
+      "meta": "리뷰 14,053개 · 3중 단열 · 1롤 · 로켓배송 · 12/26 기준",
+      "imgAlt": "뽁순이 3중 뽁뽁이 단열에어캡",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1gRH1UrJ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "900",
+      "productId": "34357682",
+      "itemId": "23804515536"
+    },
+    {
+      "id": "doorseal-tamsa-home-5blade-6m-2",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "탐사 홈 5중날 투명 문풍지 6M, 2개",
+      "brand": "탐사 홈",
+      "price": 6190,
+      "priceText": "6,190원",
+      "unitPrice": "6m×2 · 1개당 3,095원",
+      "reviews": 10643,
+      "fit": "문틈으로 드는 찬 바람을 막는 탐사 홈 5중날 투명 문풍지 6m를 두 개로 담은 구성이에요.",
+      "con": "단점: 접착면이 깨끗해야 잘 붙음 · 패스: 우레탄형 문풍지를 원하면",
+      "link": "https://link.coupang.com/a/jM1hwzpQlw",
+      "img": "img/doorseal-tamsa-home-5blade-6m-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/doorseal-tamsa-home-5blade-6m-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "탐사 홈",
+        "문풍지",
+        "5중날",
+        "6m×2"
+      ],
+      "band": "low",
+      "search": "탐사 홈 5중날 투명 문풍지 6M 2개",
+      "meta": "리뷰 10,643개 · 6m×2 · 1개당 3,095원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "탐사 홈 5중날 투명 문풍지 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1hwzpQlw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "901",
+      "productId": "4699157334",
+      "itemId": "5915842842"
+    },
+    {
+      "id": "wallpaper-comet-silk-foam-pearlwhite",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "코멧 국내생산 쉽게붙이는 접착식 실크 단열 폼 벽지, 펄 화이트",
+      "brand": "코멧",
+      "price": 23490,
+      "priceText": "23,490원",
+      "unitPrice": "실크 폼 · 펄 화이트 · 1개",
+      "reviews": 10070,
+      "fit": "벽면에 붙여 결로와 냉기를 막는 코멧 국내 생산 접착식 실크 단열 폼 벽지 펄 화이트예요.",
+      "con": "단점: 붙일 면적을 재서 필요한 양을 확인해야 함 · 패스: 도배용 벽지를 찾는다면",
+      "link": "https://link.coupang.com/a/jM1irgVSiy",
+      "img": "img/wallpaper-comet-silk-foam-pearlwhite.jpg",
+      "imgUrl": "https://harupick.github.io/img/wallpaper-comet-silk-foam-pearlwhite.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "코멧",
+        "단열벽지",
+        "실크벽지",
+        "펄 화이트"
+      ],
+      "band": "mid",
+      "search": "코멧 접착식 실크 단열 폼 벽지 펄 화이트",
+      "meta": "리뷰 10,070개 · 실크 폼 · 펄 화이트 · 1개 · 로켓배송 · 12/26 기준",
+      "imgAlt": "코멧 접착식 실크 단열 폼 벽지",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1irgVSiy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "902",
+      "productId": "6974256693",
+      "itemId": "24575419590"
+    },
+    {
+      "id": "humidifier-haanhee-hd700m",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기, HAAN-HD700M, 핑크 그레이",
+      "brand": "한경희생활과학",
+      "price": 26900,
+      "priceText": "26,900원",
+      "unitPrice": "HAAN-HD700M · 핑크 그레이",
+      "reviews": 4691,
+      "fit": "물멍 무드등이 함께 들어가 침실 분위기를 살려 주는 한경희생활과학 초저소음 초음파 가습기 HAAN-HD700M이에요.",
+      "con": "단점: 물통을 매일 비우고 닦아야 함 · 패스: 대용량 가습기를 원하면",
+      "link": "https://link.coupang.com/a/jM1jhdFmc8",
+      "img": "img/humidifier-haanhee-hd700m.jpg",
+      "imgUrl": "https://harupick.github.io/img/humidifier-haanhee-hd700m.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "한경희",
+        "가습기",
+        "무드등",
+        "초음파"
+      ],
+      "band": "mid",
+      "search": "한경희 초저소음 물멍 무드등 초음파 가습기 HAAN-HD700M",
+      "meta": "리뷰 4,691개 · HAAN-HD700M · 핑크 그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "한경희 물멍 무드등 초음파 가습기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1jhdFmc8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "903",
+      "productId": "8412923623",
+      "itemId": "29353715152"
+    },
+    {
+      "id": "electricblanket-perffier-carbon-single",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "PERFFIER 고급 탄소열선 전기요 1인용/2인용 절전형 침대 전기매트 8단 정밀온도조절 자동꺼짐 타이머 과열방지 이중안전보호 세탁기 울코스 가능, 싱글(100*180cm), 그레이",
+      "brand": "PERFFIER",
+      "price": 44900,
+      "priceText": "44,900원",
+      "unitPrice": "싱글 100×180cm · 그레이",
+      "reviews": 1217,
+      "fit": "탄소열선에 8단 온도조절과 자동 꺼짐을 넣은 PERFFIER 전기요 싱글(100×180cm) 그레이예요.",
+      "con": "단점: 싱글 사이즈라 큰 침대엔 작음 · 패스: 더블을 원하면",
+      "link": "https://link.coupang.com/a/jM1kFEnMKy",
+      "img": "img/electricblanket-perffier-carbon-single.jpg",
+      "imgUrl": "https://harupick.github.io/img/electricblanket-perffier-carbon-single.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "PERFFIER",
+        "전기요",
+        "탄소열선",
+        "싱글"
+      ],
+      "band": "mid",
+      "search": "PERFFIER 탄소열선 전기요 싱글 100 180",
+      "meta": "리뷰 1,217개 · 싱글 100×180cm · 그레이 · 로켓배송 · 12/26 기준",
+      "imgAlt": "PERFFIER 탄소열선 전기요 싱글",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1kFEnMKy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "904",
+      "productId": "9700558167",
+      "itemId": "29018264069"
+    },
+    {
       "id": "ricecooker-cuckoo-egg-6-cr0675fw",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "쿠쿠 전기보온 에그밥솥 6인용, CR-0675FW",
       "brand": "쿠쿠",
@@ -1991,7 +4272,7 @@
     {
       "id": "ricecooker-cuchen-brain-ih-6",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "쿠첸 브레인 IH 전기압력밥솥 6인용, CRH-TWK0670W, WHITE",
       "brand": "쿠첸",
@@ -2053,7 +4334,7 @@
     {
       "id": "battery-duracell-d-2x20",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "듀라셀 알카라인 D형 건전지, 2개입, 20개",
       "brand": "듀라셀",
@@ -2116,7 +4397,7 @@
     {
       "id": "battery-panasonic-aaa-8x50",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "파나소닉 알카라인 AAA 건전지, 8개입, 50개",
       "brand": "파나소닉",
@@ -2179,7 +4460,7 @@
     {
       "id": "multitap-hyundai-server-4-hdsval-gn43t",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "현대일렉트릭 서버탭 고용량 멀티탭 4구 HDSVAL-GN43T, 3m, 티타늄그레이, 1개",
       "brand": "현대일렉트릭",
@@ -2241,7 +4522,7 @@
     {
       "id": "multitap-beongae-3-switch-5m",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "번개표 개별스위치 멀티탭 3구 WI-MC21633V, 5m, 화이트, 1개",
       "brand": "번개표",
@@ -2303,7 +4584,7 @@
     {
       "id": "multitapbox-marketplan-woodwhite-10",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "마켓플랜 심플 멀티탭 정리함, 10개, 우드화이트",
       "brand": "마켓플랜",
@@ -2365,7 +4646,7 @@
     {
       "id": "steamer-philips-travel-sth3010",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "필립스 접이식 여행용 핸디형 스팀다리미 3000 시리즈, STH3010/30, 라일락 + 민트",
       "brand": "필립스",
@@ -2427,7 +4708,7 @@
     {
       "id": "kettle-cuckoo-steel-ckc170tw",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "쿠쿠 스테인리스 전기주전자, CK-C170TW",
       "brand": "쿠쿠",
@@ -2489,7 +4770,7 @@
     {
       "id": "battery-duracell-cr2032-4",
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "name": "듀라셀 쓴맛코팅 리튬 코인 건전지 CR2032, 4개입, 1개",
       "brand": "듀라셀",

@@ -753,7 +753,7 @@ def pick_top10(data: dict, trends: dict) -> list[str]:
 
 
 def render_slim_shelves(data: dict, root: Path, trends: dict, top10_ids: list[str]) -> str:
-    """v24 초경량 선반: 18개 카테고리 메타(선반 헤드·고르는 기준·개수) + 정적 카드 TOP 10장만.
+    """v24 초경량 선반: 13개 쇼핑 카테고리(+info) 메타(선반 헤드·고르는 기준·개수) + 정적 카드 TOP 10장만.
     나머지 카드는 data/categories/{cat}.json 샤드에서 slim_catalog_inject.js 가 즉시 렌더한다."""
     cats = {c["id"]: c["label"] for c in data["categories"]}
     dcounts = category_counts(data)
@@ -1201,12 +1201,11 @@ def render_meta(data: dict) -> tuple[str, str]:
 #   오늘의 쌍을 골라 슬라이드 0(맨앞)으로 배치한다 — 풀이 30쌍 이상이라 한 달 넘게 안 겹침.
 # ---------------------------------------------------------------------------
 HERO_CAT_HEAD = {
-    "cleaning": "청소·세탁 대표,", "winter": "겨울 계절가전,", "kitchen": "주방·식기 대표,",
-    "digital": "디지털 주변기기,", "desk": "책상 위 아이템,", "living": "욕실·수납 대표,",
-    "interior": "방 분위기 아이템,", "outdoor": "차량·캠핑 장비,", "fashion": "방한·패션잡화,",
-    "daily": "생필품 대표,", "food": "식품 장보기,", "health": "건강·홈케어 대표,",
-    "appliance": "생활가전 대표,", "beauty": "뷰티·헤어 대표,", "pet": "반려동물 대표,",
-    "stationery": "문구·오피스 대표,", "sports": "스포츠·홈트 대표,",
+    "living_interior": "욕실·수납·인테리어 대표,", "daily_clean": "생필품·청소·세탁 대표,",
+    "food": "식품 장보기,", "kitchen": "주방·조리·식기 대표,", "desk_office": "사무·문구·책상템 대표,",
+    "appliance": "생활·계절가전 대표,", "beauty": "뷰티·헤어·바디 대표,", "digital": "디지털·PC 주변기기 대표,",
+    "pet": "반려동물 대표,", "outdoor": "차량·캠핑 장비,", "fashion": "패션·잡화 대표,",
+    "sports": "스포츠·홈트 대표,", "health": "건강·마사지 대표,",
 }
 HERO_NOUNS = sorted([
     "전기요", "전기방석", "전기장판", "탄소매트", "온수매트", "석영관 히터", "컨벡션 히터", "온풍기",
@@ -2306,27 +2305,30 @@ def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
 
 
 def render_cat_grid(data: dict) -> str:
-    """v26 홈 ⑤ 카테고리별 쇼핑 — 18개 카테고리 카드 그리드(정적, 클릭 시 data-goto-cat 으로 기존 선반/필터로 바로 이동)."""
+    """v26.5 홈 ⑤ 카테고리별 쇼핑 — 새 13개 쇼핑 카테고리 카드 그리드(정적, 클릭 시 data-goto-cat 으로 선반/필터로 바로 이동).
+
+    · info 4편(절약·경제 정보)은 쇼핑 카테고리 칩에서 제외하고 꿀팁 노트(/guide/) 링크 칩으로 연결한다.
+    """
     counts = category_counts(data)
     out = []
     for c in data["categories"]:
         cid = c["id"]
+        if cid == "info":
+            continue
         n = counts.get(cid, 0)
         num = c.get("num") or ""
-        if cid == "info":
-            # v26.4(표기 정리): 정보 글은 상품이 아니라 '18' 빈 번호·'4종'이 어색 → 번호 없이 '정보 · 4편'
-            out.append(
-                f'<button class="hp26-cat" type="button" data-goto-cat="info" aria-label="{esc_attr(c["label"])} {n}편 모아 보기">'
-                f'<span class="hp26-cat-name">{esc_text(c["label"])}</span>'
-                f'<span class="hp26-cat-count">{n}편</span></button>'
-            )
-            continue
         out.append(
             f'<button class="hp26-cat" type="button" data-goto-cat="{esc_attr(cid)}" aria-label="{esc_attr(c["label"])} {n}종 모아 보기">'
             f'<span class="hp26-cat-num">{esc_text(num)}</span>'
             f'<span class="hp26-cat-name">{esc_text(c["label"])}</span>'
             f'<span class="hp26-cat-count">{n}종</span></button>'
         )
+    # v26.5: info 4편은 쇼핑 카테고리 칩에서 빠지고 꿀팁 노트(/guide/) 링크로 이어진다
+    out.append(
+        f'<a class="hp26-cat hp26-cat-guide" href="/guide/" aria-label="꿀팁 노트 · 절약경제 정보 보기">'
+        f'<span class="hp26-cat-name">꿀팁 노트</span>'
+        f'<span class="hp26-cat-count">가이드·절약 정보</span><span class="hp26-cat-go" aria-hidden="true">→</span></a>'
+    )
     return "\n".join(out)
 
 

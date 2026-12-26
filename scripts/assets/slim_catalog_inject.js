@@ -284,6 +284,7 @@
         // v24: 샤드로 카드가 늘었으니 계산기·검색 시트·3초 맞춤 픽·히어로를 최신 DOM 기준으로 갱신
         if(typeof calcRefreshCatalog === "function") calcRefreshCatalog();
         if(typeof ftyFillCounts === "function") ftyFillCounts();
+        if(typeof sfsOnCatalogChange === "function") sfsOnCatalogChange();
         if(typeof buildFtyPassOpts === "function") buildFtyPassOpts();
         if(typeof syncFtyUI === "function") syncFtyUI();
         if(typeof renderQsKeywords === "function") renderQsKeywords();
@@ -387,7 +388,7 @@
     }
     if(q) q.addEventListener("input", kick, { passive: true });
     document.addEventListener("click", function(e){
-      var t = e.target && e.target.closest ? e.target.closest("[data-more],[data-goto-cat],[data-sit-chip],[data-chip],[data-tab]") : null;
+      var t = e.target && e.target.closest ? e.target.closest("[data-more],[data-goto-cat],[data-sit-chip],[data-chip],[data-tab],[data-menu-pass]") : null;
       if(!t) return;
       var cat = t.getAttribute("data-more") || t.getAttribute("data-goto-cat");
       if(!cat){

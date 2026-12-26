@@ -5,9 +5,9 @@
   "updatedAt": "2026-12-26",
   "category": {
     "id": "kitchen",
-    "label": "주방·식기",
-    "num": "03",
-    "sub": "작은 주방에서 빛나는 아이템",
+    "label": "주방·조리·식기",
+    "num": "04",
+    "sub": "작은 주방에서 빛나는 조리·식기 아이템",
     "rel": null,
     "guide": [
       "1인 용량부터 — 1인용 전기보온밥솥 CR-0155MG, 5.0L 에어프라이어 등 크기가 주방 공간에 맞는지.",
@@ -132,7 +132,7 @@
     {
       "id": "airfryer-oyeah",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량",
       "brand": "OYEAH",
@@ -200,7 +200,7 @@
     {
       "id": "ricecooker-cuckoo",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린",
       "brand": "쿠쿠",
@@ -261,7 +261,7 @@
     {
       "id": "kettle-kaep1516",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "키친아트 허브 무선 전기포트 1.5L KAEP-1516NK",
       "brand": "키친아트",
@@ -322,7 +322,7 @@
     {
       "id": "microwave-cuckoo",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쿠쿠 전자레인지 다이얼식 20L CMW-A201DW",
       "brand": "쿠쿠",
@@ -383,7 +383,7 @@
     {
       "id": "chopper-ninja",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR",
       "brand": "닌자",
@@ -439,7 +439,7 @@
     {
       "id": "toaster-philips",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "필립스 데일리 컬렉션 토스터기 HD2582/00",
       "brand": "필립스",
@@ -500,7 +500,7 @@
     {
       "id": "coffee-dolce-genio-s",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트",
       "brand": "돌체구스토",
@@ -557,7 +557,7 @@
     {
       "id": "scale-homeplanet-1kg",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
       "brand": "홈플래닛",
@@ -615,7 +615,7 @@
     {
       "id": "vacuumsealer-oku",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "오쿠 무선 진공포장기 OCS-VP3000 + 비닐팩 50장 + 멀티커터기",
       "brand": "오쿠",
@@ -680,7 +680,7 @@
     {
       "id": "lunchbox-glasslock-1300",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "글라스락 플레인 보온도시락 세트 1300mL (가방·수저 포함)",
       "brand": "글라스락",
@@ -736,7 +736,7 @@
     {
       "id": "waterfilter-brita-marella-xl",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "브리타 마렐라 XL 정수기",
       "brand": "브리타",
@@ -793,7 +793,7 @@
     {
       "id": "pan-tefal-28cm",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "테팔 인덕션 프라이팬 28cm",
       "brand": "테팔",
@@ -843,7 +843,7 @@
     {
       "id": "container-locknlock-bisfree",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 비스프리 밀폐용기",
       "brand": "락앤락",
@@ -902,7 +902,7 @@
     {
       "id": "tumbler-stanley-quencher-887",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "스탠리 퀜처 텀블러 887ml",
       "brand": "스탠리",
@@ -957,7 +957,7 @@
     {
       "id": "dishsoap-pongpong",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개",
       "brand": "퐁퐁",
@@ -1022,7 +1022,7 @@
     {
       "id": "ricecooker-cuckoo-6in-cr0685gwm",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쿠쿠 전기밥솥 6인용, CR-0685GWM, 그레이스화이트",
       "brand": "쿠쿠",
@@ -1079,7 +1079,7 @@
     {
       "id": "blender-philips-3000-hr2041",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "필립스 블렌더 3000 시리즈, HR2041/01",
       "brand": "필립스",
@@ -1137,7 +1137,7 @@
     {
       "id": "eggcooker-bear-7gu-2tier",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "Bear 올스텐 다용도 7구 계란찜기, 2단 계란찜기",
       "brand": "Bear",
@@ -1197,7 +1197,7 @@
     {
       "id": "cuttingboard-angelcook-double",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "엔젤쿡 다용도 양면 스텐 도마, 혼합색상, 1개",
       "brand": "엔젤쿡",
@@ -1252,7 +1252,7 @@
     {
       "id": "fryingpan-locknlock-hardlight-30",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 하드앤라이트 프라이팬, 30cm, 1개",
       "brand": "락앤락",
@@ -1309,7 +1309,7 @@
     {
       "id": "container-neoflam-komodo-8x600",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "네오플램 코모도 내열유리 직사각 밀폐용기, 8개, 600ml",
       "brand": "네오플램",
@@ -1369,7 +1369,7 @@
     {
       "id": "bowl-portmeirion-accent-set",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "포트메리온 악센트 볼 세트, 1개, 접시 1p + 미니볼 4p, 혼합색상",
       "brand": "포트메리온",
@@ -1422,7 +1422,7 @@
     {
       "id": "tumbler-cleana-onetouch-500",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "클리나 원터치 텀블러, 블랙, 500ml, 1개",
       "brand": "클리나",
@@ -1478,7 +1478,7 @@
     {
       "id": "wok-kitchenart-induction-28",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "키친아트 인덕션 꼬뜨 실버 궁중팬, 28cm, 1개",
       "brand": "키친아트",
@@ -1533,7 +1533,7 @@
     {
       "id": "microwave-magicchef-memgw20u",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "매직쉐프 디지털 전자레인지 다이얼&버튼방식 20L, MEM-GW20U(기본_화이트)",
       "brand": "매직쉐프",
@@ -1590,7 +1590,7 @@
     {
       "id": "airfryer-zilec-oven-18l",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "자일렉 오븐 에어프라이어 18L, ZL-23AF",
       "brand": "자일렉",
@@ -1647,7 +1647,7 @@
     {
       "id": "dishsoap-trio-antibac-10",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "트리오 항균 주방세제, 1kg, 10개",
       "brand": "트리오",
@@ -1705,7 +1705,7 @@
     {
       "id": "dishsoap-soonsaem-grapefruit-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
       "brand": "순샘",
@@ -1762,7 +1762,7 @@
     {
       "id": "dishsoap-soonsaem-lime-4",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "순샘 프레시 라임 주방세제, 3L, 4개",
       "brand": "순샘",
@@ -1820,7 +1820,7 @@
     {
       "id": "dishwasher-frosch-lemon-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프로쉬 그린레몬 식기세척기 세제 미니, 450g, 2개",
       "brand": "프로쉬",
@@ -1877,7 +1877,7 @@
     {
       "id": "dishsoap-pril-greenherb-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필, 1L, 6개",
       "brand": "프릴",
@@ -1934,7 +1934,7 @@
     {
       "id": "dishsoap-jayeonpong-orange-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필, 3.04L, 2개",
       "brand": "자연퐁",
@@ -1991,7 +1991,7 @@
     {
       "id": "cleaner-yuhanrox-kitchen-500-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 6개",
       "brand": "유한락스",
@@ -2048,7 +2048,7 @@
     {
       "id": "dishwasher-livinglab-allinone-12",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "생활공작소 올인원 식기세척기용세제, 1L, 12개",
       "brand": "생활공작소",
@@ -2105,7 +2105,7 @@
     {
       "id": "cleaner-drbeckmann-induction-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "닥터베크만 인덕션 클리너 + 스크래퍼 세트, 250ml, 3세트",
       "brand": "닥터베크만",
@@ -2162,7 +2162,7 @@
     {
       "id": "degreaser-seesco-power-5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "세스코마이랩 기름때세정제 파워, 500ml, 5개",
       "brand": "세스코마이랩",
@@ -2219,7 +2219,7 @@
     {
       "id": "dishsoap-pril-wildberry-5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필, 1L, 5개",
       "brand": "프릴",
@@ -2276,7 +2276,7 @@
     {
       "id": "kitchentowel-kleenex-12x2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "크리넥스 안심 천연펄프 키친타월, 12롤, 2개",
       "brand": "크리넥스",
@@ -2337,7 +2337,7 @@
     {
       "id": "capsule-dolcegusto-starbucks-12x4",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 스타벅스 하우스 블렌드 캡슐커피, 8.5g, 12개입, 4개",
       "brand": "스타벅스",
@@ -2397,7 +2397,7 @@
     {
       "id": "trashbag-comet-large-100x5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "코멧 위생백, 대(L), 100개입, 5개",
       "brand": "코멧",
@@ -2458,7 +2458,7 @@
     {
       "id": "cuttingboard-doble-antibac",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "도블레 칼집나지 않는 항균 도마, 세이지그린, 1개",
       "brand": "도블레",
@@ -2517,7 +2517,7 @@
     {
       "id": "gloves-mostpick-nitrile-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "모스트픽 끈질긴 니트릴 고무장갑, 화이트, 소(S), 3개",
       "brand": "모스트픽",
@@ -2577,7 +2577,7 @@
     {
       "id": "drainstrainer-bluetrade-500",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "블루무역 배수구 거름망, 500개입, 1세트",
       "brand": "블루무역",
@@ -2637,7 +2637,7 @@
     {
       "id": "coffeefilter-komac-2y-100x4",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "코맥 커피여과지 2Y, 100개입, 4개",
       "brand": "코맥",
@@ -2697,7 +2697,7 @@
     {
       "id": "ricestorage-locknlock-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 쌀통, 혼합색상, 3개",
       "brand": "락앤락",
@@ -2757,7 +2757,7 @@
     {
       "id": "dishcloth-program-rainbow-20",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프로그 레인보우 극세사 행주, 20세트",
       "brand": "프로그",
@@ -2818,7 +2818,7 @@
     {
       "id": "tumbler-oslo-outback-350",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "오슬로 아웃백 트래블 텀블러, 아이보리, 350ml, 1개",
       "brand": "오슬로",
@@ -2877,7 +2877,7 @@
     {
       "id": "fryingpan-locknlock-rosegold-28",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 인덕션 로즈골드 프라이팬, 28cm, 1개",
       "brand": "락앤락",
@@ -2936,7 +2936,7 @@
     {
       "id": "saucepan-tamsa-ceramic-18",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "탐사 세라믹 편수 냄비 (인덕션 사용 가능), 18cm, 딥블랙, 1개",
       "brand": "탐사",
@@ -2995,7 +2995,7 @@
     {
       "id": "rollbag-cleanlab-xs-500-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "크린랩 롤백 17cm x 25cm, 미니(XS), 500개입, 2개",
       "brand": "크린랩",
@@ -3053,7 +3053,7 @@
     {
       "id": "wrap-glad-pressseal-21-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "글래드 프레스앤씰 매직랩, 21.6m, 6개",
       "brand": "글래드",
@@ -3111,7 +3111,7 @@
     {
       "id": "tumbler-locknlock-metro-mint-475-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 메트로 밀폐 머그 텀블러 LHC4263, 민트, 475ml, 2개",
       "brand": "락앤락",
@@ -3167,7 +3167,7 @@
     {
       "id": "paperfoil-cleanlab-20-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "크린랩 종이호일, 20m, 3개",
       "brand": "크린랩",
@@ -3224,7 +3224,7 @@
     {
       "id": "zipperbag-program-xl-10",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프로그 더블 지퍼백, 특대(XL), 8개입, 10개",
       "brand": "프로그",
@@ -3282,7 +3282,7 @@
     {
       "id": "slicer-locknlock-veg-gray",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 야채 슬라이서, 그레이, 1개",
       "brand": "락앤락",
@@ -3337,7 +3337,7 @@
     {
       "id": "dishes-erato-creamono-12p-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "에라토 크림모노 2인 그릇 홈세트 12p, 크림, 식기 7종, 3세트",
       "brand": "에라토",
@@ -3395,7 +3395,7 @@
     {
       "id": "capsule-dolcegusto-americano-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 아메리카노 캡슐커피, 8.3g, 12개입, 2개",
       "brand": "돌체구스토",
@@ -3455,7 +3455,7 @@
     {
       "id": "capsule-starbucks-veranda-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "스타벅스 베란다 블렌드 캡슐커피, 8.5g, 12개입, 6개",
       "brand": "스타벅스",
@@ -3516,7 +3516,7 @@
     {
       "id": "pan-altenbach-hexa-30",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬, 30cm, 1개",
       "brand": "알텐바흐",
@@ -3576,7 +3576,7 @@
     {
       "id": "pot-cookin-greenwood-24",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쿠킨 인덕션 그린우드 양수냄비, 24cm, 블루, 1개",
       "brand": "쿠킨",
@@ -3636,7 +3636,7 @@
     {
       "id": "pressurecooker-pn-mare-4l",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "PN풍년 마레 경질 압력솥 8인용, 4L, 혼합색상, 1개",
       "brand": "PN풍년",
@@ -3697,7 +3697,7 @@
     {
       "id": "tumbler-locknlock-pop-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 데일리 팝 원터치 텀블러, 멜론민트, 350ml, 2개",
       "brand": "락앤락",
@@ -3757,7 +3757,7 @@
     {
       "id": "mug-stanley-togo-354",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "스탠리 카페 투고 트래블 머그, 샴페인, 354ml, 1개",
       "brand": "스탠리",
@@ -3817,7 +3817,7 @@
     {
       "id": "foodcontainer-locknlock-stackable-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 스테커블 직사각, 6개, 1L",
       "brand": "락앤락",
@@ -3877,7 +3877,7 @@
     {
       "id": "lunchbox-thermos-tklf1200",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "써모스 보온도시락 TKLF-1200F, 피치핑크, 1개",
       "brand": "써모스",
@@ -3937,7 +3937,7 @@
     {
       "id": "scrubber-comet-bubble-24",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "코멧 매일쓰는 무지개 버블 수세미, 24개, 1개입",
       "brand": "코멧",
@@ -3997,7 +3997,7 @@
     {
       "id": "capsule-dolcegusto-lungo-30-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 룽고 캡슐커피, 6.5g, 30개입, 2개",
       "brand": "돌체구스토",
@@ -4057,7 +4057,7 @@
     {
       "id": "teapot-samadoyo-standfilter-700-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "사마도요 스탠필터 티포트 S045, 혼합색상, 700ml, 3개",
       "brand": "사마도요",
@@ -4117,7 +4117,7 @@
     {
       "id": "lunchbag-picnic-warm-green",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "피크닉 도시락 보온가방, 딥그린, 1개",
       "brand": "피크닉",
@@ -4175,7 +4175,7 @@
     {
       "id": "container-locknlock-clear-mint-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 더 클리어 직사각 밀폐용기 민트, 6개, 160ml",
       "brand": "락앤락",
@@ -4235,7 +4235,7 @@
     {
       "id": "rollbag-program-small-20",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프로그 크린 롤백 소형 17cm x 25cm, 소(S), 500개입, 20개",
       "brand": "프로그",
@@ -4296,7 +4296,7 @@
     {
       "id": "foil-daehan-20m-5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "대한웰빙은박 쿠킹 호일, 20m, 5개",
       "brand": "대한웰빙은박",
@@ -4356,7 +4356,7 @@
     {
       "id": "scoop-zeus-10-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "제우스 아이스크림 스쿱 10호, 아이보리, 2개",
       "brand": "제우스",
@@ -4414,7 +4414,7 @@
     {
       "id": "mat-coverfactory-clear-90",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "커버팩토리 유리대용 테이블 매트, 투명, 90 x 90 cm x 3mm, 1개",
       "brand": "커버팩토리",
@@ -4472,7 +4472,7 @@
     {
       "id": "pot-cookin-greenwood-18",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쿠킨 인덕션 그린우드 편수냄비, 18cm, 아이보리, 1개",
       "brand": "쿠킨",
@@ -4532,7 +4532,7 @@
     {
       "id": "griddle-sisaem-castiron-40",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "시샘 인덕션 통주물 그리들 팬 + 전용가방, 40cm, 1세트",
       "brand": "시샘",
@@ -4594,7 +4594,7 @@
     {
       "id": "ricebowl-locknlock-baro-8",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 바로한끼 도자기 밥용기 아이보리, 8개, 355ml",
       "brand": "락앤락",
@@ -4654,7 +4654,7 @@
     {
       "id": "tray-cozytable-pastel-6",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "코지테이블 제로웨이스트 파스텔 트레이, 민트, 6개",
       "brand": "코지테이블",
@@ -4712,7 +4712,7 @@
     {
       "id": "spoonset-willive-steel-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "윌리브 국산 304스텐 띠 수저, 호랑이, 숟가락+젓가락, 2세트",
       "brand": "윌리브",
@@ -4770,7 +4770,7 @@
     {
       "id": "mug-oslo-outback-v2-420",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "오슬로 아웃백 머그 V2, 블랙, 420ml, 1개",
       "brand": "오슬로",
@@ -4828,7 +4828,7 @@
     {
       "id": "dishrack-jbj-comode-1tier",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "제이비제이 국산 코모드 식기건조대, 1단, 혼합색상, 1개",
       "brand": "제이비제이",
@@ -4888,7 +4888,7 @@
     {
       "id": "capsule-dolcegusto-starbucks-espresso-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 스타벅스 에스프레소 로스트 캡슐커피, 5.5g, 12개입, 3개",
       "brand": "돌체구스토",
@@ -4948,7 +4948,7 @@
     {
       "id": "capsule-illy-classico-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "일리 클래식 로스트 클라시코 캡슐커피, 6.7g, 21개입, 2개",
       "brand": "일리",
@@ -5008,7 +5008,7 @@
     {
       "id": "capsule-dolcegusto-iceamericano-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 아이스 아메리카노 캡슐커피, 6.3g, 12개입, 2개",
       "brand": "돌체구스토",
@@ -5068,7 +5068,7 @@
     {
       "id": "capsule-kanu-bolddark-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "카누 볼드 다크 로스트 네스프레소 호환 캡슐 커피, 5.7g, 10개입, 2개",
       "brand": "카누",
@@ -5128,7 +5128,7 @@
     {
       "id": "cuttingboard-komex-color-green",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "코멕스 업소용 컬러 위생도마, 녹색, 1개",
       "brand": "코멕스",
@@ -5188,7 +5188,7 @@
     {
       "id": "cuttingboard-modori-clean-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "모도리 깔끔 도마, 쿨그레이, 2개",
       "brand": "모도리",
@@ -5248,7 +5248,7 @@
     {
       "id": "banchan-praca-3section",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "프라카 폴란드풍 원형 3절 나눔 찬통, 피오니아, 1개",
       "brand": "프라카",
@@ -5308,7 +5308,7 @@
     {
       "id": "cutlery-tealhouse-stainless-blue",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "틸하우스 무소음 스테인리스304 수저 세트, 블루, 숟가락 + 젓가락 + 수저케이스, 1세트",
       "brand": "틸하우스",
@@ -5368,7 +5368,7 @@
     {
       "id": "foodcontainer-locknlock-classic-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 클래식 직사각 밀폐찬통 HPL815D, 2개, 1.1L",
       "brand": "락앤락",
@@ -5428,7 +5428,7 @@
     {
       "id": "pot-cookin-wood-ceramic-20",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
       "brand": "쿠킨",
@@ -5488,7 +5488,7 @@
     {
       "id": "fryingpan-chefwin-316-24",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "쉐프윈 인덕션 316 스테인레스 통5중 프라이팬, 24cm, 1개",
       "brand": "쉐프윈",
@@ -5548,7 +5548,7 @@
     {
       "id": "kimchicontainer-easyfree-hwangto-12",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "이지앤프리 황토누름독 스마트 김치통 + 누름이, 2.6L, 12개",
       "brand": "이지앤프리",
@@ -5608,7 +5608,7 @@
     {
       "id": "capsule-dolcegusto-lungo-decaf-5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 룽고 디카페인 캡슐커피, 7g, 16개입, 5개",
       "brand": "돌체구스토",
@@ -5671,7 +5671,7 @@
     {
       "id": "capsule-illy-decaf-21-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "일리 디카프 디카페인 캡슐커피, 6.7g, 21개입, 3개",
       "brand": "일리",
@@ -5734,7 +5734,7 @@
     {
       "id": "capsule-illy-classico-30-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "일리 미디움 클라시코 캡슐커피, 6.7g, 30개입, 2개",
       "brand": "일리",
@@ -5797,7 +5797,7 @@
     {
       "id": "steamer-siliman-easyway-multi-1100-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "실리만 국내생산 이지웨이 실리콘 찜기 멀티 1100ml 허니옐로우 1개, 2개",
       "brand": "실리만",
@@ -5859,7 +5859,7 @@
     {
       "id": "bin-dalpaeng-fubel-5l-5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "달팽이리빙 푸벨드마망 음식물 쓰레기통 5L, 화이트, 5개",
       "brand": "달팽이리빙",
@@ -5921,7 +5921,7 @@
     {
       "id": "shaker-glasslock-green-500-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "글라스락 강화유리 쉐이커, 그린, 500ml, 2개",
       "brand": "글라스락",
@@ -5983,7 +5983,7 @@
     {
       "id": "container-miranekitchen-miracle-3200-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "미라네주방 야채보관 밀폐 미라클통 3200ml, 2개, 단품",
       "brand": "미라네주방",
@@ -6046,7 +6046,7 @@
     {
       "id": "pot-sisaem-jeongol-24-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "시샘 경질 복 전골 냄비, 24cm, 2개",
       "brand": "시샘",
@@ -6109,7 +6109,7 @@
     {
       "id": "cutlery-tramontina-wood-steak-8",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "트라몬티나 트레딕셔널 우드핸들 커트러리 스테이크세트, 혼합색상, 테이블 스푼 + 테이블 포크 + 스테이크 나이프, 8세트",
       "brand": "트라몬티나",
@@ -6172,7 +6172,7 @@
     {
       "id": "grinder-maristar-morino-150-2",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "마리슈타이거 모리노 깨갈이 양념통 미디움, 150ml, 2개",
       "brand": "마리슈타이거",
@@ -6234,7 +6234,7 @@
     {
       "id": "container-locknlock-interlock-1l-8",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "락앤락 인터락 밀폐용기 1L, 1개입, 8개",
       "brand": "락앤락",
@@ -6297,7 +6297,7 @@
     {
       "id": "icetray-honsul-8hole-3",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "혼술반려 8구 실리콘 사각 왕얼음틀 하이볼 온더락 얼음트레이, 3개, 블랙",
       "brand": "혼술반려",
@@ -6360,7 +6360,7 @@
     {
       "id": "capsule-starbucks-colombia-dolce-12x5",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "스타벅스 돌체구스토 싱글오리진 콜롬비아 에스프레소 캡슐커피, 5.5g, 12개입, 5개",
       "brand": "스타벅스",
@@ -6422,7 +6422,7 @@
     {
       "id": "capsule-illy-decaf-18",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "일리 디카페이나토 파드 캡슐커피, 7g, 18개입, 1개",
       "brand": "일리",
@@ -6484,7 +6484,7 @@
     {
       "id": "babysteamer-pugi-multi-set",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "퍼기 이유식 멀티 찜기 세트, 800ml + 550ml, 2개, 드라이로즈 + 토프브라운",
       "brand": "퍼기",
@@ -6546,7 +6546,7 @@
     {
       "id": "coffeemachine-dolce-genios-starbucks",
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "name": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩, 1161, 쉐어블랙",
       "brand": "돌체구스토",

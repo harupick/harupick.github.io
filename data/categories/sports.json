@@ -5,8 +5,8 @@
   "updatedAt": "2026-12-26",
   "category": {
     "id": "sports",
-    "label": "스포츠·레저·홈트",
-    "num": "17",
+    "label": "스포츠·홈트",
+    "num": "12",
     "sub": "요가매트·아령·헬스장갑·쿨마스크·골프공 실속 비교",
     "rel": null,
     "guide": [
@@ -60,7 +60,7 @@
     {
       "id": "facemask-blackyak-cool-3",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "블랙야크워크웨어 안면 햇빛가리개 쿨 흡한속건 스포츠 마스크, 블랙, 3개",
       "brand": "블랙야크",
@@ -120,7 +120,7 @@
     {
       "id": "socks-puma-cushion-10sets",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "푸마 남성용 이중쿠션 단목 양말 5족 세트, 그레이, 10세트",
       "brand": "푸마",
@@ -181,7 +181,7 @@
     {
       "id": "capguard-cleanhat-10x2",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "클린햇 땀 흡수 오염 방지 캡가드 10p, 화이트, 2세트",
       "brand": "클린햇",
@@ -241,7 +241,7 @@
     {
       "id": "facemask-9fx-cool",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "나인에프엑스 스포츠 쿨마스크 썸머 페이스가드, 트로피칼 레드, 1개",
       "brand": "나인에프엑스",
@@ -301,7 +301,7 @@
     {
       "id": "band-igozin-latex-2",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "이고진 더쎈 라텍스밴드, 핑크, 2개",
       "brand": "이고진",
@@ -359,7 +359,7 @@
     {
       "id": "gloves-adidas-velcro",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "아디다스피트니스 에센셜 벨크로 헬스장갑, 화이트, 1개",
       "brand": "아디다스피트니스",
@@ -419,7 +419,7 @@
     {
       "id": "yogamat-arif-nbr",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "아리프 NBR 요가매트, 오션틸, 1개",
       "brand": "아리프",
@@ -477,7 +477,7 @@
     {
       "id": "golfball-volvik-v12-12",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "볼빅 골프공 하이퍼 소닉 V12 소프트 트랙 360도 고반발 3피스, 옐로우(레드라인), 12개입, 1개",
       "brand": "볼빅",
@@ -537,7 +537,7 @@
     {
       "id": "sunglasses-oklanz-q320",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "오클랜즈 스포츠 선글라스 Q320, 블랙프레임 + 블루밀러편광, 1개",
       "brand": "오클랜즈",
@@ -595,7 +595,7 @@
     {
       "id": "yogablock-daehan-eva-8",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "대한 아이부터 함께쓰는 EVA 요가블럭 필라테스 스트레칭 폼블럭, 퍼플, 8개",
       "brand": "대한",
@@ -655,7 +655,7 @@
     {
       "id": "dumbbell-arif-octagon-18",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "아리프 다이나믹 옥타곤 아령, 18kg, 1개",
       "brand": "아리프",
@@ -714,7 +714,7 @@
     {
       "id": "kneeguard-zamst-ek1-2",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "잠스트 EK-1 무릎보호대, 2개, 블랙",
       "brand": "잠스트",
@@ -774,7 +774,7 @@
     {
       "id": "grip-spottler-dual-6",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "스포틀러 실리콘 듀얼 악력기, 그레이, 6개",
       "brand": "스포틀러",
@@ -834,7 +834,7 @@
     {
       "id": "whistle-everlast-electronic",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "에버라스트 전자 휘슬, 오렌지, 1개",
       "brand": "에버라스트",
@@ -894,7 +894,7 @@
     {
       "id": "tennisball-head-champ-12",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "헤드 테니스 챔피언쉽 볼 2종, 옐로우, 12개",
       "brand": "헤드",
@@ -954,7 +954,7 @@
     {
       "id": "overgrip-spony-n1000-100",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개",
       "brand": "스포니",
@@ -1015,7 +1015,7 @@
     {
       "id": "golfglove-avebive-pink-2",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "어베이브 여성용 스컬로고 칼라 골프장갑 왼손용, 핑크, 2개",
       "brand": "어베이브",
@@ -1075,7 +1075,7 @@
     {
       "id": "skateboard-perak-manchester",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "페락 스케이트보드, 멘체스터, 1개",
       "brand": "페락",
@@ -1135,7 +1135,7 @@
     {
       "id": "elbowpad-zerotohero-camo",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "제로투히어로 카모 팔꿈치보호대 EXCLUSIVE 좌우세트, 1세트, 블랙 카모",
       "brand": "제로투히어로",
@@ -1194,7 +1194,7 @@
     {
       "id": "belt-zerotohero-leather-pink",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "제로투히어로 리프팅 프리미엄 레더 벨트, 3개, PINK",
       "brand": "제로투히어로",
@@ -1253,7 +1253,7 @@
     {
       "id": "kneepad-zamst-jk2-2",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "잠스트 스포츠 무릎보호대 JK-2, 2개, 블랙",
       "brand": "잠스트",
@@ -1313,7 +1313,7 @@
     {
       "id": "foldingchair-jonglobal-backpack-16",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "존글로벌 접이식 폴딩의자 + 백팩, 레몬무지개, 16개",
       "brand": "존글로벌",
@@ -1373,7 +1373,7 @@
     {
       "id": "yogamat-evafit-tpe-6mm",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "에바핏 TPE 파스텔 6mm 매트, 퍼플, 1개",
       "brand": "에바핏",
@@ -1433,7 +1433,7 @@
     {
       "id": "ironcover-koma-km01",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "코마 아이언홀더 KM01, 혼합색상, 1개",
       "brand": "코마",
@@ -1493,7 +1493,7 @@
     {
       "id": "fishingline-godforce-8braid-500x2",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m, 혼합색상, 2개",
       "brand": "갓포스",
@@ -1553,7 +1553,7 @@
     {
       "id": "sunglasses-oklens-xg300",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "오클랜즈 교체형 스포츠 선글라스 프레임 + 렌즈 5p 세트 XG300, 프레임(블랙 + 레드), 1개",
       "brand": "오클랜즈",
@@ -1613,7 +1613,7 @@
     {
       "id": "glove-iwanner-training-light-6",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "아이워너 트레이닝 라이트형 헬스장갑, 그레이, 6개",
       "brand": "아이워너",
@@ -1675,7 +1675,7 @@
     {
       "id": "yogamat-melkin-tpe-8mm-3",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "멜킨스포츠 TPE 요가매트 스탠다드 8mm, 샌드베이지, 3개",
       "brand": "멜킨스포츠",
@@ -1736,7 +1736,7 @@
     {
       "id": "elbowpad-zerotohero-type2-grey",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "제로투히어로 헬스 팔꿈치보호대 세트 Type2, 1세트, GREY",
       "brand": "제로투히어로",
@@ -1798,7 +1798,7 @@
     {
       "id": "glove-prospecs-power-warm-3",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "프로스펙스 파워 웜 스포츠 장갑, 블랙, 3개",
       "brand": "프로스펙스",
@@ -1860,7 +1860,7 @@
     {
       "id": "inlineskate-wheelus-ace2-combo",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "휠러스 아동용 에이스2 인라인스케이트 + 가방 + 보호대 + 헬멧 콤보 세트, 블랙",
       "brand": "휠러스",
@@ -1922,7 +1922,7 @@
     {
       "id": "socks-nike-crew-sx7664-3",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "나이키 장목 양말 SX7664-100 3켤레",
       "brand": "나이키",
@@ -1984,7 +1984,7 @@
     {
       "id": "socks-mizuno-play-cushion-10",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "미즈노 남녀공용 플레이 더블 쿠션 미드, 블랙, 10개",
       "brand": "미즈노",
@@ -2046,7 +2046,7 @@
     {
       "id": "badminton-smash-carbon-68g-6",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "스맥스코리아 풀카본 초경량 배드민턴 라켓 68g, 테세우스 블랙, 6개",
       "brand": "스맥스코리아",
@@ -2108,7 +2108,7 @@
     {
       "id": "protein-shake-cellox-lactofree-72",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "셀렉스 프로틴 락토프리 음료, 190ml, 72개",
       "brand": "셀렉스",
@@ -2171,7 +2171,7 @@
     {
       "id": "sneakers-lecaf-torino-le4r001",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "르까프 토리노 런닝화 LE4R001",
       "brand": "르까프",
@@ -2233,7 +2233,7 @@
     {
       "id": "yogashirt-nokjok-amber-short",
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "name": "녹족 여성용 엠버 요가 필라테스 반팔 티셔츠",
       "brand": "녹족",

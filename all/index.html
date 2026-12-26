@@ -88,7 +88,7 @@ html[data-theme="dark"] .lrow:hover{background:var(--surface-soft);}
 :root{
   color-scheme: light only;
   --canvas:#F7F7F5; --surface:#FFFFFF; --surface-soft:#F2F2EF;
-  --ink:#141414; --ink-2:#2E2E2E; --sub:#5F6368; --muted:#8A8F94;
+  --ink:#141414; --ink-2:#2E2E2E; --sub:#5F6368; --muted:#666B70;
   --line:#E6E6E2; --line-strong:#D6D6D0;
   --accent:#141414; --accent-ink:#2C4A6E; --accent-soft:#EEF1F5;
   --green:#2F6B4F; --green-soft:#F1F5F1;
@@ -174,6 +174,8 @@ button{cursor:pointer}
 
 /* State + empty */
 .state-msg{margin:0 0 12px;padding:26px 16px;text-align:center;font-size:12.5px;color:var(--sub);background:#fff;border:1px dashed var(--line-strong);border-radius:6px;line-height:1.7}
+.state-msg[hidden]{display:block!important;visibility:hidden}
+#listView.is-loading{min-height:80vh}
 .state-msg a{color:var(--accent-ink);font-weight:600}
 .empty-msg{margin:0;padding:30px 16px;text-align:center;font-size:12.5px;color:var(--sub);background:#fff;border:1px dashed var(--line-strong);border-radius:6px;line-height:1.7}
 .link-btn{border:0;background:none;padding:0;color:var(--accent-ink);font-weight:600;text-decoration:underline;text-underline-offset:2px}
@@ -350,7 +352,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   <div class="state-msg" id="stateMsg" role="status">상품 목록을 불러오는 중…</div>
   <noscript><p class="state-msg">상품 목록을 보려면 브라우저에서 JavaScript를 허용해 주세요. <a href="/">하루픽 홈에서 전체 상품 보기 →</a></p></noscript>
 
-  <section class="list-view hidden" id="listView" aria-label="전체 상품 목록">
+  <section class="list-view is-loading" id="listView" aria-label="전체 상품 목록">
     <div class="list-head" aria-hidden="true">
       <span class="lh-main">상품</span>
       <span class="num">가격</span>
@@ -685,6 +687,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     }
     ready = true;
     els.stateMsg.hidden = true;
+    els.listView.classList.remove("is-loading");
     syncControls();
     paint();
   }

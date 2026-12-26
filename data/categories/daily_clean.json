@@ -1,0 +1,6910 @@
+{
+  "schema": "harupick.category",
+  "version": 1,
+  "site": "https://harupick.github.io",
+  "updatedAt": "2026-12-26",
+  "category": {
+    "id": "daily_clean",
+    "label": "생필품·청소·세탁",
+    "num": "02",
+    "sub": "대용량 세제·섬유유연제·화장지와 청소기·스팀다리미·빨래건조대",
+    "rel": {
+      "target": "info-standby",
+      "label": "전기세 아끼는 대기전력 차단과 가전 습관 →"
+    },
+    "guide": [
+      "단위가격 우선 — 물티슈 1매 약 25원, 세제 1L당 약 1,786원, 화장지 1롤당 약 466원.",
+      "청소기 흡입력·무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
+      "보관·관리 — 세제 2.5L×4개(10L)·화장지 30롤 보관 부피, 로봇청소기 먼지통·걸레 비움 확인."
+    ],
+    "count": 113
+  },
+  "count": 113,
+  "order": [
+    "mc607b",
+    "wl05",
+    "steam-mw801",
+    "robot-teendow",
+    "vacuum-mihol-m22",
+    "dryrack-comet",
+    "steamiron-tefal-dt2026",
+    "wipes-magicbright",
+    "detergent-touch",
+    "tissue-jalpul",
+    "softener-downy",
+    "tissue-kleenex-deco",
+    "kitchentowel-comet-150",
+    "drain-punklin-2l",
+    "mopcloth-cakecleanup-30x10",
+    "dustcloth-scotch-pet60x3",
+    "alcohol-tissue-labsin-4",
+    "mop-comet-set-2",
+    "tapecleaner-scotch-refill-2",
+    "recyclebin-dailylike-tarpaulin",
+    "glasstissue-scart-30x20",
+    "softener-pigeon-pinkrose-refill",
+    "detergent-acts-indoor-3",
+    "handsoap-kekkisy-4",
+    "fabric-febreze-antibac-6",
+    "moldspray-homestar-750",
+    "bleach-momchoice-oxygen-3kg",
+    "woolshampoo-refill-4",
+    "drain-pigeon-drillpung-4",
+    "bleach-beat-o2-3kg-6",
+    "draincleaner-homestar-maegicpungpung-3",
+    "oxygenbleach-rainbow-basic-2kg-5",
+    "mopcloth-basic-12",
+    "mopcloth-scotch-doubleaction-20-4",
+    "mopcloth-monstergel-refill-24-2",
+    "trashbag-aquadun-80l-200",
+    "trashbag-comet-100l-400",
+    "laundrynets-catchchum-12",
+    "dryingrack-itemtalk-blanket",
+    "moldremover-baekhwa-brush-300",
+    "tissue-comet-premium-280-36",
+    "softener-downy-white-tea-lily-1l-6",
+    "shampoo-headshoulders-cool-menthol-3",
+    "spotpatch-comet-hydrocolloid-5",
+    "handsoap-ikekkitae-lemon-18l-3",
+    "gloves-livinglab-latex-m-6",
+    "batteries-swissadvance-aaa-45",
+    "batteries-energizer-aa-16x4",
+    "toiletroll-codi-lavender-30-3",
+    "toiletroll-kleenex-ultraclean-27-3",
+    "tissue-monariza-300-12",
+    "wipes-kleenex-jumbo-70-4",
+    "dehumidifier-mulmeokneunhama-54",
+    "freshener-febreze-refresh-refill-6",
+    "freshener-wdressroom-97-3sets",
+    "dehumidifier-pigeon-smgzero-18",
+    "dehumidifier-scart-closet-30",
+    "hotpack-happydays-pocket-100",
+    "hotpack-haruon-sticker-18",
+    "hotpack-livingsgongshik-foot-30",
+    "vacuum-catchwell-cxpron",
+    "vacuum-chaison-platinum9",
+    "kitchentowel-kodi-ukp-6x20",
+    "vinylbag-cleanlab-400x18",
+    "zipperbag-ezn-mini-5",
+    "kitchentowel-comet-140-24x5",
+    "gloves-gibone-clean-5",
+    "straw-slidestraw-reusable-6",
+    "kitchentowel-kleenex-master-5",
+    "wrap-glad-magic-43m-24",
+    "kitchentowel-monariza-natureblanc-96",
+    "foil-sama-ecook-30m-30",
+    "plate-lottecharm-eco-18-100-10",
+    "dishsoap-pongpong-29l-4",
+    "dishsoap-soonsaem-baking-soda-14l-2",
+    "dishsoap-chamgreen-pomegranate-860x2",
+    "bleach-yuhanrox-original-15kg",
+    "toiletbrush-inathome-wall-gray-2",
+    "mopcloth-3m-doubleaction-20p-5",
+    "dryrack-hanssem-yangnalkae",
+    "cleantissue-yuhanclorox-fresh-75x4",
+    "dryrack-panmulsan-stainless-foldable",
+    "mop-rubbermaid-reveal-spray-set",
+    "softener-downy-indoor-freshclean-5",
+    "softener-pigeon-indoor-mysticrain-refill-2",
+    "woolwash-woolshampoo-original-3l-2",
+    "softener-pigeon-regular-yellowmimosa-refill-4",
+    "detergent-atosafe-dustmite-25l-4",
+    "softener-snuggle-huggablecotton-4l",
+    "dishsoap-pigeonpure-grapefruit-12l-2",
+    "dishwashercapsule-naturepong-steamwash-30x2",
+    "bathroomcleaner-homestar-pinkpower-750x3",
+    "bathroomcleaner-pigeon-muttae-500x4",
+    "dishsoap-safe-mineral-refill-1l-3",
+    "draincleaner-homestar-foam-120x3",
+    "detergent-pigeon-moracella-indoor-23l",
+    "softener-pigeon-violetgarden-23l-2",
+    "bleach-shisler-oxygen-liquid-2l-2",
+    "softener-downy-deodor-lemongrass-26l",
+    "detergent-beat-dustmite-drum-3l-4",
+    "sodiumpercarbonate-crio-1kg-6",
+    "capsule-shisler-ultraactive-lily-100x2",
+    "cleaner-homestar-bleach-floralpine-750x6",
+    "detergent-acts-powergel-floral-14l",
+    "softener-pigeon-deodor-oceanfresh-6l",
+    "bottlecleaner-bnb-foam-550x12",
+    "cleaner-homestar-bleach-herbalcitrus-750x4",
+    "softener-sharpflower-herbbouquet-lotus-55l-4",
+    "softener-sharpflower-cotton-babypowder-31l-6",
+    "dishsoap-method-lemonmint-1l-3",
+    "drainsinkcleaner-apis-sinkclean-15g-20",
+    "dishsoap-naturepong-steamwash4x-refill-lemon-1l-10",
+    "sodiumpercarbonate-tamsa-bucket-5kg-4"
+  ],
+  "items": [
+    {
+      "id": "mc607b",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈플래닛 2IN1 유선 청소기 MC607B",
+      "brand": "홈플래닛",
+      "price": 21990,
+      "priceText": "21,990원",
+      "unitPrice": "월 전기세 약 600원 (하루 10분·30일·600W 기준)",
+      "reviews": 22005,
+      "fit": "원룸 메인 바닥 청소용으로 배터리 걱정 없이 쓰기 좋아요.",
+      "con": "단점: 코드 4m 이동 제한 · 패스: 넓은 집/무선 선호 시",
+      "link": "https://link.coupang.com/a/jGlZI1kTQG",
+      "img": "img/mc607b.jpg",
+      "imgUrl": "https://harupick.github.io/img/mc607b.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 2IN1 유선 청소기 MC607B 원룸 13000Pa 로켓배송 전기세",
+      "meta": "리뷰 22,005개 · 13,000Pa · 2kg · 코드 4m · 12/22 기준",
+      "imgAlt": "홈플래닛 MC607B",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGlZI1kTQG",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "비교표",
+          "url": "https://jjs0114-pick.tistory.com/14",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/jLljLUpCaLQ",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/P913kLU2",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "장안 2in1 유선 핸디·스틱 청소기 JVC-2060O"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "code": "001"
+    },
+    {
+      "id": "wl05",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈플래닛 무선 핸디 청소기 WL05",
+      "brand": "홈플래닛",
+      "price": 27990,
+      "priceText": "27,990원",
+      "unitPrice": "월 전기세 약 40원 (월 8회 충전·5W 기준)",
+      "reviews": 7735,
+      "fit": "책상·소파 부스러기·차량 틈새용 초경량 보조 청소기.",
+      "con": "단점: 최대 20분·흡입력 6,000Pa · 패스: 전체 바닥 메인 청소용",
+      "link": "https://link.coupang.com/a/jGl2m8wvT2",
+      "img": "img/vacuum.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 무선 핸디 청소기 WL05 6000Pa 초경량 로켓배송 부스러기",
+      "meta": "리뷰 7,735개 · 6,000Pa · 0.65kg · 최대 20분 · 12/22 기준",
+      "imgAlt": "홈플래닛 WL05",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGl2m8wvT2",
+          "rel": "sponsored noopener noreferrer"
+        },
+        {
+          "class": "btn ghost",
+          "text": "비교표",
+          "url": "https://jjs0114-pick.tistory.com/14",
+          "rel": "noopener"
+        },
+        {
+          "class": "btn ghost",
+          "text": "쇼츠",
+          "url": "https://youtube.com/shorts/jLljLUpCaLQ",
+          "rel": "noopener"
+        }
+      ],
+      "tagStyles": [
+        "tag blue"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/jRRiuHie",
+        "price": null,
+        "delivery": "모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "너츠 휴대용 무선 진공청소기 NV-02"
+      },
+      "passTags": [],
+      "situations": [
+        "desk",
+        "camping"
+      ],
+      "code": "002"
+    },
+    {
+      "id": "steam-mw801",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "brand": "홈플래닛",
+      "price": 26990,
+      "priceText": "26,990원",
+      "unitPrice": null,
+      "reviews": 53810,
+      "fit": "셔츠·자켓을 세탁소 없이 집에서 스팀 관리하고 싶을 때 좋아요.",
+      "con": "단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시",
+      "link": "https://link.coupang.com/a/jGtnYTEtwa",
+      "img": "img/steam.jpg",
+      "imgUrl": "https://harupick.github.io/img/steam.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "핸디+스탠드",
+        "리뷰 5만+"
+      ],
+      "band": "mid",
+      "search": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801 셔츠 의류 스팀 관리 로켓배송",
+      "meta": "리뷰 53,810개 · 로켓배송 · 가격 변동 가능 · 12/22 기준",
+      "imgAlt": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 5만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtnYTEtwa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/N8b5C6oz",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "휴비딕 휴대용 퀵 스팀다리미 HSI-3"
+      },
+      "passTags": [],
+      "situations": [],
+      "code": "003"
+    },
+    {
+      "id": "robot-teendow",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "brand": "틴도우",
+      "price": 124060,
+      "priceText": "124,060원",
+      "unitPrice": null,
+      "reviews": 3808,
+      "fit": "매일 바닥만이라도 자동으로 돌리고 싶은 원룸·1인 가구 입문기.",
+      "con": "단점: 먼지통·걸레 직접 비워야 함 · 패스: 자동 먼지비움 올인원 원할 시",
+      "link": "https://link.coupang.com/a/jGttfekGuy",
+      "img": "img/robotvac.jpg",
+      "imgUrl": "https://harupick.github.io/img/robotvac.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "물걸레+진공",
+        "자동충전",
+        "입문용"
+      ],
+      "band": "high",
+      "search": "틴도우 스마트 물걸레 로봇청소기 BR151 자동충전 1년보증 원룸 로켓배송",
+      "meta": "리뷰 3,808개 · 자동충전 · 1년보증 · 로켓배송 · 12/22 기준",
+      "imgAlt": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGttfekGuy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/768wqL2n",
+        "price": null,
+        "delivery": "12월 29일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "에코백스 디봇 X8 프로 옴니"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "005"
+    },
+    {
+      "id": "vacuum-mihol-m22",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "미홀 M22 무선청소기 화이트에디션",
+      "brand": "미홀",
+      "price": 141550,
+      "priceText": "141,550원",
+      "unitPrice": "본체 1.5kg · 최대 50분 · 충전 5시간 · 물걸레 키트 별매",
+      "reviews": 180,
+      "fit": "1.5kg 초경량으로 원룸에서 매일 들고 돌리기 부담이 적은 무선 청소기.",
+      "con": "단점: 충전 5시간·물걸레 키트 별매 · 패스: 넓은 집·물걸레 기본 구성 원할 시",
+      "link": "https://link.coupang.com/a/jGFJF9yADI",
+      "img": "img/vacuum-mihol-m22.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-mihol-m22.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "1.5kg",
+        "무선",
+        "BLDC",
+        "로켓배송"
+      ],
+      "band": "high",
+      "search": "미홀 M22 무선청소기 화이트에디션 1.5kg BLDC 22000Pa 원룸 로켓배송",
+      "meta": "리뷰 180개 · 22,000Pa · 1.5kg · 최대 50분 · 12/22 기준",
+      "imgAlt": "미홀 M22 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGFJF9yADI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/LcpHeIc9",
+        "price": null,
+        "delivery": "내일 도착 예정 · 베스트판매자",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "휴스톰 싸이클론 무선 청소기 HV-1000"
+      },
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "code": "006"
+    },
+    {
+      "id": "dryrack-comet",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 홈 접이식 대형 빨래건조대",
+      "brand": "코멧",
+      "price": 15210,
+      "priceText": "15,210원",
+      "unitPrice": "펼친 크기 약 1240×520×1070mm · 접이식 2단",
+      "reviews": 23881,
+      "fit": "실내 건조 공간을 늘리고 안 쓸 때는 접어 두는 대형 빨래건조대. 제습기와 같이 실내 건조를 하는 자취생용.",
+      "con": "단점: 펼치면 방 한쪽을 차지하고 무거운 이불은 흔들릴 수 있음 · 패스: 건조기나 베란다가 있으면 필요성이 낮음",
+      "link": "https://link.coupang.com/a/jGIDAA7miy",
+      "img": "img/dryrack-comet.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryrack-comet.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "접이식",
+        "대형",
+        "하단 보조 선반",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "코멧 홈 접이식 대형 빨래건조대 그레이 실내 건조 이불 건조대",
+      "meta": "리뷰 23,881개 · 대형 · 접이식 2단 · 12/22 기준",
+      "imgAlt": "코멧 홈 접이식 대형 빨래건조대",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 2.3만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGIDAA7miy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "007"
+    },
+    {
+      "id": "steamiron-tefal-dt2026",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "brand": "테팔",
+      "price": 41990,
+      "priceText": "41,990원",
+      "unitPrice": "핸디형 · 스팀다리미",
+      "reviews": 899,
+      "fit": "다리미판 꺼내기 귀찮은 날, 걸어둔 셔츠 주름만 빠르게 펴기 좋아요.",
+      "con": "단점: 물통이 작아 셔츠 몇 벌마다 물을 채워야 하고, 두꺼운 코트 주름은 여러 번 지나가야 함 · 패스: 정장·셔츠를 매일 각 잡아 다려야 하면 스탠드형이 나음",
+      "link": "https://link.coupang.com/a/jIcstOFA5J",
+      "img": "img/steamiron-tefal-dt2026.jpg",
+      "imgUrl": "https://harupick.github.io/img/steamiron-tefal-dt2026.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "핸디형",
+        "스팀다리미"
+      ],
+      "band": "mid",
+      "search": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "meta": "리뷰 899개 · 12/23 기준",
+      "imgAlt": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jIcstOFA5J",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "toss": {
+        "url": "https://toss.shopping/_m/VbQzJAO1",
+        "price": null,
+        "delivery": "12월 30일 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "테팔 오리진 핸디형 스팀다리미 DT1024K0"
+      },
+      "passTags": [
+        "clean"
+      ],
+      "situations": [],
+      "code": "061"
+    },
+    {
+      "id": "wipes-magicbright",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 80매 × 10개",
+      "brand": "매직브라이트",
+      "price": 19900,
+      "priceText": "19,900원",
+      "unitPrice": "1매당 약 25원",
+      "reviews": 7621,
+      "fit": "자취방 물티슈를 한 번에 떼어 쓰기 좋은 대용량 10팩 구성.",
+      "con": "단점: 빅사이즈 80매 대용량(휴대 불편) · 패스: 휴대용 소형 물티슈 필요 시",
+      "link": "https://link.coupang.com/a/jGtv8LApuS",
+      "img": "img/wipes.jpg",
+      "imgUrl": "https://harupick.github.io/img/wipes.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "대용량 10팩",
+        "도톰 엠보싱",
+        "로켓배송"
+      ],
+      "band": "low",
+      "search": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 캡형 대용량 80매 10개 로켓배송",
+      "meta": "리뷰 7,621개 · 60g · 로켓배송 · 12/22 기준",
+      "imgAlt": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 7천+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGtv8LApuS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/7oJA7iR8",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "베베앙 시그니처 물티슈 캡형 100매 10팩"
+      },
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "code": "084"
+    },
+    {
+      "id": "detergent-touch",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "터치 라이트 고농축 실내건조 세탁세제 에이프릴, 2.5L × 4개",
+      "brand": "터치",
+      "price": 17860,
+      "priceText": "17,860원",
+      "unitPrice": "1L당 약 1,786원",
+      "reviews": 2306,
+      "fit": "실내 건조 냄새 걱정을 줄이고 10L 대용량으로 오래 쓰고 싶은 자취방용.",
+      "con": "단점: 2.5L×4개 10L 대용량(보관 공간) · 패스: 소량·낱개 구매 선호 시",
+      "link": "https://link.coupang.com/a/jGw2t6Okwe",
+      "img": "img/detergent-touch.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-touch.jpg",
+      "updatedAt": "2026-12-22",
+      "tags": [
+        "로켓배송",
+        "실내건조",
+        "고농축"
+      ],
+      "band": "low",
+      "search": "터치 라이트 고농축 실내건조 세탁세제 에이프릴 2.5L 4개 대용량 빨래세제",
+      "meta": "리뷰 2,306개 · 2.5L×4개(총 10L) · 로켓배송 · 12/22 기준",
+      "imgAlt": "터치 라이트 고농축 실내건조 세탁세제",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "대용량"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw2t6Okwe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/PHkR9Gzc",
+        "price": null,
+        "delivery": "오늘출발 · 모레 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "리퀴드 고농축 라벤더 세탁세제 2.5L×4개"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "085"
+    },
+    {
+      "id": "tissue-jalpul",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "잘풀리는집 두툼이화장지 3겹 30m, 30롤",
+      "brand": "잘풀리는집",
+      "price": 14480,
+      "priceText": "14,480원",
+      "unitPrice": "1롤당 약 483원",
+      "reviews": 2490,
+      "fit": "한 번에 30롤 사두고 오래 쓰는 자취 필수템. 롤당 가격이 부담 없어요.",
+      "con": "단점: 30롤 대용량(보관 부피)·3겹 30m · 패스: 소량 구매 선호 시",
+      "link": "https://link.coupang.com/a/jGw1CViesK",
+      "img": "img/tissue-jalpul.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-jalpul.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "3겹",
+        "30롤"
+      ],
+      "band": "low",
+      "search": "잘풀리는집 두툼이화장지 3겹 30m 30롤 휴지 대용량",
+      "meta": "리뷰 2,490개 · 30m×30롤 · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "잘풀리는집 두툼이화장지 3겹 30m 30롤",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGw1CViesK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/3TPNCcGw",
+        "price": null,
+        "delivery": "베스트판매자 · 12/30 도착 예정",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "한예지 가든 플라워 화장지 3겹 30m 30롤 2팩"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "086"
+    },
+    {
+      "id": "softener-downy",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+      "brand": "다우니",
+      "price": 22060,
+      "priceText": "22,060원",
+      "unitPrice": "100ml당 약 538원 (1L당 약 5,380원)",
+      "reviews": 60835,
+      "fit": "4.1L 한 통으로 오래 쓰는 다우니 호텔 컬렉션 고농축 섬유유연제. 빨래 양이 많은 집에서 대용량 유연제를 찾는 분께 추천.",
+      "con": "단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시",
+      "link": "https://link.coupang.com/a/jGKNhWaOoC",
+      "img": "img/softener-downy.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy.jpg",
+      "updatedAt": "2026-12-23",
+      "tags": [
+        "로켓배송",
+        "4.1L 대용량",
+        "미스티크"
+      ],
+      "band": "mid",
+      "search": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필 4.1L 대용량",
+      "meta": "리뷰 60,835개 · 4.1L · 로켓배송 · 가격 변동 가능 · 12/23 기준",
+      "imgAlt": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필",
+      "badges": [
+        {
+          "class": "p-pill hot",
+          "text": "리뷰 6만+"
+        },
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jGKNhWaOoC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": {
+        "url": "https://toss.shopping/_m/PWTk0Rcf",
+        "price": null,
+        "delivery": "내일도착·늦으면보상",
+        "checkedDate": "2026-12-24",
+        "label": "토스 대체 상품",
+        "name": "수뜰리에 고농축 소프트 섬유유연제 코튼블랑향 2.5L×8개"
+      },
+      "passTags": [
+        "space"
+      ],
+      "situations": [],
+      "code": "088"
+    },
+    {
+      "id": "tissue-kleenex-deco",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
+      "brand": "크리넥스",
+      "price": 31900,
+      "priceText": "31,900원",
+      "unitPrice": "10m당 약 201원",
+      "reviews": 335619,
+      "fit": "3겹 데코앤소프트 와이드 롤 화장지 24롤 2묶음, 총 48롤 대용량이에요.",
+      "con": "단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면",
+      "link": "https://link.coupang.com/a/jJEEonmncG",
+      "img": "img/tissue-kleenex-deco.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-kleenex-deco.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "3겹",
+        "48롤 대용량"
+      ],
+      "band": "mid",
+      "search": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 33m 24개입 2개 화장지",
+      "meta": "리뷰 335,619개 · 10m당 약 201원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "크리넥스 데코앤소프트 3겹 화장지",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEEonmncG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "113"
+    },
+    {
+      "id": "kitchentowel-comet-150",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 6개",
+      "brand": "코멧",
+      "price": 32480,
+      "priceText": "32,480원",
+      "unitPrice": "150매×48롤(총 1,548m) · 1m당 약 21원",
+      "reviews": 251513,
+      "fit": "천연펄프 2겹 키친타월 150매 8롤 6묶음, 총 48롤 대용량이에요.",
+      "con": "단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면",
+      "link": "https://link.coupang.com/a/jJEFa7LmJo",
+      "img": "img/kitchentowel-comet-150.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-comet-150.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2겹",
+        "48롤 대용량"
+      ],
+      "band": "mid",
+      "search": "코멧 깨끗한 천연펄프 2겹 키친타월 150매 8롤 6개",
+      "meta": "리뷰 251,513개 · 150매×48롤(총 1,548m) · 1m당 약 21원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "코멧 천연펄프 2겹 키친타월",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEFa7LmJo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "114"
+    },
+    {
+      "id": "drain-punklin-2l",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "펑크린 배수구세정제, 2L, 6개",
+      "brand": "펑크린",
+      "price": 21420,
+      "priceText": "21,420원",
+      "unitPrice": "100ml당 약 179원",
+      "reviews": 113627,
+      "fit": "싱크대·욕실 배수구를 뚫고 청소하는 펑크린 2L 6개 묶음이에요.",
+      "con": "단점: 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면",
+      "link": "https://link.coupang.com/a/jJEFUgyffw",
+      "img": "img/drain-punklin-2l.jpg",
+      "imgUrl": "https://harupick.github.io/img/drain-punklin-2l.jpg",
+      "updatedAt": "2026-12-24",
+      "tags": [
+        "로켓배송",
+        "2L×6개",
+        "배수구세정제"
+      ],
+      "band": "mid",
+      "search": "펑크린 배수구세정제 2L 6개 배수구 뚫기",
+      "meta": "리뷰 113,627개 · 100ml당 약 179원 · 로켓배송 · 12/24 기준",
+      "imgAlt": "펑크린 배수구세정제 2L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jJEFUgyffw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": true,
+      "toss": null,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "code": "115"
+    },
+    {
+      "id": "mopcloth-cakecleanup-30x10",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "케이크린업 물걸레 청소포 30매, 10개",
+      "brand": "케이크린업",
+      "price": 14210,
+      "priceText": "14,210원",
+      "unitPrice": "10매당 약 474원",
+      "reviews": 31098,
+      "fit": "물걸레 밀대에 끼워 쓰는 청소포 30매 10팩으로, 원룸 바닥을 자주 닦기에 넉넉해요.",
+      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인이 필요함 · 패스: 걸레를 빨아 재사용하는 편이면",
+      "link": "https://link.coupang.com/a/jK48Pm0Yjm",
+      "img": "img/mopcloth-cakecleanup-30x10.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-cakecleanup-30x10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물걸레 청소포",
+        "30매×10개"
+      ],
+      "band": "low",
+      "search": "케이크린업 물걸레 청소포 30매 10개",
+      "meta": "리뷰 31,098개 · 10매당 약 474원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "케이크린업 물걸레 청소포 30매, 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK48Pm0Yjm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7615319945",
+      "itemId": "25116590177",
+      "code": "177"
+    },
+    {
+      "id": "dustcloth-scotch-pet60x3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p, 3개",
+      "brand": "스카치브라이트",
+      "price": 13020,
+      "priceText": "13,020원",
+      "unitPrice": "10매당 약 723원",
+      "reviews": 9232,
+      "fit": "재활용 PET 소재를 50% 쓴 정전기 청소포 60매 3팩으로, 머리카락·먼지를 한 번에 쓸어 담기 좋아요.",
+      "con": "단점: 정전기 방식이라 물때·기름때는 잘 안 지워짐 · 패스: 물걸레질용 청소포를 찾으면",
+      "link": "https://link.coupang.com/a/jK498E0HAW",
+      "img": "img/dustcloth-scotch-pet60x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dustcloth-scotch-pet60x3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "정전기 청소포",
+        "60매×3개"
+      ],
+      "band": "low",
+      "search": "스카치브라이트 올뉴 베이직 재활용 PET 정전기 청소포 60p 3개",
+      "meta": "리뷰 9,232개 · 10매당 약 723원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK498E0HAW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9770972697",
+      "itemId": "29146770593",
+      "code": "178"
+    },
+    {
+      "id": "alcohol-tissue-labsin-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "랩신 냄새제거 다목적 알코올 티슈 캡형, 45g, 50매입, 4개",
+      "brand": "랩신",
+      "price": 14820,
+      "priceText": "14,820원",
+      "unitPrice": "1매당 약 74원",
+      "reviews": 8171,
+      "fit": "알코올 성분으로 책상·주방·욕실을 닦아 냄새와 먼지를 지우는 다목적 티슈예요.",
+      "con": "단점: 알코올 성분이라 코팅·가죽 표면에는 사용 전 확인이 필요함 · 패스: 순한 물티슈로 닦는 편이면",
+      "link": "https://link.coupang.com/a/jK5bp0gZ2W",
+      "img": "img/alcohol-tissue-labsin-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/alcohol-tissue-labsin-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "알코올 티슈",
+        "50매×4개"
+      ],
+      "band": "low",
+      "search": "랩신 냄새제거 다목적 알코올 티슈 캡형 50매 4개",
+      "meta": "리뷰 8,171개 · 1매당 약 74원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "랩신 냄새제거 다목적 알코올 티슈 캡형, 45g, 50매입, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5bp0gZ2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8879799603",
+      "itemId": "28171071724",
+      "code": "179"
+    },
+    {
+      "id": "mop-comet-set-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 막대걸레 + 정전기 청소포 30매 4팩, 2세트",
+      "brand": "코멧",
+      "price": 19380,
+      "priceText": "19,380원",
+      "unitPrice": "1개당 약 9,690원",
+      "reviews": 6587,
+      "fit": "막대걸레와 정전기 청소포 30매 4팩이 함께 오는 2세트 구성이에요.",
+      "con": "단점: 2세트라 쓰지 않는 세트는 보관 부피가 생김 · 패스: 밀대 없이 청소포만 사려면",
+      "link": "https://link.coupang.com/a/jK5chUl7wz",
+      "img": "img/mop-comet-set-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/mop-comet-set-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "막대걸레",
+        "청소포 포함"
+      ],
+      "band": "low",
+      "search": "코멧 막대걸레 정전기 청소포 30매 4팩 2세트",
+      "meta": "리뷰 6,587개 · 1개당 약 9,690원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 막대걸레 + 정전기 청소포 30매 4팩, 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5chUl7wz",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "5171607878",
+      "itemId": "22599492196",
+      "code": "180"
+    },
+    {
+      "id": "tapecleaner-scotch-refill-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 클린컷 테이프 클리너 세트 리필 8개입, 2개",
+      "brand": "스카치브라이트",
+      "price": 55800,
+      "priceText": "55,800원",
+      "unitPrice": "1개당 약 27,900원",
+      "reviews": 4247,
+      "fit": "테이프 클리너 리필 8개입 2묶음으로, 옷·소파의 먼지·털을 떼는 클리너를 오래 쓸 수 있어요.",
+      "con": "단점: 리필만 오므로 클리너 본체가 있어야 함 · 패스: 클리너를 처음 사는 경우엔 본품 세트가 나음",
+      "link": "https://link.coupang.com/a/jK5dw7KTQq",
+      "img": "img/tapecleaner-scotch-refill-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/tapecleaner-scotch-refill-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "테이프 클리너",
+        "리필 8개입×2"
+      ],
+      "band": "mid",
+      "search": "스카치브라이트 클린컷 테이프 클리너 리필 8개입 2개",
+      "meta": "리뷰 4,247개 · 1개당 약 27,900원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 클린컷 테이프 클리너 세트 리필 8개입, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5dw7KTQq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "4354708755",
+      "itemId": "25418846335",
+      "code": "181"
+    },
+    {
+      "id": "recyclebin-dailylike-tarpaulin",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "데일리라이크 타포린 분리수거함 세트, 혼합색상, 1세트",
+      "brand": "데일리라이크",
+      "price": 10080,
+      "priceText": "10,080원",
+      "unitPrice": "1세트 · 혼합색상",
+      "reviews": 3700,
+      "fit": "장 보고 나온 재활용 쓰레기를 한곳에 모으는 타포린 분리수거함 세트예요.",
+      "con": "단점: 타포린 천 재질이라 오래 쓰면 모양이 흐물흐물해짐 · 패스: 단단한 플라스틱 분리수거함을 찾으면",
+      "link": "https://link.coupang.com/a/jK5exPWcMu",
+      "img": "img/recyclebin-dailylike-tarpaulin.jpg",
+      "imgUrl": "https://harupick.github.io/img/recyclebin-dailylike-tarpaulin.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "타포린",
+        "분리수거함 세트"
+      ],
+      "band": "low",
+      "search": "데일리라이크 타포린 분리수거함 세트",
+      "meta": "리뷰 3,700개 · 1세트 · 혼합색상 · 로켓배송 · 12/25 기준",
+      "imgAlt": "데일리라이크 타포린 분리수거함 세트, 혼합색상, 1세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5exPWcMu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "2252098611",
+      "itemId": "3850306436",
+      "code": "182"
+    },
+    {
+      "id": "glasstissue-scart-30x20",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카트 유리거울 이지앤퀵 청소티슈 30p, 20개",
+      "brand": "스카트",
+      "price": 42660,
+      "priceText": "42,660원",
+      "unitPrice": "10매당 약 711원",
+      "reviews": 5385,
+      "fit": "유리창·거울을 한 장으로 닦는 청소티슈 30매 20팩 대용량이에요.",
+      "con": "단점: 20팩이라 보관 공간이 필요하고 얼룩이 심한 유리에는 여러 장 써야 함 · 패스: 소량씩 자주 사는 편이면",
+      "link": "https://link.coupang.com/a/jK5fzef13I",
+      "img": "img/glasstissue-scart-30x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/glasstissue-scart-30x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "유리·거울용",
+        "30매×20개"
+      ],
+      "band": "mid",
+      "search": "스카트 유리거울 이지앤퀵 청소티슈 30p 20개",
+      "meta": "리뷰 5,385개 · 10매당 약 711원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카트 유리거울 이지앤퀵 청소티슈 30p, 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5fzef13I",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8902083331",
+      "itemId": "29197113196",
+      "code": "183"
+    },
+    {
+      "id": "softener-pigeon-pinkrose-refill",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개",
+      "brand": "피죤",
+      "price": 16020,
+      "priceText": "16,020원",
+      "unitPrice": "100ml당 약 127원",
+      "reviews": 150350,
+      "fit": "2.1L 리필 6개로 총 12.6L, 빨래를 자주 하는 집에서 오래 쓰는 피죤 섬유유연제예요.",
+      "con": "단점: 6개 대용량이라 보관 공간·무게 부담이 있음 · 패스: 소용량 리필이나 무향 유연제를 찾으면",
+      "link": "https://link.coupang.com/a/jK5hC0Ayom",
+      "img": "img/softener-pigeon-pinkrose-refill.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-pinkrose-refill.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "2.1L×6개",
+        "핑크로즈"
+      ],
+      "band": "low",
+      "search": "피죤 레귤러 섬유유연제 핑크로즈 리필 2.1L 6개",
+      "meta": "리뷰 150,350개 · 100ml당 약 127원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5hC0Ayom",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7751136354",
+      "itemId": "6825530967",
+      "code": "184"
+    },
+    {
+      "id": "detergent-acts-indoor-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
+      "brand": "액츠",
+      "price": 26600,
+      "priceText": "26,600원",
+      "unitPrice": "100ml당 약 328원",
+      "reviews": 125001,
+      "fit": "실내 건조 냄새를 줄여 주는 액상세제 2.7L 3개 묶음이에요.",
+      "con": "단점: 2.7L×3개로 무겁고 일반용이라 드럼·기타 세탁기 겸용 여부 확인이 필요함 · 패스: 소용량·드럼용 세제를 찾으면",
+      "link": "https://link.coupang.com/a/jK5iUR1q5Q",
+      "img": "img/detergent-acts-indoor-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-acts-indoor-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "실내건조",
+        "2.7L×3개"
+      ],
+      "band": "mid",
+      "search": "액츠 퍼펙트 실내건조 액상세제 일반용 2.7L 3개",
+      "meta": "리뷰 125,001개 · 100ml당 약 328원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5iUR1q5Q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9711973763",
+      "itemId": "28833244715",
+      "code": "185"
+    },
+    {
+      "id": "handsoap-kekkisy-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
+      "brand": "아이깨끗해",
+      "price": 10990,
+      "priceText": "10,990원",
+      "unitPrice": "100ml당 약 611원",
+      "reviews": 125686,
+      "fit": "항균 폼 핸드솝 리필 450ml 4개로, 손을 자주 씻는 집·화장실용으로 좋아요.",
+      "con": "단점: 리필용이라 폼 전용 용기가 따로 있어야 함 · 패스: 일반 펌프형 핸드솝이나 비누를 쓰면",
+      "link": "https://link.coupang.com/a/jK5kRwF616",
+      "img": "img/handsoap-kekkisy-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/handsoap-kekkisy-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "항균 폼핸드솝",
+        "450ml×4개"
+      ],
+      "band": "low",
+      "search": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용 450ml 4개",
+      "meta": "리뷰 125,686개 · 100ml당 약 611원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5kRwF616",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8802041287",
+      "itemId": "24489442528",
+      "code": "186"
+    },
+    {
+      "id": "fabric-febreze-antibac-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
+      "brand": "페브리즈",
+      "price": 29160,
+      "priceText": "29,160원",
+      "unitPrice": "100ml당 약 1,350원",
+      "reviews": 84447,
+      "fit": "옷·커튼·침구에 뿌려 냄새를 잡는 페브리즈 항균플러스 360ml 6개 묶음이에요.",
+      "con": "단점: 6개 대용량·향이 남는 편이라 향에 민감하면 부담 · 패스: 무향 탈취제나 소량 구매를 원하면",
+      "link": "https://link.coupang.com/a/jK5lZ5rYv6",
+      "img": "img/fabric-febreze-antibac-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/fabric-febreze-antibac-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유탈취제",
+        "360ml×6개"
+      ],
+      "band": "mid",
+      "search": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품 360ml 6개",
+      "meta": "리뷰 84,447개 · 100ml당 약 1,350원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5lZ5rYv6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7677851491",
+      "itemId": "20092100507",
+      "code": "187"
+    },
+    {
+      "id": "moldspray-homestar-750",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
+      "brand": "홈스타",
+      "price": 4640,
+      "priceText": "4,640원",
+      "unitPrice": "750ml · 1개",
+      "reviews": 68497,
+      "fit": "욕실·베란다 벽의 곰팡이를 뿌려 제거하는 세정제예요.",
+      "con": "단점: 뿌린 뒤 방치·헹굼이 필요하고 냄새가 강해 환기·장갑이 필요함 · 패스: 냄새가 순한 세제를 원하면",
+      "link": "https://link.coupang.com/a/jK5ofihhvM",
+      "img": "img/moldspray-homestar-750.jpg",
+      "imgUrl": "https://harupick.github.io/img/moldspray-homestar-750.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "곰팡이 세정제",
+        "750ml"
+      ],
+      "band": "low",
+      "search": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제 750ml",
+      "meta": "리뷰 68,497개 · 750ml · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5ofihhvM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "106486626",
+      "itemId": "24860369314",
+      "code": "188"
+    },
+    {
+      "id": "bleach-momchoice-oxygen-3kg",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "엄마의선택 과탄산소다 표백제, 3kg, 1개",
+      "brand": "엄마의선택",
+      "price": 10890,
+      "priceText": "10,890원",
+      "unitPrice": "3kg · 1개",
+      "reviews": 53777,
+      "fit": "빨래·싱크대·욕실을 산소계로 표백·세정하는 과탄산소다 3kg이에요.",
+      "con": "단점: 뜨거운 물에 녹여 써야 하고 3kg이라 보관 용기가 필요함 · 패스: 액상 표백제나 소용량을 찾으면",
+      "link": "https://link.coupang.com/a/jK5pxLkQ9Y",
+      "img": "img/bleach-momchoice-oxygen-3kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-momchoice-oxygen-3kg.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "과탄산소다",
+        "3kg"
+      ],
+      "band": "low",
+      "search": "엄마의선택 과탄산소다 표백제 3kg",
+      "meta": "리뷰 53,777개 · 3kg · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "엄마의선택 과탄산소다 표백제, 3kg, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5pxLkQ9Y",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6976716692",
+      "itemId": "15844827803",
+      "code": "189"
+    },
+    {
+      "id": "woolshampoo-refill-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "울샴푸 오리지널 리필, 1.5L, 4개",
+      "brand": "울샴푸",
+      "price": 14700,
+      "priceText": "14,700원",
+      "unitPrice": "100ml당 약 245원",
+      "reviews": 49731,
+      "fit": "울·니트·캐시미어 의류를 집에서 세탁하는 울샴푸 1.5L 리필 4개 묶음이에요.",
+      "con": "단점: 1.5L×4개로 무겁고 리필용이라 펌프·용기 별도 확인이 필요함 · 패스: 소량 1개만 필요하거나 드라이클리닝을 주로 하면",
+      "link": "https://link.coupang.com/a/jK5qvqdK8G",
+      "img": "img/woolshampoo-refill-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/woolshampoo-refill-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "울세제",
+        "1.5L×4개"
+      ],
+      "band": "low",
+      "search": "울샴푸 오리지널 리필 1.5L 4개 울의류 세제",
+      "meta": "리뷰 49,731개 · 100ml당 약 245원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "울샴푸 오리지널 리필, 1.5L, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK5qvqdK8G",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "28578793",
+      "itemId": "109733137",
+      "code": "190"
+    },
+    {
+      "id": "drain-pigeon-drillpung-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 드릴펑, 2L, 4개",
+      "brand": "피죤",
+      "price": 16530,
+      "priceText": "16,530원",
+      "unitPrice": "100ml당 약 207원",
+      "reviews": 88623,
+      "fit": "배수관 막힘·악취를 뚫어 주는 드릴펑 2L 4개 묶음으로, 싱크대·세면대 배관을 정기 관리할 때 좋아요.",
+      "con": "단점: 2L×4개라 무겁고 강한 세정제라 장갑·환기가 필요함 · 패스: 소량 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK7Vl01pnM",
+      "img": "img/drain-pigeon-drillpung-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/drain-pigeon-drillpung-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배수관 세정",
+        "2L×4개"
+      ],
+      "band": "low",
+      "search": "피죤 드릴펑 2L 4개 배수관 세정제",
+      "meta": "리뷰 88,623개 · 100ml당 약 207원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 드릴펑, 2L, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7Vl01pnM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8560881515",
+      "itemId": "3189663785",
+      "code": "261"
+    },
+    {
+      "id": "bleach-beat-o2-3kg-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "비트 오투 산소 표백제, 3kg, 6개",
+      "brand": "비트",
+      "price": 42930,
+      "priceText": "42,930원",
+      "unitPrice": "100g당 약 239원",
+      "reviews": 32081,
+      "fit": "산소계 표백제 3kg 6개 대용량으로, 빨래 얼룩·흰옷 표백을 오래 쓸 수 있어요.",
+      "con": "단점: 18kg라 무겁고 보관 공간이 크며 뜨거운 물에 녹여 써야 함 · 패스: 소용량 표백제를 찾으면",
+      "link": "https://link.coupang.com/a/jK7XYsxDtk",
+      "img": "img/bleach-beat-o2-3kg-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-beat-o2-3kg-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "산소 표백제",
+        "3kg×6개"
+      ],
+      "band": "mid",
+      "search": "비트 오투 산소 표백제 3kg 6개",
+      "meta": "리뷰 32,081개 · 100g당 약 239원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "비트 오투 산소 표백제, 3kg, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7XYsxDtk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "6843123066",
+      "itemId": "18173357913",
+      "code": "263"
+    },
+    {
+      "id": "draincleaner-homestar-maegicpungpung-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 엘지 막힌곳을 부탁해 매직펑펑, 2L, 3개",
+      "brand": "홈스타",
+      "price": 11160,
+      "priceText": "11,160원",
+      "unitPrice": "100ml당 약 186원",
+      "reviews": 25764,
+      "fit": "막힌 배수구를 뚫어 주는 매직펑펑 2L 3개로, 싱크대·욕실 배관을 정기적으로 관리할 때 좋아요.",
+      "con": "단점: 2L×3개라 보관 부피가 있고 강한 성분이라 장갑·환기가 필요함 · 패스: 1개만 필요하면",
+      "link": "https://link.coupang.com/a/jK7YYyMxgG",
+      "img": "img/draincleaner-homestar-maegicpungpung-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/draincleaner-homestar-maegicpungpung-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "배수구 뚫음",
+        "2L×3개"
+      ],
+      "band": "low",
+      "search": "홈스타 엘지 막힌곳을 부탁해 매직펑펑 2L 3개",
+      "meta": "리뷰 25,764개 · 100ml당 약 186원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "홈스타 엘지 막힌곳을 부탁해 매직펑펑, 2L, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK7YYyMxgG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9146138785",
+      "itemId": "26933602094",
+      "code": "264"
+    },
+    {
+      "id": "oxygenbleach-rainbow-basic-2kg-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "레인보우샵 과탄산소다 베이직, 2kg, 5개",
+      "brand": "레인보우샵",
+      "price": 28800,
+      "priceText": "28,800원",
+      "unitPrice": "100g당 약 288원",
+      "reviews": 119392,
+      "fit": "과탄산소다 2kg 5개로 총 10kg, 빨래 표백과 주방·욕실 세정을 한 번에 쓸 수 있어요.",
+      "con": "단점: 10kg라 무겁고 보관 공간이 크며 뜨거운 물에 녹여야 효과가 좋음 · 패스: 소용량을 찾으면",
+      "link": "https://link.coupang.com/a/jK77H9egTY",
+      "img": "img/oxygenbleach-rainbow-basic-2kg-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/oxygenbleach-rainbow-basic-2kg-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "과탄산소다",
+        "2kg×5개"
+      ],
+      "band": "mid",
+      "search": "레인보우샵 과탄산소다 베이직 2kg 5개",
+      "meta": "리뷰 119,392개 · 100g당 약 288원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "레인보우샵 과탄산소다 베이직, 2kg, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK77H9egTY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6333551452",
+      "itemId": "18039828297",
+      "code": "270"
+    },
+    {
+      "id": "mopcloth-basic-12",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "기본에 물걸레청소포 표준형, 12개",
+      "brand": "기본에",
+      "price": 22700,
+      "priceText": "22,700원",
+      "unitPrice": "표준형 · 12개",
+      "reviews": 12188,
+      "fit": "밀대에 끼워 쓰는 물걸레 청소포 표준형 12팩 묶음으로, 바닥 청소를 오래 하기 좋아요.",
+      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인해야 함 · 패스: 걸레를 빨아 재사용하는 편이면",
+      "link": "https://link.coupang.com/a/jK8czx6OZg",
+      "img": "img/mopcloth-basic-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-basic-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물걸레 청소포",
+        "12개"
+      ],
+      "band": "mid",
+      "search": "기본에 물걸레청소포 표준형 12개",
+      "meta": "리뷰 12,188개 · 표준형 · 12개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "기본에 물걸레청소포 표준형, 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8czx6OZg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "7786189924",
+      "itemId": "22585772898",
+      "code": "274"
+    },
+    {
+      "id": "mopcloth-scotch-doubleaction-20-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p, 4개",
+      "brand": "스카치브라이트",
+      "price": 24930,
+      "priceText": "24,930원",
+      "unitPrice": "20매 × 4개",
+      "reviews": 4780,
+      "fit": "스카치브라이트 더블액션 물걸레 청소포 20매 4팩으로, 먼지와 물기를 한 번에 닦기 좋아요.",
+      "con": "단점: 전용 밀대 규격을 확인해야 하고 20매×4팩이라 보관 부피가 있음 · 패스: 정전기 청소포만 필요하면",
+      "link": "https://link.coupang.com/a/jK8dLvBD9U",
+      "img": "img/mopcloth-scotch-doubleaction-20-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-scotch-doubleaction-20-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "더블액션",
+        "20매×4개"
+      ],
+      "band": "mid",
+      "search": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p 4개",
+      "meta": "리뷰 4,780개 · 20매 × 4개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8dLvBD9U",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "4093960",
+      "itemId": "29197973202",
+      "code": "275"
+    },
+    {
+      "id": "mopcloth-monstergel-refill-24-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "몬스터겔 초강력 마르지 않는 캐치앤락 도톰한 물걸레 청소포 리필 24p, 2개",
+      "brand": "몬스터겔",
+      "price": 20780,
+      "priceText": "20,780원",
+      "unitPrice": "10매당 약 4,329원",
+      "reviews": 2193,
+      "fit": "마르지 않는 캐치앤락 물걸레 청소포 리필 24매 2팩으로, 도톰한 청소포를 원할 때 좋아요.",
+      "con": "단점: 리필만 오므로 전용 밀대가 있어야 하고 10매당 약 4,329원으로 단가가 높은 편 · 패스: 저렴한 청소포를 찾으면",
+      "link": "https://link.coupang.com/a/jK8fmFRdxk",
+      "img": "img/mopcloth-monstergel-refill-24-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-monstergel-refill-24-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물걸레 청소포 리필",
+        "24매×2개"
+      ],
+      "band": "mid",
+      "search": "몬스터겔 초강력 마르지 않는 캐치앤락 도톰한 물걸레 청소포 리필 24p 2개",
+      "meta": "리뷰 2,193개 · 10매당 약 4,329원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "몬스터겔 초강력 마르지 않는 캐치앤락 도톰한 물걸레 청소포 리필 24p, 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8fmFRdxk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9096590598",
+      "itemId": "28577550746",
+      "code": "276"
+    },
+    {
+      "id": "trashbag-aquadun-80l-200",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "아쿠아던 쓰레기봉투 뽑아쓰는 배접형 잘 찢어지지 않는 대용량 분리수거 재활용 비닐봉투, 200개, 80L",
+      "brand": "아쿠아던",
+      "price": 15690,
+      "priceText": "15,690원",
+      "unitPrice": "1매당 약 78원",
+      "reviews": 4240,
+      "fit": "뽑아쓰는 배접형 분리수거 봉투 200매 80L로, 한 장씩 뽑아 쓰기 편해요.",
+      "con": "단점: 80L 대용량이라 작은 쓰레기통엔 크고 200매라 보관 부피가 있음 · 패스: 20~30L 소형 봉투를 찾으면",
+      "link": "https://link.coupang.com/a/jK8gEit9MW",
+      "img": "img/trashbag-aquadun-80l-200.jpg",
+      "imgUrl": "https://harupick.github.io/img/trashbag-aquadun-80l-200.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "80L",
+        "200매"
+      ],
+      "band": "low",
+      "search": "아쿠아던 쓰레기봉투 뽑아쓰는 배접형 80L 200개",
+      "meta": "리뷰 4,240개 · 1매당 약 78원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아쿠아던 쓰레기봉투 뽑아쓰는 배접형 잘 찢어지지 않는 대용량 분리수거 재활용 비닐봉투, 200개, 80L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8gEit9MW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9569126235",
+      "itemId": "28709978661",
+      "code": "277"
+    },
+    {
+      "id": "trashbag-comet-100l-400",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 400개, 100L",
+      "brand": "코멧",
+      "price": 46800,
+      "priceText": "46,800원",
+      "unitPrice": "1매당 약 117원",
+      "reviews": 59584,
+      "fit": "코멧 분리수거 봉투 100L 400매 대용량으로, 분리수거를 자주 하는 집에 오래 쓰기 좋아요.",
+      "con": "단점: 100L 대형·400매라 보관 공간이 크고 작은 쓰레기통엔 남음 · 패스: 소형 봉투를 찾으면",
+      "link": "https://link.coupang.com/a/jK8hJAbCNM",
+      "img": "img/trashbag-comet-100l-400.jpg",
+      "imgUrl": "https://harupick.github.io/img/trashbag-comet-100l-400.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "100L",
+        "400매"
+      ],
+      "band": "mid",
+      "search": "코멧 뽑아쓰는 분리수거 배접 비닐봉투 100L 400개",
+      "meta": "리뷰 59,584개 · 1매당 약 117원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 400개, 100L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8hJAbCNM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8350616562",
+      "itemId": "27240376897",
+      "code": "278"
+    },
+    {
+      "id": "laundrynets-catchchum-12",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "촘촘 튼튼 사각 세탁망 30 x 40cm, 화이트, 12개",
+      "brand": "브랜드 미표기",
+      "price": 11700,
+      "priceText": "11,700원",
+      "unitPrice": "1개당 약 975원",
+      "reviews": 1139,
+      "fit": "30×40cm 사각 세탁망 12개로, 니트·속옷·작은 빨래를 한 번에 넣어 세탁기 보호에 좋아요.",
+      "con": "단점: 12개라 세탁량에 비해 많고 1,100건대 리뷰로 표본이 적음 · 패스: 큰 이불용 세탁망을 찾으면",
+      "link": "https://link.coupang.com/a/jK8iQkNS6C",
+      "img": "img/laundrynets-catchchum-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/laundrynets-catchchum-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "사각 세탁망",
+        "12개"
+      ],
+      "band": "low",
+      "search": "촘촘 튼튼 사각 세탁망 30x40 화이트 12개",
+      "meta": "리뷰 1,139개 · 1개당 약 975원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "촘촘 튼튼 사각 세탁망 30 x 40cm, 화이트, 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8iQkNS6C",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8941028241",
+      "itemId": "28427206733",
+      "code": "279"
+    },
+    {
+      "id": "dryingrack-itemtalk-blanket",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "아이템톡 하이얀 이불 빨래 건조대, 화이트",
+      "brand": "아이템톡",
+      "price": 25860,
+      "priceText": "25,860원",
+      "unitPrice": "화이트 · 1개",
+      "reviews": 2405,
+      "fit": "이불을 넓게 펼쳐 말리는 이불 전용 빨래 건조대라, 겨울 이불·패드 빨래할 때 좋아요.",
+      "con": "단점: 이불용이라 자리를 많이 차지하고 접어도 보관 부피가 있음 · 패스: 작은 접이식 건조대를 찾으면",
+      "link": "https://link.coupang.com/a/jK8jL9nBkG",
+      "img": "img/dryingrack-itemtalk-blanket.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryingrack-itemtalk-blanket.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "이불 건조대",
+        "화이트"
+      ],
+      "band": "mid",
+      "search": "아이템톡 하이얀 이불 빨래 건조대 화이트",
+      "meta": "리뷰 2,405개 · 화이트 · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이템톡 하이얀 이불 빨래 건조대, 화이트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8jL9nBkG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "4962292827",
+      "itemId": "6574874304",
+      "code": "280"
+    },
+    {
+      "id": "moldremover-baekhwa-brush-300",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
+      "brand": "백화상점",
+      "price": 11900,
+      "priceText": "11,900원",
+      "unitPrice": "300g · 1개",
+      "reviews": 7363,
+      "fit": "붓으로 발라 창틀·실리콘 곰팡이에 바르는 젤 타입 곰팡이제거제예요.",
+      "con": "단점: 바른 뒤 방치·헹굼 시간이 필요하고 냄새·환기가 필요함 · 패스: 뿌리는 타입을 찾으면",
+      "link": "https://link.coupang.com/a/jK8lmBgAKG",
+      "img": "img/moldremover-baekhwa-brush-300.jpg",
+      "imgUrl": "https://harupick.github.io/img/moldremover-baekhwa-brush-300.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "붓형 곰팡이제거제",
+        "300g"
+      ],
+      "band": "low",
+      "search": "백화상점 클위너 붓으로 바르는 곰팡이제거제 300g",
+      "meta": "리뷰 7,363개 · 300g · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8lmBgAKG",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9489289015",
+      "itemId": "28260473580",
+      "code": "281"
+    },
+    {
+      "id": "tissue-comet-premium-280-36",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 프리미엄 부드러운 천연펄프 미용티슈, 280매, 36개",
+      "brand": "코멧",
+      "price": 48740,
+      "priceText": "48,740원",
+      "unitPrice": "10매당 약 48원",
+      "reviews": 153775,
+      "fit": "천연펄프 미용티슈 280매 36박스 대용량으로, 거실·방·화장실에 두고 오래 쓰기 좋아요.",
+      "con": "단점: 36박스라 보관 공간을 크게 차지함 · 패스: 각티슈 소량만 필요하면",
+      "link": "https://link.coupang.com/a/jK8mKyBpRY",
+      "img": "img/tissue-comet-premium-280-36.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-comet-premium-280-36.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "천연펄프",
+        "280매×36개"
+      ],
+      "band": "mid",
+      "search": "코멧 프리미엄 부드러운 천연펄프 미용티슈 280매 36개",
+      "meta": "리뷰 153,775개 · 10매당 약 48원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 프리미엄 부드러운 천연펄프 미용티슈, 280매, 36개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8mKyBpRY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "169280601",
+      "itemId": "19013359939",
+      "code": "282"
+    },
+    {
+      "id": "softener-downy-white-tea-lily-1l-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 본품, 1L, 6개",
+      "brand": "다우니",
+      "price": 26900,
+      "priceText": "26,900원",
+      "unitPrice": "100ml당 약 448원",
+      "reviews": 206736,
+      "fit": "화이트티와 릴리 향 다우니 초고농축 섬유유연제 1L 6개로, 빨래 냄새와 향을 오래 유지하기 좋아요.",
+      "con": "단점: 1L×6개라 보관 공간이 필요하고 향이 남는 편이라 향에 민감하면 부담 · 패스: 무향 유연제를 찾으면",
+      "link": "https://link.coupang.com/a/jK8nRR8laK",
+      "img": "img/softener-downy-white-tea-lily-1l-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy-white-tea-lily-1l-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "7일 지속",
+        "1L×6개"
+      ],
+      "band": "mid",
+      "search": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 1L 6개",
+      "meta": "리뷰 206,736개 · 100ml당 약 448원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 본품, 1L, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8nRR8laK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6724191008",
+      "itemId": "339626650",
+      "code": "283"
+    },
+    {
+      "id": "shampoo-headshoulders-cool-menthol-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개",
+      "brand": "헤드앤숄더",
+      "price": 26080,
+      "priceText": "26,080원",
+      "unitPrice": "100ml당 약 1,023원",
+      "reviews": 116093,
+      "fit": "멘솔 쿨링감이 있는 헤드앤숄더 샴푸 850ml 3개로, 두피 냄새·비듬이 신경 쓰일 때 좋아요.",
+      "con": "단점: 850ml×3개라 무겁고 멘솔 쿨링감이 강해 두피가 민감하면 따가울 수 있음 · 패스: 순한 샴푸를 찾으면",
+      "link": "https://link.coupang.com/a/jK8qqu33V6",
+      "img": "img/shampoo-headshoulders-cool-menthol-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/shampoo-headshoulders-cool-menthol-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿨 멘솔",
+        "850ml×3개"
+      ],
+      "band": "mid",
+      "search": "헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸 850ml 3개",
+      "meta": "리뷰 116,093개 · 100ml당 약 1,023원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8qqu33V6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6499998087",
+      "itemId": "3026029035",
+      "code": "284"
+    },
+    {
+      "id": "spotpatch-comet-hydrocolloid-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 하이드로콜로이드 스팟패치 원형, 120개입, 5개",
+      "brand": "코멧",
+      "price": 36050,
+      "priceText": "36,050원",
+      "unitPrice": "1개입당 약 60원",
+      "reviews": 55972,
+      "fit": "하이드로콜로이드 원형 스팟패치 120개입 5팩으로, 트러블 부위에 붙여 진정시키기 좋아요.",
+      "con": "단점: 600개 대용량이라 다 쓰기 전에 접착력이 떨어질 수 있고 1개입당 약 60원이에요 · 패스: 소량 1팩만 필요하면",
+      "link": "https://link.coupang.com/a/jK8u0Q6dgW",
+      "img": "img/spotpatch-comet-hydrocolloid-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/spotpatch-comet-hydrocolloid-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "하이드로콜로이드",
+        "120개입×5개"
+      ],
+      "band": "mid",
+      "search": "코멧 하이드로콜로이드 스팟패치 원형 120개입 5개",
+      "meta": "리뷰 55,972개 · 1개입당 약 60원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 하이드로콜로이드 스팟패치 원형, 120개입, 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8u0Q6dgW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "187542484",
+      "itemId": "19421894184",
+      "code": "285"
+    },
+    {
+      "id": "handsoap-ikekkitae-lemon-18l-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "아이깨끗해 항균 폼 핸드솝 리필 레몬향, 1.8L, 3개",
+      "brand": "아이깨끗해",
+      "price": 25320,
+      "priceText": "25,320원",
+      "unitPrice": "100ml당 약 469원",
+      "reviews": 47412,
+      "fit": "항균 폼 핸드솝 레몬향 리필 1.8L 3개로, 화장실·주방 손 씻기를 오래 쓰기 좋아요.",
+      "con": "단점: 리필용이라 폼 전용 용기가 필요하고 1.8L×3개라 무거움 · 패스: 일반 펌프형 핸드솝을 쓰면",
+      "link": "https://link.coupang.com/a/jK8wXfRlVA",
+      "img": "img/handsoap-ikekkitae-lemon-18l-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/handsoap-ikekkitae-lemon-18l-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "항균 폼핸드솝",
+        "1.8L×3개"
+      ],
+      "band": "mid",
+      "search": "아이깨끗해 항균 폼 핸드솝 리필 레몬향 1.8L 3개",
+      "meta": "리뷰 47,412개 · 100ml당 약 469원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아이깨끗해 항균 폼 핸드솝 리필 레몬향, 1.8L, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8wXfRlVA",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "8242297193",
+      "itemId": "24462665730",
+      "code": "286"
+    },
+    {
+      "id": "gloves-livinglab-latex-m-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "생활공작소 라텍스 고무장갑 일반형, 파스텔블루, 중(M), 6개",
+      "brand": "생활공작소",
+      "price": 12150,
+      "priceText": "12,150원",
+      "unitPrice": "1세트당 약 2,025원",
+      "reviews": 40421,
+      "fit": "생활공작소 라텍스 고무장갑 중(M) 6켤레로, 설거지·청소용 장갑을 자주 갈아 끼우기 좋아요.",
+      "con": "단점: 중(M) 한 사이즈·파스텔블루 한 색이라 손이 큰 편이면 작을 수 있음 · 패스: L·XL 사이즈를 찾으면",
+      "link": "https://link.coupang.com/a/jK8y2puurc",
+      "img": "img/gloves-livinglab-latex-m-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-livinglab-latex-m-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "라텍스 고무장갑",
+        "6개"
+      ],
+      "band": "low",
+      "search": "생활공작소 라텍스 고무장갑 일반형 파스텔블루 중 6개",
+      "meta": "리뷰 40,421개 · 1세트당 약 2,025원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "생활공작소 라텍스 고무장갑 일반형, 파스텔블루, 중(M), 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8y2puurc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "154237225",
+      "itemId": "17550259444",
+      "code": "287"
+    },
+    {
+      "id": "batteries-swissadvance-aaa-45",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스위스어드밴스 알카라인 AAA 건전지 카드형, 5개입, 45개",
+      "brand": "스위스어드밴스",
+      "price": 69000,
+      "priceText": "69,000원",
+      "unitPrice": "1개당 약 307원",
+      "reviews": 33658,
+      "fit": "AAA 알카라인 건전지 카드형 5개입 9장(총 45개)으로, 리모컨·장난감·마우스용 건전지를 대량으로 챙길 때 좋아요.",
+      "con": "단점: 45개라 쓰지 않는 기기도 많으면 오래 남고 1개당 약 307원이에요 · 패스: AA 건전지가 필요하면",
+      "link": "https://link.coupang.com/a/jK8CHxw8wC",
+      "img": "img/batteries-swissadvance-aaa-45.jpg",
+      "imgUrl": "https://harupick.github.io/img/batteries-swissadvance-aaa-45.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "AAA 알카라인",
+        "45개"
+      ],
+      "band": "mid",
+      "search": "스위스어드밴스 알카라인 AAA 건전지 카드형 5개입 45개",
+      "meta": "리뷰 33,658개 · 1개당 약 307원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스위스어드밴스 알카라인 AAA 건전지 카드형, 5개입, 45개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8CHxw8wC",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8116174190",
+      "itemId": "29243386207",
+      "code": "288"
+    },
+    {
+      "id": "batteries-energizer-aa-16x4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "에너자이저 알카라인 파워 AA 건전지, 16개입, 4개",
+      "brand": "에너자이저",
+      "price": 32310,
+      "priceText": "32,310원",
+      "unitPrice": "1개당 약 505원",
+      "reviews": 49362,
+      "fit": "에너자이저 알카라인 파워 AA 건전지 16개입 4팩으로, 무선 마우스·장난감·도어락용으로 넉넉해요.",
+      "con": "단점: 64개라 많아서 쓰지 않으면 방전될 수 있고 1개당 약 505원이에요 · 패스: AAA 건전지를 찾으면",
+      "link": "https://link.coupang.com/a/jK8EV6Ucrk",
+      "img": "img/batteries-energizer-aa-16x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/batteries-energizer-aa-16x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "AA 알카라인",
+        "64개"
+      ],
+      "band": "mid",
+      "search": "에너자이저 알카라인 파워 AA 건전지 16개입 4개",
+      "meta": "리뷰 49,362개 · 1개당 약 505원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "에너자이저 알카라인 파워 AA 건전지, 16개입, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8EV6Ucrk",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7012059398",
+      "itemId": "28196762609",
+      "code": "289"
+    },
+    {
+      "id": "toiletroll-codi-lavender-30-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코디 라벤더 스페셜 3겹 롤화장지, 30m, 30롤, 3개",
+      "brand": "코디",
+      "price": 30800,
+      "priceText": "30,800원",
+      "unitPrice": "10m당 약 114원",
+      "reviews": 218467,
+      "fit": "라벤더 향 3겹 롤화장지 30m 30롤 3팩(총 90롤)으로, 화장지를 오래 사지 않게 넉넉해요.",
+      "con": "단점: 90롤 대용량이라 보관 공간이 크게 필요함 · 패스: 소량 1팩만 필요하면",
+      "link": "https://link.coupang.com/a/jK8FKw0CJw",
+      "img": "img/toiletroll-codi-lavender-30-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/toiletroll-codi-lavender-30-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "3겹 30m",
+        "30롤×3개"
+      ],
+      "band": "mid",
+      "search": "코디 라벤더 스페셜 3겹 롤화장지 30m 30롤 3개",
+      "meta": "리뷰 218,467개 · 10m당 약 114원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코디 라벤더 스페셜 3겹 롤화장지, 30m, 30롤, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8FKw0CJw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7139251151",
+      "itemId": "28155030394",
+      "code": "290"
+    },
+    {
+      "id": "toiletroll-kleenex-ultraclean-27-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "크리넥스 울트라클린 천연펄프 3겹 고급롤화장지, 27m, 30개입, 3개",
+      "brand": "크리넥스",
+      "price": 53810,
+      "priceText": "53,810원",
+      "unitPrice": "10m당 약 221원",
+      "reviews": 105300,
+      "fit": "크리넥스 울트라클린 3겹 고급롤화장지 27m 30롤 3팩으로, 도톰한 화장지를 선호할 때 좋아요.",
+      "con": "단점: 90롤 대용량·5만 원대라 보관 공간과 결제 부담이 있음 · 패스: 소량·저렴한 화장지를 찾으면",
+      "link": "https://link.coupang.com/a/jK8Gvh8Rj2",
+      "img": "img/toiletroll-kleenex-ultraclean-27-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/toiletroll-kleenex-ultraclean-27-3.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "울트라클린",
+        "27m×30롤×3개"
+      ],
+      "band": "mid",
+      "search": "크리넥스 울트라클린 천연펄프 3겹 고급롤화장지 27m 30개입 3개",
+      "meta": "리뷰 105,300개 · 10m당 약 221원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크리넥스 울트라클린 천연펄프 3겹 고급롤화장지, 27m, 30개입, 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8Gvh8Rj2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "34846576",
+      "itemId": "1077011880",
+      "code": "291"
+    },
+    {
+      "id": "tissue-monariza-300-12",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "모나리자 천연펄프 미용티슈, 300매, 12개",
+      "brand": "모나리자",
+      "price": 16970,
+      "priceText": "16,970원",
+      "unitPrice": "10매당 약 47원",
+      "reviews": 49147,
+      "fit": "천연펄프 미용티슈 300매 12박스로, 1만 원대에 거실·방 티슈를 채우기 좋아요.",
+      "con": "단점: 12박스라 보관 공간이 필요하고 300매 대용량이라 한 박스가 오래감 · 패스: 각티슈를 찾으면",
+      "link": "https://link.coupang.com/a/jK8HsZdoFU",
+      "img": "img/tissue-monariza-300-12.jpg",
+      "imgUrl": "https://harupick.github.io/img/tissue-monariza-300-12.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "천연펄프",
+        "300매×12개"
+      ],
+      "band": "low",
+      "search": "모나리자 천연펄프 미용티슈 300매 12개",
+      "meta": "리뷰 49,147개 · 10매당 약 47원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모나리자 천연펄프 미용티슈, 300매, 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8HsZdoFU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8417161713",
+      "itemId": "28853653727",
+      "code": "292"
+    },
+    {
+      "id": "wipes-kleenex-jumbo-70-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "크리넥스 잘닦이는 엠보싱 점보 물티슈 캡형, 70매, 4개",
+      "brand": "크리넥스",
+      "price": 7900,
+      "priceText": "7,900원",
+      "unitPrice": "1매당 약 28원",
+      "reviews": 19867,
+      "fit": "크리넥스 엠보싱 점보 물티슈 캡형 70매 4팩으로, 1매당 약 28원이라 부담이 적어요.",
+      "con": "단점: 4팩 소용량이라 자주 쓰면 금방 떨어짐 · 패스: 10팩 이상 대용량을 찾으면",
+      "link": "https://link.coupang.com/a/jK8JzDwpy0",
+      "img": "img/wipes-kleenex-jumbo-70-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/wipes-kleenex-jumbo-70-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "엠보싱 물티슈",
+        "70매×4개"
+      ],
+      "band": "low",
+      "search": "크리넥스 잘닦이는 엠보싱 점보 물티슈 캡형 70매 4개",
+      "meta": "리뷰 19,867개 · 1매당 약 28원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크리넥스 잘닦이는 엠보싱 점보 물티슈 캡형, 70매, 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8JzDwpy0",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6981806734",
+      "itemId": "17057515218",
+      "code": "293"
+    },
+    {
+      "id": "dehumidifier-mulmeokneunhama-54",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "물먹는하마 옷장용 본품, 300g, 54개",
+      "brand": "물먹는하마",
+      "price": 61900,
+      "priceText": "61,900원",
+      "unitPrice": "1개당 약 1,146원",
+      "reviews": 91610,
+      "fit": "옷장용 제습제 300g 54개 대용량으로, 장마·겨울 결로에 옷장 습기를 잡아 주기 좋아요.",
+      "con": "단점: 54개 대용량이라 보관 공간이 크고 다 쓰면 흡수액 처리·교체가 필요함 · 패스: 옷걸이형·소량을 찾으면",
+      "link": "https://link.coupang.com/a/jK8Klcs5Tg",
+      "img": "img/dehumidifier-mulmeokneunhama-54.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier-mulmeokneunhama-54.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "옷장용 제습제",
+        "300g×54개"
+      ],
+      "band": "mid",
+      "search": "물먹는하마 옷장용 본품 300g 54개",
+      "meta": "리뷰 91,610개 · 1개당 약 1,146원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "물먹는하마 옷장용 본품, 300g, 54개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8Klcs5Tg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "2788452",
+      "itemId": "22226630505",
+      "code": "294"
+    },
+    {
+      "id": "freshener-febreze-refresh-refill-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "페브리즈 섬유탈취제 강력탈취 상쾌한향 리필, 320ml, 6개",
+      "brand": "페브리즈",
+      "price": 22850,
+      "priceText": "22,850원",
+      "unitPrice": "100ml당 약 1,190원",
+      "reviews": 48894,
+      "fit": "페브리즈 강력탈취 상쾌한향 리필 320ml 6개로, 옷·커튼·침구 냄새를 오래 잡기 좋아요.",
+      "con": "단점: 리필용이라 페브리즈 본품 분무기가 있어야 함 · 패스: 본품 스프레이가 필요하면",
+      "link": "https://link.coupang.com/a/jK8K24fDXw",
+      "img": "img/freshener-febreze-refresh-refill-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/freshener-febreze-refresh-refill-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "강력탈취",
+        "320ml×6개"
+      ],
+      "band": "mid",
+      "search": "페브리즈 섬유탈취제 강력탈취 상쾌한향 리필 320ml 6개",
+      "meta": "리뷰 48,894개 · 100ml당 약 1,190원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "페브리즈 섬유탈취제 강력탈취 상쾌한향 리필, 320ml, 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8K24fDXw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8374199262",
+      "itemId": "19675469461",
+      "code": "295"
+    },
+    {
+      "id": "freshener-wdressroom-97-3sets",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품 3p, 110g, 3세트",
+      "brand": "더블유드레스룸",
+      "price": 33200,
+      "priceText": "33,200원",
+      "unitPrice": "10g당 약 1,006원",
+      "reviews": 27585,
+      "fit": "에이프릴코튼 향 퍼퓸 탈취제 110g 3개입 3세트(총 9개)로, 옷장·현관·차 안 탈취에 나눠 두기 좋아요.",
+      "con": "단점: 3세트·9개라 하나면 충분한 공간엔 남고 향이 강한 편 · 패스: 무향 탈취제를 찾으면",
+      "link": "https://link.coupang.com/a/jK8LOqwdIO",
+      "img": "img/freshener-wdressroom-97-3sets.jpg",
+      "imgUrl": "https://harupick.github.io/img/freshener-wdressroom-97-3sets.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "퍼퓸 탈취제",
+        "3세트"
+      ],
+      "band": "mid",
+      "search": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 110g 3세트",
+      "meta": "리뷰 27,585개 · 10g당 약 1,006원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품 3p, 110g, 3세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8LOqwdIO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6098208824",
+      "itemId": "18776156804",
+      "code": "296"
+    },
+    {
+      "id": "dehumidifier-pigeon-smgzero-18",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 습기제로 제습제 본품, 275g, 18개",
+      "brand": "피죤",
+      "price": 13900,
+      "priceText": "13,900원",
+      "unitPrice": "1개당 약 772원",
+      "reviews": 23507,
+      "fit": "피죤 습기제로 제습제 275g 18개로, 옷장·신발장 습기와 냄새를 관리하기 좋아요.",
+      "con": "단점: 18개라 교체 시기가 금방 돌아오고 흡수 후 버리는 처리가 필요함 · 패스: 옷걸이형 제습제를 찾으면",
+      "link": "https://link.coupang.com/a/jK8MvQt42K",
+      "img": "img/dehumidifier-pigeon-smgzero-18.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier-pigeon-smgzero-18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "제습제",
+        "275g×18개"
+      ],
+      "band": "low",
+      "search": "피죤 습기제로 제습제 본품 275g 18개",
+      "meta": "리뷰 23,507개 · 1개당 약 772원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 습기제로 제습제 본품, 275g, 18개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8MvQt42K",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "6364234347",
+      "itemId": "19342276747",
+      "code": "297"
+    },
+    {
+      "id": "dehumidifier-scart-closet-30",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카트 사계절 습기제거제 옷장 쏙 본품 10P, 300g, 30개",
+      "brand": "스카트",
+      "price": 158820,
+      "priceText": "158,820원",
+      "unitPrice": "1개당 약 5,294원",
+      "reviews": 12576,
+      "fit": "스카트 옷장 쏙 제습제 300g 10개입 3묶음(총 30개)으로, 큰 옷장·드레스룸 습기를 잡기 좋아요.",
+      "con": "단점: 30개 대용량·15만 원대라 보관 공간과 결제 부담이 큼 · 패스: 소량·저렴한 제습제를 찾으면",
+      "link": "https://link.coupang.com/a/jK8NqpLKdU",
+      "img": "img/dehumidifier-scart-closet-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/dehumidifier-scart-closet-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "옷장 제습제",
+        "300g×30개"
+      ],
+      "band": "high",
+      "search": "스카트 사계절 습기제거제 옷장 쏙 본품 10P 300g 30개",
+      "meta": "리뷰 12,576개 · 1개당 약 5,294원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카트 사계절 습기제거제 옷장 쏙 본품 10P, 300g, 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8NqpLKdU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7042979309",
+      "itemId": "29352148398",
+      "code": "298"
+    },
+    {
+      "id": "hotpack-happydays-pocket-100",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "해피데이 포켓형 핫팩 100g, 100개",
+      "brand": "해피데이",
+      "price": 33860,
+      "priceText": "33,860원",
+      "unitPrice": "1개당 약 339원",
+      "reviews": 89391,
+      "fit": "100g 포켓형 핫팩 100개 대용량으로, 겨울 출근·야외활동에 주머니에 하나씩 넣기 좋아요.",
+      "con": "단점: 100개 대용량이라 보관 공간이 있고 한 번 개봉하면 계속 발열함 · 패스: 소량·붙이는 핫팩을 찾으면",
+      "link": "https://link.coupang.com/a/jK8ObnqnkW",
+      "img": "img/hotpack-happydays-pocket-100.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-happydays-pocket-100.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "포켓형 핫팩",
+        "100g×100개"
+      ],
+      "band": "mid",
+      "search": "해피데이 포켓형 핫팩 100g 100개",
+      "meta": "리뷰 89,391개 · 1개당 약 339원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "해피데이 포켓형 핫팩 100g, 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8ObnqnkW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "productId": "9032104227",
+      "itemId": "22585756709",
+      "code": "299"
+    },
+    {
+      "id": "hotpack-haruon-sticker-18",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "하루온 붙이는 핫팩 50g 10개입, 18개",
+      "brand": "하루온",
+      "price": 60180,
+      "priceText": "60,180원",
+      "unitPrice": "1팩(10매)당 약 3,343원 · 1매당 약 334원",
+      "reviews": 54336,
+      "fit": "하루온 붙이는 핫팩 50g 10개입 18묶음(총 180개)으로, 옷 안쪽에 붙여 오래 쓰기 좋아요.",
+      "con": "단점: 180개 대용량이라 보관 공간이 크고 붙이는 타입이라 옷감 손상에 주의해야 함 · 패스: 포켓형 핫팩을 찾으면",
+      "link": "https://link.coupang.com/a/jK8OR2vjky",
+      "img": "img/hotpack-haruon-sticker-18.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-haruon-sticker-18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "붙이는 핫팩",
+        "10개입×18개"
+      ],
+      "band": "mid",
+      "search": "하루온 붙이는 핫팩 50g 10개입 18개",
+      "meta": "리뷰 54,336개 · 1팩(10매)당 약 3,343원 · 1매당 약 334원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "하루온 붙이는 핫팩 50g 10개입, 18개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8OR2vjky",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8391768862",
+      "itemId": "29305362660",
+      "code": "300"
+    },
+    {
+      "id": "hotpack-livingsgongshik-foot-30",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
+      "brand": "리빙공식",
+      "price": 9800,
+      "priceText": "9,800원",
+      "unitPrice": "1개당 약 163원",
+      "reviews": 20970,
+      "fit": "신발 안에 붙이는 발난로 핫팩 2p 30세트로, 발이 시린 겨울 야외활동에 좋아요.",
+      "con": "단점: 2p×30세트라 많고 신발 안쪽에 붙이는 방식이라 착용감·크기를 확인해야 함 · 패스: 손난로 핫팩을 찾으면",
+      "link": "https://link.coupang.com/a/jK8PAhWpt6",
+      "img": "img/hotpack-livingsgongshik-foot-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/hotpack-livingsgongshik-foot-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "발난로 핫팩",
+        "2p×30개"
+      ],
+      "band": "low",
+      "search": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p 30개",
+      "meta": "리뷰 20,970개 · 1개당 약 163원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jK8PAhWpt6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7072250210",
+      "itemId": "13509053500",
+      "code": "301"
+    },
+    {
+      "id": "vacuum-catchwell-cxpron",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "캐치웰 CX PRO 매직타워 N 무선청소기, 알리숨 화이트, CX PRO N",
+      "brand": "캐치웰",
+      "price": 269000,
+      "priceText": "269,000원",
+      "unitPrice": "CX PRO N · 화이트",
+      "reviews": 2187,
+      "fit": "원룸 바닥과 매트를 배터리로 가볍게 훑는 캐치웰 CX PRO 무선청소기예요.",
+      "con": "단점: 269,000원으로 가격대가 높고 먼지통 비움이 잦음 · 패스: 저가 핸디청소기를 원하면",
+      "link": "https://link.coupang.com/a/jLdpnATo9Q",
+      "img": "img/vacuum-catchwell-cxpron.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-catchwell-cxpron.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선청소기",
+        "캐치웰",
+        "CX PRO"
+      ],
+      "band": "high",
+      "search": "캐치웰 CX PRO 매직타워 N 무선청소기 알리숨 화이트",
+      "meta": "리뷰 2,187개 · CX PRO N · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "캐치웰 CX PRO 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdpnATo9Q",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8692762432",
+      "itemId": "25238653433",
+      "code": "530"
+    },
+    {
+      "id": "vacuum-chaison-platinum9",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상",
+      "brand": "차이슨",
+      "price": 143000,
+      "priceText": "143,000원",
+      "unitPrice": "플래티넘 S9 · BLDC",
+      "reviews": 1512,
+      "fit": "BLDC 모터로 흡입력을 잡은 차이슨 플래티넘 S9 무선청소기예요.",
+      "con": "단점: 143,000원대라 저가 핸디형보다 부담 · 패스: 3만원대 핸디청소기를 원하면",
+      "link": "https://link.coupang.com/a/jLdqaIUTYa",
+      "img": "img/vacuum-chaison-platinum9.jpg",
+      "imgUrl": "https://harupick.github.io/img/vacuum-chaison-platinum9.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "무선청소기",
+        "차이슨",
+        "BLDC"
+      ],
+      "band": "high",
+      "search": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC",
+      "meta": "리뷰 1,512개 · 플래티넘 S9 · BLDC · 로켓배송 · 12/25 기준",
+      "imgAlt": "차이슨 플래티넘 S9 무선청소기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdqaIUTYa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "noise"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7959752386",
+      "itemId": "22004400986",
+      "code": "531"
+    },
+    {
+      "id": "kitchentowel-kodi-ukp-6x20",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코디 기름먹는 UKP 천연펄프 키친타올, 6롤, 20개",
+      "brand": "코디",
+      "price": 92280,
+      "priceText": "92,280원",
+      "unitPrice": "6롤×20 · 10매당 7,690원",
+      "reviews": 44616,
+      "fit": "기름 흡수가 좋은 천연펄프 키친타올을 6롤 20팩으로 쟁여 두는 코디 구성이에요.",
+      "con": "단점: 120롤 대용량이라 보관 공간이 큼 · 패스: 4~6롤만 필요하면",
+      "link": "https://link.coupang.com/a/jLdzlhSZtQ",
+      "img": "img/kitchentowel-kodi-ukp-6x20.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-kodi-ukp-6x20.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타올",
+        "코디",
+        "6롤×20"
+      ],
+      "band": "high",
+      "search": "코디 기름먹는 UKP 천연펄프 키친타올 6롤 20개",
+      "meta": "리뷰 44,616개 · 6롤×20 · 10매당 7,690원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코디 기름먹는 키친타올 6롤 20팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdzlhSZtQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1055968",
+      "itemId": "29192630177",
+      "code": "538"
+    },
+    {
+      "id": "vinylbag-cleanlab-400x18",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "크린랩 크린백 25cm x 35cm, 중(M), 400개입, 18개",
+      "brand": "크린랩",
+      "price": 152050,
+      "priceText": "152,050원",
+      "unitPrice": "400매×18 · 1매당 21원",
+      "reviews": 78523,
+      "fit": "주방과 쓰레기통에 두루 쓰는 크린랩 크린백 25×35 중형을 400매 18팩으로 쟁여 둬요.",
+      "con": "단점: 7,200매 대용량이라 보관 상자가 필요 · 패스: 100매 소량을 원하면",
+      "link": "https://link.coupang.com/a/jLdz5Cop9o",
+      "img": "img/vinylbag-cleanlab-400x18.jpg",
+      "imgUrl": "https://harupick.github.io/img/vinylbag-cleanlab-400x18.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "크린백",
+        "위생백",
+        "400매×18"
+      ],
+      "band": "high",
+      "search": "크린랩 크린백 25cm x 35cm 중 400개입 18개",
+      "meta": "리뷰 78,523개 · 400매×18 · 1매당 21원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크린랩 크린백 400매 18팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdz5Cop9o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8582731394",
+      "itemId": "29320746535",
+      "code": "539"
+    },
+    {
+      "id": "zipperbag-ezn-mini-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "EZn이지엔 베이직 싱글지퍼백, 미니(XS), 240개입, 5개",
+      "brand": "EZn",
+      "price": 39100,
+      "priceText": "39,100원",
+      "unitPrice": "240매×5 · 1매당 33원",
+      "reviews": 3247,
+      "fit": "소량 반찬과 간식을 나눠 담는 이지엔 베이직 싱글 지퍼백 미니를 240매 5팩으로 담았어요.",
+      "con": "단점: 미니 사이즈라 큰 식재료는 못 담음 · 패스: 대형 지퍼백을 원하면",
+      "link": "https://link.coupang.com/a/jLdARVBIGa",
+      "img": "img/zipperbag-ezn-mini-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/zipperbag-ezn-mini-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "지퍼백",
+        "미니",
+        "240매×5"
+      ],
+      "band": "mid",
+      "search": "EZn 이지엔 베이직 싱글지퍼백 미니 240개입 5개",
+      "meta": "리뷰 3,247개 · 240매×5 · 1매당 33원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "EZn 이지엔 싱글 지퍼백 미니 240매 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLdARVBIGa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8561117490",
+      "itemId": "25938046573",
+      "code": "540"
+    },
+    {
+      "id": "kitchentowel-comet-140-24x5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 키친 천연펄프 키친타올 롤형 140매 3겹, 24롤, 5개",
+      "brand": "코멧",
+      "price": 69420,
+      "priceText": "69,420원",
+      "unitPrice": "24롤×5 · 1m당 19원",
+      "reviews": 6026,
+      "fit": "기름을 닦고 싱크대 물기를 잡는 코멧 키친 천연펄프 3겹 키친타올을 24롤 5팩으로 쟁여 둬요.",
+      "con": "단점: 120롤 대용량이라 보관 공간이 큼 · 패스: 4~8롤만 필요하면",
+      "link": "https://link.coupang.com/a/jLgOJeotEa",
+      "img": "img/kitchentowel-comet-140-24x5.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-comet-140-24x5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타올",
+        "코멧",
+        "24롤×5"
+      ],
+      "band": "high",
+      "search": "코멧 키친 천연펄프 키친타올 140매 24롤 5개",
+      "meta": "리뷰 6,026개 · 24롤×5 · 1m당 19원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "코멧 키친 키친타올 24롤 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgOJeotEa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "188121234",
+      "itemId": "19013360097",
+      "code": "720"
+    },
+    {
+      "id": "gloves-gibone-clean-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "기본에 울트라엠보 위생 크린장갑, 100개입, 5개",
+      "brand": "기본에",
+      "price": 11760,
+      "priceText": "11,760원",
+      "unitPrice": "100매×5 · 1매당 24원",
+      "reviews": 1620,
+      "fit": "설거지와 청소에 끼고 버리는 기본에 울트라엠보 위생 크린장갑을 100매 5개로 담았어요.",
+      "con": "단점: 일회용이라 자주 쓰면 금방 떨어짐 · 패스: 고무장갑 재사용을 원하면",
+      "link": "https://link.coupang.com/a/jLgPIAcmzY",
+      "img": "img/gloves-gibone-clean-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/gloves-gibone-clean-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "위생장갑",
+        "기본에",
+        "100매×5"
+      ],
+      "band": "low",
+      "search": "기본에 울트라엠보 위생 크린장갑 100개입 5개",
+      "meta": "리뷰 1,620개 · 100매×5 · 1매당 24원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "기본에 울트라엠보 위생 크린장갑 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgPIAcmzY",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5385779802",
+      "itemId": "20459911127",
+      "code": "721"
+    },
+    {
+      "id": "straw-slidestraw-reusable-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "슬라이드스트로우 재사용 빨대 롱버전 믹스, 4개, 6세트",
+      "brand": "슬라이드스트로우",
+      "price": 29430,
+      "priceText": "29,430원",
+      "unitPrice": "4개×6세트 · 1개입당 1,226원",
+      "reviews": 2752,
+      "fit": "텀블러에 넣어 다시 쓰는 슬라이드스트로우 롱버전 재사용 빨대를 6세트로 담았어요.",
+      "con": "단점: 세척 솔이 따로 없으면 관리가 번거로움 · 패스: 일회용 빨대를 원하면",
+      "link": "https://link.coupang.com/a/jLgQr8obEi",
+      "img": "img/straw-slidestraw-reusable-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/straw-slidestraw-reusable-6.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨대",
+        "슬라이드스트로우",
+        "재사용"
+      ],
+      "band": "mid",
+      "search": "슬라이드스트로우 재사용 빨대 롱버전 믹스 6세트",
+      "meta": "리뷰 2,752개 · 4개×6세트 · 1개입당 1,226원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "슬라이드스트로우 재사용 빨대 6세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgQr8obEi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "productId": "7434940305",
+      "itemId": "29515423361",
+      "code": "722"
+    },
+    {
+      "id": "kitchentowel-kleenex-master-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "크리넥스 더 마스터 키친타월, 3롤, 5개",
+      "brand": "크리넥스",
+      "price": 38500,
+      "priceText": "38,500원",
+      "unitPrice": "3롤×5 · 1m당 81원",
+      "reviews": 1971,
+      "fit": "주방에서 흡수력과 도톰함을 챙기는 크리넥스 더 마스터 키친타월 3롤을 5팩으로 담았어요.",
+      "con": "단점: 15롤 대용량이라 보관 공간이 필요 · 패스: 3롤만 필요하면",
+      "link": "https://link.coupang.com/a/jLgRcKIRcO",
+      "img": "img/kitchentowel-kleenex-master-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-kleenex-master-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타월",
+        "크리넥스",
+        "3롤×5"
+      ],
+      "band": "mid",
+      "search": "크리넥스 더 마스터 키친타월 3롤 5개",
+      "meta": "리뷰 1,971개 · 3롤×5 · 1m당 81원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "크리넥스 더 마스터 키친타월 3롤 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLgRcKIRcO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "9349522627",
+      "itemId": "28018514463",
+      "code": "723"
+    },
+    {
+      "id": "wrap-glad-magic-43m-24",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "글래드 매직랩, 43.4m, 24개",
+      "brand": "글래드",
+      "price": 184170,
+      "priceText": "184,170원",
+      "unitPrice": "43.4m × 24개 · 1m당 177원",
+      "reviews": 39633,
+      "fit": "주방에서 매일 쓰는 글래드 매직랩 43.4m 24개 한 박스예요.",
+      "con": "단점: 24개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLizKxo7Ai",
+      "img": "img/wrap-glad-magic-43m-24.jpg",
+      "imgUrl": "https://harupick.github.io/img/wrap-glad-magic-43m-24.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "랩",
+        "글래드",
+        "매직랩",
+        "24개"
+      ],
+      "band": "high",
+      "search": "글래드 매직랩 43.4m 24개",
+      "meta": "리뷰 39,633개 · 43.4m × 24개 · 1m당 177원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "글래드 매직랩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLizKxo7Ai",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7281521260",
+      "itemId": "29395599045",
+      "code": "814"
+    },
+    {
+      "id": "kitchentowel-monariza-natureblanc-96",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "모나리자 네이처블랑 에어볼 키친타올, 150매, 96개",
+      "brand": "모나리자",
+      "price": 76320,
+      "priceText": "76,320원",
+      "unitPrice": "150매 × 96개 · 10매당 53원",
+      "reviews": 11871,
+      "fit": "흡수력 좋은 에어볼 키친타올을 대용량으로 챙기는 모나리자 네이처블랑 150매 96개 한 박스예요.",
+      "con": "단점: 96개 대량이라 보관 공간이 꽤 필요함 · 패스: 10~20개만 필요하면",
+      "link": "https://link.coupang.com/a/jLiAwQfFjE",
+      "img": "img/kitchentowel-monariza-natureblanc-96.jpg",
+      "imgUrl": "https://harupick.github.io/img/kitchentowel-monariza-natureblanc-96.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "키친타올",
+        "모나리자",
+        "네이처블랑",
+        "96개"
+      ],
+      "band": "high",
+      "search": "모나리자 네이처블랑 에어볼 키친타올 150매 96개",
+      "meta": "리뷰 11,871개 · 150매 × 96개 · 10매당 53원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "모나리자 네이처블랑 키친타올",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiAwQfFjE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5057820147",
+      "itemId": "29305192891",
+      "code": "815"
+    },
+    {
+      "id": "foil-sama-ecook-30m-30",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "삼아삭스호일 e 쿠킹호일, 30m, 30개",
+      "brand": "삼아삭스호일",
+      "price": 125050,
+      "priceText": "125,050원",
+      "unitPrice": "30m × 30개 · 1m당 139원",
+      "reviews": 9697,
+      "fit": "에어프라이어·오븐 요리에 두루 쓰는 삼아삭스호일 e 쿠킹호일 30m 30개 묶음이에요.",
+      "con": "단점: 30개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "link": "https://link.coupang.com/a/jLiBhSl2dM",
+      "img": "img/foil-sama-ecook-30m-30.jpg",
+      "imgUrl": "https://harupick.github.io/img/foil-sama-ecook-30m-30.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "쿠킹호일",
+        "삼아",
+        "30m×30"
+      ],
+      "band": "high",
+      "search": "삼아삭스호일 e 쿠킹호일 30m 30개",
+      "meta": "리뷰 9,697개 · 30m × 30개 · 1m당 139원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "삼아삭스호일 쿠킹호일",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiBhSl2dM",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7463423701",
+      "itemId": "25385479743",
+      "code": "816"
+    },
+    {
+      "id": "plate-lottecharm-eco-18-100-10",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm, 100개, 10개입",
+      "brand": "롯데이라이프",
+      "price": 59850,
+      "priceText": "59,850원",
+      "unitPrice": "18cm × 100개 × 10개입 · 1개입당 60원",
+      "reviews": 5135,
+      "fit": "손님·파티 음식을 한 번에 담는 롯데이라이프 착한 위생접시 18cm 100개 10개입이에요.",
+      "con": "단점: 1,000매 대량이라 보관 공간이 필요함 · 패스: 100매만 필요하면",
+      "link": "https://link.coupang.com/a/jLiB4qIFOK",
+      "img": "img/plate-lottecharm-eco-18-100-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/plate-lottecharm-eco-18-100-10.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "위생접시",
+        "롯데이라이프",
+        "18cm",
+        "1000매"
+      ],
+      "band": "mid",
+      "search": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm 100개 10개입",
+      "meta": "리뷰 5,135개 · 18cm × 100개 × 10개입 · 1개입당 60원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "롯데이라이프 위생접시",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLiB4qIFOK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8462767323",
+      "itemId": "29304626204",
+      "code": "817"
+    },
+    {
+      "id": "dishsoap-pongpong-29l-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "퐁퐁 주방세제, 2.9L, 4개",
+      "brand": "퐁퐁",
+      "price": 27970,
+      "priceText": "27,970원",
+      "unitPrice": "2.9L×4 · 100ml당 241원",
+      "reviews": 7338,
+      "fit": "설거지할 때 기름기를 씻어 내는 퐁퐁 주방세제 2.9L를 4개로 담은 대용량 구성이에요.",
+      "con": "단점: 4병 대용량이라 보관 공간을 차지함 · 패스: 한 병만 필요하면",
+      "link": "https://link.coupang.com/a/jLjp0mfeJE",
+      "img": "img/dishsoap-pongpong-29l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-pongpong-29l-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방세제",
+        "퐁퐁",
+        "2.9L×4"
+      ],
+      "band": "mid",
+      "search": "퐁퐁 주방세제 2.9L 4개",
+      "meta": "리뷰 7,338개 · 2.9L×4 · 100ml당 241원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "퐁퐁 주방세제 2.9L 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjp0mfeJE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "5274657185",
+      "itemId": "1069410675",
+      "code": "847"
+    },
+    {
+      "id": "dishsoap-soonsaem-baking-soda-14l-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 2개",
+      "brand": "순샘",
+      "price": 6120,
+      "priceText": "6,120원",
+      "unitPrice": "1.4L×2 · 100ml당 219원",
+      "reviews": 36467,
+      "fit": "베이킹소다에 피톤치드향을 더한 순샘 주방세제 리필 1.4L를 2개로 담은 구성이에요.",
+      "con": "단점: 리필형이라 기존 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jLjqVdtqA8",
+      "img": "img/dishsoap-soonsaem-baking-soda-14l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-soonsaem-baking-soda-14l-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방세제",
+        "순샘",
+        "1.4L×2"
+      ],
+      "band": "low",
+      "search": "순샘 베이킹소다 피톤치드향 주방세제 리필 1.4L 2개",
+      "meta": "리뷰 36,467개 · 1.4L×2 · 100ml당 219원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "순샘 베이킹소다 주방세제 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjqVdtqA8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "59120556",
+      "itemId": "18039384093",
+      "code": "848"
+    },
+    {
+      "id": "dishsoap-chamgreen-pomegranate-860x2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "참그린 석류식초 설거지 주방세제 리필, 860ml, 2개",
+      "brand": "참그린",
+      "price": 6110,
+      "priceText": "6,110원",
+      "unitPrice": "860ml×2 · 100ml당 355원",
+      "reviews": 19099,
+      "fit": "석류식초를 넣어 냄새를 잡는 참그린 설거지 주방세제 리필 860ml를 2개로 담은 구성이에요.",
+      "con": "단점: 860ml라 자주 리필해야 함 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jLjrIU3WkS",
+      "img": "img/dishsoap-chamgreen-pomegranate-860x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-chamgreen-pomegranate-860x2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "주방세제",
+        "참그린",
+        "860ml×2"
+      ],
+      "band": "low",
+      "search": "참그린 석류식초 설거지 주방세제 리필 860ml 2개",
+      "meta": "리뷰 19,099개 · 860ml×2 · 100ml당 355원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "참그린 석류식초 주방세제 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjrIU3WkS",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8008625285",
+      "itemId": "6933768",
+      "code": "849"
+    },
+    {
+      "id": "bleach-yuhanrox-original-15kg",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "유한락스 오리지날, 15kg, 1개",
+      "brand": "유한락스",
+      "price": 16830,
+      "priceText": "16,830원",
+      "unitPrice": "15kg · 1개",
+      "reviews": 10295,
+      "fit": "대용량 15kg 한 통으로 오래 쓰는 유한락스 오리지날이에요.",
+      "con": "단점: 15kg 통이라 옮기고 보관하기 부담 · 패스: 작은 용량을 원하면",
+      "link": "https://link.coupang.com/a/jLjsBqKKXs",
+      "img": "img/bleach-yuhanrox-original-15kg.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-yuhanrox-original-15kg.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "락스",
+        "유한락스",
+        "15kg"
+      ],
+      "band": "low",
+      "search": "유한락스 오리지날 15kg 1개",
+      "meta": "리뷰 10,295개 · 15kg · 1개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "유한락스 오리지날 15kg",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjsBqKKXs",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space",
+        "clean"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "productId": "14545700",
+      "itemId": "18341416308",
+      "code": "850"
+    },
+    {
+      "id": "toiletbrush-inathome-wall-gray-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "인앳홈 벽부착 변기 청소솔, 그레이, 2개",
+      "brand": "인앳홈",
+      "price": 8760,
+      "priceText": "8,760원",
+      "unitPrice": "그레이 · 2개",
+      "reviews": 10394,
+      "fit": "변기 옆 벽에 붙여 두고 쓰는 인앳홈 벽부착 변기 청소솔 그레이 2개 구성이에요.",
+      "con": "단점: 벽면이 매끈해야 잘 붙음 · 패스: 바닥형 청소솔을 원하면",
+      "link": "https://link.coupang.com/a/jLjtxOpwQu",
+      "img": "img/toiletbrush-inathome-wall-gray-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/toiletbrush-inathome-wall-gray-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "변기청소솔",
+        "인앳홈",
+        "2개"
+      ],
+      "band": "low",
+      "search": "인앳홈 벽부착 변기 청소솔 그레이 2개",
+      "meta": "리뷰 10,394개 · 그레이 · 2개 · 로켓배송 · 12/25 기준",
+      "imgAlt": "인앳홈 벽부착 변기 청소솔 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjtxOpwQu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6939933269",
+      "itemId": "14675656887",
+      "code": "851"
+    },
+    {
+      "id": "mopcloth-3m-doubleaction-20p-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 올뉴 더블액션 물걸레 청소포 표준형 20p, 5개",
+      "brand": "스카치브라이트",
+      "price": 36220,
+      "priceText": "36,220원",
+      "unitPrice": "20p×5 · 10매당 3,622원",
+      "reviews": 4818,
+      "fit": "물걸레 청소기에 끼워 쓰는 스카치브라이트 더블액션 물걸레 청소포 20p 표준형을 5개로 담은 구성이에요.",
+      "con": "단점: 20p 5팩이라 리필 주기가 짧음 · 패스: 극세사 패드를 원하면",
+      "link": "https://link.coupang.com/a/jLjuC9jJXo",
+      "img": "img/mopcloth-3m-doubleaction-20p-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/mopcloth-3m-doubleaction-20p-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "물걸레청소포",
+        "스카치브라이트",
+        "20p×5"
+      ],
+      "band": "mid",
+      "search": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p 5개",
+      "meta": "리뷰 4,818개 · 20p×5 · 10매당 3,622원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스카치브라이트 더블액션 물걸레 청소포 5팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjuC9jJXo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6073914969",
+      "itemId": "29200028918",
+      "code": "852"
+    },
+    {
+      "id": "dryrack-hanssem-yangnalkae",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "한샘 양날개 프레쉬 건조대, 크림화이트 + 라이트그레이",
+      "brand": "한샘",
+      "price": 36360,
+      "priceText": "36,360원",
+      "unitPrice": "크림화이트 + 라이트그레이",
+      "reviews": 4524,
+      "fit": "양쪽 날개를 펼쳐 빨래를 널 수 있는 한샘 양날개 프레쉬 건조대예요.",
+      "con": "단점: 펼치면 자리를 꽤 차지함 · 패스: 접이식 소형 건조대를 원하면",
+      "link": "https://link.coupang.com/a/jLjvrdUrQW",
+      "img": "img/dryrack-hanssem-yangnalkae.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryrack-hanssem-yangnalkae.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨래건조대",
+        "한샘",
+        "양날개"
+      ],
+      "band": "mid",
+      "search": "한샘 양날개 프레쉬 건조대",
+      "meta": "리뷰 4,524개 · 크림화이트 + 라이트그레이 · 로켓배송 · 12/25 기준",
+      "imgAlt": "한샘 양날개 프레쉬 건조대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjvrdUrQW",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7144288957",
+      "itemId": "17946999754",
+      "code": "853"
+    },
+    {
+      "id": "cleantissue-yuhanclorox-fresh-75x4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "유한클로락스 청소세정티슈 프레시 센트 75매, 4개",
+      "brand": "유한클로락스",
+      "price": 25270,
+      "priceText": "25,270원",
+      "unitPrice": "75매×4 · 10매당 842원",
+      "reviews": 2852,
+      "fit": "욕실과 주방을 닦아내는 유한클로락스 청소세정티슈 프레시 센트 75매를 4개로 담은 구성이에요.",
+      "con": "단점: 시트형이라 넓은 면적엔 여러 장이 필요 · 패스: 물걸레포를 원하면",
+      "link": "https://link.coupang.com/a/jLjweUby68",
+      "img": "img/cleantissue-yuhanclorox-fresh-75x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleantissue-yuhanclorox-fresh-75x4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "청소티슈",
+        "유한클로락스",
+        "75매×4"
+      ],
+      "band": "mid",
+      "search": "유한클로락스 청소세정티슈 프레시 센트 75매 4개",
+      "meta": "리뷰 2,852개 · 75매×4 · 10매당 842원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "유한클로락스 청소세정티슈 4팩",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjweUby68",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "6659189157",
+      "itemId": "28708662519",
+      "code": "854"
+    },
+    {
+      "id": "dryrack-panmulsan-stainless-foldable",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "팬물산 스텐 접이식 빨래건조대, 화이트",
+      "brand": "팬물산",
+      "price": 12590,
+      "priceText": "12,590원",
+      "unitPrice": "스텐 · 화이트",
+      "reviews": 3304,
+      "fit": "안 쓸 때 접어 두는 스테인리스 접이식 빨래건조대 팬물산 화이트예요.",
+      "con": "단점: 접이식이라 펼칠 때 높이가 낮음 · 패스: 대형 건조대를 원하면",
+      "link": "https://link.coupang.com/a/jLjwZuhuqO",
+      "img": "img/dryrack-panmulsan-stainless-foldable.jpg",
+      "imgUrl": "https://harupick.github.io/img/dryrack-panmulsan-stainless-foldable.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "빨래건조대",
+        "팬물산",
+        "접이식"
+      ],
+      "band": "low",
+      "search": "팬물산 스텐 접이식 빨래건조대 화이트",
+      "meta": "리뷰 3,304개 · 스텐 · 화이트 · 로켓배송 · 12/25 기준",
+      "imgAlt": "팬물산 스텐 접이식 빨래건조대",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjwZuhuqO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "camping"
+      ],
+      "productId": "7742165254",
+      "itemId": "20832569871",
+      "code": "855"
+    },
+    {
+      "id": "mop-rubbermaid-reveal-spray-set",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "러버메이드 리빌 스프레이맙 밀대청소기 + 청소물통 + 극세사패드 3p, 3세트",
+      "brand": "러버메이드",
+      "price": 109440,
+      "priceText": "109,440원",
+      "unitPrice": "3세트 · 1개당 36,480원",
+      "reviews": 3436,
+      "fit": "물통에 물을 담아 뿌리며 닦는 러버메이드 리빌 스프레이맙 밀대청소기와 극세사패드 3p 3세트예요.",
+      "con": "단점: 3세트라 한 세트만 필요하면 남음 · 패스: 한 세트만 원하면",
+      "link": "https://link.coupang.com/a/jLjxPnKHN6",
+      "img": "img/mop-rubbermaid-reveal-spray-set.jpg",
+      "imgUrl": "https://harupick.github.io/img/mop-rubbermaid-reveal-spray-set.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "밀대청소기",
+        "러버메이드",
+        "3세트"
+      ],
+      "band": "high",
+      "search": "러버메이드 리빌 스프레이맙 밀대청소기 세트",
+      "meta": "리뷰 3,436개 · 3세트 · 1개당 36,480원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "러버메이드 리빌 스프레이맙 밀대청소기 세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjxPnKHN6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "21614346",
+      "itemId": "29194736557",
+      "code": "856"
+    },
+    {
+      "id": "softener-downy-indoor-freshclean-5",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1L, 5개",
+      "brand": "다우니",
+      "price": 28370,
+      "priceText": "28,370원",
+      "unitPrice": "1L×5 · 100ml당 567원",
+      "reviews": 259377,
+      "fit": "실내에서 말려도 냄새가 덜 나게 돕는 다우니 실내건조 초고농축 섬유유연제 프레시 클린 1L 5개 구성이에요.",
+      "con": "단점: 5통 대용량이라 보관 공간이 필요 · 패스: 한 통만 사려면",
+      "link": "https://link.coupang.com/a/jLjyAwRTiu",
+      "img": "img/softener-downy-indoor-freshclean-5.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy-indoor-freshclean-5.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "다우니",
+        "1L×5"
+      ],
+      "band": "mid",
+      "search": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 1L 5개",
+      "meta": "리뷰 259,377개 · 1L×5 · 100ml당 567원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "다우니 실내건조 섬유유연제 1L 5개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjyAwRTiu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "8938973449",
+      "itemId": "15502979975",
+      "code": "857"
+    },
+    {
+      "id": "softener-pigeon-indoor-mysticrain-refill-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필, 2.3L, 2개",
+      "brand": "피죤",
+      "price": 15300,
+      "priceText": "15,300원",
+      "unitPrice": "2.3L×2 · 100ml당 333원",
+      "reviews": 31561,
+      "fit": "실내에서 말려도 냄새를 잡아 주는 피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필 2.3L 두 개 구성이에요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jLjzoDJ87o",
+      "img": "img/softener-pigeon-indoor-mysticrain-refill-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-indoor-mysticrain-refill-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "피죤",
+        "2.3L×2"
+      ],
+      "band": "low",
+      "search": "피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필 2.3L 2개",
+      "meta": "리뷰 31,561개 · 2.3L×2 · 100ml당 333원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 실내건조 시그니처 섬유유연제 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjzoDJ87o",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7614328459",
+      "itemId": "23009438848",
+      "code": "858"
+    },
+    {
+      "id": "woolwash-woolshampoo-original-3l-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "울샴푸 오리지널 본품, 3L, 2개",
+      "brand": "울샴푸",
+      "price": 16210,
+      "priceText": "16,210원",
+      "unitPrice": "3L×2 · 100ml당 270원",
+      "reviews": 114969,
+      "fit": "울·니트처럼 물빨래가 조심스러운 옷을 위한 울샴푸 오리지널 본품 3L를 2개로 담은 구성이에요.",
+      "con": "단점: 2통이라 보관 공간이 필요 · 패스: 한 통만 필요하면",
+      "link": "https://link.coupang.com/a/jLjz7HZryu",
+      "img": "img/woolwash-woolshampoo-original-3l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/woolwash-woolshampoo-original-3l-2.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "울샴푸",
+        "세탁세제",
+        "3L×2"
+      ],
+      "band": "low",
+      "search": "울샴푸 오리지널 본품 3L 2개",
+      "meta": "리뷰 114,969개 · 3L×2 · 100ml당 270원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "울샴푸 오리지널 본품 3L 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjz7HZryu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7199000913",
+      "itemId": "8735591855",
+      "code": "859"
+    },
+    {
+      "id": "softener-pigeon-regular-yellowmimosa-refill-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 레귤러 섬유유연제 옐로미모사 리필, 2.3L, 4개",
+      "brand": "피죤",
+      "price": 13020,
+      "priceText": "13,020원",
+      "unitPrice": "2.3L×4 · 100ml당 142원",
+      "reviews": 95178,
+      "fit": "옐로미모사 향의 피죤 레귤러 섬유유연제를 2.3L 리필 네 개로 담아 오래 쓰는 구성이에요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jLjATi6jKu",
+      "img": "img/softener-pigeon-regular-yellowmimosa-refill-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-regular-yellowmimosa-refill-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "피죤",
+        "2.3L×4"
+      ],
+      "band": "low",
+      "search": "피죤 레귤러 섬유유연제 옐로미모사 리필 2.3L 4개",
+      "meta": "리뷰 95,178개 · 2.3L×4 · 100ml당 142원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "피죤 레귤러 섬유유연제 옐로미모사 리필 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjATi6jKu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "4770948776",
+      "itemId": "18039152370",
+      "code": "860"
+    },
+    {
+      "id": "detergent-atosafe-dustmite-25l-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
+      "brand": "아토세이프",
+      "price": 17910,
+      "priceText": "17,910원",
+      "unitPrice": "2.5L×4 · 100ml당 179원",
+      "reviews": 72018,
+      "fit": "집먼지 진드기 제거를 내세운 아토세이프 세탁 액상세제 본품 2.5L를 4개로 담은 구성이에요.",
+      "con": "단점: 4통 대용량이라 보관 공간이 필요 · 패스: 한 통만 사려면",
+      "link": "https://link.coupang.com/a/jLjBEGND2W",
+      "img": "img/detergent-atosafe-dustmite-25l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-atosafe-dustmite-25l-4.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "세탁세제",
+        "아토세이프",
+        "2.5L×4"
+      ],
+      "band": "low",
+      "search": "아토세이프 집먼지 진드기 세탁 액상세제 2.5L 4개",
+      "meta": "리뷰 72,018개 · 2.5L×4 · 100ml당 179원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "아토세이프 집먼지 진드기 세탁세제 4통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjBEGND2W",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "7150103173",
+      "itemId": "26533059491",
+      "code": "861"
+    },
+    {
+      "id": "softener-snuggle-huggablecotton-4l",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
+      "brand": "스너글",
+      "price": 16450,
+      "priceText": "16,450원",
+      "unitPrice": "4L · 100ml당 411원",
+      "reviews": 51791,
+      "fit": "허거블 코튼 향으로 널리 알려진 스너글 초고농축 섬유유연제 본품 4L 한 통이에요.",
+      "con": "단점: 4L 통이라 부피가 큼 · 패스: 리필·소용량을 원하면",
+      "link": "https://link.coupang.com/a/jLjCsPR8xg",
+      "img": "img/softener-snuggle-huggablecotton-4l.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-snuggle-huggablecotton-4l.jpg",
+      "updatedAt": "2026-12-25",
+      "tags": [
+        "로켓배송",
+        "섬유유연제",
+        "스너글",
+        "4L"
+      ],
+      "band": "low",
+      "search": "스너글 초고농축 섬유유연제 허거블 코튼 4L",
+      "meta": "리뷰 51,791개 · 4L · 100ml당 411원 · 로켓배송 · 12/25 기준",
+      "imgAlt": "스너글 초고농축 섬유유연제 허거블 코튼 4L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jLjCsPR8xg",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "productId": "1703093047",
+      "itemId": "2898314993",
+      "code": "862"
+    },
+    {
+      "id": "dishsoap-pigeonpure-grapefruit-12l-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤퓨어 뽀드득 주방세제 자몽향, 2개, 1.2L",
+      "brand": "피죤퓨어",
+      "price": 4670,
+      "priceText": "4,670원",
+      "unitPrice": "1.2L×2 · 100ml당 195원",
+      "reviews": 10683,
+      "fit": "자몽향으로 설거지 후 냄새를 잡아 주는 피죤퓨어 뽀드득 주방세제 1.2L 두 개 구성이에요.",
+      "con": "단점: 1.2L 두 병이라 자주 쓰면 금방 떨어짐 · 패스: 리필 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jM05l6BAmi",
+      "img": "img/dishsoap-pigeonpure-grapefruit-12l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-pigeonpure-grapefruit-12l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤퓨어",
+        "주방세제",
+        "자몽향",
+        "1.2L×2"
+      ],
+      "band": "low",
+      "search": "피죤퓨어 뽀드득 주방세제 자몽향 1.2L 2개",
+      "meta": "리뷰 10,683개 · 1.2L×2 · 100ml당 195원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤퓨어 뽀드득 주방세제 2병",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM05l6BAmi",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "924",
+      "productId": "8418121007",
+      "itemId": "25735925708"
+    },
+    {
+      "id": "dishwashercapsule-naturepong-steamwash-30x2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "자연퐁 스팀워시 3X 식기세척기용 캡슐 세제 30입, 300g, 2세트",
+      "brand": "자연퐁",
+      "price": 19700,
+      "priceText": "19,700원",
+      "unitPrice": "30입×2 · 1입당 328원",
+      "reviews": 3622,
+      "fit": "식기세척기에 한 알씩 넣어 쓰는 자연퐁 스팀워시 3X 캡슐 세제 30입을 두 세트로 담은 구성이에요.",
+      "con": "단점: 식기세척기 전용이라 손설거지엔 안 맞음 · 패스: 일반 주방세제를 원하면",
+      "link": "https://link.coupang.com/a/jM1HEEpxjo",
+      "img": "img/dishwashercapsule-naturepong-steamwash-30x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishwashercapsule-naturepong-steamwash-30x2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "자연퐁",
+        "식기세척기",
+        "캡슐세제",
+        "30입×2"
+      ],
+      "band": "low",
+      "search": "자연퐁 스팀워시 3X 식기세척기 캡슐 세제 30입 2세트",
+      "meta": "리뷰 3,622개 · 30입×2 · 1입당 328원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "자연퐁 스팀워시 3X 식기세척기 캡슐 세제 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1HEEpxjo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "925",
+      "productId": "8089909967",
+      "itemId": "23083788149"
+    },
+    {
+      "id": "bathroomcleaner-homestar-pinkpower-750x3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 3개",
+      "brand": "홈스타",
+      "price": 16780,
+      "priceText": "16,780원",
+      "unitPrice": "750ml×3 · 100ml당 746원",
+      "reviews": 25828,
+      "fit": "욕실의 찌든때와 물때를 닦아내는 홈스타 핑크파워 욕실 클리너 750ml 세 개 구성이에요.",
+      "con": "단점: 냄새가 있어 환기와 장갑이 필요 · 패스: 순한 세정제를 원하면",
+      "link": "https://link.coupang.com/a/jM1Ir6D4Nw",
+      "img": "img/bathroomcleaner-homestar-pinkpower-750x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathroomcleaner-homestar-pinkpower-750x3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "핑크파워",
+        "욕실클리너",
+        "750ml×3"
+      ],
+      "band": "low",
+      "search": "홈스타 핑크파워 욕실 찌든때 클리너 750ml 3개",
+      "meta": "리뷰 25,828개 · 750ml×3 · 100ml당 746원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 핑크파워 욕실 클리너 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1Ir6D4Nw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "926",
+      "productId": "8165713116",
+      "itemId": "22203096930"
+    },
+    {
+      "id": "bathroomcleaner-pigeon-muttae-500x4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 무때제로 욕실용 세정제, 4개, 500ml",
+      "brand": "피죤",
+      "price": 10900,
+      "priceText": "10,900원",
+      "unitPrice": "500ml×4 · 100ml당 545원",
+      "reviews": 22609,
+      "fit": "욕실 물때와 때를 뿌려 닦아내는 피죤 무때제로 욕실용 세정제 500ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "link": "https://link.coupang.com/a/jM1KYp8wAm",
+      "img": "img/bathroomcleaner-pigeon-muttae-500x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/bathroomcleaner-pigeon-muttae-500x4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤",
+        "무때제로",
+        "욕실세정제",
+        "500ml×4"
+      ],
+      "band": "low",
+      "search": "피죤 무때제로 욕실용 세정제 500ml 4개",
+      "meta": "리뷰 22,609개 · 500ml×4 · 100ml당 545원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤 무때제로 욕실용 세정제 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1KYp8wAm",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "927",
+      "productId": "5314158952",
+      "itemId": "28565865973"
+    },
+    {
+      "id": "dishsoap-safe-mineral-refill-1l-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "세이프 천연미네랄 주방세제 오리지널 리필, 1L, 3개",
+      "brand": "세이프",
+      "price": 14280,
+      "priceText": "14,280원",
+      "unitPrice": "1L×3 · 100ml당 476원",
+      "reviews": 19033,
+      "fit": "천연 미네랄 성분으로 만든 세이프 주방세제 오리지널 리필 1L를 세 개로 담은 구성이에요.",
+      "con": "단점: 리필형이라 빈 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM1LGZfM0i",
+      "img": "img/dishsoap-safe-mineral-refill-1l-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-safe-mineral-refill-1l-3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "세이프",
+        "주방세제",
+        "천연미네랄",
+        "리필"
+      ],
+      "band": "low",
+      "search": "세이프 천연미네랄 주방세제 오리지널 리필 1L 3개",
+      "meta": "리뷰 19,033개 · 1L×3 · 100ml당 476원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "세이프 천연미네랄 주방세제 리필 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1LGZfM0i",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "928",
+      "productId": "53667649",
+      "itemId": "21401502455"
+    },
+    {
+      "id": "draincleaner-homestar-foam-120x3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 보글보글 발포 배수구 세정제, 120g, 3개",
+      "brand": "홈스타",
+      "price": 10390,
+      "priceText": "10,390원",
+      "unitPrice": "120g×3 · 1개당 3,463원",
+      "reviews": 5638,
+      "fit": "배수구에 부어 거품으로 막힌 곳을 뚫어 주는 홈스타 보글보글 발포 배수구 세정제 120g 세 개 구성이에요.",
+      "con": "단점: 관이 심하게 막혔으면 여러 개가 필요 · 패스: 뚫어뻥을 원하면",
+      "link": "https://link.coupang.com/a/jM1MvtcH1M",
+      "img": "img/draincleaner-homestar-foam-120x3.jpg",
+      "imgUrl": "https://harupick.github.io/img/draincleaner-homestar-foam-120x3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "배수구세정제",
+        "발포",
+        "120g×3"
+      ],
+      "band": "low",
+      "search": "홈스타 보글보글 발포 배수구 세정제 120g 3개",
+      "meta": "리뷰 5,638개 · 120g×3 · 1개당 3,463원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 보글보글 발포 배수구 세정제 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1MvtcH1M",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "929",
+      "productId": "8489158331",
+      "itemId": "6574912449"
+    },
+    {
+      "id": "detergent-pigeon-moracella-indoor-23l",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+      "brand": "피지",
+      "price": 15900,
+      "priceText": "15,900원",
+      "unitPrice": "2.3L · 100ml당 691원",
+      "reviews": 19855,
+      "fit": "실내에서 말려도 빨래 쉰내를 잡아 주는 피지 모락셀라 세탁세제 코튼향 리필 2.3L예요.",
+      "con": "단점: 리필형이라 빈 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM1428vhXU",
+      "img": "img/detergent-pigeon-moracella-indoor-23l.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-pigeon-moracella-indoor-23l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피지",
+        "모락셀라",
+        "실내건조",
+        "리필"
+      ],
+      "band": "low",
+      "search": "피지 모락셀라 실내건조 세탁세제 코튼향 리필 2.3L",
+      "meta": "리뷰 19,855개 · 2.3L · 100ml당 691원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피지 모락셀라 실내건조 세탁세제 리필",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM1428vhXU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "948",
+      "productId": "8542806480",
+      "itemId": "24734972615"
+    },
+    {
+      "id": "softener-pigeon-violetgarden-23l-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필, 2.3L, 2개",
+      "brand": "피죤",
+      "price": 7200,
+      "priceText": "7,200원",
+      "unitPrice": "2.3L×2 · 100ml당 157원",
+      "reviews": 19271,
+      "fit": "바이올렛 가든 향으로 냄새를 잡아 주는 피죤 강력탈취 섬유유연제 리필 2.3L 두 개 구성이에요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM15tTcp0m",
+      "img": "img/softener-pigeon-violetgarden-23l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-violetgarden-23l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤",
+        "섬유유연제",
+        "바이올렛가든",
+        "리필"
+      ],
+      "band": "low",
+      "search": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필 2.3L 2개",
+      "meta": "리뷰 19,271개 · 2.3L×2 · 100ml당 157원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM15tTcp0m",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "949",
+      "productId": "9334798614",
+      "itemId": "19291932074"
+    },
+    {
+      "id": "bleach-shisler-oxygen-liquid-2l-2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "쉬슬러 산소 액체형 표백제, 2L, 1개입, 2개",
+      "brand": "쉬슬러",
+      "price": 12500,
+      "priceText": "12,500원",
+      "unitPrice": "2L×2 · 100ml당 313원",
+      "reviews": 15234,
+      "fit": "흰 옷과 얼룩을 산소 작용으로 지우는 쉬슬러 산소 액체형 표백제 2L 두 개 구성이에요.",
+      "con": "단점: 2L 두 통이라 보관 공간이 필요 · 패스: 한 통만 원하면",
+      "link": "https://link.coupang.com/a/jM16hfnxtc",
+      "img": "img/bleach-shisler-oxygen-liquid-2l-2.jpg",
+      "imgUrl": "https://harupick.github.io/img/bleach-shisler-oxygen-liquid-2l-2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쉬슬러",
+        "표백제",
+        "산소계",
+        "2L×2"
+      ],
+      "band": "low",
+      "search": "쉬슬러 산소 액체형 표백제 2L 2개",
+      "meta": "리뷰 15,234개 · 2L×2 · 100ml당 313원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쉬슬러 산소 액체형 표백제 2개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM16hfnxtc",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "950",
+      "productId": "48600359",
+      "itemId": "171809567"
+    },
+    {
+      "id": "softener-downy-deodor-lemongrass-26l",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "다우니 탈취파워 고농축 섬유유연제 레몬그라스와 라일락 리필, 2.6L, 1개",
+      "brand": "다우니",
+      "price": 13170,
+      "priceText": "13,170원",
+      "unitPrice": "2.6L · 100ml당 507원",
+      "reviews": 40426,
+      "fit": "레몬그라스와 라일락 향으로 냄새를 잡는 다우니 탈취파워 고농축 섬유유연제 리필 2.6L예요.",
+      "con": "단점: 리필형이라 통이 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM17gjRTs4",
+      "img": "img/softener-downy-deodor-lemongrass-26l.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-downy-deodor-lemongrass-26l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "다우니",
+        "탈취파워",
+        "섬유유연제",
+        "리필"
+      ],
+      "band": "low",
+      "search": "다우니 탈취파워 고농축 섬유유연제 레몬그라스 리필 2.6L",
+      "meta": "리뷰 40,426개 · 2.6L · 100ml당 507원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "다우니 탈취파워 섬유유연제 리필 2.6L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM17gjRTs4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "951",
+      "productId": "6851224056",
+      "itemId": "16321763547"
+    },
+    {
+      "id": "detergent-beat-dustmite-drum-3l-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "비트 진드기 액체세제 드럼용 본품, 3L, 1개입, 4개",
+      "brand": "비트",
+      "price": 31500,
+      "priceText": "31,500원",
+      "unitPrice": "3L×4 · 100ml당 263원",
+      "reviews": 37999,
+      "fit": "집먼지 진드기 제거를 내세운 비트 액체세제 드럼용 본품 3L를 4개로 담은 구성이에요.",
+      "con": "단점: 드럼 세탁기 전용이라 통돌이엔 맞지 않음 · 패스: 통돌이용을 원하면",
+      "link": "https://link.coupang.com/a/jM179zNhuu",
+      "img": "img/detergent-beat-dustmite-drum-3l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-beat-dustmite-drum-3l-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "비트",
+        "액체세제",
+        "드럼용",
+        "3L×4"
+      ],
+      "band": "mid",
+      "search": "비트 진드기 액체세제 드럼용 3L 4개",
+      "meta": "리뷰 37,999개 · 3L×4 · 100ml당 263원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "비트 진드기 액체세제 드럼용 4통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM179zNhuu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "952",
+      "productId": "159696",
+      "itemId": "20609129385"
+    },
+    {
+      "id": "sodiumpercarbonate-crio-1kg-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "크리오 생활물가 과탄산소다 다목적 세정제, 1kg, 6개",
+      "brand": "크리오",
+      "price": 33000,
+      "priceText": "33,000원",
+      "unitPrice": "1kg×6 · 100g당 550원",
+      "reviews": 3355,
+      "fit": "빨래와 주방·욕실 세정에 두루 쓰는 크리오 과탄산소다 다목적 세정제 1kg을 6개로 담은 구성이에요.",
+      "con": "단점: 6kg 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM2BNXgDKu",
+      "img": "img/sodiumpercarbonate-crio-1kg-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/sodiumpercarbonate-crio-1kg-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "크리오",
+        "과탄산소다",
+        "세정제",
+        "1kg×6"
+      ],
+      "band": "mid",
+      "search": "크리오 과탄산소다 다목적 세정제 1kg 6개",
+      "meta": "리뷰 3,355개 · 1kg×6 · 100g당 550원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "크리오 과탄산소다 다목적 세정제 6통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2BNXgDKu",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "985",
+      "productId": "7737152984",
+      "itemId": "21351360252"
+    },
+    {
+      "id": "capsule-shisler-ultraactive-lily-100x2",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "쉬슬러 울트라 액티브 초고농축 캡슐세제 릴리향, 100개입, 2개",
+      "brand": "쉬슬러",
+      "price": 16900,
+      "priceText": "16,900원",
+      "unitPrice": "100개입×2 · 1개입당 85원",
+      "reviews": 11765,
+      "fit": "한 통에 한 알씩 넣어 쓰는 쉬슬러 울트라 액티브 초고농축 캡슐세제 릴리향 100개입 두 통 구성이에요.",
+      "con": "단점: 200개입 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM2C52EbFQ",
+      "img": "img/capsule-shisler-ultraactive-lily-100x2.jpg",
+      "imgUrl": "https://harupick.github.io/img/capsule-shisler-ultraactive-lily-100x2.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "쉬슬러",
+        "캡슐세제",
+        "릴리향",
+        "100개입"
+      ],
+      "band": "low",
+      "search": "쉬슬러 울트라 액티브 캡슐세제 릴리향 100개입 2개",
+      "meta": "리뷰 11,765개 · 100개입×2 · 1개입당 85원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "쉬슬러 울트라 액티브 캡슐세제 100개입 2통",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2C52EbFQ",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "987",
+      "productId": "9116099134",
+      "itemId": "26820347221"
+    },
+    {
+      "id": "cleaner-homestar-bleach-floralpine-750x6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 락스와 세제 후로랄파인, 750ml, 6개",
+      "brand": "홈스타",
+      "price": 14040,
+      "priceText": "14,040원",
+      "unitPrice": "750ml×6 · 100ml당 312원",
+      "reviews": 69813,
+      "fit": "락스와 세제를 한 번에 섞어 욕실과 바닥을 닦는 홈스타 락스와 세제 후로랄파인 750ml를 6개로 담은 구성이에요.",
+      "con": "단점: 6개 대용량이라 환기하며 써야 함 · 패스: 한두 개만 필요하면",
+      "link": "https://link.coupang.com/a/jM3d9fBKwe",
+      "img": "img/cleaner-homestar-bleach-floralpine-750x6.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleaner-homestar-bleach-floralpine-750x6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "락스와세제",
+        "후로랄파인",
+        "750ml×6"
+      ],
+      "band": "low",
+      "search": "홈스타 락스와 세제 후로랄파인 750ml 6개",
+      "meta": "리뷰 69,813개 · 750ml×6 · 100ml당 312원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 락스와 세제 후로랄파인 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3d9fBKwe",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "988",
+      "productId": "1257264889",
+      "itemId": "95931653"
+    },
+    {
+      "id": "detergent-acts-powergel-floral-14l",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "액츠 파워젤 액상세제 플로럴향 본품, 14L, 1개입, 1개",
+      "brand": "액츠",
+      "price": 27190,
+      "priceText": "27,190원",
+      "unitPrice": "14L · 100ml당 194원",
+      "reviews": 35451,
+      "fit": "빨래를 한 번에 대용량으로 돌리는 액츠 파워젤 액상세제 플로럴향 본품 14L 한 통이에요.",
+      "con": "단점: 14L 통이라 옮기고 보관하기 부담 · 패스: 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jM3fn6bpXU",
+      "img": "img/detergent-acts-powergel-floral-14l.jpg",
+      "imgUrl": "https://harupick.github.io/img/detergent-acts-powergel-floral-14l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "액츠",
+        "액상세제",
+        "플로럴향",
+        "14L"
+      ],
+      "band": "mid",
+      "search": "액츠 파워젤 액상세제 플로럴향 14L",
+      "meta": "리뷰 35,451개 · 14L · 100ml당 194원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "액츠 파워젤 액상세제 플로럴향 14L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3fn6bpXU",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "989",
+      "productId": "4898878822",
+      "itemId": "19657294862"
+    },
+    {
+      "id": "softener-pigeon-deodor-oceanfresh-6l",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "피죤 고농축 강력탈취 오리지널 섬유유연제 오션 후레쉬향 본품, 6L, 1개",
+      "brand": "피죤",
+      "price": 20150,
+      "priceText": "20,150원",
+      "unitPrice": "6L · 100ml당 336원",
+      "reviews": 28046,
+      "fit": "오션 후레쉬향으로 냄새를 잡아 주는 피죤 고농축 강력탈취 섬유유연제 오리지널 본품 6L 한 통이에요.",
+      "con": "단점: 6L 통이라 옮기고 보관하기 부담 · 패스: 리필 소용량을 원하면",
+      "link": "https://link.coupang.com/a/jM3jep16Jw",
+      "img": "img/softener-pigeon-deodor-oceanfresh-6l.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-pigeon-deodor-oceanfresh-6l.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "피죤",
+        "섬유유연제",
+        "오션후레쉬",
+        "6L"
+      ],
+      "band": "mid",
+      "search": "피죤 고농축 강력탈취 섬유유연제 오션 후레쉬향 6L",
+      "meta": "리뷰 28,046개 · 6L · 100ml당 336원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "피죤 고농축 강력탈취 섬유유연제 오션 후레쉬향 6L",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3jep16Jw",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "991",
+      "productId": "8090467307",
+      "itemId": "22848096707"
+    },
+    {
+      "id": "bottlecleaner-bnb-foam-550x12",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "비앤비 젖병세정제 거품형, 550ml, 12개",
+      "brand": "비앤비",
+      "price": 53100,
+      "priceText": "53,100원",
+      "unitPrice": "550ml×12 · 100ml당 805원",
+      "reviews": 17432,
+      "fit": "젖병과 아기 식기를 거품으로 헹궈 내는 비앤비 젖병세정제 거품형 550ml를 12개로 담은 구성이에요.",
+      "con": "단점: 12개 대용량이라 보관 공간이 필요 · 패스: 한 개만 써 보려면",
+      "link": "https://link.coupang.com/a/jM3mqrCIWO",
+      "img": "img/bottlecleaner-bnb-foam-550x12.jpg",
+      "imgUrl": "https://harupick.github.io/img/bottlecleaner-bnb-foam-550x12.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "비앤비",
+        "젖병세정제",
+        "거품형",
+        "550ml×12"
+      ],
+      "band": "mid",
+      "search": "비앤비 젖병세정제 거품형 550ml 12개",
+      "meta": "리뷰 17,432개 · 550ml×12 · 100ml당 805원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "비앤비 젖병세정제 거품형 12개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3mqrCIWO",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "993",
+      "productId": "6062676977",
+      "itemId": "29237595722"
+    },
+    {
+      "id": "cleaner-homestar-bleach-herbalcitrus-750x4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "홈스타 락스와 세제 허벌시트러스, 750ml, 4개",
+      "brand": "홈스타",
+      "price": 10390,
+      "priceText": "10,390원",
+      "unitPrice": "750ml×4 · 100ml당 346원",
+      "reviews": 15708,
+      "fit": "락스와 세제를 한 번에 섞어 욕실과 바닥을 닦는 홈스타 락스와 세제 허벌시트러스 750ml를 4개로 담은 구성이에요.",
+      "con": "단점: 4개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "link": "https://link.coupang.com/a/jM2ZbH5uCa",
+      "img": "img/cleaner-homestar-bleach-herbalcitrus-750x4.jpg",
+      "imgUrl": "https://harupick.github.io/img/cleaner-homestar-bleach-herbalcitrus-750x4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "홈스타",
+        "락스와세제",
+        "허벌시트러스",
+        "750ml×4"
+      ],
+      "band": "low",
+      "search": "홈스타 락스와 세제 허벌시트러스 750ml 4개",
+      "meta": "리뷰 15,708개 · 750ml×4 · 100ml당 346원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "홈스타 락스와 세제 허벌시트러스 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM2ZbH5uCa",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "994",
+      "productId": "26405",
+      "itemId": "62217000"
+    },
+    {
+      "id": "softener-sharpflower-herbbouquet-lotus-55l-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "샤프란꽃담초 허브부케가르니 섬유유연제 연꽃 앤 유칼립투스 본품, 5.5L, 4개",
+      "brand": "샤프란",
+      "price": 57800,
+      "priceText": "57,800원",
+      "unitPrice": "5.5L×4 · 100ml당 263원",
+      "reviews": 15138,
+      "fit": "연꽃과 유칼립투스 향이 은은하게 남는 샤프란꽃담초 허브부케가르니 섬유유연제 본품 5.5L를 4개로 담은 구성이에요.",
+      "con": "단점: 5.5L 네 통이라 보관 공간이 큼 · 패스: 한 통만 쓰려면",
+      "link": "https://link.coupang.com/a/jM3nUYzwQK",
+      "img": "img/softener-sharpflower-herbbouquet-lotus-55l-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-sharpflower-herbbouquet-lotus-55l-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "샤프란",
+        "꽃담초",
+        "섬유유연제",
+        "5.5L×4"
+      ],
+      "band": "mid",
+      "search": "샤프란꽃담초 허브부케가르니 섬유유연제 연꽃 앤 유칼립투스 5.5L 4개",
+      "meta": "리뷰 15,138개 · 5.5L×4 · 100ml당 263원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "샤프란꽃담초 허브부케가르니 섬유유연제 5.5L 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3nUYzwQK",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "995",
+      "productId": "1708593575",
+      "itemId": "18290842913"
+    },
+    {
+      "id": "softener-sharpflower-cotton-babypowder-31l-6",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "샤프란 섬유유연제 코튼 베이비파우더 본품, 3.1L, 6개",
+      "brand": "샤프란",
+      "price": 24650,
+      "priceText": "24,650원",
+      "unitPrice": "3.1L×6 · 100ml당 133원",
+      "reviews": 15051,
+      "fit": "코튼 베이비파우더 향이 은은하게 남는 샤프란 섬유유연제 본품 3.1L를 6개로 담은 구성이에요.",
+      "con": "단점: 6개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "link": "https://link.coupang.com/a/jM3phC0FTE",
+      "img": "img/softener-sharpflower-cotton-babypowder-31l-6.jpg",
+      "imgUrl": "https://harupick.github.io/img/softener-sharpflower-cotton-babypowder-31l-6.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "샤프란",
+        "섬유유연제",
+        "베이비파우더",
+        "3.1L×6"
+      ],
+      "band": "mid",
+      "search": "샤프란 섬유유연제 코튼 베이비파우더 3.1L 6개",
+      "meta": "리뷰 15,051개 · 3.1L×6 · 100ml당 133원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "샤프란 섬유유연제 코튼 베이비파우더 3.1L 6개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM3phC0FTE",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "996",
+      "productId": "8049883644",
+      "itemId": "21296978291"
+    },
+    {
+      "id": "dishsoap-method-lemonmint-1l-3",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "메소드 레몬민트 주방용 합성세제, 1L, 3개",
+      "brand": "메소드",
+      "price": 15340,
+      "priceText": "15,340원",
+      "unitPrice": "1L×3 · 100ml당 511원",
+      "reviews": 8860,
+      "fit": "레몬민트 향으로 기름기를 씻어 주는 메소드 주방용 합성세제 1L를 세 개로 담은 구성이에요.",
+      "con": "단점: 1L 세 병이라 리필 주기가 짧음 · 패스: 대용량을 원하면",
+      "link": "https://link.coupang.com/a/jM21kVlSlo",
+      "img": "img/dishsoap-method-lemonmint-1l-3.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-method-lemonmint-1l-3.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "메소드",
+        "주방세제",
+        "레몬민트",
+        "1L×3"
+      ],
+      "band": "low",
+      "search": "메소드 레몬민트 주방세제 1L 3개",
+      "meta": "리뷰 8,860개 · 1L×3 · 100ml당 511원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "메소드 레몬민트 주방세제 1L 3개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM21kVlSlo",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "997",
+      "productId": "8653856",
+      "itemId": "188139756"
+    },
+    {
+      "id": "drainsinkcleaner-apis-sinkclean-15g-20",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "아피스 씽크크린 세정제, 15g, 20개",
+      "brand": "아피스",
+      "price": 8820,
+      "priceText": "8,820원",
+      "unitPrice": "15g×20 · 1개당 441원",
+      "reviews": 5513,
+      "fit": "싱크대 배수구에 한 포씩 부어 막힘과 냄새를 잡는 아피스 씽크크린 세정제 15g을 20개로 담은 구성이에요.",
+      "con": "단점: 20포라 습기 없이 보관해야 함 · 패스: 한두 포만 필요하면",
+      "link": "https://link.coupang.com/a/jM24VUGxFI",
+      "img": "img/drainsinkcleaner-apis-sinkclean-15g-20.jpg",
+      "imgUrl": "https://harupick.github.io/img/drainsinkcleaner-apis-sinkclean-15g-20.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "아피스",
+        "씽크크린",
+        "배수구세정제",
+        "15g×20"
+      ],
+      "band": "low",
+      "search": "아피스 씽크크린 세정제 15g 20개",
+      "meta": "리뷰 5,513개 · 15g×20 · 1개당 441원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "아피스 씽크크린 세정제 20개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM24VUGxFI",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean",
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "998",
+      "productId": "5999452209",
+      "itemId": "10854971106"
+    },
+    {
+      "id": "dishsoap-naturepong-steamwash4x-refill-lemon-1l-10",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "자연퐁 스팀워시 4X 주방세제 레몬향 리필형, 1L, 10개",
+      "brand": "자연퐁",
+      "price": 47500,
+      "priceText": "47,500원",
+      "unitPrice": "1L×10 · 100ml당 475원",
+      "reviews": 5492,
+      "fit": "레몬향으로 기름기를 씻어 내는 자연퐁 스팀워시 4X 주방세제 리필형 1L를 10개로 담은 구성이에요.",
+      "con": "단점: 리필형이라 빈 용기가 있어야 함 · 패스: 본품을 원하면",
+      "link": "https://link.coupang.com/a/jM257cjGKq",
+      "img": "img/dishsoap-naturepong-steamwash4x-refill-lemon-1l-10.jpg",
+      "imgUrl": "https://harupick.github.io/img/dishsoap-naturepong-steamwash4x-refill-lemon-1l-10.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "자연퐁",
+        "스팀워시4X",
+        "주방세제",
+        "1L×10"
+      ],
+      "band": "mid",
+      "search": "자연퐁 스팀워시 4X 주방세제 레몬향 리필 1L 10개",
+      "meta": "리뷰 5,492개 · 1L×10 · 100ml당 475원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "자연퐁 스팀워시 4X 주방세제 리필 1L 10개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM257cjGKq",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "999",
+      "productId": "6490648727",
+      "itemId": "29192749511"
+    },
+    {
+      "id": "sodiumpercarbonate-tamsa-bucket-5kg-4",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "탐사 과탄산소다 버킷, 5kg, 4개",
+      "brand": "탐사",
+      "price": 42390,
+      "priceText": "42,390원",
+      "unitPrice": "5kg×4 · 100g당 212원",
+      "reviews": 3640,
+      "fit": "빨래와 주방·욕실 세정에 두루 쓰는 탐사 과탄산소다 버킷 5kg을 4개로 담은 구성이에요.",
+      "con": "단점: 20kg 대용량이라 보관 공간이 필요 · 패스: 한 통만 써 보려면",
+      "link": "https://link.coupang.com/a/jM267WeDgy",
+      "img": "img/sodiumpercarbonate-tamsa-bucket-5kg-4.jpg",
+      "imgUrl": "https://harupick.github.io/img/sodiumpercarbonate-tamsa-bucket-5kg-4.jpg",
+      "updatedAt": "2026-12-26",
+      "tags": [
+        "로켓배송",
+        "탐사",
+        "과탄산소다",
+        "세정제",
+        "5kg×4"
+      ],
+      "band": "mid",
+      "search": "탐사 과탄산소다 버킷 5kg 4개",
+      "meta": "리뷰 3,640개 · 5kg×4 · 100g당 212원 · 로켓배송 · 12/26 기준",
+      "imgAlt": "탐사 과탄산소다 버킷 5kg 4개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 구매하기",
+          "url": "https://link.coupang.com/a/jM267WeDgy",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables",
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1000",
+      "productId": "7329972893",
+      "itemId": "19918332913"
+    }
+  ]
+}

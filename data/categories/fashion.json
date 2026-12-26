@@ -5,13 +5,13 @@
   "updatedAt": "2026-12-26",
   "category": {
     "id": "fashion",
-    "label": "방한·패션잡화",
-    "num": "09",
-    "sub": "겨울 양말·장갑·발열내의·머플러·패딩조끼 가성비",
+    "label": "패션·잡화",
+    "num": "11",
+    "sub": "양말·장갑·발열내의·머플러·우산·가방·운동화 가성비",
     "rel": null,
     "guide": [
       "두께·용도 — 두꺼운 파일 양말은 구두·실내화에 부피가 커요.",
-      "방한 수준 — 기모 터치 겸용 장갑은 방한 한계, 방수·고방한이 필요한지 확인.",
+      "사계절 소재 — 기모 터치 겸용 장갑·발열내의는 방한 한계, 우산은 자외선 차단 여부를 확인.",
       "켤레당 가격 — 양말 1켤레당 약 1,290원, 장갑 1켤레당 약 2,900원으로 단위가격 비교."
     ],
     "count": 37
@@ -60,7 +60,7 @@
     {
       "id": "socks-duballo",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "두발로 남성용 2중 파일 등산 양말 10켤레",
       "brand": "두발로",
@@ -125,7 +125,7 @@
     {
       "id": "gloves-naesongpum",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "내손품 naespor 스마트폰 터치 기모 방한장갑 2개",
       "brand": "내손품",
@@ -186,7 +186,7 @@
     {
       "id": "balaclava-leolex",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 밀착형 후드 넥워머, 2개, 블랙",
       "brand": "레오렉스",
@@ -245,7 +245,7 @@
     {
       "id": "vest-topboy",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 (TC010)",
       "brand": "TOPBOY",
@@ -310,7 +310,7 @@
     {
       "id": "inner-armodes-ar34",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
       "brand": "아르메데스",
@@ -364,7 +364,7 @@
     {
       "id": "muffler-withers",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "위더스 플레인 체크 머플러 2종 세트",
       "brand": "위더스",
@@ -425,7 +425,7 @@
     {
       "id": "muffler-susda",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "수스다 베이직 파시미나 소프트 머플러",
       "brand": "수스다",
@@ -479,7 +479,7 @@
     {
       "id": "neckwarmer-incon",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "인콘트로 이중 후드 넥 워머, 블랙, 1개",
       "brand": "인콘트로",
@@ -534,7 +534,7 @@
     {
       "id": "gloves-zeco-zmg1605",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "제코 파워터치 방한 장갑 ZMG1605, 네이비, 1개",
       "brand": "제코",
@@ -588,7 +588,7 @@
     {
       "id": "earmuffs-fila-5",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "휠라 방한 귀마개, 화이트, 5개",
       "brand": "휠라",
@@ -644,7 +644,7 @@
     {
       "id": "socks-basealpha-mid-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "베이스알파에센셜 여성용 무지 중목 양말 10켤레",
       "brand": "베이스알파에센셜",
@@ -699,7 +699,7 @@
     {
       "id": "fakesocks-sakpiens-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "삭피엔스 여성용 절대 벗겨지지 않는 앞코보강 페이크삭스 10켤레 세트",
       "brand": "삭피엔스",
@@ -754,7 +754,7 @@
     {
       "id": "umbrella-armerex-3fold",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "아머렉스 UV자외선차단 3단자동우산 접이식 암막 우양산 자동 3단 우산",
       "brand": "아머렉스",
@@ -810,7 +810,7 @@
     {
       "id": "crossbag-bubblelady-sb020",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "버블리데이 로티 SB020 핸드폰가방 미니크로스백",
       "brand": "버블리데이",
@@ -865,7 +865,7 @@
     {
       "id": "socks-dubalro-lock-fake-12",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "두발로 여성용 안벗겨짐 자물쇠 페이크삭스 실속형 12켤레",
       "brand": "두발로",
@@ -920,7 +920,7 @@
     {
       "id": "socks-basealpha-halfgolji-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "베이스알파 에센셜 여성용 하프 골지 무지 양말 10켤레",
       "brand": "베이스알파",
@@ -975,7 +975,7 @@
     {
       "id": "socks-roji-color-mid-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "ROJI 여성용 컬러 중목 양말 10종 세트",
       "brand": "ROJI",
@@ -1030,7 +1030,7 @@
     {
       "id": "socks-basealpha-silicon-ankle-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "베이스알파에센셜 레이스 전체 실리콘 면 덧신 10켤레",
       "brand": "베이스알파",
@@ -1085,7 +1085,7 @@
     {
       "id": "umbrella-simplebasic-auto-long",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "남녀공용 심플베이직 자동 장우산",
       "brand": "심플베이직",
@@ -1140,7 +1140,7 @@
     {
       "id": "umbrella-dubalro-uv-3fold",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "두발로 UV차단 암막 접이식 3단 자동 우산 양산",
       "brand": "두발로",
@@ -1195,7 +1195,7 @@
     {
       "id": "carrier-brighton-v-hard",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "브라이튼 브이 하드 캐리어",
       "brand": "브라이튼",
@@ -1250,7 +1250,7 @@
     {
       "id": "hairtie-cheonsasonyeo-elastic",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "천사소녀 여성용 엘라스틱 무지 머리끈",
       "brand": "천사소녀",
@@ -1305,7 +1305,7 @@
     {
       "id": "headband-sband",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "SBAND 헤어밴드",
       "brand": "SBAND",
@@ -1360,7 +1360,7 @@
     {
       "id": "socks-dubalro-sneaker-ankle-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "두발로 여성용 스니커즈 발목 양말 10켤레",
       "brand": "두발로",
@@ -1415,7 +1415,7 @@
     {
       "id": "socks-dubalro-golji-mid-10",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "두발로 여성용 감성 골지 중목 양말 10켤레",
       "brand": "두발로",
@@ -1470,7 +1470,7 @@
     {
       "id": "neckwarmer-tightend-hoodie",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "타이트엔드 후디 기모 넥워머, 블랙",
       "brand": "타이트엔드",
@@ -1525,7 +1525,7 @@
     {
       "id": "neckwarmer-abig-cotton-3",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "에이빅 스포츠 사계절용 자외선차단 코튼 멀티 넥워머, 화이트, 3개",
       "brand": "에이빅",
@@ -1585,7 +1585,7 @@
     {
       "id": "insole-northbike-memoryfoam-2pair",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "노스바이크 메모리폼 깔창 NCSI-001 2족",
       "brand": "노스바이크",
@@ -1645,7 +1645,7 @@
     {
       "id": "slipper-dodopartner-signal-black",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "도도파트너스 시그널 슬리퍼 블랙",
       "brand": "도도파트너스",
@@ -1705,7 +1705,7 @@
     {
       "id": "thermal-maronfive-heattouch-set",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "마른파이브 여성용 히트터치 기모 내의 세트",
       "brand": "마른파이브",
@@ -1765,7 +1765,7 @@
     {
       "id": "socks-sakpiens-golgi-mid-8",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "삭피엔스 여성용 발목이 가늘어 보이는 골지 중목 양말 8켤레 세트",
       "brand": "삭피엔스",
@@ -1827,7 +1827,7 @@
     {
       "id": "sneakers-lemouton-mate-merino",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "르무통 메이트 발 편한 메리노울 운동화",
       "brand": "르무통",
@@ -1889,7 +1889,7 @@
     {
       "id": "sneakers-fila-oakmont-tr-1jm00801e",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "휠라 오크먼트 TR 운동화 1JM00801E",
       "brand": "휠라",
@@ -1951,7 +1951,7 @@
     {
       "id": "sneakers-snrd-running-sn192",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "SNRD 런닝화 SN192",
       "brand": "SNRD",
@@ -2013,7 +2013,7 @@
     {
       "id": "shoes-kitchenwaterproof-ab01",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "논슬립 멀티 방수 주방화 AB-01",
       "brand": "논슬립 멀티",
@@ -2075,7 +2075,7 @@
     {
       "id": "insole-sowave-arch-cushion",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "소웨이브 인체공학 신발깔창 발편한 푹신한 아치 쿠션 구름깔창",
       "brand": "소웨이브",
@@ -2137,7 +2137,7 @@
     {
       "id": "clog-crocs-bayaband-navy-205089",
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "name": "크록스 공용 바야밴드 콜로그 네이비페퍼 (205089_4CC)",
       "brand": "크록스",

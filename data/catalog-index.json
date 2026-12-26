@@ -6,132 +6,104 @@
   "counts": {
     "products": 1000,
     "info": 4,
-    "categories": 18
+    "categories": 14
   },
   "categories": [
     {
-      "id": "cleaning",
-      "label": "청소·세탁",
+      "id": "living_interior",
+      "label": "욕실·수납·인테리어",
       "num": "01",
-      "sub": "청소기·스팀다리미·로봇청소기·빨래건조대·청소포 실속 비교",
-      "count": 52
+      "sub": "욕실 매트·샤워기·수납·무드등·이불·커튼까지 집 안 곳곳",
+      "count": 116
     },
     {
-      "id": "winter",
-      "label": "난방·계절가전",
+      "id": "daily_clean",
+      "label": "생필품·청소·세탁",
       "num": "02",
-      "sub": "보일러 부담 덜어 주는 난방·가습·공기청정·제습 계절가전",
-      "count": 37
+      "sub": "대용량 세제·섬유유연제·화장지와 청소기·스팀다리미·빨래건조대",
+      "count": 113
+    },
+    {
+      "id": "food",
+      "label": "식품·생수·간편식",
+      "num": "03",
+      "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
+      "count": 112
     },
     {
       "id": "kitchen",
-      "label": "주방·식기",
-      "num": "03",
-      "sub": "작은 주방에서 빛나는 아이템",
+      "label": "주방·조리·식기",
+      "num": "04",
+      "sub": "작은 주방에서 빛나는 조리·식기 아이템",
       "count": 109
+    },
+    {
+      "id": "desk_office",
+      "label": "사무·문구·책상템",
+      "num": "05",
+      "sub": "모니터 받침대·조명·장패드·볼펜·노트·파일까지 책상 위 아이템",
+      "count": 99
+    },
+    {
+      "id": "appliance",
+      "label": "생활·계절가전",
+      "num": "06",
+      "sub": "난방·가습·공기청정·제습 계절가전과 보풀제거기·이발기·블렌더 생활가전",
+      "count": 78
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티·헤어·바디",
+      "num": "07",
+      "sub": "샴푸·염색·보습크림·선크림·바디로션 대용량 단위가격 비교",
+      "count": 76
     },
     {
       "id": "digital",
       "label": "디지털·PC·주변기기",
-      "num": "04",
+      "num": "08",
       "sub": "키보드·거치대·클립 이어폰·충전기·보조배터리 비교",
       "count": 72
     },
     {
-      "id": "desk",
-      "label": "사무·공부·책상템",
-      "num": "05",
-      "sub": "모니터 받침대·조명·장패드·태블릿까지 책상 위 아이템",
-      "count": 51
-    },
-    {
-      "id": "living",
-      "label": "욕실·수납·정리",
-      "num": "06",
-      "sub": "욕실 매트·샤워기·수납 검증템",
-      "count": 57
-    },
-    {
-      "id": "interior",
-      "label": "침구·인테리어·조명",
-      "num": "07",
-      "sub": "무드등·이불·커튼·센서등·캔들워머까지 방 분위기",
-      "count": 59
+      "id": "pet",
+      "label": "반려동물",
+      "num": "09",
+      "sub": "배변패드·사료·고양이 간식·강아지 껌·탈취제 단위가격 비교",
+      "count": 61
     },
     {
       "id": "outdoor",
       "label": "차량·캠핑·아웃도어",
-      "num": "08",
+      "num": "10",
       "sub": "캠핑 랜턴·의자·차량 에어건·무선충전 거치대",
       "count": 58
     },
     {
       "id": "fashion",
-      "label": "방한·패션잡화",
-      "num": "09",
-      "sub": "겨울 양말·장갑·발열내의·머플러·패딩조끼 가성비",
+      "label": "패션·잡화",
+      "num": "11",
+      "sub": "양말·장갑·발열내의·머플러·우산·가방·운동화 가성비",
       "count": 37
     },
     {
-      "id": "daily",
-      "label": "생필품·세제·화장지",
-      "num": "10",
-      "sub": "대용량 세제·섬유유연제·화장지·물티슈 재구매템",
-      "count": 61
-    },
-    {
-      "id": "food",
-      "label": "식품·생수·간편식",
-      "num": "11",
-      "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
-      "count": 112
-    },
-    {
-      "id": "health",
-      "label": "건강·영양제·마사지",
-      "num": "12",
-      "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
-      "count": 32
-    },
-    {
-      "id": "appliance",
-      "label": "생활가전·헤어케어",
-      "num": "13",
-      "sub": "보풀제거기·전기이발기·구강세정기·미니블렌더·폴딩포트 실속 비교",
-      "count": 41
-    },
-    {
-      "id": "beauty",
-      "label": "뷰티·헤어·바디",
-      "num": "14",
-      "sub": "샴푸·염색·보습크림·선크림·바디로션 대용량 단위가격 비교",
-      "count": 76
-    },
-    {
-      "id": "pet",
-      "label": "반려동물",
-      "num": "15",
-      "sub": "배변패드·사료·고양이 간식·강아지 껌·탈취제 단위가격 비교",
-      "count": 61
-    },
-    {
-      "id": "stationery",
-      "label": "문구·오피스",
-      "num": "16",
-      "sub": "볼펜·샤프·노트·파일·플래너 묶음 단위가격 비교",
-      "count": 48
-    },
-    {
       "id": "sports",
-      "label": "스포츠·레저·홈트",
-      "num": "17",
+      "label": "스포츠·홈트",
+      "num": "12",
       "sub": "요가매트·아령·헬스장갑·쿨마스크·골프공 실속 비교",
       "count": 37
     },
     {
+      "id": "health",
+      "label": "건강·영양제·마사지",
+      "num": "13",
+      "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
+      "count": 32
+    },
+    {
       "id": "info",
       "label": "절약·경제 정보",
-      "num": "18",
+      "num": "",
       "sub": "제휴 링크 0개 · 순수 정보 글",
       "count": 4
     }
@@ -142,8 +114,8 @@
       "title": "홈플래닛 2IN1 유선 청소기 MC607B",
       "price": 21990,
       "reviews": 22005,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -159,8 +131,8 @@
       "title": "홈플래닛 무선 핸디 청소기 WL05",
       "price": 27990,
       "reviews": 7735,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "desk",
@@ -177,8 +149,8 @@
       "title": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
       "price": 26990,
       "reviews": 53810,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [],
       "con": "단점: 핸디형이라 강한 압력 다림질은 어려움 · 패스: 와이셔츠 셋팅 다림질 필요 시",
@@ -192,8 +164,8 @@
       "title": "듀플렉스 제습기 11L, D11",
       "price": 118000,
       "reviews": 2204,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio"
@@ -209,8 +181,8 @@
       "title": "틴도우 스마트 물걸레 로봇청소기 BR151",
       "price": 124060,
       "reviews": 3808,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -226,8 +198,8 @@
       "title": "미홀 M22 무선청소기 화이트에디션",
       "price": 141550,
       "reviews": 180,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -243,8 +215,8 @@
       "title": "코멧 홈 접이식 대형 빨래건조대",
       "price": 15210,
       "reviews": 23881,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -260,8 +232,8 @@
       "title": "신일 전기 석영관 히터 SEH-W800S 화이트",
       "price": 19900,
       "reviews": 10517,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -278,8 +250,8 @@
       "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
       "price": 27900,
       "reviews": 81551,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -296,8 +268,8 @@
       "title": "홈플래닛 초음파 가습기 4L RD210",
       "price": 23690,
       "reviews": 52301,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -314,8 +286,8 @@
       "title": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
       "price": 14850,
       "reviews": 8033,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -332,8 +304,8 @@
       "title": "에어보나 판넬식 접이식 파티션 히터 AB-992PH",
       "price": 37800,
       "reviews": 2296,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk"
@@ -349,8 +321,8 @@
       "title": "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)",
       "price": 190000,
       "reviews": 1897,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -367,8 +339,8 @@
       "title": "니코 컨벡션 히터 NKH-1001S",
       "price": 19800,
       "reviews": 192,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [],
       "con": "단점: 2,000W 고소비전력·밤샘 사용 시 전기세 부담 · 패스: 장시간 메인 난방 원할 시",
@@ -382,8 +354,8 @@
       "title": "한일 PTC 미니 온풍기 HEF-1000UE",
       "price": 48000,
       "reviews": 479,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk"
@@ -399,8 +371,8 @@
       "title": "브루마 온습도계 BT11 + 건전지",
       "price": 7110,
       "reviews": 2428,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio"
@@ -417,7 +389,7 @@
       "price": 49800,
       "reviews": 4401,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -434,7 +406,7 @@
       "price": 38000,
       "reviews": 1500,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -451,7 +423,7 @@
       "price": 8900,
       "reviews": 3167,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -468,7 +440,7 @@
       "price": 54560,
       "reviews": 52155,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -485,7 +457,7 @@
       "price": 50000,
       "reviews": 14087,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 500ml 소용량·날카로운 칼날 세척 주의 · 패스: 대량 조리·스무디 원할 시",
@@ -500,7 +472,7 @@
       "price": 25520,
       "reviews": 26407,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 식빵 외 활용 제한·전원선 짧음 · 패스: 두꺼운 베이글·오븐 대용 원할 시",
@@ -515,7 +487,7 @@
       "price": 66240,
       "reviews": 7516,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -532,7 +504,7 @@
       "price": 6590,
       "reviews": 44864,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 최대 1kg라 대용량 반죽·고기 계량엔 부족, 배터리가 떨어지면 바로 못 씀 · 패스: 눈대중 요리에 만족하면 불필요",
@@ -547,7 +519,7 @@
       "price": 35190,
       "reviews": 313,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -564,7 +536,7 @@
       "price": 31210,
       "reviews": 361,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 보온 시간이 지나면 미지근해지고 세척할 부품이 많으면 매일 쓰기 번거로움 · 패스: 회사에 전자레인지가 있으면 일반 도시락통이 가벼움",
@@ -579,7 +551,7 @@
       "price": 29610,
       "reviews": 23896,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -596,7 +568,7 @@
       "price": 56660,
       "reviews": 374,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 코팅 팬은 금속 조리도구·강한 불에 수명이 짧아짐 · 패스: 스테인리스 팬 관리에 익숙하면 불필요",
@@ -611,7 +583,7 @@
       "price": 31320,
       "reviews": 178,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 뚜껑 패킹 세척을 미루면 냄새가 배임 · 패스: 배달 위주라 보관 재료가 적으면 불필요",
@@ -626,7 +598,7 @@
       "price": 48400,
       "reviews": 51582,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -838,8 +810,8 @@
       "title": "홈플래닛 3단 높이조절 모니터 받침대",
       "price": 12010,
       "reviews": 2423,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -855,8 +827,8 @@
       "title": "애플 아이패드 A16 128GB Wi-Fi",
       "price": 693500,
       "reviews": 9690,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -872,8 +844,8 @@
       "title": "로지텍 무소음 무선 마우스 M331 블랙",
       "price": 24870,
       "reviews": 27472,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -889,8 +861,8 @@
       "title": "노스바유 싱글 모니터암 NB F80 화이트",
       "price": 29000,
       "reviews": 8315,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "studio",
@@ -907,8 +879,8 @@
       "title": "홈플래닛 LED 모니터 조명 터치식 스크린바, 블랙",
       "price": 16730,
       "reviews": 832,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -924,8 +896,8 @@
       "title": "레토 짱구는 못말려 대형 마우스 장패드, 파자마, 2개",
       "price": 14800,
       "reviews": 5221,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -941,8 +913,8 @@
       "title": "로지텍 K380S 키보드",
       "price": 35600,
       "reviews": 8068,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -958,8 +930,8 @@
       "title": "로지텍 C920 웹캠",
       "price": 142690,
       "reviews": 712,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -975,8 +947,8 @@
       "title": "펠로우즈 발 받침대",
       "price": 18200,
       "reviews": 37,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -992,8 +964,8 @@
       "title": "로지텍 H390 헤드셋",
       "price": 38690,
       "reviews": 195,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -1009,8 +981,8 @@
       "title": "브라더 PT-P300BT 라벨프린터",
       "price": 79000,
       "reviews": 854,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -1026,8 +998,8 @@
       "title": "캐논 PIXMA TS3490 복합기",
       "price": 84900,
       "reviews": 2344,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -1043,8 +1015,8 @@
       "title": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입",
       "price": 6290,
       "reviews": 100,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1060,8 +1032,8 @@
       "title": "잔비오 이동식 슬림 틈새 선반, 화이트",
       "price": 10990,
       "reviews": 1582,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [],
       "con": "단점: 슬림 틈새형(폭 제한)·이동식 바퀴 · 패스: 넓은 수납장 필요 시",
@@ -1075,8 +1047,8 @@
       "title": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P",
       "price": 8910,
       "reviews": 1988,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [],
       "con": "단점: 도톰한 쿠션감은 기대 어려움 · 패스: 발바닥 쿠션용 매트 원할 시",
@@ -1107,8 +1079,8 @@
       "title": "유토렉스 UV LED 칫솔 살균기 UTC-83UV 블랙 (스탠드·벽걸이)",
       "price": 49900,
       "reviews": 761,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [],
       "con": "단점: 충전·청소 관리 필요, 살균 효과는 제품 표기 범위를 넘어 단정할 수 없음 · 패스: 칫솔을 자주 교체하고 통풍이 잘되면 필요성이 낮음",
@@ -1122,8 +1094,8 @@
       "title": "파나소닉 헤어드라이어 EH-NA0J",
       "price": 229000,
       "reviews": 95,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [],
       "con": "단점: 비싸고 본체가 커서 좁은 선반에 불편 · 패스: 짧은 머리면 기존 드라이어로 충분",
@@ -1137,8 +1109,8 @@
       "title": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
       "price": 41990,
       "reviews": 899,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [],
       "con": "단점: 물통이 작아 셔츠 몇 벌마다 물을 채워야 하고, 두꺼운 코트 주름은 여러 번 지나가야 함 · 패스: 정장·셔츠를 매일 각 잡아 다려야 하면 스탠드형이 나음",
@@ -1152,8 +1124,8 @@
       "title": "코멧 캔들워머 + 캔들 + 할로겐전구 2P 세트",
       "price": 20990,
       "reviews": 3132,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1169,8 +1141,8 @@
       "title": "홈플래닛 충전식 LED 스탠드 무드등 + 리모컨 세트",
       "price": 9890,
       "reviews": 3500,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "desk"
@@ -1186,8 +1158,8 @@
       "title": "KURUA 두툼포근 극세사 겨울 이불",
       "price": 22100,
       "reviews": 1529,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1203,8 +1175,8 @@
       "title": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
       "price": 23760,
       "reviews": 20500,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "desk"
@@ -1220,8 +1192,8 @@
       "title": "금깨비 극세사 와플 무릎담요",
       "price": 8250,
       "reviews": 1589,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "desk",
@@ -1239,8 +1211,8 @@
       "title": "히즈엔 무선 충전식 동작 감지 센서등 자동인식 led 붙이는 조명, 웜옐로우, 1개",
       "price": 8700,
       "reviews": 8189,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1256,8 +1228,8 @@
       "title": "온더플로어 딥슬립 방한 99.9% 암막커튼 2P",
       "price": 27550,
       "reviews": 698,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1273,8 +1245,8 @@
       "title": "필립스 휴 화이트 전구 9W",
       "price": 41700,
       "reviews": 103,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [],
       "con": "단점: 앱·브리지 설정이 필요하고 일반 전구보다 비쌈 · 패스: 벽 스위치만으로 충분하면 일반 전구",
@@ -1426,7 +1398,7 @@
       "price": 12900,
       "reviews": 17977,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1443,7 +1415,7 @@
       "price": 5800,
       "reviews": 204,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1460,7 +1432,7 @@
       "price": 15900,
       "reviews": 1303,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [],
       "con": "단점: 밀착형이라 안경 김서림·얼굴형 따라 압박감 · 패스: 넉넉한 목도리형 원할 시",
@@ -1475,7 +1447,7 @@
       "price": 23700,
       "reviews": 10257,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1492,7 +1464,7 @@
       "price": 15930,
       "reviews": 444,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1509,7 +1481,7 @@
       "price": 4990,
       "reviews": 746,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1525,8 +1497,8 @@
       "title": "매직브라이트 도톰한 엠보싱 빅사이즈 물티슈 80매 × 10개",
       "price": 19900,
       "reviews": 7621,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -1543,8 +1515,8 @@
       "title": "터치 라이트 고농축 실내건조 세탁세제 에이프릴, 2.5L × 4개",
       "price": 17860,
       "reviews": 2306,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1560,8 +1532,8 @@
       "title": "잘풀리는집 두툼이화장지 3겹 30m, 30롤",
       "price": 14480,
       "reviews": 2490,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1578,7 +1550,7 @@
       "price": 5950,
       "reviews": 75775,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1594,8 +1566,8 @@
       "title": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
       "price": 22060,
       "reviews": 60835,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [],
       "con": "단점: 4.1L 대용량(보관·옮기기 부담)·쿠폰가 변동 · 패스: 소용량·무향 선호 시",
@@ -1805,8 +1777,8 @@
       "title": "네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개",
       "price": 8910,
       "reviews": 53154,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1822,8 +1794,8 @@
       "title": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 6개",
       "price": 37180,
       "reviews": 18073,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -1839,8 +1811,8 @@
       "title": "소프트터치 프라임 호텔수건 180g 30수 면사, 진그레이, 10개",
       "price": 26500,
       "reviews": 6038,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -1910,7 +1882,7 @@
       "price": 5400,
       "reviews": 2884,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -1927,7 +1899,7 @@
       "price": 9900,
       "reviews": 2441,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "camping",
@@ -1945,7 +1917,7 @@
       "price": 5930,
       "reviews": 1397,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "parents"
@@ -2014,8 +1986,8 @@
       "title": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
       "price": 31900,
       "reviews": 335619,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2031,8 +2003,8 @@
       "title": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 6개",
       "price": 32480,
       "reviews": 251513,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2048,8 +2020,8 @@
       "title": "펑크린 배수구세정제, 2L, 6개",
       "price": 21420,
       "reviews": 113627,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2154,7 +2126,7 @@
       "price": 72890,
       "reviews": 3241,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2171,7 +2143,7 @@
       "price": 35280,
       "reviews": 10403,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2188,7 +2160,7 @@
       "price": 32980,
       "reviews": 10843,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2205,7 +2177,7 @@
       "price": 23900,
       "reviews": 8736,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2222,7 +2194,7 @@
       "price": 25070,
       "reviews": 44287,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2239,7 +2211,7 @@
       "price": 32490,
       "reviews": 2969,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2256,7 +2228,7 @@
       "price": 31600,
       "reviews": 13518,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 미니볼 4p라 성인 밥그릇으론 작음 · 패스: 밥공기까지 포함한 홈세트가 필요하면",
@@ -2271,7 +2243,7 @@
       "price": 9900,
       "reviews": 28192,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -2289,7 +2261,7 @@
       "price": 18180,
       "reviews": 4420,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
       "con": "단점: 28cm 깊은 팬이라 1인 조리엔 크고 부피를 차지함 · 패스: 작은 편수냄비를 찾으면",
@@ -2304,7 +2276,7 @@
       "price": 68560,
       "reviews": 1399,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2321,7 +2293,7 @@
       "price": 62900,
       "reviews": 3316,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2337,8 +2309,8 @@
       "title": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY, 진그레이, 싱글(105 x 180 cm)",
       "price": 42900,
       "reviews": 14762,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2355,8 +2327,8 @@
       "title": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
       "price": 34990,
       "reviews": 7328,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2373,8 +2345,8 @@
       "title": "유니맥스 오방향 전기난로, UMH-2518KQ, white",
       "price": 50990,
       "reviews": 2051,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2391,8 +2363,8 @@
       "title": "니코 미니 오일 라디에이터, WH-M05",
       "price": 26800,
       "reviews": 2142,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2409,8 +2381,8 @@
       "title": "위닉스 뽀송 인버터 제습기 19L, DXJE193-LMK",
       "price": 357680,
       "reviews": 1011,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2427,8 +2399,8 @@
       "title": "루메나 온풍기, WARMER POT PRO, 모던베이지",
       "price": 68990,
       "reviews": 1121,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2445,8 +2417,8 @@
       "title": "한일플러스 고급 양면 전기요 HIP-3000, 해링본그레이, 대",
       "price": 39000,
       "reviews": 1833,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2463,8 +2435,8 @@
       "title": "한일의료기 거실용 온돌마루 전기매트 난초, 미니(70x183cm)",
       "price": 57200,
       "reviews": 10623,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2635,8 +2607,8 @@
       "title": "카멜 싱글 모니터암 CA1, 1세트",
       "price": 28710,
       "reviews": 4855,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2652,8 +2624,8 @@
       "title": "아임홈리빙 심플C 모니터 받침대, 화이트",
       "price": 9990,
       "reviews": 2544,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2669,8 +2641,8 @@
       "title": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩, 투명, 60cm x 60cm x 2mm, 1개",
       "price": 8660,
       "reviews": 16549,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2686,8 +2658,8 @@
       "title": "야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드, 라이트 그레이",
       "price": 9700,
       "reviews": 15807,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2703,8 +2675,8 @@
       "title": "모던하우스 포르타 컴팩트 책상 정리함, 아이보리, 1개",
       "price": 7460,
       "reviews": 18422,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2720,8 +2692,8 @@
       "title": "시스맥스 서랍 책꽂이 42300, 화이트",
       "price": 18070,
       "reviews": 13351,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2737,8 +2709,8 @@
       "title": "카시오 일반 계산기 JS-40B, 블랙, 1개",
       "price": 38620,
       "reviews": 1457,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2754,8 +2726,8 @@
       "title": "체어포커스 알라딘 메쉬 회전 의자 AL-360, 그레이",
       "price": 55700,
       "reviews": 2378,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -2771,8 +2743,8 @@
       "title": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01, 화이트",
       "price": 29900,
       "reviews": 4073,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -2789,8 +2761,8 @@
       "title": "노바리빙 3단 다용도 문걸이 수납선반, 화이트, 2개",
       "price": 41640,
       "reviews": 11259,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2806,8 +2778,8 @@
       "title": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370, 1단, 클리어 + 화이트, 3개",
       "price": 23510,
       "reviews": 6529,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2823,8 +2795,8 @@
       "title": "락앤락 음식물 쓰레기통, 브라운, 2개",
       "price": 20730,
       "reviews": 34086,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2840,8 +2812,8 @@
       "title": "가쯔 캐릭터더블윈도우행거옷커버고급형, 1개입, 3개",
       "price": 23730,
       "reviews": 3640,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2857,8 +2829,8 @@
       "title": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이, 파란색, 20개",
       "price": 6770,
       "reviews": 3235,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2874,8 +2846,8 @@
       "title": "보노하우스 모던 틈새 슬림 서랍장 3단, 투명, 2개",
       "price": 35810,
       "reviews": 2509,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2891,8 +2863,8 @@
       "title": "코튼클라우드 호텔수건 200g 40수 코마사, 블루그레이, 5개",
       "price": 19900,
       "reviews": 52824,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2909,8 +2881,8 @@
       "title": "일상나눔 빨아쓰는 깨지지 않는 규조토 발매트, 시바견, 1개",
       "price": 10630,
       "reviews": 14972,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2926,8 +2898,8 @@
       "title": "몬스터랙 플러스 철제 선반, 4단, 아이보리",
       "price": 87500,
       "reviews": 1166,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -2944,8 +2916,8 @@
       "title": "코멧 홈 프리미엄 방수 매트리스 커버, 화이트",
       "price": 6280,
       "reviews": 97670,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2961,8 +2933,8 @@
       "title": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 루나아이보리",
       "price": 14780,
       "reviews": 32679,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2978,8 +2950,8 @@
       "title": "퓨어리 지퍼형 순면 양면 베개커버",
       "price": 8550,
       "reviews": 22847,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -2995,8 +2967,8 @@
       "title": "더릭스홈 9존 토퍼 매트리스, 라벤더, 12cm",
       "price": 98010,
       "reviews": 16528,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3012,8 +2984,8 @@
       "title": "오스람 안정기내장형램프 20W E26, 주광색, 25개",
       "price": 64000,
       "reviews": 18150,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3030,8 +3002,8 @@
       "title": "코멧 3단 책장, 화이트",
       "price": 19580,
       "reviews": 32695,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3048,8 +3020,8 @@
       "title": "샤바스 컬러스토리 서랍장 400, 화이트, 1단, 3개",
       "price": 43490,
       "reviews": 5983,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3065,8 +3037,8 @@
       "title": "순수 코일 현관매트 120 x 100 cm 두께 12mm, 초코, 2개",
       "price": 43550,
       "reviews": 2119,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3083,8 +3055,8 @@
       "title": "코코도르 디퓨저, 프렌치라벤더, 200ml, 5개",
       "price": 25040,
       "reviews": 191177,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3100,8 +3072,8 @@
       "title": "아망떼 소울메이트 장모 극세사 침대패드, 소프트핑크",
       "price": 18620,
       "reviews": 4210,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3117,8 +3089,8 @@
       "title": "케이크린업 물걸레 청소포 30매, 10개",
       "price": 14210,
       "reviews": 31098,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3134,8 +3106,8 @@
       "title": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p, 3개",
       "price": 13020,
       "reviews": 9232,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3151,8 +3123,8 @@
       "title": "랩신 냄새제거 다목적 알코올 티슈 캡형, 45g, 50매입, 4개",
       "price": 14820,
       "reviews": 8171,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3168,8 +3140,8 @@
       "title": "코멧 막대걸레 + 정전기 청소포 30매 4팩, 2세트",
       "price": 19380,
       "reviews": 6587,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3185,8 +3157,8 @@
       "title": "스카치브라이트 클린컷 테이프 클리너 세트 리필 8개입, 2개",
       "price": 55800,
       "reviews": 4247,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3202,8 +3174,8 @@
       "title": "데일리라이크 타포린 분리수거함 세트, 혼합색상, 1세트",
       "price": 10080,
       "reviews": 3700,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3219,8 +3191,8 @@
       "title": "스카트 유리거울 이지앤퀵 청소티슈 30p, 20개",
       "price": 42660,
       "reviews": 5385,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3237,8 +3209,8 @@
       "title": "피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개",
       "price": 16020,
       "reviews": 150350,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3255,8 +3227,8 @@
       "title": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
       "price": 26600,
       "reviews": 125001,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3272,8 +3244,8 @@
       "title": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
       "price": 10990,
       "reviews": 125686,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3289,8 +3261,8 @@
       "title": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
       "price": 29160,
       "reviews": 84447,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3307,8 +3279,8 @@
       "title": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
       "price": 4640,
       "reviews": 68497,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3324,8 +3296,8 @@
       "title": "엄마의선택 과탄산소다 표백제, 3kg, 1개",
       "price": 10890,
       "reviews": 53777,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3342,8 +3314,8 @@
       "title": "울샴푸 오리지널 리필, 1.5L, 4개",
       "price": 14700,
       "reviews": 49731,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3612,7 +3584,7 @@
       "price": 46250,
       "reviews": 1100,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "camping",
@@ -3630,7 +3602,7 @@
       "price": 9430,
       "reviews": 48490,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3647,7 +3619,7 @@
       "price": 13910,
       "reviews": 14153,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3664,7 +3636,7 @@
       "price": 9900,
       "reviews": 20005,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3682,7 +3654,7 @@
       "price": 6500,
       "reviews": 6900,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3835,8 +3807,8 @@
       "title": "테리파머 호텔 수건 200g 30수 면사, 화이트, 20개",
       "price": 54910,
       "reviews": 18402,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3853,8 +3825,8 @@
       "title": "코튼클라우드 호텔수건 220g 40수, 딥그레이, 5개",
       "price": 23750,
       "reviews": 4564,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3870,8 +3842,8 @@
       "title": "송월타월 호텔 수건 180g 40수 코마사, 진청, 10개",
       "price": 40800,
       "reviews": 4356,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3888,8 +3860,8 @@
       "title": "호텔컬렉션 엑스 34 고리 핸드타월, 그레이, 12개",
       "price": 26880,
       "reviews": 3885,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3905,8 +3877,8 @@
       "title": "코튼하모니 호텔수건 200g 40수 코마사, 캔디핑크, 5개",
       "price": 20320,
       "reviews": 4190,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3922,8 +3894,8 @@
       "title": "송월타월 클린무지 세면타월 150g 30수 면사, 화이트, 10개",
       "price": 27200,
       "reviews": 2988,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3939,8 +3911,8 @@
       "title": "퓨어썸 비타 샤워기 리필필터, 3개, 플라워가든향",
       "price": 28560,
       "reviews": 5883,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3956,8 +3928,8 @@
       "title": "대림바스 수압상승 샤워헤드, 5개, 크롬",
       "price": 49500,
       "reviews": 3891,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -3973,8 +3945,8 @@
       "title": "노바리빙 디지털 온습도계 ML0758, 블랙, 1개",
       "price": 15200,
       "reviews": 5469,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -3991,8 +3963,8 @@
       "title": "데일리라이크 디자인 발매트, 위드 미 01 Otter",
       "price": 11120,
       "reviews": 5294,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4008,8 +3980,8 @@
       "title": "쁘리엘르 보들보들 자카드 미끄럼방지 발매트, 마루베이지",
       "price": 8820,
       "reviews": 3849,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4025,8 +3997,8 @@
       "title": "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 90 x 150 cm, 하늘, 1개",
       "price": 23330,
       "reviews": 1260,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4042,8 +4014,8 @@
       "title": "미리내 변기커버 O자, 화이트, 3개",
       "price": 32920,
       "reviews": 2673,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4059,8 +4031,8 @@
       "title": "VAPE 팝업타입 일회용 페이스 타올, 6개",
       "price": 26010,
       "reviews": 13409,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4077,8 +4049,8 @@
       "title": "가쯔 검정집게 바지걸이, 블랙, 120개",
       "price": 31680,
       "reviews": 14626,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4095,8 +4067,8 @@
       "title": "에스제이 회전형 논슬립 어깨뿔방지 옷걸이, 그레이, 20개",
       "price": 8250,
       "reviews": 2327,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4112,8 +4084,8 @@
       "title": "비스비바 밀폐 음식물 쓰레기통 2L, 아이보리, 6개",
       "price": 31400,
       "reviews": 2326,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4129,8 +4101,8 @@
       "title": "하늬통상 린넨 방수 이불정리함, 골드브라운, 특대형(60 x 50 x 26 cm), 8개",
       "price": 56000,
       "reviews": 2585,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4147,8 +4119,8 @@
       "title": "스파이더락 스마트접착 논슬립 선반 휴지걸이, 실버, 2개",
       "price": 29800,
       "reviews": 1619,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4164,8 +4136,8 @@
       "title": "광동 손베임방지 이사박스, 네이비, 10개",
       "price": 40000,
       "reviews": 3765,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4181,8 +4153,8 @@
       "title": "헤트라스 대용량 디퓨저, 북스토어, 20개",
       "price": 153560,
       "reviews": 104816,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4198,8 +4170,8 @@
       "title": "코코도르 디퓨저 리필, 우디호텔, 500ml, 6개",
       "price": 27450,
       "reviews": 85070,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4215,8 +4187,8 @@
       "title": "쿤달 시그니처 퍼퓸 디퓨저 세트, 히노키, 500ml, 4개",
       "price": 34000,
       "reviews": 84281,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4232,8 +4204,8 @@
       "title": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 아쿠아키스, 260ml, 2개",
       "price": 9920,
       "reviews": 47058,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4249,8 +4221,8 @@
       "title": "코코도르 디퓨저 리필액, 너의 비누향, 200ml, 5개",
       "price": 12340,
       "reviews": 24766,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4266,8 +4238,8 @@
       "title": "코코도르 블랙에디션 디퓨저, 블랙체리, 500ml, 3개",
       "price": 23060,
       "reviews": 21422,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4283,8 +4255,8 @@
       "title": "에이센트 퍼퓸드 디퓨저, 그린에어리, 200ml, 8개",
       "price": 34760,
       "reviews": 26413,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4300,8 +4272,8 @@
       "title": "더허브샵 홈닥터 디퓨져, 애완동물&음식냄새, 100ml, 3개",
       "price": 18750,
       "reviews": 7478,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4317,8 +4289,8 @@
       "title": "코코도르 자 캔들 M, 윈터쟈스민, 340g, 6개",
       "price": 35180,
       "reviews": 7840,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4334,8 +4306,8 @@
       "title": "양키캔들 스몰자 캔들, 어텀앰버, 104g, 3개",
       "price": 22410,
       "reviews": 10192,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4351,8 +4323,8 @@
       "title": "타포 스마트 Wi-Fi 멀티 컬러 전구 8.7W L530E, 기타색, 6개",
       "price": 53940,
       "reviews": 7922,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4369,8 +4341,8 @@
       "title": "블링라이트 JS 삼파장 전구 20W, 주광색, 50개",
       "price": 85250,
       "reviews": 5480,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4387,8 +4359,8 @@
       "title": "보드래 순면 누빔패드, 스노우",
       "price": 19360,
       "reviews": 5754,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4404,8 +4376,8 @@
       "title": "마틸라 스테이 고정밴드 침대패드, 아이보리",
       "price": 23920,
       "reviews": 3930,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4421,8 +4393,8 @@
       "title": "루아베 빨아쓰는 베개 지퍼형, 차콜그레이, 12개",
       "price": 111040,
       "reviews": 5444,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4439,8 +4411,8 @@
       "title": "밀로앤개비 애착 동물베개 커버 + 마이크로 베개솜 세트, 딜런(공룡)",
       "price": 35340,
       "reviews": 2030,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "parents"
@@ -4456,8 +4428,8 @@
       "title": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
       "price": 110670,
       "reviews": 2940,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4474,8 +4446,8 @@
       "title": "가쯔 다용도 콤팩트 스툴 접이식 의자 XL 2p, 라이트 그레이, 10개",
       "price": 111200,
       "reviews": 4430,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4492,8 +4464,8 @@
       "title": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장, 2단, 화이트",
       "price": 55390,
       "reviews": 1296,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4510,8 +4482,8 @@
       "title": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
       "price": 51090,
       "reviews": 16143,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4527,8 +4499,8 @@
       "title": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형, 엘리아옐로우",
       "price": 27900,
       "reviews": 2224,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4546,7 +4518,7 @@
       "price": 22200,
       "reviews": 124154,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4564,7 +4536,7 @@
       "price": 10040,
       "reviews": 94613,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4580,8 +4552,8 @@
       "title": "피죤 드릴펑, 2L, 4개",
       "price": 16530,
       "reviews": 88623,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4598,7 +4570,7 @@
       "price": 17760,
       "reviews": 36929,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4615,8 +4587,8 @@
       "title": "비트 오투 산소 표백제, 3kg, 6개",
       "price": 42930,
       "reviews": 32081,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "parents",
@@ -4633,8 +4605,8 @@
       "title": "홈스타 엘지 막힌곳을 부탁해 매직펑펑, 2L, 3개",
       "price": 11160,
       "reviews": 25764,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4651,7 +4623,7 @@
       "price": 26200,
       "reviews": 15782,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4668,7 +4640,7 @@
       "price": 24680,
       "reviews": 15011,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4685,7 +4657,7 @@
       "price": 12800,
       "reviews": 10405,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4702,7 +4674,7 @@
       "price": 17840,
       "reviews": 6972,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4719,7 +4691,7 @@
       "price": 69400,
       "reviews": 6171,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4735,8 +4707,8 @@
       "title": "레인보우샵 과탄산소다 베이직, 2kg, 5개",
       "price": 28800,
       "reviews": 119392,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4754,7 +4726,7 @@
       "price": 21600,
       "reviews": 3254,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4771,7 +4743,7 @@
       "price": 23760,
       "reviews": 2758,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4788,7 +4760,7 @@
       "price": 23500,
       "reviews": 13475,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4804,8 +4776,8 @@
       "title": "기본에 물걸레청소포 표준형, 12개",
       "price": 22700,
       "reviews": 12188,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4821,8 +4793,8 @@
       "title": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p, 4개",
       "price": 24930,
       "reviews": 4780,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4838,8 +4810,8 @@
       "title": "몬스터겔 초강력 마르지 않는 캐치앤락 도톰한 물걸레 청소포 리필 24p, 2개",
       "price": 20780,
       "reviews": 2193,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4855,8 +4827,8 @@
       "title": "아쿠아던 쓰레기봉투 뽑아쓰는 배접형 잘 찢어지지 않는 대용량 분리수거 재활용 비닐봉투, 200개, 80L",
       "price": 15690,
       "reviews": 4240,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4872,8 +4844,8 @@
       "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 400개, 100L",
       "price": 46800,
       "reviews": 59584,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4890,8 +4862,8 @@
       "title": "촘촘 튼튼 사각 세탁망 30 x 40cm, 화이트, 12개",
       "price": 11700,
       "reviews": 1139,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4907,8 +4879,8 @@
       "title": "아이템톡 하이얀 이불 빨래 건조대, 화이트",
       "price": 25860,
       "reviews": 2405,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4924,8 +4896,8 @@
       "title": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
       "price": 11900,
       "reviews": 7363,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4941,8 +4913,8 @@
       "title": "코멧 프리미엄 부드러운 천연펄프 미용티슈, 280매, 36개",
       "price": 48740,
       "reviews": 153775,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4959,8 +4931,8 @@
       "title": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 본품, 1L, 6개",
       "price": 26900,
       "reviews": 206736,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -4977,8 +4949,8 @@
       "title": "헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개",
       "price": 26080,
       "reviews": 116093,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -4994,8 +4966,8 @@
       "title": "코멧 하이드로콜로이드 스팟패치 원형, 120개입, 5개",
       "price": 36050,
       "reviews": 55972,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5011,8 +4983,8 @@
       "title": "아이깨끗해 항균 폼 핸드솝 리필 레몬향, 1.8L, 3개",
       "price": 25320,
       "reviews": 47412,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5028,8 +5000,8 @@
       "title": "생활공작소 라텍스 고무장갑 일반형, 파스텔블루, 중(M), 6개",
       "price": 12150,
       "reviews": 40421,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5045,8 +5017,8 @@
       "title": "스위스어드밴스 알카라인 AAA 건전지 카드형, 5개입, 45개",
       "price": 69000,
       "reviews": 33658,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5063,8 +5035,8 @@
       "title": "에너자이저 알카라인 파워 AA 건전지, 16개입, 4개",
       "price": 32310,
       "reviews": 49362,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5081,8 +5053,8 @@
       "title": "코디 라벤더 스페셜 3겹 롤화장지, 30m, 30롤, 3개",
       "price": 30800,
       "reviews": 218467,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5099,8 +5071,8 @@
       "title": "크리넥스 울트라클린 천연펄프 3겹 고급롤화장지, 27m, 30개입, 3개",
       "price": 53810,
       "reviews": 105300,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5117,8 +5089,8 @@
       "title": "모나리자 천연펄프 미용티슈, 300매, 12개",
       "price": 16970,
       "reviews": 49147,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5135,8 +5107,8 @@
       "title": "크리넥스 잘닦이는 엠보싱 점보 물티슈 캡형, 70매, 4개",
       "price": 7900,
       "reviews": 19867,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5152,8 +5124,8 @@
       "title": "물먹는하마 옷장용 본품, 300g, 54개",
       "price": 61900,
       "reviews": 91610,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5170,8 +5142,8 @@
       "title": "페브리즈 섬유탈취제 강력탈취 상쾌한향 리필, 320ml, 6개",
       "price": 22850,
       "reviews": 48894,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5188,8 +5160,8 @@
       "title": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품 3p, 110g, 3세트",
       "price": 33200,
       "reviews": 27585,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5205,8 +5177,8 @@
       "title": "피죤 습기제로 제습제 본품, 275g, 18개",
       "price": 13900,
       "reviews": 23507,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5222,8 +5194,8 @@
       "title": "스카트 사계절 습기제거제 옷장 쏙 본품 10P, 300g, 30개",
       "price": 158820,
       "reviews": 12576,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5240,8 +5212,8 @@
       "title": "해피데이 포켓형 핫팩 100g, 100개",
       "price": 33860,
       "reviews": 89391,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5257,8 +5229,8 @@
       "title": "하루온 붙이는 핫팩 50g 10개입, 18개",
       "price": 60180,
       "reviews": 54336,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5275,8 +5247,8 @@
       "title": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
       "price": 9800,
       "reviews": 20970,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5439,7 +5411,7 @@
       "price": 12900,
       "reviews": 43598,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5457,7 +5429,7 @@
       "price": 14780,
       "reviews": 16217,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5475,7 +5447,7 @@
       "price": 29900,
       "reviews": 14676,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5493,7 +5465,7 @@
       "price": 38900,
       "reviews": 11329,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5511,7 +5483,7 @@
       "price": 35060,
       "reviews": 6705,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5529,7 +5501,7 @@
       "price": 27900,
       "reviews": 6636,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5547,7 +5519,7 @@
       "price": 30190,
       "reviews": 4050,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5565,7 +5537,7 @@
       "price": 22410,
       "reviews": 2751,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5583,7 +5555,7 @@
       "price": 21900,
       "reviews": 2633,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5601,7 +5573,7 @@
       "price": 102580,
       "reviews": 2421,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5619,7 +5591,7 @@
       "price": 12800,
       "reviews": 2176,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5637,7 +5609,7 @@
       "price": 37720,
       "reviews": 1660,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5655,7 +5627,7 @@
       "price": 20480,
       "reviews": 108962,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5673,7 +5645,7 @@
       "price": 30060,
       "reviews": 84499,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5691,7 +5663,7 @@
       "price": 11400,
       "reviews": 40389,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5709,7 +5681,7 @@
       "price": 17010,
       "reviews": 29782,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5726,7 +5698,7 @@
       "price": 10600,
       "reviews": 27456,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5744,7 +5716,7 @@
       "price": 5000,
       "reviews": 27398,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5762,7 +5734,7 @@
       "price": 8260,
       "reviews": 22888,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5780,7 +5752,7 @@
       "price": 39330,
       "reviews": 21090,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5798,7 +5770,7 @@
       "price": 62250,
       "reviews": 20329,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -5816,7 +5788,7 @@
       "price": 19110,
       "reviews": 14983,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -5835,7 +5807,7 @@
       "price": 21800,
       "reviews": 14105,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -5852,7 +5824,7 @@
       "price": 14070,
       "reviews": 8008,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -6271,8 +6243,8 @@
       "title": "제트스트림 볼펜 SXN-150 0.7mm, 블루, 40개",
       "price": 34560,
       "reviews": 22221,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6289,8 +6261,8 @@
       "title": "델리 5단 심조절 레트로 우드 디자인 연필깎이 71160, 화이트, 2개",
       "price": 12760,
       "reviews": 19806,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6307,8 +6279,8 @@
       "title": "델가드 샤프펜슬 화이트, 0.5mm, 12개",
       "price": 35020,
       "reviews": 12243,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6325,8 +6297,8 @@
       "title": "모나미 보드마카, 적색, 30개",
       "price": 11460,
       "reviews": 10572,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6343,8 +6315,8 @@
       "title": "캠퍼스 왕지퍼 펜파우치, 네이비, 2개",
       "price": 14910,
       "reviews": 8657,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6361,8 +6333,8 @@
       "title": "포포팬시 캠퍼스 노트 3, 블랙, 15개",
       "price": 12150,
       "reviews": 8336,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6379,8 +6351,8 @@
       "title": "희망사무포인트 리클 클리어 파일 40매, 하늘, 8개",
       "price": 14000,
       "reviews": 7998,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6397,8 +6369,8 @@
       "title": "프릭션 볼 슬림 3색 볼펜 0.38mm, 펄핑크, 2개",
       "price": 8980,
       "reviews": 7212,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6415,8 +6387,8 @@
       "title": "모트모트 텐미닛 플래너 100DAYS, 샤인피치, 2개",
       "price": 12340,
       "reviews": 6721,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -6434,7 +6406,7 @@
       "price": 16870,
       "reviews": 10022,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -6452,7 +6424,7 @@
       "price": 88760,
       "reviews": 9134,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6470,7 +6442,7 @@
       "price": 9740,
       "reviews": 8335,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6488,7 +6460,7 @@
       "price": 14300,
       "reviews": 8264,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -6506,7 +6478,7 @@
       "price": 5300,
       "reviews": 8087,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6524,7 +6496,7 @@
       "price": 11980,
       "reviews": 7429,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6542,7 +6514,7 @@
       "price": 13540,
       "reviews": 6892,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6560,7 +6532,7 @@
       "price": 29080,
       "reviews": 6765,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -6578,7 +6550,7 @@
       "price": 22800,
       "reviews": 6643,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -6596,7 +6568,7 @@
       "price": 24100,
       "reviews": 6368,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6614,7 +6586,7 @@
       "price": 28640,
       "reviews": 5080,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio"
@@ -6847,7 +6819,7 @@
       "price": 9360,
       "reviews": 71931,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6865,7 +6837,7 @@
       "price": 42010,
       "reviews": 55357,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6883,7 +6855,7 @@
       "price": 33800,
       "reviews": 30066,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6901,7 +6873,7 @@
       "price": 6850,
       "reviews": 14785,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -6918,7 +6890,7 @@
       "price": 24000,
       "reviews": 11515,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -6936,7 +6908,7 @@
       "price": 7280,
       "reviews": 8678,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -6953,7 +6925,7 @@
       "price": 44040,
       "reviews": 8558,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -7112,8 +7084,8 @@
       "title": "로드메일코리아 고급형 코팅필름 코팅지 100mic, A4, 400개",
       "price": 30240,
       "reviews": 19853,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7129,8 +7101,8 @@
       "title": "몬스터겔 다용도 초강력 실리콘 양면테이프 30mm x 1m, 투명, 20개",
       "price": 128340,
       "reviews": 9983,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "studio",
@@ -7147,8 +7119,8 @@
       "title": "모나미 둥근닙 유성매직, 흑색, 72개입",
       "price": 38940,
       "reviews": 8583,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7164,8 +7136,8 @@
       "title": "포포팬시 3000 캠퍼스 스프링 노트, 네이비, 4개",
       "price": 10550,
       "reviews": 7217,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7181,8 +7153,8 @@
       "title": "산리오 케이스 문구세트, 마이멜로디, 4개",
       "price": 9600,
       "reviews": 7086,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -7199,8 +7171,8 @@
       "title": "투코비 코마 삼각 그립 교정연필 B 세트 TC-P02, 혼합색상, 144개",
       "price": 35560,
       "reviews": 6647,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -7217,8 +7189,8 @@
       "title": "자바펜 e 오피스 볼펜 0.7mm, 블랙, 108개",
       "price": 27170,
       "reviews": 4788,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7234,8 +7206,8 @@
       "title": "매드스탬프 키치 포토앨범 프로, 화이트, 30매",
       "price": 11380,
       "reviews": 4559,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -7252,8 +7224,8 @@
       "title": "알라딘상사 포켓몬스터 자동 비밀금고, 레드, 1개",
       "price": 15780,
       "reviews": 4433,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -7270,8 +7242,8 @@
       "title": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm, 레트로 모먼트, 1개",
       "price": 11510,
       "reviews": 4409,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "studio",
@@ -7288,8 +7260,8 @@
       "title": "스테들러 제도 샤프 블랙 925-15, 0.7mm, 3개",
       "price": 8920,
       "reviews": 3391,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7305,8 +7277,8 @@
       "title": "포스트잇 노트 접착메모지 654, 노랑, 100매, 10개",
       "price": 13100,
       "reviews": 2867,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7322,8 +7294,8 @@
       "title": "시스맥스 EL 3 서류받침, COOLGRAY, 3단",
       "price": 10720,
       "reviews": 2121,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -7900,7 +7872,7 @@
       "price": 8900,
       "reviews": 34945,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -7917,7 +7889,7 @@
       "price": 9000,
       "reviews": 24112,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -7934,7 +7906,7 @@
       "price": 9460,
       "reviews": 11147,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -7951,7 +7923,7 @@
       "price": 10520,
       "reviews": 9698,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -7968,7 +7940,7 @@
       "price": 9900,
       "reviews": 15095,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -7985,7 +7957,7 @@
       "price": 9100,
       "reviews": 10442,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8002,7 +7974,7 @@
       "price": 43900,
       "reviews": 15854,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8019,7 +7991,7 @@
       "price": 4500,
       "reviews": 6854,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8036,7 +8008,7 @@
       "price": 4800,
       "reviews": 8229,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8053,7 +8025,7 @@
       "price": 8900,
       "reviews": 6030,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8070,7 +8042,7 @@
       "price": 9300,
       "reviews": 6579,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8087,7 +8059,7 @@
       "price": 9900,
       "reviews": 6221,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio"
@@ -8104,7 +8076,7 @@
       "price": 10900,
       "reviews": 12349,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8122,7 +8094,7 @@
       "price": 15900,
       "reviews": 1873,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8140,7 +8112,7 @@
       "price": 37560,
       "reviews": 1554,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8158,7 +8130,7 @@
       "price": 43300,
       "reviews": 2630,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8176,7 +8148,7 @@
       "price": 17800,
       "reviews": 1536,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8194,7 +8166,7 @@
       "price": 31210,
       "reviews": 1253,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8212,7 +8184,7 @@
       "price": 32000,
       "reviews": 3339,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8643,8 +8615,8 @@
       "title": "화랑 점보 프로 미니 지우개, White, 30세트",
       "price": 28610,
       "reviews": 3820,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -8661,8 +8633,8 @@
       "title": "투코비 코마 삼각지우개연필 HB SG-208, 혼합색상, 96개",
       "price": 17800,
       "reviews": 3339,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -8679,8 +8651,8 @@
       "title": "카피어랜드 3:1 더블 와이어링 100개입, 14.3mm, 골드, 2박스",
       "price": 26630,
       "reviews": 6406,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -8697,8 +8669,8 @@
       "title": "산리오 인기있는 문구세트 마이멜로디, 마이멜로디(핑크), 2개",
       "price": 8000,
       "reviews": 3122,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -8715,8 +8687,8 @@
       "title": "포켓몬스터 아동 자동 연필깎이, 랜덤 발송, 6개",
       "price": 35580,
       "reviews": 1500,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -8734,7 +8706,7 @@
       "price": 48800,
       "reviews": 4776,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8752,7 +8724,7 @@
       "price": 23620,
       "reviews": 1408,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -8770,7 +8742,7 @@
       "price": 19090,
       "reviews": 2582,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -8788,7 +8760,7 @@
       "price": 42000,
       "reviews": 2391,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -8806,7 +8778,7 @@
       "price": 56500,
       "reviews": 1249,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -8824,7 +8796,7 @@
       "price": 13670,
       "reviews": 2759,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -9022,7 +8994,7 @@
       "price": 14380,
       "reviews": 67367,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9040,7 +9012,7 @@
       "price": 42940,
       "reviews": 31725,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9058,7 +9030,7 @@
       "price": 47000,
       "reviews": 9366,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9076,7 +9048,7 @@
       "price": 22410,
       "reviews": 5305,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9094,7 +9066,7 @@
       "price": 94390,
       "reviews": 4838,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "parents",
@@ -9112,7 +9084,7 @@
       "price": 28310,
       "reviews": 14245,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9130,7 +9102,7 @@
       "price": 30000,
       "reviews": 7565,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -9148,7 +9120,7 @@
       "price": 26910,
       "reviews": 6792,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9166,7 +9138,7 @@
       "price": 51520,
       "reviews": 3727,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -9345,8 +9317,8 @@
       "title": "캐치웰 CX PRO 매직타워 N 무선청소기, 알리숨 화이트, CX PRO N",
       "price": 269000,
       "reviews": 2187,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9363,8 +9335,8 @@
       "title": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상",
       "price": 143000,
       "reviews": 1512,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9382,7 +9354,7 @@
       "price": 14050,
       "reviews": 2337,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9399,8 +9371,8 @@
       "title": "HanilMedical 고급 전기요 곰인형, 그레이, 싱글(1000 x 1800 mm)",
       "price": 25900,
       "reviews": 3800,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9417,8 +9389,8 @@
       "title": "본사 공식 카보니 IOT 탄소매트 카본 전기매트, 라지킹 기본형, 극세사그레이",
       "price": 227920,
       "reviews": 1053,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "parents",
@@ -9471,8 +9443,8 @@
       "title": "스파이더락 무타공 스마트접착 다용도 주방수납 정리선반, 실버, 2개",
       "price": 24360,
       "reviews": 1401,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9489,8 +9461,8 @@
       "title": "코디 기름먹는 UKP 천연펄프 키친타올, 6롤, 20개",
       "price": 92280,
       "reviews": 44616,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9507,8 +9479,8 @@
       "title": "크린랩 크린백 25cm x 35cm, 중(M), 400개입, 18개",
       "price": 152050,
       "reviews": 78523,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9525,8 +9497,8 @@
       "title": "EZn이지엔 베이직 싱글지퍼백, 미니(XS), 240개입, 5개",
       "price": 39100,
       "reviews": 3247,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9543,8 +9515,8 @@
       "title": "현대오피스페이퍼프랜드 코팅필름, A4, 250개",
       "price": 19900,
       "reviews": 6209,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -9561,8 +9533,8 @@
       "title": "바르네 풀테이프 BGT-0180 8.4mm x 12m, 그린, 25개",
       "price": 37500,
       "reviews": 4236,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -9579,8 +9551,8 @@
       "title": "모더너리 레트로 기계식 계산기, 크림 화이트, 5개",
       "price": 20860,
       "reviews": 1077,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -9597,8 +9569,8 @@
       "title": "올준 사무실 책상 방수 PVC 매트, 투명, 60cm x 60cm x 2mm, 2개",
       "price": 18230,
       "reviews": 12832,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "desk",
@@ -9615,8 +9587,8 @@
       "title": "쾌청 식탁 유리대용 테이블 매트 모서리 라운딩, 투명, 70cm x 130cm x 2mm, 2개",
       "price": 54410,
       "reviews": 10226,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -9634,7 +9606,7 @@
       "price": 13230,
       "reviews": 3170,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "camping",
@@ -10587,7 +10559,7 @@
       "price": 31720,
       "reviews": 29248,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10605,7 +10577,7 @@
       "price": 42000,
       "reviews": 3786,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10623,7 +10595,7 @@
       "price": 5470,
       "reviews": 5353,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -10641,7 +10613,7 @@
       "price": 15360,
       "reviews": 1264,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10659,7 +10631,7 @@
       "price": 91140,
       "reviews": 31321,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10677,7 +10649,7 @@
       "price": 17250,
       "reviews": 1700,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10695,7 +10667,7 @@
       "price": 14500,
       "reviews": 2709,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10713,7 +10685,7 @@
       "price": 19700,
       "reviews": 7767,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10731,7 +10703,7 @@
       "price": 15120,
       "reviews": 3906,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10749,7 +10721,7 @@
       "price": 40520,
       "reviews": 4356,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10768,7 +10740,7 @@
       "price": 36920,
       "reviews": 1112,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10786,7 +10758,7 @@
       "price": 16200,
       "reviews": 4599,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10804,7 +10776,7 @@
       "price": 14960,
       "reviews": 4435,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10822,7 +10794,7 @@
       "price": 12250,
       "reviews": 4681,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -10840,7 +10812,7 @@
       "price": 44100,
       "reviews": 1396,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -10964,8 +10936,8 @@
       "title": "쾌청 책상 데스크 식탁 테이블 매트 CNC 엣지, 투명, 60cm x 90cm x 3mm, 3개",
       "price": 36550,
       "reviews": 5804,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -10981,8 +10953,8 @@
       "title": "우체국 택배박스 2호 소량 대량 이사박스 종이 박스 B골, 5개",
       "price": 4400,
       "reviews": 3217,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -10999,8 +10971,8 @@
       "title": "포포팬시 룰루랄라 초등 영어 노트, 그린, 20개",
       "price": 16200,
       "reviews": 2752,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -11016,8 +10988,8 @@
       "title": "파카 병잉크 큉크 57ml, 블루블랙, 2개",
       "price": 19220,
       "reviews": 2918,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -11033,8 +11005,8 @@
       "title": "모나미 트리피스 삼각 볼펜 0.7mm, 블랙, 36개",
       "price": 7900,
       "reviews": 2364,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk"
@@ -11051,7 +11023,7 @@
       "price": 39000,
       "reviews": 1902,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -11069,7 +11041,7 @@
       "price": 14940,
       "reviews": 2691,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio"
@@ -11086,7 +11058,7 @@
       "price": 190750,
       "reviews": 3273,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio"
@@ -11103,7 +11075,7 @@
       "price": 88740,
       "reviews": 1343,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -11121,7 +11093,7 @@
       "price": 58710,
       "reviews": 8183,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio"
@@ -11138,7 +11110,7 @@
       "price": 44800,
       "reviews": 1186,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11156,7 +11128,7 @@
       "price": 61920,
       "reviews": 1537,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11174,7 +11146,7 @@
       "price": 35110,
       "reviews": 41223,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio"
@@ -11190,8 +11162,8 @@
       "title": "코코도르 티라이트, 안티타바코, 10g, 50개",
       "price": 9810,
       "reviews": 17243,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11208,8 +11180,8 @@
       "title": "라이프그래피 막대풍선, 랜덤 발송, 200개",
       "price": 10300,
       "reviews": 2553,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11802,7 +11774,7 @@
       "price": 24470,
       "reviews": 24895,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11820,7 +11792,7 @@
       "price": 25300,
       "reviews": 23099,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11838,7 +11810,7 @@
       "price": 14230,
       "reviews": 16106,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11856,7 +11828,7 @@
       "price": 11250,
       "reviews": 5034,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11874,7 +11846,7 @@
       "price": 22260,
       "reviews": 8789,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11892,7 +11864,7 @@
       "price": 19900,
       "reviews": 5012,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11910,7 +11882,7 @@
       "price": 8720,
       "reviews": 4179,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11928,7 +11900,7 @@
       "price": 4140,
       "reviews": 3304,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -11946,7 +11918,7 @@
       "price": 5660,
       "reviews": 2754,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11964,7 +11936,7 @@
       "price": 17370,
       "reviews": 1996,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -11982,7 +11954,7 @@
       "price": 86330,
       "reviews": 1478,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12000,7 +11972,7 @@
       "price": 66000,
       "reviews": 1458,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "parents",
@@ -12215,8 +12187,8 @@
       "title": "네오텍스 260N 요술풍선 100p, 스탠다드혼합, 5개",
       "price": 35000,
       "reviews": 6666,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "parents",
@@ -12233,8 +12205,8 @@
       "title": "제브라 드라픽스 샤프, 0.3mm, 10개",
       "price": 23820,
       "reviews": 2630,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12251,8 +12223,8 @@
       "title": "포포팬시 열공 룰루랄라 수학노트, 화이트 + 블루 + 민트 + 옐로우, 16개입",
       "price": 22110,
       "reviews": 2639,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12269,8 +12241,8 @@
       "title": "현대오피스페이퍼프랜드 제본표지 비닐커버, 사선흑색, A4, 300개",
       "price": 29700,
       "reviews": 3422,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12287,8 +12259,8 @@
       "title": "아이콘스 카카오프렌즈 3색 볼펜 0.7mm 6p 세트, 혼합 색상, 1세트",
       "price": 13500,
       "reviews": 1414,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12305,8 +12277,8 @@
       "title": "아모스 글라스데코 미니썬데코 중장비 만들기 세트, 혼합색상, 10개",
       "price": 40500,
       "reviews": 1327,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12323,8 +12295,8 @@
       "title": "스카치 순간접착제 멀티팩 액상타입 + 젤타입 세트, 10세트",
       "price": 79800,
       "reviews": 2922,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12341,8 +12313,8 @@
       "title": "아이클레이 KIDS, 분홍, 80g, 50세트",
       "price": 106250,
       "reviews": 2477,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12359,8 +12331,8 @@
       "title": "청운 칼라칩 L홀더 A4 20p, 연두, 9개",
       "price": 26010,
       "reviews": 1070,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12522,7 +12494,7 @@
       "price": 86310,
       "reviews": 3639,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -12540,7 +12512,7 @@
       "price": 13320,
       "reviews": 2213,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12558,7 +12530,7 @@
       "price": 17200,
       "reviews": 2184,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -12576,7 +12548,7 @@
       "price": 44800,
       "reviews": 2055,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -12594,7 +12566,7 @@
       "price": 27360,
       "reviews": 2437,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -12684,7 +12656,7 @@
       "price": 39930,
       "reviews": 3191,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12702,7 +12674,7 @@
       "price": 8540,
       "reviews": 2407,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12720,7 +12692,7 @@
       "price": 56320,
       "reviews": 2401,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12738,7 +12710,7 @@
       "price": 15330,
       "reviews": 1366,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk",
@@ -12755,8 +12727,8 @@
       "title": "코멧 키친 천연펄프 키친타올 롤형 140매 3겹, 24롤, 5개",
       "price": 69420,
       "reviews": 6026,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12773,8 +12745,8 @@
       "title": "기본에 울트라엠보 위생 크린장갑, 100개입, 5개",
       "price": 11760,
       "reviews": 1620,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12791,8 +12763,8 @@
       "title": "슬라이드스트로우 재사용 빨대 롱버전 믹스, 4개, 6세트",
       "price": 29430,
       "reviews": 2752,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -12809,8 +12781,8 @@
       "title": "크리넥스 더 마스터 키친타월, 3롤, 5개",
       "price": 38500,
       "reviews": 1971,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13675,7 +13647,7 @@
       "price": 41550,
       "reviews": 19172,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13693,7 +13665,7 @@
       "price": 31280,
       "reviews": 13807,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13711,7 +13683,7 @@
       "price": 33500,
       "reviews": 13314,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13729,7 +13701,7 @@
       "price": 43000,
       "reviews": 3601,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio"
@@ -13746,7 +13718,7 @@
       "price": 29990,
       "reviews": 5778,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13764,7 +13736,7 @@
       "price": 13900,
       "reviews": 2229,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13782,7 +13754,7 @@
       "price": 26460,
       "reviews": 3729,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13800,7 +13772,7 @@
       "price": 25050,
       "reviews": 3414,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13818,7 +13790,7 @@
       "price": 32210,
       "reviews": 4155,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13836,7 +13808,7 @@
       "price": 15100,
       "reviews": 4739,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13854,7 +13826,7 @@
       "price": 13500,
       "reviews": 1570,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -13872,7 +13844,7 @@
       "price": 16900,
       "reviews": 1260,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14032,8 +14004,8 @@
       "title": "스포홀릭 LED 야광 셔틀콕, 랜덤 발송, 4개입, 1개",
       "price": 6400,
       "reviews": 4041,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "camping",
@@ -14050,8 +14022,8 @@
       "title": "포포팬시 스페이스 3단 펜파우치, 카키, 6개",
       "price": 42420,
       "reviews": 2569,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14068,8 +14040,8 @@
       "title": "룬룬 667 멜로우 스탠다드 필통, 포레스트그린, 3개",
       "price": 41750,
       "reviews": 2407,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14086,8 +14058,8 @@
       "title": "지구화학 불어펜, 12색, 12세트",
       "price": 80480,
       "reviews": 2306,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14104,8 +14076,8 @@
       "title": "모나미 매직 잉크, 흑색, 12개",
       "price": 9650,
       "reviews": 2122,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14122,8 +14094,8 @@
       "title": "프릭션 라이트 형광펜, 소프트바이올렛, 20개",
       "price": 15390,
       "reviews": 1992,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14140,8 +14112,8 @@
       "title": "파이롯트 쥬스업 볼펜 0.5mm, 20개, 블랙",
       "price": 25250,
       "reviews": 1775,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14158,8 +14130,8 @@
       "title": "올바른라벨 레이저 잉크젯 공용 흰색 라벨지, 12칸, 300개",
       "price": 28600,
       "reviews": 1467,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14176,8 +14148,8 @@
       "title": "투코비 코마 삼각그립 교정연필 2B, 혼합색상, 72개",
       "price": 17800,
       "reviews": 1292,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14194,8 +14166,8 @@
       "title": "피너츠 스누피 클립보드 A4, 랜덤 발송, 2개",
       "price": 6850,
       "reviews": 1196,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -14213,7 +14185,7 @@
       "price": 36160,
       "reviews": 3216,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14231,7 +14203,7 @@
       "price": 28280,
       "reviews": 1305,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio"
@@ -14248,7 +14220,7 @@
       "price": 14940,
       "reviews": 1538,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14266,7 +14238,7 @@
       "price": 35700,
       "reviews": 1463,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -14284,7 +14256,7 @@
       "price": 81780,
       "reviews": 1598,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14370,7 +14342,7 @@
       "price": 296000,
       "reviews": 2215,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14388,7 +14360,7 @@
       "price": 134000,
       "reviews": 1518,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14406,7 +14378,7 @@
       "price": 55900,
       "reviews": 4304,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14424,7 +14396,7 @@
       "price": 10230,
       "reviews": 1217,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio"
@@ -14440,8 +14412,8 @@
       "title": "글래드 매직랩, 43.4m, 24개",
       "price": 184170,
       "reviews": 39633,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14458,8 +14430,8 @@
       "title": "모나리자 네이처블랑 에어볼 키친타올, 150매, 96개",
       "price": 76320,
       "reviews": 11871,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14476,8 +14448,8 @@
       "title": "삼아삭스호일 e 쿠킹호일, 30m, 30개",
       "price": 125050,
       "reviews": 9697,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14494,8 +14466,8 @@
       "title": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm, 100개, 10개입",
       "price": 59850,
       "reviews": 5135,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14620,8 +14592,8 @@
       "title": "해피데이 포켓용 대용량 핫팩 150g, 100개",
       "price": 43900,
       "reviews": 62910,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14638,8 +14610,8 @@
       "title": "불곰하사 파스형 쏘핫 붙이는 핫팩 50g, 200개",
       "price": 33020,
       "reviews": 23926,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14656,8 +14628,8 @@
       "title": "불곰하사 깔창핫팩 260mm, 40개",
       "price": 25320,
       "reviews": 22869,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14674,8 +14646,8 @@
       "title": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 2개",
       "price": 18770,
       "reviews": 26457,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14692,8 +14664,8 @@
       "title": "스코홈 북유럽 감성 뽁뽁이 5.5T, 슈퍼스타",
       "price": 18900,
       "reviews": 14154,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14710,8 +14682,8 @@
       "title": "바로문풍지 사계절 우레탄 문풍지 9mm x 18mm x 3m, 5개",
       "price": 6080,
       "reviews": 23899,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14728,8 +14700,8 @@
       "title": "생활더하기 5중날 투명 문풍지 6m 2P, 2세트",
       "price": 8940,
       "reviews": 22682,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14746,8 +14718,8 @@
       "title": "코멧 원터치 난방텐트 + 보관가방",
       "price": 29990,
       "reviews": 9058,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14764,8 +14736,8 @@
       "title": "신일 EMF 전기요 SEB-H110CP, 혼합색상, 싱글 (100 x 180 cm)",
       "price": 44900,
       "reviews": 3078,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14782,8 +14754,8 @@
       "title": "한경희생활과학 PTC 타워형 사무실 가정용 온풍기 전기히터, HAAN-P5000M, 화이트",
       "price": 48900,
       "reviews": 2116,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14800,8 +14772,8 @@
       "title": "네이쳐리빙 모던데일 뽀송 메모리폼 욕실 발매트, 그레이",
       "price": 8400,
       "reviews": 4947,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14818,8 +14790,8 @@
       "title": "메종드아야 심플 물빠짐 목욕가방, 매트그레이",
       "price": 9110,
       "reviews": 3136,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14836,8 +14808,8 @@
       "title": "마켓플랜 논슬립 정장 옷걸이, 그레이, 30개",
       "price": 28650,
       "reviews": 1604,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14854,8 +14826,8 @@
       "title": "숲과사람들 1+1 빨아쓰는 깨지지 않는 금전수 황금 돈나무 발매트 60*40cm 80*50cm 120*40cm, 황금 금전수",
       "price": 17900,
       "reviews": 2816,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14872,8 +14844,8 @@
       "title": "테리파머 스트라이프 디자인 선염 호텔 수건 180g 30수 면사, 베이비블루 + 베이비핑크, 5개",
       "price": 22070,
       "reviews": 2161,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14890,8 +14862,8 @@
       "title": "더착한원이스토리 헤링본 호텔 수건 타올 200g 40수 코마사, 포레스트그린, 5개",
       "price": 17370,
       "reviews": 1325,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14908,8 +14880,8 @@
       "title": "송월타월 업소용 세면타올 76g 면사, 화이트, 20개",
       "price": 27100,
       "reviews": 1797,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14926,8 +14898,8 @@
       "title": "호아인터 등 때타올 때장갑 등 때밀이, 1세트, 2개입, 블랙",
       "price": 8990,
       "reviews": 1317,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14944,8 +14916,8 @@
       "title": "홈앤하우스 자국남지 않는 논슬립 코팅 바지걸이, 크림화이트, 200개",
       "price": 92620,
       "reviews": 4295,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14962,8 +14934,8 @@
       "title": "아이리스 국내 제조 다용도 심플 리빙박스 OCA, 투명, 20개",
       "price": 37100,
       "reviews": 4040,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14980,8 +14952,8 @@
       "title": "코멧 홈 3단 다용도 문걸이 수납선반 L 훅사이즈, 블랙, 2개",
       "price": 36310,
       "reviews": 3025,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -14998,8 +14970,8 @@
       "title": "스파이더락 스텐 수건걸이10, 실버, 2개",
       "price": 18600,
       "reviews": 2376,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15016,8 +14988,8 @@
       "title": "이소품 담다 접이식 바스켓, 핑크, 1개",
       "price": 16300,
       "reviews": 1713,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15034,8 +15006,8 @@
       "title": "퐁퐁 주방세제, 2.9L, 4개",
       "price": 27970,
       "reviews": 7338,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15052,8 +15024,8 @@
       "title": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 2개",
       "price": 6120,
       "reviews": 36467,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15070,8 +15042,8 @@
       "title": "참그린 석류식초 설거지 주방세제 리필, 860ml, 2개",
       "price": 6110,
       "reviews": 19099,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15088,8 +15060,8 @@
       "title": "유한락스 오리지날, 15kg, 1개",
       "price": 16830,
       "reviews": 10295,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "parents",
@@ -15106,8 +15078,8 @@
       "title": "인앳홈 벽부착 변기 청소솔, 그레이, 2개",
       "price": 8760,
       "reviews": 10394,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15124,8 +15096,8 @@
       "title": "스카치브라이트 올뉴 더블액션 물걸레 청소포 표준형 20p, 5개",
       "price": 36220,
       "reviews": 4818,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15142,8 +15114,8 @@
       "title": "한샘 양날개 프레쉬 건조대, 크림화이트 + 라이트그레이",
       "price": 36360,
       "reviews": 4524,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15160,8 +15132,8 @@
       "title": "유한클로락스 청소세정티슈 프레시 센트 75매, 4개",
       "price": 25270,
       "reviews": 2852,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15178,8 +15150,8 @@
       "title": "팬물산 스텐 접이식 빨래건조대, 화이트",
       "price": 12590,
       "reviews": 3304,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15196,8 +15168,8 @@
       "title": "러버메이드 리빌 스프레이맙 밀대청소기 + 청소물통 + 극세사패드 3p, 3세트",
       "price": 109440,
       "reviews": 3436,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15214,8 +15186,8 @@
       "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1L, 5개",
       "price": 28370,
       "reviews": 259377,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15232,8 +15204,8 @@
       "title": "피죤 고농축 실내건조 시그니처 섬유유연제 미스틱 레인 리필, 2.3L, 2개",
       "price": 15300,
       "reviews": 31561,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15250,8 +15222,8 @@
       "title": "울샴푸 오리지널 본품, 3L, 2개",
       "price": 16210,
       "reviews": 114969,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15268,8 +15240,8 @@
       "title": "피죤 레귤러 섬유유연제 옐로미모사 리필, 2.3L, 4개",
       "price": 13020,
       "reviews": 95178,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15286,8 +15258,8 @@
       "title": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
       "price": 17910,
       "reviews": 72018,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15304,8 +15276,8 @@
       "title": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
       "price": 16450,
       "reviews": 51791,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15322,8 +15294,8 @@
       "title": "베네베딩 소프트 방수 매트리스 커버 밴드형",
       "price": 6350,
       "reviews": 25110,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15340,8 +15312,8 @@
       "title": "네모라인 국내생산 지퍼형 구름베개솜, 1개",
       "price": 8420,
       "reviews": 14538,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15358,8 +15330,8 @@
       "title": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 베이지",
       "price": 27450,
       "reviews": 6199,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15376,8 +15348,8 @@
       "title": "마르셀린 알러쉴드 베이직 베개솜, 화이트, 1개",
       "price": 14260,
       "reviews": 4184,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15394,8 +15366,8 @@
       "title": "1+1 HOMEY NEST 완벽 빛차단 3중직 단열 방풍 암막커튼 거실 커텐 아일렛형",
       "price": 20270,
       "reviews": 10538,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15412,8 +15384,8 @@
       "title": "쉬즈홈 트루디 아일렛 암막 커튼 1p",
       "price": 12510,
       "reviews": 6305,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15430,8 +15402,8 @@
       "title": "라뽐므 노르빅 극세사 겨울 토퍼, 애쉬 그레이",
       "price": 33800,
       "reviews": 5390,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15448,8 +15420,8 @@
       "title": "라뽐므 노르빅 호텔식 이불커버, 카멜베이지",
       "price": 20550,
       "reviews": 5444,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15466,8 +15438,8 @@
       "title": "조우니 모모독 롱 바디필로우, 블루",
       "price": 21740,
       "reviews": 1672,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15484,8 +15456,8 @@
       "title": "라이톤 LED 일자 천장등 등기구 50W, 주광색",
       "price": 9900,
       "reviews": 3523,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15502,8 +15474,8 @@
       "title": "티야드 자세교정 공부 사무용 의자 허리받침 컴퓨터 메쉬 사무실의자, 화이트 + 그레이",
       "price": 39900,
       "reviews": 10735,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15520,8 +15492,8 @@
       "title": "하우디가구 칼라 박스, 엔틱옹이, 4단",
       "price": 29350,
       "reviews": 12171,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15538,8 +15510,8 @@
       "title": "쓰리엠 스카치 다용도테이프 550 리필 12mm x 30m, 혼합색상, 60개",
       "price": 60120,
       "reviews": 2442,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15556,8 +15528,8 @@
       "title": "하이브라이트 복사용지 A4용지 80g, 5000개, A4",
       "price": 32900,
       "reviews": 8154,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15574,8 +15546,8 @@
       "title": "잘잘리오 쁘띠 어린이 안전 테이프 디스펜서, 06 스카이 블루, 2개",
       "price": 28920,
       "reviews": 9975,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15592,8 +15564,8 @@
       "title": "Vtech 스티커 리무버 마카펜, 5개",
       "price": 14660,
       "reviews": 2619,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15610,8 +15582,8 @@
       "title": "델리 수정테이프 5mm x 6m, 마카롱블루, 10개",
       "price": 11870,
       "reviews": 7901,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15628,8 +15600,8 @@
       "title": "포포팬시 해피 돼지 저금통, 민트, 3개",
       "price": 17010,
       "reviews": 3668,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15646,8 +15618,8 @@
       "title": "디즈니 캐릭터 기자 수첩 40매, 혼합색상, 3개입",
       "price": 3320,
       "reviews": 1393,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -15664,8 +15636,8 @@
       "title": "원그리드 DIY 명화그리기 세트 캔버스 유화 그림그리기, 레몬 스플래시, 1개",
       "price": 11330,
       "reviews": 1371,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15683,7 +15655,7 @@
       "price": 8580,
       "reviews": 13368,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15701,7 +15673,7 @@
       "price": 5600,
       "reviews": 12526,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15719,7 +15691,7 @@
       "price": 19800,
       "reviews": 10977,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15952,8 +15924,8 @@
       "title": "충성 포켓용 핫팩 대형 160g, 30개",
       "price": 15810,
       "reviews": 21643,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15970,8 +15942,8 @@
       "title": "마이핫 보온대 160g, 40개",
       "price": 27200,
       "reviews": 20151,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -15988,8 +15960,8 @@
       "title": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
       "price": 5900,
       "reviews": 14053,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16006,8 +15978,8 @@
       "title": "탐사 홈 5중날 투명 문풍지 6M, 2개",
       "price": 6190,
       "reviews": 10643,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16024,8 +15996,8 @@
       "title": "코멧 국내생산 쉽게붙이는 접착식 실크 단열 폼 벽지, 펄 화이트",
       "price": 23490,
       "reviews": 10070,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16042,8 +16014,8 @@
       "title": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기, HAAN-HD700M, 핑크 그레이",
       "price": 26900,
       "reviews": 4691,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16060,8 +16032,8 @@
       "title": "PERFFIER 고급 탄소열선 전기요 1인용/2인용 절전형 침대 전기매트 8단 정밀온도조절 자동꺼짐 타이머 과열방지 이중안전보호 세탁기 울코스 가능, 싱글(100*180cm), 그레이",
       "price": 44900,
       "reviews": 1217,
-      "cat": "winter",
-      "catLabel": "난방·계절가전",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16079,7 +16051,7 @@
       "price": 12900,
       "reviews": 18751,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16097,7 +16069,7 @@
       "price": 111900,
       "reviews": 27249,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16115,7 +16087,7 @@
       "price": 51480,
       "reviews": 22181,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16133,7 +16105,7 @@
       "price": 18900,
       "reviews": 19373,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16151,7 +16123,7 @@
       "price": 9010,
       "reviews": 24604,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16169,7 +16141,7 @@
       "price": 9800,
       "reviews": 37287,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16187,7 +16159,7 @@
       "price": 64900,
       "reviews": 22164,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16205,7 +16177,7 @@
       "price": 162820,
       "reviews": 3627,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "parents",
@@ -16223,7 +16195,7 @@
       "price": 97680,
       "reviews": 19547,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16241,7 +16213,7 @@
       "price": 165500,
       "reviews": 12001,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16259,7 +16231,7 @@
       "price": 34760,
       "reviews": 7896,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16277,7 +16249,7 @@
       "price": 19660,
       "reviews": 45537,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16295,7 +16267,7 @@
       "price": 40370,
       "reviews": 8714,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16313,7 +16285,7 @@
       "price": 38710,
       "reviews": 3876,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16331,7 +16303,7 @@
       "price": 17200,
       "reviews": 27930,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16349,7 +16321,7 @@
       "price": 31500,
       "reviews": 11897,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16367,7 +16339,7 @@
       "price": 190500,
       "reviews": 2946,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "camping",
@@ -16385,7 +16357,7 @@
       "price": 75810,
       "reviews": 2352,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16403,7 +16375,7 @@
       "price": 31900,
       "reviews": 1975,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16420,8 +16392,8 @@
       "title": "피죤퓨어 뽀드득 주방세제 자몽향, 2개, 1.2L",
       "price": 4670,
       "reviews": 10683,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16438,8 +16410,8 @@
       "title": "자연퐁 스팀워시 3X 식기세척기용 캡슐 세제 30입, 300g, 2세트",
       "price": 19700,
       "reviews": 3622,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16456,8 +16428,8 @@
       "title": "홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 3개",
       "price": 16780,
       "reviews": 25828,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16474,8 +16446,8 @@
       "title": "피죤 무때제로 욕실용 세정제, 4개, 500ml",
       "price": 10900,
       "reviews": 22609,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16492,8 +16464,8 @@
       "title": "세이프 천연미네랄 주방세제 오리지널 리필, 1L, 3개",
       "price": 14280,
       "reviews": 19033,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16510,8 +16482,8 @@
       "title": "홈스타 보글보글 발포 배수구 세정제, 120g, 3개",
       "price": 10390,
       "reviews": 5638,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16528,8 +16500,8 @@
       "title": "제트스트림 3색 볼펜 0.5mm SXE3-404-05, 화이트, 6개",
       "price": 21130,
       "reviews": 5015,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16546,8 +16518,8 @@
       "title": "동아피엠에스 전문가용 고급 색연필, 72색, 1개",
       "price": 19040,
       "reviews": 2275,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16564,8 +16536,8 @@
       "title": "마이다스 클리어화일 인덱스 A4 100매, 연두색, 1개",
       "price": 5610,
       "reviews": 1535,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16582,8 +16554,8 @@
       "title": "모나미 중간글씨용 네임펜 Fine, 흑색, 60개",
       "price": 30190,
       "reviews": 17710,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16600,8 +16572,8 @@
       "title": "화신 더블클립, 특대 2호, 2개입, 10세트",
       "price": 35900,
       "reviews": 2893,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16618,8 +16590,8 @@
       "title": "지구화학 뽀롱뽀롱뽀로로 샤프식 색연필, 24색, 2개",
       "price": 11750,
       "reviews": 3864,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "parents",
@@ -16636,8 +16608,8 @@
       "title": "듀오백 이지풋 2단 각도조절 책상 발받침대, 그레이",
       "price": 41300,
       "reviews": 1247,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16654,8 +16626,8 @@
       "title": "바우아토 스티코팝 멀티 라벨 네임스티커 무선 블루투스 미니 감열식 라벨 프린터, 화이트, 1개",
       "price": 32000,
       "reviews": 1983,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16672,8 +16644,8 @@
       "title": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100, 화이트",
       "price": 8730,
       "reviews": 1094,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16690,8 +16662,8 @@
       "title": "한솔카피 복사용지 80g, A4, 5000매",
       "price": 37810,
       "reviews": 5208,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16708,8 +16680,8 @@
       "title": "블루마토 PP 사각 라벨2 스티커 견출지, F, 10개입, 50개",
       "price": 35200,
       "reviews": 1200,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16726,8 +16698,8 @@
       "title": "카시오 12단 계산기 MX-120B, 혼합 색상, 1개",
       "price": 10100,
       "reviews": 1567,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16744,8 +16716,8 @@
       "title": "[스테들러]925 25 실버샤프, 0.7mm, 1개",
       "price": 9900,
       "reviews": 2394,
-      "cat": "desk",
-      "catLabel": "사무·공부·책상템",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -16762,8 +16734,8 @@
       "title": "러버랩 팔목라인 고무장갑, 그레이, 대(L), 75개",
       "price": 157000,
       "reviews": 42405,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16780,8 +16752,8 @@
       "title": "리뉴 후레쉬 렌즈 세정액, 500ml, 6개",
       "price": 27530,
       "reviews": 97988,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16798,8 +16770,8 @@
       "title": "스카치 마루보호패드 대용량 SP845, 베이지, 6개",
       "price": 31320,
       "reviews": 2392,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16816,8 +16788,8 @@
       "title": "하비티 건조가 빠른 데일리 수건 150g 30수 면사, 그린, 10개",
       "price": 18900,
       "reviews": 4458,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16834,8 +16806,8 @@
       "title": "퓨어썸 퍼퓸 비밀 샤워기필터, 4개, 라벤더블로썸",
       "price": 45000,
       "reviews": 2451,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16852,8 +16824,8 @@
       "title": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
       "price": 15900,
       "reviews": 19855,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16870,8 +16842,8 @@
       "title": "피죤 강력탈취 섬유유연제 바이올렛 가든 리필, 2.3L, 2개",
       "price": 7200,
       "reviews": 19271,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16888,8 +16860,8 @@
       "title": "쉬슬러 산소 액체형 표백제, 2L, 1개입, 2개",
       "price": 12500,
       "reviews": 15234,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16906,8 +16878,8 @@
       "title": "다우니 탈취파워 고농축 섬유유연제 레몬그라스와 라일락 리필, 2.6L, 1개",
       "price": 13170,
       "reviews": 40426,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16924,8 +16896,8 @@
       "title": "비트 진드기 액체세제 드럼용 본품, 3L, 1개입, 4개",
       "price": 31500,
       "reviews": 37999,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16942,8 +16914,8 @@
       "title": "디누스 별 2인용 극세사 전기방석 JH2018A, 네이비, 45 x 87 cm",
       "price": 25900,
       "reviews": 9535,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16960,8 +16932,8 @@
       "title": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버",
       "price": 15920,
       "reviews": 6522,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16978,8 +16950,8 @@
       "title": "아망떼 깨끗하고 폭신한 간절기 이불솜, 화이트",
       "price": 28420,
       "reviews": 2165,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -16996,8 +16968,8 @@
       "title": "바운티풀 프리미엄 코마사 사틴면 호텔 이불커버, 핑크, 1개",
       "price": 38310,
       "reviews": 2874,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17014,8 +16986,8 @@
       "title": "보드래 순면 매트리스 커버",
       "price": 17760,
       "reviews": 11682,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17032,8 +17004,8 @@
       "title": "마틸라 디저트 차렵이불",
       "price": 34910,
       "reviews": 5472,
-      "cat": "interior",
-      "catLabel": "침구·인테리어·조명",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17393,7 +17365,7 @@
       "price": 39520,
       "reviews": 13390,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -17411,7 +17383,7 @@
       "price": 10220,
       "reviews": 13037,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -17429,7 +17401,7 @@
       "price": 23610,
       "reviews": 12657,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "parents",
@@ -17447,7 +17419,7 @@
       "price": 107000,
       "reviews": 5744,
       "cat": "kitchen",
-      "catLabel": "주방·식기",
+      "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [
         "desk",
@@ -17465,7 +17437,7 @@
       "price": 34950,
       "reviews": 17540,
       "cat": "fashion",
-      "catLabel": "방한·패션잡화",
+      "catLabel": "패션·잡화",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17483,7 +17455,7 @@
       "price": 40900,
       "reviews": 2028,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17501,7 +17473,7 @@
       "price": 11900,
       "reviews": 1531,
       "cat": "sports",
-      "catLabel": "스포츠·레저·홈트",
+      "catLabel": "스포츠·홈트",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17518,8 +17490,8 @@
       "title": "크리오 생활물가 과탄산소다 다목적 세정제, 1kg, 6개",
       "price": 33000,
       "reviews": 3355,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17536,8 +17508,8 @@
       "title": "혜림봉투 접착식 투명 OPP 봉투, 400개",
       "price": 5170,
       "reviews": 3335,
-      "cat": "stationery",
-      "catLabel": "문구·오피스",
+      "cat": "desk_office",
+      "catLabel": "사무·문구·책상템",
       "kind": "ad",
       "sit": [
         "desk",
@@ -17554,8 +17526,8 @@
       "title": "쉬슬러 울트라 액티브 초고농축 캡슐세제 릴리향, 100개입, 2개",
       "price": 16900,
       "reviews": 11765,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17572,8 +17544,8 @@
       "title": "홈스타 락스와 세제 후로랄파인, 750ml, 6개",
       "price": 14040,
       "reviews": 69813,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17590,8 +17562,8 @@
       "title": "액츠 파워젤 액상세제 플로럴향 본품, 14L, 1개입, 1개",
       "price": 27190,
       "reviews": 35451,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17609,7 +17581,7 @@
       "price": 4400,
       "reviews": 34293,
       "cat": "appliance",
-      "catLabel": "생활가전·헤어케어",
+      "catLabel": "생활·계절가전",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17626,8 +17598,8 @@
       "title": "피죤 고농축 강력탈취 오리지널 섬유유연제 오션 후레쉬향 본품, 6L, 1개",
       "price": 20150,
       "reviews": 28046,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17644,8 +17616,8 @@
       "title": "시스테마 스펀지 치실 랜덤발송, 40m, 1개입, 30개",
       "price": 49700,
       "reviews": 22851,
-      "cat": "living",
-      "catLabel": "욕실·수납·정리",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17662,8 +17634,8 @@
       "title": "비앤비 젖병세정제 거품형, 550ml, 12개",
       "price": 53100,
       "reviews": 17432,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "parents",
@@ -17680,8 +17652,8 @@
       "title": "홈스타 락스와 세제 허벌시트러스, 750ml, 4개",
       "price": 10390,
       "reviews": 15708,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17698,8 +17670,8 @@
       "title": "샤프란꽃담초 허브부케가르니 섬유유연제 연꽃 앤 유칼립투스 본품, 5.5L, 4개",
       "price": 57800,
       "reviews": 15138,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17716,8 +17688,8 @@
       "title": "샤프란 섬유유연제 코튼 베이비파우더 본품, 3.1L, 6개",
       "price": 24650,
       "reviews": 15051,
-      "cat": "daily",
-      "catLabel": "생필품·세제·화장지",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17734,8 +17706,8 @@
       "title": "메소드 레몬민트 주방용 합성세제, 1L, 3개",
       "price": 15340,
       "reviews": 8860,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17752,8 +17724,8 @@
       "title": "아피스 씽크크린 세정제, 15g, 20개",
       "price": 8820,
       "reviews": 5513,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17770,8 +17742,8 @@
       "title": "자연퐁 스팀워시 4X 주방세제 레몬향 리필형, 1L, 10개",
       "price": 47500,
       "reviews": 5492,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
@@ -17788,8 +17760,8 @@
       "title": "탐사 과탄산소다 버킷, 5kg, 4개",
       "price": 42390,
       "reviews": 3640,
-      "cat": "cleaning",
-      "catLabel": "청소·세탁",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
       "kind": "ad",
       "sit": [
         "studio",
