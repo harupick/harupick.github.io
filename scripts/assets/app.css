@@ -5404,3 +5404,70 @@ h1, h2, h3, .btn, .hp26-quickpick, .guide-start, .v-pill, .hpd-badge { word-brea
 html[data-theme="dark"] .hp26-ai, html[data-theme="dark"] .hero-slide, html[data-theme="dark"] .hp-dropbar {
   border-color: rgba(255, 255, 255, .1);
 }
+
+/* v48: unmistakable premium visual upgrade — Toss/Apple-style depth, glass nav, aurora hero, tactile CTAs */
+.hp26-ai {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px !important;
+  background: radial-gradient(120% 90% at 50% 0%, rgba(37, 99, 235, .09) 0%, rgba(255, 255, 255, 0) 62%), var(--surface) !important;
+  box-shadow: 0 12px 34px rgba(15, 23, 42, .06), inset 0 1px 0 rgba(255, 255, 255, .85) !important;
+}
+html[data-theme="dark"] .hp26-ai {
+  background: radial-gradient(120% 85% at 50% 0%, rgba(59, 130, 246, .20) 0%, rgba(30, 41, 59, .18) 55%, rgba(15, 23, 42, 0) 100%), var(--surface) !important;
+  border-color: rgba(148, 163, 184, .18) !important;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, .42), inset 0 1px 0 rgba(255, 255, 255, .10) !important;
+}
+.hp26-ai .v12-kicker, .hp26-ai .hp26-kicker {
+  display: inline-flex; align-items: center; padding: 4px 11px; border-radius: 999px;
+  background: rgba(37, 99, 235, .09); border: 1px solid rgba(37, 99, 235, .18);
+  color: var(--accent, #1D4ED8); font-weight: 700; font-size: 12px; letter-spacing: -.01em;
+}
+html[data-theme="dark"] .hp26-ai .v12-kicker, html[data-theme="dark"] .hp26-ai .hp26-kicker {
+  background: rgba(96, 165, 250, .16); border-color: rgba(96, 165, 250, .30); color: #93C5FD;
+}
+.hp-dropbar {
+  border-radius: 16px !important;
+  border-left: 3px solid var(--green, #16A34A) !important;
+  box-shadow: 0 6px 20px rgba(22, 163, 74, .08) !important;
+}
+html[data-theme="dark"] .hp-dropbar {
+  background: linear-gradient(90deg, rgba(22, 163, 74, .12) 0%, rgba(255, 255, 255, .02) 45%), var(--surface) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .32) !important;
+}
+#heroPickBtn.hp26-quickpick, html[data-theme="dark"] #heroPickBtn {
+  background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, .34) !important;
+  transition: transform .14s ease, box-shadow .14s ease, filter .14s ease !important;
+}
+#heroPickBtn.hp26-quickpick:active, .btn:active, .hero-btn:active {
+  transform: scale(.975) !important;
+}
+.hero-verdict {
+  padding: 6px 12px 6px 6px !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(37, 99, 235, .18) !important;
+  background: rgba(37, 99, 235, .05) !important;
+}
+html[data-theme="dark"] .hero-verdict {
+  border-color: rgba(96, 165, 250, .25) !important;
+  background: rgba(59, 130, 246, .11) !important;
+}
+.hero-slide {
+  border-radius: 22px !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, .06) !important;
+}
+html[data-theme="dark"] .hero-slide {
+  box-shadow: 0 14px 36px rgba(0, 0, 0, .36), inset 0 1px 0 rgba(255, 255, 255, .07) !important;
+}
+#mobileBottomNav {
+  background: rgba(255, 255, 255, .82) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(160%) !important;
+  backdrop-filter: blur(16px) saturate(160%) !important;
+  border-top: 1px solid rgba(15, 23, 42, .07) !important;
+}
+html[data-theme="dark"] #mobileBottomNav {
+  background: rgba(15, 17, 21, .78) !important;
+  border-top: 1px solid rgba(255, 255, 255, .09) !important;
+}
