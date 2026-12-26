@@ -923,7 +923,7 @@
       + '<button class="hqz-opt" type="button" data-hqz="B" aria-label="B ' + esc(pair.shortB || "") + ' 고르기">B</button></div>'
       + '<p class="hqz-res" role="status" aria-live="polite" hidden></p>'
       + '<div class="hqz-foot" hidden><span class="hqz-streak"></span><button class="hqz-share" type="button">친구한테 도전장 보내기</button></div>'
-      + '</div>';
+      + '</div><div class="vs-hub-link" style="margin-top:8px;text-align:right"><a href="/vs/" style="font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none">맞대결 68쌍 모아보기 →</a></div>';
   }
   function quizRead(k){ try { return JSON.parse(store.get(k) || "null"); } catch(e){ return null; } }
   function quizDayNum(iso){ const p = String(iso || "").split("-").map(Number); return (p.length === 3 && p[0] && p[1] && p[2]) ? Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000) : null; }
