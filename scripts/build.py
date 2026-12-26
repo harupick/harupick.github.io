@@ -572,9 +572,15 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
     lines.append(f'    <section class="shelf" data-shelf="{esc_attr(cid)}">')
     lines.append('      <div class="shelf-head">')
     lines.append("        <div>")
-    lines.append(
-        f'          <div class="shelf-title-row"><span class="shelf-num">{esc_text(cat.get("num") or f"{i + 1:02d}")}</span> <h2>{esc_text(cat["label"])}</h2></div>'
-    )
+    if cid == "info":
+        # v26.4(표기 정리): 정보 선반은 상품 번호가 아니라 글 모음 — '18' 빈 번호 대신 '정보' 라벨
+        lines.append(
+            f'          <div class="shelf-title-row"><span class="shelf-num shelf-num-info">정보</span> <h2>{esc_text(cat["label"])}</h2></div>'
+        )
+    else:
+        lines.append(
+            f'          <div class="shelf-title-row"><span class="shelf-num">{esc_text(cat.get("num") or f"{i + 1:02d}")}</span> <h2>{esc_text(cat["label"])}</h2></div>'
+        )
     if cat.get("sub"):
         lines.append(f'          <p class="shelf-sub">{esc_text(cat["sub"])}</p>')
     rel = cat.get("rel")
@@ -584,7 +590,7 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
         )
     lines.append("        </div>")
     lines.append(
-        f'        <button class="more-btn" type="button" data-more="{esc_attr(cid)}">전체 {dcounts.get(cid, 0)} →</button>'
+        f'        <button class="more-btn" type="button" data-more="{esc_attr(cid)}">전체 {dcounts.get(cid, 0)}{"편" if cid == "info" else ""} →</button>'
     )
     lines.append("      </div>")
     guide = cat.get("guide") or []
@@ -774,7 +780,7 @@ def render_jsonld(data: dict) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 비교 상품 {fmt_count(counts['products'])}종",
+                "name": f"하루픽 비교 상품 {fmt_count(counts['products'])}종 이상",
                 "numberOfItems": counts["products"],
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -843,7 +849,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {fmt_count(counts['products'])}종)",
+                "name": f"하루픽 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {fmt_count(counts['products'])}종 이상)",
                 "numberOfItems": len(items),
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -2058,6 +2064,18 @@ _HERO_MINUS_SVG = ('<svg class="pill-ico" viewBox="0 0 24 24" fill="none" stroke
                    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>')
 
 
+def hero_buy_link(p: dict, label: str) -> str:
+    """v26.4(전환율): 맞대결 A/B 메인 강조 버튼 — 상품 상세(/p/) 있으면 상세 직결, 없으면 쿠팡 제휴 링크 직결(금지어 0)."""
+    pid = esc_attr(p["id"])
+    if p.get("detailPage"):
+        return f'<a class="btn primary hero-buy" href="/p/{pid}.html" data-hero-buy="{pid}" data-id="{pid}">{esc_text(label)}</a>'
+    link = p.get("link") or ""
+    if link:
+        return (f'<a class="btn primary hero-buy" href="{esc_attr(link)}" target="_blank" rel="sponsored noopener noreferrer" '
+                f'data-hero-buy="{pid}" data-id="{pid}">{esc_text(label)}</a>')
+    return f'<button class="btn primary hero-buy" type="button" data-open="{pid}">{esc_text(label)}</button>'
+
+
 def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
     """오늘의 맞대결 static 슬라이드 1장 — JS heroSlideMarkup 과 같은 v25 장점 우선 템플릿."""
     prods = {p["id"]: p for p in data.get("products", [])}
@@ -2114,8 +2132,8 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         '              </span>',
         '            </div>',
         '            <div class="btn-row hero-btns">',
-        f'              <button class="btn" type="button" data-open="{esc_attr(pair["a"])}">A 자세히 보기</button>',
-        f'              <button class="btn" type="button" data-open="{esc_attr(pair["b"])}">B 자세히 보기</button>',
+        f'              {hero_buy_link(a, "A 가격 확인 →")}',
+        f'              {hero_buy_link(b, "B 가격 확인 →")}',
         f'              <button class="btn hero-save-all" type="button" data-hero-save="{esc_attr(cmp_val)}">둘 다 찜하기</button>',
         f'              <button class="btn" type="button" data-hero-cmp="{esc_attr(cmp_val)}" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
         '            </div>',
@@ -2212,6 +2230,14 @@ def render_cat_grid(data: dict) -> str:
         cid = c["id"]
         n = counts.get(cid, 0)
         num = c.get("num") or ""
+        if cid == "info":
+            # v26.4(표기 정리): 정보 글은 상품이 아니라 '18' 빈 번호·'4종'이 어색 → 번호 없이 '정보 · 4편'
+            out.append(
+                f'<button class="hp26-cat" type="button" data-goto-cat="info" aria-label="{esc_attr(c["label"])} {n}편 모아 보기">'
+                f'<span class="hp26-cat-name">{esc_text(c["label"])}</span>'
+                f'<span class="hp26-cat-count">{n}편</span></button>'
+            )
+            continue
         out.append(
             f'<button class="hp26-cat" type="button" data-goto-cat="{esc_attr(cid)}" aria-label="{esc_attr(c["label"])} {n}종 모아 보기">'
             f'<span class="hp26-cat-num">{esc_text(num)}</span>'

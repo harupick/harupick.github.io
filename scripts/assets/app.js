@@ -232,8 +232,24 @@
   function computeTop10Ids(slot){
     return top10BoardAt(slot).map(it => it.id);
   }
+  /* v26.4(표기 정리): 카드마다 실제 확인일(12/22·12/24·12/25·12/26)이 달라서 생기는 혼동 방지 — 실제 관측일 범위를 정직하게 병기 */
+  function top10DateRange(){
+    let mn = null, mx = null;
+    cards.forEach(c => {
+      const t = c.querySelector(".p-checked");
+      if(!t) return;
+      const m = t.textContent.match(/(\d{1,2})\/(\d{1,2})/);
+      if(!m) return;
+      const v = Number(m[1]) * 100 + Number(m[2]);
+      if(mn === null || v < mn) mn = v;
+      if(mx === null || v > mx) mx = v;
+    });
+    if(mn === null || mn === mx) return "";
+    const f = v => Math.floor(v / 100) + "/" + (v % 100);
+    return " (실제 관측일 " + f(mn) + "~" + f(mx) + ")";
+  }
   function top10MetaAt(slot){
-    return "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준";
+    return "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준" + top10DateRange();
   }
   function setTop10Meta(el, text){
     if(!el) return;
@@ -251,6 +267,7 @@
     window.hpBestToday = hpTop10Ids.slice();
     const grid = $("#v12Top10Grid"), meta = $("#v12Top10Meta");
     setTop10Meta(meta, metaText);
+    const tdn = $("#toolbarDateNote"); if(tdn) tdn.textContent = "가격·리뷰는 카드별 실제 확인일 기준" + top10DateRange();
     if(grid){
       grid.innerHTML = "";
       board.slice(0, HOME_TOP_N).forEach((it, i) => {
@@ -556,6 +573,19 @@
     return isNaN(n) ? null : n;
   }
   function heroRevVal(c){ return numAttr(c.dataset.reviews); }
+  /* v26.4(전환율): A/B 메인 강조 버튼 = '가격 확인 →' — 상품 상세(/p/) 있으면 상세 직결, 없으면 쿠팡 제휴 링크 직결(금지어 0) */
+  function heroBuyHtml(c, label){
+    const cid = c.dataset.id || "";
+    const detail = c.querySelector(".btn-row a.p-detail[href]");
+    if(detail){
+      return '<a class="btn primary hero-buy" href="' + esc(detail.getAttribute("href")) + '" data-hero-buy="' + esc(cid) + '" data-id="' + esc(cid) + '">' + label + '</a>';
+    }
+    const buy = c.querySelector('.btn-row a[data-store="coupang"][href], .btn-row a.primary[href], .btn-row a[href*="coupang.com"]');
+    if(buy && buy.getAttribute("href")){
+      return '<a class="btn primary hero-buy" href="' + esc(buy.getAttribute("href")) + '" target="_blank" rel="sponsored noopener noreferrer" data-hero-buy="' + esc(cid) + '" data-id="' + esc(cid) + '">' + label + '</a>';
+    }
+    return '<button class="btn primary hero-buy" type="button" data-open="' + esc(cid) + '">' + label + '</button>';
+  }
   function heroSlideMarkup(pair, idx, todayIdx, info){
     const a = cardById.get(pair.a), b = cardById.get(pair.b);
     if(!heroCardOk(a) || !heroCardOk(b)) return "";
@@ -603,8 +633,8 @@
       + '</span>'
       + '</div>'
       + '<div class="btn-row hero-btns">'
-      + '<button class="btn" type="button" data-open="' + esc(pair.a) + '">A 자세히 보기</button>'
-      + '<button class="btn" type="button" data-open="' + esc(pair.b) + '">B 자세히 보기</button>'
+      + heroBuyHtml(a, 'A 가격 확인 →')
+      + heroBuyHtml(b, 'B 가격 확인 →')
       + '<button class="btn hero-save-all" type="button" data-hero-save="' + esc(cmpVal) + '">둘 다 찜하기</button>'
       + '<button class="btn" type="button" data-hero-cmp="' + esc(cmpVal) + '" aria-label="오늘의 맞대결 비교표 열기">비교표</button>'
       + '</div></div>'
@@ -1061,7 +1091,7 @@
     }
     if(homeMode){
       emptyBox.classList.add("hidden");
-      if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종";
+      if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종 이상";
       if(activeSummary) activeSummary.textContent = "홈 큐레이션";
       return;
     }
@@ -2218,7 +2248,7 @@
     const all = qsFiltered();
     const total = all.length;
     const shown = all.slice(0, QS_MAX);
-    if(count) count.textContent = total + "건" + (total > QS_MAX ? " · 상위 " + QS_MAX + "건" : "");
+    if(count) count.textContent = commaNum(total) + "건" + (total > QS_MAX ? " · 상위 " + QS_MAX + "건" : "");
     box.innerHTML = shown.map(qsItemHtml).join("");
     box.hidden = total === 0;
     /* v26: 검색 결과 하단 단일 '쿠팡에서 "{검색어}" 더 찾아보기' 블록 — 1순위 하루픽 893종, 2순위 쿠팡 공식 파트너스 검색(0건에도 같은 자리) */
@@ -2514,7 +2544,7 @@
     if(buy){
       const inDetail = buy.closest("#detailModal");
       const pc = buy.closest(".p-card");
-      const rid = inDetail ? currentDetailId : (pc ? pc.dataset.id : null);
+      const rid = inDetail ? currentDetailId : (pc ? pc.dataset.id : (buy.dataset.id || null));
       if(rid) recordRecent(rid);
       return;
     }
@@ -3133,22 +3163,34 @@
     { id: "ocean",     name: "시원한 오션", sub: "스카이·글래스", bg: "sky", ac: "cobalt", card: "glass", radius: "smooth", font: "base", density: "cozy" },
     { id: "senior",    name: "고대비 어르신", sub: "아주 큰 글씨", bg: "white", ac: "forest", card: "line", radius: "default", font: "xl", density: "cozy" }
   ];
-  const BG_LABEL = { auto: "시즌 자동", xmas: "크리스마스" };
-  const ACCENT_LABEL = { auto: "시즌 자동", xmas: "베리 레드", seollal: "딥 버건디", spring: "소프트 코랄", summer: "코발트", autumn: "번트 앰버" };
+  const BG_LABEL = { auto: "시즌 자동", xmas: "크리스마스", newyear: "새해", seollal: "설날", chuseok: "추석", winter: "겨울", spring: "봄", summer: "여름", autumn: "가을" };
+  const ACCENT_LABEL = { auto: "시즌 자동", deepblue: "딥블루", xmas: "베리 레드", newyear: "딥블루", seollal: "딥 버건디", chuseok: "테라코타", winter: "딥블루", spring: "소프트 코랄", summer: "코발트", autumn: "번트 앰버" };
   TS_BG.forEach(b => { BG_LABEL[b.id] = b.name; });
   TS_AC.forEach(a => { ACCENT_LABEL[a.id] = a.name; });
   const BG_PREF_LIST = ["auto"].concat(TS_BG.map(b => b.id));
   const AC_PREF_LIST = ["auto"].concat(TS_AC.map(a => a.id));
-  const SEASON_BG = { xmas: "xmas", seollal: "paper", spring: "white", summer: "sky", autumn: "paper", base: "white" };
-  const SEASON_AC = { xmas: "xmas", seollal: "seollal", spring: "spring", summer: "summer", autumn: "autumn", base: "ink" };
+  /* v26.4(steering): 시즌 자동 — 기념일 '당일·연휴'만 명절 테마 · 평소 날짜는 실제 사계절(12~2 겨울 · 3~5 봄 · 6~8 여름 · 9~11 가을)
+     · 12/20~25 장기 크리스마스 구간 제거(12/25 당일만 xmas) · 1/1 newyear · 설·추석은 음력 공휴일 연휴(2026~2028 확정일) */
+  const SEASON_BG = { xmas: "xmas", newyear: "ivory", seollal: "paper", chuseok: "paper", winter: "white", spring: "white", summer: "sky", autumn: "paper", base: "white" };
+  const SEASON_AC = { xmas: "xmas", newyear: "deepblue", seollal: "seollal", chuseok: "terracotta", winter: "deepblue", spring: "spring", summer: "summer", autumn: "autumn", base: "deepblue" };
+  const KST_HOLIDAYS = [
+    { y: 2026, a: 216, b: 218, s: "seollal" }, { y: 2026, a: 924, b: 926, s: "chuseok" },
+    { y: 2027, a: 206, b: 209, s: "seollal" }, { y: 2027, a: 914, b: 916, s: "chuseok" },
+    { y: 2028, a: 125, b: 127, s: "seollal" }, { y: 2028, a: 1002, b: 1004, s: "chuseok" }
+  ];
   function kstSeason(){
-    const k = new Date(Date.now() + 9 * 3600 * 1000), m = k.getUTCMonth() + 1, d = k.getUTCDate();
-    if(m === 12 && d >= 20 && d <= 25) return "xmas";
-    if((m === 1 && d >= 20) || (m === 2 && d <= 10)) return "seollal";
-    if(m >= 3 && m <= 5) return "spring";
-    if(m >= 6 && m <= 8) return "summer";
-    if(m >= 9 && m <= 11) return "autumn";
-    return "base";
+    const k = new Date(Date.now() + 9 * 3600 * 1000), y = k.getUTCFullYear(), m = k.getUTCMonth() + 1, d = k.getUTCDate();
+    if(m === 12 && d === 25) return "xmas";
+    if(m === 1 && d === 1) return "newyear";
+    const cur = m * 100 + d;
+    for(let i = 0; i < KST_HOLIDAYS.length; i++){
+      const h = KST_HOLIDAYS[i];
+      if(h.y === y && cur >= h.a && cur <= h.b) return h.s;
+    }
+    if(m === 12 || m <= 2) return "winter";
+    if(m <= 5) return "spring";
+    if(m <= 8) return "summer";
+    return "autumn";
   }
   function normBgPref(raw){
     if(raw === null || raw === undefined || raw === "") return null;
@@ -3483,10 +3525,12 @@
     if(b) b.addEventListener("click", shareHarupick);
   }
 
-  /* ============ v17/v26.3: 3초 맞춤 픽 (#finderTryModal · 실제 1,000종 실시간 필터 · 3단계 + 결과) ============ */
+  /* ============ v17/v26.4: 3초 맞춤 픽 (#finderTryModal · 실제 1,000종 이상 실시간 필터 · 3단계 + 결과) ============
+     · 1/3 어디에 쓰세요?(카테고리 17 + 전체) → 2/3 어떤 장점이 제일 중요하세요?(카테고리별 맞춤 태그 8~12개 · 여러 개 토글 선택) → 3/3 예산 7구간 → 결과
+     · 2/3 태그는 선택한 카테고리의 실제 상품 데이터(제목·장점·단위·태그·리뷰·가격)로만 매칭(허위 생성 0) + 실시간 건수
+     · 여러 개 고르면 '모두 만족(AND)' 우선 → 0~2건이면 많이 만족하는 순(overlap desc → 리뷰 desc)으로 정직하게 완화 */
   const finderTryModal = $("#finderTryModal");
   let ftySteps = [];
-  /* v26.3(steering): 1/3 카테고리(기본 8 + 펼침 9 = 17개 전부) → 2/3 원하는 장점 → 3/3 예산 7구간 → 결과 */
   const FTY_CAT_SHORT = {
     cleaning: "청소·세탁", winter: "난방·계절가전", kitchen: "주방·식기", digital: "디지털·PC",
     desk: "사무·공부", living: "욕실·수납", interior: "침구·인테리어", outdoor: "차량·캠핑",
@@ -3504,9 +3548,70 @@
     ["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["quiet", "조용함"],
     ["easy", "관리·세척 편함"], ["portability", "간편·휴대성"], ["lowpower", "저전력·절약"]
   ];
-  const FTY_PRO_SUB = {
-    value: "2만 원 이하·실속", review: "리뷰 1만개 이상", bulk: "묶음·대용량", quiet: "저소음·정숙",
-    easy: "세척·분리 편함", portability: "무선·미니·휴대", lowpower: "전력·절약 문구"
+  /* v26.4: 유동 장점 태그 정의 — [보조 설명, 매칭 정규식]. value/review 는 가격·리뷰 실수치로 별도 판정 */
+  const FTY_TAG_DEF = {
+    value: ["2만 원 이하·실속", null],
+    review: ["리뷰 1만개 이상", null],
+    bulk: ["묶음·대용량", /대용량|묶음|세트|박스|대량|리필|오래|총\s*\d|\d+\s*(개입|롤|매|팩|병|봉|캡슐|정)|[x×]\s*\d+|\d+\s*[x×]/],
+    quiet: ["저소음·정숙", /저소음|무소음|조용|정숙|소음 ?없/],
+    easy: ["세척·분리 편함", /간편|쉽게|쉬운|세척|분리|자동|원터치|물세척|통세척|손빨래|탈착|분리형|회전/],
+    portability: ["무선·미니·휴대", /휴대|가벼|무선|미니|포켓|핸디|캠핑|차박|접이|슬림|소형|포터블/],
+    lowpower: ["전력·절약 문구", /저전력|절약|전기세|소비전력|대기전력|에너지|인버터|절수|전력/],
+    sturdy: ["두툼·스틸·내구", /튼튼|내구|고강도|강철|스테인리스|스틸|메탈|알루미늄|내열|가스스프링|두툼|도톰|두께/],
+    compact: ["미니·접이·수납", /미니|소형|슬림|접이|컴팩트|수납|틈새|좁은|스택|폴딩|3단|2단|콤팩트/],
+    gift: ["세트·패키지·선물", /선물|세트|패키지|기프트|답례/],
+    mild: ["무향·저자극·순한", /무향|저자극|순한|민감|약산성|무알코올|논알코올|비향|무첨가|트러블|진정|수딩|아토|장벽/],
+    moisture: ["보습·수분·장벽", /보습|촉촉|수분|히알루론|글리세린|세라마이드|장벽|건조|크림|로션/],
+    fresh: ["가벼운·산뜻·흡수", /산뜻|흡수|가벼|워터리|쿨링|시원|젤|수딩|진정/],
+    tone: ["미백·주름·영양", /미백|톤업|잡티|주름|탄력|재생|브라이트|비타민C/],
+    haircare: ["샴푸·두피·염색", /샴푸|트리트먼트|두피|탈모|염색|헤어|컨디셔너|린스|헤어오일|헤어팩/],
+    simplefood: ["즉석·간편식", /간편|즉석|바로|레토르트|컵밥|컵라면|삼각김밥|즉시|간식|시리얼|우유|두유|견과|간편식|햇반|비상식량|전자레인지|데우/],
+    healthy: ["영양제·유산균", /비타민|유산균|오메가|홍삼|영양제|칼슘|프로바이오틱스|루테인|마그네슘|단백질|콜라겐|아연|철분|혈압|건강|기능성/],
+    warm: ["온열·보온·난방", /보온|따뜻|온열|발열|난방|히터|온기|방한|기모|핫팩|전기요|전기매트|전기방석|찜질|난로|온수/],
+    waterproof: ["방수·차단·방풍", /방수|생활방수|방풍|발수|차단|차광|자외선|UV|IPX|IP5|IP6|IP7/],
+    light: ["경량·초경량", /가벼|경량|초경량/],
+    usb: ["USB·C타입·무선", /USB|C타입|호환|PD|QC|블루투스|Wi-?Fi|HDMI|USB-C|마이크로/],
+    install: ["무타공·간편 설치", /설치|조립|무타공|접착|자석|흡착/],
+    hygiene: ["살균·항균·세정", /살균|항균|위생|소독|세정|제균|탈취|방취|필터/],
+    scent: ["향·디퓨저·방향", /향기|디퓨저|향료|아로마|퍼퓸|캔들|방향제/],
+    fabric: ["극세사·순면·촉감", /부드러|극세사|순면|촉감|도톰|쿨링|터치|감촉|기모/],
+    organizer: ["선반·걸이·거치", /정리|수납|선반|바구니|행거|걸이|후크|트레이|홀더|거치대/],
+    study: ["공부·독서·자세", /학습|공부|독서|집중|안티 블루|눈높이|높이조절|모니터암|모니터 받침|받침대|모니터 조명|스크린바|노트북 거치대|책상/],
+    office: ["펜·노트·사무용품", /볼펜|샤프|연필|노트(?!북)|A4|파일|바인더|스테이플러|테이프|가위|포스트잇|마카|형광펜|수정테이프|연필깎이/],
+    sportsgear: ["운동·등산·야외", /요가|홈트|운동|덤벨|폼롤러|줄넘기|스트레칭|운동복|헬스|자전거|러닝|등산|캠핑|골프|배드민턴|테니스|축구|농구|야구|수영|스키|보호대|미끄럼/],
+    petcare: ["강아지·고양이 용품", /강아지|고양이|애견|반려|펫|배변|사료|캣|도그/],
+    car: ["시거잭·세차·차박", /차량|시거잭|세차|자동차|카시트|트렁크|차박|캠핑|등산|아웃도어/],
+    cozy: ["이불·베개·패드", /이불|베개|침대|방석|커버|패드|담요|쿠션/],
+    cleanhome: ["청소·세탁·세제", /청소|세탁|걸레|밀대|세제|표백|빨래|건조대|다리미|탈취|제거기|보풀/],
+    heatsave: ["보일러·전기세 절약", /난방비|온도.{0,3}낮추|보일러|전기세|절약|절전|절수/],
+    fold: ["접이·보관·케이스", /접이|폴딩|보관|수납|커버|케이스/],
+    safe: ["안전·논슬립·무독", /안전|무독|BPA|식품용|스테인리스|미끄럼|논슬립/],
+    glow: ["LED·밝기·조명", /밝기|조명|LED|전구|디밍|무드등|스탠드|랜턴|라이트/],
+    battery: ["충전·배터리·사용시간", /충전|배터리|mAh|사용 ?시간|가동 ?시간/],
+    water: ["생수·우유·음료", /생수|우유|두유|음료|주스|탄산|커피/],
+    bath: ["욕실·샤워·배수", /욕실|샤워|수건|타월|욕조|변기|배수/],
+    cleaner: ["청소기·세제·표백", /청소기|스팀다리미|로봇청소기|걸레|밀대|세탁|세제|표백|건조대/]
+  };
+  /* v26.4: 카테고리별 유동 장점 태그 — [id, 표시 이름] 8~12개. 매칭 규칙은 FTY_TAG_DEF[id] */
+  const FTY_CAT_TAGS = {
+    any: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["quiet", "조용함"], ["easy", "관리·세척 편함"], ["portability", "간편·휴대성"], ["lowpower", "저전력·절약"], ["sturdy", "튼튼함·내구성"], ["compact", "컴팩트·수납"], ["gift", "선물·패키지"], ["mild", "무향·저자극"], ["moisture", "보습·촉촉"]],
+    cleaning: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["cleaner", "청소·세탁 성능"], ["easy", "관리·세척 편함"], ["lowpower", "저전력·절약"], ["hygiene", "위생·살균"], ["portability", "간편·휴대성"], ["battery", "배터리·충전"], ["sturdy", "튼튼함·내구성"], ["compact", "컴팩트·수납"], ["gift", "선물·패키지"]],
+    winter: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["warm", "보온·따뜻함"], ["heatsave", "난방비 절약"], ["lowpower", "저전력·절약"], ["quiet", "조용함"], ["easy", "관리·세척 편함"], ["bulk", "대용량·오래 씀"], ["portability", "간편·휴대성"], ["compact", "컴팩트·수납"], ["moisture", "가습·제습"], ["gift", "선물·패키지"]],
+    kitchen: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["gift", "선물·패키지"], ["easy", "관리·세척 편함"], ["organizer", "정리·수납"], ["hygiene", "위생·살균"], ["compact", "컴팩트·수납"], ["simplefood", "간편·바로 먹기"], ["cleanhome", "세척·관리"], ["fold", "밀폐·보관"], ["sturdy", "튼튼함·내구성"]],
+    digital: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["usb", "호환·연결"], ["portability", "간편·휴대성"], ["battery", "배터리·충전"], ["study", "업무·학습"], ["organizer", "정리·거치"], ["compact", "컴팩트·수납"], ["quiet", "조용함"], ["gift", "선물·패키지"], ["sturdy", "튼튼함·내구성"], ["waterproof", "방수·내구"]],
+    desk: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["study", "학습·집중"], ["organizer", "정리·수납"], ["compact", "컴팩트·수납"], ["usb", "호환·연결"], ["install", "설치·조립 편함"], ["glow", "밝기·조명"], ["portability", "간편·휴대성"], ["bulk", "대용량·오래 씀"], ["gift", "선물·패키지"], ["quiet", "조용함"]],
+    living: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["organizer", "정리·수납"], ["compact", "컴팩트·수납"], ["fold", "접이·보관"], ["hygiene", "위생·살균"], ["sturdy", "튼튼함·내구성"], ["gift", "선물·패키지"], ["bulk", "대용량·오래 씀"], ["safe", "안전·논슬립"], ["bath", "욕실·샤워"], ["easy", "관리·세척 편함"]],
+    interior: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["cozy", "침구·포근"], ["scent", "향기·디퓨징"], ["glow", "밝기·조명"], ["fabric", "부드러움·촉감"], ["fold", "커버·보관"], ["gift", "선물·패키지"], ["study", "학습·조명"], ["warm", "보온·따뜻함"], ["waterproof", "방수·커버"], ["compact", "컴팩트·수납"]],
+    outdoor: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["car", "차량·캠핑"], ["portability", "간편·휴대성"], ["compact", "컴팩트·수납"], ["waterproof", "방수·방풍"], ["fold", "접이·보관"], ["battery", "배터리·충전"], ["gift", "선물·패키지"], ["bulk", "대용량·오래 씀"], ["easy", "관리·세척 편함"], ["light", "가벼움"]],
+    fashion: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["warm", "보온·방한"], ["fabric", "부드러움·촉감"], ["waterproof", "방수·차단"], ["bulk", "대용량·오래 씀"], ["gift", "선물·패키지"], ["portability", "간편·휴대성"], ["compact", "컴팩트·수납"], ["light", "가벼움"], ["easy", "관리·세척 편함"], ["sportsgear", "등산·레저"]],
+    daily: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·쟁여두기"], ["cleanhome", "세척·세정"], ["hygiene", "위생·살균"], ["cleaner", "세제·세정"], ["fresh", "산뜻·흡수"], ["fabric", "부드러움·촉감"], ["sturdy", "도톰·튼튼"], ["bath", "욕실·배수"], ["gift", "선물·패키지"], ["mild", "저자극·순함"]],
+    food: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·쟁여두기"], ["simplefood", "간편·바로 먹기"], ["water", "생수·음료"], ["healthy", "건강·영양"], ["gift", "선물·패키지"], ["easy", "간편·조리"], ["portability", "휴대·간편"], ["compact", "컴팩트·수납"]],
+    health: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["healthy", "건강·영양"], ["gift", "선물·패키지"], ["easy", "간편·사용"], ["warm", "온열·찜질"], ["portability", "휴대·간편"], ["bulk", "대용량·오래 씀"], ["hygiene", "위생·살균"], ["sportsgear", "운동·보호"], ["mild", "저자극·순함"], ["tone", "비타민C·눈건강"]],
+    appliance: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["portability", "간편·휴대성"], ["compact", "컴팩트·수납"], ["cleanhome", "청소·세탁·관리"], ["install", "설치·조립 편함"], ["hygiene", "위생·살균"], ["battery", "배터리·충전"], ["easy", "관리·세척 편함"], ["fold", "보관·수납"], ["organizer", "정리·거치"], ["bulk", "대용량·오래 씀"]],
+    beauty: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·가성비"], ["moisture", "보습·촉촉"], ["mild", "저자극·순함"], ["fresh", "산뜻·흡수"], ["tone", "미백·탄력"], ["haircare", "헤어·두피"], ["scent", "향기·퍼퓸"], ["hygiene", "위생·세정"], ["gift", "선물·패키지"], ["easy", "간편·사용"]],
+    pet: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·쟁여두기"], ["simplefood", "간식·사료"], ["healthy", "건강·기능성"], ["petcare", "반려동물 전용"], ["compact", "컴팩트·수납"], ["hygiene", "위생·탈취"], ["fabric", "부드러움·촉감"], ["portability", "휴대·간편"], ["cozy", "패드·매트"], ["cleanhome", "탈취·세정"]],
+    stationery: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["office", "필기·사무"], ["gift", "선물·패키지"], ["organizer", "정리·수납"], ["compact", "컴팩트·수납"], ["portability", "휴대·간편"], ["fold", "보관·파일"], ["easy", "간편·사용"], ["glow", "형광·라이트"], ["install", "접착·설치"]],
+    sports: [["value", "가성비"], ["review", "리뷰 검증(1만+)"], ["bulk", "대용량·오래 씀"], ["gift", "선물·패키지"], ["sportsgear", "운동·등산·야외"], ["safe", "그립·보호"], ["car", "차량·야외"], ["organizer", "거치·보관"], ["fresh", "쿨링·흡수"], ["compact", "접이·휴대"], ["light", "경량"], ["portability", "휴대·야외"]],
   };
   const FTY_BUDGET_LABEL = {
     b1: "1만 원 이하", b3: "1~3만 원", b5: "3~5만 원", b10: "5~10만 원", b30: "10~30만 원", b30p: "30만 원 이상", any: "예산 전체",
@@ -3530,7 +3635,7 @@
     if(key === "high10") return price > 100000;
     return true;
   }
-  let ftyState = { cat: "any", pro: "any", budget: "any" };
+  let ftyState = { cat: "any", pros: [], budget: "any" };
   let ftyStep = 1;
   let ftyCatExpanded = false;
 
@@ -3541,33 +3646,50 @@
     return list.filter(c => c.dataset.cat === key).length;
   }
   function ftyBudgetCount(key){ return ftyAdCards().filter(c => ftyBudgetOk(numAttr(c.dataset.price), key)).length; }
-  /* v26.3: '원하는 장점' — 실제 상품 데이터(title·fit·unitPrice·tags·reviews·price)만으로 규칙 매칭(허위 생성 0) */
+  /* v26.4: 유동 장점 태그 — 실제 상품 데이터(제목·fit·단위가격·tags·리뷰·가격)만으로 규칙 매칭(허위 생성 0) */
   function ftyProHit(c, key){
     if(key === "any") return true;
+    if(key === "value"){
+      const price = numAttr(c.dataset.price);
+      const tEl = c.querySelector(".p-title"), fEl = c.querySelector(".p-fit");
+      const vpos = (tEl ? tEl.textContent : "") + " " + (fEl ? fEl.textContent : "");
+      return (price !== null && price <= 20000) || /가성비|실속|알뜰|저렴|1\+1/.test(vpos);
+    }
+    if(key === "review") return (numAttr(c.dataset.reviews) || 0) >= 10000;
+    const def = FTY_TAG_DEF[key];
+    if(!def || !def[1]) return true;
     const titleEl = c.querySelector(".p-title"), fitEl = c.querySelector(".p-fit"), tagEl = c.querySelector(".p-tags");
-    const pos = ((titleEl ? titleEl.textContent : "") + " " + (fitEl ? fitEl.textContent : "") + " " + (c.dataset.unit || "") + " " + (tagEl ? tagEl.textContent : ""));
-    const price = numAttr(c.dataset.price);
-    const rev = numAttr(c.dataset.reviews) || 0;
-    if(key === "value") return (price !== null && price <= 20000) || /가성비|실속|알뜰|저렴|1\+1/.test(pos);
-    if(key === "review") return rev >= 10000;
-    if(key === "bulk") return /대용량|묶음|세트|박스|대량|리필|오래|총\s*\d|\d+\s*(개입|롤|매|팩|병|봉|캡슐|정)|[x×]\s*\d+|\d+\s*[x×]/.test(pos);
-    if(key === "quiet") return /저소음|무소음|조용|정숙|소음 ?없/.test(pos);
-    if(key === "easy") return /간편|쉽게|쉬운|세척|분리|자동|원터치|물세척|통세척|손빨래|탈착|분리형|회전/.test(pos);
-    if(key === "portability") return /휴대|가벼|무선|미니|포켓|핸디|캠핑|차박|접이|슬림|소형|포터블/.test(pos) || (c.dataset.sit || "").indexOf("camping") !== -1;
-    if(key === "lowpower") return /저전력|절약|전기세|소비전력|대기전력|에너지|인버터|절수|전력/.test(pos);
-    return true;
+    const pos = (titleEl ? titleEl.textContent : "") + " " + (fitEl ? fitEl.textContent : "") + " " + (c.dataset.unit || "") + " " + (tagEl ? tagEl.textContent : "");
+    return def[1].test(pos);
   }
-  function ftyProCount(key){ return ftyAdCards().filter(c => ftyProHit(c, key)).length; }
+  function ftyProsFor(cat){ return (FTY_CAT_TAGS && FTY_CAT_TAGS[cat]) ? FTY_CAT_TAGS[cat] : FTY_CAT_TAGS.any; }
+  function ftyProCount(key, cat){
+    const c0 = cat || ftyState.cat || "any";
+    const list = ftyAdCards();
+    return list.filter(c => (c0 === "any" || c.dataset.cat === c0) && ftyProHit(c, key)).length;
+  }
+  function ftyFillProCounts(){
+    if(!finderTryModal) return;
+    $$("[data-fty-pro-count]", finderTryModal).forEach(el => {
+      const k = el.getAttribute("data-fty-pro-count");
+      const def = FTY_TAG_DEF[k];
+      el.textContent = (def ? def[0] + " · " : "") + commaNum(ftyProCount(k)) + "종";
+    });
+    updateFtyProNext();
+  }
   function ftyFillCounts(){
     if(!finderTryModal) return;
     $$("[data-fty-cat-count]", finderTryModal).forEach(el => { el.textContent = commaNum(ftyCatCount(el.getAttribute("data-fty-cat-count"))) + "종"; });
-    $$("[data-fty-pro-count]", finderTryModal).forEach(el => {
-      const k = el.getAttribute("data-fty-pro-count");
-      el.textContent = (k === "any") ? commaNum(ftyAdCards().length) + "종" : (ftyProSub(k) ? FTY_PRO_SUB[k] + " · " : "") + commaNum(ftyProCount(k)) + "종";
-    });
     $$("[data-fty-budget-count]", finderTryModal).forEach(el => { el.textContent = commaNum(ftyBudgetCount(el.getAttribute("data-fty-budget-count"))) + "종"; });
+    ftyFillProCounts();
   }
-  function ftyProSub(k){ return !!FTY_PRO_SUB[k]; }
+  function updateFtyProNext(){
+    const btn = $("#ftyProNext", finderTryModal);
+    if(!btn) return;
+    const n = ftyState.pros.length;
+    btn.textContent = n ? (n + "개 선택 · 다음 →") : "다음 →";
+    btn.classList.toggle("is-on", n > 0);
+  }
   function syncFtyCatMore(){
     if(!finderTryModal) return;
     $$("[data-fty-cat-more]", finderTryModal).forEach(el => { el.hidden = !ftyCatExpanded; });
@@ -3579,7 +3701,22 @@
         : '다른 카테고리 더 보기 (' + FTY_CAT_MORE.length + '개) <span aria-hidden="true">▾</span>';
     }
   }
-  /* v26.3: 단계 마크업은 JS 생성(index.html 슬림 유지) — 1/3 어디에(카테고리 17) → 2/3 원하는 장점 → 3/3 예산 7구간 → 결과 */
+  /* v26.4: 2/3 원하는 장점 — 선택한 카테고리에 맞춰 태그가 자동 교체(8~12개) + 토글 멀티 셀렉트 */
+  function buildFtyProGrid(){
+    const grid = $("#ftyProGrid", finderTryModal);
+    if(!grid) return;
+    const list = ftyProsFor(ftyState.cat);
+    grid.innerHTML = list.map(o => {
+      const id = o[0], label = o[1] || (FTY_TAG_DEF[id] ? FTY_TAG_DEF[id][0] : id);
+      const on = ftyState.pros.indexOf(id) >= 0;
+      return '<button class="fty-opt fty-pro-opt" type="button" data-fty-pro="' + id + '" aria-pressed="' + (on ? "true" : "false") + '">'
+        + '<span class="fty-pro-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>'
+        + '<span class="fty-opt-name">' + esc(label) + '</span>'
+        + '<span class="fty-opt-sub" data-fty-pro-count="' + id + '"></span></button>';
+    }).join("");
+    ftyFillProCounts();
+  }
+  /* v26.4: 단계 마크업은 JS 생성(index.html 슬림 유지) — 1/3 어디에(카테고리 17) → 2/3 원하는 장점(멀티) → 3/3 예산 7구간 → 결과 */
   function buildFtySteps(){
     const body = $("#ftyBody");
     if(!body) return;
@@ -3599,12 +3736,10 @@
       + '</section>'
       + '<section class="fty-step" data-fty-step="2" aria-label="2단계 어떤 장점이 제일 중요하세요?">'
       + '<div class="fty-stephead"><span class="fty-num">2/3</span><h3 class="fty-q">어떤 장점이 제일 중요하세요?</h3></div>'
-      + '<p class="fty-hint">하나만 누르면 바로 다음으로 넘어가요.</p>'
-      + '<div class="fty-opts" role="group" aria-label="원하는 장점">'
-      + FTY_PRO_OPTS.map(o => '<button class="fty-opt fty-pro-opt" type="button" data-fty-pro="' + o[0] + '" aria-pressed="false"><span class="fty-opt-name">' + o[1] + '</span><span class="fty-opt-sub" data-fty-pro-count="' + o[0] + '"></span></button>').join("")
-      + '<button class="fty-opt fty-opt-wide fty-any-opt" type="button" data-fty-pro="any" aria-pressed="false"><span class="fty-opt-name">\u2728 상관없어요</span><span class="fty-opt-sub" data-fty-pro-count="any"></span></button>'
-      + '</div>'
-      + '<div class="fty-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button></div>'
+      + '<p class="fty-hint">여러 개 골라도 돼요. 고른 장점을 <b>모두</b> 갖춘 상품을 먼저 찾아요.</p>'
+      + '<div class="fty-opts" id="ftyProGrid" role="group" aria-label="원하는 장점 (여러 개 선택 가능)"></div>'
+      + '<div class="fty-nav fty-pro-nav"><button class="fty-back" type="button" data-fty-back>← 이전</button><button class="fty-next" id="ftyProNext" type="button">다음 →</button></div>'
+      + '<button class="fty-skip" id="ftyProSkip" type="button">\u2728 상관없어요 (건너뛰기)</button>'
       + '</section>'
       + '<section class="fty-step" data-fty-step="3" aria-label="3단계 예산은 얼마 정도세요?">'
       + '<div class="fty-stephead"><span class="fty-num">3/3</span><h3 class="fty-q">예산은 얼마 정도세요?</h3></div>'
@@ -3627,7 +3762,7 @@
   function syncFtyUI(){
     if(!finderTryModal) return;
     $$("[data-fty-cat]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-cat") === ftyState.cat && ftyStep > 1) ? "true" : "false"));
-    $$("[data-fty-pro]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-pro") === ftyState.pro && ftyStep > 2) ? "true" : "false"));
+    $$("[data-fty-pro]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", ftyState.pros.indexOf(b.getAttribute("data-fty-pro")) >= 0 ? "true" : "false"));
     $$("[data-fty-budget]", finderTryModal).forEach(b => b.setAttribute("aria-pressed", (b.getAttribute("data-fty-budget") === ftyState.budget && ftyStep > 3) ? "true" : "false"));
     $$(".fty-seg", finderTryModal).forEach((s, i) => {
       s.classList.toggle("is-on", ftyStep === 4 || i < ftyStep);
@@ -3638,11 +3773,13 @@
       nav.classList.toggle("is-done", ftyStep === 4);
       nav.setAttribute("aria-valuenow", String(Math.min(ftyStep, 3)));
     }
+    updateFtyProNext();
   }
+  function ftyProHits(c, pros){ let n = 0; for(let i = 0; i < pros.length; i++){ if(ftyProHit(c, pros[i])) n++; } return n; }
   function ftyMatch(c, st, relax){
     const r = relax || [];
     if(r.indexOf("cat") === -1 && st.cat !== "any" && c.dataset.cat !== st.cat) return false;
-    if(r.indexOf("pro") === -1 && st.pro !== "any" && !ftyProHit(c, st.pro)) return false;
+    if(r.indexOf("pro") === -1 && st.pros.length && ftyProHits(c, st.pros) < st.pros.length) return false;
     if(r.indexOf("budget") === -1 && !ftyBudgetOk(numAttr(c.dataset.price), st.budget)) return false;
     return true;
   }
@@ -3658,6 +3795,18 @@
     for(const c of scored){ if(out.length >= 3) break; if(out.indexOf(c) === -1) out.push(c); }
     return out;
   }
+  /* v26.4: 선택한 장점을 '많이 만족하는 순' — overlap desc → 리뷰 desc → 가격 asc */
+  function ftyRankOverlap(list, pros){
+    return list.slice().sort((a, b) => {
+      const oa = ftyProHits(a, pros), ob = ftyProHits(b, pros);
+      const oa2 = pros.length ? oa : 0, ob2 = pros.length ? ob : 0;
+      if(ob2 !== oa2) return ob2 - oa2;
+      const ra = numAttr(a.dataset.reviews) || 0, rb = numAttr(b.dataset.reviews) || 0;
+      if(rb !== ra) return rb - ra;
+      const pa = numAttr(a.dataset.price), pb = numAttr(b.dataset.price);
+      return (pa === null ? Infinity : pa) - (pb === null ? Infinity : pb);
+    });
+  }
   /* v26.2.1: 결과 큐레이션 카드 — #번호 · 실사진 · 가격 · 확인일(M/D 기준) · 장점 1줄(강조) · 아쉬운 점 1줄(보조) + 쿠팡에서 보기 / 자세히 보기 */
   function ftyCardHtml(c, i, relaxed){
     const id = c.dataset.id;
@@ -3671,7 +3820,6 @@
     const cm = con.match(/^단점:\s*(.*?)\s*·\s*패스:\s*(.*)$/);
     const weak = cm ? cm[1] : con.replace(/^단점:\s*/, "");
     const fit = c.querySelector(".p-fit");
-    const catShort = FTY_CAT_SHORT[c.dataset.cat] || "";
     const reason = (fit && fit.textContent.trim()) ? fit.textContent.trim() : ((ftyState.cat !== "any" ? (FTY_CAT_SHORT[ftyState.cat] || ftyState.cat) + " 카테고리 상품" : "리뷰 기준 상위 상품"));
     const dateTxt = chkEl ? chkEl.textContent.replace(/^가격·리뷰\s*/, "").trim() : "";
     const buy = c.querySelector('.btn-row a[data-store="coupang"], .btn-row a.primary, .btn-row a[href*="coupang.com"]');
@@ -3695,12 +3843,29 @@
     if(!finderTryModal) return;
     const all = ftyAdCards();
     const st = ftyState;
+    const pros = st.pros;
     const strict = all.filter(c => ftyMatch(c, st, null));
     const strictRanked = ftyRank(strict, st);
     let items = [], note = "";
     if(strict.length >= 3){
       items = strictRanked.map(c => ({ c: c, relaxed: false }));
       note = "고른 조건에 맞는 <b>" + commaNum(strict.length) + "종</b> 중 리뷰·구성 기준으로 <b>TOP 3</b>를 골랐어요.";
+    } else if(pros.length){
+      /* v26.4: 여러 장점 선택 — 모두 만족(AND)이 3종 미만이면 같은 카테고리·예산 안에서 많이 만족하는 순으로 완화 */
+      items = strictRanked.map(c => ({ c: c, relaxed: false }));
+      const have = new Set(items.map(it => it.c.dataset.id));
+      const catPool = all.filter(c => (st.cat === "any" || c.dataset.cat === st.cat));
+      const budPool = catPool.filter(c => ftyBudgetOk(numAttr(c.dataset.price), st.budget));
+      let pool = budPool, droppedBudget = false;
+      if(!pool.some(c => ftyProHits(c, pros) > 0)){ pool = catPool; droppedBudget = true; }
+      const rest = ftyRankOverlap(pool.filter(c => !have.has(c.dataset.id)), pros);
+      for(const c of rest){ if(items.length >= 3) break; items.push({ c: c, relaxed: true }); }
+      if(!items.length){ const top = ftyRank(catPool.length ? catPool : all, st); items = top.slice(0, 3).map(c => ({ c: c, relaxed: true })); }
+      if(strict.length === 0){
+        note = "선택한 장점 <b>" + pros.length + "가지</b>를 모두 만족하는 상품이 없어, <b>많이 만족하는 순</b>으로 골랐어요." + (droppedBudget ? " (예산 조건도 함께 풀었어요)" : "");
+      } else {
+        note = "선택한 장점을 모두 만족하는 상품이 <b>" + commaNum(strict.length) + "종</b>이라, 나머지는 <b>많이 만족하는 순</b>으로 함께 골랐어요.";
+      }
     } else if(strict.length === 0){
       /* v26.3(steering): 0건 막다른 길 방지 — 같은 카테고리(선택 시) 리뷰 많은 TOP 3 + 정직한 안내 1줄 */
       const pool = st.cat === "any" ? all : all.filter(c => c.dataset.cat === st.cat);
@@ -3743,7 +3908,7 @@
     if(!ftyTrkDone){
       ftyTrkDone = true;
       hpTrk("finder_complete", {
-        cat: st.cat, pro: st.pro, budget: st.budget,
+        cat: st.cat, pro: st.pros.join("+") || "any", budget: st.budget,
         result_count: items.length, top_product_id: items[0] ? items[0].c.dataset.id : ""
       });
     }
@@ -3751,6 +3916,7 @@
   function ftyGo(n){
     if(!finderTryModal) return;
     ftyStep = Math.max(1, Math.min(4, n));
+    if(ftyStep === 2) buildFtyProGrid();
     ftySteps.forEach(s => s.classList.toggle("active", Number(s.getAttribute("data-fty-step")) === ftyStep));
     $$(".fty-bars i", finderTryModal).forEach((b, i) => b.classList.toggle("on", i < Math.min(ftyStep, 3)));
     if(ftyStep === 4) renderFtyResult();
@@ -3759,7 +3925,7 @@
     if(body) body.scrollTop = 0;
   }
   function ftyReset(){
-    ftyState = { cat: "any", pro: "any", budget: "any" };
+    ftyState = { cat: "any", pros: [], budget: "any" };
     ftyCatExpanded = false;
     syncFtyCatMore();
     ftyGo(1);
@@ -3813,9 +3979,24 @@
       if(seg){ const n = Number(seg.getAttribute("data-fty-seg")); if(n && n < ftyStep) ftyGo(n); return; }
       if(e.target.closest("#ftyCatMore")){ ftyCatExpanded = !ftyCatExpanded; syncFtyCatMore(); return; }
       const cat = e.target.closest("[data-fty-cat]");
-      if(cat){ ftyState.cat = cat.getAttribute("data-fty-cat"); ftyGo(2); return; }
+      if(cat){
+        ftyState.cat = cat.getAttribute("data-fty-cat");
+        /* 카테고리가 바뀌면 그 카테고리 목록에 없는 장점 선택은 정리 */
+        const allowed = ftyProsFor(ftyState.cat).map(o => o[0]);
+        ftyState.pros = ftyState.pros.filter(id => allowed.indexOf(id) >= 0);
+        ftyGo(2); return;
+      }
       const pro = e.target.closest("[data-fty-pro]");
-      if(pro){ ftyState.pro = pro.getAttribute("data-fty-pro"); ftyGo(3); return; }
+      if(pro){
+        const id = pro.getAttribute("data-fty-pro");
+        const at = ftyState.pros.indexOf(id);
+        if(at >= 0) ftyState.pros.splice(at, 1); else ftyState.pros.push(id);
+        pro.setAttribute("aria-pressed", at >= 0 ? "false" : "true");
+        updateFtyProNext();
+        return;
+      }
+      if(e.target.closest("#ftyProNext")){ ftyGo(3); return; }
+      if(e.target.closest("#ftyProSkip")){ ftyState.pros = []; ftyGo(3); return; }
       const bud = e.target.closest("[data-fty-budget]");
       if(bud){ ftyState.budget = bud.getAttribute("data-fty-budget"); ftyGo(4); return; }
       if(e.target.closest("[data-fty-back]")){ ftyGo(Math.max(1, ftyStep - 1)); return; }

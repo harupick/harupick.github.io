@@ -33,15 +33,17 @@
 try {
 var de = document.documentElement, L = localStorage;
 var BG = ["white","paper","ivory","sage","mint","sky","lavender","peach","sand","midnight","charcoal","espresso","navy","forest","xmas"];
-var AC = ["ink","forest","coral","burgundy","cobalt","amber","plum","teal","rose","slate","olive","indigo","terracotta","emerald","xmas","seollal","spring","summer","autumn"];
+var AC = ["deepblue","ink","forest","coral","burgundy","cobalt","amber","plum","teal","rose","slate","olive","indigo","terracotta","emerald","xmas","seollal","spring","summer","autumn"];
 var DARK = { midnight: 1, charcoal: 1, espresso: 1, navy: 1, forest: 1 };
 var BA = { dark: "charcoal", blue: "sky" }, AA = { black: "ink", royal: "cobalt", violet: "plum" };
-var k = new Date(Date.now() + 9 * 3600 * 1000), m = k.getUTCMonth() + 1, d = k.getUTCDate();
-var season = (m === 12 && d >= 20 && d <= 25) ? "xmas"
-: ((m === 1 && d >= 20) || (m === 2 && d <= 10)) ? "seollal"
-: (m >= 3 && m <= 5) ? "spring" : (m >= 6 && m <= 8) ? "summer" : (m >= 9 && m <= 11) ? "autumn" : "base";
-var SB = { xmas: "xmas", seollal: "paper", spring: "white", summer: "sky", autumn: "paper", base: "white" };
-var SA = { xmas: "xmas", seollal: "seollal", spring: "spring", summer: "summer", autumn: "autumn", base: "ink" };
+/* v26.4: 시즌 자동 — 기념일 당일·연휴만 명절 테마(12/25 xmas · 1/1 newyear · 설/추석 연휴) · 평소는 실제 사계절(12~2 겨울·3~5 봄·6~8 여름·9~11 가을) */
+var k = new Date(Date.now() + 9 * 3600 * 1000), y = k.getUTCFullYear(), m = k.getUTCMonth() + 1, d = k.getUTCDate();
+var HOL = [[2026,216,218,"seollal"],[2026,924,926,"chuseok"],[2027,206,209,"seollal"],[2027,914,916,"chuseok"],[2028,125,127,"seollal"],[2028,1002,1004,"chuseok"]];
+var season = (m === 12 && d === 25) ? "xmas" : (m === 1 && d === 1) ? "newyear" : null;
+if(!season){ for(var hi = 0; hi < HOL.length; hi++){ var hh = HOL[hi]; if(hh[0] === y && (m * 100 + d) >= hh[1] && (m * 100 + d) <= hh[2]){ season = hh[3]; break; } } }
+if(!season) season = (m === 12 || m <= 2) ? "winter" : (m <= 5) ? "spring" : (m <= 8) ? "summer" : "autumn";
+var SB = { xmas: "xmas", newyear: "ivory", seollal: "paper", chuseok: "paper", winter: "white", spring: "white", summer: "sky", autumn: "paper" };
+var SA = { xmas: "xmas", newyear: "deepblue", seollal: "seollal", chuseok: "terracotta", winter: "deepblue", spring: "spring", summer: "summer", autumn: "autumn" };
 var bgRaw = localStorage.getItem("hp_bg_theme");
 if(bgRaw === null || bgRaw === "") bgRaw = (localStorage.getItem("hp_theme") === "dark") ? "midnight" : "auto";
 var acRaw = localStorage.getItem("hp_accent") || "auto";
@@ -50,7 +52,7 @@ if(bgPref !== "auto" && BG.indexOf(bgPref) < 0) bgPref = "white";
 var bg = bgPref === "auto" ? SB[season] : bgPref;
 var acPref = AA[acRaw] || acRaw;
 var ac = acPref === "auto" ? SA[season] : acPref;
-if(AC.indexOf(ac) < 0) ac = "ink";
+if(AC.indexOf(ac) < 0) ac = "deepblue";
 var dark = !!DARK[bg];
 if(dark) de.setAttribute("data-theme", "dark"); else de.setAttribute("data-theme", "light");
 de.setAttribute("data-bg-theme", bg);
@@ -109,7 +111,7 @@ if(tm){ if(dark){ if(tm) tm.setAttribute("content", "#0E0E10"); } else tm.setAtt
     {
       "@type": "ItemList",
       "@id": "https://harupick.github.io/#products",
-      "name": "하루픽 리뷰·가격 데이터 기반 참고 TOP 10 (전체 1,000종)",
+      "name": "하루픽 리뷰·가격 데이터 기반 참고 TOP 10 (전체 1,000종 이상)",
       "numberOfItems": 10,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
@@ -391,7 +393,7 @@ if(tm){ if(dark){ if(tm) tm.setAttribute("content", "#0E0E10"); } else tm.setAtt
 }
 </script>
 <!-- BUILD:JSONLD_END -->
-<link rel="stylesheet" href="assets/app.5d6f7dec.css">
+<link rel="stylesheet" href="assets/app.b510498c.css">
 <!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 하루픽 웹 스트림 · 비동기 로드(CLS 영향 0) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
 <script>
@@ -444,7 +446,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   </div>
 </header>
 
-<!-- v26.1: 카테고리별 쇼핑 — 상단 '전체 메뉴' 줄 바로 아래 1줄 가로 스크롤 바(무신사·올리브영식 · 스크롤바 숨김 · 헤더 밖이라 스크롤 시 자연스럽게 흘러감 · 홈 중복 섹션 1곳으로 통합) -->
+<!-- v26.1: 카테고리별 쇼핑 — 상단 1줄 가로 스크롤 바 (PC 1280은 1줄 스크롤 · 홈 중복 섹션 통합) -->
 <nav class="hp26-catbar" id="hp26Cats" aria-labelledby="hp26CatsTitle">
   <div class="hp26-catbar-in">
     <h2 class="hp26-catbar-title" id="hp26CatsTitle">카테고리별 쇼핑</h2>
@@ -467,9 +469,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <button class="hp26-cat" type="button" data-goto-cat="pet" aria-label="반려동물 61종 모아 보기"><span class="hp26-cat-num">15</span><span class="hp26-cat-name">반려동물</span><span class="hp26-cat-count">61종</span></button>
 <button class="hp26-cat" type="button" data-goto-cat="stationery" aria-label="문구·오피스 48종 모아 보기"><span class="hp26-cat-num">16</span><span class="hp26-cat-name">문구·오피스</span><span class="hp26-cat-count">48종</span></button>
 <button class="hp26-cat" type="button" data-goto-cat="sports" aria-label="스포츠·레저·홈트 37종 모아 보기"><span class="hp26-cat-num">17</span><span class="hp26-cat-name">스포츠·레저·홈트</span><span class="hp26-cat-count">37종</span></button>
-<button class="hp26-cat" type="button" data-goto-cat="info" aria-label="절약·경제 정보 4종 모아 보기"><span class="hp26-cat-num">18</span><span class="hp26-cat-name">절약·경제 정보</span><span class="hp26-cat-count">4종</span></button>
+<button class="hp26-cat" type="button" data-goto-cat="info" aria-label="절약·경제 정보 4편 모아 보기"><span class="hp26-cat-name">절약·경제 정보</span><span class="hp26-cat-count">4편</span></button>
 <!-- BUILD:CATGRID_END -->
-      <a class="hp26-cat hp26-cat-all" href="/all/" aria-label="전체 상품 보기"><span class="hp26-cat-name">전체</span><span class="hp26-cat-count"><!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종</span><span class="hp26-cat-go" aria-hidden="true">→</span></a>
+      <a class="hp26-cat hp26-cat-all" href="/all/" aria-label="전체 상품 보기"><span class="hp26-cat-name">전체</span><span class="hp26-cat-count"><!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종+</span><span class="hp26-cat-go" aria-hidden="true">→</span></a>
     </div>
   </div>
 </nav>
@@ -517,9 +519,9 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <div class="toolbar-meta">
       <span id="activeSummary">홈 큐레이션</span>
       <span class="meta-sep">·</span>
-      <span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종</span>
+      <span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상</span>
       <span class="meta-sep">·</span>
-      <span>가격·리뷰는 각 카드 표기일 확인 기준</span>
+      <span id="toolbarDateNote">가격·리뷰는 각 카드 표기일 확인 기준</span>
     </div>
   </section>
 
@@ -529,7 +531,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <button type="button" id="resetFilter">홈으로 돌아가기</button>
   </div>
 
-  <!-- ================= BEST tab: 베스트 10 전체 목록 (홈의 베스트 상품 TOP 10과 같은 목록 · 헤더 중복 방지 위해 별도 제목) ================= -->
+  <!-- ================= BEST tab: 베스트 10 전체 목록 ================= -->
   <section class="home-view best-view hidden" id="bestView" aria-label="베스트 10 전체 목록">
     <div class="sec-head">
       <div>
@@ -541,10 +543,10 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <div class="p-grid shop home-rail" id="homeBest"></div>
   </section>
 
-  <!-- ================= HOME v26.2 (① 히어로·통합 검색 → ② 오늘의 맞대결 → ③ 오늘의 추천 상품 TOP 10 → 푸터 / 숨김: ④ AI 맞춤 추천 ⑤ 구매 가이드 ⑥ 계산 도구 ⑦ 브랜드 소개 — 기능·페이지·메뉴 진입점 전부 보존) ================= -->
+  <!-- HOME v26.2: ① 히어로·통합 검색 → ② 오늘의 맞대결 → ③ TOP 10 → 푸터 (숨김: AI·가이드·도구·소개) -->
   <div class="home-view hp26" id="homeView">
 
-    <!-- ① 브랜드 소개 & 통합 검색 — 슬로건 + 핵심 메시지 + 검색바(상품명·#042 → 없으면 쿠팡 더 찾아보기 · v26.1 추천 칩 제거) -->
+    <!-- ① 브랜드 소개 & 통합 검색 -->
     <section class="v12-home v13-hero-band hp26-hero" id="hp26Hero" aria-label="하루픽 소개와 통합 검색">
       <span class="xmas-snow" aria-hidden="true"></span>
       <div class="v12-hero v13-hero">
@@ -563,7 +565,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
             <div class="search-suggest hp26-suggest" id="searchSuggestHero" aria-label="검색 제안" hidden></div>
           </div>
         </form>
-        <!-- v26.1: 검색 바로 아래 = '하루픽이 처음이신가요?'(가벼운 아웃라인) → 그 아래 '3초 맞춤 픽'(진한 메인 CTA) -->
+        <!-- v26.1: 검색 아래 처음이신가요? → 3초 맞춤 픽 -->
         <div class="v12-actions">
           <button class="guide-start" id="guideStartBtn" type="button" aria-haspopup="dialog" aria-controls="onboardModal" aria-label="하루픽이 처음이신가요? 고민 줄이는 법, 30초면 충분해요"><span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span><span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span></button>
           <button class="hp26-quickpick" id="heroPickBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal" aria-label="3초 맞춤 픽 받기">3초 맞춤 픽 받기 <span class="hqp-go" aria-hidden="true">→</span></button>
@@ -571,7 +573,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       </div>
     </section>
 
-    <!-- ② 오늘의 상품 맞대결 — 61쌍 A|B VS 실사진 · PC 좌 사진(53%) : 우 설명(47%) + 15초 자동 넘김 -->
+    <!-- ② 오늘의 맞대결 — A|B VS 실사진 -->
   <section class="hero-wrap" id="heroSection" aria-label="오늘의 맞대결">
     <div class="hero-head"><p class="hero-head-title">오늘의 맞대결</p><div class="hero-head-tools"><span class="season-badge" id="seasonBadge"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="margin-right:3px"><path d="M12 3 7.2 10h2.9l-3.6 5.6h3.2V20h4.6v-4.4h3.2L13.9 10h2.9z" fill="currentColor"/></svg>크리스마스 에디션</span><span class="hero-head-hint" id="heroHint"><!-- BUILD:HERO_HINT_START -->
 68쌍 순환
@@ -603,8 +605,8 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
               </span>
             </div>
             <div class="btn-row hero-btns">
-              <button class="btn" type="button" data-open="hairdye-miseenscene-hellobubble-4">A 자세히 보기</button>
-              <button class="btn" type="button" data-open="haircolor-rien-heukmo-2">B 자세히 보기</button>
+              <a class="btn primary hero-buy" href="https://link.coupang.com/a/jK9ETJLOyO" target="_blank" rel="sponsored noopener noreferrer" data-hero-buy="hairdye-miseenscene-hellobubble-4" data-id="hairdye-miseenscene-hellobubble-4">A 가격 확인 →</a>
+              <a class="btn primary hero-buy" href="https://link.coupang.com/a/jLfPh0Vhjo" target="_blank" rel="sponsored noopener noreferrer" data-hero-buy="haircolor-rien-heukmo-2" data-id="haircolor-rien-heukmo-2">B 가격 확인 →</a>
               <button class="btn hero-save-all" type="button" data-hero-save="hairdye-miseenscene-hellobubble-4,haircolor-rien-heukmo-2">둘 다 찜하기</button>
               <button class="btn" type="button" data-hero-cmp="hairdye-miseenscene-hellobubble-4,haircolor-rien-heukmo-2" aria-label="오늘의 맞대결 비교표 열기">비교표</button>
             </div>
@@ -644,7 +646,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     </div>
   </section>
 
-    <!-- ③(홈) 오늘의 추천 상품 TOP 10 — BEST 탭과 같은 10종(PC 2줄×5칸) · 상품번호(#042) · 확인일('가격·리뷰 M/D 기준') 표시 · 실하락 확인 시 오늘 확인된 할인 보조 -->
+    <!-- ③(홈) 오늘의 추천 상품 TOP 10 — BEST 탭과 같은 10종 -->
     <section class="v12-top10 v13-top10 hp26-top5" id="v12Top10" aria-label="오늘의 추천 상품 TOP 10">
       <div class="v12-sec-head">
         <div class="v12-sec-title-row"><h2>오늘의 추천 상품 TOP 10</h2><span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 각 카드 확인일 기준</span></div>
@@ -690,13 +692,13 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       <p class="rs-note">최근에 본 최대 10개 상품을 이 기기에만 조용히 기억해요.</p>
     </section>
 
-    <!-- ④ AI 맞춤 상품 추천 — v26.1: 홈에서는 hidden(3초 맞춤 픽은 히어로 원탭 버튼) · 규칙 기반 고지·모달 로직 보존 -->
-    <!-- v26.1: 3초 맞춤 픽은 히어로(#heroPickBtn)로 이동 — 이 별도 AI 섹션은 홈에서 숨김(hidden)만, 모달·로직·#tryNowBtn 은 그대로 보존 -->
+    <!-- ④ AI 맞춤 상품 추천 (홈 hidden) -->
+    <!-- v26.1: AI 섹션은 홈에서 hidden (모달·로직 보존) -->
     <section class="hp26-ai" id="hp26Ai" aria-labelledby="hp26AiTitle" hidden>
       <div class="hp26-ai-main">
         <span class="hp26-step">04 · 맞춤 추천</span>
         <h2 id="hp26AiTitle">AI 맞춤 상품 추천</h2>
-        <p class="hp26-ai-lead">어디에 쓸지, 어떤 장점이 중요한지, 예산만 고르면 하루픽 검증 <b><!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종</b>에서 지금 필요에 맞는 상품 3개를 골라 드려요.</p>
+        <p class="hp26-ai-lead">어디에 쓸지, 어떤 장점이 중요한지, 예산만 고르면 하루픽 검증 <b><!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상</b>에서 지금 필요에 맞는 상품 3개를 골라 드려요.</p>
         <p class="hp26-ai-note"><b>현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)</b></p>
         <div class="hp26-ai-actions">
           <button class="v12-all-btn" id="tryNowBtn" type="button" aria-haspopup="dialog" aria-controls="finderTryModal">3초 맞춤 픽 →</button>
@@ -710,10 +712,10 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       </ol>
     </section>
 
-        <!-- ⑥ 구매 가이드 — v26.2: 홈에서는 hidden (섹션·/guide/ 6편·전체 메뉴 진입점 보존) -->
+        <!-- ⑥ 구매 가이드 (홈 hidden) -->
     <section class="hp26-sec hp26-guides" id="hp26Guides" aria-labelledby="hp26GuidesTitle" hidden>
       <div class="v12-sec-head">
-        <div class="v12-sec-title-row"><h2 id="hp26GuidesTitle">구매 가이드</h2><span class="v12-sec-meta">사기 전에 읽으면 좋은 비교 노트 6편</span></div>
+        <div class="v12-sec-title-row"><h2 id="hp26GuidesTitle">구매 가이드</h2><span class="v12-sec-meta">사기 전에 읽으면 좋은 비교 노트 11편</span></div>
         <a class="v12-top10-more" href="/guide/">가이드 전체 보기 →</a>
       </div>
       <div class="hp26-guide-grid">
@@ -726,7 +728,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       </div>
     </section>
 
-    <!-- ⑦ 계산 도구 — v26.2: 홈에서는 hidden (전기세·1개 값 모달·전체 메뉴 진입점 보존) -->
+    <!-- ⑦ 계산 도구 (홈 hidden) -->
     <section class="hp26-sec hp26-tools" id="hp26Tools" aria-labelledby="hp26ToolsTitle" hidden>
       <div class="v12-sec-head">
         <div class="v12-sec-title-row"><h2 id="hp26ToolsTitle">계산 도구</h2><span class="v12-sec-meta">사기 전에 직접 계산해 보세요</span></div>
@@ -747,7 +749,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       </div>
     </section>
 
-    <!-- ⑧ 브랜드 소개 & 제휴 안내 — v26.2: 홈에서는 hidden (공식 제휴 안내는 상단 1줄 고지·푸터에 100% 보존) -->
+    <!-- ⑧ 브랜드 소개 & 제휴 안내 (홈 hidden) -->
     <section class="hp26-about" id="hp26About" aria-labelledby="hp26AboutTitle" hidden>
       <span class="hp26-step">브랜드 소개</span>
       <h2 id="hp26AboutTitle">하루픽은 이렇게 운영해요</h2>
@@ -1363,10 +1365,10 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <section class="shelf" data-shelf="info">
       <div class="shelf-head">
         <div>
-          <div class="shelf-title-row"><span class="shelf-num">18</span> <h2>절약·경제 정보</h2></div>
+          <div class="shelf-title-row"><span class="shelf-num shelf-num-info">정보</span> <h2>절약·경제 정보</h2></div>
           <p class="shelf-sub">제휴 링크 0개 · 순수 정보 글</p>
         </div>
-        <button class="more-btn" type="button" data-more="info">전체 4 →</button>
+        <button class="more-btn" type="button" data-more="info">전체 4편 →</button>
       </div>
 
       <div class="p-grid doc">
@@ -1381,7 +1383,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   </div>
 <!-- BUILD:PRODUCTS_END -->
 
-  <!-- v26: 검색 결과 하단 1줄 — 하루픽 내부 결과 없거나 더 넓게 찾고 싶을 때 같은 자리에서 쿠팡 공식 파트너스 검색으로 이어짐 -->
+  <!-- v26: 검색 결과 하단 쿠팡 공식 파트너스 검색 링크 -->
   <section class="hp26-more" id="hp26More" hidden aria-label="쿠팡에서 더 찾아보기">
     <a class="hp26-more-link" id="hp26MoreLink" href="https://link.coupang.com/re/AFFSRP?pageKey=&amp;lptag=AF9494671" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 “<span id="hp26MoreKw">검색어</span>” 더 찾아보기 <span aria-hidden="true">→</span></a>
     <p class="hp26-more-note">이 검색 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
@@ -1432,7 +1434,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <!-- BUILD:FOOTER_DISCLOSURE_END -->
     <div class="foot-end">
       <div class="foot-bottom">
-        <span>© 2026 하루픽 · 익명 운영 · 검증 상품 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 · 정보 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편</span>
+        <span>© 2026 하루픽 · 익명 운영 · 검증 상품 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상 · 정보 <!--BUILD:COUNT:info-->4<!--/BUILD:COUNT:info-->편</span>
       </div>
       <nav class="foot-links" aria-label="사이트 링크">
         <a href="/all/">전체 상품 한눈에</a>
@@ -1463,7 +1465,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <!-- Back to top -->
 <button class="to-top" id="toTop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 
-<!-- v25/v26.2: 전체 메뉴 (#menuModal) — 8타일 + 화면 취향 설정 1버튼 → #themeStudioSheet + 공유·설치 + 안내·소식 -->
+<!-- v25/v26.2: 전체 메뉴 (#menuModal) -->
 <div class="modal" id="menuModal" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet menu-sheet" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
@@ -1490,7 +1492,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <a class="menu-tool" href="/all/">
             <span class="mt-head"><span class="mt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></svg></span><span class="mt-arrow" aria-hidden="true">→</span></span>
             <span class="mt-name">제품 전체 보기</span>
-            <span class="mt-sub">검증 상품 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 한눈에</span>
+            <span class="mt-sub">검증 상품 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상 한눈에</span>
           </a>
           <button class="menu-tool" type="button" data-menu-pass>
             <span class="mt-head"><span class="mt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.2"/><circle cx="15" cy="12" r="2.2"/><circle cx="8" cy="18" r="2.2"/></svg></span><span class="mt-arrow" aria-hidden="true">→</span></span>
@@ -1525,7 +1527,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
           <li id="menuThemeStudioLi">
             <button class="menu-row menu-studio-entry" id="menuThemeStudioBtn" type="button" data-menu-theme-studio aria-haspopup="dialog" aria-controls="themeStudioSheet">
               <span class="ms-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1.4a2.1 2.1 0 0 0 0-4.2H12a1.6 1.6 0 0 1 0-3.2h3.6A5.4 5.4 0 0 0 21 8.2C21 5.3 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor" stroke="none"/><circle cx="10.5" cy="7.2" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="7.6" r="1.2" fill="currentColor" stroke="none"/></svg></span>
-              <span class="ms-text"><span class="mr-name">화면 취향 설정</span><span class="ms-meta" id="menuStudioDesc">에디토리얼 · 퓨어 화이트 · 잉크</span></span>
+              <span class="ms-text"><span class="mr-name">화면 취향 설정</span><span class="ms-meta" id="menuStudioDesc">퓨어 화이트 · 딥블루</span></span>
               <span class="ms-chips" aria-hidden="true"><i class="ms-dot" id="menuStudioBgDot"></i><i class="ms-dot ms-dot-ac" id="menuStudioAcDot"></i></span>
               <span class="ms-go" aria-hidden="true">→</span>
             </button>
@@ -1603,7 +1605,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   </div>
 </div>
 
-<!-- v15.1: 카테고리 시트 (#catSheet) — 하단 바 '카테고리' 전용 쇼핑 탐색 시트 (상황별 빠른 선택 4칩 + 분야별 2열 타일 · 실카운트) -->
+<!-- v15.1: 카테고리 시트 (#catSheet) — 상황 4칩 + 분야별 2열 타일 -->
 <div class="modal" id="catSheet" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet cat-sheet" role="dialog" aria-modal="true" aria-labelledby="catSheetTitle">
@@ -1647,7 +1649,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       </section>
     </div>
     <div class="cat-foot">
-      <a class="cat-all" href="/all/">전체 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 한눈에 보기 <span aria-hidden="true">→</span></a>
+      <a class="cat-all" href="/all/">전체 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상 한눈에 보기 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -1806,7 +1808,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   </div>
 </div>
 
-<!-- Electricity calculator modal (v23/v26.3: 하루픽 1,000종 소비전력 W 실시간 자동 추출 + 품목별 평균 31종 · 2026 한전 주택용(저압) 공식 요금표 · 두 가전 막대 비교) -->
+<!-- Electricity calculator modal (v23: 실제 소비전력 W 자동 추출 · 2026 한전 주택용 요금표) -->
 <div class="modal" id="calcModal" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet calc-sheet" role="dialog" aria-modal="true" aria-labelledby="calcTitle">
@@ -1814,7 +1816,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
       <div>
         <span class="calc-kicker">하루픽 시그니처 · 2026 한전 기준</span>
         <h2 id="calcTitle">전기세 계산기</h2>
-        <p>하루픽 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종에서 소비전력(W)이 확인된 가전을 자동으로 불러오고, 품목별 평균 소비전력 31종도 함께 골라 씁니다. 2026 한국전력 주택용(저압) 누진 요금 기준 참고치예요.</p>
+        <p>하루픽 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상에서 소비전력(W)이 확인된 가전을 자동으로 불러오고, 품목별 평균 소비전력 31종도 함께 골라 씁니다. 2026 한국전력 주택용(저압) 누진 요금 기준 참고치예요.</p>
       </div>
       <button class="modal-close" type="button" data-close aria-label="닫기" style="position:absolute;top:12px;right:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
@@ -1884,7 +1886,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   </div>
 </div>
 
-<!-- v17/v26.3: 3초 맞춤 픽 (#finderTryModal) — 실제 1,000종 실시간 필터 · 3단계(1/3 어디에→2/3 원하는 장점→3/3 예산 7구간)+결과 · 단계 마크업은 JS buildFtySteps() -->
+<!-- v17/v26.4: 3초 맞춤 픽 (#finderTryModal) — 3단계+결과 · 단계 마크업은 JS buildFtySteps() -->
 <div class="modal" id="finderTryModal" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet fty-sheet" role="dialog" aria-modal="true" aria-labelledby="ftyTitle">
@@ -1892,7 +1894,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <div class="fty-head">
       <span class="fty-kicker">3초 맞춤 픽</span>
       <h2 class="fty-title" id="ftyTitle">3초 맞춤 픽</h2>
-      <p class="fty-sub">세 가지만 고르면 실제 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 중 딱 맞는 상품 3개를 골라 드려요.</p>
+      <p class="fty-sub">세 가지만 고르면 실제 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상 중 딱 맞는 상품 3개를 골라 드려요.</p>
       <p class="fty-honest"><svg class="fty-honest-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>현재 규칙 기반 추천 · 실제 상품 데이터(가격·리뷰·장단점) 기준</p>
       <div class="fty-bars" id="ftyStepsNav" role="progressbar" aria-label="진행 단계" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1">
         <span class="fty-seg is-on" data-fty-seg="1"><i></i><b>1/3</b><em>어디에</em></span>
@@ -1904,7 +1906,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   </div>
 </div>
 
-<!-- Onboard tour: 하루픽이 처음이신가요? — 초간단 3스텝 카드 (열림은 #guideStartBtn 클릭 시에만 — 자동 팝업 없음 · 단계 내용은 JS OB_STEPS) -->
+<!-- Onboard tour: 하루픽이 처음이신가요? 3스텝 (#guideStartBtn 클릭 시에만) -->
 <div class="modal" id="onboardModal" aria-hidden="true">
   <div class="modal-backdrop" data-close></div>
   <div class="sheet onboard-sheet" role="dialog" aria-modal="true" aria-labelledby="obTitle">
@@ -2018,7 +2020,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <div class="tsp-presets" id="tspPresets" role="group" aria-label="추천 프리셋"></div>
 </section>
 <section class="tsp-sec" aria-labelledby="tspBgT">
-<div class="tsp-shead"><h3 id="tspBgT">배경 무드 <em>14종</em></h3><button class="tsp-auto" type="button" data-tsp-auto aria-pressed="false">시즌 자동 (12/20~25)</button></div>
+<div class="tsp-shead"><h3 id="tspBgT">배경 무드 <em>14종</em></h3><button class="tsp-auto" type="button" data-tsp-auto aria-pressed="false">시즌 자동 (계절·명절)</button></div>
 <div class="tsp-swatches" id="tspBgGrid" role="group" aria-label="배경 무드 선택"></div>
 </section>
 <section class="tsp-sec" aria-labelledby="tspAcT">
@@ -2074,7 +2076,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <!-- BUILD:HERO_DATA_END -->
 
 <script type="application/json" id="hpSlimMeta">{"counts":{"cleaning":52,"winter":37,"kitchen":109,"digital":72,"desk":51,"living":57,"interior":59,"outdoor":58,"fashion":37,"daily":61,"food":112,"health":32,"appliance":41,"beauty":76,"pet":61,"stationery":48,"sports":37,"info":4},"labels":{"cleaning":"청소·세탁","winter":"난방·계절가전","kitchen":"주방·식기","digital":"디지털·PC·주변기기","desk":"사무·공부·책상템","living":"욕실·수납·정리","interior":"침구·인테리어·조명","outdoor":"차량·캠핑·아웃도어","fashion":"방한·패션잡화","daily":"생필품·세제·화장지","food":"식품·생수·간편식","health":"건강·영양제·마사지","appliance":"생활가전·헤어케어","beauty":"뷰티·헤어·바디","pet":"반려동물","stationery":"문구·오피스","sports":"스포츠·레저·홈트","info":"절약·경제 정보"},"trends":{},"detail":["airfryer-oyeah","airgun-freelabel","airpurifier-samsung","barleytea-haneul-15l","bathmat-natureliving","campchair-comet","carmount-sinjimoru","chicken-hatsal","chopper-ninja","detergent-touch","dishsoap-pongpong","drain-punklin-2l","dryrack-comet","firewood-comet","heater-hanil-hef1000ue","heater-nico-nkh1001s","heater-seh","humidifier-rd210","ipad-a16","kettle-kaep1516","keyboard-logitech-k380s","kitchentowel-comet-150","lactofit-plus","lamp-homeplanet","mask-kleenex-kf80","massager-zepa","mat-hanil","mat-hanil101","mc607b","microwave-cuckoo","milk-seoul-23l","monitorarm-nb-f80","mouse-logitech-m331","multitap-sseazio","pantshanger-natureliving","powerbank-spidy-10000","ramen-ottogi-jin","rice-hetbahn","robot-teendow","scale-homeplanet-1kg","sensorlight-hizn","smartplug-tapo-p110m","socks-duballo","softener-downy","steam-mw801","storagebox-comet-66l","tissue-jalpul","tissue-kleenex-deco","toaster-philips","toothbrush-oralb-pro1000","toothbrush-philips-hx4031","tumbler-stanley-quencher-887","vacuum-mihol-m22","vest-topboy","vitc-chongkundang-1000","watch-galaxy8-l330n","water-suksu","waterfilter-brita-marella-xl","wipes-magicbright","wl05"],"top10":["milk-seoul-23l","tissue-kleenex-deco","hairdye-miseenscene-hellobubble-4","puppypad-tamsa-50x2","diffuser-cocodor-frenchlavender","vitac-vita500-plus-100x50","dishsoap-trio-antibac-10","oxygenbleach-rainbow-basic-2kg-5","cable-homeplanet-usbc-2m-5","lenssolution-renu-fresh-500x6"],"idcat":{"cleaning":"mc607b,wl05,steam-mw801,robot-teendow,vacuum-mihol-m22,dryrack-comet,steamiron-tefal-dt2026,mopcloth-cakecleanup-30x10,dustcloth-scotch-pet60x3,alcohol-tissue-labsin-4,mop-comet-set-2,tapecleaner-scotch-refill-2,recyclebin-dailylike-tarpaulin,glasstissue-scart-30x20,drain-pigeon-drillpung-4,bleach-beat-o2-3kg-6,draincleaner-homestar-maegicpungpung-3,oxygenbleach-rainbow-basic-2kg-5,mopcloth-basic-12,mopcloth-scotch-doubleaction-20-4,mopcloth-monstergel-refill-24-2,trashbag-aquadun-80l-200,trashbag-comet-100l-400,laundrynets-catchchum-12,dryingrack-itemtalk-blanket,moldremover-baekhwa-brush-300,vacuum-catchwell-cxpron,vacuum-chaison-platinum9,dishsoap-pongpong-29l-4,dishsoap-soonsaem-baking-soda-14l-2,dishsoap-chamgreen-pomegranate-860x2,bleach-yuhanrox-original-15kg,toiletbrush-inathome-wall-gray-2,mopcloth-3m-doubleaction-20p-5,dryrack-hanssem-yangnalkae,cleantissue-yuhanclorox-fresh-75x4,dryrack-panmulsan-stainless-foldable,mop-rubbermaid-reveal-spray-set,dishsoap-pigeonpure-grapefruit-12l-2,dishwashercapsule-naturepong-steamwash-30x2,bathroomcleaner-homestar-pinkpower-750x3,bathroomcleaner-pigeon-muttae-500x4,dishsoap-safe-mineral-refill-1l-3,draincleaner-homestar-foam-120x3,sodiumpercarbonate-crio-1kg-6,cleaner-homestar-bleach-floralpine-750x6,bottlecleaner-bnb-foam-550x12,cleaner-homestar-bleach-herbalcitrus-750x4,dishsoap-method-lemonmint-1l-3,drainsinkcleaner-apis-sinkclean-15g-20,dishsoap-naturepong-steamwash4x-refill-lemon-1l-10,sodiumpercarbonate-tamsa-bucket-5kg-4","winter":"dehumidifier-duplex,heater-seh,mat-hanil,humidifier-rd210,mat-hanil101,heater-ab992ph,airpurifier-samsung,heater-nico-nkh1001s,heater-hanil-hef1000ue,hygrometer-bruma-bt11,mat-gompyohanil-msc100gy-single,heater-homeplanet-ptc-tower-dq2133r,heater-unimax-5way-umh2518kq,radiator-nico-whm05,dehumidifier-winix-19l-dxje193,heater-lumena-warmerpot-pro,mat-hanilplus-hip3000-large,mat-hanilmedical-ondol-lancho-mini,electricblanket-hanil-bear-single,carbonmat-caboni-largeking,hotpack-happyday-pocket-150g-100,hotpack-bulgomhousa-patch-50g-200,hotpack-bulgomhousa-insole-260-40,bubblewrap-tamsa-3layer-2,bubblewrap-scohov-nordic-55t,doorseal-baromunpungji-urethane-5,doorseal-saenghwaldohagi-5blade-6m,heatingtent-comet-onetouch,electricblanket-shinil-seb-h110cp,heater-haanheeh-p5000m,hotpack-chungseong-large-160g-30,hotpack-myhot-bowondae-160g-40,bubblewrap-ppoksuni-3layer,doorseal-tamsa-home-5blade-6m-2,wallpaper-comet-silk-foam-pearlwhite,humidifier-haanhee-hd700m,electricblanket-perffier-carbon-single","kitchen":"airfryer-oyeah,ricecooker-cuckoo,kettle-kaep1516,microwave-cuckoo,chopper-ninja,toaster-philips,coffee-dolce-genio-s,scale-homeplanet-1kg,vacuumsealer-oku,lunchbox-glasslock-1300,waterfilter-brita-marella-xl,pan-tefal-28cm,container-locknlock-bisfree,tumbler-stanley-quencher-887,dishsoap-pongpong,ricecooker-cuckoo-6in-cr0685gwm,blender-philips-3000-hr2041,eggcooker-bear-7gu-2tier,cuttingboard-angelcook-double,fryingpan-locknlock-hardlight-30,container-neoflam-komodo-8x600,bowl-portmeirion-accent-set,tumbler-cleana-onetouch-500,wok-kitchenart-induction-28,microwave-magicchef-memgw20u,airfryer-zilec-oven-18l,dishsoap-trio-antibac-10,dishsoap-soonsaem-grapefruit-3,dishsoap-soonsaem-lime-4,dishwasher-frosch-lemon-2,dishsoap-pril-greenherb-6,dishsoap-jayeonpong-orange-2,cleaner-yuhanrox-kitchen-500-6,dishwasher-livinglab-allinone-12,cleaner-drbeckmann-induction-3,degreaser-seesco-power-5,dishsoap-pril-wildberry-5,kitchentowel-kleenex-12x2,capsule-dolcegusto-starbucks-12x4,trashbag-comet-large-100x5,cuttingboard-doble-antibac,gloves-mostpick-nitrile-3,drainstrainer-bluetrade-500,coffeefilter-komac-2y-100x4,ricestorage-locknlock-3,dishcloth-program-rainbow-20,tumbler-oslo-outback-350,fryingpan-locknlock-rosegold-28,saucepan-tamsa-ceramic-18,rollbag-cleanlab-xs-500-2,wrap-glad-pressseal-21-6,tumbler-locknlock-metro-mint-475-2,paperfoil-cleanlab-20-3,zipperbag-program-xl-10,slicer-locknlock-veg-gray,dishes-erato-creamono-12p-3,capsule-dolcegusto-americano-2,capsule-starbucks-veranda-6,pan-altenbach-hexa-30,pot-cookin-greenwood-24,pressurecooker-pn-mare-4l,tumbler-locknlock-pop-2,mug-stanley-togo-354,foodcontainer-locknlock-stackable-6,lunchbox-thermos-tklf1200,scrubber-comet-bubble-24,capsule-dolcegusto-lungo-30-2,teapot-samadoyo-standfilter-700-3,lunchbag-picnic-warm-green,container-locknlock-clear-mint-6,rollbag-program-small-20,foil-daehan-20m-5,scoop-zeus-10-2,mat-coverfactory-clear-90,pot-cookin-greenwood-18,griddle-sisaem-castiron-40,ricebowl-locknlock-baro-8,tray-cozytable-pastel-6,spoonset-willive-steel-2,mug-oslo-outback-v2-420,dishrack-jbj-comode-1tier,capsule-dolcegusto-starbucks-espresso-3,capsule-illy-classico-2,capsule-dolcegusto-iceamericano-2,capsule-kanu-bolddark-2,cuttingboard-komex-color-green,cuttingboard-modori-clean-2,banchan-praca-3section,cutlery-tealhouse-stainless-blue,foodcontainer-locknlock-classic-2,pot-cookin-wood-ceramic-20,fryingpan-chefwin-316-24,kimchicontainer-easyfree-hwangto-12,capsule-dolcegusto-lungo-decaf-5,capsule-illy-decaf-21-3,capsule-illy-classico-30-2,steamer-siliman-easyway-multi-1100-2,bin-dalpaeng-fubel-5l-5,shaker-glasslock-green-500-2,container-miranekitchen-miracle-3200-2,pot-sisaem-jeongol-24-2,cutlery-tramontina-wood-steak-8,grinder-maristar-morino-150-2,container-locknlock-interlock-1l-8,icetray-honsul-8hole-3,capsule-starbucks-colombia-dolce-12x5,capsule-illy-decaf-18,babysteamer-pugi-multi-set,coffeemachine-dolce-genios-starbucks","digital":"keyboard-aula,laptopstand-jabatap,smartplug-tapo-p110m,earphone-xiaomi-clip,charger-gan65-goodvalue,powerbank-spidy-10000,microsd-sandisk-256,usbhub-ugreen-cm478,charger-anker-nano3-30w,cable-belkin-usbc-2m,powerbank-xiaomi-20000,usb-samsung-fitplus-128,multitap-sseazio,speaker-pleigo-bs15,watch-galaxy8-l330n,mouse-homeplanet-hp01,keyboardset-logitech-mk235,mouse-logitech-g304,hdd-wd-elements-2tb,usbhub-homeplanet-4port-30,webcam-homeplanet-hcam01q,headset-qcy-h2-pro,keyboard-pleigo-kb10,laptopstand-reto-lcs-s01,film-sinji-privacy-9h-2p,adapter-apple-20w-usbc,microsd-samsung-evoplus-256,keyboard-cox-ck420-mech,keyboard-logitech-k120,lancable-codeway-cat8-3m,keyboardset-qsen-mk210,powerstrip-swethome-4out-1m,cable-homeplanet-usbc-2m-5,lenswipe-carlzeiss-600,earbuds-galaxy-buds4pro-black,pcstand-sujicnl-basic-gray,joycon-hssw506-orange-lime,hub-iptime-h8005,dock-nextu-852dcu3,speaker-ashton-at1000k,usb-samsung-muf64be3,keyboard-abko-k560-red,keyboard-logitech-k270,powerstrip-aidgeong-4000w-7m,earbuds-britz-tws7,watchfilm-sinji-fullcover-5,charger-ellago-gw2-stand,hdd-seagate-onetouch-1tb,usb-samsung-typec-256,earbuds-akro-probuds-silver,monitorarm-camelmount-fmav2,charger-boltik-50w-cc,hdd-seagate-expansion-1tb,budscase-nuat-galaxy-3,usb-muvist-wavering-32x3,watchstrap-kantam-classic-metal,keyboard-qsen-mk450-set,keyboard-cox-ck01-red,lanadapter-iptime-u1g,speaker-jbl-flip7-purple,hdd-wd-mypassport-2tb-blue,game-nintendo-switch-minecraft,watchstrap-imol-galaxy-airfit-magnetic,lancable-venson-cat8-3m,earcase-skinplayer-ng-airpodspro3,cable-itslife-pd-ctype-short-2,keyboard-inote-bluetooth-k608rb,mouse-redbean-dual-receiver-a37r,speaker-creative-pebble2-mf1680,earbuds-boace-open-ear-m75,lanadapter-nextu-next2200gu3,usbhub-boco-4port-qg220","desk":"monitorstand-hp,ipad-a16,mouse-logitech-m331,monitorarm-nb-f80,monitorlight-homeplanet,deskmat-leto,keyboard-logitech-k380s,webcam-logitech-c920,footrest-fellowes,headset-logitech-h390,labelprinter-brother-ptp300bt,printer-canon-ts3490,monitorarm-camel-ca1,monitorstand-imhome-simplec,deskmat-kyecheong-glass-60x60,deskmat-yast-leather-wide,deskorganizer-modernhouse-porta,bookend-sysmax-42300,calculator-casio-js40b,chair-chairfocus-aladdin-al360,lamp-reto-lls01-desk,laminatingfilm-loadmail-a4-400,tape-monstergel-silicon-20,marker-monami-round-black-72,notebook-popofancy-campus-4,stationeryset-sanrio-mymelody-4,pencil-tukobi-triangle-b-144,pen-javapen-office-108,album-madstamp-kitsch-30,safe-pokemon-auto-red,paintbynumber-playerbout-retro,pencil-staedtler-925-15-3,sticky-postit-654-10,tray-sysmax-el3-3tier,laminatingfilm-hyundai-a4-250,tape-barne-bgt0180-25,calculator-modernari-retro-5,chair-tiyard-mesh-posture,box-houdifurniture-color-4tier,tape-3m-scotch-550-refill-60,paper-hivbright-a4-80g-5000,tapedispenser-jaljalrio-petit-skyblue-2,stickerremover-vtech-marker-5,correctiontape-deli-macaronblue-10,footrest-duoback-easyfoot-2step,labelprinter-bauato-sticopop,booklight-iriver-clip-icl100,paper-hansolcopy-a4-80g-5000,label-bluemato-rect2-f-50,calculator-casio-mx120b,pencil-staedtler-925-25-07","living":"shower-kometh,shelf-janbio,bathmat-natureliving,toothbrush-utorex-utc83uv,dryer-panasonic-ehna0j,pantshanger-natureliving,storagebox-comet-66l,towel-softtouch-hotel,doorrack-novalliving-3tier,drawer-iris-bc370,foodbin-locknlock-brown-2,closetcover-katz-window-3,hanger-solve-living-20,slimdrawer-bonohouse-3tier-2,towel-cottoncloud-200g-5,bathmat-diatom-shiba,shelf-monsterrack-4tier,towel-terryfarmer-200g-white-20,towel-cottoncloud-220g-deepgray-5,towel-songwol-180g-40s-navy-10,towel-hotelcollection-hand-gray-12,towel-cottonharmony-200g-pink-5,towel-songwol-clean-150g-white-10,showerfilter-puresome-vita-3,showerhead-daelimbas-waterboost-5,hygrometer-novalliving-ml0758,bathmat-dailylike-otter,bathmat-pril-jacquard-beige,bathmat-compoliving-90x150-sky,toiletcover-mirinae-o-3,facetowel-vape-popup-6,clip-hanger-katz-black-120,hanger-sj-rotating-nonslip-20,foodbin-bisviva-2l-ivory-6,storage-hanui-blanket-goldbrown-8,tissueholder-spiderlock-shelf-2,movingbox-gwangdong-navy-10,shelf-spiderlock-smart-2,bathmat-natureliving-memoryfoam-gray,bathbag-maisondaya-drain-gray,hanger-marketplan-suit-nonslip-30,bathmat-forestpeople-goldentree,towel-terryfarmer-stripe-hotel-5,towel-deochakhan-herringbone-200g-5,towel-songwol-business-76g-20,backscrub-hoainter-glove-2,hanger-homenhouse-coat-nonslip-200,livingbox-iris-oca-clear-20,shelf-comet-door-hanging-3tier-2,towelbar-spiderlock-steel-2,basket-isopum-damda-foldable-pink,gloves-rubberlab-wrist-gray-l-75,lenssolution-renu-fresh-500x6,floorpad-3m-scotch-sp845-6,towel-habiti-daily-150g-green-10,showerfilter-puresum-perfume-lavender-4,floss-sistema-sponge-40m-30","interior":"candle-comet,moodlight-hp,blanket-kurua,lamp-homeplanet,blanket-geumkkaebi,sensorlight-hizn,blackoutcurtain-onthefloor,bulb-philips-hue-white,mattresscover-comet-waterproof,bedpad-dejari-quilted,pillowcover-purey-zipper,topper-theriks-9zone-12cm,lamp-osram-20w-25,bookshelf-comet-3tier,drawer-shabas-400-3,doormat-sunsu-coil-2,diffuser-cocodor-frenchlavender,bedpad-amante-fleece,diffuser-hestras-bookstore-20,diffuser-cocodor-refill-woodie-6,diffuser-kundal-hinoki-4,diffuser-veca-aqua-2,diffuser-cocodor-refill-soap-200-5,diffuser-cocodor-blackcherry-3,diffuser-ascent-greenairy-8,diffuser-herb-interior-pet-food-3,candle-cocodor-winterjasmine-6,candle-yankee-autumnamber-3,bulb-tapo-multicolor-6,bulb-blinglight-20w-daylight-50,bedpad-bordrae-quilted-snow,bedpad-matila-fixedband-ivory,pillow-ruave-zipper-charcoal-12,pillowcover-miloandgaebi-dino,mattress-sensemom-signature9,stool-katz-folding-xl-10,shelf-harukkom-open-2tier-white,paint-noroo-pantone-egret-4l,bedpad-dejari-snug-yellow,tablemat-alljun-pvc-60x60,tablemat-clean-thermal-70x130,candle-cocodor-tealight-50,balloon-lifegraphy-stick-200,mattresscover-benebedding-soft-waterproof,pillow-nemoline-zipper-cloud,bedpad-amante-newdays-beige,pillow-marcellin-allershield-white,curtain-homenest-blackout-3layer-1plus1,curtain-shezhome-trudy-blackout,topper-lapomme-nordic-fleece-gray,duvetcover-lapomme-nordic-hotel-beige,bodypillow-jouni-momodog-long-blue,ceilinglight-laiton-led-50w,heatseat-dinus-star-2p-navy,pillowcover-aftersix-band-pigment,duvetinsert-amante-seasonal-white,duvetcover-bountiful-hotel-pink,mattresscover-bodrae-cotton,duvet-matilla-dessert","outdoor":"lantern-kometh,charger-sinjimoru,airgun-freelabel,campchair-comet,carmount-sinjimoru,airpump-xiaomi-2,camptable-naturehike,cooler-coleman-28l,sleepingbag-vinson,firewood-comet,coolbag-apdm,torch-kovea-master-kgt2211,airmat-loticamp-selfinflate,hotpack-inlife-zoo-40x12,hipass-tipass-tl720c,fuel-bullsone-shot-extreme-500,filter-hanil-c143-3,airfresh-cocodor-woodball-50x2,carheadrest-mayton-brown-4,badminton-prospecs-primary300-3,compound-bullsone-3step-mini-4,waterwax-bullsone-hybrid-600,carfilter-hana-pm25-hf15-5,rustremover-mas-4,steeringcover-todd-silicon-black,kickboard-mikou-kids-led,backpack-nike-brasilia-mini,waterproofpouch-sinji-ipx8-black,gloves-adidas-running,bikecover-funfunny-2,wristguard-zamst-wraplab-2,yogamat-tratac-tpe-reversible,helmet-tourap-urban,kickboard-21st-kids-blue,kickboard-sdspeed-adult,fishingline-sunpine-8braid-500,sinker-triple-drop-3,goggles-oklens-q350,helmet-wheelus-wh90-mint,headband-fila-white,kickboard-21st-newpainting-black,sinker-monkcross-drop-egg-5,golfball-asics-hexagon2-park-5,golfcover-circledesign-iron-10-2,bikebell-sans-helmet-duck-a91-3,airmat-intex-durabim-basic,tarp-davrec-waterproof-sheet,coolerbag-estebanhof-waterproof-27l,runningbelt-smallishop-waterproof,wiper-daboni-hybrid-2p,glasscoating-glossbro-rainshield-4,antifreeze-bullsone-ready-1l-15,carfilter-filterforyou-blue-cfub005,carfilter-bullsone-carbon-8-2,tirecoat-bullsone-deep-600x3,jerrycan-toolid-khaki-20l,sunvisor-gmg-motors-stonic,carmat-maetun-coil-sportage-nq5","fashion":"socks-duballo,gloves-naesongpum,balaclava-leolex,vest-topboy,inner-armodes-ar34,muffler-withers,muffler-susda,neckwarmer-incon,gloves-zeco-zmg1605,earmuffs-fila-5,socks-basealpha-mid-10,fakesocks-sakpiens-10,umbrella-armerex-3fold,crossbag-bubblelady-sb020,socks-dubalro-lock-fake-12,socks-basealpha-halfgolji-10,socks-roji-color-mid-10,socks-basealpha-silicon-ankle-10,umbrella-simplebasic-auto-long,umbrella-dubalro-uv-3fold,carrier-brighton-v-hard,hairtie-cheonsasonyeo-elastic,headband-sband,socks-dubalro-sneaker-ankle-10,socks-dubalro-golji-mid-10,neckwarmer-tightend-hoodie,neckwarmer-abig-cotton-3,insole-northbike-memoryfoam-2pair,slipper-dodopartner-signal-black,thermal-maronfive-heattouch-set,socks-sakpiens-golgi-mid-8,sneakers-lemouton-mate-merino,sneakers-fila-oakmont-tr-1jm00801e,sneakers-snrd-running-sn192,shoes-kitchenwaterproof-ab01,insole-sowave-arch-cushion,clog-crocs-bayaband-navy-205089","daily":"wipes-magicbright,detergent-touch,tissue-jalpul,softener-downy,tissue-kleenex-deco,kitchentowel-comet-150,drain-punklin-2l,softener-pigeon-pinkrose-refill,detergent-acts-indoor-3,handsoap-kekkisy-4,fabric-febreze-antibac-6,moldspray-homestar-750,bleach-momchoice-oxygen-3kg,woolshampoo-refill-4,tissue-comet-premium-280-36,softener-downy-white-tea-lily-1l-6,shampoo-headshoulders-cool-menthol-3,spotpatch-comet-hydrocolloid-5,handsoap-ikekkitae-lemon-18l-3,gloves-livinglab-latex-m-6,batteries-swissadvance-aaa-45,batteries-energizer-aa-16x4,toiletroll-codi-lavender-30-3,toiletroll-kleenex-ultraclean-27-3,tissue-monariza-300-12,wipes-kleenex-jumbo-70-4,dehumidifier-mulmeokneunhama-54,freshener-febreze-refresh-refill-6,freshener-wdressroom-97-3sets,dehumidifier-pigeon-smgzero-18,dehumidifier-scart-closet-30,hotpack-happydays-pocket-100,hotpack-haruon-sticker-18,hotpack-livingsgongshik-foot-30,kitchentowel-kodi-ukp-6x20,vinylbag-cleanlab-400x18,zipperbag-ezn-mini-5,kitchentowel-comet-140-24x5,gloves-gibone-clean-5,straw-slidestraw-reusable-6,kitchentowel-kleenex-master-5,wrap-glad-magic-43m-24,kitchentowel-monariza-natureblanc-96,foil-sama-ecook-30m-30,plate-lottecharm-eco-18-100-10,softener-downy-indoor-freshclean-5,softener-pigeon-indoor-mysticrain-refill-2,woolwash-woolshampoo-original-3l-2,softener-pigeon-regular-yellowmimosa-refill-4,detergent-atosafe-dustmite-25l-4,softener-snuggle-huggablecotton-4l,detergent-pigeon-moracella-indoor-23l,softener-pigeon-violetgarden-23l-2,bleach-shisler-oxygen-liquid-2l-2,softener-downy-deodor-lemongrass-26l,detergent-beat-dustmite-drum-3l-4,capsule-shisler-ultraactive-lily-100x2,detergent-acts-powergel-floral-14l,softener-pigeon-deodor-oceanfresh-6l,softener-sharpflower-herbbouquet-lotus-55l-4,softener-sharpflower-cotton-babypowder-31l-6","food":"water-suksu,rice-hetbahn,nuts-ugorabbit,cupbap-ottogi,chicken-hatsal,ramen-ottogi-jin,barleytea-haneul-15l,milk-seoul-23l,rice-ottogi-white-210x36,milk-namyang-gt-900x4,coffee-kanu-mini-dark-30,tea-tizen-kombucha-lemon-30x6,snack-chocopie-468x6,snack-ace-73x4,ramen-samyang-120x20,kimchi-jongga-sliced-750,soy-vegemil-blackbean-190x80,tea-woongjin-nurungji-500x20,ramen-nongshim-shin-20,banana-sumifru-12x3,soda-narangd-zero-245x60,yogurt-maeilbio-greek-400x3,mayo-ottogi-gold-500,almond-blue-diamond-unsweet-40,rice-hetbahn-brown-130x72,ssamjang-chungjungone-200x10,noodle-ottogi-somyeon-3x3,coffee-lucassnine-doubleshot-50x3,snack-margaret-176x2,snack-crown-butterwaffle-135x8,tomato-gomgom-cherry-2kg-3,cabbage-albae-gi-5,milk-lacfree-mini-125-144,soysauce-haetsal-jin-500-2,sikhye-neurin-1l-12,tuna-dongwon-chili-250-36,apple-gosan-15kg-4,bulgogi-gomgom-1kg-2,oystersauce-leekumkee-2kg-2,mealkit-mychef-millefeuille-2,doenjang-chungjungwon-1kg-2,coffee-starbucks-dark-mix-50,kimchi-jongga-chonggak-5kg,banana-delmonte-800x6,tomato-gomgom-cherry-750x6,candy-chupachups-mini-600,kimchi-bibigo-yeolmu-2,cupramen-nongshim-shin-30,rice-yangban-brown-30,ramen-ottogi-yeol-35,soda-pepsi-zero-lime-72,milk-yonsei-white-900x3,tomato-cherry-2kg-6,pineapple-dole-gold-545-2,apple-freshine-chungju-2kg-3,banana-pungmi-3kg-5,udon-pulmuone-katsuo-5,fishcake-goraesa-skewer-949,mealkit-freshi-millefeuille-966,tteokguk-pulmuone-rice-15,cupramen-ottogi-jinmild-120,granola-kellogg-real-350-4,rice-ottogi-white-210-24,ramen-nongshim-black-134-16,noodle-sempio-wheat-800-6,cookie-oreo-white-600-8,snack-dryou-diget-351-5,pasta-ottogi-meat-sauce-600-2,hotsauce-tabasco-350,gochujang-sunchang-gold-170-2,salt-miwon-1kg-5,sauce-yondu-830-5,milk-mlekovita-uht-1l-48,tea-tgen-kombucha-peach-50-4,tea-dongsuh-brownrice-180-15,snack-mongshel-cacao-2,sugar-beksul-white-5kg-5,cupramen-ottogi-jinmild-75,oystersauce-chungjungone-500x20,ramen-ottogi-snack-200,soysauce-sempio-jinf3-20,chilisauce-heyfong-sriracha-15,snack-mongshel-original-64,milk-mamiseoul-lowfat-900x4,pineapple-delmonte-800x6,snack-lotte-buttercoconut-6,capsule-nespresso-starbucks-house-15,salmon-dongwon-smoked-140,peanutbutter-supernuts-crunch-5,almond-baf-corn-15,noodle-pulmuone-jjolmyeon-5,vinegar-ottogi-brewed-5,cupramen-nongshim-friedudon-111-96,chili-paste-chungjungone-cho-gochujang-6,ssamjang-haechandle-meat-50,sugar-beksul-brown-5kg-2,noodle-ottogi-jinbibimmyun-96,stock-chungjungone-chicken-2kg-6,cupramen-saewootang-24,jjajang-ottogi-jjasyullaeng-160,cupramen-ottogi-sesame-110-20,snack-lotte-custard-138-72,snack-orion-chocosongi-50-120,cupramen-shinramen-big-114-32,coffee-lucasnine-latte-50-4,snack-orion-freshberry-straw-10,tea-tgen-kombucha-pineapple-30-6,drink-narand-cider-zero-pine-90,milk-mtgt-lowfat-190-144,tea-gomgom-barley-1500-72,tomato-sweetto-stevia-1kg-4,apple-ugly-hwasagwa-3kg-2","health":"massager-zepa,lactofit-plus,bpmonitor-rosemax-mj701f,heater-lzen-lzhb100,toothbrush-philips-hx4031,waterflosser-aquapick-aq207,toothbrush-oralb-pro1000,massager-hyuplus-c11,mask-kleenex-kf80,vitc-chongkundang-1000,vitac-vita500-plus-100x50,lutein-iwon-60x5,kneebrace-zamst-jkband-2,handmassager-medinis-mvp7780,yogamat-comet-nbr-10-3,mask-mima-kf94-adult-5,phosphatidylserine-drrutem,protein-flymil-choco-630,toothbrushsterilizer-homeplanet-uvc,massager-omron-hvf022-2,toothbrush-bitvae-d2,toothbrushsterilizer-oa-purepro,resistanceband-theraband-green-2m,bandage-carelive-sterile-30x3,sleepband-withsleep-40-n01-5,dressing-medifoam-liquid-3,spotpatch-acnes-perfect-120x4,toothbrush-philips-sonicare-3100-hx4039,painpatch-shinshin-pap-cool-5x20,spotpatch-madeca-medipatch-51x6,dressing-medifoam-thick-3x4,heatpad-zispa-cozy-sjh610z1l2","appliance":"lintremover-philips-gc026,nosetrimmer-panasonic-ergn30,vacuum-catchwell-thc1000,blender-uniq-unba9100,blender-philips-hr2602,heatingpad-hanil-hly802sj,clipper-joas-jc5000,haircap-parkjun-pgcp001,kettle-kitchenart-kk750hf,waterflosser-philips-hx3826,toothbrushsterilizer-hanssem-hs600,iron-shinil-sei-gy58a,lintremover-deluce-sflt303,lintremover-blauwpungt-blplr101,iron-tefal-fv2839k0,ricecooker-calobowl-cream,chopper-wireless-czh105,hairstyler-yesbeauty-yb3000,shaverhead-philips-sh50,brushhead-philips-c2-4p-2,doorlock-evernet-en250n,beautydevice-clo-medisonic,shaverclean-braun-ccr-6,brushhead-philips-hx6014-8,fan-nunuhana-usb-mini,toothbrushrefill-sistema-2p-20,airpurifier-alwanking-a89,induction-cuchen-ih-black-3400-3,oven-mydear-3in1-multicooker-23l,oven-mydear-conventional-35l,brushhead-oa-cleanisoft-micro-4,ricecooker-cuckoo-egg-6-cr0675fw,ricecooker-cuchen-brain-ih-6,battery-duracell-d-2x20,battery-panasonic-aaa-8x50,multitap-hyundai-server-4-hdsval-gn43t,multitap-beongae-3-switch-5m,multitapbox-marketplan-woodwhite-10,steamer-philips-travel-sth3010,kettle-cuckoo-steel-ckc170tw,battery-duracell-cr2032-4","beauty":"hairdye-miseenscene-hellobubble-4,shampoo-kerasys-perfume-980x15,cream-aestura-atobarrier-90,cleanser-drg-redblemish-200x3,hairwax-dashu-volume-curl-2,pact-abouttone-blurpowder-6,bodylotion-milkbaobab-500x3,eyeliner-tonymoly-backgel-3,shavinggel-gillette-fusion-195x3,aloe-touchme-soothing-550x2,suncream-cellfusion-laseruv-3,shampoo-kerasys-elegance-4,conditioner-kerasys-damage-4,haircolor-elastin-shampoo-10,lipbalm-vaseline-grapefruit,cushion-agetwenty-21-3,eyeliner-heroine-03-4,gelpolish-jellojello-jc09,cream-medifill-melanon-3,cleansingoil-tiss-deepoff-4,suncream-roundlab-dokdo-2,menallinone-iope-allinone,bodywash-dermab-peach-3,concealer-thesaem-tip-6,palette-romand-betterdan-5,highlighter-imeme-multistik,cushion-vanic-ultimate-19,tonerpad-picam-lacto-60-3,patch-mefactory-spot-125-4,gel-bringgreen-aloe-300-2,shampoo-kundal-babypowder-718-15,haircolor-loreal-duo-63-6,hairspray-ardorpo-280-2,footwash-onbody-cottonfoot-40,handwash-ikekkut-portable-5,handcream-wdressroom-perfume-3,cleansingoil-hanskin-pha-300,peeling-drg-brightening-set,sunserum-nivea-perfect-90-3,sunstick-nutseline-cica-20-2,lotion-purederm-aqua-500-5,lipbalm-grafen-triplip,eyeliner-lilybyred-star-2,eyeliner-lilybyred-survival-3,peelinggel-paulmedison-pantella-3,suncream-ahc-masters-patch-4p,menlotion-ahc-onlyformen-2,eyeliner-bbia-lastauto-4,concealer-luna-longstay-5,eyeshadow-romand-betterdan-3,haircolor-rien-heukmo-2,peelinggel-innisfree-greenbarley-4,bodylotion-offon-keepcalm-2,suncream-izanox-uvpro365-4,haircolor-loreal-excellence-10,suncream-thefaceshop-power-6,haircolor-syoss-oleo-3a-10,handsoap-ikekkut-refill-grape-6,handwash-kleenex-foam-lilac-4l-2,handsoap-ikekkut-grape-490-4,eyeliner-merge-slim-burgundy-10,shading-toocool-birodang-6,mascara-etude-curlfix-20,lashserum-etude-mylash-30,eyecream-ahc-premier-tightening-10,cleansingbalm-banila-cleanit-25-40,liner-toocool-smudging-5,gel-nail-yuki-color-2,suncream-cellfusion-toning-50,sunstick-kimjm-aloe-uv-20,mask-drg-red-blemish-10-2,cleanser-roundlab-dokdo-200x15,foamcleanser-pulmedison-deepred-510x30,shampoo-koondal-honey-macadamia-500x25,serum-dano-aqua-500x4,handsoup-ikekkeut-lemon-45l-2","pet":"puppypad-tamsa-50x2,catsnack-temptations-mixup-75x5,catpuree-goodbalance-12x120,catcan-sajo-loveit-160x24,doggum-makopet-littledarling-60x10,dogfood-nutrena-health-12,dogtreat-sujee-beefslice-70x15,dogtreat-goodday-jerky-240,dogfood-drdooby-digest-5,dogfood-harim-bobiyak-34,doggum-superchew-1kg,petdeodor-cocobrown-baking-550x12,dogsnack-goodday-300x3,dogsnack-chamjoeun-pouch-20,dogbiscuit-biscotti-800x2,dogfood-ramudali-2x6,dogfood-now-adult-2kg,dogfood-naturallab-joint-5,dogpad-nomargin-50x3,petsupp-realpet-joint-2,catsnack-catzrang-tuna-60,catsnack-dongwon-moist-60,catfood-harim-diet-85,catfood-harim-thereal-1kg-4,catpouch-wiskas-junior-80-72,cattreat-partymix-original-170-4,cattreat-ciaochuru-tuna-14-72,dogtreat-chamjoeun-sausage-180-6,dogdental-karies-cheese-250-2,dogfood-mokuchon-pet9-18,dogfood-willopet-senior-3,dogtag-dingdong-led-3p-10,petbowl-purmi-luna-2,catfood-cattizen-alllife-5x2,catfood-naturalbalance-ultra-68,catsnack-sheba-melty-4,catsnack-healthymeo-salmon-2,dogfood-anf-soft-salmon-2,dogfood-naturalcore-eco2-7,dogsnack-bkr-duck-2,dogsnack-escadorosi-hwangtae-2,doggum-ggotte-chika-6,petsupp-cocobrown-deodorizer-12,dogpad-bluepet-bosomi-160x3,catpouch-sheba-salmon-tuna-70-120,catcan-anf-fish-shrimp-95-72,dogtreat-seollego-beef-85-60,cattreat-kkot-catmille-chicken-12,dogfood-moumajin-soft-salmon-1kg-5,cattreat-pororo-snack-40-36,catcare-hiponic-ears-120-5,dogfood-harim-senior-real-chicken-1600-2,cattreat-dongwon-newtro-stick-3,dogfood-bonapeti-eye-1kg,dogtreat-thinkyourdoggy-dingo-s-15p,dogdiaper-bansehsang-male-s-50,dogfood-anf-sixfree-indoor-9kg,dogtreat-daengdaengstar-dental-300x2,catcan-dongwon-newtro-pojjatun-96,catgum-harim-bobiyak-yanggaeng,cattreat-goodbalance-hairball-12g-2","stationery":"pen-jetstream-sxn150-40,sharpener-deli-5step-2,mechpencil-deli-guard-12,marker-monami-board-red-30,pencilcase-campus-zip-2,notebook-popofancy-campus-15,file-hopeoffice-recle-40x8,pen-pilot-frixion-ball-3c,planner-motemote-tenminit-2,eraser-hwarang-jumbo-30,pencil-tukobi-triangle-96,wirebinding-copierland-2box,stationeryset-sanrio-mymelody,pencilsharpener-pokemon-6,deskmat-kwaecheong-cnc-60x90-3,box-postoffice-2ho-5,notebook-popofancy-english-20,ink-parker-quink-57-2,pen-monami-tripis-36,balloon-neotex-260n-5,mechpencil-zebra-drafix-10,notebook-popofancy-math-16,bindingcover-hyundai-a4-300,pen-iconix-kakao-3color,craft-amos-glassdeco-10,glue-3m-scotch-multipack-10,clay-iclay-kids-pink-50,holder-chungwoon-lholder-9,shuttlecock-sportaholic-led-4,pouch-popofancy-space-3step-6,pencilcase-loonloon-667-mellow-3,brush-jigu-calligraphy-12color-12,ink-monami-magic-black-12,highlighter-pilot-frixion-violet-20,pen-pilot-juiceup-05-20,label-copyland-white-12up-300,pencil-tucoby-coma-2b-72,clipboard-peanuts-snoopy-a4-2,piggybank-popofancy-happypig-mint-3,notepad-disney-reporter-40p-3,painting-kit-wongrid-lemon-splash,pen-jetstream-3color-sxe3-6,coloredpencil-dongapms-72,clearfile-maidas-index-a4-100,marker-monami-namepen-fine-black-60,clip-hwashin-double-large-10set,coloredpencil-pororo-sharp-24-2,oppbag-hyerimbongtu-400","sports":"facemask-blackyak-cool-3,socks-puma-cushion-10sets,capguard-cleanhat-10x2,facemask-9fx-cool,band-igozin-latex-2,gloves-adidas-velcro,yogamat-arif-nbr,golfball-volvik-v12-12,sunglasses-oklanz-q320,yogablock-daehan-eva-8,dumbbell-arif-octagon-18,kneeguard-zamst-ek1-2,grip-spottler-dual-6,whistle-everlast-electronic,tennisball-head-champ-12,overgrip-spony-n1000-100,golfglove-avebive-pink-2,skateboard-perak-manchester,elbowpad-zerotohero-camo,belt-zerotohero-leather-pink,kneepad-zamst-jk2-2,foldingchair-jonglobal-backpack-16,yogamat-evafit-tpe-6mm,ironcover-koma-km01,fishingline-godforce-8braid-500x2,sunglasses-oklens-xg300,glove-iwanner-training-light-6,yogamat-melkin-tpe-8mm-3,elbowpad-zerotohero-type2-grey,glove-prospecs-power-warm-3,inlineskate-wheelus-ace2-combo,socks-nike-crew-sx7664-3,socks-mizuno-play-cushion-10,badminton-smash-carbon-68g-6,protein-shake-cellox-lactofree-72,sneakers-lecaf-torino-le4r001,yogashirt-nokjok-amber-short","info":"info-heating,info-standby,info-export,info-tax"}}</script>
-  <script src="assets/app.1e2ba898.js" defer></script>
+  <script src="assets/app.db00b9a4.js" defer></script>
 <!-- v16.2: PWA 웹앱 설치 (0원 · 외부 라이브러리 0 · manifest.json + sw.js · beforeinstallprompt + iOS 안내) -->
 <script>
 (function(){

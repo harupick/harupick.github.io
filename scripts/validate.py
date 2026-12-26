@@ -978,7 +978,7 @@ def check_site(rep: Report, data: dict):
                      'const DEAL_TOTAL = cards.filter(c => c.dataset.kind === "ad").length;',
                      '<span class="v12-deal-tag">\' + dealTag + \'</span>',
                      "'</span>' + dealRank + '</span>'",
-                     '.v12-deal-rank { display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 700;'):
+                     '.v12-deal-rank { display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 700;'):
             if need not in index_text:
                 rep.err(f"v12_deal: TOP 3 deal list hook missing: {need}")
         if re.search(r'<span class="v12-deal-tag">오늘 최대 할인', index_text):
@@ -1114,7 +1114,7 @@ def check_site(rep: Report, data: dict):
             '@media (max-width: 640px) {',
             '.foot-tiles { grid-template-columns: 1fr; gap: 2px; }',
             '.foot-tile { padding: 12px 14px; min-height: 48px; border-radius: 8px;',
-            '.disclosure { background: transparent; border: 0; border-radius: 0; padding: 10px 0; font-size: 11px; color: #5F6368; line-height: 1.55; }',
+            '.disclosure { background: transparent; border: 0; border-radius: 0; padding: 10px 0; font-size: 12.5px; color: #5F6368; line-height: 1.55; }',
         ):
             if need_css not in index_text:
                 rep.err(f"slim_footer: slim footer CSS hook missing: {need_css}")
@@ -2110,7 +2110,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.3", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.4", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2147,7 +2147,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.3 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.4 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2257,7 +2257,7 @@ def check_v17(rep: Report):
                  'data-fty-cat="any"', 'u2728 전체 상관없어요', 'data-fty-cat-more hidden', 'id="ftyCatMore"',
                  '다른 카테고리 더 보기 (', '카테고리 접기', 'FTY_CAT_TOP.map(k => catOpt(k, false))', 'FTY_CAT_MORE.map(k => catOpt(k, true))',
                  'data-fty-cat="', 'data-fty-cat-count=', 'data-fty-pro="', 'data-fty-pro-count=', 'data-fty-budget="', 'data-fty-budget-count=',
-                 'FTY_PRO_OPTS.map(', 'u2728 상관없어요',
+                 'FTY_CAT_TAGS', 'function buildFtyProGrid(){', 'function ftyFillProCounts(){', 'id="ftyProNext"', 'id="ftyProSkip"', 'u2728 상관없어요',
                  'data-fty-seg', '.fty-seg', 'is-done',
                  'function ftyBudgetOk(price, key){',
                  'if(key === "b1") return price <= 10000;',
@@ -2281,7 +2281,7 @@ def check_v17(rep: Report):
                  'let budgetSel = null;',
                  'if(budgetSel && !ftyBudgetOk(numAttr(c.dataset.price), budgetSel)) return false;',
                  'if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));',
-                 'function ftyCatCount(key){', 'function ftyProCount(key){', 'function ftyBudgetCount(key){'):
+                 'function ftyCatCount(key){', 'function ftyProCount(key, cat){', 'function ftyBudgetCount(key){'):
         if need not in idx:
             rep.err(f"v17_finder: JS hook missing: {need}")
     for gone in ('>추천 이유</b>', '>단점</b>', 'fty-card-line fty-weak"><b>단점', 'conB.textContent = "단점:"', '<b>단점:</b>'):
@@ -2310,8 +2310,8 @@ def check_v18(rep: Report, data: dict):
     # 1) 상품 수 통일 — 광고 상품 635종 (v21에서 460→635 · 정보 4편과 섞인 221/217 표기 제거)
     if products_n != 1000 or info_n != 4:
         rep.err(f"v18_count: expected 1000 products + 4 info (found {products_n} + {info_n})")
-    for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n:,}<!--/BUILD:COUNT:products-->종</span>',
-                 'if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종";',
+    for need in (f'<span id="resultCount" aria-live="polite">전체 <!--BUILD:COUNT:products-->{products_n:,}<!--/BUILD:COUNT:products-->종 이상</span>',
+                 'if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종 이상";',
                  'if(resultCount) resultCount.textContent = "총 " + commaNum(visible) + "건";',
                  'function adCards(){ return cards.filter(c => c.dataset.kind === "ad"); }',
                  'count = cards.filter(c => c.dataset.kind === "ad" && (key === "all" || chipPriceOk(numAttr(c.dataset.price), key))).length;',
@@ -2362,11 +2362,11 @@ def check_v18(rep: Report, data: dict):
         rep.err("v18_thumb: product card thumbnails must use object-fit: contain (old cover rule still present)")
 
     # 5) 3초 맞춤 픽 순위 배지 대비 — 흰 글자 #FFFFFF on #141414 (다크 #141414 on #F5F5F7)
-    for need in ('background: #141414; color: #FFFFFF; font-size: 11px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }',
+    for need in ('background: #141414; color: #FFFFFF; font-size: 12.5px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }',
                  "html[data-theme=\"dark\"] .fty-rank { background: #F5F5F7; color: #141414; }"):
         if need not in idx:
             rep.err(f"v18_rank: fty-rank contrast hook missing: {need}")
-    if 'background: var(--ink); color: #0E0E10; font-size: 11px' in idx:
+    if 'background: var(--ink); color: #0E0E10; font-size: 11px' in idx or 'background: var(--ink); color: #0E0E10; font-size: 12.5px' in idx:
         rep.err("v18_rank: .fty-rank must not use var(--ink) background with dark text")
 
     # 6) #tryNowBtn 버튼명 '3초 맞춤 픽 →' + 최신 온보딩 4단계
@@ -2641,8 +2641,9 @@ def check_v20(rep: Report, data: dict):
                  'hero-diff-row hd-head', 'role="rowheader">가격</span>', 'role="rowheader">리뷰</span>',
                  'role="rowheader">핵심 강점</span>', 'hd-con', 'hero-pros', 'hero-pros-badge',
                  '이런 분께 딱!', 'hero-cons', '아쉬운 점', 'hd-win-tag',
-                 'data-open="\' + esc(pair.a) + \'">A 자세히 보기</button>',
-                 'data-open="\' + esc(pair.b) + \'">B 자세히 보기</button>',
+                 'heroBuyHtml(a, \'A 가격 확인 →\')',
+                 'data-hero-buy="', 'data-id="',
+                 'heroBuyHtml(b, \'B 가격 확인 →\')',
                  'data-hero-save="\' + esc(cmpVal) + \'">둘 다 찜하기</button>',
                  'data-hero-cmp="\' + esc(cmpVal) + \'" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
                  'const heroSaveAll = e.target.closest("[data-hero-save]");',
@@ -3052,8 +3053,8 @@ def check_v25(rep: Report, data: dict):
         rep.err(f"v25_detail: detailPage true 60 / false 940 expected (found {dp_true} / {products_n - dp_true})")
     if "<!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->" not in html:
         rep.err("v25_index: products count token must read 1,000")
-    if "실제 1,000종" not in html or "하루픽 1,000종" not in html:
-        rep.err("v25_index: comment copy must read 1,000종")
+    if "실제 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상" not in html or "하루픽 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상" not in html:
+        rep.err("v25_index: count copy must read 1,000종 이상")
 
     # 2) 신규 도구 4종 — 마크업 + JS 훅
     for need in ('id="unitCalcModal"', 'id="ucProductSel"', 'id="ucTotal"', 'id="ucQty"', 'id="ucUnit"', 'id="ucDaily"',
@@ -3184,7 +3185,7 @@ def check_v25(rep: Report, data: dict):
                  'id="seasonBadge"', '크리스마스 에디션', 'data-season'):
         if need not in html and need not in css:
             rep.err(f"v25_theme: missing palette/season hook: {need}")
-    for need in ('function kstSeason(){', 'm === 12 && d >= 20 && d <= 25', '"xmas"', '"seollal"', '"spring"', '"summer"', '"autumn"',
+    for need in ('function kstSeason(){', 'm === 12 && d === 25', 'KST_HOLIDAYS', '"winter"', '"newyear"', '"chuseok"', '"xmas"', '"seollal"', '"spring"', '"summer"', '"autumn"',
                  'const BG_KEY = "hp_bg_theme";', 'const ACCENT_KEY = "hp_accent";',
                  'data-bg-set', 'data-accent-set', 'hp_bg_prev'):
         if need not in js:
@@ -3292,7 +3293,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.3", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.4", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3441,7 +3442,7 @@ def check_v255(rep: Report, data: dict):
 
     # 7) 모바일 첫 화면 압축 + 단위가격/단점 시인성 CSS + 로딩 placeholder
     for need in ("v25.5 — 모바일 첫 화면 압축", ".v13-hero-band .harupick-eyebrow { display: none; }",
-                 ".p-card .p-unit {", ".p-card .p-con { font-size: 11.5px; font-weight: 650;",
+                 ".p-card .p-unit {", ".p-card .p-con { font-size: 12.5px; font-weight: 650;",
                  ".p-grid.shop:empty::before", ".hd-cell .hd-unit"):
         if need not in css:
             rep.err(f"v255_css: app.css missing v25.5 hook: {need}")
@@ -3681,8 +3682,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.3';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.3")
+    if "const CACHE_NAME = 'harupick-pwa-v26.4';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.4")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3776,7 +3777,7 @@ def check_v26(rep: Report, data: dict):
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.3 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.4 · '직전 10분' 잔존 문구 0")
 
 
 def main() -> int:

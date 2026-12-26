@@ -343,7 +343,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     <div class="ctrl-row ctrl-foot">
       <button type="button" class="chip-toggle" id="tossOnly" aria-pressed="false">토스 비교 가능만 <b id="tossCount">–</b></button>
       <button type="button" class="chip-toggle" id="detailOnly" aria-pressed="false">상세 비교표(/p/)만 <b id="detailCount">–</b></button>
-      <span class="count-line" id="countLine" aria-live="polite">표시 <b id="shownCount">–</b>종 / 전체 <b id="totalCount">–</b>종</span>
+      <span class="count-line" id="countLine" aria-live="polite">표시 <b id="shownCount">–</b>종 / 전체 <b id="totalCount">–</b>종 이상</span>
     </div>
   </section>
 
@@ -606,7 +606,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
     var counts = {};
     items.forEach(function(it){ counts[it.cat] = (counts[it.cat] || 0) + 1; });
     var seen = {};
-    var opts = ['<option value="all">전체 카테고리 (' + Number(items.length).toLocaleString('ko-KR') + '종)</option>'];
+    var opts = ['<option value="all">전체 카테고리 (' + Number(items.length).toLocaleString('ko-KR') + '종 이상)</option>'];
     (cats || []).forEach(function(c){
       if (!c || !c.id || c.id === "info") return;
       var n = counts[c.id] || 0;
