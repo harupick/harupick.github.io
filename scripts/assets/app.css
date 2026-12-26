@@ -3396,7 +3396,10 @@ html[data-theme="dark"] .hero-pause:hover { background: #1E1E22; border-color: v
 .hero-cons { align-items: flex-start; gap: 5px; white-space: normal; overflow: visible; padding-top: 0; }
 .hero-cons .hero-cons-rows { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1 1 auto; }
 .hero-cons .hd-con {
-  display: flex; align-items: flex-start; flex-wrap: wrap; gap: 0 4px; min-width: 0; line-height: 1.4;
+  display: flex; align-items: flex-start; flex-wrap: nowrap; gap: 6px; min-width: 0; width: 100%; line-height: 1.4; white-space: normal; overflow: visible;
+}
+.hero-cons .hd-con > span:not(.hc-side), .hero-cons .hd-con > .hc-txt { flex: 1 1 0; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+.hero-cons .hd-con .hc-side { flex: 0 0 auto; margin-top: 2px; }
   white-space: normal; overflow: visible; text-overflow: clip; word-break: keep-all; overflow-wrap: anywhere;
   font-size: 12.5px; line-height: 1.38; color: var(--sub);
 }
@@ -5229,7 +5232,11 @@ html.font-lg .hqz-opt{font-size:16px}
 .hpd-pico{display:block}
 .hpd-prog{display:none!important}
 .hpd-prog-fill{display:none!important}
-.hpd-cnt{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--sub);font-variant-numeric:tabular-nums;padding:0 5px;white-space:nowrap;letter-spacing:-.02em}
+.hpd-cnt{flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--sub);font-variant-numeric:tabular-nums;padding:0 2px;white-space:nowrap;letter-spacing:-.02em}
+@media (max-width: 520px){
+  .hpd-code{display:none!important}
+  .hpd-cta{font-size:12px;padding:0 1px}
+}
 .hpd-prog.is-run .hpd-prog-fill{opacity:1;animation:hpdProgress linear forwards}
 .hpd-prog.is-paused .hpd-prog-fill{animation-play-state:paused}
 @keyframes hpdProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
