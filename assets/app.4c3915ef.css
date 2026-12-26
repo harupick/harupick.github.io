@@ -4804,9 +4804,11 @@ html.font-lg #hp26Cats .hp26-cat-count { font-size: 12px; }
   .qs-input::placeholder { font-size: 13.5px; }
 }
 @media (min-width: 1025px) {
+  /* PC: 한눈에 정렬되는 컴팩트 2줄 랩 — 종수 표기는 생략해 바 높이를 ~76px로 유지 */
   .hp26-catbar-in { padding: 0 24px; }
-  .hp26-cat-strip { flex-wrap: wrap; overflow-x: visible; row-gap: 6px; padding: 8px 0; }
-  #hp26Cats .hp26-cat { height: 34px; scroll-snap-align: none; }
+  .hp26-cat-strip { flex-wrap: wrap; overflow-x: visible; row-gap: 5px; gap: 6px; padding: 7px 0; }
+  #hp26Cats .hp26-cat { height: 30px; padding: 0 10px; font-size: 12px; scroll-snap-align: none; }
+  #hp26Cats .hp26-cat[data-goto-cat] .hp26-cat-count { display: none; }
 }
 
 /* ==========================================================================
@@ -4818,7 +4820,7 @@ html.font-lg #hp26Cats .hp26-cat-count { font-size: 12px; }
 @media (min-width: 760px) {
   #heroSection .hero-slide { grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); }
   #heroSection .hero-copy { padding: 30px 26px 30px 38px; gap: 10px; justify-content: center; }
-  #heroSection .hero h2 { font-size: clamp(24px, 2.4vw, 32px); }
+  #heroSection .hero h2 { font-size: clamp(22px, 2vw, 27px); line-height: 1.22; }
   #heroSection .hero-media.hero-vs { align-items: center; padding: 26px 16px 16px; }
   #heroSection .hero-vs-img { flex: 0 0 auto; aspect-ratio: 1 / 1; width: 100%; max-height: 320px; }
   #heroSection .hero-vs-cap { margin-top: 6px; }
@@ -4826,6 +4828,7 @@ html.font-lg #hp26Cats .hp26-cat-count { font-size: 12px; }
   #heroSection .hero .btn-row { max-width: 100%; }
   #heroSection .hero-arrow-prev { left: 12px; }
   #heroSection .hero-arrow-next { right: 12px; }
+  #heroSection .hero-btns { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (min-width: 1100px) {
   #heroSection .hero-copy { padding: 34px 30px 34px 44px; gap: 10px; }
