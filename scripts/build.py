@@ -117,6 +117,31 @@ def load_data(root: Path) -> dict:
     return data
 
 
+CATEGORY_GUIDES_PATH = "data/category-guides.json"
+_CAT_GUIDES_CACHE: dict | None = None
+
+
+def load_category_guides(root: Path | None = None) -> dict:
+    """v26.6: 카테고리별 '구매 전 체크 3줄' (data/category-guides.json) → {cat_id: [3줄]}."""
+    global _CAT_GUIDES_CACHE
+    if _CAT_GUIDES_CACHE is not None and root is None:
+        return _CAT_GUIDES_CACHE
+    r = root or ROOT
+    f = r / CATEGORY_GUIDES_PATH
+    out: dict = {}
+    try:
+        obj = json.loads(f.read_text(encoding="utf-8"))
+        for cid, g in (obj.get("categories") or {}).items():
+            checks = [str(x).strip() for x in (g.get("checks") or []) if str(x).strip()]
+            if checks:
+                out[cid] = checks
+    except Exception:
+        out = {}
+    if root is None:
+        _CAT_GUIDES_CACHE = out
+    return out
+
+
 def compute_counts(data: dict) -> dict:
     cats = data["categories"]
     return {
@@ -676,14 +701,12 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
         f'        <button class="more-btn" type="button" data-more="{esc_attr(cid)}">전체 {dcounts.get(cid, 0)}{"편" if cid == "info" else ""} →</button>'
     )
     lines.append("      </div>")
-    guide = cat.get("guide") or []
+    guide = load_category_guides().get(cid) or cat.get("guide") or []
     if guide:
-        lines.append('      <details class="shelf-guide">')
-        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-sep" aria-hidden="true"> · </span><span class="sg-t">이 카테고리에서 꼭 볼 3가지</span></summary>')
-        lines.append("        <ol>")
-        for g in guide:
-            lines.append(f"          <li>{esc_text(g)}</li>")
-        lines.append("        </ol>")
+        lines.append('      <details class="shelf-guide" data-guide="buy-check-3">')
+        lines.append('        <summary><span class="sg-k">고르는 기준</span><span class="sg-sep" aria-hidden="true"> · </span><span class="sg-t">구매 전 체크 3줄</span></summary>')
+        # v26.6: 250KB 슬림 예산 — 구매 전 체크 3줄은 한 줄로 압축 출력
+        lines.append("        <ol>" + "".join(f"<li>{esc_text(g)}</li>" for g in guide[:3]) + "</ol>")
         lines.append("      </details>")
     lines.append("")
     lines.append(f'      <div class="{grid_cls}">')
@@ -705,6 +728,7 @@ def shelf_fingerprint(cat: dict, items: list[dict], dcounts: dict, detail: set[s
             rel_counts[rc] = dcounts.get(rc, 0)
     payload = {
         "cat": cat,
+        "guides": load_category_guides().get(cat["id"]),
         "own": dcounts.get(cat["id"], 0),
         "rel": rel_counts,
         "items": [(hashes or {}).get(p["id"]) or product_hash(p) for p in items],
@@ -1175,7 +1199,7 @@ def render_disclosures(data: dict) -> tuple[str, str]:
         '    <div id="disclosure" class="disclosure">\n'
         '      <span class="disclosure-title">광고·제휴 안내</span>\n'
         f"      <p>이 페이지의 상품 링크는 <strong>{partner} 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> "
-        "‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. "
+        "‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 특정 브랜드 협찬·광고비 없이 실제 데이터와 단점 기준으로 정리합니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. "
         f"(최근 업데이트: {esc_text(date)})</p>\n"
         "    </div>"
     )
@@ -2660,8 +2684,139 @@ def detail_store_content(p: dict, indent: str) -> str:
     return "\n".join(indent + ln for ln in lines)
 
 
+# ---------------------------------------------------------------------------
+# v26.6: /p/ 60종 — 구매 전 체크 3줄(카테고리) + FAQ 3문답 + FAQPage JSON-LD
+# ---------------------------------------------------------------------------
+DETAIL_V266_CSS = """<style id="hp-v266-css">
+.buycheck-list{margin:10px 0 0;padding:0 0 0 20px;display:flex;flex-direction:column;gap:7px}
+.buycheck-list li{font-size:13px;line-height:1.62;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.buycheck-list li::marker{color:var(--accent);font-weight:800}
+.faq-list{margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.faq-item{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:0 14px}
+.faq-item summary{cursor:pointer;padding:12px 0;font-size:13.5px;font-weight:800;line-height:1.5;color:var(--ink);letter-spacing:-.01em}
+.faq-item summary b{color:var(--accent-ink);margin-right:6px}
+.faq-item p{margin:0 0 12px;font-size:13px;line-height:1.68;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.crumb .sep{color:var(--sub)}
+</style>
+"""
+BUYCHECK_BLOCK_RE = re.compile(r"<!-- v26\.6:BUYCHECK_START -->.*?<!-- v26\.6:BUYCHECK_END -->\n?", re.S)
+FAQ_BLOCK_RE = re.compile(r"<!-- v26\.6:FAQ_START -->.*?<!-- v26\.6:FAQ_END -->\n?", re.S)
+FAQ_LD_RE = re.compile(r'<script type="application/ld\+json" id="hpFaqLd">.*?</script>\n?', re.S)
+
+
+def _faq_con_parts(p: dict) -> tuple[str, str]:
+    con = (p.get("con") or "").strip()
+    m = re.match(r"^단점:\s*(.+?)\s*·\s*패스:\s*(.+)$", con)
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    return con.replace("단점:", "").strip(), ""
+
+
+def detail_faq_items(p: dict, checks: list[str]) -> list[tuple[str, str]]:
+    """실제 상품 데이터(가격 확인일·단위가격·장점·아쉬운 점·구매 전 체크·제휴 안내) 기반 FAQ 3문답."""
+    name = p.get("name") or ""
+    code = p.get("code") or ""
+    date = p.get("updatedAt") or ""
+    md = md_of(date)
+    price_txt = (p.get("priceText") or f"{p.get('price', 0):,}원").strip()
+    var = price_txt.endswith("~") or p.get("priceClass") == "var"
+    rev = p.get("reviews")
+    unit = (p.get("unitPrice") or "").strip()
+    q1 = f"{name} 가격은 얼마인가요?"
+    head = f"{name}의 {date} 기준 가격은 {price_txt}{'부터' if var else ''}"
+    head += (f"이고, 리뷰는 {rev:,}개입니다." if isinstance(rev, int) and rev > 0 else "입니다.")
+    a1 = head
+    if unit:
+        a1 += f" 단위가격·기준: {unit}."
+    if var:
+        a1 += " 옵션·시점에 따라 가격이 달라질 수 있어 구매 전 쿠팡 상품 페이지에서 최신 가격을 확인하세요."
+    else:
+        a1 += " 가격·재고·배송 조건은 변동될 수 있어 구매 전 쿠팡 상품 페이지에서 최신 정보를 확인하세요."
+    q2 = "어떤 분께 추천하나요?"
+    fit = (p.get("fit") or "").strip()
+    a2 = (fit + " " if fit else "") + (f"구매 전 체크 — {checks[0]}" if checks else "")
+    weak, pas = _faq_con_parts(p)
+    q3 = "아쉬운 점과 패스해야 할 경우는?"
+    parts = []
+    if weak:
+        parts.append(f"아쉬운 점 — {weak}.")
+    if pas:
+        parts.append(f"이럴 땐 패스 — {pas}.")
+    if len(checks) > 1:
+        parts.append(f"구매 전 체크 — {checks[1]}")
+    parts.append("이 페이지의 구매 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.")
+    a3 = " ".join(parts)
+    return [(q1, a1), (q2, a2), (q3, a3)]
+
+
+def apply_detail_v266(src: str, p: dict) -> str:
+    """v26.6 /p/ 상세: 구매 전 체크 3줄 섹션 + FAQ 3문답 섹션 + FAQPage JSON-LD (멱등)."""
+    cid = p.get("cat") or ""
+    checks = load_category_guides().get(cid) or []
+    label = p.get("catLabel") or ""
+    if '<style id="hp-v266-css">' in src:
+        src = re.sub(r'<style id="hp-v266-css">.*?</style>\n?', lambda m: DETAIL_V266_CSS, src, count=1, flags=re.S)
+    elif "</head>" in src:
+        src = src.replace("</head>", DETAIL_V266_CSS + "</head>", 1)
+
+    # 1) 구매 전 체크 3줄 — 같은 카테고리 비교(#compare) 바로 앞
+    if checks:
+        b_html = (
+            "<!-- v26.6:BUYCHECK_START -->\n"
+            '    <section class="sec" id="buyCheck" aria-labelledby="buyCheckTitle">\n'
+            '      <p class="sec-kicker">BEFORE YOU BUY</p>\n'
+            f'      <h2 id="buyCheckTitle">구매 전 체크 3줄 · {esc_text(label)}</h2>\n'
+            '      <p class="lead">같은 카테고리 상품을 고를 때 아래 세 가지를 먼저 확인하면 실패를 줄일 수 있어요.</p>\n'
+            '      <ol class="buycheck-list">'
+            + "".join(f"<li>{esc_text(c)}</li>" for c in checks[:3])
+            + "</ol>\n    </section>\n"
+            "<!-- v26.6:BUYCHECK_END -->\n"
+        )
+        if BUYCHECK_BLOCK_RE.search(src):
+            src = BUYCHECK_BLOCK_RE.sub(lambda m: b_html, src, count=1)
+        elif '<section class="sec" id="compare"' in src:
+            src = src.replace('    <section class="sec" id="compare"', b_html + '\n    <section class="sec" id="compare"', 1)
+
+    # 2) FAQ 3문답 + FAQPage JSON-LD
+    items = detail_faq_items(p, checks)
+    faq_html = (
+        "<!-- v26.6:FAQ_START -->\n"
+        '    <section class="sec" id="faq" aria-labelledby="faqTitle">\n'
+        '      <p class="sec-kicker">FAQ</p>\n'
+        '      <h2 id="faqTitle">자주 묻는 질문 3가지</h2>\n'
+        '      <div class="faq-list">\n'
+        + "\n".join(
+            f'        <details class="faq-item" open><summary><b>Q.</b> {esc_text(q)}</summary><p>{esc_text(a)}</p></details>'
+            for q, a in items
+        )
+        + "\n      </div>\n    </section>\n<!-- v26.6:FAQ_END -->\n"
+    )
+    if FAQ_BLOCK_RE.search(src):
+        src = FAQ_BLOCK_RE.sub(lambda m: faq_html, src, count=1)
+    elif '<section class="support" id="support"' in src:
+        src = src.replace('  <section class="support" id="support"', faq_html + '\n  <section class="support" id="support"', 1)
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in items
+        ],
+    }
+    ld_txt = ('<script type="application/ld+json" id="hpFaqLd">\n'
+              + json.dumps(ld, ensure_ascii=False, indent=1).replace("</", "<\\/")
+              + "\n</script>\n")
+    if FAQ_LD_RE.search(src):
+        src = FAQ_LD_RE.sub(lambda m: ld_txt, src, count=1)
+    elif "</head>" in src:
+        src = src.replace("</head>", ld_txt + "</head>", 1)
+    return src
+
+
 def apply_detail_page(src: str, p: dict | None) -> str:
     toss = toss_active(p) if p else None
+    if p:
+        src = apply_detail_v266(src, p)
 
     # 0) v26: 상품번호(#042) + 가격·리뷰 M/D 기준 한 줄 — h1 바로 아래(상단)
     if p and p.get("code"):

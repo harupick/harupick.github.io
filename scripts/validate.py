@@ -2215,7 +2215,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.5", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.6", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2252,7 +2252,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.5 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.6 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2508,8 +2508,11 @@ def check_v18(rep: Report, data: dict):
         base_ids = {p["id"] for p in data["products"] if p.get("code") and int(p["code"]) <= 893}
         if len(snap) != 923 or not base_ids <= set(snap):
             rep.err(f"v18_price_history: 2026-12-25 snapshot must keep 893 baseline + 30 new observed 12/25 = 923 entries (found {len(snap)})")
-        if len(snap26) != 50 or not set(snap26) <= {p["id"] for p in data["products"] if int(p["code"]) >= 894}:
-            rep.err(f"v18_price_history: 2026-12-26 snapshot must hold only 50 newly observed 12/26 products (found {len(snap26)})")
+        obs26 = {p["id"] for p in data["products"] if p.get("updatedAt") == "2026-12-26"}
+        code_of = {p["id"]: p.get("code") or "0" for p in data["products"]}
+        n_new26 = sum(1 for pid in snap26 if int(code_of.get(pid, "0") or 0) >= 894)
+        if len(snap26) != 125 or not set(snap26) <= obs26 or n_new26 < 50:
+            rep.err(f"v18_price_history: 2026-12-26 snapshot must hold 50 newly observed + 75 refreshed 12/26 = 125 (found {len(snap26)})")
     except Exception as e:
         rep.err(f"v18_price_history: cannot read price-history.json: {e}")
 
@@ -2837,8 +2840,8 @@ def check_v21(rep: Report, data: dict):
     base_ids = {p["id"] for p in data["products"] if p.get("code") and int(p["code"]) <= 893}
     if len(snap) != 923 or not base_ids <= set(snap):
         rep.err(f"v21_price_history: 2026-12-25 snapshot must have 893 baseline + 30 = 923 entries (found {len(snap)})")
-    if len(snap26) != 50:
-        rep.err(f"v21_price_history: 2026-12-26 snapshot must have 50 real-observed entries (found {len(snap26)})")
+    if len(snap26) != 125:
+        rep.err(f"v21_price_history: 2026-12-26 snapshot must have 125 real-observed entries (50 new + 75 refreshed) (found {len(snap26)})")
 
     # 4) index.html — v24 슬림: 정적 TOP 10 + 샤드 713 = 897 카드 · 카운트 토큰 · 메타/JSON-LD
     if "<!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->" not in idx:
@@ -3274,7 +3277,7 @@ def check_v25(rep: Report, data: dict):
     for num in ("02", "03", "04"):
         if f'<span class="shelf-num">{num}</span>' not in html:
             rep.err(f"v25_qa: category shelf number {num} missing")
-    for need in ('<span class="sg-k">고르는 기준</span><span class="sg-sep" aria-hidden="true"> · </span><span class="sg-t">이 카테고리에서 꼭 볼 3가지</span>',
+    for need in ('<span class="sg-k">고르는 기준</span><span class="sg-sep" aria-hidden="true"> · </span><span class="sg-t">구매 전 체크 3줄</span>',
                  'id="infoFallback"', 'class="info-fb-item"'):
         if need not in html:
             rep.err(f"v25_qa: QA fix missing in index.html: {need}")
@@ -3419,7 +3422,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.5", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.6", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3813,8 +3816,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.5';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.5")
+    if "const CACHE_NAME = 'harupick-pwa-v26.6';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.6")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3908,7 +3911,7 @@ def check_v26(rep: Report, data: dict):
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.5 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.6 · '직전 10분' 잔존 문구 0")
 
 
 def main() -> int:

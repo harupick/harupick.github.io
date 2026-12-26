@@ -1065,13 +1065,14 @@
       if(sfDeal && !dealDrops.has(c.dataset.id)) return false;
       if(sfRev){ const sr = numAttr(c.dataset.reviews); if(sr === null || sr < 10000) return false; }
     }
-    const kw = q.value.trim().toLowerCase();
+    const kw = q.value.trim();
     if(kw){
       const codeQ = parseCodeQuery(kw);
       if(codeQ){ if((c.dataset.code || "") !== codeQ) return false; }
       else {
-        const hay = ((c.dataset.search || "") + " " + c.textContent).toLowerCase();
-        if(hay.indexOf(kw) === -1) return false;
+        /* v26.6: 공용 검색 엔진 (오타·띄어쓰기·초성) — 드롭다운·검색 시트와 같은 규칙 */
+        const idx = hpCardIndex(c);
+        if(!hpMatched(idx.hNorm, idx.hJamo, kw)) return false;
       }
     }
     return true;
@@ -1180,6 +1181,7 @@
       emptyBox.classList.add("hidden");
       if(resultCount) resultCount.textContent = "전체 " + commaNum(adCards().length) + "종 이상";
       if(activeSummary) activeSummary.textContent = "홈 큐레이션";
+      if(typeof syncSavedPickUI === "function"){ syncSavedPickUI(); applyRoleBadges(); updateLastViewedBar(); }
       return;
     }
     renderSfActiveChips();
@@ -1196,6 +1198,11 @@
       sh.classList.toggle("hidden", !(n > 0 && shelfOk));
     });
     emptyBox.classList.toggle("hidden", visible > 0);
+    /* v26.6: 0건 스마트 구출 · 역할 배지(가성비 1위/가장 무난/성능·프리미엄) · 찜 비교 선택 UI */
+    syncEmptyRescue(kw, visible);
+    applyRoleBadges();
+    syncSavedPickUI();
+    updateLastViewedBar();
 
     const parts = [];
     if(activeGroup){ const g = GROUPS.find(x => x.key === activeGroup); if(g) parts.push(g.name); }
@@ -1501,6 +1508,7 @@
     m.classList.add("open");
     m.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
+    if(typeof updateLastViewedBar === "function") updateLastViewedBar();
     const c = m.querySelector(".modal-close");
     if(c) setTimeout(() => { try { c.focus(); } catch(e){} }, 40);
   }
@@ -1531,6 +1539,7 @@
     if(m === detailModal){ const wasId = currentDetailId; currentDetailId = null; clearProductHash(wasId); }
     if(m === searchSheet || m === menuModal || m === catSheet) updateBottomNav();
     if(!document.querySelector(".modal.open")) document.body.classList.remove("modal-open");
+    if(typeof updateLastViewedBar === "function") updateLastViewedBar();
     if(lastFocus && lastFocus.focus){ try { lastFocus.focus(); } catch(e){} }
   }
   function openMenu(){
@@ -1735,8 +1744,10 @@
       dmTools.hidden = !(isAd && numAttr(card.dataset.price) !== null);
     }
     renderDetailSpark(id);
+    renderDetailExtras(id);
     syncDetailSave();
     recordRecent(id);
+    recordLastViewed(id);   /* v26.6: hp_last_viewed — "방금 보던 #042 이어 보기" 미니 바 */
     setProductHash(id);
     const originImg = (sourceImg && sourceImg.isConnected) ? sourceImg : null;
     if(originImg && !vtActive && vtSupported() && vtVisible(originImg)){
@@ -1936,6 +1947,141 @@
     cmpMore.textContent = (!sharedMode && !heroMode && !preview && saved.length > 4) ? ("찜한 " + saved.length + "개 중 앞의 4개만 비교했어요.") : "";
   }
 
+  /* ============ v26.6: 오타·띄어쓰기·초성 통합 검색 엔진 (히어로·헤더 드롭다운 + 검색 시트 + 전체 검색 공용) ============ */
+  const HP_SYN_PAIRS = [
+    ["에어프라이기", "에어프라이어"], ["후라이팬", "프라이팬"], ["써큘레이터", "서큘레이터"], ["멀티텝", "멀티탭"],
+    ["배게", "베개"], ["썬크림", "선크림"], ["디퓨져", "디퓨저"], ["치솔", "칫솔"], ["씨타입", "c타입"], ["쉐이빙폼", "셰이빙폼"],
+    ["로청", "로봇청소기"], ["공청기", "공기청정기"], ["식세기", "식기세척기"], ["음처기", "음식물처리기"], ["보배", "보조배터리"],
+    ["블투", "블루투스"], ["드라이기", "헤어드라이어"], ["폼클렌징", "클렌징폼"], ["유산균", "프로바이오틱스"],
+    ["전기장판", "전기요", "탄소매트"],
+    ["신라면20", "신라면 20개"], ["물티슈100", "물티슈 100매"], ["생수2l", "생수 2L"], ["캡슐세제", "캡슐 세제"],
+    ["건조기시트", "건조기 시트"], ["모니터암", "모니터 암"], ["마우스패드", "마우스 패드"], ["배변패드", "배변 패드"],
+    ["요가매트", "요가 매트"], ["오메가3", "오메가 3"]
+  ];
+  function hpNorm(s){
+    let t = String(s == null ? "" : s);
+    try { t = t.normalize("NFKC"); } catch(e){}
+    /* NFKC 가 호환용 자모(ㅅ·ㄹ·ㅁ)를 조합용 자모(U+1100~)로 바꾸므로 호환용으로 되돌린다 */
+    t = t.replace(/[\u1100-\u1112]/g, ch => String.fromCharCode(0x3131 + (ch.charCodeAt(0) - 0x1100)));
+    return t.toLowerCase().replace(/[\s\u00a0\u3000·,.\-_/\\()\[\]{}'"“”‘’!?~+&:;]+/g, "");
+  }
+  function hpJamo(s){
+    const t = String(s == null ? "" : s); let out = "";
+    for(let i = 0; i < t.length; i++){
+      const c = t.charCodeAt(i);
+      if(c >= 0xAC00 && c <= 0xD7A3){ out += String.fromCharCode(0x3131 + Math.floor((c - 0xAC00) / 588)); }
+      else if(c >= 65 && c <= 90){ out += t.charAt(i).toLowerCase(); }
+      else if((c >= 97 && c <= 122) || (c >= 48 && c <= 57) || (c >= 0x3131 && c <= 0x314E)){ out += t.charAt(i); }
+    }
+    return out;
+  }
+  const HP_SYN_MAP = (function(){
+    const m = Object.create(null);
+    HP_SYN_PAIRS.forEach(group => {
+      const keys = group.map(hpNorm).filter(Boolean);
+      keys.forEach(k => { if(!m[k]) m[k] = []; keys.forEach(x => { if(m[k].indexOf(x) === -1) m[k].push(x); }); });
+    });
+    return m;
+  })();
+  function hpHasJamo(s){ return /[\u3131-\u314E]/.test(s); }
+  function hpVariants(norm){ const g = HP_SYN_MAP[norm]; return g ? g : [norm]; }
+  function hpMatched(hayNorm, hayJamo, raw){
+    const s = String(raw == null ? "" : raw).trim();
+    if(!s) return true;
+    const whole = hpNorm(s);
+    if(!whole) return true;
+    const parts = s.split(/\s+/).map(hpNorm).filter(Boolean);
+    const terms = parts.length > 1 ? [whole].concat(parts) : [whole];
+    for(let i = 0; i < terms.length; i++){
+      const t = terms[i];
+      if(hpHasJamo(t)){ if(hayJamo.indexOf(hpJamo(t)) === -1) return false; continue; }
+      const vs = hpVariants(t);
+      let ok = false;
+      for(let j = 0; j < vs.length; j++){ if(hayNorm.indexOf(vs[j]) !== -1){ ok = true; break; } }
+      if(!ok) return false;
+    }
+    return true;
+  }
+  function hpRank(titleNorm, titleJamo, hayNorm, hayJamo, raw){
+    if(!hpMatched(hayNorm, hayJamo, raw)) return -1;
+    const s = String(raw || "").trim();
+    const whole = hpNorm(s);
+    if(hpHasJamo(whole)){
+      const j = hpJamo(whole);
+      return titleJamo.indexOf(j) !== -1 ? 3 : 4;
+    }
+    const vs = hpVariants(whole);
+    for(let i = 0; i < vs.length; i++){ if(titleNorm.indexOf(vs[i]) === 0) return 0; }
+    for(let i = 0; i < vs.length; i++){ if(titleNorm.indexOf(vs[i]) !== -1) return 1; }
+    for(let i = 0; i < vs.length; i++){ if(hayNorm.indexOf(vs[i]) !== -1) return 2; }
+    return 4;
+  }
+  const HP_CARD_IDX = new WeakMap();
+  function hpCardIndex(c){
+    let idx = HP_CARD_IDX.get(c);
+    if(idx) return idx;
+    const t = c.querySelector(".p-title"), cat = c.querySelector(".p-cat"), fit = c.querySelector(".p-fit");
+    const title = t ? t.textContent.trim() : "";
+    const hay = ((c.dataset.search || "") + " " + title + " " + (cat ? cat.textContent : "") + " " + (c.dataset.con || "") + " " + (fit ? fit.textContent : ""));
+    idx = { title: title, tNorm: hpNorm(title), tJamo: hpJamo(title), hNorm: hpNorm(hay), hJamo: hpJamo(hay) };
+    HP_CARD_IDX.set(c, idx);
+    return idx;
+  }
+  /* 0건 구출용 — 카테고리·키워드·초성 부분 매칭으로 가장 비슷한 하루픽 상품 N개 */
+  function hpSimilarCards(list, rawKw, max){
+    const qn = hpNorm(rawKw);
+    if(!qn) return [];
+    const qj = hpJamo(rawKw);
+    const bigrams = [];
+    for(let i = 0; i < qn.length - 1; i++) bigrams.push(qn.slice(i, i + 2));
+    const scored = [];
+    for(let i = 0; i < list.length; i++){
+      const c = list[i];
+      if(c.dataset.kind !== "ad" || !c.dataset.id) continue;
+      const idx = hpCardIndex(c);
+      let sc = 0;
+      if(idx.tNorm.indexOf(qn) !== -1) sc += 20; else if(idx.hNorm.indexOf(qn) !== -1) sc += 14;
+      if(qj && idx.tJamo.indexOf(qj) !== -1) sc += 12;
+      for(let b = 0; b < bigrams.length; b++){ if(idx.tNorm.indexOf(bigrams[b]) !== -1) sc += 3; }
+      for(let k = 0; k < qn.length; k++){ if(idx.tNorm.indexOf(qn.charAt(k)) !== -1) sc += 1; }
+      if(sc > 0) scored.push({ c: c, sc: sc, rev: numAttr(c.dataset.reviews) || 0 });
+    }
+    scored.sort((a, b) => (b.sc - a.sc) || (b.rev - a.rev));
+    return scored.slice(0, max).map(x => x.c);
+  }
+  function hpSimItemHtml(c, attr, codeAttr){
+    const idx = hpCardIndex(c);
+    const img = c.querySelector(".p-thumb img");
+    const priceEl = c.querySelector(".p-price");
+    const rev = numAttr(c.dataset.reviews);
+    const code = c.dataset.code || "";
+    return '<button class="hp-sim-item" type="button" ' + attr + '="' + esc(c.dataset.id) + '" aria-label="' + esc(idx.title + ' 상세 보기') + '">'
+      + '<img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy" width="52" height="52">'
+      + '<span class="hp-sim-body"><span class="hp-sim-name">' + (code ? '<span class="hp-sim-code">#' + esc(code) + '</span> ' : '') + esc(idx.title) + '</span>'
+      + '<span class="hp-sim-meta"><b>' + esc(priceEl ? priceEl.textContent.trim() : "") + '</b>'
+      + (rev !== null ? ' · 리뷰 ' + esc(commaNum(rev)) + '개' : '') + '</span></span>'
+      + '<span class="hp-sim-go" aria-hidden="true">→</span></button>';
+  }
+  /* 0건 스마트 구출 HTML — ① 최상단 쿠팡 바로 찾기 강조 버튼 ② 가장 비슷한 하루픽 3개 */
+  function hpRescueHtml(rawKw, list, openAttr){
+    const kw = String(rawKw || "").trim();
+    const attr = openAttr || "data-qs-open";
+    const sims = kw ? hpSimilarCards(list, kw, 3) : [];
+    let h = '<div class="hp-rescue">';
+    if(kw){
+      h += '<a class="hp-rescue-go" href="' + esc(coupangSearchUrl(kw)) + '" target="_blank" rel="sponsored noopener noreferrer">'
+        + '쿠팡에서 “<span>' + esc(kw) + '</span>” 바로 찾기 <i aria-hidden="true">→</i></a>'
+        + '<p class="hp-rescue-note">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>';
+    }
+    if(sims.length){
+      h += '<div class="hp-rescue-sim"><p class="hp-rescue-h">가장 비슷한 하루픽 상품 ' + sims.length + '개</p>';
+      sims.forEach(c => { h += hpSimItemHtml(c, attr); });
+      h += '</div>';
+    }
+    h += '</div>';
+    return h;
+  }
+
   /* ---------- v11: 0.1초 즉시 검색 드롭다운 (#q → #searchSuggest, 최대 6개) ---------- */
   const SS_MAX = 6;
   let SS_INDEX = null;
@@ -1958,17 +2104,12 @@
     return "https://link.coupang.com/re/AFFSRP?pageKey=" + encodeURIComponent(String(kw || "").trim()) + "&lptag=AF9494671";
   }
   function ssListFor(rawKw){
-    const kw = String(rawKw || "").trim().toLowerCase();
+    const kw = String(rawKw || "").trim();
     if(!kw) return { list: [], code: null, codeHit: false };
     const code = parseCodeQuery(rawKw);
     const rows = ssIndex().map(it => {
-      const t = it.title.toLowerCase();
-      let rank = -1;
-      if(it.hay.indexOf(kw) !== -1){
-        if(t.startsWith(kw)) rank = 0;
-        else if(t.indexOf(kw) !== -1) rank = 1;
-        else rank = 2;
-      }
+      /* v26.6: 오타·띄어쓰기·초성 공용 엔진 (hpRank) — 히어로 드롭다운과 검색 시트가 같은 규칙 */
+      const rank = hpRank(it.tNorm, it.tJamo, it.hNorm, it.hJamo, rawKw);
       const rev = parseInt((it.reviews || "0").replace(/,/g, ""), 10) || 0;
       return { it, rank, rev };
     }).filter(x => x.rank !== -1)
@@ -2021,22 +2162,29 @@
       row.appendChild(img); row.appendChild(body);
       frag.appendChild(row);
     });
-    if(!items.length){
-      const empty = document.createElement("div"); empty.className = "ss-empty";
-      empty.textContent = code ? ("#" + code + " 상품번호를 찾지 못했어요 · Enter로 전체 검색") : "일치하는 상품이 없어요 · Enter로 전체 검색";
-      frag.appendChild(empty);
-    }
     const kwTxt = String(rawKw || "").trim();
-    if(kwTxt){
+    const moreNode = (primary) => {
+      if(!kwTxt) return null;
       const more = document.createElement("a");
-      more.className = "ss-more";
+      more.className = "ss-more" + (primary ? " is-primary" : "");
       more.href = coupangSearchUrl(kwTxt);
       more.target = "_blank";
       more.rel = "sponsored noopener noreferrer";
       more.appendChild(document.createTextNode("쿠팡에서 “"));
       const b = document.createElement("b"); b.textContent = kwTxt; more.appendChild(b);
       more.appendChild(document.createTextNode("” 더 찾아보기 →"));
-      frag.appendChild(more);
+      return more;
+    };
+    /* v26.6: 0건이면 쿠팡 바로 찾기 버튼을 최상단에 크게 — 검색 시트 0건 구출과 같은 순서 */
+    if(!items.length){
+      const mFirst = moreNode(true);
+      if(mFirst) frag.appendChild(mFirst);
+      const empty = document.createElement("div"); empty.className = "ss-empty";
+      empty.textContent = code ? ("#" + code + " 상품번호를 찾지 못했어요 · Enter로 전체 검색") : "일치하는 상품이 없어요 · 검색 시트에서 쿠팡 바로 찾기와 비슷한 상품을 확인하세요";
+      frag.appendChild(empty);
+    } else {
+      const mLast = moreNode(false);
+      if(mLast) frag.appendChild(mLast);
     }
     container.innerHTML = "";
     container.appendChild(frag);
@@ -2057,6 +2205,7 @@
       const rm = (metaEl ? metaEl.textContent : "").match(/리뷰\s*([\d,]+)/);
       const detail = c.querySelector("a.p-detail");
       const title = titleEl ? titleEl.textContent.trim() : "";
+      const hayRaw = (c.dataset.search || "") + " " + title;
       return {
         id: c.dataset.id,
         code: c.dataset.code || "",
@@ -2067,7 +2216,8 @@
         con: conRaw,
         img: img ? img.getAttribute("src") : "",
         href: detail ? detail.getAttribute("href") : "",
-        hay: ((c.dataset.search || "") + " " + title).toLowerCase()
+        hay: hayRaw.toLowerCase(),
+        tNorm: hpNorm(title), tJamo: hpJamo(title), hNorm: hpNorm(hayRaw), hJamo: hpJamo(hayRaw)
       };
     });
     return SS_INDEX;
@@ -2235,6 +2385,7 @@
     qsHayCache.set(c, hay);
     return hay;
   }
+  function qsCardIndex(c){ return hpCardIndex(c); }
   function qsHasToss(c){
     if(qsTossCache.has(c)) return qsTossCache.get(c);
     const has = !!c.querySelector("a.store-btn.toss");
@@ -2248,9 +2399,9 @@
     if(!kw) return true;
     const codeQ = parseCodeQuery(kw);
     if(codeQ) return (c.dataset.code || "") === codeQ;
-    const hay = qsCardHay(c);
-    const tokens = kw.split(/\s+/).filter(Boolean);
-    return tokens.every(t => hay.indexOf(t) !== -1);
+    /* v26.6: 공용 검색 엔진 — 오타·띄어쓰기·초성(hpMatched) */
+    const idx = qsCardIndex(c);
+    return hpMatched(idx.hNorm, idx.hJamo, kw);
   }
   function qsFiltered(){
     const kw = qsInput ? qsInput.value.trim().toLowerCase() : "";
@@ -2362,8 +2513,9 @@
       empty.hidden = total !== 0;
       if(total === 0){
         const kw = qsInput ? qsInput.value.trim() : "";
-        const head = kw ? "‘" + esc(kw) + "’에 맞는 상품이 없어요. 다른 검색어로 찾아보거나 추천 키워드를 눌러보세요." : "조건에 맞는 상품이 없어요. 필터를 바꾸거나 추천 키워드를 눌러보세요.";
-        empty.innerHTML = '<span>' + head + '</span><span class="qs-chips">' + qsKeywordChipsHtml() + '</span>';
+        const head = kw ? "‘" + esc(kw) + "’에 맞는 상품이 없어요. 쿠팡에서 바로 찾거나, 가장 비슷한 하루픽 상품을 확인해 보세요." : "조건에 맞는 상품이 없어요. 필터를 바꾸거나 추천 키워드를 눌러보세요.";
+        /* v26.6: 0건 스마트 구출 — 최상단 쿠팡 바로 찾기 강조 버튼 + 가장 비슷한 하루픽 상품 3개 */
+        empty.innerHTML = '<p class="qs-empty-head">' + head + '</p>' + hpRescueHtml(kw, qsAdCards(), "data-qs-open") + '<span class="qs-chips">' + qsKeywordChipsHtml() + '</span>';
       }
     }
     $$("#qsFilters [data-qs-filter]").forEach(b => { const on = b.dataset.qsFilter === qsFilter; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
@@ -2469,10 +2621,8 @@
   }
   if(qHero){
     qHero.addEventListener("input", () => {
-      const wasHero = document.activeElement === qHero;
-      q.value = qHero.value;
-      syncQClear();
-      if(wasHero && q.value) { try{ q.dispatchEvent(new Event("input", { bubbles: true })); }catch(e){} }
+      /* v26.6: 타이핑 중에는 #q(헤더 검색어)를 건드리지 않는다 — 샤드 로드 후 applyFilter 가 홈 모드를 꺼서
+         히어로·드롭다운이 사라지는 부작용 방지. #q 반영은 submitHeroSearch() 에서. */
       updateHeroSuggest();
     });
     qHero.addEventListener("keydown", e => {
@@ -2633,6 +2783,7 @@
     if(ouc){ e.preventDefault(); openUnitCalc(); return; }
     const cmpBtn = e.target.closest("[data-open-compare]");
     if(cmpBtn){ e.preventDefault(); openCompareModal(); return; }
+    if(e.target.closest(".sv-pick")) return;   /* v26.6: 찜 비교 체크박스 — 카드 상세 열림 방지 */
     const heart = e.target.closest("[data-save]");
     if(heart){ e.preventDefault(); e.stopPropagation(); toggleSave(heart.dataset.save); return; }
     const opener = e.target.closest("[data-open]");
@@ -5064,6 +5215,249 @@
     }).join("");
   }
 
+  /* ============ v26.6: UX 5종 (검색 엔진은 상단 공용 모듈) · 벤치마킹 4종 ============ */
+  const HP_LAST_VIEWED = "hp_last_viewed";
+  const HP_SITE_FALLBACK = "https://harupick.github.io/";
+  var savedPickSel = new Set();
+  var abCompareIds = [];
+
+  /* ---- B2: 0건 스마트 구출 (그리드 #emptyRescue) ---- */
+  function syncEmptyRescue(kw, visible){
+    const box = $("#emptyRescue");
+    if(!box) return;
+    if(visible > 0 || !kw){ box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    box.innerHTML = hpRescueHtml(kw, adCards(), "data-open");
+  }
+
+  /* ---- C1: 3종 결론 배지 (가성비 1위 · 가장 무난 · 성능·프리미엄 — 데이터 기반 자동 산출) ---- */
+  function roleTargetCats(){
+    if(bestMode) return [];
+    if(activeTab === "all") return CATS.map(c => c.key);
+    if(CAT_NAME[activeTab] && activeTab !== "info" && activeTab !== "home" && activeTab !== "saved") return [activeTab];
+    return [];
+  }
+  function rolePct(arr, p){
+    if(!arr.length) return 0;
+    const a = arr.slice().sort((x, y) => x - y);
+    return a[Math.min(a.length - 1, Math.max(0, Math.floor((a.length - 1) * p)))];
+  }
+  function applyRoleBadges(){
+    $$(".hp-role-badge").forEach(b => b.remove());
+    const target = roleTargetCats();
+    if(!target.length) return;
+    target.forEach(cat => {
+      const pool = cards.filter(c => c.dataset.cat === cat && c.dataset.kind === "ad" && c.closest("#shelvesView") && c.dataset.clone !== "1");
+      if(pool.length < 8) return;
+      const items = pool.map(c => ({ c: c, price: numAttr(c.dataset.price), rev: numAttr(c.dataset.reviews) || 0 }))
+        .filter(x => x.price !== null && x.price > 0);
+      const valid = items.filter(x => x.rev >= 1000);
+      if(items.length < 8 || valid.length < 3) return;
+      const prices = items.map(x => x.price);
+      const lo = rolePct(prices, 0.35), hi = rolePct(prices, 0.65);
+      const used = new Set();
+      const byRev = arr => arr.slice().sort((a, b) => (b.rev - a.rev) || (a.price - b.price));
+      const pick = arr => arr.find(x => !used.has(x.c.dataset.id)) || null;
+      const safe = pick(byRev(valid));
+      if(safe) used.add(safe.c.dataset.id);
+      const valuePool = valid.filter(x => x.price <= lo && !used.has(x.c.dataset.id));
+      const value = pick(byRev(valuePool.length ? valuePool : valid));
+      if(value) used.add(value.c.dataset.id);
+      const premPool = valid.filter(x => x.price >= hi && !used.has(x.c.dataset.id));
+      const prem = pick(premPool.sort((a, b) => (b.price - a.price) || (b.rev - a.rev)));
+      if(prem) used.add(prem.c.dataset.id);
+      const put = (it, cls, label, tip) => {
+        if(!it || !it.c.isConnected) return;
+        const holder = it.c.querySelector(".p-badges");
+        if(!holder) return;
+        const sp = document.createElement("span");
+        sp.className = "hp-role-badge " + cls;
+        sp.title = tip;
+        sp.textContent = label;
+        holder.insertBefore(sp, holder.firstChild);
+      };
+      put(safe, "is-safe", "가장 무난", "리뷰 " + commaNum(safe ? safe.rev : 0) + "개 — 이 카테고리 리뷰 최다 상품");
+      put(value, "is-value", "가성비 1위", "이 카테고리 리뷰 1,000+ 상품 중 가격 하위 35% 안에서 리뷰가 가장 많은 상품");
+      put(prem, "is-prem", "성능·프리미엄", "이 카테고리 리뷰 1,000+ 상품 중 가격 상위 35% 상품");
+    });
+  }
+
+  /* ---- B3: 찜한 상품 2개 나란히 A|B 비교 ---- */
+  function ensureSavedPickUI(){
+    cards.forEach(c => {
+      if(!c.closest("#shelvesView") || c.dataset.clone === "1") return;
+      const top = c.querySelector(".p-top");
+      if(!top || top.querySelector(".sv-pick")) return;
+      const id = c.dataset.id || "";
+      const code = c.dataset.code || "";
+      const t = c.querySelector(".p-title");
+      const lab = document.createElement("label");
+      lab.className = "sv-pick";
+      lab.innerHTML = '<input type="checkbox" data-cmp-pick="' + esc(id) + '" aria-label="' + esc((code ? "#" + code + " " : "") + (t ? t.textContent : "") + " 비교 선택") + '"><span class="sv-pick-box" aria-hidden="true"></span><span>비교</span>';
+      top.appendChild(lab);
+    });
+  }
+  function syncSavedPickUI(){
+    ensureSavedPickUI();
+    const on = activeTab === "saved";
+    document.body.classList.toggle("saved-mode", on);
+    Array.from(savedPickSel).forEach(id => { if(!isSaved(id) || !cardById.has(id)) savedPickSel.delete(id); });
+    const bar = $("#savedCompareBar");
+    if(bar) bar.hidden = !on;
+    if(!on) return;
+    $$("[data-cmp-pick]").forEach(inp => { inp.checked = savedPickSel.has(inp.dataset.cmpPick); });
+    const cnt = $("#savedCompareCount"), go = $("#savedCompareGo");
+    if(cnt) cnt.textContent = savedPickSel.size + " / 2 선택";
+    if(go) go.disabled = savedPickSel.size !== 2;
+  }
+  function toggleSavedPick(id, checked){
+    if(!id) return;
+    if(checked){
+      if(savedPickSel.has(id)) return;
+      if(savedPickSel.size >= 2){
+        const first = savedPickSel.values().next().value;
+        savedPickSel.delete(first);
+        showToast("2개까지 비교할 수 있어요 — 먼저 고른 1개를 해제했어요");
+      }
+      savedPickSel.add(id);
+    } else savedPickSel.delete(id);
+    syncSavedPickUI();
+  }
+  function openABCompare(ids){
+    const list = (ids || []).map(id => cardById.get(id)).filter(Boolean).slice(0, 2);
+    if(list.length !== 2) return;
+    abCompareIds = list.map(c => c.dataset.id);
+    const body = $("#abBody"), modal = $("#abModal");
+    if(!body || !modal) return;
+    const side = (c, label) => {
+      const img = c.querySelector(".p-thumb img");
+      const titleEl = c.querySelector(".p-title");
+      const priceEl = c.querySelector(".p-price");
+      const unit = c.querySelector(".p-unit");
+      const fit = c.querySelector(".p-fit");
+      const conRaw = (c.dataset.con || "").replace(/^단점:\s*/, "").split(/\s*·\s*패스:/)[0].trim();
+      const rev = numAttr(c.dataset.reviews);
+      const code = c.dataset.code || "";
+      const buy = Array.from(c.querySelectorAll(".btn-row a")).find(a => a.classList.contains("primary")) || c.querySelector(".btn-row a");
+      const href = buy ? buy.getAttribute("href") : "";
+      const rel = buy ? (buy.getAttribute("rel") || "sponsored noopener noreferrer") : "sponsored noopener noreferrer";
+      return '<div class="ab-col">'
+        + '<div class="ab-head"><span class="ab-tag">' + label + '</span>' + (code ? '<span class="ab-code">#' + esc(code) + '</span>' : '') + '</div>'
+        + '<div class="ab-thumb"><img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="' + esc(titleEl ? titleEl.textContent : "") + '" loading="lazy"></div>'
+        + '<strong class="ab-name">' + esc(titleEl ? titleEl.textContent.trim() : "") + '</strong>'
+        + '<dl class="ab-rows">'
+        + '<div><dt>가격</dt><dd>' + esc(priceEl ? priceEl.textContent.trim() : "—") + '</dd></div>'
+        + '<div><dt>단위가격</dt><dd>' + esc(unit ? unit.textContent.trim() : "—") + '</dd></div>'
+        + '<div><dt>리뷰</dt><dd>' + (rev !== null ? esc(commaNum(rev)) + '개' : '—') + '</dd></div>'
+        + '<div><dt>장점</dt><dd>' + esc(fit ? fit.textContent.trim() : "—") + '</dd></div>'
+        + '<div><dt>아쉬운 점</dt><dd>' + esc(conRaw || "—") + '</dd></div>'
+        + '</dl>'
+        + (href ? '<a class="btn primary ab-buy" href="' + esc(href) + '" target="_blank" rel="' + esc(rel) + '">' + label + ' 가격 확인 →</a>' : '')
+        + '</div>';
+    };
+    body.innerHTML = side(list[0], "A") + side(list[1], "B");
+    openModal(modal);
+  }
+
+  /* ---- B4/B5: 상세 모달 확장 — #번호 링크 복사 · 대안 2개 ---- */
+  function renderDetailExtras(id){
+    const card = cardById.get(id);
+    const cc = $("#dmCodeCopy");
+    if(cc && card){
+      const code = card.dataset.code || "";
+      cc.textContent = code ? "#" + code + " 링크 복사" : "링크 복사";
+      cc.dataset.code = code;
+      cc.hidden = !code;
+    }
+    const box = $("#dmAlts");
+    if(!box) return;
+    if(!card){ box.hidden = true; box.innerHTML = ""; return; }
+    const self = numAttr(card.dataset.price);
+    const cat = card.dataset.cat;
+    const cands = cards.filter(c => c !== card && c.dataset.kind === "ad" && c.dataset.cat === cat && c.dataset.clone !== "1" && (numAttr(c.dataset.price) || 0) > 0);
+    const inBand = c => { const p = numAttr(c.dataset.price); return !!(self && p !== null && Math.abs(p - self) <= self * 0.3); };
+    const byRev = arr => arr.slice().sort((a, b) => (numAttr(b.dataset.reviews) || 0) - (numAttr(a.dataset.reviews) || 0));
+    let picks = byRev(cands.filter(inBand)).slice(0, 2);
+    if(picks.length < 2){
+      const have = new Set(picks.map(c => c.dataset.id));
+      byRev(cands).forEach(c => { if(picks.length < 2 && !have.has(c.dataset.id)){ picks.push(c); have.add(c.dataset.id); } });
+    }
+    if(picks.length < 2){ box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    box.innerHTML = '<div class="dm-alts-h"><span class="dm-alts-k">대안 상품</span><span class="dm-alts-sub">같은 카테고리 · 비슷한 예산(±30%) 또는 리뷰 상위 2개</span></div>'
+      + picks.map(c => {
+        const img = c.querySelector(".p-thumb img");
+        const t = c.querySelector(".p-title");
+        const p = c.querySelector(".p-price");
+        const rev = numAttr(c.dataset.reviews);
+        return '<button class="dm-alt-card" type="button" data-dm-alt="' + esc(c.dataset.id) + '" aria-label="' + esc((t ? t.textContent : "") + " 상세 보기") + '">'
+          + '<img src="' + esc(img ? img.getAttribute("src") : "") + '" alt="" loading="lazy" width="56" height="56">'
+          + '<span class="dm-alt-body"><span class="dm-alt-name">' + (c.dataset.code ? '<span class="dm-alt-code">#' + esc(c.dataset.code) + '</span> ' : '') + esc(t ? t.textContent.trim() : "") + '</span>'
+          + '<span class="dm-alt-meta"><b>' + esc(p ? p.textContent.trim() : "") + '</b>' + (rev !== null ? ' · 리뷰 ' + esc(commaNum(rev)) + '개' : '') + '</span></span>'
+          + '<span class="dm-alt-go" aria-hidden="true">→</span></button>';
+      }).join("");
+  }
+  function copyCodeLink(code){
+    if(!code) return;
+    const url = HP_SITE_FALLBACK + "?code=" + encodeURIComponent(code);
+    const done = ok => showToast(ok ? "#" + code + " 링크 복사 완료!" : url);
+    if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(() => done(true), () => done(fallbackCopy(url)));
+      return;
+    }
+    done(fallbackCopy(url));
+  }
+
+  /* ---- B5: 방금 보던 #번호 이어 보기 (localStorage hp_last_viewed) ---- */
+  function getLastViewed(){
+    try { const j = JSON.parse(store.get(HP_LAST_VIEWED) || "null"); return (j && j.id && j.code) ? j : null; } catch(e){ return null; }
+  }
+  function recordLastViewed(id){
+    const c = cardById.get(id);
+    if(!c || !c.dataset.code) return;
+    store.set(HP_LAST_VIEWED, JSON.stringify({ id: id, code: c.dataset.code }));
+    updateLastViewedBar();
+  }
+  function updateLastViewedBar(){
+    const bar = $("#lastViewedBar");
+    if(!bar) return;
+    const last = getLastViewed();
+    const modalOpen = !!document.querySelector(".modal.open");
+    if(!last || !last.code || !cardById.has(last.id) || modalOpen){ bar.hidden = true; return; }
+    const codeEl = $("#lastViewedCode");
+    if(codeEl) codeEl.textContent = "#" + last.code;
+    bar.dataset.id = last.id;
+    bar.hidden = false;
+  }
+  function initV266(){
+    document.addEventListener("change", e => {
+      const cb = e.target && e.target.closest ? e.target.closest("[data-cmp-pick]") : null;
+      if(cb) toggleSavedPick(cb.dataset.cmpPick, cb.checked);
+    });
+    document.addEventListener("click", e => {
+      if(!e.target || !e.target.closest) return;
+      const cc = e.target.closest("#dmCodeCopy");
+      if(cc){ e.preventDefault(); copyCodeLink(cc.dataset.code || ""); return; }
+      const alt = e.target.closest("[data-dm-alt]");
+      if(alt){ e.preventDefault(); openDetail(alt.dataset.dmAlt); return; }
+      if(e.target.closest("#savedCompareGo")){
+        if(savedPickSel.size === 2) openABCompare(Array.from(savedPickSel));
+        return;
+      }
+      if(e.target.closest("#lastViewedGo")){
+        const last = getLastViewed();
+        if(last && cardById.has(last.id)) openDetail(last.id);
+        else { store.del(HP_LAST_VIEWED); updateLastViewedBar(); }
+        return;
+      }
+      if(e.target.closest("#lastViewedClose")){
+        e.preventDefault(); store.del(HP_LAST_VIEWED); updateLastViewedBar(); showToast("이어 보기 바를 닫았어요");
+        return;
+      }
+    });
+    updateLastViewedBar();
+  }
+
   buildCatGrid();
   buildCatSheet();
   updateChipCounts();
@@ -5100,6 +5494,7 @@
   initIcsExport();
   initPriceChart();
   renderRecent();
+  initV266();
   /* ---------- v26: 상품번호 딥링크 /?code=042 (또는 ?no=42) — /p/ 있으면 이동, 없으면 카드 로드 후 상세 모달 ---------- */
   function hpMetaJson(){ try{ return JSON.parse(($("#hpSlimMeta") || {}).textContent || "{}"); }catch(e){ return {}; } }
   function initCodeDeepLink(){
