@@ -2124,14 +2124,24 @@ def hero_verdict(a: dict, b: dict) -> str:
 
     def phrase(traits, side):
         t2 = traits[:2]
-        return "·".join(t2) + _hv_josa(t2[-1], "은", "는") + " " + side
+        # 직관적 선택 공식: '가격·가성비 좋으면 B', '리뷰 좋으면 A', '12.6L 원하면 A'
+        friendly = []
+        for x in t2:
+            if x in ("리뷰", "가성비", "가격"):
+                friendly.append(x)
+            else:
+                friendly.append(x)
+        joined = "·".join(friendly)
+        if any(x in ("리뷰", "가성비", "가격") for x in t2):
+            return f"{joined} 좋으면 {side}"
+        return f"{joined} 원하면 {side}"
 
     if traits_a and traits_b:
-        return phrase(traits_a, "A") + ", " + phrase(traits_b, "B")
+        return phrase(traits_a, "A") + " · " + phrase(traits_b, "B")
     if traits_a:
-        return "·".join(traits_a[:3]) + " 모두 A 우세"
+        return "·".join(traits_a[:3]) + " 모두 A 추천"
     if traits_b:
-        return "·".join(traits_b[:3]) + " 모두 B 우세"
+        return "·".join(traits_b[:3]) + " 모두 B 추천"
     return "가격은 " + ("A" if pa < pb else "B") + ", 리뷰는 " + ("A" if ra >= rb else "B")
 
 
