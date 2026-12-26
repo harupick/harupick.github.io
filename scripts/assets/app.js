@@ -3333,6 +3333,8 @@
     buildFtyPassOpts();
     const btn = $("#tryNowBtn");
     if(btn) btn.addEventListener("click", openFinderTry);
+    const heroPick = $("#heroPickBtn");
+    if(heroPick) heroPick.addEventListener("click", openFinderTry);
     finderTryModal.addEventListener("click", e => {
       const sit = e.target.closest("[data-fty-sit]");
       if(sit){ ftyState.sit = sit.getAttribute("data-fty-sit"); ftyGo(2); return; }

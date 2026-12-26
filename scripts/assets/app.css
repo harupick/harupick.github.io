@@ -778,11 +778,13 @@
   /* ============ v13.1: mobile bottom fixed nav (<=768px) — v15: 검색 · 홈 · 카테고리 ============ */
   #mobileBottomNav { display: none; }
   @media (max-width: 768px) {
-    :root { --mbn-h: 60px; --mbn-total: calc(var(--mbn-h) + env(safe-area-inset-bottom)); }
+    /* v26.1: 인앱 브라우저(Threads 등)가 safe-area-inset-bottom 을 실제보다 크게(≈48px) 보고해 탭 바 아래 흰 띠가 생김
+       → 홈 인디케이터 여백 상한 10px, 탭 바 배경은 bottom:0까지 꽉 차게 유지 */
+    :root { --mbn-h: 56px; --mbn-safe: min(env(safe-area-inset-bottom, 0px), 10px); --mbn-total: calc(var(--mbn-h) + var(--mbn-safe)); }
     #mobileBottomNav {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
       display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch;
-      height: var(--mbn-total); padding-bottom: env(safe-area-inset-bottom);
+      height: var(--mbn-total); padding-bottom: var(--mbn-safe);
       background: rgba(255,255,255,.97); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
       border-top: 1px solid #E6E6E2; box-shadow: 0 -6px 20px rgba(20,20,20,.06);
     }
@@ -797,11 +799,11 @@
     .mbn-item:active { opacity: .65; }
     /* 모바일 상단 .cat-nav 은 '전체 메뉴' 1개만 (검색·홈·카테고리는 하단 고정 바 3칸) */
     .cat-nav .nav-tab:not(.menu-tab) { display: none; }
-    body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
-    .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+    body { padding-bottom: calc(var(--mbn-total) + 12px); }
+    .wrap { padding-bottom: calc(var(--mbn-total) + 16px); }
     .compare-bar { bottom: calc(var(--mbn-total) + 10px); }
-    .to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }
-    body.has-compare .to-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
+    .to-top { bottom: calc(var(--mbn-total) + 14px); right: 14px; }
+    body.has-compare .to-top { bottom: calc(var(--mbn-total) + 88px); }
     .toast { bottom: calc(var(--mbn-total) + 14px); }
   }
 
@@ -1612,15 +1614,15 @@
     .home-view > .home-sec, .home-view > .promo-sec { padding-top: 22px; }
   }
   @media (max-width: 768px) {
-    .to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }
-    body.has-compare .to-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
-    .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+    .to-top { bottom: calc(var(--mbn-total) + 14px); right: 14px; }
+    body.has-compare .to-top { bottom: calc(var(--mbn-total) + 88px); }
+    .wrap { padding-bottom: calc(var(--mbn-total) + 16px); }
   }
   @media (max-width: 560px) {
     .head-inner { padding: 8px 14px 0; }
     .search-input, .sort-sel { height: 42px; }
     .nav-tab { padding: 9px 1px 10px; }
-    .wrap { padding: 12px 14px calc(72px + env(safe-area-inset-bottom)); }
+    .wrap { padding: 12px 14px calc(var(--mbn-total) + 16px); }
     .dock-btn { flex-direction: column; gap: 5px; padding: 10px 4px; min-height: 60px; }
     .dock-name { font-size: 12px; }
   }
@@ -1740,7 +1742,7 @@
   body.home-mode #bestView { display: none !important; }
   body.home-mode .channels { display: none !important; }
   @media (max-width: 768px) {
-    body.home-mode .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+    body.home-mode .wrap { padding-bottom: calc(var(--mbn-total) + 16px); }
   }
 
   /* ============ v12: 에디토리얼 홈 (정체성·할인 피처 카드·오늘의 맞대결·베스트 TOP 10·2버튼·즉시 검색) ============ */
@@ -1787,7 +1789,7 @@
     display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
     margin: 12px 0 0; font-size: 13px; font-weight: 500; letter-spacing: -.01em; color: var(--sub); line-height: 1.5;
   }
-  .v11-trust-core, .v11-trust-tail { white-space: nowrap; }
+  .v11-trust-core, .v11-trust-tail { white-space: normal; word-break: keep-all; overflow-wrap: break-word; }
   .v12-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin: 18px 0 0; }
   .v12-chip {
     display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 999px;
@@ -2765,9 +2767,9 @@
   /* ---------- 모바일: 하단 바와 찜 비교 바 겹침 완전 해소 ---------- */
   @media (max-width: 768px) {
     .compare-bar { bottom: calc(var(--mbn-total) + 16px); }
-    body.has-compare { padding-bottom: calc(166px + env(safe-area-inset-bottom)); }
-    body.has-compare .wrap { padding-bottom: calc(176px + env(safe-area-inset-bottom)); }
-    body.has-compare .to-top { bottom: calc(166px + env(safe-area-inset-bottom)); }
+    body.has-compare { padding-bottom: calc(var(--mbn-total) + 100px); }
+    body.has-compare .wrap { padding-bottom: calc(var(--mbn-total) + 110px); }
+    body.has-compare .to-top { bottom: calc(var(--mbn-total) + 100px); }
     .toast { bottom: calc(var(--mbn-total) + 20px); }
   }
   @media (max-width: 520px) {
@@ -4204,8 +4206,8 @@ html.font-lg .hero-cons .hd-con { font-size: 12px; }
 
 /* 9) 맨 위로 ↑ — 모바일은 맞대결(히어로)을 완전히 지나갔을 때만 JS 가 노출 (버튼 오터치 0) */
 @media (max-width: 768px) {
-  .to-top { bottom: calc(78px + env(safe-area-inset-bottom)); right: 10px; }
-  body.has-compare .to-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
+  .to-top { bottom: calc(var(--mbn-total) + 12px); right: 10px; }
+  body.has-compare .to-top { bottom: calc(var(--mbn-total) + 82px); }
 }
 
 /* 10) v25.2 높이 예약 — 61장 전수 실측 최대 자연높이 (CLS 0 · 들썩임 0) */
@@ -4471,8 +4473,11 @@ html[data-theme="dark"] .hp26-search-btn { background: var(--accent-solid); bord
 }
 .hp26-suggest .ss-item { background: var(--surface); }
 .hp26-suggest .ss-item:hover, .hp26-suggest .ss-item:focus-visible { background: var(--canvas); }
+/* v26.1: 히어로 부제 2줄 자연 줄바꿈(360px 인앱 브라우저 양옆 잘림 0) · 추천 칩 블록 제거 후 여백 */
+.hp26-hero .v12-trust { max-width: 100%; padding: 0 4px; }
+.hp26-hero .v12-trust .v11-trust-core, .hp26-hero .v12-trust .v11-trust-tail { display: block; max-width: 100%; white-space: normal; word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; }
 .hp26-hero .v12-chips { margin-top: 12px; }
-.hp26-hero .v12-actions { margin-top: 12px; max-width: 420px; margin-left: auto; margin-right: auto; }
+.hp26-hero .v12-actions { margin-top: 14px; max-width: 420px; margin-left: auto; margin-right: auto; }
 
 /* 3) ② 오늘의 추천 상품 TOP 5 — 데스크톱 5장 가로 카드 · 태블릿 3열 · 모바일 1열 리스트 */
 .hp26-top5 { margin-top: 0; }
@@ -4659,7 +4664,7 @@ html[data-theme="dark"] .qs-coupa-link { color: #FFFFFF; }
   .hp26 .v12-sec-head h2 { font-size: 18.5px; }
   .hp26 .v12-sec-meta { font-size: 11.5px; line-height: 1.45; }
   .hp26 .v12-top10-more { font-size: 11.5px; padding: 6px 10px; min-height: 34px; }
-  .hp26-hero .v12-actions { margin-top: 10px; max-width: none; }
+  .hp26-hero .v12-actions { margin-top: 14px; max-width: none; }
   .hp26-search { margin-top: 12px; }
   .hp26-search-input { height: 48px; font-size: 14px; padding-left: 42px; }
   .hp26-search-btn { height: 48px; min-width: 60px; padding: 0 14px; font-size: 13.5px; border-radius: 14px; }
@@ -4718,4 +4723,41 @@ html[data-theme="dark"] .qs-coupa-link { color: #FFFFFF; }
 }
 @media (max-width: 380px) {
   .hp26-search-btn { min-width: 50px; padding: 0 10px; font-size: 13px; }
+}
+
+/* ==========================================================================
+   v26.1 — 홈 히어로 버튼 위계: ① 하루픽이 처음이신가요?(가벼운 아웃라인) → ② 3초 맞춤 픽(진한 메인 CTA)
+   · 검색창 #qHero 바로 아래 · 추천 키워드 칩 제거 자리 · 360px 1줄 보장 · 터치 ≥ 48px
+   ========================================================================== */
+#hp26Hero .v12-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; width: 100%; max-width: 420px; margin: 14px auto 0; min-height: 0; }
+#hp26Hero .v12-actions .hp26-quickpick {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 52px; padding: 0 16px;
+  border: 1px solid var(--ink); border-radius: 14px; background: var(--ink); color: #FFFFFF;
+  font-family: inherit; font-size: 15.5px; font-weight: 800; letter-spacing: -.03em; line-height: 1.2;
+  box-shadow: 0 8px 20px rgba(20,30,22,.10); transition: transform .12s, opacity .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+#hp26Hero .v12-actions .hp26-quickpick:hover { opacity: .92; }
+#hp26Hero .v12-actions .hp26-quickpick:active { transform: scale(.99); }
+#hp26Hero .v12-actions .hp26-quickpick:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+#hp26Hero .v12-actions .hp26-quickpick .hqp-go { font-size: 16px; line-height: 1; }
+html[data-theme="dark"] #hp26Hero .v12-actions .hp26-quickpick { background: var(--ink); border-color: var(--ink); color: #0E0E10; box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+#hp26Hero .v12-actions .guide-start {
+  flex: 0 0 auto; width: 100%; min-height: 48px; padding: 10px 14px; margin: 0;
+  border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); color: var(--ink);
+  box-shadow: none;
+}
+#hp26Hero .v12-actions .guide-start:hover { background: var(--canvas); border-color: var(--ink); color: var(--ink); }
+#hp26Hero .v12-actions .guide-start .gs-main { font-size: 14px; font-weight: 700; letter-spacing: -.02em; line-height: 1.3; color: inherit; white-space: nowrap; }
+#hp26Hero .v12-actions .guide-start .gs-sub { display: none; }
+html[data-theme="dark"] #hp26Hero .v12-actions .guide-start { background: var(--surface); border-color: var(--line-strong); color: var(--ink); }
+html[data-season="xmas"] #hp26Hero .v12-actions .guide-start,
+html[data-theme="dark"][data-season="xmas"] #hp26Hero .v12-actions .guide-start { background: var(--surface); border-color: var(--line-strong); color: var(--ink); box-shadow: none; }
+html.font-lg #hp26Hero .v12-actions .hp26-quickpick { font-size: 17.5px; }
+html.font-lg #hp26Hero .v12-actions .guide-start .gs-main { font-size: 16px; }
+@media (max-width: 720px) {
+  #hp26Hero .v12-actions { gap: 8px; margin-top: 12px; }
+  #hp26Hero .v12-actions .hp26-quickpick { min-height: 50px; font-size: 14.5px; padding: 0 12px; }
+  #hp26Hero .v12-actions .guide-start { min-height: 46px; padding: 8px 12px; }
+  #hp26Hero .v12-actions .guide-start .gs-main { font-size: 13px; }
 }

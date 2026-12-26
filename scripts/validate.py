@@ -732,27 +732,11 @@ def check_site(rep: Report, data: dict):
         for gone in ("v11DealLink", "v11-deal-link", "v11TrustTail"):
             if gone in index_text:
                 rep.err(f"home_diet: v13 dedupe violated — trust-line deal link '{gone}' must be removed")
-        # ③ 인기 칩 3개만 (오늘 할인 · 브리타 deal chip 제거)
-        chips_m = re.search(r'<div class="v12-chips"[^>]*>(.*?)</div>', hv_html, re.S)
-        if not chips_m:
-            rep.err("home_diet: .v12-chips popular chips block missing in #homeView")
-        else:
-            chips_html = chips_m.group(1)
-            if chips_html.count('class="v12-chip"') != 3 or 'v12-chip-deal' in chips_html or '오늘 할인' in chips_html:
-                rep.err("home_diet: .v12-chips must show exactly the 3 popular chips (no deal chip — v13 dedupe)")
-            for href, label in (("/guide/winter-heating-cost.html", "전기세 아끼기"),
-                                ("/guide/seollal-gifts-2027.html", "가성비 선물")):
-                if f'<a class="v12-chip" href="{href}">{label}</a>' not in chips_html:
-                    rep.err(f"home_diet: popular chip missing in #homeView: {label} → {href}")
-            # v13.3 '원룸 필수템' = 가이드 링크 대신 상황 필터(studio) 자동 활성 + #shelvesView 이동
-            sit_chip = '<button class="v12-chip" type="button" data-sit-chip="studio">원룸 필수템</button>'
-            if sit_chip not in chips_html:
-                rep.err("home_diet: popular chip missing in #homeView: 원룸 필수템 → data-sit-chip=\"studio\" 상황 필터")
-            for old in ("/guide/vacuum-comparison.html", "난방비</a>", "원룸 청소기", "설날 선물"):
-                if old in chips_html:
-                    rep.err(f"home_diet: old popular chip wording/link must be replaced (v13.3): {old}")
-            if "data-sit-chip=\"studio\"" not in chips_html:
-                rep.err("home_diet: '원룸 필수템' chip must carry data-sit-chip=\"studio\"")
+        # ③ v26.1: 히어로 추천 키워드 칩 블록 제거 (검색창 · '하루픽이 처음이신가요?' 버튼만 남긴 미니멀 첫 화면)
+        if re.search(r'<div class="v12-chips"[^>]*>', hv_html) or 'id="v12Chips"' in hv_html or 'class="v12-chip' in hv_html:
+            rep.err("home_diet: v26.1 — hero popular chips block (.v12-chips/#v12Chips) must be removed from #homeView")
+        if '<form class="hp26-search" id="hp26Search"' not in hv_html or 'id="guideStartBtn"' not in hv_html:
+            rep.err("home_diet: v26.1 — hero must keep the unified search (#hp26Search) and the '하루픽이 처음이신가요?' CTA (#guideStartBtn) after chip removal")
         # ③-2 v13.4 KST 매시간 자동 전환: HTML 기본 3칩은 SEO·JS 미실행 fallback으로 보존,
         #      JS(renderTimeChips)가 KST 시각에 맞춰 검증된 실제 목적지 칩 3개로 교체
         for hook in ('const TIME_CHIP_POOL = {', 'const TIME_CHIP_BANDS = [', 'function getKstHour(d){',
@@ -762,8 +746,8 @@ def check_site(rep: Report, data: dict):
                      'renderTimeChips();', 'tc.getAttribute("data-time-hour") !== String(th)'):
             if hook not in index_text:
                 rep.err(f"time_chips: hourly chip hook missing: {hook}")
-        if 'id="v12Chips"' not in index_text:
-            rep.err("time_chips: .v12-chips must carry id=\"v12Chips\" for renderTimeChips()")
+        if 'const box = $("#v12Chips") || document.querySelector(".v12-chips");' not in index_text or 'if(!box) return null;' not in index_text:
+            rep.err("time_chips: renderTimeChips() must null-guard when the v26.1 home chip block is removed")
         for band, pool in (("morning", '["vacuum", "heat", "desk", "studio", "pass"]'),
                            ("afternoon", '["desk", "studio", "gift", "vacuum", "heat"]'),
                            ("evening", '["heat", "studio", "gift", "desk", "pass"]'),
@@ -844,8 +828,8 @@ def check_site(rep: Report, data: dict):
         if 'if(btn) btn.addEventListener("click", openFinderTry);' not in index_text:
             rep.err("v17_finder: #tryNowBtn must open #finderTryModal via openFinderTry()")
         if ('class="v12-home v13-hero-band hp26-hero"' not in hv_html or 'class="v12-hero v13-hero"' not in hv_html
-                or 'class="v12-chips"' not in hv_html or 'class="v12-actions"' not in hv_html):
-            rep.err("home_diet: #homeView must keep the v13 layout hooks (.v12-home.v13-hero-band/.v12-hero.v13-hero/.v12-chips/.v12-actions)")
+                or 'class="v12-actions"' not in hv_html):
+            rep.err("home_diet: #homeView must keep the v13 layout hooks (.v12-home.v13-hero-band/.v12-hero.v13-hero/.v12-actions)")
         # v13.1 히어로 밴드: 풀-블리드 확장 트릭 제거(삼성 인터넷 강제 다크모드 양옆 색 이음새) → 단일 라운드 카드 #F7F7F5 + 1px #E6E6E2 · 46px/28px 타이포 · 2버튼 가로(데스크톱)/세로(모바일)
         for need in ('.v12-home.v13-hero-band {', 'background: #F7F7F5;', 'border: 1px solid #E6E6E2;',
                      'border-radius: 16px;',
@@ -895,7 +879,7 @@ def check_site(rep: Report, data: dict):
         # v26 카피 — 슬로건·핵심 메시지·AI 규칙 기반 고지·가이드 6편·도구 2종·리틀리/고객센터
         for need in ('매일 발견하는', '살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.',
                      '현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)',
-                     'placeholder="상품명·브랜드 또는 상품번호(예: 042) 검색"', 'id="qHero"', 'id="searchSuggestHero"',
+                     'placeholder="상품명 · #042 검색"', 'id="qHero"', 'id="searchSuggestHero"',
                      'href="/guide/winter-heating-cost.html"', 'href="/guide/vacuum-comparison.html"',
                      'href="/guide/kitchen-appliances.html"', 'href="/guide/studio-essentials.html"',
                      'href="/guide/desk-setup-under-100k.html"', 'href="/guide/seollal-gifts-2027.html"',
@@ -1289,11 +1273,12 @@ def check_site(rep: Report, data: dict):
         '#mobileBottomNav { display: none; }',
         'grid-template-columns: repeat(3, 1fr);',
         'position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;',
-        'height: var(--mbn-total); padding-bottom: env(safe-area-inset-bottom);',
+        '--mbn-safe: min(env(safe-area-inset-bottom, 0px), 10px); --mbn-total: calc(var(--mbn-h) + var(--mbn-safe));',
+        'height: var(--mbn-total); padding-bottom: var(--mbn-safe);',
         'border-top: 1px solid #E6E6E2;',
         '.cat-nav .nav-tab:not(.menu-tab) { display: none; }',
-        'body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }',
-        '.to-top { bottom: calc(74px + env(safe-area-inset-bottom)); right: 14px; }',
+        'body { padding-bottom: calc(var(--mbn-total) + 12px); }',
+        '.to-top { bottom: calc(var(--mbn-total) + 14px); right: 14px; }',
         '.search-sheet {', '.qs-input {', '.qs-item {', '.qs-fchip.active {', '.qs-empty {', '.qs-badge.is-deal {', '.qs-badge.is-toss {',
         '.v12-rank-delta {', '.v12-rank-delta.is-up {', '.v12-rank-delta.is-down {', '.v12-rank-delta.is-new {', '.v12-rank-delta.is-same {',
         '.v15-live-dot {',
@@ -2117,7 +2102,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.1", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2154,7 +2139,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.1 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -3120,7 +3105,7 @@ def check_v25(rep: Report, data: dict):
         rep.err("v25_font: html.font-lg body must scale to 17.5px (+2.5)")
     for need in ('min-height: 48px', '.modal-close { width: 48px; height: 48px;', ':focus-visible {',
                  '--muted: #6B7075;', 'html[data-theme="dark"] { --muted: #9B9BA6; }',
-                 'body.has-compare .wrap { padding-bottom: calc(176px + env(safe-area-inset-bottom)); }',
+                 'body.has-compare .wrap { padding-bottom: calc(var(--mbn-total) + 110px); }',
                  '.compare-bar { bottom: calc(var(--mbn-total) + 16px); }',
                  'word-break: keep-all;', 'font-variant-numeric: tabular-nums'):
         if need not in css:
@@ -3293,7 +3278,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.1", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3601,12 +3586,14 @@ def check_v26(rep: Report, data: dict):
         if need not in js:
             rep.err(f"v26_search: app.js hook missing: {need}")
     for need in ('id="qHero"', 'id="searchSuggestHero"', 'id="hp26Search"', 'aria-controls="searchSuggestHero"',
-                 'placeholder="상품명·브랜드 또는 상품번호(예: 042) 검색"', 'id="qsCoupaBlock"', 'id="qsCoupaLink"',
+                 'placeholder="상품명 · #042 검색"', 'id="qsCoupaBlock"', 'id="qsCoupaLink"',
                  'id="hp26More"', 'id="hp26MoreLink"', 'id="hp26MoreKw"'):
         if need not in html:
             rep.err(f"v26_search: index.html hook missing: {need}")
-    if html.count('placeholder="상품명·브랜드 또는 상품번호(예: 042) 검색"') < 2:
-        rep.err("v26_search: header #q and hero #qHero must share the same code-aware placeholder")
+    if html.count('placeholder="상품명 · #042 검색"') < 3:
+        rep.err("v26_search: header #q · hero #qHero · search sheet #qsInput must share the shortened code-aware placeholder '상품명 · #042 검색'")
+    if '상품번호(예: 042)' in html:
+        rep.err("v26_search: old long placeholder '상품번호(예: 042)' must be replaced by '상품명 · #042 검색' (v26.1)")
     if "body.home-mode .site-head .search-row { display: none; }" not in css:
         rep.err("v26_search: home-mode header search row must be hidden (single visible search bar)")
     for need in (".ss-more {", ".ss-item.is-code", ".qs-coupa-link {", ".hp26-more-link {", ".hp26-suggest {"):
@@ -3678,13 +3665,35 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26")
+    if "const CACHE_NAME = 'harupick-pwa-v26.1';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.1")
+
+    # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
+    for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
+                 '.v11-trust-core, .v11-trust-tail { white-space: normal; word-break: keep-all; overflow-wrap: break-word; }',
+                 '.hp26-hero .v12-trust { max-width: 100%; padding: 0 4px; }',
+                 '.hp26-hero .v12-trust .v11-trust-core, .hp26-hero .v12-trust .v11-trust-tail { display: block; max-width: 100%; white-space: normal; word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; }',
+                 '#hp26Hero .v12-actions { display: flex; flex-direction: column;', '#hp26Hero .v12-actions .hp26-quickpick {',
+                 '#hp26Hero .v12-actions .guide-start {', '--mbn-safe: min(env(safe-area-inset-bottom, 0px), 10px);'):
+        if need not in (html + "\n" + css + "\n" + js):
+            rep.err(f"v261_hotfix: missing hook: {need}")
+    if '.v11-trust-core, .v11-trust-tail { white-space: nowrap; }' in css:
+        rep.err("v261_hotfix: hero subtitle white-space: nowrap must be removed (360px 양옆 잘림)")
+    if 'id="v12Chips"' in html or 'class="v12-chips"' in html or 'class="v12-chip' in html:
+        rep.err("v261_hotfix: hero popular chips block must be removed from index.html")
+    _oq, _og, _op = html.find('id="qHero"'), html.find('id="guideStartBtn"'), html.find('id="heroPickBtn"')
+    if not (-1 < _oq < _og < _op):
+        rep.err("v261_hotfix: hero CTA order must be #qHero search → #guideStartBtn (하루픽이 처음이신가요?) → #heroPickBtn (3초 맞춤 픽)")
+    if html.count('placeholder="상품명 · #042 검색"') != 3:
+        rep.err(f"v261_hotfix: shortened placeholder '상품명 · #042 검색' must appear exactly 3 times (#q · #qHero · #qsInput), found {html.count('placeholder="상품명 · #042 검색"')}")
+    for need in ('const heroPick = $("#heroPickBtn");', 'if(heroPick) heroPick.addEventListener("click", openFinderTry);'):
+        if need not in js:
+            rep.err(f"v261_hotfix: #heroPickBtn must wire to openFinderTry() — missing: {need}")
 
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n:03d} 893/893(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 893종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.1 · '직전 10분' 잔존 문구 0")
 
 
 def main() -> int:
