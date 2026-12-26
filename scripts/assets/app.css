@@ -5227,8 +5227,8 @@ html.font-lg .hqz-opt{font-size:16px}
 .hpd-pause:hover{background:var(--canvas);color:var(--ink)}
 .hpd-pause:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:1px}
 .hpd-pico{display:block}
-.hpd-prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:transparent;pointer-events:none}
-.hpd-prog-fill{display:block;height:100%;background:var(--green);transform-origin:left center;transform:scaleX(0);opacity:0}
+.hpd-prog{display:none!important}
+.hpd-prog-fill{display:none!important}
 .hpd-prog.is-run .hpd-prog-fill{opacity:1;animation:hpdProgress linear forwards}
 .hpd-prog.is-paused .hpd-prog-fill{animation-play-state:paused}
 @keyframes hpdProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
