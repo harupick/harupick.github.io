@@ -6450,29 +6450,31 @@
     hpTrk("affiliate_click", { store: store, product_id: pid, location: loc });
   }, true);
 
-/* v51: 히어로 3칸 퀵 필터 — 실제 내장 budgetSel="b1" & sortSel="reviews" + 목록 전환 */
+/* v56: 히어로 3칸 퀵 필터 — 실제 내부 함수(clearSfState · setChipUI · applySort · setNav · applyFilter · scrollToResults) 직결 */
 document.addEventListener("click", (e) => {
   const btn = e.target.closest && e.target.closest("[data-hp-quick]");
   if(!btn) return;
   const kind = btn.getAttribute("data-hp-quick");
-  activeTab = "all";
-  activeGroup = null;
   bestMode = false;
+  activeGroup = null;
+  activeTab = "all";
   activeChip = "all";
   sitSel.clear();
   passSel.clear();
   budgetSel = null;
+  clearSfState();
   if(q) q.value = "";
   if(kind === "under10k"){
     budgetSel = "b1";
+    if(sortSel) sortSel.value = "recommended";
   } else if(kind === "rev10k"){
-    const s = document.getElementById("sortSel");
-    if(s){
-      const opt = Array.from(s.options).find(o => /rev/i.test(o.value) || /리뷰/.test(o.text));
-      if(opt) s.value = opt.value;
-    }
+    sfRev = true;
+    if(sortSel) sortSel.value = "reviews";
   }
-  try { apply(); } catch(_err) {}
-  try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch(_err) { window.scrollTo(0, 0); }
+  setChipUI();
+  applySort();
+  setNav();
+  applyFilter();
+  scrollToResults();
 });
 })();
