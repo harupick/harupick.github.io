@@ -4226,3 +4226,147 @@ html.font-lg .hero-cons .hd-con { font-size: 12px; }
   .v13-showcase.is-solo #heroTrack, .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 330px; }
   html.font-lg .v13-showcase.is-solo #heroTrack, html.font-lg .v13-showcase:has(> #v12DealCard[hidden]) #heroTrack { min-height: 334px; }
 }
+
+/* ==========================================================================
+   v25.4 — HARUPICK conversion refresh (adapted for theme · season · font-lg)
+   zip harupick-refresh.css 의 히어로/TOP 10 스타일을 v25.3 의 배경 테마 5종
+   (white/paper/sage/blue/dark) · 포인트 컬러 · 시즌 자동(xmas 12/20~25) ·
+   글자 크게(html.font-lg) 와 충돌하지 않도록 CSS 변수 기반으로 정리.
+   ========================================================================== */
+.v12-home.v13-hero-band {
+  background: linear-gradient(135deg, var(--surface, #FFFFFF) 0%, var(--bg-tint, var(--canvas, #F7F7F5)) 100%);
+  border-color: var(--line);
+  border-radius: 22px;
+  padding-top: clamp(24px, 3vw, 38px);
+  padding-bottom: clamp(24px, 3vw, 38px);
+}
+/* 다크 차콜(data-theme="dark") — 같은 변수 계열로 자연 대비 유지 */
+html[data-theme="dark"] .v12-home.v13-hero-band {
+  background: linear-gradient(135deg, var(--surface, #161618) 0%, var(--canvas, #0E0E10) 100%);
+  border-color: var(--line);
+}
+/* 크리스마스 에디션(12/20~25)은 기존 그라데이션·상단 바를 그대로 두고 둥근 모서리만 맞춤 */
+html[data-season="xmas"] .v12-home.v13-hero-band { border-radius: 22px; }
+html[data-season="xmas"] .v12-home.v13-hero-band::before { border-radius: 22px 22px 0 0; }
+html[data-season="xmas"] .xmas-snow { border-radius: 22px; }
+
+.harupick-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  color: var(--accent-ink, #2C4A6E);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  line-height: 1.4;
+}
+.harupick-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--accent, #141414);
+  box-shadow: 0 0 0 4px var(--accent-soft, #EEF1F5);
+}
+.v13-hero-band .v12-title {
+  max-width: 850px;
+  font-size: clamp(36px, 4.2vw, 54px);
+  letter-spacing: -.045em;
+  line-height: 1.12;
+}
+.v13-hero-band .v12-trust {
+  max-width: 700px;
+  color: var(--sub);
+  font-size: 15px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+.v13-hero-band .v12-chip {
+  border-radius: 999px;
+  min-height: 38px;
+  padding-inline: 16px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(25,40,28,.035);
+}
+html[data-theme="dark"] .v13-hero-band .v12-chip { box-shadow: none; }
+.v13-hero-band .v12-actions .guide-start,
+.v13-hero-band .v12-actions .v12-all-btn { border-radius: 13px; }
+.v13-hero-band .v12-actions .guide-start { box-shadow: 0 8px 20px rgba(20,30,22,.10); }
+html[data-theme="dark"] .v13-hero-band .v12-actions .guide-start { box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+
+.v13-browse-link {
+  display: flex;
+  width: fit-content;
+  margin: 13px auto 0;
+  padding: 5px 10px;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-ink, #2C4A6E);
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+}
+.v13-browse-link:hover { color: var(--ink); text-decoration: underline; }
+.v13-browse-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.v13-top10 .v12-sec-title-row h2 { letter-spacing: -.035em; }
+.v13-top10 .v12-sec-meta {
+  max-width: 100%;
+  line-height: 1.55;
+  color: var(--sub);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+/* Ranking arrows previously implied artificial 10-minute movement. Keep the layout stable without that claim. */
+.v13-top10 .v12-rank-delta { display: none !important; }
+.v13-top10 .v12-rank { border-radius: 14px; }
+.v13-top10 .v12-rank:hover { border-color: var(--line-strong); }
+.v13-top10 .v12-rank-no { font-variant-numeric: tabular-nums; }
+
+/* Ranking methodology: make the site's recommendation logic inspectable. */
+.ranking-method {
+  margin: 0 0 14px;
+  padding: 11px 14px;
+  border: 1px solid var(--line, #E6E6E2);
+  border-radius: 12px;
+  background: var(--surface, #FFFFFF);
+  color: var(--sub, #5F6368);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.ranking-method summary {
+  color: var(--ink, #141414);
+  font-weight: 750;
+  cursor: pointer;
+}
+.ranking-method summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.ranking-method p { margin: 9px 0 0; }
+.ranking-method p + p { margin-top: 5px; }
+html[data-theme="dark"] .ranking-method { background: var(--surface-soft, #1E1E22); border-color: var(--line-strong, #3A3A42); }
+
+@media (max-width: 640px) {
+  .v12-home.v13-hero-band { padding: 24px 17px 20px; border-radius: 17px; }
+  html[data-season="xmas"] .v12-home.v13-hero-band { border-radius: 17px; }
+  html[data-season="xmas"] .v12-home.v13-hero-band::before { border-radius: 17px 17px 0 0; }
+  html[data-season="xmas"] .xmas-snow { border-radius: 17px; }
+  .harupick-eyebrow { margin-bottom: 8px; font-size: 10px; }
+  .v13-hero-band .v12-title { font-size: clamp(30px, 8.3vw, 38px); line-height: 1.18; }
+  .v13-hero-band .v12-trust { font-size: 13px; line-height: 1.65; }
+  .v13-hero-band .v12-actions { margin-top: 18px; }
+  .v13-browse-link { margin-top: 9px; font-size: 11.5px; }
+}
+
+/* 글자 크게(html.font-lg) — 리프레시 타이포도 함께 확대 (기존 font-lg 규칙과 충돌 없이 특이도 상향) */
+html.font-lg .harupick-eyebrow { font-size: 12px; }
+html.font-lg .v13-hero-band .v12-title { font-size: clamp(40px, 4.6vw, 58px); }
+html.font-lg .v13-hero-band .v12-trust { font-size: 16.5px; }
+html.font-lg .v13-browse-link { font-size: 13.5px; }
+html.font-lg .ranking-method { font-size: 13.5px; }
+@media (max-width: 640px) {
+  html.font-lg .harupick-eyebrow { font-size: 11px; }
+  html.font-lg .v13-hero-band .v12-title { font-size: clamp(33px, 9vw, 42px); }
+  html.font-lg .v13-hero-band .v12-trust { font-size: 15px; }
+  html.font-lg .v13-browse-link { font-size: 13px; }
+  html.font-lg .ranking-method { font-size: 13px; }
+}

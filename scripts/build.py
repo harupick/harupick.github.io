@@ -75,7 +75,7 @@ WEBSITE_LD = {
     "url": f"{SITE}/",
     "name": "하루픽",
     "alternateName": "하루픽 셀렉트샵",
-    "description": "원룸·자취 가성비 가전과 생활용품을 가격·리뷰·스펙·단점·전기세 기준으로 비교한 셀렉트샵·비교 노트",
+    "description": "생활용품·가전·식품의 가격·리뷰·단위가격·장단점을 비교해 나에게 맞는 상품 선택을 돕는 셀렉트샵",
     "inLanguage": "ko-KR",
 }
 
@@ -544,7 +544,10 @@ def shelf_fingerprint(cat: dict, items: list[dict], dcounts: dict, detail: set[s
 
 
 def slim_base_score(p: dict, trends: dict):
-    """v24 정적 TOP 10 — 런타임 JS top10BaseScore(리뷰 log10×10 + 할인 가산 + 토스 가산, 슬롯 지터 제외)의 파이썬 동일식."""
+    """v25.4 정적 TOP 10 — 런타임 JS top10BaseScore(리뷰 log10×10 + 확인된 가격 하락 가산)의 파이썬 동일식.
+
+    제휴처 연결 여부(토스)는 추천 순위의 이해상충을 막기 위해 점수에 반영하지 않는다(10분 슬롯 지터도 없음).
+    """
     rev = p.get("reviews")
     if not isinstance(rev, (int, float)) or isinstance(rev, bool) or rev < SLIM_TOP10_MIN_REVIEWS:
         return None
@@ -554,8 +557,7 @@ def slim_base_score(p: dict, trends: dict):
         prev = (p.get("price") or 0) - delta
         rate = (-delta) / prev * 100.0 if prev else 0.0
         score += 4 + rate * 0.6
-    if toss_active(p):
-        score += 2
+    # 제휴처 연결 여부는 순위 점수에 반영하지 않음: 추천 순위의 이해상충 방지
     return score
 
 
@@ -665,7 +667,7 @@ def render_jsonld(data: dict) -> str:
                     "@type": "Offer",
                     "price": str(p["price"]),
                     "priceCurrency": "KRW",
-                    "availability": "https://schema.org/InStock",
+                    # 실시간 재고를 확인하지 않으므로 availability 단정(예: InStock)을 넣지 않는다.
                     "url": p["link"],
                 },
             },
@@ -690,7 +692,7 @@ def render_jsonld(data: dict) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 검증 상품 {counts['products']}종",
+                "name": f"하루픽 비교 상품 {counts['products']}종",
                 "numberOfItems": counts["products"],
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -734,7 +736,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
                     "@type": "Offer",
                     "price": str(p["price"]),
                     "priceCurrency": "KRW",
-                    "availability": "https://schema.org/InStock",
+                    # 실시간 재고를 확인하지 않으므로 availability 단정(예: InStock)을 넣지 않는다.
                     "url": p["link"],
                 },
             },
@@ -759,7 +761,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 베스트 상품 TOP {len(items)} (전체 {counts['products']}종)",
+                "name": f"하루픽 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {counts['products']}종)",
                 "numberOfItems": len(items),
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -1931,7 +1933,7 @@ def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
             ev.append(f'<span class="v12-rank-rev v12-rank-ev is-rev">리뷰 {rev:,}개</span>')
         if has_toss:
             ev.append('<span class="v12-rank-rev v12-rank-ev is-toss">쿠팡+토스</span>')
-        aria = f"베스트 {i + 1}위 {p['name']} · {p.get('priceText') or ''} · 직전 10분 대비 변동 없음"
+        aria = f"리뷰·가격 데이터 기반 참고 {i + 1}위 {p['name']} · {p.get('priceText') or ''}"
         out.append(
             f'<a class="v12-rank{" is-top" if i < 3 else ""}" data-rank="{i + 1}" data-top-id="{esc_attr(pid)}" '
             f'href="{href}"{open_attr} aria-label="{esc_attr(aria)}">'

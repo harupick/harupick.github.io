@@ -905,9 +905,11 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"home_diet: hero carousel hook missing in #homeView: {need}")
 
         # ⑦ 베스트 상품 TOP 10 (#v12Top10) — 홈 랭킹 + 베스트 탭(#bestView) 동기화 · 헤더는 '전체 120종 보기 →' (/all/)
-        if not re.search(r'<section class="v12-top10 v13-top10" id="v12Top10" aria-label="베스트 상품 TOP 10">', hv_html):
-            rep.err("home_diet: #v12Top10 (베스트 상품 TOP 10) section missing in #homeView")
-        for need in ('<h2>베스트 상품 TOP 10</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
+        if not re.search(r'<section class="v12-top10 v13-top10" id="v12Top10" aria-label="리뷰·가격 데이터 기반 참고 TOP 10">', hv_html):
+            rep.err("home_diet: #v12Top10 (리뷰·가격 데이터 기반 참고 TOP 10) section missing in #homeView")
+        for need in ('<h2>리뷰·가격 데이터 기반 TOP 10</h2>', 'id="v12Top10Grid"', 'id="v12Top10Meta"',
+                     '<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>',
+                     'class="v13-browse-link" href="./all/"', '>전체 상품 보러가기 <span aria-hidden="true">→</span></a>',
                      f'<a class="v12-top10-more" href="/all/">전체 <!--BUILD:COUNT:products-->{products_n}<!--/BUILD:COUNT:products-->종 보기 →</a>'):
             if need not in hv_html:
                 rep.err(f"home_diet: #v12Top10 missing hook: {need}")
@@ -1587,18 +1589,18 @@ def check_site(rep: Report, data: dict):
     for need in (
         'id="homeBestMeta"', 'id="bestView"', 'bestView.classList.toggle("hidden"',
         "function computeTop10Ids(", "function renderTop10(", "function top10RankAt(", "function top10BoardAt(",
-        "function top10BaseScore(", "function kstNow(", "function hashUnit(", "function top10MetaAt(", "function setTop10Meta(",
+        "function top10BaseScore(", "function kstNow(", "function top10MetaAt(", "function setTop10Meta(",
         "function top10SlotNow(", "window.hpTop10Engine",
-        "const TOP10_MIN_REVIEWS = 3000;", "const TOP10_COUNT = 10;", "const TOP10_SLOT_MIN = 10;", "const TOP10_JITTER = 4;",
+        "const TOP10_MIN_REVIEWS = 3000;", "const TOP10_COUNT = 10;", "const TOP10_SLOT_MIN = 10;", "const TOP10_JITTER = 0;",
         "window.hpTop10", 'a.className = "v12-rank"', 'a.dataset.rank = String(i + 1)', 'a.dataset.topId = id',
         'no.textContent = String(i + 1)', 'function top10Evidence(', 'sp.textContent = ev.text;', 'v12-rank-ev is-',
         'src.querySelector("a.p-detail")',
         'v12-rank-delta ', 'it.delta.cls', 'it.delta.text', '"is-up"', '"is-down"', '"is-new"', '"is-same"',
-        '"▲"', '"▼"', '"NEW"', '"—"', 'v15-live-dot', ' 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일', 'String(mi).padStart(2, "0")',
-        'if(hpTop10Slot !== top10SlotNow()) renderTop10();',
+        '"▲"', '"▼"', '"NEW"', '"—"',
+        '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일',
+        'const bonus = 0;', '// 제휴처 연결 여부는 순위 점수에 반영하지 않음',
         'let dealDrops = new Map();', 'let dealReviewUp = new Map();',
-        'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'if(hasToss) score += 2;', 'top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)',
-        'hashUnit(l.id + ":" + s) * TOP10_JITTER',
+        'Math.log10(Math.max(rev, 1)) * 10', '4 + (Number(drop.rate) || 0) * 0.6', 'top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)',
         'cloneCard(it.id, { rank: i + 1, delta: it.delta, evidence: it.evidence })',
         'setTop10Meta(meta, metaText);', 'setTop10Meta(bestMeta, metaText);',
         'else if(goto.hasAttribute("data-goto-best")){ goBest(); }',
@@ -1607,6 +1609,17 @@ def check_site(rep: Report, data: dict):
     ):
         if need not in index_text:
             rep.err(f"top10_vt: required hook missing in index.html: {need}")
+    # v25.4: 인위적 10분 회전·제휴 가산 제거 + 산정 기준 공개 + 화살표 숨김 + 히어로 전체 상품 링크
+    for gone in ("function hashUnit(", "if(hasToss) score += 2;", "hashUnit(l.id + \":\" + s) * TOP10_JITTER",
+                 "if(hpTop10Slot !== top10SlotNow()) renderTop10();", "순위 10분마다 갱신", '<span class="v15-live-dot"'):
+        if gone in index_text:
+            rep.err(f"top10_vt: v25.4 must remove old artificial-rotation hook: {gone}")
+    for need in ('<details class="ranking-method">', '<summary>순위 산정 기준 보기</summary>',
+                 '제휴처 연결 여부는 순위 점수에 반영하지 않습니다.',
+                 'class="v13-browse-link" href="./all/"', '>전체 상품 보러가기 ',
+                 '.v13-top10 .v12-rank-delta { display: none !important; }'):
+        if need not in index_text:
+            rep.err(f"top10_vt: v25.4 refresh hook missing: {need}")
     # v25.2 P0: 화면 전체 opacity 깜빡임(hpFadeIn .55↔1) 완전 제거 — 전수 0건
     if "hp-fade-in" in index_text or "hpFadeIn" in index_text:
         rep.err("v25.2_flash: hp-fade-in / hpFadeIn must be completely removed (opacity flicker)")
@@ -1616,10 +1629,10 @@ def check_site(rep: Report, data: dict):
             rep.err(f"top10_vt: old static TOP 10 hook still present: {gone}")
     if not re.search(r'<h2 id="homeBestTitle">베스트 10 전체 목록</h2>', index_text):
         rep.err("top10_vt: #homeBestTitle must read '베스트 10 전체 목록' (홈 TOP 10 제목과 중복 방지 · v23)")
-    if not re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</p>', index_text):
-        rep.err("top10_vt: #homeBestMeta static fallback must carry live dot + 'M/D HH:M0 기준 · 10분마다 갱신'")
-    if not re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</span>', index_text):
-        rep.err("top10_vt: #v12Top10Meta static fallback must carry live dot + 'M/D HH:M0 기준 · 10분마다 갱신'")
+    for mid, mtxt in (('homeBestMeta', '<p class="sec-sub" id="homeBestMeta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</p>'),
+                      ('v12Top10Meta', '<span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</span>')):
+        if mtxt not in index_text:
+            rep.err(f"top10_vt: #{mid} static fallback must read the v25.4 honest meta text")
 
     # v15 실시간 TOP 10 랭킹 엔진 — Python 동일식 재현(24시간 창): 10개 카테고리 중복 0 · KST 정각 순위 변동 · 할인/리뷰증가 가산 반영
     ad_pool = [p for p in data["products"]
@@ -1655,8 +1668,7 @@ def check_site(rep: Report, data: dict):
         sc = math.log10(max(p["reviews"], 1)) * 10
         if p["id"] in ph_drops:
             sc += 4 + ph_drops[p["id"]] * 0.6
-        if builder.toss_active(p):
-            sc += 2
+        # v25.4: 제휴처 연결 여부(토스)는 순위 점수에 반영하지 않는다(이해상충 방지)
         return sc
 
     def _v15_rank(slot):
@@ -1668,7 +1680,7 @@ def check_site(rep: Report, data: dict):
             if cur is None or b > cur[1] + 1e-9 or (abs(b - cur[1]) <= 1e-9 and (
                     p["reviews"] > cur[2] or (p["reviews"] == cur[2] and p["id"] < cur[0]))):
                 by[c] = (p["id"], b, p["reviews"])
-        rows = [(pid, b + _v15_hash_unit(f"{pid}:{slot}") * 4) for pid, b, _ in by.values()]
+        rows = [(pid, b) for pid, b, _ in by.values()]
         rows.sort(key=lambda x: (-x[1], x[0]))
         return [r[0] for r in rows]
 
@@ -1683,19 +1695,16 @@ def check_site(rep: Report, data: dict):
             rep.err(f"top10_live: slot {off} TOP 10 must cover 10 distinct categories")
         v15_rank_changes += sum(1 for i, pid in enumerate(cur_ids) if pid not in prev_ids or prev_ids.index(pid) != i)
         v15_new_entries += sum(1 for pid in cur_ids if pid not in prev_ids)
-    if v15_rank_changes == 0:
-        rep.err("top10_live: KST 10-min slot rotation produced zero rank changes across 24 hours")
-    if v15_new_entries == 0:
-        rep.err("top10_live: no NEW entries appeared across 24 hours of 10-min rotation")
+    if v15_rank_changes != 0 or v15_new_entries != 0:
+        rep.err("top10_live: v25.4 ranking must not rotate without data changes (TOP10_JITTER=0)")
     if ph_drops and not any(p["id"] in ph_drops for p in ad_pool):
         rep.err("top10_live: price-history drops exist but no ad_pool product received the discount bonus")
     top10_ids = _v15_rank(base_slot)[:10]
-    rep.ok("top10_vt: 베스트 상품 TOP 10 v19 실시간 — 카테고리 대표 10종(리뷰 3,000+ 후보 · 카테고리당 1종) + price-history 실할인·토스 비교 가능 가산 "
-           f"+ KST 10분 슬롯 시드 미세 순환({ph_dates[-1] if ph_dates else 'n/a'} 스냅샷 · 할인 {len(ph_drops)}종 · 토스 {sum(1 for p in ad_pool if builder.toss_active(p))}종) · "
-           f"임의 시각 기준 TOP 10 = {', '.join(top10_ids)} · 24시간 144슬롯 순위 변동 {v15_rank_changes}건/NEW 진입 {v15_new_entries}건 · 10개 카테고리 중복 0 · "
-           "▲/▼/NEW/— 배지 + live dot + 'M/D HH:M0 기준 · 10분마다 갱신' · 60초 인터벌 10분 슬롯 자동 전환 · "
-           "베스트 탭 #bestView 같은 10종 rank/변동 배지 동기화 + shared element view transition "
-           "(hp-shared-img, .26s cubic-bezier(0.22,1,0.36,1), reduced-motion disabled) hooks present · hpFadeIn 0건")
+    rep.ok("top10_vt: 리뷰·가격 데이터 기반 참고 TOP 10 v25.4 — 카테고리 대표 10종(리뷰 3,000+ 후보 · 카테고리당 1종) + price-history 확인된 가격 하락 보조(제휴처 연결 여부 미반영 · 인위적 회전 0) "
+           f"({ph_dates[-1] if ph_dates else 'n/a'} 스냅샷 · 할인 {len(ph_drops)}종) · "
+           f"TOP 10 = {', '.join(top10_ids)} · 48시간 슬롯 변동 {v15_rank_changes}건/NEW {v15_new_entries}건(고정) · 10개 카테고리 중복 0 · "
+           "▲/▼/NEW/— 배지(화살표는 CSS 숨김) + '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영' · "
+           "베스트 탭 #bestView 동기화 + shared element view transition hooks present · hpFadeIn 0건")
 
     # 텔레그램 알림 문구 '가격 할인 알림' 통일 보호 (구 '가격 하락 알림' 재발 방지)
     for need in (
@@ -1902,6 +1911,10 @@ def check_site(rep: Report, data: dict):
                     rep.err(f"JSON-LD #products count mismatch: {len(els)} vs TOP10 {len(top10_expected)}")
                 if f"전체 {len(data['products'])}종" not in str(prod_list.get("name") or ""):
                     rep.err("JSON-LD #products name must carry '전체 N종'")
+                if "리뷰·가격 데이터 기반 참고 TOP 10" not in str(prod_list.get("name") or ""):
+                    rep.err("JSON-LD #products name must read '리뷰·가격 데이터 기반 참고 TOP 10' (v25.4)")
+                if "schema.org/InStock" in index_html:
+                    rep.err("JSON-LD must not assert availability InStock (v25.4)")
                 for i, (el, pid) in enumerate(zip(els, top10_expected), 1):
                     p = by_id_all.get(pid)
                     it = el.get("item") or {}
@@ -1928,8 +1941,8 @@ def check_site(rep: Report, data: dict):
                         break
                     offers = it.get("offers") or {}
                     if offers.get("price") != str(p["price"]) or offers.get("priceCurrency") != "KRW" \
-                            or offers.get("availability") != "https://schema.org/InStock" or offers.get("url") != p["link"]:
-                        rep.err(f"JSON-LD offers mismatch: {pid}")
+                            or "availability" in offers or offers.get("url") != p["link"]:
+                        rep.err(f"JSON-LD offers mismatch (v25.4: availability must not be asserted): {pid}")
                         break
                     if "aggregateRating" in it or "review" in it:
                         rep.err(f"JSON-LD must not invent ratings/reviews: {pid}")
@@ -2092,7 +2105,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v25.2", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v25.4", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2129,7 +2142,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.2 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v25.4 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2432,17 +2445,15 @@ def check_v19(rep: Report, data: dict):
 
     # 3) TOP 10 — 10분 슬롯 갱신 + 산정 기준 재정립 + 리뷰 1위 배지 제거 + 실제 근거 한 줄
     for need in ("const TOP10_SLOT_MIN = 10;",
-                 "const TOP10_JITTER = 4;",
+                 "const TOP10_JITTER = 0;",
                  "Date.UTC(y, mo - 1, d, h, mi) / 600000",
-                 "const t = new Date(slot * 600000);",
-                 "mi = t.getUTCMinutes();",
-                 " 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일\";",
-                 "if(hpTop10Slot !== top10SlotNow()) renderTop10();",
+                 "const bonus = 0;",
+                 "// 제휴처 연결 여부는 순위 점수에 반영하지 않음",
+                 "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일",
                  "function top10Evidence(rev, hasDrop, hasToss){",
                  'if(rev !== null && rev !== undefined) ev.push({ cls: "rev", text: "리뷰 " + commaNum(rev) + "개" });',
                  'if(hasDrop) ev.push({ cls: "deal", text: "할인 확인" });',
                  'if(hasToss) ev.push({ cls: "toss", text: "쿠팡+토스" });',
-                 "if(hasToss) score += 2;",
                  "const hasToss = !!c.querySelector(\"a.store-btn.toss\");",
                  "top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss)",
                  'sp.className = "v12-rank-rev v12-rank-ev is-" + ev.cls;',
@@ -2454,10 +2465,10 @@ def check_v19(rep: Report, data: dict):
         rep.err("v19_top10: old '매시간 갱신' label must be removed (now '10분마다 갱신')")
     if "리뷰 1위" in idx or "가장 저렴" in idx or "applyCategoryAwards" in idx:
         rep.err("v19_top10: misleading '리뷰 1위'/'가장 저렴' award badges must be removed")
-    if re.search(r'<p class="sec-sub" id="homeBestMeta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</p>', idx) is None:
-        rep.err("v19_top10: #homeBestMeta static fallback must read 'M/D HH:M0 기준 · 10분마다 갱신'")
-    if re.search(r'<span class="v12-sec-meta" id="v12Top10Meta"><span class="v15-live-dot" aria-hidden="true"></span>\d{1,2}/\d{1,2} \d{2}:(?:00|10|20|30|40|50) 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일</span>', idx) is None:
-        rep.err("v19_top10: #v12Top10Meta static fallback must read 'M/D HH:M0 기준 · 10분마다 갱신'")
+    if '<p class="sec-sub" id="homeBestMeta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</p>' not in idx:
+        rep.err("v19_top10: #homeBestMeta static fallback must carry the v25.4 honest meta text")
+    if '<span class="v12-sec-meta" id="v12Top10Meta">상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일</span>' not in idx:
+        rep.err("v19_top10: #v12Top10Meta static fallback must carry the v25.4 honest meta text")
 
     # 4) Python 동일식 재현 — 10분 슬롯 144개 창: 10개 분야 다양성 · 미세 회전 · 극단적 역전 0
     ad_pool = [p for p in data["products"]
@@ -2490,8 +2501,7 @@ def check_v19(rep: Report, data: dict):
         sc = math.log10(max(p["reviews"], 1)) * 10
         if p["id"] in ph_drops:
             sc += 4 + ph_drops[p["id"]] * 0.6
-        if builder.toss_active(p):
-            sc += 2
+        # v25.4: 제휴처 연결 여부(토스)는 순위 점수에 반영하지 않는다
         return sc
 
     def _v19_rank(slot_):
@@ -2503,7 +2513,7 @@ def check_v19(rep: Report, data: dict):
             if cur is None or b > cur[1] + 1e-9 or (abs(b - cur[1]) <= 1e-9 and (
                     p["reviews"] > cur[2] or (p["reviews"] == cur[2] and p["id"] < cur[0]))):
                 by[c] = (p["id"], b, p["reviews"])
-        rows = [(pid, b + _v19_hash_unit(f"{pid}:{slot_}") * 4) for pid, b, _ in by.values()]
+        rows = [(pid, b) for pid, b, _ in by.values()]
         rows.sort(key=lambda x: (-x[1], x[0]))
         return [r[0] for r in rows]
 
@@ -2522,18 +2532,16 @@ def check_v19(rep: Report, data: dict):
             rep.err(f"v19_top10: slot {off} 1위 must be a verified top-review product (극단적 역전 방지)")
         changes += sum(1 for i, pid in enumerate(cur_ids) if pid not in prev_ids or prev_ids.index(pid) != i)
         news += sum(1 for pid in cur_ids if pid not in prev_ids)
-    if changes == 0:
-        rep.err("v19_top10: 10-min slot micro rotation produced zero rank changes across 24 hours")
-    if news == 0:
-        rep.err("v19_top10: no NEW entries appeared across 24 hours of 10-min rotation")
-    if len(seen_members) > 13:
-        rep.err(f"v19_top10: rotation must stay within verified top categories (saw {len(seen_members)} distinct members)")
+    if changes != 0 or news != 0:
+        rep.err("v19_top10: v25.4 must not rotate TOP 10 by time slots (TOP10_JITTER=0)")
+    if len(seen_members) != 10:
+        rep.err(f"v19_top10: fixed TOP 10 must stay at 10 verified category representatives (saw {len(seen_members)})")
 
-    rep.ok(f"v19 (Wave3-E+4-F): products={products_n} + info={info_n} = total {products_n + info_n} · categories 18 (쇼핑 17 + info) · "
+    rep.ok(f"v19 (Wave3-E+4-F · v25.4 갱신): products={products_n} + info={info_n} = total {products_n + info_n} · categories 18 (쇼핑 17 + info) · "
            "신규 5개 카테고리(appliance 12 · beauty 11 · pet 12 · stationery 9 · sports 11 = 55종) + "
-           "TOP 10 재정립(리뷰 3,000+ 카테고리 대표 10종 · log10 리뷰 + 실할인 + 토스 가산 + 10분 슬롯 미세 회전 jitter 4 · "
-           "24시간 144슬롯 변동 %d건/NEW %d건/노출 후보 %d종 · 10개 분야 중복 0) + "
-           "'M/D HH:M0 기준 · 10분마다 갱신' · 60초 인터벌 10분 슬롯 자동 전환 · "
+           "TOP 10 참고 랭킹(리뷰 3,000+ 카테고리 대표 10종 · log10 리뷰 + 확인된 가격 하락 보조 · 제휴 가산 0 · 인위적 회전 jitter 0 · "
+           "48시간 288슬롯 변동 %d건/NEW %d건 · 고정 후보 %d종 · 10개 분야 중복 0) + "
+           "'상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일' · "
            "'리뷰 1위'/'가장 저렴' 배지 제거 + 실제 근거 한 줄(리뷰 N개 · 할인 확인 · 쿠팡+토스)" % (changes, news, len(seen_members)))
 
 
@@ -2882,8 +2890,10 @@ def check_v23(rep: Report, data: dict):
         rep.err("v23_qa: shelf guide summary duplicate phrase must be cleaned")
     if '<h2 id="homeBestTitle">베스트 상품 TOP 10</h2>' in idx:
         rep.err("v23_qa: duplicate '베스트 상품 TOP 10' header must be renamed in #bestView")
-    if "순위 10분마다 갱신 · 가격은 카드 기준일" not in idx:
-        rep.err("v23_qa: TOP10 meta must clarify '순위 10분마다 갱신 · 가격은 카드 기준일'")
+    if "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일" not in idx:
+        rep.err("v23_qa: TOP10 meta must clarify '상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일'")
+    if "순위 10분마다 갱신" in idx:
+        rep.err("v23_qa: old artificial 10-minute rotation copy must be removed (v25.4)")
     if "이런 분께 딱!" not in idx:
         rep.err("v25_qa: hero pros must read '이런 분께 딱!'")
 
@@ -3155,7 +3165,7 @@ def check_v25(rep: Report, data: dict):
                  'id="seasonBadge"', '크리스마스 에디션', 'data-season'):
         if need not in html and need not in css:
             rep.err(f"v25_theme: missing palette/season hook: {need}")
-    for need in ('function kstSeason(){', 'm === 12 && d >= 20 && d <= 26', '"xmas"', '"seollal"', '"spring"', '"summer"', '"autumn"',
+    for need in ('function kstSeason(){', 'm === 12 && d >= 20 && d <= 25', '"xmas"', '"seollal"', '"spring"', '"summer"', '"autumn"',
                  'const BG_KEY = "hp_bg_theme";', 'const ACCENT_KEY = "hp_accent";',
                  'data-bg-set', 'data-accent-set', 'hp_bg_prev'):
         if need not in js:
@@ -3263,7 +3273,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v25.2", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v25.4", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:

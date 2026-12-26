@@ -150,11 +150,11 @@
   const COMPARE_EXAMPLE_IDS = ["mc607b", "wl05"];
   const INFO_IDS = ["info-heating", "info-standby", "info-export", "info-tax"];
 
-  /* ---------- v19: 베스트 상품 TOP 10 — 실데이터(products + price-history) + KST 10분 슬롯 기반 실시간 랭킹 엔진 ---------- */
+  /* ---------- v25.4: 베스트 상품 TOP 10 — 실데이터(리뷰 규모·확인된 가격 변동) 기반 참고 랭킹 엔진 (인위적 시간 회전 없음) ---------- */
   const TOP10_MIN_REVIEWS = 3000;   // 후보 풀: products.json 실수치(data-reviews) 3,000+ 검증 상품 (가짜 수치 없음)
   const TOP10_COUNT = 10;           // 카테고리당 최대 1종 → 서로 다른 10개 분야 대표
-  const TOP10_SLOT_MIN = 10;        // v19: KST 10분 단위 슬롯(HH:00·10·20·30·40·50)마다 갱신
-  const TOP10_JITTER = 4;           // v19: 10분 슬롯 미세 회전 폭(점) — 4점≈리뷰 2.5배 차이 이내에서만 흔들려 극단적 역전 방지
+  const TOP10_SLOT_MIN = 10;        // v19: KST 10분 단위 슬롯(이전 슬롯 대비 내부 계산용 · v25.4 화면 갱신에는 사용 안 함)
+  const TOP10_JITTER = 0;           // v25.4: 실제 데이터가 바뀔 때만 순위가 달라지도록 인위적 회전 제거
   let hpTop10Ids = [];
   let hpTop10Slot = null;
   let dealDrops = new Map();        // id → { was, now, diff, rate, reviews } (price-history 최신 vs 직전 스냅샷 실수치)
@@ -162,13 +162,6 @@
 
   function commaNum(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
   function wonComma(n){ return commaNum(n) + "원"; }
-  function hashUnit(str){
-    let h = 2166136261;
-    const s = String(str);
-    for(let i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
-    h ^= h >>> 13; h = Math.imul(h, 0x5bd1e995); h ^= h >>> 15;
-    return (h >>> 0) / 4294967295;
-  }
   function kstNow(){
     const now = new Date();
     let y, mo, d, h, mi;
@@ -187,7 +180,7 @@
     let score = Math.log10(Math.max(rev, 1)) * 10;              // ① 실측 리뷰 규모 점수 (3,000건 ≈ 34.8 ~ 170만 건 ≈ 62.3)
     const drop = dealDrops.get(id);
     if(drop) score += 4 + (Number(drop.rate) || 0) * 0.6;        // ② price-history 실제 하락 확인분(할인율 %) 가산
-    if(hasToss) score += 2;                                      // ③ 토스 비교 가능(쿠팡+토스) 가산
+    // 제휴처 연결 여부는 순위 점수에 반영하지 않음: 추천 순위의 이해상충 방지
     return score;
   }
   /* v19: 카드에 표시할 실제 근거 한 줄 — 리뷰 N개 · 할인 확인(실제 하락) · 쿠팡+토스(토스 비교 가능) */
@@ -215,7 +208,7 @@
       }
     });
     const ranked = Array.from(byCat.values()).map(l => {
-      const bonus = hashUnit(l.id + ":" + s) * TOP10_JITTER;     // ④ KST 10분 슬롯 시드 미세 순환 (극단적 역전 방지)
+      const bonus = 0;                                               // 인위적인 순위 회전 없음
       return { id: l.id, cat: l.cat, reviews: l.reviews, base: l.base, score: l.base + bonus,
                evidence: top10Evidence(l.reviews, !!dealDrops.get(l.id), l.toss) };
     });
@@ -240,18 +233,11 @@
     return top10BoardAt(slot).map(it => it.id);
   }
   function top10MetaAt(slot){
-    let mo, d, h, mi;
-    if(typeof slot === "number"){
-      const t = new Date(slot * 600000);
-      mo = t.getUTCMonth() + 1; d = t.getUTCDate(); h = t.getUTCHours(); mi = t.getUTCMinutes();
-    } else {
-      const k = kstNow(); mo = k.mo; d = k.d; h = k.h; mi = Math.floor(k.mi / TOP10_SLOT_MIN) * TOP10_SLOT_MIN;
-    }
-    return mo + "/" + d + " " + String(h).padStart(2, "0") + ":" + String(mi).padStart(2, "0") + " 기준 · 순위 10분마다 갱신 · 가격은 카드 기준일";
+    return "상품 데이터 기준 · 리뷰 규모와 확인된 가격 변동 반영 · 가격은 카드 기준일";
   }
   function setTop10Meta(el, text){
     if(!el) return;
-    el.innerHTML = '<span class="v15-live-dot" aria-hidden="true"></span>' + esc(text);
+    el.textContent = text;
   }
   function renderTop10(slot){
     const s = (typeof slot === "number") ? slot : top10SlotNow();
@@ -282,7 +268,7 @@
         a.dataset.topId = id;
         if(detail){ a.setAttribute("href", detail.getAttribute("href")); }
         else { a.setAttribute("href", "#"); a.dataset.open = id; a.setAttribute("role", "button"); }
-        a.setAttribute("aria-label", "베스트 " + (i + 1) + "위 " + title + " · " + (priceEl ? priceEl.textContent.trim() : "") + " · 직전 10분 대비 " + it.delta.aria);
+        a.setAttribute("aria-label", "리뷰·가격 데이터 기반 참고 " + (i + 1) + "위 " + title + " · " + (priceEl ? priceEl.textContent.trim() : ""));
         const no = document.createElement("span");
         no.className = "v12-rank-no";
         no.textContent = String(i + 1);
@@ -303,7 +289,7 @@
         const delta = document.createElement("span");
         delta.className = "v12-rank-delta " + it.delta.cls;
         delta.textContent = it.delta.text;
-        delta.setAttribute("aria-label", "직전 10분 대비 " + it.delta.aria);
+        delta.setAttribute("aria-label", it.delta.aria);
         topRow.appendChild(name); topRow.appendChild(delta);
         const metaRow = document.createElement("span");
         metaRow.className = "v12-rank-meta";
@@ -363,7 +349,7 @@
         const d = document.createElement("span");
         d.className = "p-pill q-rank-delta " + opts.delta.cls;
         d.textContent = opts.delta.text;
-        d.setAttribute("aria-label", "직전 10분 대비 " + opts.delta.aria);
+        d.setAttribute("aria-label", opts.delta.aria);
         boxes.appendChild(d);
       }
     }
@@ -2854,7 +2840,7 @@
   const SEASON_AC = { xmas: "xmas", seollal: "seollal", spring: "spring", summer: "summer", autumn: "autumn", base: "black" };
   function kstSeason(){
     const k = new Date(Date.now() + 9 * 3600 * 1000), m = k.getUTCMonth() + 1, d = k.getUTCDate();
-    if(m === 12 && d >= 20 && d <= 26) return "xmas";
+    if(m === 12 && d >= 20 && d <= 25) return "xmas";
     if((m === 1 && d >= 20) || (m === 2 && d <= 10)) return "seollal";
     if(m >= 3 && m <= 5) return "spring";
     if(m >= 6 && m <= 8) return "summer";
@@ -3794,7 +3780,7 @@
     const tc = $("#v12Chips");
     const th = getKstHour();
     if(tc && tc.getAttribute("data-time-hour") !== String(th)) renderTimeChips(th);
-    if(hpTop10Slot !== top10SlotNow()) renderTop10();
+    // 순위는 임의의 시간 경과만으로 다시 섞지 않음. 실제 데이터 재로딩 시 갱신.
   }, 60000);
   const catNavEl = $(".cat-nav");
   if(catNavEl) catNavEl.scrollLeft = 0;
