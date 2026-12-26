@@ -5929,10 +5929,62 @@
             + '<div class="drops-kpi"><span class="dk-k">최대 인하액</span><b class="dk-v is-accent">-' + wonComma(maxDiff) + '</b></div>';
         }
       }
+      function fmtMd(d){
+        const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || ""));
+        return m ? (Number(m[2]) + "/" + Number(m[3])) : String(d || "");
+      }
+      let liveBusy = false;
+      function syncLiveDrops(){
+        if(liveBusy) return;
+        liveBusy = true;
+        fetch("data/price-history.json?_=" + Math.floor(Date.now() / 60000), { cache: "no-store" })
+          .then(r => r.ok ? r.json() : null)
+          .then(ph => {
+            if(!ph || !ph.history || typeof ph.history !== "object") return;
+            const dates = Object.keys(ph.history).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d) && ph.history[d] && Object.keys(ph.history[d]).length > 0).sort();
+            if(dates.length < 2) return;
+            const curD = dates[dates.length - 1], prevD = dates[dates.length - 2];
+            const prevMd = fmtMd(prevD), curMd = fmtMd(curD);
+            if(dropData && dropData.cur === curMd && dropData.prev === prevMd) return;
+            const curMap = ph.history[curD] || {}, prevMap = ph.history[prevD] || {};
+            const metaById = {};
+            if(dropData && Array.isArray(dropData.items)){
+              dropData.items.forEach(r => { if(r && r[0]) metaById[r[0]] = r; });
+            }
+            const nextRows = [];
+            Object.keys(curMap).forEach(pid => {
+              const cw = curMap[pid], pw = prevMap[pid];
+              const now = typeof cw === "object" && cw ? Number(cw.price) : Number(cw);
+              const was = typeof pw === "object" && pw ? Number(pw.price) : Number(pw);
+              if(!(was > now && now > 0)) return;
+              const known = metaById[pid];
+              const card = cardById.get(pid);
+              const code = known ? known[1] : (card ? (card.getAttribute("data-code") || "") : "");
+              const cat = known ? known[2] : (card ? (card.getAttribute("data-cat") || "") : "");
+              const name = known ? known[3] : (card ? ((card.querySelector(".p-name") || {}).textContent || pid) : pid);
+              const img = known ? known[4] : (card && card.querySelector("img") ? (card.querySelector("img").getAttribute("src") || "") : "");
+              nextRows.push([pid, code, cat, name.trim(), img, was, now]);
+            });
+            if(!nextRows.length) return;
+            nextRows.sort((a, b) => ((b[5] - b[6]) / b[5]) - ((a[5] - a[6]) / a[5]));
+            dropData = { prev: prevMd, cur: curMd, total: nextRows.length, items: nextRows };
+            const sub = $(".drops-sub", sheet);
+            if(sub) sub.innerHTML = '<b>' + esc(prevMd) + ' → ' + esc(curMd) + ' 비교</b> · 실제 인하 확인 <b>' + nextRows.length + '종</b>';
+            const cta = $(".hpd-cta", bar);
+            if(cta) cta.innerHTML = '전체 ' + nextRows.length + '건 <span aria-hidden="true">→</span>';
+            buildDropRows();
+            sortDropRows("pct");
+            list.setAttribute("data-count", String(list.children.length));
+          })
+          .catch(() => {})
+          .finally(() => { liveBusy = false; });
+      }
       $$("[data-drop-sort]", sheet).forEach(b => b.addEventListener("click", () => sortDropRows(b.getAttribute("data-drop-sort"))));
       buildDropRows();
       sortDropRows("pct");
       list.setAttribute("data-count", String(list.children.length));
+      syncLiveDrops();
+      document.addEventListener("visibilitychange", () => { if(!document.hidden) syncLiveDrops(); });
     }
   })();
 
