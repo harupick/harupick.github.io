@@ -6010,3 +6010,114 @@ html[data-theme="dark"] .hqz-share{color:#0E0E10}
 html.font-lg .hqz-q,html.font-lg .hqz-res,html.font-lg .hqz-streak,html.font-lg .hqz-share{font-size:14px}
 html.font-lg .hqz-opt{font-size:16px}
 @media (max-width:380px){.hqz{padding:6px 7px;gap:5px 6px}.hqz-opt{min-width:44px;padding:0 10px}}
+
+/* ==========================================================================
+   v26.8 — 실측 하락 공지배너(#hpDropBar) + 전체 목록 시트(#dropSheet)
+   · 홈 첫 화면 최상단 1줄 초슬림 공지 — data/price-history.json 의 직전 관측일 → 최신 관측일
+     스냅샷에서 실제로 내려간 상품만 build.py 가 생성 (0건이면 미렌더 · 가짜 % 0)
+   · 배너 클릭 → 실측 하락 품목 전체 시트(하락률순/하락금액순) → 행 클릭 시 openDetail(id)
+   · 라이트·다크·14테마: 테마 변수만 사용 · CLS 0(고정 높이) · prefers-reduced-motion 존중
+   ========================================================================== */
+.hp-dropbar{position:relative;display:flex;align-items:center;gap:4px;width:100%;max-width:1160px;margin:0 auto;padding:0 0 0 4px;min-height:46px;background:var(--surface);border:1px solid var(--line-strong);border-radius:12px;box-shadow:0 1px 2px rgba(20,20,20,.04);color:var(--ink);overflow:hidden}
+.hpd-badge{flex:0 0 auto;display:inline-flex;align-items:center;height:24px;padding:0 5px;border-radius:6px;background:var(--green-soft);color:var(--green);font-size:12.5px;font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.hpd-track{position:relative;flex:1 1 auto;min-width:0;height:44px}
+.hpd-slide{position:absolute;inset:0;display:flex;align-items:center;gap:4px;width:100%;margin:0;padding:0;border:0;border-radius:8px;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .34s ease,transform .34s ease,visibility 0s linear .34s;-webkit-tap-highlight-color:transparent}
+.hpd-slide.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .34s ease,transform .34s ease,visibility 0s}
+.hpd-slide:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:1px}
+.hpd-code{flex:0 0 auto;font-size:12.5px;font-weight:800;letter-spacing:0;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hpd-name{flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hpd-prices{flex:0 0 auto;display:none;align-items:center;gap:5px;font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hpd-prices s{color:var(--sub);font-weight:600;text-decoration:line-through;text-decoration-thickness:1px}
+.hpd-prices i{font-style:normal;color:var(--sub)}
+.hpd-prices b{color:var(--ink);font-weight:800}
+.hpd-pct{flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;height:24px;padding:0 5px;border-radius:999px;background:var(--green-soft);color:var(--green);font-size:12.5px;font-weight:800;letter-spacing:-.01em;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hpd-pct::before{content:"";display:block;width:0;height:0;border-left:3.5px solid transparent;border-right:3.5px solid transparent;border-top:5px solid currentColor}
+.hpd-cta{flex:0 0 auto;display:inline-flex;align-items:center;gap:3px;min-height:44px;margin:0;padding:0 2px;border:0;border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hpd-cta span{display:inline-block;transition:transform .18s}
+.hpd-cta:hover span{transform:translateX(2px)}
+.hpd-cta:hover{text-decoration:underline;text-underline-offset:3px}
+.hpd-cta:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:1px}
+.hpd-pause{flex:0 0 auto;display:grid;place-items:center;width:26px;height:44px;margin:0;padding:0;border:0;border-radius:8px;background:transparent;color:var(--sub);cursor:pointer}
+.hpd-pause:hover{background:var(--canvas);color:var(--ink)}
+.hpd-pause:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:1px}
+.hpd-pico{display:block}
+.hpd-prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:transparent;pointer-events:none}
+.hpd-prog-fill{display:block;height:100%;background:var(--green);transform-origin:left center;transform:scaleX(0);opacity:0}
+.hpd-prog.is-run .hpd-prog-fill{opacity:1;animation:hpdProgress linear forwards}
+.hpd-prog.is-paused .hpd-prog-fill{animation-play-state:paused}
+@keyframes hpdProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+html[data-theme="dark"] .hp-dropbar{background:var(--surface);border-color:var(--line-strong);box-shadow:none}
+@media (min-width:760px){
+  .hp-dropbar{gap:8px;padding:0 4px 0 12px;min-height:44px}
+  .hpd-track{height:42px}
+  .hpd-slide{gap:8px}
+  .hpd-prices{display:inline-flex}
+  .hpd-cta{min-height:28px;height:28px;gap:4px;padding:0 11px;border-radius:999px;background:var(--ink);color:var(--surface)}
+  .hpd-cta:hover{text-decoration:none;opacity:.9}
+  .hpd-pause{width:30px}
+}
+html.font-lg .hp-dropbar{min-height:52px}
+html.font-lg .hpd-track{height:50px}
+html.font-lg .hpd-name,html.font-lg .hpd-badge,html.font-lg .hpd-code,html.font-lg .hpd-pct,html.font-lg .hpd-cta,html.font-lg .hpd-prices{font-size:14px}
+html.font-xl .hp-dropbar{min-height:56px}
+html.font-xl .hpd-track{height:54px}
+html.font-xl .hpd-name,html.font-xl .hpd-badge,html.font-xl .hpd-code,html.font-xl .hpd-pct,html.font-xl .hpd-cta,html.font-xl .hpd-prices{font-size:15px}
+@media (prefers-reduced-motion: reduce){
+  .hpd-slide{transition:none;transform:none}
+  .hpd-cta span,.hpd-go{transition:none}
+  .hpd-prog-fill{animation:none !important;opacity:0 !important}
+}
+
+/* ---- 실측 하락 품목 전체 시트 (#dropSheet) ---- */
+.drops-sheet{max-width:640px;padding:0;display:flex;flex-direction:column;max-height:92vh;overflow:hidden}
+.drops-head{position:relative;flex:0 0 auto;padding:18px 66px 12px 22px;border-bottom:1px solid var(--line);background:var(--surface)}
+.drops-kicker{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--green)}
+.drops-title{margin:2px 0 0;font-size:22px;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
+.drops-sub{margin:5px 0 0;font-size:12.5px;line-height:1.55;color:var(--sub)}
+.drops-sub b{color:var(--ink);font-weight:800}
+.drops-sort{flex:0 0 auto;display:flex;gap:6px;padding:10px 22px 4px;background:var(--surface)}
+.drops-chip{flex:1 1 0;min-height:44px;padding:0 8px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--sub);font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.drops-chip:hover{border-color:var(--ink);color:var(--ink)}
+.drops-chip.is-on{border-color:var(--ink);background:var(--ink);color:var(--surface)}
+.drops-chip:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:2px}
+.drops-list{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:6px;padding:8px 14px 6px}
+.drops-row{display:flex;align-items:center;gap:10px;width:100%;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.drops-row:hover{border-color:var(--ink);background:var(--surface-soft)}
+.drops-row:focus-visible{outline:2px solid var(--accent-solid,var(--ink));outline-offset:2px}
+.drops-row.is-loading{opacity:.55;pointer-events:none}
+.drops-rank{flex:0 0 auto;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--surface);font-size:12.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.drops-thumb{flex:0 0 auto;width:56px;height:56px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--canvas)}
+.drops-thumb img{display:block;width:100%;height:100%;object-fit:contain}
+.drops-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.drops-name{font-size:13px;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.drops-code{color:var(--accent-ink);font-weight:800;font-variant-numeric:tabular-nums}
+.drops-prices{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12.5px;font-variant-numeric:tabular-nums}
+.drops-prices s{color:var(--sub);font-weight:600;text-decoration:line-through;text-decoration-thickness:1px}
+.drops-prices b{color:var(--ink);font-weight:800;font-size:13.5px}
+.drops-arr{color:var(--sub)}
+.drops-badge{align-self:flex-start;display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:6px;background:var(--green-soft);color:var(--green);font-size:12.5px;font-weight:800;letter-spacing:-.01em;line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}
+.drops-go{flex:0 0 auto;display:grid;place-items:center;width:18px;color:var(--sub)}
+.drops-note{flex:0 0 auto;margin:0;padding:6px 22px 0;font-size:12.5px;line-height:1.5;color:var(--sub)}
+.drops-sheet .modal-foot{flex:0 0 auto;margin:0;padding:10px 22px calc(12px + env(safe-area-inset-bottom))}
+@media (max-width:420px){
+  .drops-head{padding:16px 58px 11px 14px}
+  .drops-title{font-size:20px}
+  .drops-sort{padding-left:14px;padding-right:14px}
+  .drops-list{padding-left:10px;padding-right:10px}
+  .drops-note{padding-left:14px;padding-right:14px}
+  .drops-sheet .modal-foot{padding-left:14px;padding-right:14px}
+  .drops-row{gap:8px;padding:7px}
+  .drops-rank{width:20px;height:20px}
+  .drops-thumb{width:50px;height:50px}
+}
+html.font-lg .drops-title{font-size:25px}
+html.font-lg .drops-name{font-size:15px}
+html.font-lg .drops-prices{font-size:14px}
+html.font-lg .drops-prices b{font-size:15px}
+html.font-lg .drops-badge,html.font-lg .drops-sub,html.font-lg .drops-note,html.font-lg .drops-chip,html.font-lg .drops-kicker{font-size:14px}
+html.font-lg .drops-chip{min-height:50px}
+html.font-xl .drops-title{font-size:27px}
+html.font-xl .drops-name{font-size:16.5px}
+html.font-xl .drops-prices{font-size:15px}
+html.font-xl .drops-prices b{font-size:16.5px}
+html.font-xl .drops-badge,html.font-xl .drops-sub,html.font-xl .drops-note,html.font-xl .drops-chip,html.font-xl .drops-kicker{font-size:14.5px}

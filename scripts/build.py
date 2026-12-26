@@ -410,6 +410,167 @@ def price_trends(hist: dict) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# v26.8: 실측 하락 공지배너(#hpDropBar) + 전체 목록 시트(#dropSheet)
+#   data/price-history.json 의 직전 관측 스냅샷 → 최신 관측 스냅샷에서 가격이
+#   내려간 '광고' 상품만 계산한다. 가짜 % 0 · 하락 0건이면 배너·시트를 렌더하지 않는다.
+# ---------------------------------------------------------------------------
+DROP_BAR_MAX = 5      # 상단 1줄 배너 슬라이드 = 하락률 상위 N건
+DROP_SHEET_MAX = 40   # 전체 목록 시트 상한(현재 데이터 ~10건)
+DROP_CODE_RE = re.compile(
+    r"^(?:[A-Z]{1,6}-[A-Z0-9\-]*\d[A-Z0-9\-]*|[A-Z]{1,6}\d{2,}[A-Z0-9]*|[A-Z]{1,4}\d{1,4})$")
+DROP_UNIT_RE = re.compile(
+    r"^\d+(?:[.,]\d+)?(?:W|GB|TB|MB|mAh|L|ml|mL|kg|g|mm|cm|m|개|매|입|겹|팩|롤|병|캔|회|P|p|매입|구)$")
+
+
+def drop_pct_text(pct: float) -> str:
+    """8.54 → '8.5' · 2.00 → '2' (카드 배지와 같은 소수 1자리 반올림)."""
+    s = f"{pct:.1f}"
+    return s[:-2] if s.endswith(".0") else s
+
+
+def drop_short_name(p: dict, max_len: int = 20) -> str:
+    """배너용 짧은 상품명 — 쉼표 뒤 옵션·+ 구성품·모델코드·단위를 덜어내고 단어 경계로 자른다."""
+    name = (p.get("name") or "").strip()
+    brand = (p.get("brand") or "").strip()
+    s = name.split(",")[0]
+    s = re.split(r"\s+[+＋]\s+", s)[0]
+    s = re.sub(r"\([^)]*\)", " ", s)
+    toks = [t for t in s.split() if not (DROP_CODE_RE.match(t) or DROP_UNIT_RE.match(t))]
+    s = re.sub(r"\s+", " ", " ".join(toks)).strip()
+    if brand and s and not s.startswith(brand):
+        s = f"{brand} {s}".strip()
+    if len(s) > max_len:
+        cut = s[: max_len - 1]
+        if " " in cut:
+            head = cut.rsplit(" ", 1)[0].strip()
+            if len(head) >= 8:
+                cut = head
+        s = cut.rstrip(" ·,+") + "…"
+    return s or name[:max_len]
+
+
+def drop_movers(data: dict, root: Path, hist: dict) -> dict:
+    """직전 관측일 → 최신 관측일 스냅샷에서 가격이 내려간 광고 상품 목록(하락률 내림차순)."""
+    out = {"prevDate": "", "date": "", "items": [], "total": 0, "rawTotal": 0}
+    dates = sorted(d for d in (hist.get("dates") or []) if isinstance(d, str))
+    if len(dates) < 2:
+        return out
+    cur_date, prev_date = dates[-1], dates[-2]
+    history = hist.get("history") or {}
+    cur = history.get(cur_date) or {}
+    prev = history.get(prev_date) or {}
+    by_id = {p["id"]: p for p in data["products"]}
+    items: list[dict] = []
+    for pid in sorted(cur.keys()):
+        p = by_id.get(pid)
+        if not p or p.get("kind") != "ad":
+            continue
+        rec_c = cur.get(pid) if isinstance(cur.get(pid), dict) else {}
+        rec_p = prev.get(pid) if isinstance(prev.get(pid), dict) else {}
+        now_raw, was_raw = rec_c.get("price"), rec_p.get("price")
+        if isinstance(now_raw, bool) or isinstance(was_raw, bool):
+            continue
+        if not isinstance(now_raw, (int, float)) or not isinstance(was_raw, (int, float)):
+            continue
+        now, was = int(round(now_raw)), int(round(was_raw))
+        if was <= 0 or now <= 0 or now >= was:
+            continue
+        diff = was - now
+        pct = diff / was * 100
+        detail = f"/p/{pid}.html" if (p.get("detailPage") and (root / "p" / f"{pid}.html").is_file()) else ""
+        items.append({
+            "id": pid,
+            "code": str(p.get("code") or ""),
+            "cat": p.get("cat") or "",
+            "name": p.get("name") or "",
+            "short": drop_short_name(p),
+            "img": p.get("img") or "",
+            "was": was,
+            "now": now,
+            "diff": diff,
+            "pct": pct,
+            "pctText": drop_pct_text(pct),
+            "reviews": p.get("reviews") if isinstance(p.get("reviews"), int) else 0,
+            "detail": detail,
+        })
+    items.sort(key=lambda it: (-it["pct"], -it["reviews"], -it["diff"], it["id"]))
+    out["prevDate"], out["date"] = prev_date, cur_date
+    out["rawTotal"] = len(items)
+    out["items"] = items[:DROP_SHEET_MAX]
+    out["total"] = len(out["items"])
+    return out
+
+
+def render_drop_banner(data: dict, root: Path, hist: dict) -> str:
+    """v26.8 상단 1줄 공지배너 — 하락률 상위 DROP_BAR_MAX건을 정적 슬라이드로(CLS 0 · JS 없이도 첫 장 노출).
+    · 배지('실측 하락')·CTA('전체 N건 →')는 슬라이드 밖 공통 요소 · 슬라이드 버튼 텍스트 자체가 접근성 이름
+    · index.html 250KB 예산: 인라인 SVG·중복 문구를 최소화한다."""
+    mv = drop_movers(data, root, hist)
+    items, total = mv["items"], mv["total"]
+    if not items:
+        return ""
+    prev_md, cur_md = md_of(mv["prevDate"]), md_of(mv["date"])
+    slides = []
+    for i, it in enumerate(items[:DROP_BAR_MAX]):
+        slides.append(
+            f'<button class="hpd-slide{" is-on" if i == 0 else ""}" type="button" data-drop-sheet>'
+            f'<span class="hpd-code">#{esc_text(it["code"])}</span>'
+            f'<span class="hpd-name">{esc_text(it["short"])}</span>'
+            f'<span class="hpd-prices"><s>{it["was"]:,}원</s><i>→</i><b>{it["now"]:,}원</b></span>'
+            f'<span class="hpd-pct">{it["pctText"]}%</span>'
+            f'</button>'
+        )
+    return (
+        f'<section class="hp-dropbar" id="hpDropBar" aria-label="실측 하락 공지 · {prev_md} → {cur_md} 관측가 기준 {total}건">\n'
+        '  <span class="hpd-badge">실측 하락</span>\n'
+        '  <div class="hpd-track" id="hpdTrack">\n'
+        + "".join(f"    {s}\n" for s in slides)
+        + '  </div>\n'
+        f'  <button class="hpd-cta" type="button" data-drop-sheet>전체 {total}건 <span aria-hidden="true">→</span></button>\n'
+        '  <button class="hpd-pause" id="hpdPause" type="button" aria-label="자동 넘김 일시정지" aria-pressed="false">'
+        '<svg class="hpd-pico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">'
+        '<path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></button>\n'
+        '  <span class="hpd-prog" id="hpdProg" aria-hidden="true"><i class="hpd-prog-fill" id="hpdProgFill"></i></span>\n'
+        '</section>'
+    )
+
+
+def render_drop_sheet(data: dict, root: Path, hist: dict) -> str:
+    """v26.8 '실측 하락 품목' 전체 목록 시트 껍데기 + 행 데이터 JSON(#hpDropData).
+    · 행 HTML 은 app.js 가 #hpDropData 로 만들어 하락률순/하락금액순 재정렬한다(HTML 11KB → JSON 2KB)."""
+    mv = drop_movers(data, root, hist)
+    items, total = mv["items"], mv["total"]
+    if not items:
+        return ""
+    prev_md, cur_md = md_of(mv["prevDate"]), md_of(mv["date"])
+    rows = [[it["id"], it["code"], it["cat"], it["name"], it["img"], it["was"], it["now"]] for it in items]
+    blob = json.dumps({"prev": prev_md, "cur": cur_md, "total": total, "items": rows},
+                      ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    return (
+        f'<script type="application/json" id="hpDropData">{blob}</script>\n'
+        '<div class="modal" id="dropSheet" aria-hidden="true">\n'
+        '  <div class="modal-backdrop" data-close></div>\n'
+        '  <div class="sheet drops-sheet" role="dialog" aria-modal="true" aria-labelledby="dropsTitle">\n'
+        '    <header class="drops-head">\n'
+        '      <span class="drops-kicker">가격 기록 · 실측</span>\n'
+        '      <h2 class="drops-title" id="dropsTitle">실측 하락 품목</h2>\n'
+        f'      <p class="drops-sub"><b>{prev_md} → {cur_md} 기준</b> · 실제로 내려간 <b>{total}종</b></p>\n'
+        '      <button class="modal-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>\n'
+        '    </header>\n'
+        '    <div class="drops-sort" role="group" aria-label="정렬 기준">\n'
+        '      <button class="drops-chip is-on" type="button" data-drop-sort="pct" aria-pressed="true">하락률순 (%)</button>\n'
+        '      <button class="drops-chip" type="button" data-drop-sort="diff" aria-pressed="false">하락금액순 (원)</button>\n'
+        '    </div>\n'
+        '    <div class="drops-list" id="dropsList" aria-label="실측 하락 품목 목록"></div>\n'
+        f'    <p class="drops-note">가격은 하루픽 가격 기록(price-history.json) {prev_md}·{cur_md} 관측값 기준이라 지금 가격과 다를 수 있어요.</p>\n'
+        '    <div class="modal-foot"><button class="sheet-close-btn" type="button" data-close>닫기</button></div>\n'
+        '  </div>\n'
+        '</div>'
+    )
+
+
+# ---------------------------------------------------------------------------
 # card rendering
 # ---------------------------------------------------------------------------
 def p_page_ids(root: Path) -> set[str]:
@@ -970,7 +1131,8 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
             },
         ],
     }
-    body = json.dumps(graph, ensure_ascii=False, indent=2)
+    # v26.8: JSON-LD 압축 출력(들여쓰기 제거) — 의미·검증 동일, index.html 250KB 예산에서 -3.7KB 확보
+    body = json.dumps(graph, ensure_ascii=False, separators=(",", ":"))
     return f'<script type="application/ld+json">\n{body}\n</script>'
 
 
@@ -1034,7 +1196,7 @@ def apply_asset_links(html: str, bundle: dict) -> str:
 
 
 ASSET_HISTORY_FILE = ".asset-history.json"
-ASSET_KEEP_MAX = 20  # v25.2→v26.2.1: 형식당 최근 20개(현재 + 직전 19개) 보존 — 구 index.html 캐시의 해시 자산 404 영구 차단
+ASSET_KEEP_MAX = 24  # v25.2→v26.8: 형식당 최근 24개(현재 + 직전 23개) 보존 — 보존 목록 가장 오래된 자산(v24.1·v25.1 라이브)까지 유지해 구 index.html 캐시 404 영구 차단
 
 
 def _load_asset_history(root: Path) -> dict:
@@ -2587,11 +2749,17 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
                  bundle: dict | None = None) -> str:
     counts = compute_counts(data)
     dcounts = category_counts(data)
-    trends = price_trends(load_price_history(root))
+    hist = load_price_history(root)
+    trends = price_trends(hist)
     top10_ids = pick_top10(data, trends)
 
     html = replace_block(html, "JSONLD", render_slim_jsonld(data, top10_ids) if jsonld is None else jsonld)
     html = replace_block(html, "PRODUCTS", render_slim_shelves(data, root, trends, top10_ids))
+    # v26.8: 실측 하락 공지배너 + 전체 목록 시트 (price-history.json 실제 관측 하락 · 0건이면 빈 블록)
+    if "<!-- BUILD:DROPBAR_START -->" in html:
+        html = replace_block(html, "DROPBAR", render_drop_banner(data, root, hist))
+    if "<!-- BUILD:DROPSHEET_START -->" in html:
+        html = replace_block(html, "DROPSHEET", render_drop_sheet(data, root, hist))
     if "<!-- BUILD:TOP10_START -->" in html:
         html = replace_block(html, "TOP10", render_top10_board(data, top10_ids, trends))
     if "<!-- BUILD:CATGRID_START -->" in html:

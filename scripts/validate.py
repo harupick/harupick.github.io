@@ -2215,7 +2215,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.7", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.8", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2252,7 +2252,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.7 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.8 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2858,7 +2858,7 @@ def check_v21(rep: Report, data: dict):
         rep.err(f"v21_index: expected 1000 ad + 4 info cards (static + shard) (found {ad_cards} + {info_cards})")
     if f"전체 {products_n:,}종" not in idx:
         rep.err("v21_index: JSON-LD '전체 1,000종' missing")
-    if '"numberOfItems": 10' not in idx:
+    if not re.search(r'"numberOfItems":\s*10\b', idx):   # v26.8: JSON-LD 압축 출력 대응
         rep.err("v21_index: JSON-LD numberOfItems (TOP 10) missing")
 
     # 5) 카테고리별 카운트 요약
@@ -3422,7 +3422,7 @@ def check_v252(rep: Report, data: dict):
                 rep.err(f"v252_asset_retention: old asset missing from history: {old}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.7", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.8", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3816,8 +3816,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.7';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.7")
+    if "const CACHE_NAME = 'harupick-pwa-v26.8';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.8")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3911,7 +3911,7 @@ def check_v26(rep: Report, data: dict):
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.7 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.8 · '직전 10분' 잔존 문구 0")
 
 
 def check_v267(rep: Report):
@@ -3953,6 +3953,109 @@ def check_v267(rep: Report):
            "상세 모달 장점 라벨 대비(#14532D/#A7F3D0 ≥7:1) · SW updateViaCache none + reg.update() + controllerchange 1회 리로드")
 
 
+def check_v268(rep: Report, data: dict):
+    """v26.8 — 실측 하락 공지배너(#hpDropBar) + 전체 목록 시트(#dropSheet).
+    · price-history.json 직전 관측일 → 최신 관측일 실제 하락만(builder.drop_movers) → 배너 상위·시트 전체 자동 일치
+    · 홈 첫 화면 최상단(#homeView 첫 줄 · 제휴 고지 바로 아래 · 히어로보다 먼저) · 1줄 초슬림 · CLS 0(고정 높이)
+    · 배너 클릭 → 전체 목록 시트(하락률순/하락금액순 칩) → 행 클릭 openDetail(id) · 금지어 0 · sw v26.8
+    """
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    css, js = _index_assets_cached()
+    mv = builder.drop_movers(data, ROOT, builder.load_price_history(ROOT))
+    items, total = mv["items"], mv["total"]
+    if not items:
+        rep.ok("v26.8: price-history 하락 0건 → 상단 공지배너·시트 미렌더(가짜 % 0)")
+        return
+    prev_md, cur_md = builder.md_of(mv["prevDate"]), builder.md_of(mv["date"])
+    # 1) 위치 — 공지 스트립 아래 · #homeView 첫 줄 · 히어로·맞대결·TOP10 보다 먼저
+    pos_disc = idx.find('id="topDisclosure"')
+    pos_home = idx.find('<div class="home-view hp26" id="homeView">')
+    pos_bar = idx.find('id="hpDropBar"')
+    pos_hero = idx.find('id="hp26Hero"')
+    pos_herosec = idx.find('<section class="hero-wrap" id="heroSection"')
+    pos_top10 = idx.find('id="v12Top10"')
+    if not (-1 < pos_disc < pos_home < pos_bar < pos_hero < pos_herosec < pos_top10):
+        rep.err("v268_bar: #hpDropBar must be the first block of #homeView — after #topDisclosure, before hero/matches/TOP10")
+    if pos_herosec > 60_000:
+        rep.err(f"v268_bar: #heroSection pushed too late by the banner ({pos_herosec} B > 60,000 B)")
+    # 2) 배너 = 하락률 상위 DROP_BAR_MAX건 (실측 숫자만 · 첫 슬라이드가 하락률 1위)
+    bm = re.search(r'<section class="hp-dropbar" id="hpDropBar".*?</section>', idx, re.S)
+    if not bm:
+        rep.err("v268_bar: #hpDropBar markup missing even though price-history has drops")
+        return
+    bar_html = bm.group(0)
+    want_bar = items[:builder.DROP_BAR_MAX]
+    slides = re.findall(r'<button class="hpd-slide[^"]*"[^>]*data-drop-sheet>.*?</button>', bar_html, re.S)
+    if len(slides) != len(want_bar):
+        rep.err(f"v268_bar: slide count {len(slides)} != top {len(want_bar)} drops")
+    if len(re.findall(r'class="hpd-slide[^"]*\bis-on\b', bar_html)) != 1:
+        rep.err("v268_bar: exactly one slide (first) must start .is-on (no-JS/CLS 0)")
+    for i, it in enumerate(want_bar):
+        if i < len(slides):
+            for need in (f'#{it["code"]}', builder.esc_text(it["short"]), f'{it["was"]:,}원', f'{it["now"]:,}원', f'{it["pctText"]}%'):
+                if need not in slides[i]:
+                    rep.err(f"v268_bar: slide {i + 1} data missing: {need} ({it['id']})")
+    for need in ('<span class="hpd-badge">실측 하락</span>', f'>전체 {total}건 <span aria-hidden="true">→</span></button>',
+                 'id="hpdPause"', 'id="hpdProg"'):
+        if need not in bar_html:
+            rep.err(f"v268_bar: missing shared element: {need}")
+    # 3) 전체 목록 시트 껍데기 + #hpDropData JSON (행 HTML 은 app.js 가 생성)
+    s_at = idx.find('<div class="modal" id="dropSheet"')
+    t_at = idx.find('<div class="toast" id="toast"')
+    sheet_html = idx[s_at:t_at] if (s_at != -1 and t_at != -1 and t_at > s_at) else ""
+    if not sheet_html:
+        rep.err("v268_sheet: #dropSheet modal not found before toast")
+    else:
+        for need in ('id="dropsTitle">실측 하락 품목</h2>', f'<b>{prev_md} → {cur_md} 기준</b>', 'role="dialog"',
+                     'aria-modal="true"', 'data-close aria-label="닫기"', 'data-drop-sort="pct"', '>하락률순 (%)</button>',
+                     'data-drop-sort="diff"', '>하락금액순 (원)</button>', 'id="dropsList"', f'실제로 내려간 <b>{total}종</b>'):
+            if need not in sheet_html:
+                rep.err(f"v268_sheet: missing markup: {need}")
+        if 'class="drops-row"' in sheet_html:
+            rep.err("v268_sheet: rows must be rendered from #hpDropData by app.js (not static HTML)")
+    dm = re.search(r'<script type="application/json" id="hpDropData">(.*?)</script>', idx, re.S)
+    if not dm:
+        rep.err("v268_data: #hpDropData JSON missing")
+    else:
+        try:
+            dd = json.loads(dm.group(1).replace("\\u003c", "<"))
+        except Exception as e:
+            dd = None
+            rep.err(f"v268_data: #hpDropData JSON parse error: {e}")
+        if dd is not None:
+            got = dd.get("items") or []
+            if dd.get("prev") != prev_md or dd.get("cur") != cur_md or dd.get("total") != total or len(got) != total:
+                rep.err(f"v268_data: header mismatch (prev={dd.get('prev')} cur={dd.get('cur')} total={dd.get('total')} rows={len(got)})")
+            want_rows = [[it["id"], it["code"], it["cat"], it["name"], it["img"], it["was"], it["now"]] for it in items]
+            if got != want_rows:
+                rep.err("v268_data: #hpDropData rows != price-history actual drops (하락률순)")
+            if any(not (isinstance(r, list) and len(r) == 7 and r[5] > r[6] > 0) for r in got):
+                rep.err("v268_data: every row must be an actual drop (was > now > 0)")
+            top_diff = max(items, key=lambda x: (x["diff"], x["pct"]))
+            if top_diff["id"] not in [r[0] for r in got]:
+                rep.err("v268_data: max-amount drop missing from list")
+    # 금지어 0 (배너 + 시트 + 데이터)
+    for w in ("최저가", "특가", "역대급", "역대 최저", "지금 사야", "땡처리", "가격 하락"):
+        if w in (bar_html + sheet_html + (dm.group(0) if dm else "")):
+            rep.err(f"v268_wording: forbidden word '{w}' in banner/sheet")
+    # 4) CSS · JS 훅
+    for need in (".hp-dropbar{", ".hpd-slide{", ".hpd-slide.is-on{", ".hpd-prog-fill{", "@keyframes hpdProgress",
+                 ".hpd-prog.is-paused .hpd-prog-fill{", 'html[data-theme="dark"] .hp-dropbar{',
+                 ".drops-sheet{", ".drops-row{", ".drops-chip.is-on{", ".drops-badge{",
+                 "@media (prefers-reduced-motion: reduce)"):
+        if need not in css:
+            rep.err(f"v268_css: app.css missing: {need}")
+    for need in ("function initDropBar(", "const DROP_AUTO_MS = 4500;", "prefers-reduced-motion: reduce",
+                 "function openDropSheet(", "function sortDropRows(", "function openDropProduct(",
+                 "function buildDropRows(", "hpDropData", "data-drop-sort", "openDetail(id)", "window.__hpSlim",
+                 'if(document.querySelector("#hpDropBar .hpd-slide")){ dealBox.hidden = true;'):
+        if need not in (js + idx):
+            rep.err(f"v268_js: app.js missing: {need}")
+    rep.ok(f"v26.8: 실측 하락 공지배너 #hpDropBar(홈 최상단 1줄 · 하락률 상위 {len(want_bar)}건 순환 4.5초 · 호버/터치/포커스/일시정지 · "
+           f"{prev_md}→{cur_md} 실제 관측 {total}건 · CTA '전체 {total}건 →') · 전체 목록 시트 #dropSheet(#hpDropData JSON → app.js 행 생성 · "
+           f"하락률순/하락금액순 · 행 클릭 openDetail · 샤드 미로드 시 ensureShelf 후 오픈) · 홈 하단 중복 할인카드 숨김 · 금지어 0 · sw harupick-pwa-v26.8")
+
+
 def main() -> int:
     global _FAST, _BUILD_PROC, _SKIP_BUILD_CHECK
     _ap = argparse.ArgumentParser(description="하루픽 정적 사이트 검증기")
@@ -3992,6 +4095,7 @@ def main() -> int:
     check_v255(rep, data)
     check_v26(rep, data)
     check_v267(rep)
+    check_v268(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

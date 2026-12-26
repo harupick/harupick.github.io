@@ -2485,6 +2485,9 @@
     const picks = drops.slice(0, DEAL_TOP);
     dealBox.innerHTML = picks.map(dealCardHtml).join("");
     dealBox.setAttribute("data-count", String(picks.length));
+    /* v26.8: 상단 실측 하락 공지배너(#hpDropBar)가 있으면 같은 하락 품목을 홈 하단에 또 두지 않는다
+       — 사용자: "최대할인품목은 공지배너로 … 홈화면 밑에 두지말고" · 0건/배너 없음이면 기존 하단 카드 유지 */
+    if(document.querySelector("#hpDropBar .hpd-slide")){ dealBox.hidden = true; syncShowcaseSolo(); return; }
     dealBox.hidden = false;
     syncShowcaseSolo();
   }
@@ -5713,6 +5716,204 @@
   else if(cmpParamIds.length) openCompareModal(cmpParamIds);
   else openFromHash();
   window.addEventListener("hashchange", onHashChange);
+
+  /* ============ v26.8: 실측 하락 공지배너(#hpDropBar) + 전체 목록 시트(#dropSheet) ============
+     · 배너 = build.py 가 data/price-history.json 의 직전 관측일 → 최신 관측일 실제 하락만으로 생성한 정적 슬라이드(최대 5)
+     · 4.5초 크로스페이드 순환 — 호버·포커스·터치·탭 비활성·일시정지 버튼·모션 줄이기 설정이면 정지 (일시정지 토글은 세션 상태)
+     · 배너 클릭 → 실측 하락 품목 전체 시트(#dropSheet) · 정렬 칩(하락률순/하락금액순) · 행 클릭 → openDetail(id)
+     · 샤드 미로드 상품은 window.__hpSlim.ensureShelf(cat) 로 먼저 불러온 뒤 상세 모달 오픈(실패 시 /p/ 폴백) */
+  (function initDropBar(){
+    const bar = $("#hpDropBar");
+    const track = $("#hpdTrack");
+    const sheet = $("#dropSheet");
+    if(!bar || !track) return;
+    const slides = $$(".hpd-slide", track);
+    const list = sheet ? $("#dropsList", sheet) : null;
+
+    function openDropSheet(){
+      if(!sheet) return;
+      try { hpTrk("select_content", { content_type: "drop_list", item_id: "hpDropBar" }); } catch(e){}
+      openModal(sheet);
+      if(list) list.scrollTop = 0;
+    }
+
+    function sortDropRows(mode){
+      if(!sheet || !list) return;
+      const rows = Array.from(list.querySelectorAll(".drops-row"));
+      const num = (el, k) => Number(el.getAttribute(k)) || 0;
+      rows.sort((a, b) => {
+        if(mode === "diff"){
+          return (num(b, "data-diff") - num(a, "data-diff")) || (num(b, "data-pct") - num(a, "data-pct"));
+        }
+        return (num(b, "data-pct") - num(a, "data-pct")) || (num(b, "data-diff") - num(a, "data-diff"));
+      });
+      rows.forEach((r, i) => {
+        const rk = r.querySelector(".drops-rank");
+        if(rk) rk.textContent = String(i + 1);
+        list.appendChild(r);
+      });
+      $$("[data-drop-sort]", sheet).forEach(b => {
+        const on = b.getAttribute("data-drop-sort") === mode;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function openDropProduct(row){
+      const id = row.getAttribute("data-drop-id");
+      const cat = row.getAttribute("data-drop-cat") || "";
+      const href = row.getAttribute("data-drop-href") || "";
+      if(!id) return;
+      const tryOpen = () => {
+        if(!cardById.has(id)) return false;
+        if(sheet) closeModalNow(sheet);
+        openDetail(id);
+        return true;
+      };
+      if(tryOpen()) return;
+      row.classList.add("is-loading");
+      const done = () => {
+        row.classList.remove("is-loading");
+        if(tryOpen()) return;
+        if(href){ location.href = href; return; }
+        showToast("상품 정보를 불러오지 못했어요 — 잠시 후 다시 시도해 주세요");
+      };
+      const slim = window.__hpSlim;
+      if(slim && slim.ensureShelf && cat){ slim.ensureShelf(cat).then(done, done); }
+      else if(href){ done(); }
+      else { row.classList.remove("is-loading"); showToast("상품 정보를 불러오지 못했어요 — 잠시 후 다시 시도해 주세요"); }
+    }
+
+    if(slides.length){
+      const DROP_AUTO_MS = 4500;
+      const reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+      const progEl = $("#hpdProg"), progFill = $("#hpdProgFill"), pauseBtn = $("#hpdPause");
+      let idx = Math.max(0, slides.findIndex(s => s.classList.contains("is-on")));
+      let autoTimer = 0, autoDeadline = 0, autoRemain = DROP_AUTO_MS;
+      let autoHover = false, autoFocus = false, autoTouch = false, autoUserPaused = false;
+      const DPAUSE_SVG = '<svg class="hpd-pico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>';
+      const DPLAY_SVG = '<svg class="hpd-pico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>';
+      function dropShow(i){
+        idx = ((i % slides.length) + slides.length) % slides.length;
+        slides.forEach((s, k) => { s.classList.toggle("is-on", k === idx); });
+        bar.setAttribute("data-idx", String(idx));
+      }
+      function dropBarRunning(){
+        if(!progFill || !progEl) return;
+        progFill.style.animationDuration = DROP_AUTO_MS + "ms";
+        progEl.classList.remove("is-run");
+        void progFill.offsetWidth;
+        progEl.classList.add("is-run");
+      }
+      function dropBarPaused(paused){ if(progEl) progEl.classList.toggle("is-paused", !!paused); }
+      function dropBlocked(){ return reduceMotion || document.hidden || autoHover || autoFocus || autoTouch || autoUserPaused; }
+      function dropSyncBtn(){
+        if(!pauseBtn) return;
+        pauseBtn.innerHTML = autoUserPaused ? DPLAY_SVG : DPAUSE_SVG;
+        pauseBtn.setAttribute("aria-label", autoUserPaused ? "자동 넘김 다시 시작" : "자동 넘김 일시정지");
+        pauseBtn.setAttribute("aria-pressed", autoUserPaused ? "true" : "false");
+        pauseBtn.classList.toggle("is-paused", autoUserPaused);
+      }
+      function dropStop(){ if(autoTimer){ clearTimeout(autoTimer); autoTimer = 0; } }
+      function dropArm(){
+        dropStop();
+        if(dropBlocked()) return;
+        autoDeadline = performance.now() + autoRemain;
+        autoTimer = setTimeout(() => {
+          autoTimer = 0;
+          if(dropBlocked()) return;
+          dropShow(idx + 1);
+          dropReset();
+        }, autoRemain);
+      }
+      function dropReset(){
+        autoRemain = DROP_AUTO_MS;
+        dropStop();
+        if(dropBlocked()){ dropBarPaused(true); return; }
+        dropBarRunning();
+        dropBarPaused(false);
+        dropArm();
+      }
+      function dropPauseAnim(){
+        if(autoTimer){ autoRemain = Math.max(0, autoDeadline - performance.now()); dropStop(); }
+        dropBarPaused(true);
+      }
+      function dropResume(){
+        if(dropBlocked()){ dropBarPaused(true); return; }
+        dropBarPaused(false);
+        if(!autoTimer) dropArm();
+      }
+      dropShow(idx);
+      if(pauseBtn){
+        dropSyncBtn();
+        pauseBtn.addEventListener("click", () => {
+          autoUserPaused = !autoUserPaused;
+          dropSyncBtn();
+          if(autoUserPaused) dropPauseAnim(); else dropReset();
+        });
+      }
+      $$("[data-drop-sheet]", bar).forEach(el => el.addEventListener("click", openDropSheet));
+      window.hpDropBar = { show: dropShow, idx: () => idx, count: slides.length, ms: DROP_AUTO_MS,
+        reduceMotion: reduceMotion, paused: () => autoUserPaused, remain: () => autoRemain, running: () => !!autoTimer };
+      if(!reduceMotion){
+        bar.addEventListener("mouseenter", () => { autoHover = true; dropPauseAnim(); });
+        bar.addEventListener("mouseleave", () => { autoHover = false; dropResume(); });
+        bar.addEventListener("focusin", () => { autoFocus = true; dropPauseAnim(); });
+        bar.addEventListener("focusout", () => { autoFocus = false; dropResume(); });
+        bar.addEventListener("touchstart", () => { autoTouch = true; dropPauseAnim(); }, { passive: true });
+        bar.addEventListener("touchend", () => { autoTouch = false; dropResume(); }, { passive: true });
+        bar.addEventListener("touchcancel", () => { autoTouch = false; dropResume(); }, { passive: true });
+        document.addEventListener("visibilitychange", () => { if(document.hidden) dropPauseAnim(); else dropResume(); });
+        dropReset();
+      } else {
+        if(pauseBtn) pauseBtn.hidden = true;
+        dropBarPaused(true);
+      }
+    }
+
+    if(sheet && list){
+      const dataEl = $("#hpDropData");
+      let dropData = null;
+      try { dropData = dataEl ? JSON.parse(dataEl.textContent || "") : null; } catch(e){ dropData = null; }
+      const dropMeta = hpMetaJson();
+      const dropDetail = new Set((dropMeta && dropMeta.detail) || []);
+      const DGO_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+      const pctStr = (p) => { const t = (Math.round(p * 10) / 10).toFixed(1); return t.slice(-2) === ".0" ? t.slice(0, -2) : t; };
+      /* build.py 가 심은 #hpDropData([id, code, cat, name, img, was, now]) 로 시트 행을 만든다 — 목록은 price-history.json 실제 관측 하락만 */
+      function buildDropRows(){
+        if(!dropData || !Array.isArray(dropData.items)) return;
+        list.innerHTML = "";
+        dropData.items.forEach((row) => {
+          const id = row[0], code = row[1], cat = row[2], name = row[3], img = row[4], was = Number(row[5]), now = Number(row[6]);
+          if(!id || !(was > now) || !(now > 0)) return;
+          const diff = was - now, pct = diff / was * 100, pt = pctStr(pct);
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "drops-row";
+          b.setAttribute("data-drop-id", id);
+          b.setAttribute("data-drop-cat", cat || "");
+          if(dropDetail.has(id)) b.setAttribute("data-drop-href", "/p/" + id + ".html");
+          b.setAttribute("data-pct", pct.toFixed(4));
+          b.setAttribute("data-diff", String(diff));
+          b.setAttribute("aria-label", "상품번호 " + code + " " + name + " · " + wonComma(was) + "에서 " + wonComma(now) + "으로 " + pt + "% (-" + wonComma(diff) + ") 내림 · 상세 보기");
+          b.innerHTML = '<span class="drops-rank" aria-hidden="true"></span>'
+            + '<span class="drops-thumb"><img src="' + esc(img) + '" alt="" width="56" height="56" loading="lazy"></span>'
+            + '<span class="drops-body">'
+            + '<span class="drops-name"><span class="drops-code">#' + esc(code) + '</span> ' + esc(name) + '</span>'
+            + '<span class="drops-prices"><s>' + wonComma(was) + '</s><span class="drops-arr" aria-hidden="true">→</span><b>' + wonComma(now) + '</b></span>'
+            + '<span class="drops-badge">-' + pt + '% (-' + wonComma(diff) + ')</span>'
+            + '</span>'
+            + '<span class="drops-go" aria-hidden="true">' + DGO_SVG + '</span>';
+          b.addEventListener("click", () => openDropProduct(b));
+          list.appendChild(b);
+        });
+      }
+      $$("[data-drop-sort]", sheet).forEach(b => b.addEventListener("click", () => sortDropRows(b.getAttribute("data-drop-sort"))));
+      buildDropRows();
+      sortDropRows("pct");
+      list.setAttribute("data-count", String(list.children.length));
+    }
+  })();
 
   /* ============ v25.5: GA4 핵심 이벤트 추적 ============
      affiliate_click(store·product_id·location) · search · open_compare · finder_complete · view_item
