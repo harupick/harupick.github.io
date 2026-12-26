@@ -18,9 +18,11 @@
   var DETAIL = new Set(META.detail || []);
   var COUNTS = META.counts || {};
   var LABELS = META.labels || {};
+  var CSHORT = META.catshort || {};   /* v53/v26.10: 카드 .p-cat 짧은 표시명(정적 카드와 동일) */
   var CHUNK = 12;
   var loaded = new Set();
   var loading = new Map();
+  var failed = new Set();   /* v26.10: 샤드 요청 실패한 카테고리 — 로딩 상태 무한 대기 방지 */
 
   /* ---------- v24.1: 해시 딥링크 (#{id}) — /all/ · 공유 링크에서 온 상품 카드로 확실히 이동 ----------
      /all/ 의 detailPage=false 상품 링크는 /#{id} 로 온다. 슬림 홈은 그 카드가 샤드에서 나중에 그려지므로
@@ -186,7 +188,7 @@
     if(code) out.push('        <span class="p-code" aria-label="상품번호 ' + eA(code) + '">#' + eT(code) + '</span>');
     out.push("        </div>");
     out.push('        <div class="p-info">');
-    out.push('        <div class="p-top"><span class="p-cat">' + eT(p.catLabel || p.cat || "") + '</span>'
+    out.push('        <div class="p-top"><span class="p-cat">' + eT(CSHORT[p.cat] || p.catLabel || p.cat || "") + '</span>'
       + '<button class="quick-view" type="button" data-open="' + eA(cid) + '">빠른 보기 →</button></div>');
     out.push('        <h3 class="p-title">' + eT(p.name) + '</h3>');
     var priceCls = p.priceClass ? ("p-price " + p.priceClass) : "p-price";
@@ -280,6 +282,9 @@
         if(typeof syncFtyUI === "function") syncFtyUI();
         if(typeof renderQsKeywords === "function") renderQsKeywords();
         if(typeof qsRender === "function") qsRender();
+        /* v26.10: 샤드 도착/로딩 완료 시 열려 있는 검색 제안 드롭다운 자동 재검색 (로딩 안내 → 결과) */
+        if(typeof updateSuggest === "function" && searchSuggest && !searchSuggest.hidden && q && q.value.trim()) updateSuggest();
+        if(typeof updateHeroSuggest === "function" && searchSuggestHero && !searchSuggestHero.hidden && qHero && qHero.value.trim()) updateHeroSuggest();
         if(typeof renderHero === "function"){
           /* v25 CLS: renderHero 는 확장(heroExpanded) 전에는 정적 슬라이드를 유지한다 */
           renderHero();
@@ -333,8 +338,8 @@
         var todo = items.filter(function(p){ return !have.has(p.id); });
         return appendChunks(grid, todo, 0).then(function(){ reorderShelf(cat, items); });
       })
-      .then(function(){ loaded.add(cat); loading.delete(cat); afterShelf(); })
-      .catch(function(err){ loading.delete(cat); if(window.console) console.warn("[hp-slim] shelf fail", cat, err); });
+      .then(function(){ loaded.add(cat); failed.delete(cat); loading.delete(cat); afterShelf(); })
+      .catch(function(err){ loading.delete(cat); failed.add(cat); if(window.console) console.warn("[hp-slim] shelf fail", cat, err); });
     loading.set(cat, pr);
     return pr;
   }
@@ -403,5 +408,5 @@
   }
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
-  window.__hpSlim = { ensureShelf: ensureShelf, prefetchAll: prefetchAll, loaded: loaded, refresh: afterShelf, goHash: goHash, reveal: revealHashTarget };
+  window.__hpSlim = { ensureShelf: ensureShelf, prefetchAll: prefetchAll, loaded: loaded, failed: failed, refresh: afterShelf, goHash: goHash, reveal: revealHashTarget };
 })();

@@ -5192,8 +5192,8 @@ html[data-theme="dark"] #heroPickBtn, #heroPickBtn.hp26-quickpick {
 }
 html[data-theme="dark"] #heroPickBtn:hover, #heroPickBtn.hp26-quickpick:hover { filter: brightness(1.08); }
 
-/* v47: sitewide quality upgrade — Korean typography, smooth scroll, subtle card elevation & crisp dark borders */
-html { scroll-behavior: smooth; }
+/* v47: sitewide quality upgrade — Korean typography, subtle card elevation & crisp dark borders
+   v26.10: html 전역 부드러운 스크롤 규칙 제거 — 초기 스크롤 복원 지터 방지(v25.2 P0) 위해 auto 유지. 개별 스크롤은 JS scrollTo({behavior:"smooth"})로 처리. */
 h1, h2, h3, .btn, .hp26-quickpick, .guide-start, .v-pill, .hpd-badge { word-break: keep-all; }
 .p-card { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
 @media (hover: hover) {
@@ -5235,9 +5235,9 @@ html[data-theme="dark"] .hp-dropbar {
   box-shadow: 0 8px 22px rgba(0, 0, 0, .32) !important;
 }
 #heroPickBtn.hp26-quickpick, html[data-theme="dark"] #heroPickBtn {
-  background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+  background: linear-gradient(135deg, #1E40AF 0%, #1A3693 100%) !important;
   border-color: transparent !important;
-  box-shadow: 0 8px 22px rgba(37, 99, 235, .34) !important;
+  box-shadow: 0 8px 22px rgba(30, 64, 175, .34) !important;
   transition: transform .14s ease, box-shadow .14s ease, filter .14s ease !important;
 }
 #heroPickBtn.hp26-quickpick:active, .btn:active, .hero-btn:active {
@@ -5305,7 +5305,7 @@ html[data-theme="dark"] .hp49-k {
 html[data-theme="dark"] .hp49-k.is-drop strong { color: #4ADE80; }
 .hp26-ai input[type="search"]:focus, .search-input:focus {
   outline: none !important;
-  border-color: var(--accent, #2563EB) !important;
+  border-color: var(--accent, #1E40AF) !important;
   box-shadow: 0 0 0 4px rgba(37, 99, 235, .16) !important;
 }
 .p-card {

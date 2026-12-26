@@ -648,7 +648,7 @@ def check_all_page(rep: Report, data: dict):
         'id="listBody"', 'id="cardView"', 'id="countLine"', 'id="shownCount"', 'id="totalCount"',
         'id="emptyMsg"', 'id="stateMsg"', 'id="toTop"',
         'var DATA_URL = "/data/products.json";', "fetch(DATA_URL", ".then(function(res)", "data.products",
-        "토스 비교 가능만", "상세 비교표(/p/)만", "목록(표)", "카드(그리드)",
+        "토스 비교 가능만", "상세 비교표만", "목록(표)", "카드(그리드)",
         "리뷰 많은순", "가격 낮은순", "가격 높은순", "이름순", "초기화",
         'rel="nofollow sponsored noopener"', 'target="_blank"',
         '"/p/" + encodeURIComponent(id) + ".html"', 'HOME + "#" + encodeURIComponent(id)',
@@ -2454,9 +2454,23 @@ def check_v19(rep: Report, data: dict):
         rep.err("v19_cat: shopping category counts must sum to 1000")
 
     # 2) index.html CATS(13개) · CAT_ICON 에 새 13개 등록
+    #    v53: 홈 카테고리 칩·선반 제목·카드 카테고리 칩·#catSheet 는 짧은 표시명(data categories[].short / CATS name)을 쓴다.
+    #    원본 label(긴 이름)은 data/products.json 과 aria-label 에 유지.
+    want_short = {"living_interior": "욕실·수납", "daily_clean": "생필품·세탁", "food": "식품·간편식",
+                  "kitchen": "주방·식기", "desk_office": "사무·책상", "appliance": "생활가전",
+                  "beauty": "뷰티·바디", "digital": "디지털·PC", "pet": "반려동물",
+                  "outdoor": "차량·캠핑·아웃도어", "fashion": "패션·잡화", "sports": "스포츠·홈트",
+                  "health": "건강·영양제"}
     for cid, (lab, _cnt) in want_new.items():
-        if f'{{ key:"{cid}", name:"{lab}"' not in idx:
-            rep.err(f"v19_cat: CATS entry missing for {cid} ({lab})")
+        if f'{{ key:"{cid}", name:"{want_short[cid]}"' not in idx:
+            rep.err(f"v19_cat: CATS entry missing for {cid} ({want_short[cid]})")
+        cdata = next((x for x in cats if x["id"] == cid), None)
+        if cdata is not None:
+            if (cdata.get("short") or cdata.get("label")) != want_short[cid]:
+                rep.err(f"v19_cat: {cid} short display label must be {want_short[cid]!r} (found {cdata.get('short')!r})")
+        if cid != "pet" and cid != "outdoor" and cid != "fashion" and cid != "sports":
+            if f'<span class="hp26-cat-name">{want_short[cid]}</span>' not in idx:
+                rep.err(f"v19_cat: home CATGRID chip label for {cid} must use short name {want_short[cid]!r}")
         if f"    {cid}: '<svg" not in idx and f"CAT_ICON.{cid} = " not in idx:
             rep.err(f"v19_cat: CAT_ICON entry missing for {cid}")
     m = re.search(r"const CATS = \[(.*?)\];", idx, re.S)

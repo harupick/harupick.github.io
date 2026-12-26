@@ -441,7 +441,7 @@ def price_trends(hist: dict) -> dict:
 #   data/price-history.json 의 직전 관측 스냅샷 → 최신 관측 스냅샷에서 가격이
 #   내려간 '광고' 상품만 계산한다. 가짜 % 0 · 하락 0건이면 배너·시트를 렌더하지 않는다.
 # ---------------------------------------------------------------------------
-DROP_BAR_MAX = 5      # 상단 1줄 배너 슬라이드 = 하락률 상위 N건
+DROP_BAR_MAX = 40     # v43: TOP 5 제한 해제 → 시트 전체(최대 40건)를 배너에서 모두 순환(1 / N 일치)
 DROP_SHEET_MAX = 40   # 전체 목록 시트 상한(현재 데이터 ~10건)
 DROP_CODE_RE = re.compile(
     r"^(?:[A-Z]{1,6}-[A-Z0-9\-]*\d[A-Z0-9\-]*|[A-Z]{1,6}\d{2,}[A-Z0-9]*|[A-Z]{1,4}\d{1,4})$")
@@ -726,7 +726,8 @@ def card_con_weak(p: dict) -> str:
     return card_con_line(p).split("· 패스:")[0].strip()
 
 
-def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: dict) -> str:
+def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: dict,
+                cat_short: dict | None = None) -> str:
     kind = p.get("kind", "ad")
     cid = p["id"]
     code = str(p.get("code") or "")
@@ -774,7 +775,7 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
     out.append("        </div>")
     out.append('        <div class="p-info">')
     out.append(
-        f'        <div class="p-top"><span class="p-cat">{esc_text(cats.get(p["cat"], p.get("catLabel", "")))}</span>'
+        f'        <div class="p-top"><span class="p-cat">{esc_text((cat_short or cats).get(p["cat"], p.get("catLabel", "")))}</span>'
         f'<button class="quick-view" type="button" data-open="{esc_attr(cid)}">빠른 보기 →</button></div>'
     )
     out.append(f'        <h3 class="p-title">{esc_text(p["name"])}</h3>')
@@ -861,9 +862,12 @@ def render_info_fallback(items: list[dict], cats: dict) -> str:
 
 
 def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcounts: dict,
-                         detail: set[str], trends: dict, info_fallback: list[dict] | None = None) -> str:
-    """카테고리 선반 1개 HTML (기존 render_shelves 루프 본문 그대로)."""
+                         detail: set[str], trends: dict, info_fallback: list[dict] | None = None,
+                         cat_short: dict | None = None) -> str:
+    """카테고리 선반 1개 HTML (기존 render_shelves 루프 본문 그대로).
+    v53 표시 라벨: 카테고리 data에 `short`(짧은 표시명)가 있으면 선반 제목·카드 카테고리 칩에 short를 쓴다."""
     cid = cat["id"]
+    disp = cat.get("short") or cat["label"]
     grid_cls = "p-grid doc" if cid == "info" else "p-grid shop"
     lines = []
     lines.append(f'    <!-- Shelf {cat.get("num") or i + 1}: {cat["label"]} -->')
@@ -877,7 +881,7 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
         )
     else:
         lines.append(
-            f'          <div class="shelf-title-row"><span class="shelf-num">{esc_text(cat.get("num") or f"{i + 1:02d}")}</span> <h2>{esc_text(cat["label"])}</h2></div>'
+            f'          <div class="shelf-title-row"><span class="shelf-num">{esc_text(cat.get("num") or f"{i + 1:02d}")}</span> <h2>{esc_text(disp)}</h2></div>'
         )
     if cat.get("sub"):
         lines.append(f'          <p class="shelf-sub">{esc_text(cat["sub"])}</p>')
@@ -903,7 +907,7 @@ def render_shelf_section(i: int, cat: dict, items: list[dict], cats: dict, dcoun
     if cid == "info" and not items and info_fallback:
         lines.append(render_info_fallback(info_fallback, cats))
     for p in items:
-        lines.append(render_card(p, cats, dcounts, detail, trends))
+        lines.append(render_card(p, cats, dcounts, detail, trends, cat_short=cat_short))
     lines.append("      </div>")
     lines.append("    </section>")
     return "\n".join(lines)
@@ -970,6 +974,7 @@ def render_slim_shelves(data: dict, root: Path, trends: dict, top10_ids: list[st
     """v24 초경량 선반: 13개 쇼핑 카테고리(+info) 메타(선반 헤드·고르는 기준·개수) + 정적 카드 TOP 10장만.
     나머지 카드는 data/categories/{cat}.json 샤드에서 slim_catalog_inject.js 가 즉시 렌더한다."""
     cats = {c["id"]: c["label"] for c in data["categories"]}
+    cat_short = {c["id"]: (c.get("short") or c["label"]) for c in data["categories"]}
     dcounts = category_counts(data)
     detail = detail_ids(root, data)
     top10_set = set(top10_ids)
@@ -982,7 +987,8 @@ def render_slim_shelves(data: dict, root: Path, trends: dict, top10_ids: list[st
     for i, cat in enumerate(data["categories"]):
         lines.append("")
         lines.append(render_shelf_section(i, cat, by_cat[cat["id"]], cats, dcounts, detail, trends,
-                                           info_fallback=(data.get("info") if cat["id"] == "info" else None)))
+                                           info_fallback=(data.get("info") if cat["id"] == "info" else None),
+                                           cat_short=cat_short))
     lines.append("  </div>")
     return "\n".join(lines)
 
@@ -990,6 +996,7 @@ def render_slim_shelves(data: dict, root: Path, trends: dict, top10_ids: list[st
 def render_shelves(data: dict, root: Path, trends: dict, cache: dict | None = None) -> str:
     """cache 가 주어지면 지문이 같고 캐시 파일이 있는 카테고리 선반은 재렌더 없이 재사용(증분)."""
     cats = {c["id"]: c["label"] for c in data["categories"]}
+    cat_short = {c["id"]: (c.get("short") or c["label"]) for c in data["categories"]}
     dcounts = category_counts(data)
     detail = cache.get("detail") if cache is not None and cache.get("detail") is not None else detail_ids(root, data)
     by_cat: dict[str, list[dict]] = {c["id"]: [] for c in data["categories"]}
@@ -1012,12 +1019,12 @@ def render_shelves(data: dict, root: Path, trends: dict, cache: dict | None = No
                     section = cached
                     cache.setdefault("reused", []).append(cid)
             if section is None:
-                section = render_shelf_section(i, cat, items, cats, dcounts, detail, trends)
+                section = render_shelf_section(i, cat, items, cats, dcounts, detail, trends, cat_short=cat_short)
                 cache.setdefault("dirty", []).append(cid)
                 cache["dir"].mkdir(parents=True, exist_ok=True)
                 cache_file.write_text(section, encoding="utf-8")
         else:
-            section = render_shelf_section(i, cat, items, cats, dcounts, detail, trends)
+            section = render_shelf_section(i, cat, items, cats, dcounts, detail, trends, cat_short=cat_short)
         lines.append("")
         lines.append(section)
     lines.append("  </div>")
@@ -1179,6 +1186,8 @@ def slim_meta_obj(data: dict, root: Path, trends: dict, top10_ids: list[str]) ->
     return {
         "counts": category_counts(data),
         "labels": cats,
+        # v53/v26.10: 홈 카드 .p-cat 은 짧은 표시명(categories[].short) — 샤드 카드도 정적 카드와 동일하게 표시
+        "catshort": {c["id"]: c["short"] for c in data["categories"] if c.get("short")},
         "trends": {k: v for k, v in trends.items() if v},
         "detail": sorted(detail_ids(root, data)),
         "top10": top10_ids,
@@ -2403,6 +2412,15 @@ HERO_CON_SHORT = {
 # <<< v25.5 HERO_CON_SHORT
 
 
+# v26.10: 한눈에 결론 수동 조정 — 자동 문구가 31~32자라 360px 한 줄(≤30자)을 넘어 두 줄로 접히던 3쌍
+#  (실측 360px hero-copy 내용 폭 306px: 30자 이하 1줄 · 31자 이상 2줄)
+HERO_VERDICT_FIX = {
+    ("catpuree-goodbalance-12x120", "catsnack-dongwon-moist-60"): "리뷰 좋은 건 A · 80g·가성비 좋은 건 B",
+    ("hotpack-happyday-pocket-150g-100", "hotpack-bulgomhousa-patch-50g-200"): "리뷰 좋은 건 A · 200개·가성비 좋은 건 B",
+    ("dishsoap-pongpong-29l-4", "dishsoap-safe-mineral-refill-1l-3"): "가성비 좋은 건 A · 리뷰·가격 좋은 건 B",
+}
+
+
 def hero_pool(data: dict) -> list[dict]:
     """v25: HERO_PAIRS 전면 재선별 — 같은 카테고리 · 같은 품목 · 비슷한 가격대(2.2배 이내)
     · 리뷰 1,000+ · 서로 다른 선택 포인트(브랜드/용량/스펙 상이)만 남긴 진짜 라이벌 쌍."""
@@ -2514,7 +2532,7 @@ def hero_pool(data: dict) -> list[dict]:
             "fitB": HERO_FIT_SHORT.get(b["id"]) or hero_fit_phrase(b.get("fit") or ""),
             "conA": hero_con_text(a),
             "conB": hero_con_text(b),
-            "verdict": hero_verdict(a, b),
+            "verdict": HERO_VERDICT_FIX.get((a["id"], b["id"]), hero_verdict(a, b)),
             "quiz": hero_quiz(a, b),
         })
     # v25.3: 풀 회전 제거 — 오늘의 쌍은 호출부에서 pool[dayNum % n] 로 고른다.
@@ -2711,7 +2729,7 @@ def render_cat_grid(data: dict) -> str:
         out.append(
             f'<button class="hp26-cat" type="button" data-goto-cat="{esc_attr(cid)}" aria-label="{esc_attr(c["label"])} {n}종 모아보기">'
             f'<span class="hp26-cat-num">{esc_text(num)}</span>'
-            f'<span class="hp26-cat-name">{esc_text(c["label"])}</span>'
+            f'<span class="hp26-cat-name">{esc_text(c.get("short") or c["label"])}</span>'
             f'<span class="hp26-cat-count">{n}종</span></button>'
         )
     # v26.5: info 4편은 쇼핑 카테고리 칩에서 빠지고 꿀팁 노트(/guide/) 링크로 이어진다

@@ -1305,6 +1305,18 @@
       return;
     }
     renderSfActiveChips();
+    /* v26.10: 초기 카탈로그 로딩 중 그리드 검색은 0건("총 0건") 대신 로딩 안내 — 샤드 도착(afterShelf→applyFilter) 시 자동 갱신 */
+    if(kw && hpCatalogLoading()){
+      const codeQ = parseCodeQuery(kw);
+      const codeHit = !!codeQ && cards.some(c => (c.dataset.code || "") === codeQ);
+      if(!codeHit){
+        hpKickCatalog();
+        emptyBox.classList.add("hidden");
+        if(resultCount) resultCount.textContent = "상품 목록 불러오는 중…";
+        if(activeSummary) activeSummary.textContent = '"' + kw + '" 검색';
+        return;
+      }
+    }
     /* v58: 예산(1만 원 이하)·리뷰 필터 시 카테고리 섹션 헤더(01 욕실·수납 등) 숨겨 깔끔한 단일 목록으로 표시 */
     if(shelvesView) shelvesView.classList.toggle("is-quick-filtered", !!(budgetSel || sfRev));
 
@@ -2174,6 +2186,22 @@
     if(!code) return null;
     return cards.find(c => c.dataset.code === code) || null;
   }
+  /* ---------- v26.10: 초기 카탈로그(샤드) 로딩 중 0건 오노출 방지 ----------
+     페이지 진입 직후에는 정적 TOP 10 카드만 있고 나머지 990종은 data/categories/*.json 샤드를
+     슬림 로더(window.__hpSlim)가 비동기로 채운다. 그 사이 상품번호(#006·132·42)나 검색어를
+     입력하면 실제로는 있는 상품도 "상품번호를 찾지 못했어요" / "총 0건"으로 잘못 보였다.
+     → 로딩 중에는 "상품 목록 불러오는 중…" 안내만 보여 주고, 샤드가 도착할 때마다(afterShelf)
+       열려 있는 제안 드롭다운·검색 시트·그리드 검색을 자동으로 다시 그려 결과를 바로 띄운다. */
+  function hpCatalogLoading(){
+    const sl = window.__hpSlim;
+    if(!sl || !sl.loaded || typeof sl.loaded.size !== "number" || !shelves.length) return false;
+    const failed = (sl.failed && typeof sl.failed.size === "number") ? sl.failed.size : 0;
+    return (sl.loaded.size + failed) < shelves.length;
+  }
+  function hpKickCatalog(){
+    if(!hpCatalogLoading()) return;
+    try{ const sl = window.__hpSlim; if(sl && sl.prefetchAll) sl.prefetchAll(); }catch(e){}
+  }
   function coupangSearchUrl(kw){
     return "https://link.coupang.com/re/AFFSRP?pageKey=" + encodeURIComponent(String(kw || "").trim()) + "&lptag=AF9494671";
   }
@@ -2275,6 +2303,20 @@
     if(inputEl) inputEl.setAttribute("aria-expanded", "true");
   }
 
+  /* v26.10: 카탈로그 로딩 중 제안 드롭다운 안내 행 — 0건("상품번호를 찾지 못했어요") 오노출 방지 */
+  function ssLoading(container, inputEl){
+    const frag = document.createDocumentFragment();
+    const box = document.createElement("div");
+    box.className = "ss-empty ss-loading";
+    box.setAttribute("role", "option");
+    box.setAttribute("aria-disabled", "true");
+    box.textContent = "상품 목록 불러오는 중…";
+    frag.appendChild(box);
+    container.innerHTML = "";
+    container.appendChild(frag);
+    container.hidden = false;
+    if(inputEl) inputEl.setAttribute("aria-expanded", "true");
+  }
   function ssIndex(){
     if(SS_INDEX) return SS_INDEX;
     SS_INDEX = cards.filter(c => c.dataset.kind === "ad").map(c => {
@@ -2314,7 +2356,10 @@
     if(!searchSuggest) return;
     const kw = q.value.trim().toLowerCase();
     if(!kw){ closeSuggest(); return; }
+    const loading = hpCatalogLoading();
     const r = ssListFor(q.value);
+    /* v26.10: 로딩 중 + 상품번호 확정 히트가 아니면 로딩 안내(0건 오노출 방지) — 샤드 도착 시 자동 재검색 */
+    if(loading && !(r.code && r.codeHit)){ hpKickCatalog(); ssLoading(searchSuggest, q); return; }
     ssFill(searchSuggest, q, r.list, r.code, r.codeHit, q.value);
   }
   /* v26 홈 히어로 통합 검색창(#qHero) 제안 드롭다운 */
@@ -2329,7 +2374,10 @@
     if(!searchSuggestHero || !qHero) return;
     const kw = qHero.value.trim();
     if(!kw){ closeHeroSuggest(); return; }
+    const loading = hpCatalogLoading();
     const r = ssListFor(qHero.value);
+    /* v26.10: 로딩 중 + 상품번호 확정 히트가 아니면 로딩 안내(0건 오노출 방지) — 샤드 도착 시 자동 재검색 */
+    if(loading && !(r.code && r.codeHit)){ hpKickCatalog(); ssLoading(searchSuggestHero, qHero); return; }
     ssFill(searchSuggestHero, qHero, r.list, r.code, r.codeHit, qHero.value);
   }
 
@@ -2529,18 +2577,32 @@
   function qsRender(){
     const box = $("#qsResults"), count = $("#qsCount"), empty = $("#qsEmpty");
     if(!box) return;
-    const all = qsFiltered();
-    const total = all.length;
-    const shown = all.slice(0, QS_MAX);
-    if(count) count.textContent = commaNum(total) + "건" + (total > QS_MAX ? " · 상위 " + QS_MAX + "건" : "");
-    box.innerHTML = shown.map(qsItemHtml).join("");
-    box.hidden = total === 0;
     /* v26: 검색 결과 하단 단일 '쿠팡에서 "{검색어}" 더 찾아보기' 블록 — 1순위 하루픽 893종, 2순위 쿠팡 공식 파트너스 검색(0건에도 같은 자리) */
     const kwNow = qsInput ? qsInput.value.trim() : "";
     const coupaLink = $("#qsCoupaLink"), coupaKw = $("#qsCoupaKw"), coupaTitle = $("#qsCoupaTitle");
     if(coupaLink) coupaLink.setAttribute("href", coupangSearchUrl(kwNow || "인기상품"));
     if(coupaKw) coupaKw.textContent = kwNow || "인기상품";
     if(coupaTitle) coupaTitle.textContent = kwNow ? ('쿠팡에서 “' + kwNow + '” 더 찾아보기') : "쿠팡에서 더 찾아보기";
+    /* v26.10: 초기 카탈로그 로딩 중 — 상품번호 확정 히트가 아니면 "총 0건"/0건 구출 대신 로딩 안내 — 샤드 도착 시 자동 재검색 */
+    if(kwNow && hpCatalogLoading()){
+      const codeQ = parseCodeQuery(kwNow);
+      const codeHit = !!codeQ && qsAdCards().some(c => (c.dataset.code || "") === codeQ);
+      if(!codeHit){
+        hpKickCatalog();
+        if(count) count.textContent = "불러오는 중…";
+        box.innerHTML = ""; box.hidden = true;
+        if(empty){ empty.hidden = false; empty.innerHTML = '<p class="qs-empty-head">상품 목록 불러오는 중…</p>'; }
+        $$("#qsFilters [data-qs-filter]").forEach(b => { const on = b.dataset.qsFilter === qsFilter; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+        const clr = $("#qsClear"); if(clr) clr.hidden = !(qsInput && qsInput.value);
+        return;
+      }
+    }
+    const all = qsFiltered();
+    const total = all.length;
+    const shown = all.slice(0, QS_MAX);
+    if(count) count.textContent = commaNum(total) + "건" + (total > QS_MAX ? " · 상위 " + QS_MAX + "건" : "");
+    box.innerHTML = shown.map(qsItemHtml).join("");
+    box.hidden = total === 0;
     if(empty){
       empty.hidden = total !== 0;
       if(total === 0){
@@ -2919,6 +2981,7 @@
   /* v26.2: /#search → 홈 히어로 통합 검색창으로 부드럽게 스크롤 + 자동 포커스 (리틀리 최상단 버튼 대응 · 모바일 바로 입력) */
   function focusHeroSearch(){
     if(!qHero) return false;
+    hpKickCatalog();   /* v26.10: /#search 진입 즉시 샤드 로딩 시작(타이핑 전 로딩 완료 확률↑) */
     const wasHome = isHomeMode();
     if(!wasHome) setTab("home");
     const focusNow = () => { try { qHero.focus({ preventScroll: true }); } catch(e){ try { qHero.focus(); } catch(e2){} } };

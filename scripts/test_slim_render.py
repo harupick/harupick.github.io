@@ -36,6 +36,7 @@ def main() -> int:
     data = B.load_data(ROOT)
     trends = B.price_trends(B.load_price_history(ROOT))
     cats = {c["id"]: c["label"] for c in data["categories"]}
+    cat_short = {c["id"]: (c.get("short") or c["label"]) for c in data["categories"]}   # v53/v26.10: 카드 .p-cat 짧은 표시명
     dcounts = B.category_counts(data)
     detail = B.detail_ids(ROOT, data)
 
@@ -48,6 +49,7 @@ def main() -> int:
     var DETAIL = new Set({json.dumps(sorted(detail), ensure_ascii=False)});
     var COUNTS = {json.dumps(dcounts, ensure_ascii=False)};
     var LABELS = {json.dumps(cats, ensure_ascii=False)};
+    var CSHORT = {json.dumps({c["id"]: c["short"] for c in data["categories"] if c.get("short")}, ensure_ascii=False)};
     var ICON = {{ heart: {json.dumps(B.HEART_SVG)} }};
     {pure}
     globalThis.__render = renderCardJS;
@@ -71,7 +73,7 @@ def main() -> int:
     # 2) renderCardJS == build.render_card (전 상품)
     mismatches = []
     for p in all_items:
-        want = B.render_card(p, cats, dcounts, detail, trends)
+        want = B.render_card(p, cats, dcounts, detail, trends, cat_short=cat_short)
         got = ctx.eval("__render(" + json.dumps(p, ensure_ascii=False) + ")")
         if want != got:
             mismatches.append(p["id"])
