@@ -2450,8 +2450,8 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
     # v25.5: 가격 행은 '총액 낮음'(총액 기준임을 명시) + 단위가격 보조줄 병기(단위당 역전 오해 방지)
     wp_a_tag = '<span class="hd-win-tag">총액 낮음</span>' if pa_n < pb_n else ""
     wp_b_tag = '<span class="hd-win-tag">총액 낮음</span>' if pb_n < pa_n else ""
-    wr_a_tag = '<span class="hd-win-tag">우세</span>' if ra_n > rb_n else ""
-    wr_b_tag = '<span class="hd-win-tag">우세</span>' if rb_n > ra_n else ""
+    wr_a_tag = '<span class="hd-win-tag">리뷰 많음</span>' if ra_n > rb_n else ""
+    wr_b_tag = '<span class="hd-win-tag">리뷰 많음</span>' if rb_n > ra_n else ""
     ua, ub = hero_unit_short(a.get("unitPrice")), hero_unit_short(b.get("unitPrice"))
     ua_html = f'<em class="hd-unit">{esc_text(ua)}</em>' if ua else ""
     ub_html = f'<em class="hd-unit">{esc_text(ub)}</em>' if ub else ""
@@ -2468,7 +2468,7 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         '          <div class="hero-copy">',
         f'            <span class="hero-kicker">{kicker}</span>',
         f'            <h2>{esc_text(pair["head"])}<br> <span class="hl">{la}</span> vs <span class="hl">{lb}</span></h2>',
-        f'            <p class="hero-verdict"><span class="hv-k">한줄 결론</span> <span class="hv-t">{verdict}</span></p>',
+        f'            <p class="hero-verdict"><span class="hv-k">한눈에 결론</span> <span class="hv-t">{verdict}</span></p>',
         '            <div class="hero-pros" role="group" aria-label="이런 분께 딱!">',
         '              <span class="hero-pros-badge">이런 분께 딱!</span>',
         f'              <div class="hero-pros-row"><span class="hp-side" aria-label="A · {la}">A</span> <span class="hp-fit">{esc_text(pair["fitA"])}</span></div>',
@@ -2488,10 +2488,10 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         '              </span>',
         '            </div>',
         '            <div class="btn-row hero-btns">',
-        f'              {hero_buy_link(a, "A 가격 확인 →")}',
-        f'              {hero_buy_link(b, "B 가격 확인 →")}',
-        f'              <button class="btn hero-save-all" type="button" data-hero-save="{esc_attr(cmp_val)}">둘 다 찜하기</button>',
-        f'              <button class="btn" type="button" data-hero-cmp="{esc_attr(cmp_val)}" aria-label="오늘의 맞대결 비교표 열기">비교표</button>',
+        f'              {hero_buy_link(a, "A 현재가 보기 →")}',
+        f'              {hero_buy_link(b, "B 현재가 보기 →")}',
+        f'              <button class="btn hero-save-all" type="button" data-hero-save="{esc_attr(cmp_val)}">둘 다 찜</button>',
+        f'              <button class="btn" type="button" data-hero-cmp="{esc_attr(cmp_val)}" aria-label="오늘의 맞대결 상세 비교 열기">상세 비교</button>',
         '            </div>',
         hero_quiz_html(pair),
         '          </div>',

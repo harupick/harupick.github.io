@@ -631,7 +631,7 @@
     const wrA = ra !== null && rb !== null && ra > rb, wrB = ra !== null && rb !== null && rb > ra;
     const revA = ra !== null ? commaNum(ra) + "개" : "—";
     const revB = rb !== null ? commaNum(rb) + "개" : "—";
-    const wt = '<span class="hd-win-tag">우세</span>';
+    const wt = '<span class="hd-win-tag">리뷰 많음</span>';
     const wtP = '<span class="hd-win-tag">총액 낮음</span>';   /* v25.5: 가격 행은 총액 기준임을 명시 */
     const unitA = heroUnitShort(a), unitB = heroUnitShort(b);
     const unitAHtml = unitA ? '<em class="hd-unit">' + esc(unitA) + '</em>' : '';
@@ -642,7 +642,7 @@
       + '<div class="hero-copy">'
       + '<span class="hero-kicker">' + kicker + '</span>'
       + '<h2>' + esc(pair.head) + '<br> <span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
-      + '<p class="hero-verdict"><span class="hv-k">한줄 결론</span> <span class="hv-t">' + esc(pair.verdict || "") + '</span></p>'
+      + '<p class="hero-verdict"><span class="hv-k">한눈에 결론</span> <span class="hv-t">' + esc(pair.verdict || "") + '</span></p>'
       + '<div class="hero-pros" role="group" aria-label="이런 분께 딱!">'
       + '<span class="hero-pros-badge">이런 분께 딱!</span>'
       + '<div class="hero-pros-row"><span class="hp-side" aria-label="A · ' + esc(pair.shortA) + '">A</span> <span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
@@ -662,10 +662,10 @@
       + '</span>'
       + '</div>'
       + '<div class="btn-row hero-btns">'
-      + heroBuyHtml(a, 'A 가격 확인 →')
-      + heroBuyHtml(b, 'B 가격 확인 →')
-      + '<button class="btn hero-save-all" type="button" data-hero-save="' + esc(cmpVal) + '">둘 다 찜하기</button>'
-      + '<button class="btn" type="button" data-hero-cmp="' + esc(cmpVal) + '" aria-label="오늘의 맞대결 비교표 열기">비교표</button>'
+      + heroBuyHtml(a, 'A 현재가 보기 →')
+      + heroBuyHtml(b, 'B 현재가 보기 →')
+      + '<button class="btn hero-save-all" type="button" data-hero-save="' + esc(cmpVal) + '">둘 다 찜</button>'
+      + '<button class="btn" type="button" data-hero-cmp="' + esc(cmpVal) + '" aria-label="오늘의 맞대결 상세 비교 열기">상세 비교</button>'
       + '</div>'
       + heroQuizHtml(pair)
       + '</div>'
