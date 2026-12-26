@@ -2132,7 +2132,18 @@
   .calc-tip b { color: var(--ink); font-weight: 700; }
   .calc-warn { color: #B45309; font-weight: 700; }
   html[data-theme="dark"] .calc-warn { color: #FBBF24; }
-  @media (max-width: 520px) { .calc-prods { max-height: 112px; } .calc-prods .f-opt { height: 30px; font-size: 12.5px; } }  /* v24.1: 해시 딥링크(#id)로 이동한 카드 — 2.4초 강조 테두리 */
+  @media (max-width: 520px) { .calc-prods { max-height: 112px; } .calc-prods .f-opt { height: 30px; font-size: 12.5px; } }
+  /* v35: 전기세 계산기 모바일 가로 넘침 원천 차단 (라벨 상단 스택 + 100vw 고정) */
+  @media (max-width: 520px) {
+    #calcModal .calc-sheet { width: 100%; max-width: 100%; overflow-x: hidden; padding: 18px 0 20px; }
+    #calcModal .calc-head { padding: 0 48px 12px 16px; }
+    #calcModal .finder-pane { padding: 12px 16px 18px; width: 100%; max-width: 100%; box-sizing: border-box; overflow-x: hidden; }
+    #calcModal .f-row { flex-direction: column; align-items: stretch; gap: 6px; width: 100%; min-width: 0; }
+    #calcModal .f-q { width: auto; padding-top: 0; }
+    #calcModal .calc-cmp-pick { flex-direction: column; align-items: stretch; gap: 5px; width: 100%; min-width: 0; }
+    #calcModal .calc-sel { flex: none; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+    #calcModal .calc-out, #calcModal .calc-bars, #calcModal .calc-tip, #calcModal .calc-note { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; }
+  }  /* v24.1: 해시 딥링크(#id)로 이동한 카드 — 2.4초 강조 테두리 */
   .p-card.hp-hash-target { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(20,20,20,.30), 0 18px 40px rgba(20,20,20,.16); }
   html[data-theme="dark"] .p-card.hp-hash-target { border-color: var(--accent-ink); box-shadow: 0 0 0 3px rgba(120,160,210,.40), 0 18px 40px rgba(0,0,0,.45); }
 
