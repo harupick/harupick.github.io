@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "appliance",
     "label": "생활·계절가전",
@@ -378,8 +378,8 @@
       "kind": "ad",
       "name": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
       "brand": "한일의료기",
-      "price": 14850,
-      "priceText": "14,850원",
+      "price": 15790,
+      "priceText": "15,790원",
       "unitPrice": null,
       "reviews": 8033,
       "fit": "사무실 의자·책상 앞 앉는 자리가 시릴 때 큰 전기장판 대신 딱이에요.",
@@ -387,7 +387,7 @@
       "link": "https://link.coupang.com/a/jCQUKYKgXk",
       "img": "img/seatcushion.jpg",
       "imgUrl": "https://harupick.github.io/img/seatcushion.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "20W 저전력",
         "황토",
@@ -395,7 +395,7 @@
       ],
       "band": "low",
       "search": "한일의료기 탄소열선 전기방석 HL-100(20) 황토 45x45 사무실 의자 좌식 겨울 20W",
-      "meta": "리뷰 8,033개 · 20W · 황토 · 의자·좌식용 · 12/23 기준",
+      "meta": "리뷰 8,033개 · 20W · 황토 · 의자·좌식용 · 12/27 기준",
       "imgAlt": "한일의료기 탄소열선 전기방석",
       "badges": [
         {
@@ -558,7 +558,7 @@
       "link": "https://link.coupang.com/a/jGFKnP41Nk",
       "img": "img/heater-nico-nkh1001s.jpg",
       "imgUrl": "https://harupick.github.io/img/heater-nico-nkh1001s.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "2,000W",
         "무풍 난방",
@@ -567,7 +567,7 @@
       ],
       "band": "low",
       "search": "니코 컨벡션 히터 NKH-1001S 2000W 무풍 침실 보조 난방 전기세",
-      "meta": "리뷰 192개 · 2,000W · 3단 온도조절 · 12/22 기준",
+      "meta": "리뷰 192개 · 2,000W · 3단 온도조절 · 12/27 기준",
       "imgAlt": "니코 컨벡션 히터 NKH-1001S",
       "badges": [
         {

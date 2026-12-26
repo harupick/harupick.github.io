@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "outdoor",
     "label": "차량·캠핑·아웃도어",
@@ -267,7 +267,7 @@
       "link": "https://link.coupang.com/a/jGKIBSh4km",
       "img": "img/campchair-comet.jpg",
       "imgUrl": "https://harupick.github.io/img/campchair-comet.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "와이드 2개 세트",
@@ -275,7 +275,7 @@
       ],
       "band": "mid",
       "search": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 수납가방 세트 캠핑의자 차박 피크닉",
-      "meta": "리뷰 13,591개 · 의자 2개+수납가방 2개 · 로켓배송 · 12/22 기준",
+      "meta": "리뷰 13,591개 · 의자 2개+수납가방 2개 · 로켓배송 · 12/27 기준",
       "imgAlt": "코멧 편안한 아웃도어 와이드 캠핑 의자 2개 세트",
       "badges": [
         {
@@ -388,14 +388,14 @@
       "link": "https://link.coupang.com/a/jH9QSFKLPV",
       "img": "img/airpump-xiaomi-2.jpg",
       "imgUrl": "https://harupick.github.io/img/airpump-xiaomi-2.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "에어펌프",
         "차량"
       ],
       "band": "mid",
       "search": "샤오미 에어펌프 2",
-      "meta": "리뷰 55개 · 12/23 기준",
+      "meta": "리뷰 55개 · 12/27 기준",
       "imgAlt": "샤오미 에어펌프 2",
       "badges": [
         {
@@ -442,14 +442,14 @@
       "link": "https://link.coupang.com/a/jH9T95Cf6q",
       "img": "img/camptable-naturehike.jpg",
       "imgUrl": "https://harupick.github.io/img/camptable-naturehike.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "캠핑 테이블",
         "접이식"
       ],
       "band": "mid",
       "search": "네이처하이크 접이식 테이블",
-      "meta": "12/23 기준",
+      "meta": "12/27 기준",
       "imgAlt": "네이처하이크 접이식 테이블",
       "badges": [
         {
@@ -542,8 +542,8 @@
       "kind": "ad",
       "name": "빈슨메시프 레아 머미형 캠핑 침낭, 그린, 4개",
       "brand": "빈슨메시프",
-      "price": 63000,
-      "priceText": "63,000원",
+      "price": 70200,
+      "priceText": "70,200원",
       "unitPrice": "1개당 약 15,750원",
       "reviews": 7189,
       "fit": "머미형 캠핑 침낭 4개가 한 묶음이라 가족·단체 캠핑에서 인원수만큼 챙기기 좋아요.",
@@ -551,7 +551,7 @@
       "link": "https://link.coupang.com/a/jJEvmJyZTE",
       "img": "img/sleepingbag-vinson.jpg",
       "imgUrl": "https://harupick.github.io/img/sleepingbag-vinson.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "4개 묶음",
@@ -559,7 +559,7 @@
       ],
       "band": "mid",
       "search": "빈슨메시프 레아 머미형 캠핑 침낭 그린 4개",
-      "meta": "리뷰 7,189개 · 4개 묶음 · 1개당 약 15,750원 · 로켓배송 · 12/24 기준",
+      "meta": "리뷰 7,189개 · 4개 묶음 · 1개당 약 15,750원 · 로켓배송 · 12/27 기준",
       "imgAlt": "빈슨메시프 레아 머미형 캠핑 침낭",
       "badges": [
         {
@@ -652,8 +652,8 @@
       "kind": "ad",
       "name": "에이피디엠 심플스타일 보냉백, 레드, 3개",
       "brand": "에이피디엠",
-      "price": 15360,
-      "priceText": "15,360원",
+      "price": 17040,
+      "priceText": "17,040원",
       "unitPrice": "3개 묶음",
       "reviews": 5266,
       "fit": "장보기·나들이 음식을 담는 심플스타일 보냉백 3개 묶음이에요.",
@@ -661,7 +661,7 @@
       "link": "https://link.coupang.com/a/jJEwVrFzyu",
       "img": "img/coolbag-apdm.jpg",
       "imgUrl": "https://harupick.github.io/img/coolbag-apdm.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "3개 묶음",
@@ -669,7 +669,7 @@
       ],
       "band": "low",
       "search": "에이피디엠 심플스타일 보냉백 레드 3개",
-      "meta": "리뷰 5,266개 · 3개 묶음 · 로켓배송 · 12/24 기준",
+      "meta": "리뷰 5,266개 · 3개 묶음 · 로켓배송 · 12/27 기준",
       "imgAlt": "에이피디엠 심플스타일 보냉백",
       "badges": [
         {

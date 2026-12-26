@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "desk_office",
     "label": "사무·문구·책상템",
@@ -305,7 +305,7 @@
       "link": "https://link.coupang.com/a/jGIHcG4lxc",
       "img": "img/monitorarm-nb-f80.jpg",
       "imgUrl": "https://harupick.github.io/img/monitorarm-nb-f80.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "싱글",
         "가스스프링",
@@ -314,7 +314,7 @@
       ],
       "band": "mid",
       "search": "노스바유 싱글 모니터암 NB F80 화이트 가스스프링 베사 책상 정리",
-      "meta": "리뷰 8,315개 · 최대 9kg·32인치 · 가스스프링 · 12/22 기준",
+      "meta": "리뷰 8,315개 · 최대 9kg·32인치 · 가스스프링 · 12/27 기준",
       "imgAlt": "노스바유 싱글 모니터암 NB F80",
       "badges": [
         {
@@ -407,8 +407,8 @@
       "kind": "ad",
       "name": "레토 짱구는 못말려 대형 마우스 장패드, 파자마, 2개",
       "brand": "레토",
-      "price": 14800,
-      "priceText": "14,800원",
+      "price": 17500,
+      "priceText": "17,500원",
       "unitPrice": "1장당 약 7,400원 (14,800원÷2)",
       "reviews": 5221,
       "fit": "책상 위 키보드·마우스를 한 장에 덮는 짱구 장패드 2개 세트. 책상 매트를 새로 깔고 싶을 때.",
@@ -416,7 +416,7 @@
       "link": "https://link.coupang.com/a/jH1LPc2KAu",
       "img": "img/deskmat-leto.jpg",
       "imgUrl": "https://harupick.github.io/img/deskmat-leto.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "2개 세트",
@@ -424,7 +424,7 @@
       ],
       "band": "low",
       "search": "레토 짱구는 못말려 대형 마우스 장패드 파자마 2개 장패드 책상 매트",
-      "meta": "리뷰 5,221개 · 780×300mm · 2개 세트 · 로켓배송 · 12/23 기준",
+      "meta": "리뷰 5,221개 · 780×300mm · 2개 세트 · 로켓배송 · 12/27 기준",
       "imgAlt": "레토 짱구는 못말려 대형 마우스 장패드",
       "badges": [
         {
@@ -526,14 +526,14 @@
       "link": "https://link.coupang.com/a/jH9wvII80i",
       "img": "img/webcam-logitech-c920.jpg",
       "imgUrl": "https://harupick.github.io/img/webcam-logitech-c920.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "웹캠",
         "재택회의"
       ],
       "band": "high",
       "search": "로지텍 C920 웹캠",
-      "meta": "리뷰 712개 · 12/23 기준",
+      "meta": "리뷰 712개 · 12/27 기준",
       "imgAlt": "로지텍 C920 웹캠",
       "badges": [
         {
@@ -578,14 +578,14 @@
       "link": "https://link.coupang.com/a/jH9yWvyW6M",
       "img": "img/footrest-fellowes.jpg",
       "imgUrl": "https://harupick.github.io/img/footrest-fellowes.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "풋레스트",
         "책상템"
       ],
       "band": "low",
       "search": "펠로우즈 발 받침대",
-      "meta": "리뷰 37개 · 12/23 기준",
+      "meta": "리뷰 37개 · 12/27 기준",
       "imgAlt": "펠로우즈 발 받침대",
       "badges": [
         {

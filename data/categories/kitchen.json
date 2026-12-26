@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "kitchen",
     "label": "주방·조리·식기",
@@ -797,8 +797,8 @@
       "kind": "ad",
       "name": "테팔 인덕션 프라이팬 28cm",
       "brand": "테팔",
-      "price": 56660,
-      "priceText": "56,660원",
+      "price": 53160,
+      "priceText": "53,160원",
       "unitPrice": "28cm · 인덕션 가능",
       "reviews": 374,
       "fit": "계란부터 볶음까지 자주 쓰는 크기로 한 팬 해결하기 좋아요.",
@@ -806,14 +806,14 @@
       "link": "https://link.coupang.com/a/jH91WnB5EG",
       "img": "img/pan-tefal-28cm.jpg",
       "imgUrl": "https://harupick.github.io/img/pan-tefal-28cm.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "프라이팬",
         "인덕션"
       ],
       "band": "mid",
       "search": "테팔 인덕션 프라이팬 28cm",
-      "meta": "리뷰 374개 · 12/23 기준",
+      "meta": "리뷰 374개 · 12/27 기준",
       "imgAlt": "테팔 인덕션 프라이팬 28cm",
       "badges": [
         {
@@ -856,14 +856,14 @@
       "link": "https://link.coupang.com/a/jH94fi9tUy",
       "img": "img/container-locknlock-bisfree.jpg",
       "imgUrl": "https://harupick.github.io/img/container-locknlock-bisfree.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "밀폐용기",
         "보관"
       ],
       "band": "mid",
       "search": "락앤락 비스프리 밀폐용기",
-      "meta": "리뷰 178개 · 12/23 기준",
+      "meta": "리뷰 178개 · 12/27 기준",
       "imgAlt": "락앤락 비스프리 밀폐용기",
       "badges": [
         {
@@ -915,14 +915,14 @@
       "link": "https://link.coupang.com/a/jIb9hpf3sG",
       "img": "img/tumbler-stanley-quencher-887.jpg",
       "imgUrl": "https://harupick.github.io/img/tumbler-stanley-quencher-887.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "텀블러",
         "대용량"
       ],
       "band": "mid",
       "search": "스탠리 퀜처 텀블러 887ml",
-      "meta": "리뷰 51,582개 · 12/23 기준",
+      "meta": "리뷰 51,582개 · 12/27 기준",
       "imgAlt": "스탠리 퀜처 텀블러 887ml",
       "badges": [
         {

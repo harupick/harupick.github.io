@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "fashion",
     "label": "패션·잡화",
@@ -138,7 +138,7 @@
       "link": "https://link.coupang.com/a/jGw9F7wEzA",
       "img": "img/gloves-naesongpum.jpg",
       "imgUrl": "https://harupick.github.io/img/gloves-naesongpum.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "기모 안감",
@@ -146,7 +146,7 @@
       ],
       "band": "low",
       "search": "내손품 naespor 스마트폰 터치 기모 방한장갑 2개",
-      "meta": "리뷰 204개 · 2개(1세트) · 로켓배송 · 12/22 기준",
+      "meta": "리뷰 204개 · 2개(1세트) · 로켓배송 · 12/27 기준",
       "imgAlt": "내손품 스마트폰 터치 기모 방한장갑 2개",
       "badges": [
         {
@@ -258,7 +258,7 @@
       "link": "https://link.coupang.com/a/jGKKRZaZVc",
       "img": "img/vest-topboy.jpg",
       "imgUrl": "https://harupick.github.io/img/vest-topboy.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "무료배송",
         "초경량",
@@ -266,7 +266,7 @@
       ],
       "band": "mid",
       "search": "TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 TC010 겨울 이너 조끼 빅사이즈",
-      "meta": "리뷰 10,257개 · 남녀공용 S~4XL · 무료배송 · 12/22 기준",
+      "meta": "리뷰 10,257개 · 남녀공용 S~4XL · 무료배송 · 12/27 기준",
       "imgAlt": "TOPBOY 남녀공용 초경량 U넥 패딩조끼",
       "badges": [
         {
@@ -377,7 +377,7 @@
       "link": "https://link.coupang.com/a/jH1Z5OkC2S",
       "img": "img/muffler-withers.jpg",
       "imgUrl": "https://harupick.github.io/img/muffler-withers.jpg",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "2종 세트",
@@ -385,7 +385,7 @@
       ],
       "band": "low",
       "search": "위더스 플레인 체크 머플러 2종 세트 겨울 목도리",
-      "meta": "리뷰 746개 · 2종 세트 · 로켓배송 · 12/23 기준",
+      "meta": "리뷰 746개 · 2종 세트 · 로켓배송 · 12/27 기준",
       "imgAlt": "위더스 플레인 체크 머플러 2종 세트",
       "badges": [
         {
@@ -438,7 +438,7 @@
       "link": "https://link.coupang.com/a/jJExGNyHTM",
       "img": "img/muffler-susda.jpg",
       "imgUrl": "https://harupick.github.io/img/muffler-susda.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "파시미나",
@@ -446,7 +446,7 @@
       ],
       "band": "low",
       "search": "수스다 베이직 파시미나 소프트 머플러",
-      "meta": "리뷰 2,884개 · 로켓배송 · 12/24 기준",
+      "meta": "리뷰 2,884개 · 로켓배송 · 12/27 기준",
       "imgAlt": "수스다 베이직 파시미나 소프트 머플러",
       "badges": [
         {
@@ -483,8 +483,8 @@
       "kind": "ad",
       "name": "인콘트로 이중 후드 넥 워머, 블랙, 1개",
       "brand": "인콘트로",
-      "price": 9900,
-      "priceText": "9,900원",
+      "price": 9470,
+      "priceText": "9,470원",
       "unitPrice": "1개당 9,900원",
       "reviews": 2441,
       "fit": "목과 귀까지 덮는 이중 후드형 넥 워머로, 자전거·오토바이 출퇴근에 쓰기 좋아요.",
@@ -492,7 +492,7 @@
       "link": "https://link.coupang.com/a/jJEyrtzQXY",
       "img": "img/neckwarmer-incon.jpg",
       "imgUrl": "https://harupick.github.io/img/neckwarmer-incon.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "이중 후드",
@@ -500,7 +500,7 @@
       ],
       "band": "low",
       "search": "인콘트로 이중 후드 넥 워머 블랙",
-      "meta": "리뷰 2,441개 · 로켓배송 · 12/24 기준",
+      "meta": "리뷰 2,441개 · 로켓배송 · 12/27 기준",
       "imgAlt": "인콘트로 이중 후드 넥 워머",
       "badges": [
         {
@@ -538,8 +538,8 @@
       "kind": "ad",
       "name": "제코 파워터치 방한 장갑 ZMG1605, 네이비, 1개",
       "brand": "제코",
-      "price": 5930,
-      "priceText": "5,930원",
+      "price": 5590,
+      "priceText": "5,590원",
       "unitPrice": "1세트당 5,930원",
       "reviews": 1397,
       "fit": "손가락 터치가 되는 방한 장갑 한 켤레로, 겨울 출퇴근용으로 부담 없는 가격이에요.",
@@ -547,7 +547,7 @@
       "link": "https://link.coupang.com/a/jJEzc4Whum",
       "img": "img/gloves-zeco-zmg1605.jpg",
       "imgUrl": "https://harupick.github.io/img/gloves-zeco-zmg1605.jpg",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "터치 겸용",
@@ -555,7 +555,7 @@
       ],
       "band": "low",
       "search": "제코 파워터치 방한 장갑 ZMG1605 네이비",
-      "meta": "리뷰 1,397개 · 1켤레 · 로켓배송 · 12/24 기준",
+      "meta": "리뷰 1,397개 · 1켤레 · 로켓배송 · 12/27 기준",
       "imgAlt": "제코 파워터치 방한 장갑 ZMG1605",
       "badges": [
         {

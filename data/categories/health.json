@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://harupick.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -125,8 +125,8 @@
       "kind": "ad",
       "name": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p",
       "brand": "종근당건강",
-      "price": 23520,
-      "priceText": "23,520원",
+      "price": 24010,
+      "priceText": "24,010원",
       "unitPrice": "1포당 약 118원",
       "reviews": 9449,
       "fit": "매일 한 포씩 200일 분량. 유산균 입문용으로 가격 부담이 적어요.",
@@ -134,7 +134,7 @@
       "link": "https://link.coupang.com/a/jGw37AyhJQ",
       "img": "img/lactofit-plus.jpg",
       "imgUrl": "https://harupick.github.io/img/lactofit-plus.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "로켓배송",
         "200포",
@@ -142,7 +142,7 @@
       ],
       "band": "mid",
       "search": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p 유산균",
-      "meta": "리뷰 9,449개 · 2g×200포 · 로켓배송 · 12/22 기준",
+      "meta": "리뷰 9,449개 · 2g×200포 · 로켓배송 · 12/27 기준",
       "imgAlt": "종근당건강 락토핏 생유산균 플러스 프로바이오틱스 200p",
       "badges": [
         {
@@ -184,11 +184,11 @@
       "unitPrice": "팔뚝형 · 커프 24~36cm · 120회 저장",
       "reviews": null,
       "fit": "집에서 팔뚝형으로 혈압을 재고 기록을 남기기 좋은 가정용 자동 전자 혈압계. 명절 부모님 선물 후보로 보는 제품이에요. 의료기기 허가 정보는 판매 페이지에서 확인하세요.",
-      "con": "단점: 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음",
+      "con": "단점: 현재 일시품절(12/27 확인) · 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음",
       "link": "https://link.coupang.com/a/jGIJ1ivUUS",
       "img": "img/bpmonitor-rosemax-mj701f.jpg",
       "imgUrl": "https://harupick.github.io/img/bpmonitor-rosemax-mj701f.jpg",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "tags": [
         "팔뚝형",
         "120회 저장",
@@ -197,7 +197,7 @@
       ],
       "band": "mid",
       "search": "녹십자 로즈맥스 자동 전자 혈압계 MJ701f 가정용 팔뚝형 부모님 선물 혈압측정",
-      "meta": "팔뚝형 · 커프 24~36cm · 120회 저장 · 의료기기 · 가격 변동 가능 · 12/22 기준",
+      "meta": "일시품절 · 팔뚝형 · 커프 24~36cm · 120회 저장 · 의료기기 · 가격 변동 가능 · 12/27 기준",
       "imgAlt": "녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
       "badges": [
         {
