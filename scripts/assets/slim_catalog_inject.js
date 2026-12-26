@@ -261,7 +261,6 @@
         shelves.forEach(function(sh){ $$(".p-card", sh).forEach(function(c){ origOrder.set(c, idx++); }); });
         if(typeof SS_INDEX !== "undefined") SS_INDEX = null;   // 검색 제안 인덱스 재계산
         updateChipCounts();
-        buildCatGrid();
         buildCatSheet();
         applySort();
         applyFilter();
@@ -273,14 +272,6 @@
         if(typeof icsRefreshCatalog === "function") icsRefreshCatalog();
         if(typeof pcRefreshCatalog === "function") pcRefreshCatalog();
         if(loaded.has("info")){ var fb = document.getElementById("infoFallback"); if(fb && fb.parentNode) fb.parentNode.removeChild(fb); }
-        // 홈 픽·정보 카드가 이제 로드됐으면 채운다 (비어 있을 때만)
-        var picks = $("#homePicks"), info = $("#homeInfo");
-        if(picks && !picks.children.length && typeof PICK_IDS !== "undefined"){
-          PICK_IDS.forEach(function(id){ var c = cloneCard(id, { pill: "에디터 픽" }); if(c) picks.appendChild(c); });
-        }
-        if(info && !info.children.length && typeof INFO_IDS !== "undefined"){
-          INFO_IDS.forEach(function(id){ var c = cloneCard(id); if(c) info.appendChild(c); });
-        }
         // v24: 샤드로 카드가 늘었으니 계산기·검색 시트·3초 맞춤 픽·히어로를 최신 DOM 기준으로 갱신
         if(typeof calcRefreshCatalog === "function") calcRefreshCatalog();
         if(typeof ftyFillCounts === "function") ftyFillCounts();

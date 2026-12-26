@@ -23,11 +23,10 @@
     "app.de963f58.css",
     "app.347f7e99.css",
     "app.5c91d129.css",
-    "app.c4bc6d4f.css"
+    "app.c4bc6d4f.css",
+    "app.4ca7be78.css"
   ],
   "js": [
-    "app.54b4b584.js",
-    "app.57231bb6.js",
     "app.6d7693c6.js",
     "app.7012486f.js",
     "app.80b93105.js",
@@ -50,6 +49,7 @@
     "app.04503e4e.js",
     "app.ac92cde2.js",
     "app.2ac590ab.js",
-    "app.ba30145d.js"
+    "app.ba30145d.js",
+    "app.c7f5a297.js"
   ]
 }

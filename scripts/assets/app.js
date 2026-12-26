@@ -78,8 +78,6 @@
   const resultCount = $("#resultCount");
   const activeSummary = $("#activeSummary");
   const resetFilter = $("#resetFilter");
-  const locRow = $("#locRow");
-  const locChip = $("#locChip");
 
   const compareBar = $("#compareBar");
   const cbThumbs = $("#cbThumbs");
@@ -175,9 +173,7 @@
   function countByCat(key){ return cards.filter(c => c.dataset.cat === key).length; }
 
   /* ---------- Home curation: clone the canonical cards ---------- */
-  const PICK_IDS = ["airpurifier-samsung", "robot-teendow", "lactofit-plus", "moodlight-hp"];
   const COMPARE_EXAMPLE_IDS = ["mc607b", "wl05"];
-  const INFO_IDS = ["info-heating", "info-standby", "info-export", "info-tax"];
 
   /* ---------- v25.4: 베스트 상품 TOP 10 — 실데이터(리뷰 규모·확인된 가격 변동) 기반 참고 랭킹 엔진 (인위적 시간 회전 없음) ---------- */
   const TOP10_MIN_REVIEWS = 3000;   // 후보 풀: products.json 실수치(data-reviews) 3,000+ 검증 상품 (가짜 수치 없음)
@@ -446,12 +442,6 @@
     }
     return c;
   }
-  function buildHome(){
-    const picks = $("#homePicks"), info = $("#homeInfo");
-    if(picks) PICK_IDS.forEach(id => { const c = cloneCard(id, { pill: "에디터 픽" }); if(c) picks.appendChild(c); });
-    if(info) INFO_IDS.forEach(id => { const c = cloneCard(id); if(c) info.appendChild(c); });
-  }
-
   /* ---------- KST 오늘 날짜 (히어로 맞대결 날짜 시드) ---------- */
   const KST_WEEKDAY = ["일", "월", "화", "수", "목", "금", "토"];
   function kstToday(){
@@ -471,7 +461,6 @@
     };
   }
 
-  buildHome();
   renderTop10();
 
   /* ---------- 메인 히어로: KST 날짜 시드 일일 A vs B 비교 ---------- */
@@ -1051,19 +1040,6 @@
   function countBySit(key){
     return cards.filter(c => (c.dataset.sit || "").split(",").filter(Boolean).indexOf(key) !== -1).length;
   }
-  function tileMarkup(cat){
-    const n = countByCat(cat.key);
-    const ico = CAT_ICON[cat.key] || "";
-    return '<button class="cat-tile" type="button" data-goto-cat="' + cat.key + '">'
-      + '<span class="cat-ico">' + ico + '</span>'
-      + '<span class="ct-text"><span class="ct-name">' + esc(cat.short || cat.name) + '</span><span class="ct-count">' + n + '개</span></span>'
-      + '</button>';
-  }
-  function buildCatGrid(){
-    const g = $("#catGrid");
-    if(!g) return;
-    g.innerHTML = CATS.map(c => tileMarkup(c)).join("");
-  }
   function catSheetTile(cat){
     const n = countByCat(cat.key);
     const ico = CAT_ICON[cat.key] || "";
@@ -1226,22 +1202,6 @@
     if(excludeKind !== "rev" && sfRev) parts.push("리뷰 1만+");
     return parts;
   }
-  function locationText(){
-    const parts = [];
-    if(bestMode) parts.push("베스트 · 리뷰많은순");
-    if(activeGroup){ const g = GROUPS.find(x => x.key === activeGroup); if(g) parts.push(g.name); }
-    if(activeTab === "saved") parts.push("찜한 상품");
-    else if(activeTab === "all"){ if(!bestMode && !activeGroup) parts.push("전체 상품"); }
-    else if(activeTab !== "home") parts.push(CAT_NAME[activeTab] || activeTab);
-    if(activeChip !== "all") parts.push(CHIP_LABEL[activeChip]);
-    if(sitSel.size) parts.push("상황: " + Array.from(sitSel).map(x => SIT_LABEL[x] || x).join("·"));
-    sfParts().forEach(x => parts.push(x));
-    if(budgetSel) parts.push("예산: " + (FTY_BUDGET_LABEL[budgetSel] || budgetSel));
-    const kw = q.value.trim();
-    if(kw) parts.push('"' + kw + '" 검색');
-    if(sortSel.value !== "recommended" && !bestMode) parts.push(SORT_LABEL[sortSel.value] || sortSel.value);
-    return parts.join(" · ");
-  }
   /* v26.5: 상단 활성 조건 칩(#sfActiveChips) — 모든 적용 조건을 × 제거 칩으로 표시 */
   function sfActiveChipList(){
     const list = [];
@@ -1300,7 +1260,6 @@
     bestView.classList.toggle("hidden", !showBest);
     filterBar.classList.toggle("hidden", homeMode);
     shelvesView.classList.toggle("hidden", homeMode);
-    if(locRow) locRow.classList.toggle("hidden", homeMode);
 
     /* v26: 상품번호(#042) 검색 — 일치 카드 강조 + 결과 하단 '쿠팡에서 더 찾아보기' 1줄 */
     const kwCode = parseCodeQuery(kw);
@@ -2835,7 +2794,6 @@
     if(wasHome) scrollToResults();
   });
   if(resetFilter) resetFilter.addEventListener("click", resetAll);
-  if(locChip) locChip.addEventListener("click", resetAll);
   $("#dmSave").addEventListener("click", () => { if(currentDetailId) toggleSave(currentDetailId); });
   cbCompare.addEventListener("click", () => {
     const saved = cards.filter(c => isSaved(c.dataset.id));
@@ -2890,13 +2848,11 @@
       gotoSitChip(sitChip.dataset.sitChip);
       return;
     }
-    const goto = e.target.closest("[data-goto-tab],[data-goto-chip],[data-goto-sort],[data-goto-best]");
+    const goto = e.target.closest("[data-goto-sort],[data-goto-best]");
     if(goto){
       const gm = goto.closest(".modal");
       if(gm) closeModal(gm);
-      if(goto.dataset.gotoTab){ setTab(goto.dataset.gotoTab); }
-      else if(goto.dataset.gotoChip){ setChip(goto.dataset.gotoChip); }
-      else if(goto.dataset.gotoSort){ goSort(goto.dataset.gotoSort); }
+      if(goto.dataset.gotoSort){ goSort(goto.dataset.gotoSort); }
       else if(goto.hasAttribute("data-goto-best")){ goBest(); }
       return;
     }
@@ -2925,8 +2881,6 @@
     if(muc){ e.preventDefault(); const mm = muc.closest(".modal"); if(mm) closeModal(mm); openUnitCalc(); return; }
     const mics = e.target.closest("[data-menu-ics]");
     if(mics){ e.preventDefault(); const mm = mics.closest(".modal"); if(mm) closeModal(mm); openIcsModal(); return; }
-    const mchart = e.target.closest("[data-menu-chart]");
-    if(mchart){ e.preventDefault(); const mm = mchart.closest(".modal"); if(mm) closeModal(mm); openPriceChart(); return; }
     const tch = e.target.closest(".p-trend");
     if(tch){ const tcard = tch.closest(".p-card"); if(tcard && tcard.dataset.id){ e.preventDefault(); e.stopPropagation(); openPriceChart(tcard.dataset.id); return; } }
     const dmu = e.target.closest("#dmUnitBtn");
@@ -2970,8 +2924,6 @@
     if(oc){ e.preventDefault(); openCalcModal(); return; }
     const ouc = e.target.closest("[data-open-unitcalc]");
     if(ouc){ e.preventDefault(); openUnitCalc(); return; }
-    const cmpBtn = e.target.closest("[data-open-compare]");
-    if(cmpBtn){ e.preventDefault(); openCompareModal(); return; }
     if(e.target.closest(".sv-pick")) return;   /* v26.6: 찜 비교 체크박스 — 카드 상세 열림 방지 */
     const heart = e.target.closest("[data-save]");
     if(heart){ e.preventDefault(); e.stopPropagation(); toggleSave(heart.dataset.save); return; }
@@ -3713,10 +3665,6 @@
       b.classList.toggle("active", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
-    const desc = $("#menuThemeDesc");
-    if(desc) desc.textContent = r.bgPref === "auto" ? ("시즌 자동 · " + BG_LABEL[r.bg]) : BG_LABEL[r.bg];
-    const adesc = $("#menuAccentDesc");
-    if(adesc) adesc.textContent = r.acPref === "auto" ? ("시즌 자동 · " + ACCENT_LABEL[r.ac]) : ACCENT_LABEL[r.ac];
     const badge = $("#seasonBadge");
     if(badge) badge.hidden = r.bg !== "xmas";
     syncStudioUI();
@@ -4871,8 +4819,6 @@
       b.classList.toggle("active", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
-    const desc = $("#menuFontDesc");
-    if(desc) desc.textContent = FONT_LABEL[fs] || "보통";
   }
   function setFontScale(mode, persist){
     let v = "base";
@@ -5968,7 +5914,6 @@
     initFreshnessLabels();
   }
 
-  buildCatGrid();
   buildCatSheet();
   updateChipCounts();
   updateSavedUI();
