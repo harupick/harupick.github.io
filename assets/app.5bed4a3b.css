@@ -4799,9 +4799,14 @@ html.font-lg #hp26Cats .hp26-cat-count { font-size: 12px; }
   .hp26-catbar-in { padding: 0 14px; }
 }
 @media (max-width: 420px) {
-  /* v26.1: 360px 검색 시트 입력창 — 축약 placeholder('상품명 · #042 검색')가 끝까지 보이도록 */
+  /* v26.1: 360px 검색 입력창 — 축약 placeholder('상품명 · #042 검색')가 끝까지 보이도록 (홈 검색창 · 검색 시트 · 목록 헤더 검색줄) */
   .qs-input { font-size: 14px; padding: 0 40px 0 36px; }
   .qs-input::placeholder { font-size: 13.5px; }
+  .search-row { gap: 6px; }
+  .search-field::before { left: 10px; width: 14px; height: 14px; margin-top: -7px; }
+  .search-input { padding: 0 12px 0 30px; font-size: 13.5px; }
+  .search-input::placeholder { font-size: 12.5px; }
+  .sort-sel { padding: 0 24px 0 9px; font-size: 11.5px; background-position: right 7px center; background-size: 10px; }
 }
 @media (min-width: 1025px) {
   /* PC: 한눈에 정렬되는 컴팩트 2줄 랩 — 종수 표기는 생략해 바 높이를 ~76px로 유지 */
