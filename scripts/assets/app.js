@@ -3103,6 +3103,7 @@
     if(location.hash === "#calc"){ openCalcModal(); return; }   /* v25.5: /#calc → 전기세 계산기 */
     if(location.hash === "#search"){ focusHeroSearch(); return; }   /* v26.2: /#search → 검색창 포커스 */
     if(location.hash === "#heroSection" || location.hash === "#matchQuizBox"){ quizLanding(true); return; }   /* v26.7: 공유 도전장 착지 */
+    if(location.hash === "#finder"){ try{ openFinderTry(); }catch(e){} return; }
     const ck = catFromHash();   /* v26.5: #cat-<key> / #cat=<key> 카테고리 해시 + 구 키 alias */
     if(ck){ if(CAT_NAME[ck]) gotoCategory(ck); return; }
     const id = productIdFromHash();
@@ -3116,6 +3117,7 @@
     if(location.hash === "#calc"){ openCalcModal(); return true; }   /* v25.5: /#calc → 전기세 계산기 */
     if(location.hash === "#search") return focusHeroSearch();   /* v26.2: /#search → 검색창 포커스 */
     if(location.hash === "#heroSection" || location.hash === "#matchQuizBox") return quizLanding(false);   /* v26.7: 공유 도전장 착지 */
+    if(location.hash === "#finder"){ try{ openFinderTry(); }catch(e){} return; }
     const ck = catFromHash();   /* v26.5: #cat-<key> / #cat=<key> 카테고리 해시 + 구 키 alias */
     if(ck){ if(CAT_NAME[ck]){ gotoCategory(ck); return true; } }
     const id = productIdFromHash();
