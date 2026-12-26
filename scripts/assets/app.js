@@ -6450,26 +6450,29 @@
     hpTrk("affiliate_click", { store: store, product_id: pid, location: loc });
   }, true);
 
-/* v50: 히어로 3칸 퀵 필터(1만 원 이하 · 리뷰 1만+) */
+/* v51: 히어로 3칸 퀵 필터 — 실제 내장 budgetSel="b1" & sortSel="reviews" + 목록 전환 */
 document.addEventListener("click", (e) => {
   const btn = e.target.closest && e.target.closest("[data-hp-quick]");
   if(!btn) return;
   const kind = btn.getAttribute("data-hp-quick");
-  const allSec = document.getElementById("allSection") || document.getElementById("products") || document.querySelector(".controls");
+  activeTab = "all";
+  activeGroup = null;
+  bestMode = false;
+  activeChip = "all";
+  sitSel.clear();
+  passSel.clear();
+  budgetSel = null;
+  if(q) q.value = "";
   if(kind === "under10k"){
-    const b = document.getElementById("budgetSel");
-    if(b){
-      const opt = Array.from(b.options).find(o => o.value === "10000" || /1만/.test(o.text));
-      if(opt){ b.value = opt.value; b.dispatchEvent(new Event("change", { bubbles: true })); }
-    }
-    if(allSec) allSec.scrollIntoView({ behavior: "smooth", block: "start" });
+    budgetSel = "b1";
   } else if(kind === "rev10k"){
     const s = document.getElementById("sortSel");
     if(s){
       const opt = Array.from(s.options).find(o => /rev/i.test(o.value) || /리뷰/.test(o.text));
-      if(opt){ s.value = opt.value; s.dispatchEvent(new Event("change", { bubbles: true })); }
+      if(opt) s.value = opt.value;
     }
-    if(allSec) allSec.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+  try { apply(); } catch(_err) {}
+  try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch(_err) { window.scrollTo(0, 0); }
 });
 })();
