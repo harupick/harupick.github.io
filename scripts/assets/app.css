@@ -5351,3 +5351,17 @@ html.font-xl .spa-badge { min-height: 28px; }
 @media (prefers-reduced-motion: reduce) {
   .saved-price-banner * { transition: none !important; animation: none !important; }
 }
+
+/* ==========================================================================
+   v26.9 — ① 맞대결 1초 퀴즈 정답 스포일러 방지 (.hq-hide)
+            정답 전: 가격·결론 자리를 '정답 후 공개' 칩으로 가림 → 퀴즈 선택/복원(.hqz.is-answered · .is-quiz-done) 시 원문 공개
+            (원문은 DOM 에 그대로 있고 CSS 로만 가리므로 검색·스크린리더·복사 동작에는 영향 없음)
+         ② 모바일 #heroSection 앵커 착지 — 섹션 최상단(퀴즈가 ~730px 아래)이 아니라 1초 퀴즈가 첫 화면 안에 오도록
+   ========================================================================== */
+.hero-slide .hq-hide{display:inline-block;max-width:100%;padding:0 5px;border-radius:5px;background:var(--line);color:transparent!important;font-size:0;line-height:1.55;letter-spacing:0;white-space:nowrap;vertical-align:baseline;user-select:none;-webkit-user-select:none}
+.hero-slide .hq-hide::before{content:"정답 후 공개";font-size:11px;font-weight:700;color:var(--sub);letter-spacing:-.01em}
+.hero-slide.is-quiz-done .hq-hide,.hero-slide:has(.hqz.is-answered) .hq-hide{display:inline;padding:0;background:transparent;color:inherit!important;font-size:inherit;letter-spacing:inherit;white-space:normal;user-select:auto;-webkit-user-select:auto}
+.hero-slide.is-quiz-done .hq-hide::before,.hero-slide:has(.hqz.is-answered) .hq-hide::before{content:none}
+html.font-lg .hero-slide .hq-hide::before{font-size:12.5px}
+@media (max-width:759px){#heroSection{scroll-margin-top:-330px}}
+#matchQuizBox,.hqz{scroll-margin-top:120px}

@@ -120,6 +120,32 @@ def load_data(root: Path) -> dict:
 
 CATEGORY_GUIDES_PATH = "data/category-guides.json"
 _CAT_GUIDES_CACHE: dict | None = None
+P_BUYCHECKS_PATH = "data/p-buychecks.json"
+_P_BUYCHECKS_CACHE: dict | None = None
+
+
+def load_p_buychecks(root: Path | None = None) -> dict:
+    """v26.9: /p/ 60종 상품별 '구매 전 체크 3줄' (data/p-buychecks.json) → {product_id: [3줄]}.
+
+    카테고리 공통 체크(data/category-guides.json)가 주방세제에 열원 호환·우유에 에어프라이어처럼
+    상품과 엉키는 문제를 상품 단위 체크로 교정한다. 항목이 없으면 apply_detail_v266 이 카테고리 체크로 폴백.
+    """
+    global _P_BUYCHECKS_CACHE
+    if _P_BUYCHECKS_CACHE is not None and root is None:
+        return _P_BUYCHECKS_CACHE
+    r = root or ROOT
+    out: dict = {}
+    try:
+        obj = json.loads((r / P_BUYCHECKS_PATH).read_text(encoding="utf-8"))
+        for pid, checks in (obj.get("products") or {}).items():
+            rows = [str(x).strip() for x in (checks or []) if str(x).strip()]
+            if len(rows) == 3:
+                out[str(pid)] = rows
+    except Exception:
+        out = {}
+    if root is None:
+        _P_BUYCHECKS_CACHE = out
+    return out
 
 
 def load_category_guides(root: Path | None = None) -> dict:
@@ -1616,6 +1642,67 @@ def hero_unit_short(unit_text) -> str:
 
 
 # ---------------------------------------------------------------------------
+# v26.9 — 맞대결 1초 퀴즈 정답 스포일러 방지
+#   퀴즈 바로 위 비교표·아쉬운 점·한눈에 결론에 정답(단위당/총액 승자)이 그대로 보이던 문제 수정.
+#   정답 전에는 가격·결론 자리를 .hq-hide 칩('정답 후 공개')으로 가리고, 퀴즈를 고르면
+#   (.hqz.is-answered · .is-quiz-done) 원문이 드러난다. 원문은 DOM에 그대로 둔다(CSS로만 가림).
+#   ※ 같은 규칙이 scripts/assets/app.js heroHideText/heroHideVerdict/heroSpecMaskHtml 에도 있다.
+# ---------------------------------------------------------------------------
+HERO_HIDE_COMP_RE = re.compile(r"(?:배|비쌈|비싸|저렴|높음|낮음|우세)")
+
+
+def _hero_seg_spoiler(seg: str) -> bool:
+    """' · ' 토막 하나가 단위가격·가격 비교(정답 스포일러)를 담고 있는지."""
+    if "원" not in seg:
+        return False
+    if "당" in seg and re.search(r"[\d,.]\s*원", seg):
+        return True
+    return bool(re.search(r"[\d,]+\s*원", seg) and HERO_HIDE_COMP_RE.search(seg))
+
+
+def hero_hide_text(text: str) -> str:
+    """아쉬운 점 — 가격·단위가격 비교가 담긴 토막을 .hq-hide 칩으로 감싼 HTML."""
+    out = []
+    for seg in str(text or "").split(" · "):
+        if seg.strip() and _hero_seg_spoiler(seg):
+            out.append(f'<span class="hq-hide">{esc_text(seg)}</span>')
+        else:
+            out.append(esc_text(seg))
+    return " · ".join(out)
+
+
+HERO_VERDICT_TRAIT_RE = re.compile(r"(?:가격|가성비|리뷰)")
+HERO_VERDICT_WIN_RE = re.compile(r"([AB](?:\s*우세)?)$")
+
+
+def hero_hide_verdict(text: str) -> str:
+    """한눈에 결론 — 가격·가성비·리뷰 승자(A/B·A 우세/B 우세)만 .hq-hide 칩으로 가린 HTML.
+
+    예) '2L·리뷰는 A, 8개는 B' → '2L·리뷰는 <span class="hq-hide">A</span>, 8개는 B'
+        '12.6L·리뷰·가성비 모두 A 우세' → '12.6L·리뷰·가성비 모두 <span class="hq-hide">A 우세</span>'
+    """
+    out = []
+    for seg in str(text or "").split(", "):
+        m = HERO_VERDICT_WIN_RE.search(seg) if HERO_VERDICT_TRAIT_RE.search(seg) else None
+        if m:
+            out.append(esc_text(seg[:m.start()]) + f'<span class="hq-hide">{esc_text(m.group(1))}</span>')
+        else:
+            out.append(esc_text(seg))
+    return ", ".join(out)
+
+
+def hero_spec_html(p: dict) -> str:
+    """핵심 강점 셀 — 단위가격 토막('100ml당 약 321원')은 .hq-hide 로 가려 HTML 구성."""
+    out = []
+    for seg in hero_spec_text(p).split(" · "):
+        if "당" in seg and "원" in seg:
+            out.append(f'<span class="hq-hide">{esc_text(seg)}</span>')
+        else:
+            out.append(esc_text(seg))
+    return " · ".join(out)
+
+
+# ---------------------------------------------------------------------------
 # v26.7 — 오늘의 맞대결 1초 퀴즈: 단위당(불가 시 총액) 승자 자동 계산
 # ---------------------------------------------------------------------------
 HERO_QUIZ_UNIT_RE = re.compile(
@@ -2113,7 +2200,7 @@ HERO_FIT_SHORT = {
     "hotpack-happyday-pocket-150g-100": "150g 100개 · 한 겨울 넉넉히",  # A · 해피데이 핫팩
     "hotpack-bulgomhousa-patch-50g-200": "붙이는 200개 · 옷 안쪽에 오래",  # B · 불곰하사 핫팩
     "mopcloth-cakecleanup-30x10": "30매 10팩 · 원룸 바닥 자주 닦기",  # A · 케이크린업 청소포
-    "dustcloth-scotch-pet60x3": "정전기 60매 · 머리카락 한 번에",  # B · 스카치브라이트 청소포
+    "dustcloth-scotch-pet60x3": "정전기 60매×3개 · 머리카락 한 번에",  # B · 스카치브라이트 청소포 (v26.9: 60매 1팩 오해 → 60매×3개=180매)
     "softener-downy-indoor-freshclean-5": "실내건조 5L · 2만 원대 향",  # A · 다우니 섬유유연제
     "softener-pigeon-indoor-mysticrain-refill-2": "실내건조 4.6L · 1만 원대 실속",  # B · 피죤 섬유유연제
     "kitchentowel-comet-150": "48롤 대용량 · 오래 쓰는 주방",  # A · 코멧 키친타월
@@ -2179,7 +2266,7 @@ HERO_FIT_SHORT = {
 # 오늘의 맞대결 61쌍 '아쉬운 점' — A·B가 같은 말(예: 둘 다 '보관 공간')로 겹치지 않게
 # 실제 선택 갈림길(단가 배수·용량·향·호환·소음·색상 등)이 드러나는 서로 다른 구체 문구로 교정.
 HERO_CON_SHORT = {
-    "tissue-kleenex-deco": "10m당 201원으로 코디의 1.8배 비쌈 · 48롤뿐",
+    "tissue-kleenex-deco": "10m당 230원으로 코디의 2배 비쌈 · 48롤뿐",
     "toiletroll-codi-lavender-30-3": "라벤더 향 호불호 · 90롤이라 보관 자리 크게 필요",
     "rice-hetbahn": "현미·흑미·보리 잡곡 식감 호불호 · 24개라 금방 떨어짐",
     "rice-ottogi-white-210x36": "흰쌀밥 단일 구성 · 30,500원 한 번에 결제",
@@ -2453,23 +2540,20 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
     pa_n, pb_n = a.get("price") or 0, b.get("price") or 0
     rev_a = f"{ra_n:,}개" if isinstance(a.get("reviews"), int) else "—"
     rev_b = f"{rb_n:,}개" if isinstance(b.get("reviews"), int) else "—"
-    wp_a, wp_b = (" hd-win" if pa_n < pb_n else ""), (" hd-win" if pb_n < pa_n else "")
-    wr_a, wr_b = (" hd-win" if ra_n > rb_n else ""), (" hd-win" if rb_n > ra_n else "")
-    # v25.5: 가격 행은 '총액 낮음'(총액 기준임을 명시) + 단위가격 보조줄 병기(단위당 역전 오해 방지)
-    wp_a_tag = '<span class="hd-win-tag">총액 낮음</span>' if pa_n < pb_n else ""
-    wp_b_tag = '<span class="hd-win-tag">총액 낮음</span>' if pb_n < pa_n else ""
-    wr_a_tag = '<span class="hd-win-tag">리뷰 많음</span>' if ra_n > rb_n else ""
-    wr_b_tag = '<span class="hd-win-tag">리뷰 많음</span>' if rb_n > ra_n else ""
+    # v26.9: 가격·리뷰 행은 승자 표시('총액 낮음'·'리뷰 많음'·hd-win)를 뺀 중립 표기 — 퀴즈 정답 스포일러 방지.
+    #        (퀴즈 4유형: 단위당/총액·리뷰 많은 쪽·더 비싼 쪽·가격 차이 — 어느 유형이든 정답을 바로 알려 주지 않게)
+    #        단위가격 보조줄(.hd-unit)·핵심 강점 단위가격·아쉬운 점 가격 토막·한눈에 결론의 승자는
+    #        .hq-hide 칩('정답 후 공개')으로 가렸다가 퀴즈를 고르면 공개한다(v25.5 단위당 역전 정보는 정답 후 그대로 유지).
     ua, ub = hero_unit_short(a.get("unitPrice")), hero_unit_short(b.get("unitPrice"))
-    ua_html = f'<em class="hd-unit">{esc_text(ua)}</em>' if ua else ""
-    ub_html = f'<em class="hd-unit">{esc_text(ub)}</em>' if ub else ""
-    con_a, con_b = esc_text(hero_con_text(a)), esc_text(hero_con_text(b))
+    ua_html = f'<em class="hd-unit"><span class="hq-hide">{esc_text(ua)}</span></em>' if ua else ""
+    ub_html = f'<em class="hd-unit"><span class="hq-hide">{esc_text(ub)}</span></em>' if ub else ""
+    con_a, con_b = hero_hide_text(hero_con_text(a)), hero_hide_text(hero_con_text(b))
     alt_a = esc_attr(a.get('imgAlt') or a['name'])
     alt_b = esc_attr(b.get('imgAlt') or b['name'])
     code_a, code_b = str(a.get("code") or ""), str(b.get("code") or "")
     code_a_html = f'<span class="vs-code" aria-label="상품번호 {esc_attr(code_a)}">#{esc_text(code_a)}</span>' if code_a else ""
     code_b_html = f'<span class="vs-code" aria-label="상품번호 {esc_attr(code_b)}">#{esc_text(code_b)}</span>' if code_b else ""
-    verdict = esc_text(pair.get("verdict") or "")
+    verdict = hero_hide_verdict(pair.get("verdict") or "")
     kicker = esc_text(iso.replace("-", "."))
     lines = [
         f'        <article class="hero-slide is-today" data-hero-slide="0" data-hero-pair="{esc_attr(cmp_val)}" aria-roledescription="slide" aria-label="오늘의 맞대결">',
@@ -2484,9 +2568,9 @@ def hero_static_slide(pair: dict, data: dict, iso: str) -> str:
         '            </div>',
         '            <div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">',
         f'              <div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · {esc_text(pair.get("brandA") or t[0])}</span><span class="hd-cell hd-b" role="columnheader">B · {esc_text(pair.get("brandB") or t[1])}</span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a{wp_a}" role="cell"><strong>{esc_text(a["priceText"])} {wp_a_tag}</strong>{ua_html}</span><span class="hd-cell hd-b{wp_b}" role="cell"><strong>{esc_text(b["priceText"])} {wp_b_tag}</strong>{ub_html}</span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a{wr_a}" role="cell"><strong>{rev_a} {wr_a_tag}</strong></span><span class="hd-cell hd-b{wr_b}" role="cell"><strong>{rev_b} {wr_b_tag}</strong></span></div>',
-        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">{esc_text(hero_spec_text(a))}</span><span class="hd-cell hd-b" role="cell">{esc_text(hero_spec_text(b))}</span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>{esc_text(a["priceText"])}</strong>{ua_html}</span><span class="hd-cell hd-b" role="cell"><strong>{esc_text(b["priceText"])}</strong>{ub_html}</span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a" role="cell"><strong>{rev_a}</strong></span><span class="hd-cell hd-b" role="cell"><strong>{rev_b}</strong></span></div>',
+        f'              <div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">{hero_spec_html(a)}</span><span class="hd-cell hd-b" role="cell">{hero_spec_html(b)}</span></div>',
         '            </div>',
         '            <div class="hero-cons" role="note" aria-label="아쉬운 점">',
         '              <span class="hc-k">아쉬운 점</span>',
@@ -2993,7 +3077,13 @@ def detail_faq_items(p: dict, checks: list[str]) -> list[tuple[str, str]]:
     head += (f"이고, 리뷰는 {rev:,}개입니다." if isinstance(rev, int) and rev > 0 else "입니다.")
     a1 = head
     if unit:
-        a1 += f" 단위가격·기준: {unit}."
+        # v26.9: 표 라벨('단위가격·기준:') 그대로 노출 → 문장으로 정리(스펙만 적힌 항목은 '주요 스펙'으로)
+        if "당" in unit and "원" in unit:
+            a1 += f" 단위가격은 {unit}입니다."
+        elif "원" in unit:
+            a1 += f" 참고 기준은 {unit}입니다."
+        else:
+            a1 += f" 주요 스펙은 {unit}입니다."
     if var:
         a1 += " 옵션·시점에 따라 가격이 달라질 수 있어 구매 전 쿠팡 상품 페이지에서 최신 가격을 확인하세요."
     else:
@@ -3018,7 +3108,8 @@ def detail_faq_items(p: dict, checks: list[str]) -> list[tuple[str, str]]:
 def apply_detail_v266(src: str, p: dict) -> str:
     """v26.6 /p/ 상세: 구매 전 체크 3줄 섹션 + FAQ 3문답 섹션 + FAQPage JSON-LD (멱등)."""
     cid = p.get("cat") or ""
-    checks = load_category_guides().get(cid) or []
+    # v26.9: 상품별 구매 전 체크 3줄 우선 → 없으면 카테고리 공통 체크로 폴백
+    checks = load_p_buychecks().get(p.get("id") or "") or load_category_guides().get(cid) or []
     label = p.get("catLabel") or ""
     if '<style id="hp-v266-css">' in src:
         src = re.sub(r'<style id="hp-v266-css">.*?</style>\n?', lambda m: DETAIL_V266_CSS, src, count=1, flags=re.S)
@@ -3032,7 +3123,7 @@ def apply_detail_v266(src: str, p: dict) -> str:
             '    <section class="sec" id="buyCheck" aria-labelledby="buyCheckTitle">\n'
             '      <p class="sec-kicker">BEFORE YOU BUY</p>\n'
             f'      <h2 id="buyCheckTitle">구매 전 체크 3줄 · {esc_text(label)}</h2>\n'
-            '      <p class="lead">같은 카테고리 상품을 고를 때 아래 세 가지를 먼저 확인하면 실패를 줄일 수 있어요.</p>\n'
+            '      <p class="lead">이 상품을 사기 전 아래 세 가지를 먼저 확인하면 실패를 줄일 수 있어요.</p>\n'
             '      <ol class="buycheck-list">'
             + "".join(f"<li>{esc_text(c)}</li>" for c in checks[:3])
             + "</ol>\n    </section>\n"

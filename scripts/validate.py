@@ -970,7 +970,7 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"v26_home: home section CSS hook missing: {need}")
         # v26 카피 — 슬로건·핵심 메시지·AI 규칙 기반 고지·가이드 6편·도구 2종·리틀리/고객센터
         for need in ('매일 발견하는', '살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.',
-                     '현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)',
+                     '지금은 실제 상품 데이터(가격·리뷰·단위가격·장단점)를 기준으로 추천해요 · 더 똑똑한 맞춤 추천으로 계속 업그레이드할 예정이에요',
                      'placeholder="상품명 · #042 검색"', 'id="qHero"', 'id="searchSuggestHero"',
                      'href="/guide/winter-heating-cost.html"', 'href="/guide/vacuum-comparison.html"',
                      'href="/guide/kitchen-appliances.html"', 'href="/guide/studio-essentials.html"',
@@ -2218,7 +2218,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.8", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.9", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2255,7 +2255,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.8 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.9 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -2341,7 +2341,7 @@ def check_v17(rep: Report):
         fty = fm.group(0)
         for need in ('id="ftyTitle"', '>3초 맞춤 픽</h2>', 'id="ftyBody"', 'id="ftyStepsNav"', 'role="progressbar"',
                      'data-fty-seg="1"', '<b>1/3</b>', 'data-fty-seg="2"', '<b>2/3</b>', 'data-fty-seg="3"', '<b>3/3</b>',
-                     'class="fty-honest"', '현재 규칙 기반 추천 · 실제 상품 데이터(가격·리뷰·장단점) 기준',
+                     'class="fty-honest"', '가격·리뷰·장단점 같은 실제 상품 데이터를 기준으로 추천해요',
                      'role="dialog"', 'aria-modal="true"', 'data-close'):
             if need not in fty:
                 rep.err(f"v17_finder: #finderTryModal markup missing: {need}")
@@ -2771,7 +2771,7 @@ def check_v20(rep: Report, data: dict):
                  'function heroCardOk(c){', 'function heroPairOk(pair){',
                  'hero-diff-row hd-head', 'role="rowheader">가격</span>', 'role="rowheader">리뷰</span>',
                  'role="rowheader">핵심 강점</span>', 'hd-con', 'hero-pros', 'hero-pros-badge',
-                 '이런 분께 딱!', 'hero-cons', '아쉬운 점', 'hd-win-tag',
+                 '이런 분께 딱!', 'hero-cons', '아쉬운 점', 'hq-hide',
                  'heroBuyHtml(a, \'A 현재가 보기 →\')',
                  'data-hero-buy="', 'data-id="',
                  'heroBuyHtml(b, \'B 현재가 보기 →\')',
@@ -2967,8 +2967,8 @@ def check_v23(rep: Report, data: dict):
                     con_a = (today_pair.get("conA") or "").strip() or re.sub(r"^단점:\s*", "", a["con"]).split("· 패스:")[0].strip()
                     con_b = (today_pair.get("conB") or "").strip() or re.sub(r"^단점:\s*", "", b["con"]).split("· 패스:")[0].strip()
                     import html as _html_mod
-                    if (_html_mod.escape(con_a, quote=False) not in sm.group(1) and con_a not in sm.group(1)) or \
-                       (_html_mod.escape(con_b, quote=False) not in sm.group(1) and con_b not in sm.group(1)):
+                    sm_plain = _html_mod.unescape(re.sub(r"<[^>]+>", "", sm.group(1)))   # v26.9: .hq-hide 마스킹 span 벗긴 텍스트
+                    if con_a not in sm_plain or con_b not in sm_plain:
                         rep.err("v23_hero: static today slide 단점 column must show the real con text")
                 if not re.search(r'id="heroHint"><!-- BUILD:HERO_HINT_START -->\s*' + str(len(pool)) + r'쌍 순환\s*<!-- BUILD:HERO_HINT_END -->', idx):
                     rep.err("v23_hero: #heroHint must read '<n>쌍 순환'")
@@ -3412,27 +3412,35 @@ def check_v252(rep: Report, data: dict):
         rep.err("v252_firstframe: JS today slide renderer must also emit loading=\"eager\" fetchpriority=\"high\"")
     if re.search(r'<section class="hero-wrap[^"]*\bhidden\b', html):
         rep.err("v252_firstframe: #heroSection must not start hidden")
-    # 4) 해시 자산 보존 — 라이브 v25.1 자산(app.9873358d.css/app.2ac590ab.js) + v24·v25 구 자산까지 200 OK
-    for old in ("assets/app.9873358d.css", "assets/app.2ac590ab.js", "assets/app.0b2337e9.css", "assets/app.64c1fe40.css"):
-        if not (ROOT / old).is_file():
-            rep.err(f"v252_asset_retention: previously live asset must be preserved: {old}")
+    # 4) 해시 자산 보존 — v26.9: 최신 + 직전 3개(형식당 4개 이상) 유지 정책(옛 캐시 자산 대청소 74e2f21 반영).
+    #    · index.html 이 참조하는 현재 css/js 가 이력의 마지막 항목이고 실존
+    #    · 이력에 남은 자산은 전부 디스크에 실존(404 0) — 구 index.html 캐시가 참조하는 직전 자산 보존
+    cur_css = ASSET_CSS_RE.findall(html)[0].split("/")[-1]
+    cur_js = ASSET_JS_RE.findall(html)[0].split("/")[-1]
     hpath = ROOT / "assets" / ".asset-history.json"
-    if hpath.is_file():
+    if not hpath.is_file():
+        rep.err("v252_asset_retention: assets/.asset-history.json missing")
+    else:
         hj = json.loads(hpath.read_text(encoding="utf-8"))
-        h_all = set(hj.get("css") or []) | set(hj.get("js") or [])
-        for old in ("app.9873358d.css", "app.2ac590ab.js", "app.0b2337e9.css", "app.64c1fe40.css", "app.6d7693c6.js"):
-            if old not in h_all:
-                rep.err(f"v252_asset_retention: old asset missing from history: {old}")
+        for kind, cur in (("css", cur_css), ("js", cur_js)):
+            lst = hj.get(kind) or []
+            if cur not in lst or lst[-1] != cur:
+                rep.err(f"v252_asset_retention: current {kind} asset {cur} must be the last entry in .asset-history.json")
+            if len(lst) < 4:
+                rep.err(f"v252_asset_retention: history must keep at least 4 {kind} assets (latest + 3 previous), found {len(lst)}")
+            for name in lst:
+                if not (ROOT / "assets" / name).is_file():
+                    rep.err(f"v252_asset_retention: asset in history missing on disk: assets/{name}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.8", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.9", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
             rep.err(f"v252_sw: sw.js missing: {need}")
 
     rep.ok("v25.2 (15초 자동 넘김+진행바+❚❚/▶ · A|B 나란히 VS 실사진 · 한줄 결론 68/68 · hpFadeIn 0건 · 첫 프레임 히어로(heroSection ~30KB) · "
-           "해시 자산 보존(.asset-history.json: css 9 + js 8 + 신규) · sw 문서 network-first cache:'no-cache')")
+           "해시 자산 보존(.asset-history.json: 최신+직전 3개 · 이력 자산 404 0) · sw 문서 network-first cache:'no-cache')")
 
 
 
@@ -3474,9 +3482,10 @@ def check_v255(rep: Report, data: dict):
         sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
         if sm and pool:
             today = pool[int(hp.get("dayNum") or 0) % len(pool)]
+            sm_text = _html.unescape(re.sub(r"<[^>]+>", "", sm.group(0)))
             for key in ("conA", "conB"):
-                txt = _html.escape((today.get(key) or "").strip(), quote=False)
-                if txt and txt not in sm.group(0):
+                txt = (today.get(key) or "").strip()
+                if txt and txt not in sm_text:   # v26.9: .hq-hide 마스킹 span 을 벗긴 텍스트로 대조
                     rep.err(f"v255_cons: static today slide missing {key} text")
         # master HERO_CON_SHORT 가 build.py 에 존재(향후 재빌드 시에도 유지)
     bld = (ROOT / "scripts" / "build.py").read_text(encoding="utf-8")
@@ -3565,11 +3574,14 @@ def check_v255(rep: Report, data: dict):
     if "MERRY CHRISTMAS · 연말 시즌" not in js:
         rep.err("v255_xmas: app.js must inject the xmas pill text only during the xmas season")
 
-    # 6) 오늘의 맞대결 가격 행 — '총액 낮음' 태그 + 단위가격 보조줄(단위당 역전 오해 방지)
+    # 6) 오늘의 맞대결 가격 행 — v26.9: 퀴즈 정답 스포일러 방지
+    #    가격 승자 표시('총액 낮음'·hd-win)는 빼고, 단위가격 보조줄(.hd-unit)은 .hq-hide 로 가려 퀴즈 정답 후 공개
     sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
-    if not sm or '총액 낮음' not in sm.group(0) or 'class="hd-unit"' not in sm.group(0):
-        rep.err("v255_hero_price: static today slide must show '총액 낮음' tag and .hd-unit line")
-    for need in ("총액 낮음", "hd-unit", "heroUnitShort"):
+    if not sm or 'class="hd-unit"' not in sm.group(0) or '<em class="hd-unit"><span class="hq-hide">' not in sm.group(0):
+        rep.err("v255_hero_price: static today slide must carry .hd-unit line masked with .hq-hide")
+    if sm and '총액 낮음' in sm.group(0):
+        rep.err("v255_hero_price: static today slide must not expose '총액 낮음' tag before quiz answer (v26.9)")
+    for need in ("hd-unit", "heroUnitShort", "heroHideText", "heroHideVerdict", "hq-hide"):
         if need not in js:
             rep.err(f"v255_hero_price: app.js missing: {need}")
 
@@ -3599,7 +3611,7 @@ def check_v255(rep: Report, data: dict):
 
     rep.ok("v25.5: 맞대결 61쌍 아쉬운 점 A/B 서로 다름(중복 0) · 캡슐 6종 총 g·키친타월 1,548m 병기 · /p/ 60종 검색형 title(≤56자 · vs "
            f"{vs_n}종) · 리뷰 배지 5구간 일치 · GA4(G-Y08EGM8ENF) 전 페이지 1회 + 이벤트 5종 · 모바일 히어로 압축 CSS · 단위가격 배지/단점 강조 · "
-           "xmas 정적 문구 제거 · '총액 낮음' + 단위가격 보조줄")
+           "xmas 정적 문구 제거 · v26.9 스포일러 방지 .hq-hide 마스킹(가격 승자 표시 제거 + 단위가격 보조줄 정답 후 공개)")
 
 
 def check_v26(rep: Report, data: dict):
@@ -3789,7 +3801,7 @@ def check_v26(rep: Report, data: dict):
     if not hv:
         rep.err("v26_home: #homeView block not found")
     else:
-        if "현재 규칙 기반 추천 · 향후 서버리스 AI API 연결 예정 (키 비노출 · 실제 상품 데이터 근거 답변)" not in hv:
+        if "지금은 실제 상품 데이터(가격·리뷰·단위가격·장단점)를 기준으로 추천해요 · 더 똑똑한 맞춤 추천으로 계속 업그레이드할 예정이에요" not in hv:
             rep.err("v26_home: AI recommendation section must carry the honest rule-based/AI notice")
         cats_in_grid = re.findall(r'class="hp26-cat" type="button" data-goto-cat="([a-z_]+)"', html)
         if len(cats_in_grid) != 13 or len(set(cats_in_grid)) != 13:
@@ -3819,8 +3831,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.8';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.8")
+    if "const CACHE_NAME = 'harupick-pwa-v26.9';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.9")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3914,7 +3926,7 @@ def check_v26(rep: Report, data: dict):
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.8 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.9 · '직전 10분' 잔존 문구 0")
 
 
 def check_v267(rep: Report):
@@ -4057,7 +4069,104 @@ def check_v268(rep: Report, data: dict):
             rep.err(f"v268_js: app.js missing: {need}")
     rep.ok(f"v26.8: 실측 하락 공지배너 #hpDropBar(홈 최상단 1줄 · 하락률 상위 {len(want_bar)}건 순환 4.5초 · 호버/터치/포커스/일시정지 · "
            f"{prev_md}→{cur_md} 실제 관측 {total}건 · CTA '전체 {total}건 →') · 전체 목록 시트 #dropSheet(#hpDropData JSON → app.js 행 생성 · "
-           f"하락률순/하락금액순 · 행 클릭 openDetail · 샤드 미로드 시 ensureShelf 후 오픈) · 홈 하단 중복 할인카드 숨김 · 금지어 0 · sw harupick-pwa-v26.8")
+           f"하락률순/하락금액순 · 행 클릭 openDetail · 샤드 미로드 시 ensureShelf 후 오픈) · 홈 하단 중복 할인카드 숨김 · 금지어 0 · sw harupick-pwa-v26.9")
+
+
+def check_v269(rep: Report, data: dict):
+    """v26.9 — 비중복 6건 + /p/ FAQ·구매 전 체크 오결합 수정 회귀 방지.
+
+    · #118·#087 /p/ 제목·추천 불릿 구 단가(271원·248원) 잔존 0 · #113·#009 비교형(vs) 제목 해소
+    · #890 셀러 원문('컨텐츠 참조') 0 (products.json·catalog-index·categories·index.html)
+    · 맞대결 퀴즈 스포일러: 오늘 슬라이드 가격 승자 표시('총액 낮음'·가격 hd-win) 0 · .hq-hide 마스킹 · '정전기 60매' 단독 표기 0
+    · AI 고지 개발 용어('서버리스 AI API'·'키 비노출') 0 · 모바일 #heroSection 앵커 착지 CSS/JS 훅
+    · /p/ 60장: 상품별 구매 전 체크 3줄(data/p-buychecks.json) 반영 · FAQ 표 라벨('단위가격·기준:') 잔존 0
+    """
+    import html as _html
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    css, js = _index_assets_cached()
+    bld = (ROOT / "scripts" / "build.py").read_text(encoding="utf-8")
+
+    # 1) #118·#087 구 단가 잔존 0 + #113·#009 비교형(vs) 제목 해소
+    for pid, stale in (("milk-seoul-23l", "271원"), ("dishsoap-pongpong", "248원")):
+        t = (ROOT / "p" / f"{pid}.html").read_text(encoding="utf-8")
+        if stale in t:
+            rep.err(f"v269_p: {pid} page still has stale unit price {stale}")
+    for pid, old_vs in (("tissue-kleenex-deco", "vs 잘풀리는집"), ("mat-hanil", "vs 전기방석")):
+        t = (ROOT / "p" / f"{pid}.html").read_text(encoding="utf-8")
+        tm = re.search(r"<title>(.*?)</title>", t, re.S)
+        if not tm or " vs " in tm.group(1) or old_vs in t:
+            rep.err(f"v269_ptitle: {pid} must carry a single-product title (no comparison 'vs')")
+
+    # 2) #890 셀러 원문 정리
+    for rel in ("data/products.json", "data/catalog-index.json", "data/categories/outdoor.json", "index.html"):
+        if "컨텐츠 참조" in (ROOT / rel).read_text(encoding="utf-8"):
+            rep.err(f"v269_p890: seller placeholder '컨텐츠 참조' still in {rel}")
+
+    # 3) 맞대결 퀴즈 정답 스포일러 방지
+    sm = re.search(r'<article class="hero-slide is-today".*?</article>', html, re.S)
+    if not sm:
+        rep.err("v269_quiz: static today slide missing")
+    else:
+        s0 = sm.group(0)
+        if "총액 낮음" in s0:
+            rep.err("v269_quiz: today's slide must not show '총액 낮음' winner tag above the quiz (spoiler)")
+        if 'class="hq-hide"' not in s0:
+            rep.err("v269_quiz: today's slide must mask price spoilers with .hq-hide")
+        if "리뷰 많음" in s0 or "hd-win" in s0:
+            rep.err("v269_quiz: price/review rows must not highlight a winner ('리뷰 많음'·hd-win) above the quiz")
+        if "<span class=\"hq-hide\">A</span>" not in s0 and "<span class=\"hq-hide\">B</span>" not in s0:
+            # 오늘 쌍 verdict 에 승자 토큰이 없는 경우(2L·리뷰는 A 형태) 대비 — 마스킹 span 자체는 최소 1개 이상
+            if 'class="hq-hide"' not in s0:
+                rep.err("v269_quiz: verdict winner tokens must be masked with .hq-hide")
+    for need in ("heroHideText", "heroHideVerdict", "heroSpecMaskHtml", "is-quiz-done"):
+        if need not in js:
+            rep.err(f"v269_quiz: app.js missing spoiler-mask hook: {need}")
+    for need in (".hero-slide .hq-hide{", ".hero-slide.is-quiz-done .hq-hide", ".hero-slide .hq-hide::before{content:\"정답 후 공개\"",):
+        if need not in css:
+            rep.err(f"v269_quiz: app.css missing .hq-hide rule: {need}")
+    if "정전기 60매 ·" in html or "정전기 60매 ·" in js or "정전기 60매 ·" in bld or "정전기 60매 ·" in (ROOT / "vs" / "mopcloth-cakecleanup-30x10--dustcloth-scotch-pet60x3.html").read_text(encoding="utf-8"):
+        rep.err("v269_fit: '정전기 60매' must state the real count '60매×3개'(180매)")
+
+    # 4) AI 맞춤 상품 추천 개발 용어 제거
+    for bad in ("서버리스 AI API", "키 비노출"):
+        for name, text in (("index.html", html), ("app.js", js), ("build.py", bld), ("app.css", css)):
+            if bad in text:
+                rep.err(f"v269_jargon: developer wording '{bad}' still in {name}")
+
+    # 5) 모바일 #heroSection 앵커 착지 — 섹션 최상단이 아니라 퀴즈가 화면 안에 오도록
+    if "#heroSection{scroll-margin-top:-330px}" not in css:
+        rep.err("v269_landing: app.css missing mobile #heroSection scroll-margin-top adjustment")
+    if "function quizLanding(smooth){" not in js or "window.addEventListener(\"pageshow\"" not in js:
+        rep.err("v269_landing: app.js quizLanding must re-land on load/pageshow for #heroSection")
+
+    # 6) /p/ 60장 상품별 구매 전 체크 3줄 + FAQ 정리
+    try:
+        pb = json.loads((ROOT / "data" / "p-buychecks.json").read_text(encoding="utf-8")).get("products") or {}
+    except Exception:
+        pb = {}
+    p_files = sorted(f for f in (ROOT / "p").glob("*.html") if f.name != "index.html")
+    missing_checks = []
+    for f in p_files:
+        pid = f.stem
+        rows = pb.get(pid) or []
+        txt = f.read_text(encoding="utf-8")
+        if len(rows) != 3:
+            missing_checks.append(f"{pid}:no-buychecks")
+            continue
+        for row in rows:
+            if _html.escape(row, quote=False) not in txt:
+                missing_checks.append(f"{pid}:check-missing")
+                break
+        faq = re.search(r"<!-- v26\.6:FAQ_START -->.*?<!-- v26\.6:FAQ_END -->", txt, re.S)
+        if not faq or "단위가격·기준:" in faq.group(0):
+            missing_checks.append(f"{pid}:faq-label")
+    if missing_checks:
+        rep.err(f"v269_pcheck: /p/ buychecks or FAQ wording mismatch: {missing_checks[:6]}")
+
+    rep.ok("v26.9: #118·#087 구 단가 잔존 0 · #113·#009 단일 상품 제목 · #890 '컨텐츠 참조' 0 · "
+           "맞대결 퀴즈 스포일러 마스킹(.hq-hide → 정답 후 공개 · 가격 승자 표시 제거) · '정전기 60매×3개' · "
+           "개발 용어 0(서버리스 AI API/키 비노출) · 모바일 #heroSection 착지(퀴즈 화면 안) · "
+           f"/p/ {len(p_files)}장 상품별 구매 전 체크 3줄 + FAQ 문장 정리")
 
 
 def main() -> int:
@@ -4100,6 +4209,7 @@ def main() -> int:
     check_v26(rep, data)
     check_v267(rep)
     check_v268(rep, data)
+    check_v269(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

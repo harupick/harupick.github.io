@@ -485,6 +485,30 @@
     const m = HERO_UNIT_RE.exec(String(raw || ""));
     return m ? m[1].replace(/\s+/g, " ").replace("약 ", "").trim() : "";
   }
+  /* v26.9: 퀴즈 정답 스포일러 방지 — 정답 전에는 가격·결론을 .hq-hide 칩('정답 후 공개')으로 가린다.
+     build.py hero_hide_text / hero_hide_verdict / hero_spec_html 과 같은 규칙(원문은 DOM에 그대로 두고 CSS로만 가림). */
+  const HERO_HIDE_COMP_RE = /(?:배|비쌈|비싸|저렴|높음|낮음|우세)/;
+  function heroHideSeg(seg){
+    if(seg.indexOf("원") === -1) return false;
+    if(seg.indexOf("당") !== -1 && /[\d,.]\s*원/.test(seg)) return true;
+    return /[\d,]+\s*원/.test(seg) && HERO_HIDE_COMP_RE.test(seg);
+  }
+  function heroHideText(text){
+    return String(text || "").split(" · ").map(seg => (seg.trim() && heroHideSeg(seg)) ? '<span class="hq-hide">' + esc(seg) + '</span>' : esc(seg)).join(" · ");
+  }
+  const HERO_VERDICT_TRAIT_RE = /(?:가격|가성비|리뷰)/;
+  const HERO_VERDICT_WIN_RE = /([AB](?:\s*우세)?)$/;
+  function heroHideVerdict(text){
+    /* 승자 토큰(A/B·A 우세/B 우세)만 가린다 — build.py hero_hide_verdict 와 동일 규칙 */
+    return String(text || "").split(", ").map(seg => {
+      const m = HERO_VERDICT_TRAIT_RE.test(seg) ? HERO_VERDICT_WIN_RE.exec(seg) : null;
+      if(!m) return esc(seg);
+      return esc(seg.slice(0, m.index)) + '<span class="hq-hide">' + esc(m[1]) + '</span>';
+    }).join(", ");
+  }
+  function heroSpecMaskHtml(c){
+    return String(heroSpecLine(c)).split(" · ").map(seg => (seg.indexOf("당") !== -1 && seg.indexOf("원") !== -1) ? '<span class="hq-hide">' + esc(seg) + '</span>' : esc(seg)).join(" · ");
+  }
   function heroPriceText(c){
     const el = c.querySelector(".p-price");
     let t = el ? el.textContent.trim() : "";
@@ -616,22 +640,20 @@
     const codeBHtml = codeB ? '<span class="vs-code" aria-label="상품번호 ' + esc(codeB) + '">#' + esc(codeB) + '</span>' : '';
     const kicker = isToday ? esc(info.iso.replace(/-/g, ".")) : "지난 맞대결";
     const pa = heroPriceVal(a), pb = heroPriceVal(b), ra = heroRevVal(a), rb = heroRevVal(b);
-    const wpA = pa !== null && pb !== null && pa < pb, wpB = pa !== null && pb !== null && pb < pa;
-    const wrA = ra !== null && rb !== null && ra > rb, wrB = ra !== null && rb !== null && rb > ra;
     const revA = ra !== null ? commaNum(ra) + "개" : "—";
     const revB = rb !== null ? commaNum(rb) + "개" : "—";
-    const wt = '<span class="hd-win-tag">리뷰 많음</span>';
-    const wtP = '<span class="hd-win-tag">총액 낮음</span>';   /* v25.5: 가격 행은 총액 기준임을 명시 */
+    /* v26.9: 가격·리뷰 행은 승자 표시('총액 낮음'·'리뷰 많음'·hd-win)를 뺀 중립 표기 — 퀴즈 정답 스포일러 방지
+       (퀴즈 4유형: 단위당/총액·리뷰 많은 쪽·더 비싼 쪽·가격 차이 — 어느 유형이든 정답을 바로 알려 주지 않게) */
     const unitA = heroUnitShort(a), unitB = heroUnitShort(b);
-    const unitAHtml = unitA ? '<em class="hd-unit">' + esc(unitA) + '</em>' : '';
-    const unitBHtml = unitB ? '<em class="hd-unit">' + esc(unitB) + '</em>' : '';
+    const unitAHtml = unitA ? '<em class="hd-unit"><span class="hq-hide">' + esc(unitA) + '</span></em>' : '';
+    const unitBHtml = unitB ? '<em class="hd-unit"><span class="hq-hide">' + esc(unitB) + '</span></em>' : '';
     const conA = pair.conA || heroConText(a), conB = pair.conB || heroConText(b);   /* v25.5: 쌍별 교정 아쉬운 점 우선 */
     const t0 = pair.brandA || (pair.tags && pair.tags[0]) || pair.shortA, t1 = pair.brandB || (pair.tags && pair.tags[1]) || pair.shortB;
     return '<article class="hero-slide' + (isToday ? ' is-today' : '') + '" data-hero-slide="' + idx + '" data-hero-pair="' + esc(cmpVal) + '" aria-roledescription="slide" aria-label="' + (isToday ? '오늘의 맞대결' : '지난 맞대결 ' + (idx + 1) + ' / ' + n) + '">'
       + '<div class="hero-copy">'
       + '<span class="hero-kicker">' + kicker + '</span>'
       + '<h2>' + esc(pair.head) + '<br> <span class="hl">' + esc(pair.shortA) + '</span> vs <span class="hl">' + esc(pair.shortB) + '</span></h2>'
-      + '<p class="hero-verdict"><span class="hv-k">한눈에 결론</span> <span class="hv-t">' + esc(pair.verdict || "") + '</span></p>'
+      + '<p class="hero-verdict"><span class="hv-k">한눈에 결론</span> <span class="hv-t">' + heroHideVerdict(pair.verdict || "") + '</span></p>'
       + '<div class="hero-pros" role="group" aria-label="이런 분께 딱!">'
       + '<span class="hero-pros-badge">이런 분께 딱!</span>'
       + '<div class="hero-pros-row"><span class="hp-side" aria-label="A · ' + esc(pair.shortA) + '">A</span> <span class="hp-fit">' + esc(pair.fitA || '') + '</span></div>'
@@ -639,15 +661,15 @@
       + '</div>'
       + '<div class="hero-compare hero-diff" role="table" aria-label="핵심 차이 3줄 비교">'
       + '<div class="hero-diff-row hd-head" role="row"><span class="hd-k" role="columnheader"></span><span class="hd-cell hd-a" role="columnheader">A · ' + esc(t0) + '</span><span class="hd-cell hd-b" role="columnheader">B · ' + esc(t1) + '</span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a' + (wpA ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(a)) + (wpA ? ' ' + wtP : '') + '</strong>' + unitAHtml + '</span><span class="hd-cell hd-b' + (wpB ? ' hd-win' : '') + '" role="cell"><strong>' + esc(heroPriceText(b)) + (wpB ? ' ' + wtP : '') + '</strong>' + unitBHtml + '</span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a' + (wrA ? ' hd-win' : '') + '" role="cell"><strong>' + revA + (wrA ? ' ' + wt : '') + '</strong></span><span class="hd-cell hd-b' + (wrB ? ' hd-win' : '') + '" role="cell"><strong>' + revB + (wrB ? ' ' + wt : '') + '</strong></span></div>'
-      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">' + esc(heroSpecLine(a)) + '</span><span class="hd-cell hd-b" role="cell">' + esc(heroSpecLine(b)) + '</span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">가격</span><span class="hd-cell hd-a" role="cell"><strong>' + esc(heroPriceText(a)) + '</strong>' + unitAHtml + '</span><span class="hd-cell hd-b" role="cell"><strong>' + esc(heroPriceText(b)) + '</strong>' + unitBHtml + '</span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">리뷰</span><span class="hd-cell hd-a" role="cell"><strong>' + revA + '</strong></span><span class="hd-cell hd-b" role="cell"><strong>' + revB + '</strong></span></div>'
+      + '<div class="hero-diff-row" role="row"><span class="hd-k" role="rowheader">핵심 강점</span><span class="hd-cell hd-a" role="cell">' + heroSpecMaskHtml(a) + '</span><span class="hd-cell hd-b" role="cell">' + heroSpecMaskHtml(b) + '</span></div>'
       + '</div>'
       + '<div class="hero-cons" role="note" aria-label="아쉬운 점">'
       + '<span class="hc-k">아쉬운 점</span>'
       + '<span class="hero-cons-rows">'
-      + '<span class="hd-con"><span class="hc-side">A</span> ' + esc(conA) + '</span>'
-      + '<span class="hd-con"><span class="hc-side">B</span> ' + esc(conB) + '</span>'
+      + '<span class="hd-con"><span class="hc-side">A</span> ' + heroHideText(conA) + '</span>'
+      + '<span class="hd-con"><span class="hc-side">B</span> ' + heroHideText(conB) + '</span>'
       + '</span>'
       + '</div>'
       + '<div class="btn-row hero-btns">'
@@ -990,6 +1012,8 @@
     const q = String(box.dataset.q || "").split("|");
     const v = quizVerdict(q, pick);
     box.classList.add("is-answered");
+    const slideEl = box.closest ? box.closest(".hero-slide") : null;
+    if(slideEl) slideEl.classList.add("is-quiz-done");   /* v26.9: 가려둔 가격·결론(.hq-hide) 공개 */
     box.dataset.pick = pick;
     $$(".hqz-opt", box).forEach(b => {
       const val = b.getAttribute("data-hqz");
@@ -1055,10 +1079,23 @@
     done(fallbackCopy(text));
   }
   function quizLanding(smooth){
-    const box = $("#matchQuizBox") || $(".hqz");
+    const box = $("#matchQuizBox") || $("#heroTrack .hero-slide.is-today .hqz") || $(".hqz");
     if(!box) return false;
-    const go = () => { try { box.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "center" }); } catch(e){ try { box.scrollIntoView(); } catch(e2){} } };
-    requestAnimationFrame(() => { setTimeout(go, smooth ? 0 : 80); });
+    /* v26.9: 모바일 384px 착지 조정 — #heroSection(섹션 최상단)이 아니라 퀴즈 박스를 화면 안 상단~중앙에 둔다.
+       헤더(고정) 높이를 빼고, 퀴즈가 이미 화면 안에 보이면 사용자가 스크롤한 뒤엔 건드리지 않는다. */
+    const go = () => {
+      const r = box.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight || 0;
+      const header = document.querySelector("header");
+      const hh = header ? Math.round(header.getBoundingClientRect().height) : 0;
+      if(vh <= 0) return;
+      if(r.top >= hh + 4 && r.bottom <= vh - 8) return;   /* 이미 보이면 그대로 */
+      const want = Math.max(hh + 10, Math.min(Math.round((vh - r.height) * 0.36), vh - r.height - 12));
+      const top = Math.max(0, Math.round(window.scrollY + r.top - want));
+      try { window.scrollTo({ top: top, behavior: smooth ? "smooth" : "auto" }); }
+      catch(e){ try { window.scrollTo(0, top); } catch(e2){} }
+    };
+    requestAnimationFrame(() => { setTimeout(go, smooth ? 0 : 60); });
     return true;
   }
   function initHeroQuiz(){
@@ -1071,10 +1108,14 @@
       if(share){ quizShare(share); }
     });
     quizRestoreAll();
-    /* 공유 링크 착지 — #heroSection 으로 들어오면 오늘의 맞대결 슬라이드·퀴즈가 바로 보이게 중앙 정렬 */
-    if(location.hash === "#heroSection" || location.hash === "#matchQuizBox"){
+    /* 공유 링크 착지 — #heroSection 으로 들어오면 오늘의 맞대결 퀴즈가 바로 보이게 조정
+       (모바일 이미지·배너 로드로 레이아웃이 밀릴 수 있어 load·pageshow·지연 재확인까지 한 번 더 맞춘다) */
+    const isQuizHash = () => location.hash === "#heroSection" || location.hash === "#matchQuizBox";
+    if(isQuizHash()){
       quizLanding(false);
-      window.addEventListener("load", () => quizLanding(false));
+      window.addEventListener("load", () => { if(isQuizHash()) quizLanding(false); });
+      window.addEventListener("pageshow", () => { if(isQuizHash()) quizLanding(false); });
+      [350, 900].forEach(ms => setTimeout(() => { if(isQuizHash()) quizLanding(false); }, ms));
     }
   }
   window.hpQuiz = { streakFor: quizStreakFor, verdict: quizVerdict, text: quizShareText, landing: quizLanding };
