@@ -332,7 +332,11 @@ def build_assets_only(root: Path = ROOT) -> int:
     bundle = compute_asset_bundle()
     index_path = root / "index.html"
     index_before = index_path.read_text(encoding="utf-8")
-    index_after = apply_asset_links(index_before, bundle)
+    # v4 알뜰마켓 홈·리다이렉트 페이지는 해시 자산(app.<sha8>.css|js) 링크를 쓰지 않는다.
+    if is_v4_index(index_before) or is_redirect_index(index_before):
+        index_after = index_before
+    else:
+        index_after = apply_asset_links(index_before, bundle)
     asset_updates, stale_assets = compute_asset_updates(root, bundle)
     changed: list[str] = []
     for f, b in asset_updates.items():
@@ -4595,6 +4599,18 @@ def is_v4_index(html_text: str) -> bool:
     return V4_INDEX_MARKER in html_text
 
 
+REDIRECT_INDEX_MARKER = 'name="generator" content="altteulmarket-redirect"'
+
+
+def is_redirect_index(html_text: str) -> bool:
+    """하루픽(harupick.github.io) → 알뜰마켓(altteulmarket.github.io) 자동 리다이렉트 페이지 판별.
+    2026-12-30 도메인 이전: harupick.github.io 루트 index.html 은 새 주소로 즉시 보내는
+    리다이렉트 페이지만 둔다. 이 빌더는 리다이렉트 index.html·sitemap.xml·옛 홈 전용 검사를
+    건너뛰어(자정 자동 롤오버가 리다이렉트를 덮지 않게) 나머지 데이터·하위 페이지만 갱신한다.
+    (img/·icons/·data.js·robots.txt 등 하위 자산은 그대로 유지해 404 를 막는다.)"""
+    return REDIRECT_INDEX_MARKER in html_text
+
+
 def build(root: Path = ROOT, check: bool = False) -> int:
     data = load_data(root)
     DATA_PATH = root / "data" / "products.json"
@@ -4608,7 +4624,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     trends = price_trends(load_price_history(root))
     top10_ids = pick_top10(data, trends)
     bundle = compute_asset_bundle()
-    v4 = is_v4_index(index_before)
+    v4 = is_v4_index(index_before) or is_redirect_index(index_before)
     index_after = index_before if v4 else render_index(index_before, data, root, bundle=bundle)
 
     codes_path = root / "data" / "product-codes.json"
@@ -4779,7 +4795,7 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     trends = price_trends(load_price_history(root))
     top10_ids = pick_top10(data, trends)
     bundle = compute_asset_bundle()
-    v4 = is_v4_index(index_before)
+    v4 = is_v4_index(index_before) or is_redirect_index(index_before)
     index_after = index_before if v4 else render_index(index_before, data, root, bundle=bundle)
     if index_before != index_after:
         changed.append("index.html")

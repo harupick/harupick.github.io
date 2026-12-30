@@ -4226,7 +4226,10 @@ def main() -> int:
         _idx_head = (ROOT / "index.html").read_text(encoding="utf-8")
     except OSError:
         _idx_head = ""
-    if 'name="generator" content="altteulmarket-v40"' in _idx_head:
+    if ('name="generator" content="altteulmarket-v40"' in _idx_head
+            or 'name="generator" content="altteulmarket-redirect"' in _idx_head):
+        # 2026-12-30: harupick.github.io 루트는 altteulmarket.github.io 로 보내는 자동 리다이렉트 페이지
+        # (altteulmarket-redirect 마커)로 전환 — v4 홈 모드와 같이 products.json 전수 검사만 수행한다.
         rep = Report()
         try:
             data = builder.load_data(ROOT)
@@ -4239,7 +4242,9 @@ def main() -> int:
             for e in rep.errors:
                 print("  - " + e)
             return 1
-        print("PASS (v4.0 알뜰마켓 홈 모드): products.json 스키마·카운트·제휴 링크 전수 검사 통과 "
+        _mode = ("리다이렉트" if 'altteulmarket-redirect' in _idx_head
+                 else "v4.0 알뜰마켓 홈")
+        print(f"PASS ({_mode} 모드): products.json 스키마·카운트·제휴 링크 전수 검사 통과 "
               "— 옛 알뜰마켓 홈(index.html) 전용 검사는 생략")
         for c in rep.checks:
             print("  - " + c)
